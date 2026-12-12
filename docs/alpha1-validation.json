@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-12",
+  "phase": "Alpha 1",
+  "total": 215,
+  "regions": [
+    {
+      "region": "taiwan",
+      "count": 11,
+      "legacyMatchesMain": true
+    },
+    {
+      "region": "japan",
+      "count": 13,
+      "legacyMatchesMain": true
+    },
+    {
+      "region": "korea",
+      "count": 12,
+      "legacyMatchesMain": true
+    },
+    {
+      "region": "asia",
+      "count": 65,
+      "legacyMatchesMain": true
+    },
+    {
+      "region": "europe",
+      "count": 39,
+      "legacyMatchesMain": true
+    },
+    {
+      "region": "mea",
+      "count": 37,
+      "legacyMatchesMain": true
+    },
+    {
+      "region": "americas",
+      "count": 30,
+      "legacyMatchesMain": true
+    },
+    {
+      "region": "oceania",
+      "count": 8,
+      "legacyMatchesMain": true
+    }
+  ],
+  "limitations": [
+    "Source claims not independently verified",
+    "Group mappings provisional; property types pending",
+    "Exact name/location duplicates only; semantic deduplication pending",
+    "Frontend and automation unchanged"
+  ]
+}
