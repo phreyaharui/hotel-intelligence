@@ -1,0 +1,13 @@
+{
+  "records": 215,
+  "uniqueIds": 215,
+  "syntax": "PASS",
+  "missingDomIds": [],
+  "verified": 0,
+  "limitations": [
+    "No browser rendering or interaction test",
+    "No deployment",
+    "Historical and archive empty",
+    "Property type and source classification pending"
+  ]
+}
