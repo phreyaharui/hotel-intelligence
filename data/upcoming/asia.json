@@ -228,31 +228,44 @@
     "brand": "Andaz",
     "group": "Hyatt",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "未定",
+    "timing": "Hyatt官方預計2027年開幕",
     "sources": [
       {
         "url": "https://thenewgrand.com/most-anticipated/2027/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://newsroom.hyatt.com/102725-Hyatt-Announces-Plans-for-First-Andaz-Hotel-in-Hong-Kong",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "Hyatt官方預計2027年開幕",
+        "previousYear": 2027
       }
     ],
     "legacy": {
@@ -558,18 +571,19 @@
     "brand": "Aman",
     "group": "Aman Group",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": null,
-    "timing": "大樓預計2028完工；飯店開幕未公布",
+    "timing": "品牌官方飯店專頁，年度未確認",
     "sources": [
       {
         "url": "https://www.aman.com/resorts/aman-singapore",
-        "classification": null,
-        "verified": false
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -577,12 +591,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "品牌官方飯店專頁，年度未確認",
+        "previousYear": null
       }
     ],
     "legacy": {
@@ -613,31 +634,44 @@
     "brand": "W Hotels",
     "group": "Marriott International",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2028,
-    "timing": "年底 · 350間（投資人簡報估計）",
+    "timing": "Marriott官方開幕名單列2028 Q2",
     "sources": [
       {
         "url": "https://investor.cdlht.com/newsroom/20261029_074215_J85_GEHKOONGEK6D29XE.2.pdf#page=19",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.marriott.com/en-us/marriott-brands/portfolio/openings.mi",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "Marriott官方開幕名單列2028 Q2",
+        "previousYear": 2028
       }
     ],
     "legacy": {
@@ -833,18 +867,24 @@
     "brand": "Bulgari",
     "group": null,
     "groupVerification": null,
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
-    "openingYear": 2027,
-    "timing": "年底",
+    "openingYear": null,
+    "timing": "品牌官方確認Ranfushi度假村，原2027日期待複查",
     "sources": [
       {
         "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.bulgarihotels.com/en-US/ranfushi",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -852,12 +892,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "品牌官方確認Ranfushi度假村，原2027日期待複查",
+        "previousYear": 2027
       }
     ],
     "legacy": {
@@ -888,18 +935,24 @@
     "brand": "Aman",
     "group": "Aman Group",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
-    "openingYear": 2028,
-    "timing": "年初",
+    "openingYear": null,
+    "timing": "官方確認度假村與住宅；2028住宅開幕資訊不直接視為飯店日期",
     "sources": [
       {
         "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.aman.com/resorts/amanolu",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -907,12 +960,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "官方確認度假村與住宅；2028住宅開幕資訊不直接視為飯店日期",
+        "previousYear": 2028
       }
     ],
     "legacy": {
@@ -1273,18 +1333,24 @@
     "brand": "Rosewood",
     "group": "Rosewood Hotel Group",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
-    "openingYear": null,
-    "timing": "2027或之後",
+    "openingYear": 2027,
+    "timing": "品牌早期公告原訂2027；最新日期待確認",
     "sources": [
       {
         "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/rosewood-hotels-and-resorts-to-debut-in-the-maldives-with-rosewood/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -1292,12 +1358,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "品牌早期公告原訂2027；最新日期待確認",
+        "previousYear": null
       }
     ],
     "legacy": {
@@ -1331,15 +1404,21 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": null,
-    "timing": "2027或之後",
+    "timing": "官方列馬爾地夫為未來目的地，未公布具體日期",
     "sources": [
       {
         "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.janu.com/destinations/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -1347,12 +1426,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "官方列馬爾地夫為未來目的地，未公布具體日期",
+        "previousYear": null
       }
     ],
     "legacy": {
@@ -3416,33 +3502,52 @@
     "country": "新加坡",
     "city": "新加坡",
     "brand": "The Hari",
-    "group": null,
-    "groupVerification": null,
-    "propertyType": null,
-    "openingKind": null,
+    "group": "Harilela Hotels",
+    "groupVerification": "VERIFIED",
+    "propertyType": "飯店",
+    "openingKind": "REBRAND",
     "openingYear": 2027,
-    "timing": "春季 · 媒體預估",
+    "timing": "2027春季；Holiday Inn改造為The Hari Singapore, Vignette Collection",
     "sources": [
       {
         "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.thehari.com/singapore/the-hari-singapore-to-open-in-2027/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
+      },
+      {
+        "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-and-harilela-group-announce-the-haris-three-hotels-will-join-luxury-collection-brand-vignette-collection",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "2027春季；Holiday Inn改造為The Hari Singapore, Vignette Collection",
+        "previousYear": 2027
       }
     ],
     "legacy": {
@@ -3462,7 +3567,8 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
-    }
+    },
+    "affiliation": "IHG Vignette Collection"
   },
   {
     "id": "LHI-ASIA-00064",
