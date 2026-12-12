@@ -62,32 +62,45 @@
     "city": "東京",
     "brand": "Waldorf Astoria",
     "group": "Hilton",
-    "groupVerification": "PENDING",
-    "propertyType": null,
+    "groupVerification": "VERIFIED",
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "秋季 · 197間",
+    "timing": "2027年秋季",
     "sources": [
       {
         "url": "https://stories.hilton.com/apac/releases/hilton-luxury-sets-the-stage-for-2027",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://stories.hilton.com/releases/new-hilton-openings-in-2027",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "2027年秋季",
+        "previousYear": 2027
       }
     ],
     "legacy": {
@@ -116,33 +129,46 @@
     "country": "日本",
     "city": "明日香",
     "brand": "HOSHINOYA",
-    "group": null,
-    "groupVerification": null,
-    "propertyType": null,
+    "group": "星野集團",
+    "groupVerification": "VERIFIED",
+    "propertyType": "度假村",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "07/22",
+    "timing": "2027年7月22日",
     "sources": [
       {
         "url": "https://thenewgrand.com/most-anticipated/2027/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://hoshinoresorts.com/ja/hotels/hoshinoyaasuka/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "2027年7月22日",
+        "previousYear": 2027
       }
     ],
     "legacy": {
@@ -282,32 +308,45 @@
     "city": "二世谷",
     "brand": "Aman",
     "group": "Aman Group",
-    "groupVerification": "PENDING",
-    "propertyType": null,
+    "groupVerification": "VERIFIED",
+    "propertyType": "度假村",
     "openingKind": null,
-    "openingYear": null,
-    "timing": "2027或之後",
+    "openingYear": 2030,
+    "timing": "官方預計2030年",
     "sources": [
       {
         "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.aman.com/resorts/aman-niseko",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "官方預計2030年",
+        "previousYear": null
       }
     ],
     "legacy": {
@@ -392,32 +431,45 @@
     "city": "京都",
     "brand": "Regent",
     "group": "IHG Hotels & Resorts",
-    "groupVerification": "PENDING",
-    "propertyType": null,
+    "groupVerification": "VERIFIED",
+    "propertyType": "飯店",
     "openingKind": null,
-    "openingYear": null,
-    "timing": "2027或之後",
+    "openingYear": 2028,
+    "timing": "官方預計2028年",
     "sources": [
       {
         "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-and-gi-capital-management-break-ground-on-the-much-anticipated-regent-kyoto",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "官方預計2028年",
+        "previousYear": null
       }
     ],
     "legacy": {
@@ -713,5 +765,45 @@
       "risk": "",
       "checked": "2026-12-12"
     }
+  },
+  {
+    "id": "LHI-JAPAN-00014",
+    "region": "japan",
+    "name": "Regent Karuizawa",
+    "country": "日本",
+    "city": "輕井澤",
+    "brand": "Regent",
+    "group": "IHG Hotels & Resorts",
+    "groupVerification": "VERIFIED",
+    "propertyType": "度假村",
+    "openingKind": "NEW_BUILD",
+    "openingYear": 2028,
+    "timing": "官方預計2028年；58間客房及別墅",
+    "sources": [
+      {
+        "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2025/setting-the-standard-ihg-announces-first-regent-in-a-japan-resort-location",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
+      }
+    ],
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
+    "dates": {
+      "migrated": null,
+      "firstRecorded": "2026-12-12",
+      "lastVerified": "2026-12-12",
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "FIRST_RECORDED",
+        "reason": "IHG官方公告"
+      }
+    ],
+    "legacy": null
   }
 ]
