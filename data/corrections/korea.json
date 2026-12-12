@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-12",
+  "records": [
+    {
+      "id": "LHI-KOREA-00009",
+      "region": "korea",
+      "name": "Capella Residences Seoul",
+      "country": "韓國",
+      "city": "首爾瑞草",
+      "brand": "Capella",
+      "group": "Capella Hotel Group",
+      "groupVerification": "PENDING",
+      "propertyType": "品牌住宅",
+      "openingKind": null,
+      "openingYear": 2028,
+      "timing": "官方確認品牌住宅與會所，非已確認可訂房旅宿；排除有效開幕資料庫",
+      "sources": [
+        {
+          "url": "https://www.standardabroad.com/city/seoul/articles/where-to-stay-in-seoul",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://capellahotels.com/en/seoul-residences",
+          "classification": "OFFICIAL",
+          "verified": true,
+          "checked": "2026-12-12"
+        }
+      ],
+      "sourceStatus": "OFFICIAL",
+      "verificationStatus": "PENDING",
+      "lifecycle": "REVIEW",
+      "dates": {
+        "migrated": "2026-12-12",
+        "firstRecorded": null,
+        "lastVerified": null,
+        "lastMaterialProgress": null,
+        "archived": null,
+        "lastSourceReview": "2026-12-12"
+      },
+      "history": [
+        {
+          "date": "2026-12-12",
+          "event": "MIGRATED_FROM_V19"
+        },
+        {
+          "date": "2026-12-12",
+          "event": "SOURCE_REVIEW",
+          "reason": "官方確認品牌住宅與會所，非已確認可訂房旅宿；排除有效開幕資料庫",
+          "previousYear": 2028
+        },
+        {
+          "date": "2026-12-12",
+          "event": "EXCLUDED_FROM_SCOPE",
+          "reason": "官方確認品牌住宅與會所，非已確認可訂房旅宿；排除有效開幕資料庫"
+        }
+      ],
+      "legacy": {
+        "row": [
+          "Capella Seoul",
+          "韓國",
+          "首爾瑞草",
+          "Capella",
+          "2028",
+          "目標年 · 待官方查證",
+          "https://www.standardabroad.com/city/seoul/articles/where-to-stay-in-seoul",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-12"
+      },
+      "exclusionReason": "NON_LODGING"
+    }
+  ],
+  "note": "不合收錄資格，非取消或停工；原始永久ID保留，不列入有效索引。"
+}
