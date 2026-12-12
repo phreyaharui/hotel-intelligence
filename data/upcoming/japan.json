@@ -8,31 +8,39 @@
     "brand": "Four Seasons",
     "group": "Four Seasons",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "未定",
+    "timing": "官方預計2027年",
     "sources": [
       {
         "url": "https://www.fourseasons.com/newopenings/",
-        "classification": null,
-        "verified": false
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "官方預計2027年",
+        "previousYear": 2027
       }
     ],
     "legacy": {
@@ -199,31 +207,44 @@
     "brand": "Andaz",
     "group": "Hyatt",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "未定",
+    "timing": "官方預計2027年；235間客房及套房",
     "sources": [
       {
         "url": "https://thenewgrand.com/most-anticipated/2027/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://newsroom.hyatt.com/102725-Hyatt-Announces-Plans-for-Andaz-Hiroshima?asPDF=1",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "官方預計2027年；235間客房及套房",
+        "previousYear": 2027
       }
     ],
     "legacy": {
@@ -254,31 +275,44 @@
     "brand": "Alila",
     "group": "Hyatt",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
     "openingYear": 2028,
-    "timing": "未定",
+    "timing": "官方預計2028年；日本首間Alila",
     "sources": [
       {
         "url": "https://thenewgrand.com/most-anticipated/2028/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://newsroom.hyatt.com/Introducing_Alila_Sengokuhara_Hakone_A_Mindful_Mountain_Retreat_for_Japans_Onsen_Country",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "官方預計2028年；日本首間Alila",
+        "previousYear": 2028
       }
     ],
     "legacy": {
@@ -377,18 +411,30 @@
     "brand": "Dorchester Collection",
     "group": "Dorchester Collection",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": null,
-    "timing": "2027或之後",
+    "timing": "官方飯店專頁2028年，媒體中心標題2029年、內文2028年；待確認",
     "sources": [
       {
         "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://media.dorchestercollection.com/tokyo/?lang=eng",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
+      },
+      {
+        "url": "https://www.dorchestercollection.com/tokyo/tokyo-future-opening",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -396,12 +442,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "官方飯店專頁2028年，媒體中心標題2029年、內文2028年；待確認",
+        "previousYear": null
       }
     ],
     "legacy": {
@@ -555,31 +608,44 @@
     "brand": "Rosewood",
     "group": "Rosewood Hotel Group",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": null,
-    "timing": "2027或之後",
+    "timing": "2026年5月官方確認六本木計畫，約200間客房及套房；年度未公布",
     "sources": [
       {
         "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/rosewood-makes-its-urban-debut-in-japan-with-landmark-tokyo-opening/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "2026年5月官方確認六本木計畫，約200間客房及套房；年度未公布",
+        "previousYear": null
       }
     ],
     "legacy": {
@@ -610,18 +676,24 @@
     "brand": "Mandarin Oriental",
     "group": "Mandarin Oriental",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "奢華日式旅館",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "預計",
+    "timing": "2023年官方公告預計2027年；22間客房，需複查最新進度",
     "sources": [
       {
         "url": "https://www.thenewstays.com/journal/new-hotels-asia-2027/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://press.mandarinoriental.com/mandarin-oriental-announces-second-japanese-location-with-a-trio-of-new-resorts-around-setouchi/?lang=eng",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -629,12 +701,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "2023年官方公告預計2027年；22間客房，需複查最新進度",
+        "previousYear": 2027
       }
     ],
     "legacy": {
@@ -665,31 +744,44 @@
     "brand": "Fairmont",
     "group": "Accor",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
     "openingYear": 2028,
-    "timing": "年初 · 165間",
+    "timing": "官方預計2028年初；165間客房",
     "sources": [
       {
         "url": "https://www.ttgasia.com/page/34/?m=wp",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://press.accor.com/fairmont-hotels-resorts-announces-signing-of-fairmont-niseko/?lang=eng",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "官方預計2028年初；165間客房",
+        "previousYear": 2028
       }
     ],
     "legacy": {
@@ -720,31 +812,44 @@
     "brand": "TRUNK",
     "group": null,
     "groupVerification": null,
-    "propertyType": null,
+    "propertyType": "精品飯店",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "9月17日 · 107間",
+    "timing": "品牌新聞稿預計2027年9月17日",
     "sources": [
       {
         "url": "https://www.ttgasia.com/page/44/?p=docs_sitemap",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://trunk.press.camronglobal.com/embargoed-august-jst-trunkhotel-sapporo-set-to-open-september-2027",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "品牌新聞稿預計2027年9月17日",
+        "previousYear": 2027
       }
     ],
     "legacy": {
