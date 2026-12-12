@@ -1,0 +1,455 @@
+[
+  {
+    "id": "LHI-OCEANIA-00001",
+    "region": "oceania",
+    "name": "Waldorf Astoria Sydney",
+    "country": "澳洲",
+    "city": "雪梨",
+    "brand": "Waldorf Astoria",
+    "group": "Hilton",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "Q3",
+    "sources": [
+      {
+        "url": "https://stories.hilton.com/releases/hilton-luxury-sets-the-stage-for-2027",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Waldorf Astoria Sydney",
+        "澳洲",
+        "雪梨",
+        "Waldorf Astoria",
+        "2027",
+        "Q3",
+        "https://stories.hilton.com/releases/hilton-luxury-sets-the-stage-for-2027",
+        ""
+      ],
+      "official": true,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-OCEANIA-00002",
+    "region": "oceania",
+    "name": "LXR Hotels & Resorts Gold Coast",
+    "country": "澳洲",
+    "city": "黃金海岸",
+    "brand": "LXR",
+    "group": "Hilton",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "Q3",
+    "sources": [
+      {
+        "url": "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "LXR Hotels & Resorts Gold Coast",
+        "澳洲",
+        "黃金海岸",
+        "LXR",
+        "2027",
+        "Q3",
+        "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027",
+        ""
+      ],
+      "official": true,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-OCEANIA-00003",
+    "region": "oceania",
+    "name": "Sheraton Christchurch",
+    "country": "紐西蘭",
+    "city": "基督城",
+    "brand": "Sheraton",
+    "group": "Marriott International",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "Q4",
+    "sources": [
+      {
+        "url": "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Sheraton Christchurch",
+        "紐西蘭",
+        "基督城",
+        "Sheraton",
+        "2027",
+        "Q4",
+        "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
+        ""
+      ],
+      "official": true,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-OCEANIA-00004",
+    "region": "oceania",
+    "name": "Emirates Wolgan Valley, a Ritz-Carlton Lodge",
+    "country": "澳洲",
+    "city": "Wolgan Valley",
+    "brand": "Ritz-Carlton",
+    "group": "Marriott International",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Emirates Wolgan Valley, a Ritz-Carlton Lodge",
+        "澳洲",
+        "Wolgan Valley",
+        "Ritz-Carlton",
+        "2027",
+        "未定",
+        "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
+        ""
+      ],
+      "official": true,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-OCEANIA-00005",
+    "region": "oceania",
+    "name": "Le Méridien Lindeman Island",
+    "country": "澳洲",
+    "city": "Lindeman Island",
+    "brand": "Le Méridien",
+    "group": "Marriott International",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2028,
+    "timing": "Q1",
+    "sources": [
+      {
+        "url": "https://www.marriott.com/meeting-event-hotels/group-reservations/anzp-meetings",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Le Méridien Lindeman Island",
+        "澳洲",
+        "Lindeman Island",
+        "Le Méridien",
+        "2028",
+        "Q1",
+        "https://www.marriott.com/meeting-event-hotels/group-reservations/anzp-meetings",
+        ""
+      ],
+      "official": true,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-OCEANIA-00006",
+    "region": "oceania",
+    "name": "The St. Regis Queenstown",
+    "country": "紐西蘭",
+    "city": "皇后鎮",
+    "brand": "St. Regis",
+    "group": "Marriott International",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "Q4",
+    "sources": [
+      {
+        "url": "https://thenewgrand.com/most-anticipated/2027/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "The St. Regis Queenstown",
+        "紐西蘭",
+        "皇后鎮",
+        "St. Regis",
+        "2027",
+        "Q4",
+        "https://thenewgrand.com/most-anticipated/2027/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-OCEANIA-00007",
+    "region": "oceania",
+    "name": "Regent Bora Bora",
+    "country": "法屬玻里尼西亞",
+    "city": "Bora Bora",
+    "brand": "Regent",
+    "group": "IHG Hotels & Resorts",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://thenewgrand.com/hotels/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Regent Bora Bora",
+        "法屬玻里尼西亞",
+        "Bora Bora",
+        "Regent",
+        "2027",
+        "未定",
+        "https://thenewgrand.com/hotels/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-OCEANIA-00008",
+    "region": "oceania",
+    "name": "NOCTIS by Kamana",
+    "country": "紐西蘭",
+    "city": "皇后鎮",
+    "brand": "Kamana",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "年底 · 10棟別墅",
+    "sources": [
+      {
+        "url": "https://www.toda.co.jp/english/investor_relations/pdf/results-briefing-202509.pdf#page=51",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "NOCTIS by Kamana",
+        "紐西蘭",
+        "皇后鎮",
+        "Kamana",
+        "2027",
+        "年底 · 10棟別墅",
+        "https://www.toda.co.jp/english/investor_relations/pdf/results-briefing-202509.pdf#page=51",
+        "獨立奢華度假村"
+      ],
+      "official": true,
+      "profile": "由皇后鎮精品飯店 Kamana Lakehouse 團隊自行打造的獨立奢華度假品牌，開發商為 Coherent Hotel Ltd.，日本戶田建設於2024年取得其過半股權。規劃10棟奢華別墅、私人主廚服務、水療及無邊際泳池；正式星級與聯盟資格尚未確認。",
+      "links": [
+        [
+          "品牌官網",
+          "https://www.noctisresort.co.nz/"
+        ],
+        [
+          "品牌開發公告",
+          "https://www.hospitalitynet.org/announcement/41013064/kamana-lakehouse-team-announces-noctis-queenstowns-130m-luxury-resort-development"
+        ],
+        [
+          "施工進度",
+          "https://www.odt.co.nz/otago/queenstown/ultra-luxury-queenstown-retreat-taking-shape-xdnyzeit"
+        ]
+      ],
+      "progress": "2026-05-16",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  }
+]
