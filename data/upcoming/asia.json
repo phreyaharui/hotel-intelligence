@@ -485,31 +485,52 @@
     "brand": "Langham",
     "group": "Langham Hospitality Group",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "未定",
+    "timing": "集團簽約公告及現行新聞列表列2027；實際日期待確認",
     "sources": [
       {
         "url": "https://thenewgrand.com/most-anticipated/2027/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.langhamhospitalitygroup.com/en/media/latest-news/the-langham-set-for-towering-kuala-lumpur-debut/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12",
+        "inspection": "SEARCH_RESULT_OR_PAGE"
+      },
+      {
+        "url": "https://www.langhamhospitalitygroup.com/en/media/latest-news/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12",
+        "inspection": "SEARCH_RESULT_OR_PAGE"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "集團簽約公告及現行新聞列表列2027；實際日期待確認"
       }
     ],
     "legacy": {
@@ -608,20 +629,34 @@
     "country": "印尼",
     "city": "烏布",
     "brand": "Kempinski",
-    "group": null,
+    "group": "Kempinski",
     "groupVerification": null,
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
-    "openingYear": 2027,
-    "timing": "未定",
+    "openingYear": null,
+    "timing": "品牌官方開發專頁確認計畫，未列日期；第三方預估2027",
     "sources": [
       {
         "url": "https://thenewgrand.com/most-anticipated/2027/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.kempinski.com/en/development/upcoming-openings/the-apurva-kempinski-ubud-bali?trk=article-ssr-frontend-pulse_little-text-block",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12",
+        "inspection": "SEARCH_RESULT_OR_PAGE"
+      },
+      {
+        "url": "https://thenewgrand.com/hotels/the-apurva-kempinski-ubud-bali/",
+        "classification": "MEDIA_REPORTED",
+        "verified": true,
+        "checked": "2026-12-12",
+        "inspection": "SEARCH_RESULT_OR_PAGE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -629,12 +664,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "品牌官方開發專頁確認計畫，未列日期；第三方預估2027"
       }
     ],
     "legacy": {
@@ -930,20 +972,34 @@
     "country": "馬來西亞",
     "city": "蘭卡威",
     "brand": "Mandarin Oriental",
-    "group": "Mandarin Oriental",
+    "group": "Mandarin Oriental Hotel Group",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
     "openingYear": 2030,
-    "timing": "未定",
+    "timing": "品牌公告確認計畫；產業媒體列2030。官方全文本輪無法開啟，日期仍待直接確認",
     "sources": [
       {
         "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://press.mandarinoriental.com/langkawi/?lang=eng",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12",
+        "inspection": "SEARCH_EXCERPT_ONLY"
+      },
+      {
+        "url": "https://rumemagazine.com/hotels/new-openings/mandarin-oriental-langkawi-opening/",
+        "classification": "MEDIA_REPORTED",
+        "verified": true,
+        "checked": "2026-12-12",
+        "inspection": "SEARCH_RESULT_OR_PAGE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -951,12 +1007,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2030,
+        "reason": "品牌公告確認計畫；產業媒體列2030。官方全文本輪無法開啟，日期仍待直接確認"
       }
     ],
     "legacy": {
@@ -1127,33 +1190,54 @@
     "country": "馬爾地夫",
     "city": "South Malé Atoll",
     "brand": "Atlantis",
-    "group": null,
+    "group": "Kerzner International",
     "groupVerification": null,
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
     "openingYear": 2029,
-    "timing": "未定",
+    "timing": "Kerzner 2025-11-11正式公告2029；雙島493間住宿單位",
     "sources": [
       {
         "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.kerznercommunications.com/kerzner-international-and-assets-group-announce-atlantis-the-royal-in-the-maldives-a-unique-new-icon-in-hospitality/?from=kerzner&lang=eng",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12",
+        "inspection": "SEARCH_RESULT_OR_PAGE"
+      },
+      {
+        "url": "https://www.atlantis.com/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12",
+        "inspection": "SEARCH_RESULT_OR_PAGE"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2029,
+        "reason": "Kerzner 2025-11-11正式公告2029；雙島493間住宿單位"
       }
     ],
     "legacy": {
@@ -1402,20 +1486,27 @@
     "country": "越南",
     "city": "峴港",
     "brand": "Nobu",
-    "group": null,
+    "group": "Nobu Hospitality",
     "groupVerification": null,
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": null,
-    "timing": "2027或之後",
+    "timing": "Nobu官網確認峴港飯店與住宅；年度未確認",
     "sources": [
       {
         "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.nobuhotels.com/hotel-collection/nobu-hotel-danang/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12",
+        "inspection": "SEARCH_RESULT_OR_PAGE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -1423,12 +1514,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "previousYear": null,
+        "reason": "Nobu官網確認峴港飯店與住宅；年度未確認"
       }
     ],
     "legacy": {
@@ -1661,20 +1759,34 @@
     "country": "馬爾地夫",
     "city": "Laamu Atoll",
     "brand": "Nobu",
-    "group": null,
+    "group": "Nobu Hospitality",
     "groupVerification": null,
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
     "openingYear": null,
-    "timing": "2027或之後",
+    "timing": "2026-02-12品牌新聞稿確認Laamu Atoll Munyafushi島飯店及住宅；未公布年度",
     "sources": [
       {
         "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.prnewswire.com/news-releases/nobu-hospitality-to-launch-nobu-hotel-restaurant-and-exclusive-private-island-residences-in-the-maldives-302685918.html",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12",
+        "inspection": "SEARCH_RESULT_OR_PAGE"
+      },
+      {
+        "url": "https://www.nobuhotels.com/hotel-collection/maldives/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12",
+        "inspection": "SEARCH_RESULT_OR_PAGE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -1682,12 +1794,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "previousYear": null,
+        "reason": "2026-02-12品牌新聞稿確認Laamu Atoll Munyafushi島飯店及住宅；未公布年度"
       }
     ],
     "legacy": {
@@ -1716,20 +1835,34 @@
     "country": "馬爾地夫",
     "city": "Kaafu Atoll",
     "brand": "Maxx Royal",
-    "group": null,
+    "group": "Maxx Royal Resorts",
     "groupVerification": null,
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
-    "openingYear": null,
-    "timing": "2027或之後",
+    "openingYear": 2027,
+    "timing": "產業媒體及開發追蹤網站列2027秋季，品牌日期待確認",
     "sources": [
       {
         "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.travelandtourworld.com/news/article/maxx-royal-resorts-appoints-new-corporate-chef-ahead-of-2027-maldives-opening/",
+        "classification": "MEDIA_REPORTED",
+        "verified": true,
+        "checked": "2026-12-12",
+        "inspection": "SEARCH_RESULT_OR_PAGE"
+      },
+      {
+        "url": "https://maldivesresortregister.com/new-resorts-maldives/maxx-royal-maldives/",
+        "classification": "MEDIA_REPORTED",
+        "verified": true,
+        "checked": "2026-12-12",
+        "inspection": "SEARCH_RESULT_OR_PAGE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "MEDIA_REPORTED",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -1737,12 +1870,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "previousYear": null,
+        "reason": "產業媒體及開發追蹤網站列2027秋季，品牌日期待確認"
       }
     ],
     "legacy": {
@@ -2739,18 +2879,32 @@
     "brand": "Four Seasons",
     "group": "Four Seasons",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
-    "openingYear": 2027,
-    "timing": "預計",
+    "openingYear": null,
+    "timing": "四季2025全球開發公告確認河內還劍湖計畫；第三方列2027及以後，官方日期未確認",
     "sources": [
       {
         "url": "https://www.thenewstays.com/journal/new-hotels-asia-2027/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://press.fourseasons.com/news-releases/2025/strategic-growth-and-expansion/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12",
+        "inspection": "SEARCH_RESULT_OR_PAGE"
+      },
+      {
+        "url": "https://saostay.com/hotels/four-seasons-hotel-hanoi-at-hoan-kiem-lake",
+        "classification": "MEDIA_REPORTED",
+        "verified": true,
+        "checked": "2026-12-12",
+        "inspection": "SEARCH_RESULT_OR_PAGE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -2758,12 +2912,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "四季2025全球開發公告確認河內還劍湖計畫；第三方列2027及以後，官方日期未確認"
       }
     ],
     "legacy": {
@@ -3210,31 +3371,45 @@
     "brand": "W",
     "group": "Marriott International",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "Q3 · 526間",
+    "timing": "萬豪2026-12-08新聞稿列2027 Q3",
     "sources": [
       {
         "url": "https://www.marriott.com/en-us/marriott-brands/portfolio/openings",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12",
+        "inspection": "SEARCH_RESULT_OR_PAGE"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "萬豪2026-12-08新聞稿列2027 Q3"
       }
     ],
     "legacy": {
@@ -4357,22 +4532,29 @@
     "region": "asia",
     "name": "Rignas",
     "country": "印度",
-    "city": "拉達克 Nubra Valley",
+    "city": "拉達克努布拉山谷",
     "brand": "Rignas",
-    "group": null,
+    "group": "Rignas",
     "groupVerification": null,
-    "propertyType": null,
+    "propertyType": "精品旅宿",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "4月 · 16間",
+    "timing": "Relais & Châteaux 官方會員公告列2027年4月；非品牌自身公告，保留來源分類待完善",
     "sources": [
       {
         "url": "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.relaischateaux.com/gb/about/press-room/relais-and-chateaux-welcomes-sixteen-new-members/",
+        "classification": "MEDIA_REPORTED",
+        "verified": true,
+        "checked": "2026-12-12",
+        "inspection": "SEARCH_RESULT_OR_PAGE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "MEDIA_REPORTED",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -4380,12 +4562,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "Relais & Châteaux 官方會員公告列2027年4月；非品牌自身公告，保留來源分類待完善"
       }
     ],
     "legacy": {
@@ -4410,7 +4599,8 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
-    }
+    },
+    "affiliation": "Relais & Châteaux"
   },
   {
     "id": "LHI-ASIA-00066",
