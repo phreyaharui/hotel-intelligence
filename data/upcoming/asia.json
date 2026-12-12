@@ -205,31 +205,44 @@
     "brand": "Signia Hilton",
     "group": "Hilton",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "Q4",
+    "timing": "Hilton近期2027開幕展望列第四季",
     "sources": [
       {
         "url": "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://stories.hilton.com/releases/new-hilton-openings-in-2027",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "Hilton近期2027開幕展望列第四季"
       }
     ],
     "legacy": {
@@ -1137,18 +1150,24 @@
     "brand": "Kempinski",
     "group": null,
     "groupVerification": null,
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
-    "openingYear": 2027,
-    "timing": "未定",
+    "openingYear": null,
+    "timing": "Kempinski 2024-04-30確認100間客房計畫；官方公告未列年度，第三方預估2027",
     "sources": [
       {
         "url": "https://thenewgrand.com/hotels/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.kempinski.com/en/press-room/kempinski-hotels-to-make-its-vietnam-debut-with-a-luxury-hideaway-on-the-banks-of-saigon-river",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -1156,12 +1175,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "Kempinski 2024-04-30確認100間客房計畫；官方公告未列年度，第三方預估2027"
       }
     ],
     "legacy": {
@@ -1192,31 +1218,50 @@
     "brand": "Anantara",
     "group": "Minor Hotels",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
-    "openingYear": null,
-    "timing": "2027或之後",
+    "openingYear": 2028,
+    "timing": "品牌官網列2028年；較早開發商公告列2027",
     "sources": [
       {
         "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.anantara.com/en/dragon-seseh-bali",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
+      },
+      {
+        "url": "https://media.minorhotels.com/en-GLO/237850-anantara-hotels-resorts-to-introduce-modern-luxury-to-balis-seseh-beach/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "previousYear": null,
+        "reason": "品牌官網列2028年；較早開發商公告列2027"
       }
     ],
     "legacy": {
@@ -2587,18 +2632,24 @@
     "brand": "Mandarin Oriental",
     "group": "Mandarin Oriental",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "預計",
+    "timing": "2024-07-19品牌公告原訂2027年；最新進度待複查",
     "sources": [
       {
         "url": "https://www.thenewstays.com/journal/new-hotels-asia-2027/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://press.mandarinoriental.com/mandarin-oriental-to-open-a-luxury-resort-and-branded-residences-in-bali/?lang=eng",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -2606,12 +2657,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "2024-07-19品牌公告原訂2027年；最新進度待複查"
       }
     ],
     "legacy": {
@@ -2642,18 +2700,24 @@
     "brand": "Waldorf Astoria",
     "group": "Hilton",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
-    "openingYear": 2027,
-    "timing": "預計",
+    "openingYear": 2029,
+    "timing": "Hilton 2025年開發展望列預計2029，最新進度待複查",
     "sources": [
       {
         "url": "https://www.thenewstays.com/journal/new-hotels-asia-2027/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://stories.hilton.com/releases/hilton-to-add-nearly-4000-new-luxury-and-lifestyle-keys-across-south-east-asia",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -2661,12 +2725,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "Hilton 2025年開發展望列預計2029，最新進度待複查"
       }
     ],
     "legacy": {
@@ -2697,18 +2768,24 @@
     "brand": "Raffles",
     "group": "Accor",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "預計",
+    "timing": "Accor 2025公告確認計畫；原2027日期未於本輪確認，保留原預估待查",
     "sources": [
       {
         "url": "https://www.thenewstays.com/journal/new-hotels-asia-2027/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://press.accor.com/accor-will-bring-luxury-hospitality-to-both-city-and-country-in-the-culturally-rich-region-of-rajasthan?lang=eng",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -2716,12 +2793,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "Accor 2025公告確認計畫；原2027日期未於本輪確認，保留原預估待查"
       }
     ],
     "legacy": {
@@ -2752,18 +2836,30 @@
     "brand": "Waldorf Astoria",
     "group": "Hilton",
     "groupVerification": "PENDING",
-    "propertyType": null,
-    "openingKind": null,
-    "openingYear": 2027,
-    "timing": "預計",
+    "propertyType": "飯店",
+    "openingKind": "REBRAND",
+    "openingYear": null,
+    "timing": "Hilton 2025年展望確認由Hilton Hanoi Opera轉換；2022公告原訂2025，現行年度尚待確認",
     "sources": [
       {
         "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://stories.hilton.com/releases/hilton-to-add-nearly-4000-new-luxury-and-lifestyle-keys-across-south-east-asia",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
+      },
+      {
+        "url": "https://stories.hilton.com/apac/releases/waldorf-astoria-hanoi-vietnam-signing",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -2771,12 +2867,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "Hilton 2025年展望確認由Hilton Hanoi Opera轉換；2022公告原訂2025，現行年度尚待確認"
       }
     ],
     "legacy": {
@@ -3055,18 +3158,24 @@
     "brand": "Oberoi",
     "group": null,
     "groupVerification": null,
-    "propertyType": null,
-    "openingKind": null,
-    "openingYear": 2028,
-    "timing": "9月 · 翻新重開",
+    "propertyType": "飯店",
+    "openingKind": "REOPEN",
+    "openingYear": null,
+    "timing": "Oberoi官網確認整修中；2028年重開日期待官方確認",
     "sources": [
       {
         "url": "https://saostay.com/hotel-openings/region/asia",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.oberoihotels.com/contact-us/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -3074,12 +3183,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2028,
+        "reason": "Oberoi官網確認整修中；2028年重開日期待官方確認"
       }
     ],
     "legacy": {
@@ -3716,31 +3832,44 @@
     "brand": "Luxury Collection",
     "group": "Marriott International",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "未定",
+    "timing": "萬豪飯店專頁列2027年3月",
     "sources": [
       {
         "url": "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.marriott.com/en-us/hotels/dpsjl-karv-a-luxury-collection-resort-and-spa-jimbaran-bali/overview/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "萬豪飯店專頁列2027年3月"
       }
     ],
     "legacy": {
@@ -3771,31 +3900,45 @@
     "brand": "JW Marriott",
     "group": "Marriott International",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "未定",
+    "timing": "萬豪開幕名單列2027 Q2；2026-12-08品牌新聞稿列Q3",
     "sources": [
       {
+        "url": "https://www.marriott.com/en-us/marriott-brands/portfolio/openings.mi",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
+      },
+      {
         "url": "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
-        "classification": null,
-        "verified": false
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "萬豪開幕名單列2027 Q2；2026-12-08品牌新聞稿列Q3"
       }
     ],
     "legacy": {
@@ -3899,33 +4042,46 @@
     "country": "印尼",
     "city": "峇里島 Taro",
     "brand": "Casa Tuya",
-    "group": null,
+    "group": "Casa Tuya",
     "groupVerification": null,
-    "propertyType": null,
+    "propertyType": "精品度假村",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "7月 · 12棟別墅",
+    "timing": "2026-12-11 Casa Tuya新聞稿列2027年7月；加入Relais & Châteaux，非集團所有",
     "sources": [
       {
         "url": "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.prnewswire.com/news-releases/casa-tuya-joins-relais--chateaux-ahead-of-july-2027-opening-in-bali-302963964.html",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "2026-12-11 Casa Tuya新聞稿列2027年7月；加入Relais & Châteaux，非集團所有"
       }
     ],
     "legacy": {
@@ -3950,7 +4106,8 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
-    }
+    },
+    "affiliation": "Relais & Châteaux"
   },
   {
     "id": "LHI-ASIA-00065",
