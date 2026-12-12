@@ -1,0 +1,3587 @@
+[
+  {
+    "id": "LHI-ASIA-00001",
+    "region": "asia",
+    "name": "Four Seasons Hotel Shanghai",
+    "country": "中國大陸",
+    "city": "上海",
+    "brand": "Four Seasons",
+    "group": "Four Seasons",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2028,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://www.fourseasons.com/newopenings/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Four Seasons Hotel Shanghai",
+        "中國大陸",
+        "上海",
+        "Four Seasons",
+        "2028",
+        "未定",
+        "https://www.fourseasons.com/newopenings/",
+        ""
+      ],
+      "official": true,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00002",
+    "region": "asia",
+    "name": "Conrad Kuala Lumpur",
+    "country": "馬來西亞",
+    "city": "吉隆坡",
+    "brand": "Conrad",
+    "group": "Hilton",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "Q1 · 481間",
+    "sources": [
+      {
+        "url": "https://hospitalityasiamedia.com/news/hilton-luxury-outlines-2027-hotel-openings-across-asia",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Conrad Kuala Lumpur",
+        "馬來西亞",
+        "吉隆坡",
+        "Conrad",
+        "2027",
+        "Q1 · 481間",
+        "https://hospitalityasiamedia.com/news/hilton-luxury-outlines-2027-hotel-openings-across-asia",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00003",
+    "region": "asia",
+    "name": "Conrad Phu Quoc",
+    "country": "越南",
+    "city": "富國島",
+    "brand": "Conrad",
+    "group": "Hilton",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "年底 · 208間",
+    "sources": [
+      {
+        "url": "https://hospitalityasiamedia.com/news/hilton-luxury-outlines-2027-hotel-openings-across-asia",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Conrad Phu Quoc",
+        "越南",
+        "富國島",
+        "Conrad",
+        "2027",
+        "年底 · 208間",
+        "https://hospitalityasiamedia.com/news/hilton-luxury-outlines-2027-hotel-openings-across-asia",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00004",
+    "region": "asia",
+    "name": "Signia Hilton Jaipur",
+    "country": "印度",
+    "city": "齋浦爾",
+    "brand": "Signia Hilton",
+    "group": "Hilton",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "Q4",
+    "sources": [
+      {
+        "url": "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Signia Hilton Jaipur",
+        "印度",
+        "齋浦爾",
+        "Signia Hilton",
+        "2027",
+        "Q4",
+        "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027",
+        ""
+      ],
+      "official": true,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00005",
+    "region": "asia",
+    "name": "Andaz Hong Kong Central",
+    "country": "香港",
+    "city": "中環",
+    "brand": "Andaz",
+    "group": "Hyatt",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://thenewgrand.com/most-anticipated/2027/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Andaz Hong Kong Central",
+        "香港",
+        "中環",
+        "Andaz",
+        "2027",
+        "未定",
+        "https://thenewgrand.com/most-anticipated/2027/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00006",
+    "region": "asia",
+    "name": "Mandarin Oriental Hangzhou",
+    "country": "中國大陸",
+    "city": "杭州",
+    "brand": "Mandarin Oriental",
+    "group": "Mandarin Oriental",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "Q2",
+    "sources": [
+      {
+        "url": "https://thenewgrand.com/most-anticipated/2027/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Mandarin Oriental Hangzhou",
+        "中國大陸",
+        "杭州",
+        "Mandarin Oriental",
+        "2027",
+        "Q2",
+        "https://thenewgrand.com/most-anticipated/2027/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00007",
+    "region": "asia",
+    "name": "Mandarin Oriental Suzhou",
+    "country": "中國大陸",
+    "city": "蘇州",
+    "brand": "Mandarin Oriental",
+    "group": "Mandarin Oriental",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://thenewgrand.com/most-anticipated/2027/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Mandarin Oriental Suzhou",
+        "中國大陸",
+        "蘇州",
+        "Mandarin Oriental",
+        "2027",
+        "未定",
+        "https://thenewgrand.com/most-anticipated/2027/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00008",
+    "region": "asia",
+    "name": "The Langham Kuala Lumpur",
+    "country": "馬來西亞",
+    "city": "吉隆坡",
+    "brand": "Langham",
+    "group": "Langham Hospitality Group",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://thenewgrand.com/most-anticipated/2027/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "The Langham Kuala Lumpur",
+        "馬來西亞",
+        "吉隆坡",
+        "Langham",
+        "2027",
+        "未定",
+        "https://thenewgrand.com/most-anticipated/2027/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00009",
+    "region": "asia",
+    "name": "Conrad Bangkok Sukhumvit",
+    "country": "泰國",
+    "city": "曼谷",
+    "brand": "Conrad",
+    "group": "Hilton",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "Q1 · 300間",
+    "sources": [
+      {
+        "url": "https://hospitalityasiamedia.com/news/hilton-luxury-outlines-2027-hotel-openings-across-asia",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Conrad Bangkok Sukhumvit",
+        "泰國",
+        "曼谷",
+        "Conrad",
+        "2027",
+        "Q1 · 300間",
+        "https://hospitalityasiamedia.com/news/hilton-luxury-outlines-2027-hotel-openings-across-asia",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00010",
+    "region": "asia",
+    "name": "The Apurva Kempinski Ubud",
+    "country": "印尼",
+    "city": "烏布",
+    "brand": "Kempinski",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://thenewgrand.com/most-anticipated/2027/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "The Apurva Kempinski Ubud",
+        "印尼",
+        "烏布",
+        "Kempinski",
+        "2027",
+        "未定",
+        "https://thenewgrand.com/most-anticipated/2027/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00011",
+    "region": "asia",
+    "name": "Aman Singapore",
+    "country": "新加坡",
+    "city": "新加坡",
+    "brand": "Aman",
+    "group": "Aman Group",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "大樓預計2028完工；飯店開幕未公布",
+    "sources": [
+      {
+        "url": "https://www.aman.com/resorts/aman-singapore",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Aman Singapore",
+        "新加坡",
+        "新加坡",
+        "Aman",
+        "TBA",
+        "大樓預計2028完工；飯店開幕未公布",
+        "https://www.aman.com/resorts/aman-singapore",
+        ""
+      ],
+      "official": true,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00012",
+    "region": "asia",
+    "name": "W Singapore Marina View",
+    "country": "新加坡",
+    "city": "新加坡",
+    "brand": "W Hotels",
+    "group": "Marriott International",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2028,
+    "timing": "年底 · 350間（投資人簡報估計）",
+    "sources": [
+      {
+        "url": "https://investor.cdlht.com/newsroom/20261029_074215_J85_GEHKOONGEK6D29XE.2.pdf#page=19",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "W Singapore Marina View",
+        "新加坡",
+        "新加坡",
+        "W Hotels",
+        "2028",
+        "年底 · 350間（投資人簡報估計）",
+        "https://investor.cdlht.com/newsroom/20261029_074215_J85_GEHKOONGEK6D29XE.2.pdf#page=19",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00013",
+    "region": "asia",
+    "name": "LUXNAM Phu Quoc",
+    "country": "越南",
+    "city": "富國島",
+    "brand": "LUX*",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2028,
+    "timing": "年初",
+    "sources": [
+      {
+        "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "LUXNAM Phu Quoc",
+        "越南",
+        "富國島",
+        "LUX*",
+        "2028",
+        "年初",
+        "https://theluxuryofattention.com/luxury-hotel-openings/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00014",
+    "region": "asia",
+    "name": "Regent Kuala Lumpur",
+    "country": "馬來西亞",
+    "city": "吉隆坡",
+    "brand": "Regent",
+    "group": "IHG Hotels & Resorts",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "夏季",
+    "sources": [
+      {
+        "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Regent Kuala Lumpur",
+        "馬來西亞",
+        "吉隆坡",
+        "Regent",
+        "2027",
+        "夏季",
+        "https://theluxuryofattention.com/luxury-hotel-openings/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00015",
+    "region": "asia",
+    "name": "Mandarin Oriental Langkawi",
+    "country": "馬來西亞",
+    "city": "蘭卡威",
+    "brand": "Mandarin Oriental",
+    "group": "Mandarin Oriental",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2030,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Mandarin Oriental Langkawi",
+        "馬來西亞",
+        "蘭卡威",
+        "Mandarin Oriental",
+        "2030",
+        "未定",
+        "https://theluxuryofattention.com/luxury-hotel-openings/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00016",
+    "region": "asia",
+    "name": "Bulgari Resort Ranfushi",
+    "country": "馬爾地夫",
+    "city": "Raa Atoll",
+    "brand": "Bulgari",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "年底",
+    "sources": [
+      {
+        "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Bulgari Resort Ranfushi",
+        "馬爾地夫",
+        "Raa Atoll",
+        "Bulgari",
+        "2027",
+        "年底",
+        "https://theluxuryofattention.com/luxury-hotel-openings/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00017",
+    "region": "asia",
+    "name": "Amanolu",
+    "country": "馬爾地夫",
+    "city": "Vaavu Atoll",
+    "brand": "Aman",
+    "group": "Aman Group",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2028,
+    "timing": "年初",
+    "sources": [
+      {
+        "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Amanolu",
+        "馬爾地夫",
+        "Vaavu Atoll",
+        "Aman",
+        "2028",
+        "年初",
+        "https://theluxuryofattention.com/luxury-hotel-openings/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00018",
+    "region": "asia",
+    "name": "Atlantis The Royal Maldives",
+    "country": "馬爾地夫",
+    "city": "South Malé Atoll",
+    "brand": "Atlantis",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2029,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Atlantis The Royal Maldives",
+        "馬爾地夫",
+        "South Malé Atoll",
+        "Atlantis",
+        "2029",
+        "未定",
+        "https://theluxuryofattention.com/luxury-hotel-openings/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00019",
+    "region": "asia",
+    "name": "Kempinski Saigon River",
+    "country": "越南",
+    "city": "胡志明市",
+    "brand": "Kempinski",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://thenewgrand.com/hotels/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Kempinski Saigon River",
+        "越南",
+        "胡志明市",
+        "Kempinski",
+        "2027",
+        "未定",
+        "https://thenewgrand.com/hotels/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00020",
+    "region": "asia",
+    "name": "Anantara Dragon Seseh Bali",
+    "country": "印尼",
+    "city": "峇里島",
+    "brand": "Anantara",
+    "group": "Minor Hotels",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "2027或之後",
+    "sources": [
+      {
+        "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Anantara Dragon Seseh Bali",
+        "印尼",
+        "峇里島",
+        "Anantara",
+        "TBA",
+        "2027或之後",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00021",
+    "region": "asia",
+    "name": "Nobu Hotel Bangkok",
+    "country": "泰國",
+    "city": "曼谷",
+    "brand": "Nobu",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2028,
+    "timing": "預計",
+    "sources": [
+      {
+        "url": "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Nobu Hotel Bangkok",
+        "泰國",
+        "曼谷",
+        "Nobu",
+        "2028",
+        "預計",
+        "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00022",
+    "region": "asia",
+    "name": "Nobu Hotel Danang",
+    "country": "越南",
+    "city": "峴港",
+    "brand": "Nobu",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "2027或之後",
+    "sources": [
+      {
+        "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Nobu Hotel Danang",
+        "越南",
+        "峴港",
+        "Nobu",
+        "TBA",
+        "2027或之後",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00023",
+    "region": "asia",
+    "name": "Baccarat Hotel & Residences Maldives",
+    "country": "馬爾地夫",
+    "city": "South Malé Atoll",
+    "brand": "Baccarat",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "2027或之後",
+    "sources": [
+      {
+        "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Baccarat Hotel & Residences Maldives",
+        "馬爾地夫",
+        "South Malé Atoll",
+        "Baccarat",
+        "TBA",
+        "2027或之後",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00024",
+    "region": "asia",
+    "name": "Rosewood Ranfaru",
+    "country": "馬爾地夫",
+    "city": "Ranfaru",
+    "brand": "Rosewood",
+    "group": "Rosewood Hotel Group",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "2027或之後",
+    "sources": [
+      {
+        "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Rosewood Ranfaru",
+        "馬爾地夫",
+        "Ranfaru",
+        "Rosewood",
+        "TBA",
+        "2027或之後",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00025",
+    "region": "asia",
+    "name": "Janu Maldives",
+    "country": "馬爾地夫",
+    "city": "未定",
+    "brand": "Janu",
+    "group": "Aman Group",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "2027或之後",
+    "sources": [
+      {
+        "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Janu Maldives",
+        "馬爾地夫",
+        "未定",
+        "Janu",
+        "TBA",
+        "2027或之後",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00026",
+    "region": "asia",
+    "name": "Nobu Hotel Maldives",
+    "country": "馬爾地夫",
+    "city": "Laamu Atoll",
+    "brand": "Nobu",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "2027或之後",
+    "sources": [
+      {
+        "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Nobu Hotel Maldives",
+        "馬爾地夫",
+        "Laamu Atoll",
+        "Nobu",
+        "TBA",
+        "2027或之後",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00027",
+    "region": "asia",
+    "name": "Maxx Royal Maldives",
+    "country": "馬爾地夫",
+    "city": "Kaafu Atoll",
+    "brand": "Maxx Royal",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "2027或之後",
+    "sources": [
+      {
+        "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Maxx Royal Maldives",
+        "馬爾地夫",
+        "Kaafu Atoll",
+        "Maxx Royal",
+        "TBA",
+        "2027或之後",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00028",
+    "region": "asia",
+    "name": "Four Seasons Hotel Xi’an",
+    "country": "中國大陸",
+    "city": "西安",
+    "brand": "Four Seasons",
+    "group": "Four Seasons",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "2027或之後",
+    "sources": [
+      {
+        "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Four Seasons Hotel Xi’an",
+        "中國大陸",
+        "西安",
+        "Four Seasons",
+        "TBA",
+        "2027或之後",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00029",
+    "region": "asia",
+    "name": "Mandarin Oriental Tianfu Chengdu",
+    "country": "中國大陸",
+    "city": "成都",
+    "brand": "Mandarin Oriental",
+    "group": "Mandarin Oriental",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "2027或之後",
+    "sources": [
+      {
+        "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Mandarin Oriental Tianfu Chengdu",
+        "中國大陸",
+        "成都",
+        "Mandarin Oriental",
+        "TBA",
+        "2027或之後",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00030",
+    "region": "asia",
+    "name": "Patina Sanya",
+    "country": "中國大陸",
+    "city": "三亞",
+    "brand": "Patina",
+    "group": "Capella Hotel Group",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "2027或之後",
+    "sources": [
+      {
+        "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Patina Sanya",
+        "中國大陸",
+        "三亞",
+        "Patina",
+        "TBA",
+        "2027或之後",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00031",
+    "region": "asia",
+    "name": "Rosewood Shanghai",
+    "country": "中國大陸",
+    "city": "上海",
+    "brand": "Rosewood",
+    "group": "Rosewood Hotel Group",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "2027或之後",
+    "sources": [
+      {
+        "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Rosewood Shanghai",
+        "中國大陸",
+        "上海",
+        "Rosewood",
+        "TBA",
+        "2027或之後",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00032",
+    "region": "asia",
+    "name": "Capella Shenzhen",
+    "country": "中國大陸",
+    "city": "深圳",
+    "brand": "Capella",
+    "group": "Capella Hotel Group",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "2027或之後",
+    "sources": [
+      {
+        "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Capella Shenzhen",
+        "中國大陸",
+        "深圳",
+        "Capella",
+        "TBA",
+        "2027或之後",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00033",
+    "region": "asia",
+    "name": "Regent Sanya",
+    "country": "中國大陸",
+    "city": "三亞",
+    "brand": "Regent",
+    "group": "IHG Hotels & Resorts",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "2027或之後",
+    "sources": [
+      {
+        "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Regent Sanya",
+        "中國大陸",
+        "三亞",
+        "Regent",
+        "TBA",
+        "2027或之後",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00034",
+    "region": "asia",
+    "name": "The Shanghai EDITION Chang Feng Park",
+    "country": "中國大陸",
+    "city": "上海",
+    "brand": "EDITION",
+    "group": "Marriott International",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "2027或之後",
+    "sources": [
+      {
+        "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "The Shanghai EDITION Chang Feng Park",
+        "中國大陸",
+        "上海",
+        "EDITION",
+        "TBA",
+        "2027或之後",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00035",
+    "region": "asia",
+    "name": "The Langham Xiamen Seaworld",
+    "country": "中國大陸",
+    "city": "廈門",
+    "brand": "Langham",
+    "group": "Langham Hospitality Group",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "2027或之後",
+    "sources": [
+      {
+        "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "The Langham Xiamen Seaworld",
+        "中國大陸",
+        "廈門",
+        "Langham",
+        "TBA",
+        "2027或之後",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00036",
+    "region": "asia",
+    "name": "The Langham Chengdu",
+    "country": "中國大陸",
+    "city": "成都",
+    "brand": "Langham",
+    "group": "Langham Hospitality Group",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "2027或之後",
+    "sources": [
+      {
+        "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "The Langham Chengdu",
+        "中國大陸",
+        "成都",
+        "Langham",
+        "TBA",
+        "2027或之後",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00037",
+    "region": "asia",
+    "name": "The Langham Nanjing",
+    "country": "中國大陸",
+    "city": "南京",
+    "brand": "Langham",
+    "group": "Langham Hospitality Group",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "2027或之後",
+    "sources": [
+      {
+        "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "The Langham Nanjing",
+        "中國大陸",
+        "南京",
+        "Langham",
+        "TBA",
+        "2027或之後",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00038",
+    "region": "asia",
+    "name": "The Langham Foshan",
+    "country": "中國大陸",
+    "city": "佛山",
+    "brand": "Langham",
+    "group": "Langham Hospitality Group",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "2027或之後",
+    "sources": [
+      {
+        "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "The Langham Foshan",
+        "中國大陸",
+        "佛山",
+        "Langham",
+        "TBA",
+        "2027或之後",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00039",
+    "region": "asia",
+    "name": "Anantara Thousand Island Lake Resort",
+    "country": "中國大陸",
+    "city": "千島湖",
+    "brand": "Anantara",
+    "group": "Minor Hotels",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "2027或之後",
+    "sources": [
+      {
+        "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Anantara Thousand Island Lake Resort",
+        "中國大陸",
+        "千島湖",
+        "Anantara",
+        "TBA",
+        "2027或之後",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00040",
+    "region": "asia",
+    "name": "Anantara Clear Water Bay Sanya",
+    "country": "中國大陸",
+    "city": "三亞",
+    "brand": "Anantara",
+    "group": "Minor Hotels",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "2027或之後",
+    "sources": [
+      {
+        "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Anantara Clear Water Bay Sanya",
+        "中國大陸",
+        "三亞",
+        "Anantara",
+        "TBA",
+        "2027或之後",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00041",
+    "region": "asia",
+    "name": "Upper House Shenzhen",
+    "country": "中國大陸",
+    "city": "深圳",
+    "brand": "Upper House",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "預計",
+    "sources": [
+      {
+        "url": "https://www.thenewstays.com/journal/new-hotels-asia-2027/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Upper House Shenzhen",
+        "中國大陸",
+        "深圳",
+        "Upper House",
+        "2027",
+        "預計",
+        "https://www.thenewstays.com/journal/new-hotels-asia-2027/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00042",
+    "region": "asia",
+    "name": "Four Seasons Hotel Hanoi at Hoan Kiem Lake",
+    "country": "越南",
+    "city": "河內",
+    "brand": "Four Seasons",
+    "group": "Four Seasons",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "預計",
+    "sources": [
+      {
+        "url": "https://www.thenewstays.com/journal/new-hotels-asia-2027/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Four Seasons Hotel Hanoi at Hoan Kiem Lake",
+        "越南",
+        "河內",
+        "Four Seasons",
+        "2027",
+        "預計",
+        "https://www.thenewstays.com/journal/new-hotels-asia-2027/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00043",
+    "region": "asia",
+    "name": "Mandarin Oriental Da Nang",
+    "country": "越南",
+    "city": "峴港",
+    "brand": "Mandarin Oriental",
+    "group": "Mandarin Oriental",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "預計",
+    "sources": [
+      {
+        "url": "https://www.thenewstays.com/journal/new-hotels-asia-2027/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Mandarin Oriental Da Nang",
+        "越南",
+        "峴港",
+        "Mandarin Oriental",
+        "2027",
+        "預計",
+        "https://www.thenewstays.com/journal/new-hotels-asia-2027/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00044",
+    "region": "asia",
+    "name": "Mandarin Oriental Bali",
+    "country": "印尼",
+    "city": "峇里島",
+    "brand": "Mandarin Oriental",
+    "group": "Mandarin Oriental",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "預計",
+    "sources": [
+      {
+        "url": "https://www.thenewstays.com/journal/new-hotels-asia-2027/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Mandarin Oriental Bali",
+        "印尼",
+        "峇里島",
+        "Mandarin Oriental",
+        "2027",
+        "預計",
+        "https://www.thenewstays.com/journal/new-hotels-asia-2027/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00045",
+    "region": "asia",
+    "name": "Waldorf Astoria Bali",
+    "country": "印尼",
+    "city": "峇里島",
+    "brand": "Waldorf Astoria",
+    "group": "Hilton",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "預計",
+    "sources": [
+      {
+        "url": "https://www.thenewstays.com/journal/new-hotels-asia-2027/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Waldorf Astoria Bali",
+        "印尼",
+        "峇里島",
+        "Waldorf Astoria",
+        "2027",
+        "預計",
+        "https://www.thenewstays.com/journal/new-hotels-asia-2027/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00046",
+    "region": "asia",
+    "name": "Raffles Ranthambore",
+    "country": "印度",
+    "city": "Ranthambore",
+    "brand": "Raffles",
+    "group": "Accor",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "預計",
+    "sources": [
+      {
+        "url": "https://www.thenewstays.com/journal/new-hotels-asia-2027/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Raffles Ranthambore",
+        "印度",
+        "Ranthambore",
+        "Raffles",
+        "2027",
+        "預計",
+        "https://www.thenewstays.com/journal/new-hotels-asia-2027/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00047",
+    "region": "asia",
+    "name": "Waldorf Astoria Hanoi",
+    "country": "越南",
+    "city": "河內",
+    "brand": "Waldorf Astoria",
+    "group": "Hilton",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "預計",
+    "sources": [
+      {
+        "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Waldorf Astoria Hanoi",
+        "越南",
+        "河內",
+        "Waldorf Astoria",
+        "2027",
+        "預計",
+        "https://theluxuryofattention.com/luxury-hotel-openings/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00048",
+    "region": "asia",
+    "name": "JW Marriott Phuket Chalong Bay",
+    "country": "泰國",
+    "city": "普吉島",
+    "brand": "JW Marriott",
+    "group": "Marriott International",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2028,
+    "timing": "Q1 · 165間",
+    "sources": [
+      {
+        "url": "https://www.marriott.com/en-us/marriott-brands/portfolio/openings",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "JW Marriott Phuket Chalong Bay",
+        "泰國",
+        "普吉島",
+        "JW Marriott",
+        "2028",
+        "Q1 · 165間",
+        "https://www.marriott.com/en-us/marriott-brands/portfolio/openings",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00049",
+    "region": "asia",
+    "name": "W Phu Quoc",
+    "country": "越南",
+    "city": "富國島",
+    "brand": "W",
+    "group": "Marriott International",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "Q3 · 526間",
+    "sources": [
+      {
+        "url": "https://www.marriott.com/en-us/marriott-brands/portfolio/openings",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "W Phu Quoc",
+        "越南",
+        "富國島",
+        "W",
+        "2027",
+        "Q3 · 526間",
+        "https://www.marriott.com/en-us/marriott-brands/portfolio/openings",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00050",
+    "region": "asia",
+    "name": "Corinthia Maldives",
+    "country": "馬爾地夫",
+    "city": "Kaafu Atoll",
+    "brand": "Corinthia",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2028,
+    "timing": "預計",
+    "sources": [
+      {
+        "url": "https://saostay.com/hotel-openings/region/asia",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Corinthia Maldives",
+        "馬爾地夫",
+        "Kaafu Atoll",
+        "Corinthia",
+        "2028",
+        "預計",
+        "https://saostay.com/hotel-openings/region/asia",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00051",
+    "region": "asia",
+    "name": "Rosewood Ningbo",
+    "country": "中國大陸",
+    "city": "寧波",
+    "brand": "Rosewood",
+    "group": "Rosewood Hotel Group",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "2028或之後",
+    "sources": [
+      {
+        "url": "https://saostay.com/hotel-openings/region/asia",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Rosewood Ningbo",
+        "中國大陸",
+        "寧波",
+        "Rosewood",
+        "TBA",
+        "2028或之後",
+        "https://saostay.com/hotel-openings/region/asia",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00052",
+    "region": "asia",
+    "name": "The Oberoi Grand Kolkata",
+    "country": "印度",
+    "city": "加爾各答",
+    "brand": "Oberoi",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2028,
+    "timing": "9月 · 翻新重開",
+    "sources": [
+      {
+        "url": "https://saostay.com/hotel-openings/region/asia",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "The Oberoi Grand Kolkata",
+        "印度",
+        "加爾各答",
+        "Oberoi",
+        "2028",
+        "9月 · 翻新重開",
+        "https://saostay.com/hotel-openings/region/asia",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00053",
+    "region": "asia",
+    "name": "The Ritz-Carlton Bangkok, The Riverside",
+    "country": "泰國",
+    "city": "曼谷",
+    "brand": "Ritz-Carlton",
+    "group": "Marriott International",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2028,
+    "timing": "官方目標；原訂2027",
+    "sources": [
+      {
+        "url": "https://www.assetworldcorp-th.com/en/newsroom/news-activities/931/awc-commences-first-piling-for-the-ritz-carlton-bangkok-the-riverside-preserving-and-transforming-the-lhong-1919-riverside-heritage-destination-and-song-wat-into-a-world-class-destination",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "The Ritz-Carlton Bangkok, The Riverside",
+        "泰國",
+        "曼谷",
+        "Ritz-Carlton",
+        "2028",
+        "官方目標；原訂2027",
+        "https://www.assetworldcorp-th.com/en/newsroom/news-activities/931/awc-commences-first-piling-for-the-ritz-carlton-bangkok-the-riverside-preserving-and-transforming-the-lhong-1919-riverside-heritage-destination-and-song-wat-into-a-world-class-destination",
+        "新建／歷史建築活化"
+      ],
+      "official": true,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00054",
+    "region": "asia",
+    "name": "The Ritz-Carlton Phuket Resort and Spa",
+    "country": "泰國",
+    "city": "普吉島",
+    "brand": "Ritz-Carlton",
+    "group": "Marriott International",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": "REBRAND",
+    "openingYear": 2027,
+    "timing": "預計",
+    "sources": [
+      {
+        "url": "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "The Ritz-Carlton Phuket Resort and Spa",
+        "泰國",
+        "普吉島",
+        "Ritz-Carlton",
+        "2027",
+        "預計",
+        "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
+        "品牌轉換"
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00055",
+    "region": "asia",
+    "name": "The Hotel Plaza Athénée Bangkok",
+    "country": "泰國",
+    "city": "曼谷",
+    "brand": "Plaza Athénée",
+    "group": "Dorchester Collection",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2028,
+    "timing": "預計",
+    "sources": [
+      {
+        "url": "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "The Hotel Plaza Athénée Bangkok",
+        "泰國",
+        "曼谷",
+        "Plaza Athénée",
+        "2028",
+        "預計",
+        "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00056",
+    "region": "asia",
+    "name": "The Okura Prestige Sukhumvit Bangkok Hotel and Spa",
+    "country": "泰國",
+    "city": "曼谷",
+    "brand": "Okura",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2028,
+    "timing": "預計",
+    "sources": [
+      {
+        "url": "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "The Okura Prestige Sukhumvit Bangkok Hotel and Spa",
+        "泰國",
+        "曼谷",
+        "Okura",
+        "2028",
+        "預計",
+        "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00057",
+    "region": "asia",
+    "name": "Okura Resort Chiang Mai",
+    "country": "泰國",
+    "city": "清邁",
+    "brand": "Okura",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2029,
+    "timing": "預計",
+    "sources": [
+      {
+        "url": "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Okura Resort Chiang Mai",
+        "泰國",
+        "清邁",
+        "Okura",
+        "2029",
+        "預計",
+        "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00058",
+    "region": "asia",
+    "name": "Banyan Tree Jomtien Pattaya",
+    "country": "泰國",
+    "city": "芭達雅",
+    "brand": "Banyan Tree",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2030,
+    "timing": "預計",
+    "sources": [
+      {
+        "url": "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Banyan Tree Jomtien Pattaya",
+        "泰國",
+        "芭達雅",
+        "Banyan Tree",
+        "2030",
+        "預計",
+        "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00059",
+    "region": "asia",
+    "name": "InterContinental Bangkok Chinatown",
+    "country": "泰國",
+    "city": "曼谷",
+    "brand": "InterContinental",
+    "group": "IHG Hotels & Resorts",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2030,
+    "timing": "預計",
+    "sources": [
+      {
+        "url": "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "InterContinental Bangkok Chinatown",
+        "泰國",
+        "曼谷",
+        "InterContinental",
+        "2030",
+        "預計",
+        "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00060",
+    "region": "asia",
+    "name": "Pathom House, Bangkok, a Luxury Collection Hotel",
+    "country": "泰國",
+    "city": "曼谷",
+    "brand": "Luxury Collection",
+    "group": "Marriott International",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "Q3 · 122間",
+    "sources": [
+      {
+        "url": "https://www.marriott.com/marriott-brands/portfolio/openings",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Pathom House, Bangkok, a Luxury Collection Hotel",
+        "泰國",
+        "曼谷",
+        "Luxury Collection",
+        "2027",
+        "Q3 · 122間",
+        "https://www.marriott.com/marriott-brands/portfolio/openings",
+        ""
+      ],
+      "official": true,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00061",
+    "region": "asia",
+    "name": "KARV, a Luxury Collection Resort & Spa Jimbaran, Bali",
+    "country": "印尼",
+    "city": "峇里島",
+    "brand": "Luxury Collection",
+    "group": "Marriott International",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "KARV, a Luxury Collection Resort & Spa Jimbaran, Bali",
+        "印尼",
+        "峇里島",
+        "Luxury Collection",
+        "2027",
+        "未定",
+        "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
+        ""
+      ],
+      "official": true,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00062",
+    "region": "asia",
+    "name": "JW Marriott Bali Ubud Resort & Spa",
+    "country": "印尼",
+    "city": "烏布",
+    "brand": "JW Marriott",
+    "group": "Marriott International",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "JW Marriott Bali Ubud Resort & Spa",
+        "印尼",
+        "烏布",
+        "JW Marriott",
+        "2027",
+        "未定",
+        "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
+        ""
+      ],
+      "official": true,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00063",
+    "region": "asia",
+    "name": "The Hari Singapore",
+    "country": "新加坡",
+    "city": "新加坡",
+    "brand": "The Hari",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "春季 · 媒體預估",
+    "sources": [
+      {
+        "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "The Hari Singapore",
+        "新加坡",
+        "新加坡",
+        "The Hari",
+        "2027",
+        "春季 · 媒體預估",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00064",
+    "region": "asia",
+    "name": "Casa Tuya",
+    "country": "印尼",
+    "city": "峇里島 Taro",
+    "brand": "Casa Tuya",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "7月 · 12棟別墅",
+    "sources": [
+      {
+        "url": "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Casa Tuya",
+        "印尼",
+        "峇里島 Taro",
+        "Casa Tuya",
+        "2027",
+        "7月 · 12棟別墅",
+        "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen",
+        "獨立度假村"
+      ],
+      "official": false,
+      "profile": "Relais & Châteaux 2026年12月新成員名單所列的獨立旅宿；規模與開幕日期見報導。業主、經營歷史及正式星級尚待查證。",
+      "links": [
+        [
+          "情報來源",
+          "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen"
+        ]
+      ],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-ASIA-00065",
+    "region": "asia",
+    "name": "Rignas",
+    "country": "印度",
+    "city": "拉達克 Nubra Valley",
+    "brand": "Rignas",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "4月 · 16間",
+    "sources": [
+      {
+        "url": "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Rignas",
+        "印度",
+        "拉達克 Nubra Valley",
+        "Rignas",
+        "2027",
+        "4月 · 16間",
+        "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen",
+        "獨立旅宿"
+      ],
+      "official": false,
+      "profile": "Relais & Châteaux 2026年12月新成員名單所列的獨立旅宿；規模與開幕日期見報導。業主、經營歷史及正式星級尚待查證。",
+      "links": [
+        [
+          "情報來源",
+          "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen"
+        ]
+      ],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  }
+]
