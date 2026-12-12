@@ -910,5 +910,171 @@
       }
     ],
     "legacy": null
+  },
+  {
+    "id": "LHI-JAPAN-00015",
+    "region": "japan",
+    "name": "Conrad Yokohama",
+    "country": "日本",
+    "city": "橫濱",
+    "brand": "Conrad",
+    "group": "Hilton",
+    "groupVerification": "VERIFIED",
+    "propertyType": "飯店",
+    "openingKind": "NEW_BUILD",
+    "openingYear": 2027,
+    "timing": "品牌公告預計2027年；實際開幕待確認",
+    "sources": [
+      {
+        "url": "https://stories.hilton.com/releases/hilton-to-expand-luxury-portfolio-in-japan-with-conrad-yokohama",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
+      }
+    ],
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
+    "dates": {
+      "migrated": null,
+      "firstRecorded": "2026-12-12",
+      "lastVerified": "2026-12-12",
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "FIRST_RECORDED",
+        "reason": "品牌官方公告"
+      }
+    ],
+    "legacy": null
+  },
+  {
+    "id": "LHI-JAPAN-00016",
+    "region": "japan",
+    "name": "Raffles Tokyo",
+    "country": "日本",
+    "city": "東京",
+    "brand": "Raffles",
+    "group": "Accor",
+    "groupVerification": "VERIFIED",
+    "propertyType": "飯店",
+    "openingKind": "NEW_BUILD",
+    "openingYear": 2028,
+    "timing": "品牌公告預計2028年；實際開幕待確認",
+    "sources": [
+      {
+        "url": "https://press.accor.com/raffles-hotels-amp-resorts-to-bring-its-legendary-service-and-enchanted-glamour-to-tokyo/?lang=eng",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
+      }
+    ],
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
+    "dates": {
+      "migrated": null,
+      "firstRecorded": "2026-12-12",
+      "lastVerified": "2026-12-12",
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "FIRST_RECORDED",
+        "reason": "品牌官方公告"
+      }
+    ],
+    "legacy": null
+  },
+  {
+    "id": "LHI-JAPAN-00017",
+    "region": "japan",
+    "name": "Park Hyatt Sapporo",
+    "country": "日本",
+    "city": "札幌",
+    "brand": "Park Hyatt",
+    "group": "Hyatt",
+    "groupVerification": "VERIFIED",
+    "propertyType": "飯店",
+    "openingKind": "NEW_BUILD",
+    "openingYear": 2029,
+    "timing": "品牌公告預計2029年；實際開幕待確認",
+    "sources": [
+      {
+        "url": "https://newsroom.hyatt.com/2024-08-20-Hyatt-Announces-Plans-for-Park-Hyatt-Sapporo",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
+      },
+      {
+        "url": "https://newsroom.hyatt.com/1-26-2026-RecordPipeline",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
+      }
+    ],
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
+    "dates": {
+      "migrated": null,
+      "firstRecorded": "2026-12-12",
+      "lastVerified": "2026-12-12",
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "FIRST_RECORDED",
+        "reason": "品牌官方公告"
+      }
+    ],
+    "legacy": null
+  },
+  {
+    "id": "LHI-JAPAN-00018",
+    "region": "japan",
+    "name": "Conrad Kobe",
+    "country": "日本",
+    "city": "神戶",
+    "brand": "Conrad",
+    "group": "Hilton",
+    "groupVerification": "VERIFIED",
+    "propertyType": "飯店",
+    "openingKind": "NEW_BUILD",
+    "openingYear": 2030,
+    "timing": "品牌公告預計2030年；實際開幕待確認",
+    "sources": [
+      {
+        "url": "https://stories.hilton.com/releases/hilton-luxury-growth-in-japan-signing-of-conrad-kobe",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
+      }
+    ],
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
+    "dates": {
+      "migrated": null,
+      "firstRecorded": "2026-12-12",
+      "lastVerified": "2026-12-12",
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "FIRST_RECORDED",
+        "reason": "品牌官方公告"
+      }
+    ],
+    "legacy": null
   }
 ]
