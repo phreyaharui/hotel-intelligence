@@ -2,8 +2,8 @@ const $=id=>document.getElementById(id);
 const regions={taiwan:"台灣",japan:"日本",korea:"韓國",asia:"其他亞洲",europe:"歐洲",mea:"中東與非洲",americas:"美洲",oceania:"大洋洲"};
 const tabs={upcoming:"開幕情報",archive:"計畫封存",historical:"歷史開幕",all:"全站搜尋",favorites:"我的收藏"};
 const fields=["region","group","brand","type","year","source","status"];
-let index=[],mode="upcoming",page=1,shown=[],ticket=0,cache=new Map(),fav=new Set(),legacy=[];
-try{const a=JSON.parse(localStorage.getItem("hotel-fav-v20")||"[]");if(Array.isArray(a))fav=new Set(a);const b=JSON.parse(localStorage.getItem("hotel-fav-v3")||"[]");if(Array.isArray(b))legacy=b}catch{}
+let migrated=false;let index=[],mode="upcoming",page=1,shown=[],ticket=0,cache=new Map(),fav=new Set(),legacy=[];
+try{migrated=localStorage.getItem("hotel-fav-v20-migrated")==="1";const a=JSON.parse(localStorage.getItem("hotel-fav-v20")||"[]");if(Array.isArray(a))fav=new Set(a);const b=JSON.parse(localStorage.getItem("hotel-fav-v3")||"[]");if(Array.isArray(b))legacy=b}catch{}
 const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n};
 const safeUrl=s=>{try{const u=new URL(s);return ["http:","https:"].includes(u.protocol)&&!u.username&&!u.password?u.href:null}catch{return null}};
 const safePath=p=>/^data\/(?:upcoming|archive)\/(?:taiwan|japan|korea|asia|europe|mea|americas|oceania)\.json$|^data\/historical\/\d{4}\.json$/.test(p);
@@ -20,4 +20,4 @@ async function render(){const t=++ticket;shown=index.filter(matches);const max=M
 const csvCell=v=>{let s=String(v??"");if(/^[\s\uFEFF]*[=+@-]|^[\t\r\n]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"'};
 $("export").onclick=()=>{const csv=[["ID","Hotel","Country","Brand","Group","Year","Source","Status"],...shown.map(r=>[r.id,r.name,r.country,r.brand,group(r),r.openingYear??"TBA",r.sourceStatus||"PENDING",r.lifecycle])].map(r=>r.map(csvCell).join(",")).join("\r\n");const u=URL.createObjectURL(new Blob(["\ufeff"+csv],{type:"text/csv;charset=utf-8"}));const a=el("a");a.href=u;a.download="luxury-hospitality.csv";a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)};
 for(const f of fields)$(f).onchange=()=>{page=1;render()};$("q").oninput=()=>{page=1;render()};
-async function init(){try{index=await load("data/index.json");for(const name of legacy){const hits=index.filter(r=>r.name===name);if(hits.length===1)fav.add(hits[0].id)}try{localStorage.setItem("hotel-fav-v20",JSON.stringify([...fav]))}catch{}options();stats();nav();render()}catch{$("count").textContent="索引載入失敗，請重新整理。"}}init();
+async function init(){try{index=await load("data/index.json");if(!migrated){for(const name of legacy){const hits=index.filter(r=>r.name===name);if(hits.length===1)fav.add(hits[0].id)}try{localStorage.setItem("hotel-fav-v20",JSON.stringify([...fav]));localStorage.setItem("hotel-fav-v20-migrated","1")}catch{}}options();stats();nav();render()}catch{$("count").textContent="索引載入失敗，請重新整理。"}}init();
