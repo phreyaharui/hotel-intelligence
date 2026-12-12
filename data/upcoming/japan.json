@@ -1,0 +1,717 @@
+[
+  {
+    "id": "LHI-JAPAN-00001",
+    "region": "japan",
+    "name": "Four Seasons Resort and Residences Okinawa",
+    "country": "日本",
+    "city": "沖繩",
+    "brand": "Four Seasons",
+    "group": "Four Seasons",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://www.fourseasons.com/newopenings/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Four Seasons Resort and Residences Okinawa",
+        "日本",
+        "沖繩",
+        "Four Seasons",
+        "2027",
+        "未定",
+        "https://www.fourseasons.com/newopenings/",
+        ""
+      ],
+      "official": true,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-JAPAN-00002",
+    "region": "japan",
+    "name": "Waldorf Astoria Tokyo Nihonbashi",
+    "country": "日本",
+    "city": "東京",
+    "brand": "Waldorf Astoria",
+    "group": "Hilton",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "秋季 · 197間",
+    "sources": [
+      {
+        "url": "https://stories.hilton.com/apac/releases/hilton-luxury-sets-the-stage-for-2027",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Waldorf Astoria Tokyo Nihonbashi",
+        "日本",
+        "東京",
+        "Waldorf Astoria",
+        "2027",
+        "秋季 · 197間",
+        "https://stories.hilton.com/apac/releases/hilton-luxury-sets-the-stage-for-2027",
+        ""
+      ],
+      "official": true,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-JAPAN-00003",
+    "region": "japan",
+    "name": "HOSHINOYA Asuka",
+    "country": "日本",
+    "city": "明日香",
+    "brand": "HOSHINOYA",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "07/22",
+    "sources": [
+      {
+        "url": "https://thenewgrand.com/most-anticipated/2027/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "HOSHINOYA Asuka",
+        "日本",
+        "明日香",
+        "HOSHINOYA",
+        "2027",
+        "07/22",
+        "https://thenewgrand.com/most-anticipated/2027/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-JAPAN-00004",
+    "region": "japan",
+    "name": "Andaz Hiroshima",
+    "country": "日本",
+    "city": "廣島",
+    "brand": "Andaz",
+    "group": "Hyatt",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://thenewgrand.com/most-anticipated/2027/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Andaz Hiroshima",
+        "日本",
+        "廣島",
+        "Andaz",
+        "2027",
+        "未定",
+        "https://thenewgrand.com/most-anticipated/2027/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-JAPAN-00005",
+    "region": "japan",
+    "name": "Alila Sengokuhara Hakone",
+    "country": "日本",
+    "city": "箱根",
+    "brand": "Alila",
+    "group": "Hyatt",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2028,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://thenewgrand.com/most-anticipated/2028/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Alila Sengokuhara Hakone",
+        "日本",
+        "箱根",
+        "Alila",
+        "2028",
+        "未定",
+        "https://thenewgrand.com/most-anticipated/2028/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-JAPAN-00006",
+    "region": "japan",
+    "name": "Aman Niseko",
+    "country": "日本",
+    "city": "二世谷",
+    "brand": "Aman",
+    "group": "Aman Group",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "2027或之後",
+    "sources": [
+      {
+        "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Aman Niseko",
+        "日本",
+        "二世谷",
+        "Aman",
+        "TBA",
+        "2027或之後",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-JAPAN-00007",
+    "region": "japan",
+    "name": "Tokyo, Dorchester Collection",
+    "country": "日本",
+    "city": "東京",
+    "brand": "Dorchester Collection",
+    "group": "Dorchester Collection",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "2027或之後",
+    "sources": [
+      {
+        "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Tokyo, Dorchester Collection",
+        "日本",
+        "東京",
+        "Dorchester Collection",
+        "TBA",
+        "2027或之後",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-JAPAN-00008",
+    "region": "japan",
+    "name": "Regent Kyoto",
+    "country": "日本",
+    "city": "京都",
+    "brand": "Regent",
+    "group": "IHG Hotels & Resorts",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "2027或之後",
+    "sources": [
+      {
+        "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Regent Kyoto",
+        "日本",
+        "京都",
+        "Regent",
+        "TBA",
+        "2027或之後",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-JAPAN-00009",
+    "region": "japan",
+    "name": "The Langham Tokyo",
+    "country": "日本",
+    "city": "東京",
+    "brand": "Langham",
+    "group": "Langham Hospitality Group",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "2027或之後",
+    "sources": [
+      {
+        "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "The Langham Tokyo",
+        "日本",
+        "東京",
+        "Langham",
+        "TBA",
+        "2027或之後",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-JAPAN-00010",
+    "region": "japan",
+    "name": "Rosewood Tokyo",
+    "country": "日本",
+    "city": "東京",
+    "brand": "Rosewood",
+    "group": "Rosewood Hotel Group",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "2027或之後",
+    "sources": [
+      {
+        "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Rosewood Tokyo",
+        "日本",
+        "東京",
+        "Rosewood",
+        "TBA",
+        "2027或之後",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-JAPAN-00011",
+    "region": "japan",
+    "name": "Mandarin Oriental Setouchi at Naoshima",
+    "country": "日本",
+    "city": "直島",
+    "brand": "Mandarin Oriental",
+    "group": "Mandarin Oriental",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "預計",
+    "sources": [
+      {
+        "url": "https://www.thenewstays.com/journal/new-hotels-asia-2027/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Mandarin Oriental Setouchi at Naoshima",
+        "日本",
+        "直島",
+        "Mandarin Oriental",
+        "2027",
+        "預計",
+        "https://www.thenewstays.com/journal/new-hotels-asia-2027/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-JAPAN-00012",
+    "region": "japan",
+    "name": "Fairmont Niseko",
+    "country": "日本",
+    "city": "二世谷",
+    "brand": "Fairmont",
+    "group": "Accor",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2028,
+    "timing": "年初 · 165間",
+    "sources": [
+      {
+        "url": "https://www.ttgasia.com/page/34/?m=wp",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Fairmont Niseko",
+        "日本",
+        "二世谷",
+        "Fairmont",
+        "2028",
+        "年初 · 165間",
+        "https://www.ttgasia.com/page/34/?m=wp",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-JAPAN-00013",
+    "region": "japan",
+    "name": "TRUNK(HOTEL) SAPPORO",
+    "country": "日本",
+    "city": "札幌",
+    "brand": "TRUNK",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "9月17日 · 107間",
+    "sources": [
+      {
+        "url": "https://www.ttgasia.com/page/44/?p=docs_sitemap",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "TRUNK(HOTEL) SAPPORO",
+        "日本",
+        "札幌",
+        "TRUNK",
+        "2027",
+        "9月17日 · 107間",
+        "https://www.ttgasia.com/page/44/?p=docs_sitemap",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  }
+]
