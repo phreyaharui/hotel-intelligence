@@ -63,18 +63,30 @@
     "brand": "Conrad",
     "group": "Hilton",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
-    "openingYear": 2027,
-    "timing": "Q1 · 481間",
+    "openingYear": 2026,
+    "timing": "近期Hilton新聞稿列2026年12月底；另列入2027展望，實際營業待確認",
     "sources": [
       {
         "url": "https://hospitalityasiamedia.com/news/hilton-luxury-outlines-2027-hotel-openings-across-asia",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://stories.hilton.com/releases/conrad-kuala-lumpur-dining-and-social-experiences",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
+      },
+      {
+        "url": "https://stories.hilton.com/releases/hilton-luxury-sets-the-stage-for-2027",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -82,12 +94,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "近期Hilton新聞稿列2026年12月底；另列入2027展望，實際營業待確認",
+        "previousYear": 2027
       }
     ],
     "legacy": {
@@ -118,31 +137,44 @@
     "brand": "Conrad",
     "group": "Hilton",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "年底 · 208間",
+    "timing": "Hilton官方預計2027年底",
     "sources": [
       {
         "url": "https://hospitalityasiamedia.com/news/hilton-luxury-outlines-2027-hotel-openings-across-asia",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://stories.hilton.com/releases/new-hilton-openings-in-2027",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "Hilton官方預計2027年底",
+        "previousYear": 2027
       }
     ],
     "legacy": {
@@ -702,31 +734,44 @@
     "brand": "LUX*",
     "group": null,
     "groupVerification": null,
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
     "openingYear": 2028,
-    "timing": "年初",
+    "timing": "品牌官網列2028年",
     "sources": [
       {
         "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.luxresorts.com/en/vietnam/hotel/luxnamphuquoc",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "品牌官網列2028年",
+        "previousYear": 2028
       }
     ],
     "legacy": {
@@ -757,31 +802,44 @@
     "brand": "Regent",
     "group": "IHG Hotels & Resorts",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "夏季",
+    "timing": "IHG近期官方新聞稿列2027年",
     "sources": [
       {
         "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-prepares-for-a-landmark-year-of-regent-and-six-senses-openings",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "IHG近期官方新聞稿列2027年",
+        "previousYear": 2027
       }
     ],
     "legacy": {
@@ -869,8 +927,8 @@
     "groupVerification": null,
     "propertyType": "度假村",
     "openingKind": null,
-    "openingYear": null,
-    "timing": "品牌官方確認Ranfushi度假村，原2027日期待複查",
+    "openingYear": 2027,
+    "timing": "品牌官網預計2027年；Raa Atoll",
     "sources": [
       {
         "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
@@ -885,12 +943,12 @@
       }
     ],
     "sourceStatus": "OFFICIAL",
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
       "archived": null,
       "lastSourceReview": "2026-12-12"
@@ -905,6 +963,12 @@
         "event": "SOURCE_REVIEW",
         "reason": "品牌官方確認Ranfushi度假村，原2027日期待複查",
         "previousYear": 2027
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "品牌官網預計2027年；Raa Atoll",
+        "previousYear": null
       }
     ],
     "legacy": {
@@ -1278,18 +1342,24 @@
     "brand": "Baccarat",
     "group": null,
     "groupVerification": null,
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
     "openingYear": null,
-    "timing": "2027或之後",
+    "timing": "品牌官網確認南馬列環礁計畫；年度未確認",
     "sources": [
       {
         "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.baccarathotels.com/hotels-residences",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -1297,12 +1367,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "品牌官網確認南馬列環礁計畫；年度未確認",
+        "previousYear": null
       }
     ],
     "legacy": {
@@ -2404,31 +2481,44 @@
     "brand": "Mandarin Oriental",
     "group": "Mandarin Oriental",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "預計",
+    "timing": "品牌官方徵才公告列2027年，約60棟旅宿別墅",
     "sources": [
       {
         "url": "https://www.thenewstays.com/journal/new-hotels-asia-2027/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://careers.mandarinoriental.com/jobs/executive-chef-da-nang-vietnam-da-nang-vietnam",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "品牌官方徵才公告列2027年，約60棟旅宿別墅",
+        "previousYear": 2027
       }
     ],
     "legacy": {
@@ -2789,31 +2879,44 @@
     "brand": "Corinthia",
     "group": null,
     "groupVerification": null,
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
     "openingYear": 2028,
-    "timing": "預計",
+    "timing": "品牌官網列2028年，73間旅宿",
     "sources": [
       {
         "url": "https://saostay.com/hotel-openings/region/asia",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.corinthia.com/en-gb/maldives/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "品牌官網列2028年，73間旅宿",
+        "previousYear": 2028
       }
     ],
     "legacy": {
