@@ -8,31 +8,45 @@
     "brand": "Rosewood",
     "group": "Rosewood Hotel Group",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "約250間",
+    "timing": "品牌官網及2026年媒體仍列2027年",
     "sources": [
       {
         "url": "https://www.rosewoodhotels.com/sc/seoul",
-        "classification": null,
-        "verified": false
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
+      },
+      {
+        "url": "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/rosewood-seoul-to-bring-a-new-urban-landmark-to-the-dynamic-city/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "品牌官網及2026年媒體仍列2027年",
+        "previousYear": 2027
       }
     ],
     "legacy": {
@@ -63,31 +77,44 @@
     "brand": "Mandarin Oriental",
     "group": "Mandarin Oriental",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2030,
-    "timing": "128間",
+    "timing": "2025-09-04品牌公告預計2030年",
     "sources": [
       {
         "url": "https://www.sentv.co.kr/article/view/sentv202609280109?d=pc",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://press.mandarinoriental.com/mo-seoul/?lang=eng",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "2025-09-04品牌公告預計2030年",
+        "previousYear": 2030
       }
     ],
     "legacy": {
@@ -121,15 +148,27 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": null,
-    "timing": "2027或之後",
+    "timing": "品牌列韓國為未來目的地，未確認城市、年度或是否與濟州相同",
     "sources": [
       {
         "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.janu.com/destinations/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
+      },
+      {
+        "url": "https://www.koreatimes.co.kr/amp/lifestyle/travel-food/20260820/k-culture-boom-is-reshaping-seouls-hotel-market",
+        "classification": "MEDIA_REPORTED",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -137,12 +176,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "品牌列韓國為未來目的地，未確認城市、年度或是否與濟州相同",
+        "previousYear": null
       }
     ],
     "legacy": {
@@ -175,16 +221,22 @@
     "groupVerification": "PENDING",
     "propertyType": null,
     "openingKind": null,
-    "openingYear": 2027,
-    "timing": "下半年 · 計畫階段",
+    "openingYear": null,
+    "timing": "2024年媒體報導濟州計畫，品牌未明列地點及開幕年度；與韓國未定址項目可能重疊",
     "sources": [
       {
         "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654455#page=3",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://m.mk.co.kr/news/culture/11114564",
+        "classification": "MEDIA_REPORTED",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "MEDIA_REPORTED",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -192,12 +244,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "2024年媒體報導濟州計畫，品牌未明列地點及開幕年度；與韓國未定址項目可能重疊",
+        "previousYear": 2027
       }
     ],
     "legacy": {
@@ -217,7 +276,8 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
-    }
+    },
+    "possibleDuplicateOf": "LHI-KOREA-00003"
   },
   {
     "id": "LHI-KOREA-00005",
@@ -228,31 +288,56 @@
     "brand": "Paradise",
     "group": null,
     "groupVerification": null,
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2028,
-    "timing": "189間全套房",
+    "timing": "集團2025年官方文章及證券公告以2028年開幕為目標；2026年媒體仍列2028年",
     "sources": [
       {
         "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654455#page=3",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://blog.paradise.co.kr/2903?category=567285",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
+      },
+      {
+        "url": "https://kind.krx.co.kr/external/2025/10/21/000050/20251021000081/10601.htm",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
+      },
+      {
+        "url": "https://www.koreajoongangdaily.com/business/seouls-luxury-hotels-are-checking-into-a-new-level-of-opulence/12892095",
+        "classification": "MEDIA_REPORTED",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "集團2025年官方文章及證券公告以2028年開幕為目標；2026年媒體仍列2028年",
+        "previousYear": 2028
       }
     ],
     "legacy": {
@@ -286,15 +371,27 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2029,
-    "timing": "265間 · 五星定位",
+    "timing": "媒體報導2024年委託經營簽約，預計2029年；五星級定位待確認",
     "sources": [
       {
         "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654455#page=3",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.news1.kr/industry/hotel-tourism/5626479",
+        "classification": "MEDIA_REPORTED",
+        "verified": true,
+        "checked": "2026-12-12"
+      },
+      {
+        "url": "https://www.etnews.com/20241210000239",
+        "classification": "MEDIA_REPORTED",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "MEDIA_REPORTED",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -302,12 +399,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "媒體報導2024年委託經營簽約，預計2029年；五星級定位待確認",
+        "previousYear": 2029
       }
     ],
     "legacy": {
@@ -341,15 +445,27 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2030,
-    "timing": "預計",
+    "timing": "韓國媒體報導2030年；新世界官方僅確認合作開發，未確認此飯店日期",
     "sources": [
       {
         "url": "https://www.sentv.co.kr/article/view/sentv202609280109?d=pc",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.seoulcity.kr/en/a/aman-seoul-cheongdam-first-hotel-korea-20261115c",
+        "classification": "MEDIA_REPORTED",
+        "verified": true,
+        "checked": "2026-12-12"
+      },
+      {
+        "url": "https://www.shinsegaegroupnewsroom.com/shinsegae-oko-group-aman-hotel-development-mou/",
+        "classification": "DEVELOPER_REPORTED",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "MEDIA_REPORTED",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -357,12 +473,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "韓國媒體報導2030年；新世界官方僅確認合作開發，未確認此飯店日期",
+        "previousYear": 2030
       }
     ],
     "legacy": {
@@ -393,31 +516,50 @@
     "brand": "The Plaza",
     "group": null,
     "groupVerification": null,
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": "REOPEN",
     "openingYear": 2029,
-    "timing": "全面翻新重開",
+    "timing": "2026-09-30暫停營業，官方目標2029年翻修重開",
     "sources": [
       {
         "url": "https://www.sentv.co.kr/article/view/sentv202609280109?d=pc",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.hoteltheplaza.com/jp/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
+      },
+      {
+        "url": "https://www.hwrc.co.kr/hwrc/news_room/news_room_view.do?news_room_seq=146&num=122&num=87",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "2026-09-30暫停營業，官方目標2029年翻修重開",
+        "previousYear": 2029
       }
     ],
     "legacy": {
@@ -440,61 +582,6 @@
     }
   },
   {
-    "id": "LHI-KOREA-00009",
-    "region": "korea",
-    "name": "Capella Seoul",
-    "country": "韓國",
-    "city": "首爾瑞草",
-    "brand": "Capella",
-    "group": "Capella Hotel Group",
-    "groupVerification": "PENDING",
-    "propertyType": null,
-    "openingKind": null,
-    "openingYear": 2028,
-    "timing": "目標年 · 待官方查證",
-    "sources": [
-      {
-        "url": "https://www.standardabroad.com/city/seoul/articles/where-to-stay-in-seoul",
-        "classification": null,
-        "verified": false
-      }
-    ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
-    "dates": {
-      "migrated": "2026-12-12",
-      "firstRecorded": null,
-      "lastVerified": null,
-      "lastMaterialProgress": null,
-      "archived": null
-    },
-    "history": [
-      {
-        "date": "2026-12-12",
-        "event": "MIGRATED_FROM_V19"
-      }
-    ],
-    "legacy": {
-      "row": [
-        "Capella Seoul",
-        "韓國",
-        "首爾瑞草",
-        "Capella",
-        "2028",
-        "目標年 · 待官方查證",
-        "https://www.standardabroad.com/city/seoul/articles/where-to-stay-in-seoul",
-        ""
-      ],
-      "official": false,
-      "profile": "",
-      "links": [],
-      "progress": "",
-      "risk": "",
-      "checked": "2026-12-12"
-    }
-  },
-  {
     "id": "LHI-KOREA-00010",
     "region": "korea",
     "name": "Ritz-Carlton Seoul (former Millennium Hilton site)",
@@ -505,16 +592,22 @@
     "groupVerification": "PENDING",
     "propertyType": null,
     "openingKind": null,
-    "openingYear": null,
-    "timing": "品牌及日期待官方查證",
+    "openingYear": 2031,
+    "timing": "開發方宣布優先協商品牌，目標2031年；非正式品牌簽約確認且超出年度範圍",
     "sources": [
       {
         "url": "https://www.standardabroad.com/city/seoul/articles/where-to-stay-in-seoul",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.yna.co.kr/view/AKR20250421044000008",
+        "classification": "DEVELOPER_REPORTED",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "DEVELOPER_REPORTED",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -522,12 +615,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "開發方宣布優先協商品牌，目標2031年；非正式品牌簽約確認且超出年度範圍",
+        "previousYear": null
       }
     ],
     "legacy": {
@@ -547,7 +647,8 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
-    }
+    },
+    "scopeNote": "2031年，超出2027–2030範圍"
   },
   {
     "id": "LHI-KOREA-00011",
@@ -560,16 +661,22 @@
     "groupVerification": "PENDING",
     "propertyType": null,
     "openingKind": null,
-    "openingYear": 2027,
-    "timing": "244間",
+    "openingYear": null,
+    "timing": "IHG早期公告原訂2025年；未確認現行開幕時間及營運狀態",
     "sources": [
       {
         "url": "https://file.alphasquare.co.kr/media/pdfs/market-report/%EA%B8%B0%ED%83%80%EC%9D%B4%EB%AF%B820260115%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.#page=10",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.ihgplc.com/news-and-media/news-releases/2022/intercontinental-hotels-and-resorts-to-pioneer-luxury-hospitality-in-pyeongtaek",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -577,12 +684,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "IHG早期公告原訂2025年；未確認現行開幕時間及營運狀態",
+        "previousYear": 2027
       }
     ],
     "legacy": {
@@ -615,16 +729,28 @@
     "groupVerification": "PENDING",
     "propertyType": null,
     "openingKind": null,
-    "openingYear": 2029,
-    "timing": "261間",
+    "openingYear": null,
+    "timing": "開發案目標2029年完工；2026年11月報導仍待許可後動工，飯店開幕年度待確認",
     "sources": [
       {
         "url": "https://chanveler.github.io/industry-notes/%EC%97%AC%ED%96%89/05_%EC%97%AC%ED%96%89_%ED%98%B8%ED%85%94%EA%B3%BC%EB%A0%8C%ED%84%B0%EC%B9%B4",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://en.sedaily.com/society/2026/02/19/jw-marriott-to-open-first-honam-region-location-on-yeosus",
+        "classification": "DEVELOPER_REPORTED",
+        "verified": true,
+        "checked": "2026-12-12"
+      },
+      {
+        "url": "https://biz.heraldcorp.com/article/10908967",
+        "classification": "DEVELOPER_REPORTED",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "DEVELOPER_REPORTED",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -632,12 +758,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "開發案目標2029年完工；2026年11月報導仍待許可後動工，飯店開幕年度待確認",
+        "previousYear": 2029
       }
     ],
     "legacy": {
