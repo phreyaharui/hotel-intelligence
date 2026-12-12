@@ -1,0 +1,1667 @@
+[
+  {
+    "id": "LHI-AMERICAS-00001",
+    "region": "americas",
+    "name": "Four Seasons Hotel and Private Residences Jacksonville",
+    "country": "美國",
+    "city": "Jacksonville",
+    "brand": "Four Seasons",
+    "group": "Four Seasons",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://www.fourseasons.com/newopenings/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Four Seasons Hotel and Private Residences Jacksonville",
+        "美國",
+        "Jacksonville",
+        "Four Seasons",
+        "2027",
+        "未定",
+        "https://www.fourseasons.com/newopenings/",
+        ""
+      ],
+      "official": true,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-AMERICAS-00002",
+    "region": "americas",
+    "name": "Four Seasons Resort The Biltmore Santa Barbara",
+    "country": "美國",
+    "city": "Santa Barbara",
+    "brand": "Four Seasons",
+    "group": "Four Seasons",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": "REOPEN",
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://www.fourseasons.com/newopenings/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Four Seasons Resort The Biltmore Santa Barbara",
+        "美國",
+        "Santa Barbara",
+        "Four Seasons",
+        "2027",
+        "未定",
+        "https://www.fourseasons.com/newopenings/",
+        "翻修重開"
+      ],
+      "official": true,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-AMERICAS-00003",
+    "region": "americas",
+    "name": "Four Seasons Resort and Residences Deer Valley",
+    "country": "美國",
+    "city": "Deer Valley",
+    "brand": "Four Seasons",
+    "group": "Four Seasons",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2028,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://www.fourseasons.com/newopenings/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Four Seasons Resort and Residences Deer Valley",
+        "美國",
+        "Deer Valley",
+        "Four Seasons",
+        "2028",
+        "未定",
+        "https://www.fourseasons.com/newopenings/",
+        ""
+      ],
+      "official": true,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-AMERICAS-00004",
+    "region": "americas",
+    "name": "Four Seasons Resort and Residences Telluride",
+    "country": "美國",
+    "city": "Telluride",
+    "brand": "Four Seasons",
+    "group": "Four Seasons",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2028,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://www.fourseasons.com/newopenings/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Four Seasons Resort and Residences Telluride",
+        "美國",
+        "Telluride",
+        "Four Seasons",
+        "2028",
+        "未定",
+        "https://www.fourseasons.com/newopenings/",
+        ""
+      ],
+      "official": true,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-AMERICAS-00005",
+    "region": "americas",
+    "name": "Four Seasons Hotel and Residences Charleston",
+    "country": "美國",
+    "city": "Charleston",
+    "brand": "Four Seasons",
+    "group": "Four Seasons",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2030,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://www.fourseasons.com/newopenings/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Four Seasons Hotel and Residences Charleston",
+        "美國",
+        "Charleston",
+        "Four Seasons",
+        "2030",
+        "未定",
+        "https://www.fourseasons.com/newopenings/",
+        ""
+      ],
+      "official": true,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-AMERICAS-00006",
+    "region": "americas",
+    "name": "Four Seasons Hotel Rio de Janeiro",
+    "country": "巴西",
+    "city": "里約",
+    "brand": "Four Seasons",
+    "group": "Four Seasons",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2029,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://www.fourseasons.com/newopenings/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Four Seasons Hotel Rio de Janeiro",
+        "巴西",
+        "里約",
+        "Four Seasons",
+        "2029",
+        "未定",
+        "https://www.fourseasons.com/newopenings/",
+        ""
+      ],
+      "official": true,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-AMERICAS-00007",
+    "region": "americas",
+    "name": "NoMad Detroit Michigan Central",
+    "country": "美國",
+    "city": "底特律",
+    "brand": "NoMad",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://stories.hilton.com/releases/hilton-luxury-sets-the-stage-for-2027",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "NoMad Detroit Michigan Central",
+        "美國",
+        "底特律",
+        "NoMad",
+        "2027",
+        "未定",
+        "https://stories.hilton.com/releases/hilton-luxury-sets-the-stage-for-2027",
+        ""
+      ],
+      "official": true,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-AMERICAS-00008",
+    "region": "americas",
+    "name": "Park Hyatt Vancouver",
+    "country": "加拿大",
+    "city": "溫哥華",
+    "brand": "Park Hyatt",
+    "group": "Hyatt",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://thenewgrand.com/most-anticipated/2027/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Park Hyatt Vancouver",
+        "加拿大",
+        "溫哥華",
+        "Park Hyatt",
+        "2027",
+        "未定",
+        "https://thenewgrand.com/most-anticipated/2027/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-AMERICAS-00009",
+    "region": "americas",
+    "name": "Park Hyatt Mexico City Polanco",
+    "country": "墨西哥",
+    "city": "墨西哥城",
+    "brand": "Park Hyatt",
+    "group": "Hyatt",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://thenewgrand.com/most-anticipated/2027/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Park Hyatt Mexico City Polanco",
+        "墨西哥",
+        "墨西哥城",
+        "Park Hyatt",
+        "2027",
+        "未定",
+        "https://thenewgrand.com/most-anticipated/2027/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-AMERICAS-00010",
+    "region": "americas",
+    "name": "Rosewood Calistoga",
+    "country": "美國",
+    "city": "Calistoga",
+    "brand": "Rosewood",
+    "group": "Rosewood Hotel Group",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "04/15",
+    "sources": [
+      {
+        "url": "https://thenewgrand.com/most-anticipated/2027/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Rosewood Calistoga",
+        "美國",
+        "Calistoga",
+        "Rosewood",
+        "2027",
+        "04/15",
+        "https://thenewgrand.com/most-anticipated/2027/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-AMERICAS-00011",
+    "region": "americas",
+    "name": "The Birdsall",
+    "country": "美國",
+    "city": "Houston",
+    "brand": "Auberge",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://thenewgrand.com/most-anticipated/2027/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "The Birdsall",
+        "美國",
+        "Houston",
+        "Auberge",
+        "2027",
+        "未定",
+        "https://thenewgrand.com/most-anticipated/2027/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-AMERICAS-00012",
+    "region": "americas",
+    "name": "The Knox Hotel & Residences",
+    "country": "美國",
+    "city": "Dallas",
+    "brand": "Auberge",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://thenewgrand.com/most-anticipated/2027/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "The Knox Hotel & Residences",
+        "美國",
+        "Dallas",
+        "Auberge",
+        "2027",
+        "未定",
+        "https://thenewgrand.com/most-anticipated/2027/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-AMERICAS-00013",
+    "region": "americas",
+    "name": "Waldorf Astoria Miami Beach",
+    "country": "美國",
+    "city": "Miami Beach",
+    "brand": "Waldorf Astoria",
+    "group": "Hilton",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2028,
+    "timing": "Q1",
+    "sources": [
+      {
+        "url": "https://thenewgrand.com/most-anticipated/2028/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Waldorf Astoria Miami Beach",
+        "美國",
+        "Miami Beach",
+        "Waldorf Astoria",
+        "2028",
+        "Q1",
+        "https://thenewgrand.com/most-anticipated/2028/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-AMERICAS-00014",
+    "region": "americas",
+    "name": "Aman Beverly Hills",
+    "country": "美國",
+    "city": "Beverly Hills",
+    "brand": "Aman",
+    "group": "Aman Group",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2028,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://thenewgrand.com/most-anticipated/2028/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Aman Beverly Hills",
+        "美國",
+        "Beverly Hills",
+        "Aman",
+        "2028",
+        "未定",
+        "https://thenewgrand.com/most-anticipated/2028/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-AMERICAS-00015",
+    "region": "americas",
+    "name": "Aman Miami Beach",
+    "country": "美國",
+    "city": "Miami Beach",
+    "brand": "Aman",
+    "group": "Aman Group",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2028,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://thenewgrand.com/most-anticipated/2028/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Aman Miami Beach",
+        "美國",
+        "Miami Beach",
+        "Aman",
+        "2028",
+        "未定",
+        "https://thenewgrand.com/most-anticipated/2028/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-AMERICAS-00016",
+    "region": "americas",
+    "name": "Four Seasons Caye Chapel",
+    "country": "貝里斯",
+    "city": "Caye Chapel",
+    "brand": "Four Seasons",
+    "group": "Four Seasons",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://thenewgrand.com/hotels/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Four Seasons Caye Chapel",
+        "貝里斯",
+        "Caye Chapel",
+        "Four Seasons",
+        "2027",
+        "未定",
+        "https://thenewgrand.com/hotels/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-AMERICAS-00017",
+    "region": "americas",
+    "name": "Four Seasons Tropicalia",
+    "country": "多明尼加",
+    "city": "Playa Esmeralda",
+    "brand": "Four Seasons",
+    "group": "Four Seasons",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://thenewgrand.com/hotels/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Four Seasons Tropicalia",
+        "多明尼加",
+        "Playa Esmeralda",
+        "Four Seasons",
+        "2027",
+        "未定",
+        "https://thenewgrand.com/hotels/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-AMERICAS-00018",
+    "region": "americas",
+    "name": "Milaroca",
+    "country": "墨西哥",
+    "city": "Riviera Nayarit",
+    "brand": "Belmond",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://thenewgrand.com/hotels/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Milaroca",
+        "墨西哥",
+        "Riviera Nayarit",
+        "Belmond",
+        "2027",
+        "未定",
+        "https://thenewgrand.com/hotels/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-AMERICAS-00019",
+    "region": "americas",
+    "name": "Shell Bay Club and Resort",
+    "country": "美國",
+    "city": "Florida",
+    "brand": "Auberge",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://thenewgrand.com/hotels/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Shell Bay Club and Resort",
+        "美國",
+        "Florida",
+        "Auberge",
+        "2027",
+        "未定",
+        "https://thenewgrand.com/hotels/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-AMERICAS-00020",
+    "region": "americas",
+    "name": "The Wolseley Hotel New York",
+    "country": "美國",
+    "city": "紐約",
+    "brand": "The Wolseley",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "Q2 · 77間",
+    "sources": [
+      {
+        "url": "https://media.minorhotels.com/en-GLO/274283-new-minor-hotels-openings-in-2027/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "The Wolseley Hotel New York",
+        "美國",
+        "紐約",
+        "The Wolseley",
+        "2027",
+        "Q2 · 77間",
+        "https://media.minorhotels.com/en-GLO/274283-new-minor-hotels-openings-in-2027/",
+        ""
+      ],
+      "official": true,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-AMERICAS-00021",
+    "region": "americas",
+    "name": "The Nell New York",
+    "country": "美國",
+    "city": "紐約",
+    "brand": "The Nell",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "秋季 · 134間",
+    "sources": [
+      {
+        "url": "https://uncompromised.travel/travel-intelligence/most-anticipated-luxury-hotel-openings-2027",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "The Nell New York",
+        "美國",
+        "紐約",
+        "The Nell",
+        "2027",
+        "秋季 · 134間",
+        "https://uncompromised.travel/travel-intelligence/most-anticipated-luxury-hotel-openings-2027",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-AMERICAS-00022",
+    "region": "americas",
+    "name": "The Botany",
+    "country": "美屬維京群島",
+    "city": "Saint Thomas",
+    "brand": "The Botany",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "春季 · 20棟別墅式住宿",
+    "sources": [
+      {
+        "url": "https://www.globenewswire.com/news-release/2026/11/17/3404707/0/en/preferred-hotels-resorts-reveals-its-new-independent-hotel-openings-for-2027.html",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "The Botany",
+        "美屬維京群島",
+        "Saint Thomas",
+        "The Botany",
+        "2027",
+        "春季 · 20棟別墅式住宿",
+        "https://www.globenewswire.com/news-release/2026/11/17/3404707/0/en/preferred-hotels-resorts-reveals-its-new-independent-hotel-openings-for-2027.html",
+        "獨立度假村"
+      ],
+      "official": true,
+      "profile": "Preferred Hotels & Resorts L.V.X. Collection 成員，位於 Preserve at Botany Bay，以小型別墅式度假住宿為定位。業主及正式星級待查證。",
+      "links": [
+        [
+          "情報來源",
+          "https://www.globenewswire.com/news-release/2026/11/17/3404707/0/en/preferred-hotels-resorts-reveals-its-new-independent-hotel-openings-for-2027.html"
+        ]
+      ],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-AMERICAS-00023",
+    "region": "americas",
+    "name": "ÀNI Shoal Bay",
+    "country": "安圭拉",
+    "city": "Shoal Bay",
+    "brand": "ÀNI Private Resorts",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "1月 · 15間套房",
+    "sources": [
+      {
+        "url": "https://jameshenri.com/hotels/openings/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "ÀNI Shoal Bay",
+        "安圭拉",
+        "Shoal Bay",
+        "ÀNI Private Resorts",
+        "2027",
+        "1月 · 15間套房",
+        "https://jameshenri.com/hotels/openings/",
+        "私人包棟度假村"
+      ],
+      "official": false,
+      "profile": "ÀNI Private Resorts 旗下全包棟私人度假村，可接待最多30位旅客；正式星級待查證。",
+      "links": [
+        [
+          "情報來源",
+          "https://jameshenri.com/hotels/openings/"
+        ]
+      ],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-AMERICAS-00024",
+    "region": "americas",
+    "name": "Anamara by Anakata",
+    "country": "厄瓜多",
+    "city": "加拉巴哥群島",
+    "brand": "Anakata",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "11月 · 9間套房",
+    "sources": [
+      {
+        "url": "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Anamara by Anakata",
+        "厄瓜多",
+        "加拉巴哥群島",
+        "Anakata",
+        "2027",
+        "11月 · 9間套房",
+        "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen",
+        "獨立旅宿"
+      ],
+      "official": false,
+      "profile": "Relais & Châteaux 2026年12月新成員名單所列的獨立旅宿；規模與開幕日期見報導。業主、經營歷史及正式星級尚待查證。",
+      "links": [
+        [
+          "情報來源",
+          "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen"
+        ]
+      ],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-AMERICAS-00025",
+    "region": "americas",
+    "name": "Mandarin Oriental Kanai, Riviera Maya",
+    "country": "墨西哥",
+    "city": "Riviera Maya",
+    "brand": "Mandarin Oriental",
+    "group": "Mandarin Oriental",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2028,
+    "timing": "",
+    "sources": [
+      {
+        "url": "https://press.mandarinoriental.com/riviera-maya-groundbreaking/?lang=eng",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Mandarin Oriental Kanai, Riviera Maya",
+        "墨西哥",
+        "Riviera Maya",
+        "Mandarin Oriental",
+        "2028",
+        "",
+        "https://press.mandarinoriental.com/riviera-maya-groundbreaking/?lang=eng",
+        "奢華度假村"
+      ],
+      "official": true,
+      "profile": "",
+      "links": [],
+      "progress": "2026-11-24 動土公告",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-AMERICAS-00026",
+    "region": "americas",
+    "name": "Andaz Turks & Caicos at Grace Bay",
+    "country": "土克凱可群島",
+    "city": "Providenciales",
+    "brand": "Andaz",
+    "group": "Hyatt",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "4月",
+    "sources": [
+      {
+        "url": "https://expertoenhoteles.com/en/new-hotels-latin-america-caribbean-2027/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Andaz Turks & Caicos at Grace Bay",
+        "土克凱可群島",
+        "Providenciales",
+        "Andaz",
+        "2027",
+        "4月",
+        "https://expertoenhoteles.com/en/new-hotels-latin-america-caribbean-2027/",
+        "奢華度假村"
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-AMERICAS-00027",
+    "region": "americas",
+    "name": "Pendry Barbados",
+    "country": "巴貝多",
+    "city": "Speightstown",
+    "brand": "Pendry",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "",
+    "sources": [
+      {
+        "url": "https://expertoenhoteles.com/en/new-hotels-latin-america-caribbean-2027/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Pendry Barbados",
+        "巴貝多",
+        "Speightstown",
+        "Pendry",
+        "2027",
+        "",
+        "https://expertoenhoteles.com/en/new-hotels-latin-america-caribbean-2027/",
+        "奢華度假村"
+      ],
+      "official": false,
+      "profile": "Pendry 為 Montage International 旗下奢華生活風格品牌。",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-AMERICAS-00028",
+    "region": "americas",
+    "name": "Cipriani Punta del Este",
+    "country": "烏拉圭",
+    "city": "Punta del Este",
+    "brand": "Cipriani",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "10月",
+    "sources": [
+      {
+        "url": "https://expertoenhoteles.com/en/new-hotels-latin-america-caribbean-2027/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Cipriani Punta del Este",
+        "烏拉圭",
+        "Punta del Este",
+        "Cipriani",
+        "2027",
+        "10月",
+        "https://expertoenhoteles.com/en/new-hotels-latin-america-caribbean-2027/",
+        "奢華飯店"
+      ],
+      "official": false,
+      "profile": "Cipriani 源自義大利餐飲與款待品牌。",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-AMERICAS-00029",
+    "region": "americas",
+    "name": "Fasano Península Punta del Este",
+    "country": "烏拉圭",
+    "city": "Punta del Este",
+    "brand": "Fasano",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "年底分階段",
+    "sources": [
+      {
+        "url": "https://expertoenhoteles.com/en/new-hotels-latin-america-caribbean-2027/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Fasano Península Punta del Este",
+        "烏拉圭",
+        "Punta del Este",
+        "Fasano",
+        "2027",
+        "年底分階段",
+        "https://expertoenhoteles.com/en/new-hotels-latin-america-caribbean-2027/",
+        "奢華度假村"
+      ],
+      "official": false,
+      "profile": "Fasano 為巴西高端餐飲及飯店品牌。",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-AMERICAS-00030",
+    "region": "americas",
+    "name": "Casa Duhau Mendoza",
+    "country": "阿根廷",
+    "city": "Mendoza",
+    "brand": "Casa Duhau",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "",
+    "sources": [
+      {
+        "url": "https://expertoenhoteles.com/en/new-hotels-latin-america-caribbean-2027/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Casa Duhau Mendoza",
+        "阿根廷",
+        "Mendoza",
+        "Casa Duhau",
+        "2027",
+        "",
+        "https://expertoenhoteles.com/en/new-hotels-latin-america-caribbean-2027/",
+        "奢華旅宿"
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  }
+]
