@@ -3343,5 +3343,22 @@
     "openingYear": 2027,
     "openingKind": null,
     "path": "data/upcoming/asia.json"
+  },
+  {
+    "id": "LHI-ASIA-00066",
+    "region": "asia",
+    "name": "Ritz-Carlton Reserve at Asiatique",
+    "country": "泰國",
+    "city": "曼谷",
+    "brand": "Ritz-Carlton Reserve",
+    "group": "Marriott International",
+    "propertyType": "度假村",
+    "openingYear": null,
+    "sourceStatus": "DEVELOPER_REPORTED",
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "openingKind": "NEW_BUILD",
+    "trackingScope": "LONG_TERM",
+    "path": "data/upcoming/asia.json"
   }
 ]
