@@ -144,11 +144,11 @@
     "city": "未定",
     "brand": "Janu",
     "group": "Aman Group",
-    "groupVerification": "PENDING",
+    "groupVerification": "VERIFIED",
     "propertyType": null,
     "openingKind": null,
     "openingYear": null,
-    "timing": "品牌列韓國為未來目的地，未確認城市、年度或是否與濟州相同",
+    "timing": "品牌確認韓國為未來目的地；城市、日期未公布。濟州報導可能屬同一計畫，暫不獨立計數。",
     "sources": [
       {
         "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
@@ -156,14 +156,14 @@
         "verified": false
       },
       {
-        "url": "https://www.janu.com/destinations/",
-        "classification": "OFFICIAL",
+        "url": "https://www.koreatimes.co.kr/amp/lifestyle/travel-food/20260820/k-culture-boom-is-reshaping-seouls-hotel-market",
+        "classification": "MEDIA_REPORTED",
         "verified": true,
         "checked": "2026-12-12"
       },
       {
-        "url": "https://www.koreatimes.co.kr/amp/lifestyle/travel-food/20260820/k-culture-boom-is-reshaping-seouls-hotel-market",
-        "classification": "MEDIA_REPORTED",
+        "url": "https://www.janu.com/destinations/",
+        "classification": "OFFICIAL",
         "verified": true,
         "checked": "2026-12-12"
       }
@@ -189,6 +189,12 @@
         "event": "SOURCE_REVIEW",
         "reason": "品牌列韓國為未來目的地，未確認城市、年度或是否與濟州相同",
         "previousYear": null
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "品牌確認韓國為未來目的地；城市、日期未公布。濟州報導可能屬同一計畫，暫不獨立計數。",
+        "previousYear": null
       }
     ],
     "legacy": {
@@ -208,76 +214,10 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
-    }
-  },
-  {
-    "id": "LHI-KOREA-00004",
-    "region": "korea",
-    "name": "Janu Jeju",
-    "country": "韓國",
-    "city": "濟州涯月",
-    "brand": "Janu",
-    "group": "Aman Group",
-    "groupVerification": "PENDING",
-    "propertyType": null,
-    "openingKind": null,
-    "openingYear": null,
-    "timing": "2024年媒體報導濟州計畫，品牌未明列地點及開幕年度；與韓國未定址項目可能重疊",
-    "sources": [
-      {
-        "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654455#page=3",
-        "classification": null,
-        "verified": false
-      },
-      {
-        "url": "https://m.mk.co.kr/news/culture/11114564",
-        "classification": "MEDIA_REPORTED",
-        "verified": true,
-        "checked": "2026-12-12"
-      }
-    ],
-    "sourceStatus": "MEDIA_REPORTED",
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
-    "dates": {
-      "migrated": "2026-12-12",
-      "firstRecorded": null,
-      "lastVerified": null,
-      "lastMaterialProgress": null,
-      "archived": null,
-      "lastSourceReview": "2026-12-12"
     },
-    "history": [
-      {
-        "date": "2026-12-12",
-        "event": "MIGRATED_FROM_V19"
-      },
-      {
-        "date": "2026-12-12",
-        "event": "SOURCE_REVIEW",
-        "reason": "2024年媒體報導濟州計畫，品牌未明列地點及開幕年度；與韓國未定址項目可能重疊",
-        "previousYear": 2027
-      }
-    ],
-    "legacy": {
-      "row": [
-        "Janu Jeju",
-        "韓國",
-        "濟州涯月",
-        "Janu",
-        "2027",
-        "下半年 · 計畫階段",
-        "https://consensus.hankyung.com/analysis/downpdf?report_idx=654455#page=3",
-        ""
-      ],
-      "official": false,
-      "profile": "",
-      "links": [],
-      "progress": "",
-      "risk": "",
-      "checked": "2026-12-12"
-    },
-    "possibleDuplicateOf": "LHI-KOREA-00003"
+    "relatedCandidateIds": [
+      "LHI-KOREA-00004"
+    ]
   },
   {
     "id": "LHI-KOREA-00005",
@@ -441,11 +381,11 @@
     "city": "首爾清潭洞",
     "brand": "Aman",
     "group": "Aman Group",
-    "groupVerification": "PENDING",
-    "propertyType": null,
+    "groupVerification": "VERIFIED",
+    "propertyType": "飯店",
     "openingKind": null,
-    "openingYear": 2030,
-    "timing": "韓國媒體報導2030年；新世界官方僅確認合作開發，未確認此飯店日期",
+    "openingYear": null,
+    "timing": "Aman集團官網確認Aman Seoul為未來飯店，2030年僅媒體預估",
     "sources": [
       {
         "url": "https://www.sentv.co.kr/article/view/sentv202609280109?d=pc",
@@ -463,9 +403,15 @@
         "classification": "DEVELOPER_REPORTED",
         "verified": true,
         "checked": "2026-12-12"
+      },
+      {
+        "url": "https://www.aman.com/leadership",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": "MEDIA_REPORTED",
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -485,6 +431,12 @@
         "date": "2026-12-12",
         "event": "SOURCE_REVIEW",
         "reason": "韓國媒體報導2030年；新世界官方僅確認合作開發，未確認此飯店日期",
+        "previousYear": 2030
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "Aman集團官網確認Aman Seoul為未來飯店，2030年僅媒體預估",
         "previousYear": 2030
       }
     ],
