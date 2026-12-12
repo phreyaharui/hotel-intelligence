@@ -1,0 +1,662 @@
+[
+  {
+    "id": "LHI-KOREA-00001",
+    "region": "korea",
+    "name": "Rosewood Seoul",
+    "country": "韓國",
+    "city": "首爾龍山",
+    "brand": "Rosewood",
+    "group": "Rosewood Hotel Group",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "約250間",
+    "sources": [
+      {
+        "url": "https://www.rosewoodhotels.com/sc/seoul",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Rosewood Seoul",
+        "韓國",
+        "首爾龍山",
+        "Rosewood",
+        "2027",
+        "約250間",
+        "https://www.rosewoodhotels.com/sc/seoul",
+        ""
+      ],
+      "official": true,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-KOREA-00002",
+    "region": "korea",
+    "name": "Mandarin Oriental Seoul",
+    "country": "韓國",
+    "city": "首爾站",
+    "brand": "Mandarin Oriental",
+    "group": "Mandarin Oriental",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2030,
+    "timing": "128間",
+    "sources": [
+      {
+        "url": "https://www.sentv.co.kr/article/view/sentv202609280109?d=pc",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Mandarin Oriental Seoul",
+        "韓國",
+        "首爾站",
+        "Mandarin Oriental",
+        "2030",
+        "128間",
+        "https://www.sentv.co.kr/article/view/sentv202609280109?d=pc",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-KOREA-00003",
+    "region": "korea",
+    "name": "Janu South Korea",
+    "country": "韓國",
+    "city": "未定",
+    "brand": "Janu",
+    "group": "Aman Group",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "2027或之後",
+    "sources": [
+      {
+        "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Janu South Korea",
+        "韓國",
+        "未定",
+        "Janu",
+        "TBA",
+        "2027或之後",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-KOREA-00004",
+    "region": "korea",
+    "name": "Janu Jeju",
+    "country": "韓國",
+    "city": "濟州涯月",
+    "brand": "Janu",
+    "group": "Aman Group",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "下半年 · 計畫階段",
+    "sources": [
+      {
+        "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654455#page=3",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Janu Jeju",
+        "韓國",
+        "濟州涯月",
+        "Janu",
+        "2027",
+        "下半年 · 計畫階段",
+        "https://consensus.hankyung.com/analysis/downpdf?report_idx=654455#page=3",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-KOREA-00005",
+    "region": "korea",
+    "name": "Paradise Jangchung",
+    "country": "韓國",
+    "city": "首爾中區",
+    "brand": "Paradise",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2028,
+    "timing": "189間全套房",
+    "sources": [
+      {
+        "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654455#page=3",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Paradise Jangchung",
+        "韓國",
+        "首爾中區",
+        "Paradise",
+        "2028",
+        "189間全套房",
+        "https://consensus.hankyung.com/analysis/downpdf?report_idx=654455#page=3",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-KOREA-00006",
+    "region": "korea",
+    "name": "Sheraton Seoul (Yongsan)",
+    "country": "韓國",
+    "city": "首爾龍山",
+    "brand": "Sheraton",
+    "group": "Marriott International",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2029,
+    "timing": "265間 · 五星定位",
+    "sources": [
+      {
+        "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654455#page=3",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Sheraton Seoul (Yongsan)",
+        "韓國",
+        "首爾龍山",
+        "Sheraton",
+        "2029",
+        "265間 · 五星定位",
+        "https://consensus.hankyung.com/analysis/downpdf?report_idx=654455#page=3",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-KOREA-00007",
+    "region": "korea",
+    "name": "Aman Seoul",
+    "country": "韓國",
+    "city": "首爾清潭洞",
+    "brand": "Aman",
+    "group": "Aman Group",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2030,
+    "timing": "預計",
+    "sources": [
+      {
+        "url": "https://www.sentv.co.kr/article/view/sentv202609280109?d=pc",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Aman Seoul",
+        "韓國",
+        "首爾清潭洞",
+        "Aman",
+        "2030",
+        "預計",
+        "https://www.sentv.co.kr/article/view/sentv202609280109?d=pc",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-KOREA-00008",
+    "region": "korea",
+    "name": "The Plaza Seoul",
+    "country": "韓國",
+    "city": "首爾小公洞",
+    "brand": "The Plaza",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": "REOPEN",
+    "openingYear": 2029,
+    "timing": "全面翻新重開",
+    "sources": [
+      {
+        "url": "https://www.sentv.co.kr/article/view/sentv202609280109?d=pc",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "The Plaza Seoul",
+        "韓國",
+        "首爾小公洞",
+        "The Plaza",
+        "2029",
+        "全面翻新重開",
+        "https://www.sentv.co.kr/article/view/sentv202609280109?d=pc",
+        "翻新重開"
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-KOREA-00009",
+    "region": "korea",
+    "name": "Capella Seoul",
+    "country": "韓國",
+    "city": "首爾瑞草",
+    "brand": "Capella",
+    "group": "Capella Hotel Group",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2028,
+    "timing": "目標年 · 待官方查證",
+    "sources": [
+      {
+        "url": "https://www.standardabroad.com/city/seoul/articles/where-to-stay-in-seoul",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Capella Seoul",
+        "韓國",
+        "首爾瑞草",
+        "Capella",
+        "2028",
+        "目標年 · 待官方查證",
+        "https://www.standardabroad.com/city/seoul/articles/where-to-stay-in-seoul",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-KOREA-00010",
+    "region": "korea",
+    "name": "Ritz-Carlton Seoul (former Millennium Hilton site)",
+    "country": "韓國",
+    "city": "首爾",
+    "brand": "Ritz-Carlton",
+    "group": "Marriott International",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "品牌及日期待官方查證",
+    "sources": [
+      {
+        "url": "https://www.standardabroad.com/city/seoul/articles/where-to-stay-in-seoul",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Ritz-Carlton Seoul (former Millennium Hilton site)",
+        "韓國",
+        "首爾",
+        "Ritz-Carlton",
+        "TBA",
+        "品牌及日期待官方查證",
+        "https://www.standardabroad.com/city/seoul/articles/where-to-stay-in-seoul",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-KOREA-00011",
+    "region": "korea",
+    "name": "InterContinental Pyeongtaek",
+    "country": "韓國",
+    "city": "平澤",
+    "brand": "InterContinental",
+    "group": "IHG Hotels & Resorts",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "244間",
+    "sources": [
+      {
+        "url": "https://file.alphasquare.co.kr/media/pdfs/market-report/%EA%B8%B0%ED%83%80%EC%9D%B4%EB%AF%B820260115%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.#page=10",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "InterContinental Pyeongtaek",
+        "韓國",
+        "平澤",
+        "InterContinental",
+        "2027",
+        "244間",
+        "https://file.alphasquare.co.kr/media/pdfs/market-report/%EA%B8%B0%ED%83%80%EC%9D%B4%EB%AF%B820260115%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.#page=10",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-KOREA-00012",
+    "region": "korea",
+    "name": "JW Marriott Yeosu",
+    "country": "韓國",
+    "city": "麗水",
+    "brand": "JW Marriott",
+    "group": "Marriott International",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2029,
+    "timing": "261間",
+    "sources": [
+      {
+        "url": "https://chanveler.github.io/industry-notes/%EC%97%AC%ED%96%89/05_%EC%97%AC%ED%96%89_%ED%98%B8%ED%85%94%EA%B3%BC%EB%A0%8C%ED%84%B0%EC%B9%B4",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "JW Marriott Yeosu",
+        "韓國",
+        "麗水",
+        "JW Marriott",
+        "2029",
+        "261間",
+        "https://chanveler.github.io/industry-notes/%EC%97%AC%ED%96%89/05_%EC%97%AC%ED%96%89_%ED%98%B8%ED%85%94%EA%B3%BC%EB%A0%8C%ED%84%B0%EC%B9%B4",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  }
+]
