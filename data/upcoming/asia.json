@@ -8,18 +8,19 @@
     "brand": "Four Seasons",
     "group": "Four Seasons",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
-    "openingYear": 2028,
-    "timing": "未定",
+    "openingYear": 2027,
+    "timing": "官方開幕名單列2027；第三方列2028，待複查",
     "sources": [
       {
         "url": "https://www.fourseasons.com/newopenings/",
-        "classification": null,
-        "verified": false
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -27,12 +28,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "官方開幕名單列2027；第三方列2028，待複查",
+        "previousYear": 2028
       }
     ],
     "legacy": {
@@ -341,31 +349,44 @@
     "brand": "Mandarin Oriental",
     "group": "Mandarin Oriental",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "Q2",
+    "timing": "品牌官網列2027春季",
     "sources": [
       {
         "url": "https://thenewgrand.com/most-anticipated/2027/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.mandarinoriental.com/en/hangzhou/wulin",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "品牌官網列2027春季",
+        "previousYear": 2027
       }
     ],
     "legacy": {
@@ -396,31 +417,44 @@
     "brand": "Mandarin Oriental",
     "group": "Mandarin Oriental",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "未定",
+    "timing": "品牌官網列2027",
     "sources": [
       {
         "url": "https://thenewgrand.com/most-anticipated/2027/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.mandarinoriental.com/zh-cn/suzhou/jinji-lake",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "品牌官網列2027",
+        "previousYear": 2027
       }
     ],
     "legacy": {
@@ -1739,31 +1773,50 @@
     "brand": "Four Seasons",
     "group": "Four Seasons",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
-    "openingYear": null,
-    "timing": "2027或之後",
+    "openingYear": 2028,
+    "timing": "官方開幕名單列2028；2022簽約原訂2026",
     "sources": [
       {
         "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.fourseasons.com/newopenings/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
+      },
+      {
+        "url": "https://press.fourseasons.com/news-releases/2022/new-four-seasons-in-xian/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "官方開幕名單列2028；2022簽約原訂2026",
+        "previousYear": null
       }
     ],
     "legacy": {
@@ -1794,18 +1847,24 @@
     "brand": "Mandarin Oriental",
     "group": "Mandarin Oriental",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": null,
-    "timing": "2027或之後",
+    "timing": "2022官方簽約確認天府計畫；現行年度待確認",
     "sources": [
       {
         "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://press.mandarinoriental.com/mandarin-oriental-increases-footprint-in-china-with-a-luxury-hotel-in-new-business-district-of-chengdu/?lang=eng",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -1813,12 +1872,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "2022官方簽約確認天府計畫；現行年度待確認",
+        "previousYear": null
       }
     ],
     "legacy": {
@@ -1849,31 +1915,50 @@
     "brand": "Patina",
     "group": "Capella Hotel Group",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
-    "openingYear": null,
-    "timing": "2027或之後",
+    "openingYear": 2029,
+    "timing": "Patina官方目的地名單列2029",
     "sources": [
       {
         "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://patinahotels.com/destinations",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
+      },
+      {
+        "url": "https://patinahotels.com/sanya",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "Patina官方目的地名單列2029",
+        "previousYear": null
       }
     ],
     "legacy": {
@@ -1904,18 +1989,24 @@
     "brand": "Rosewood",
     "group": "Rosewood Hotel Group",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": null,
-    "timing": "2027或之後",
+    "timing": "品牌官網列未來開幕，年份未確認",
     "sources": [
       {
         "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.rosewoodhotels.com/en/discover",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -1923,12 +2014,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "品牌官網列未來開幕，年份未確認",
+        "previousYear": null
       }
     ],
     "legacy": {
@@ -1959,18 +2057,24 @@
     "brand": "Capella",
     "group": "Capella Hotel Group",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": null,
-    "timing": "2027或之後",
+    "timing": "集團開發名單確認計畫，年度未確認",
     "sources": [
       {
         "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://capellahotelgroup.com/development/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -1978,12 +2082,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "集團開發名單確認計畫，年度未確認",
+        "previousYear": null
       }
     ],
     "legacy": {
@@ -2014,18 +2125,24 @@
     "brand": "Regent",
     "group": "IHG Hotels & Resorts",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
     "openingYear": null,
-    "timing": "2027或之後",
+    "timing": "IHG官方確認三亞海棠灣計畫；本輪未讀到明確日期",
     "sources": [
       {
         "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2021/ihg-partners-with-china-duty-free-group-to-bring-luxury-hotel-brand-regent-to-hainan",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -2033,12 +2150,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "IHG官方確認三亞海棠灣計畫；本輪未讀到明確日期",
+        "previousYear": null
       }
     ],
     "legacy": {
@@ -2069,18 +2193,24 @@
     "brand": "EDITION",
     "group": "Marriott International",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": null,
-    "timing": "2027或之後",
+    "timing": "萬豪2024新聞稿原訂2026；現行日期未確認",
     "sources": [
       {
         "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.prnewswire.com/news-releases/marriott-international-signs-agreement-to-bring-the-second-edition-hotel-to-shanghai-302310158.html",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -2088,12 +2218,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "萬豪2024新聞稿原訂2026；現行日期未確認",
+        "previousYear": null
       }
     ],
     "legacy": {
@@ -2124,18 +2261,24 @@
     "brand": "Langham",
     "group": "Langham Hospitality Group",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": null,
-    "timing": "2027或之後",
+    "timing": "品牌目的地名單列即將開幕",
     "sources": [
       {
         "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.langhamhotels.com/en/hotels/destination-listing",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -2143,12 +2286,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "品牌目的地名單列即將開幕",
+        "previousYear": null
       }
     ],
     "legacy": {
@@ -2198,12 +2348,21 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "本輪品牌目的地名單未列成都朗廷；保留原始來源，不能據此認定取消",
+        "sourcesConsulted": [
+          "https://www.langhamhotels.com/en/hotels/destination-listing"
+        ]
       }
     ],
     "legacy": {
@@ -2234,18 +2393,24 @@
     "brand": "Langham",
     "group": "Langham Hospitality Group",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": null,
-    "timing": "2027或之後",
+    "timing": "品牌目的地名單列即將開幕",
     "sources": [
       {
         "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.langhamhotels.com/en/hotels/destination-listing",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -2253,12 +2418,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "品牌目的地名單列即將開幕",
+        "previousYear": null
       }
     ],
     "legacy": {
@@ -2289,18 +2461,24 @@
     "brand": "Langham",
     "group": "Langham Hospitality Group",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": null,
-    "timing": "2027或之後",
+    "timing": "品牌目的地名單列即將開幕",
     "sources": [
       {
         "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.langhamhotels.com/en/hotels/destination-listing",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -2308,12 +2486,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "品牌目的地名單列即將開幕",
+        "previousYear": null
       }
     ],
     "legacy": {
@@ -2344,31 +2529,44 @@
     "brand": "Anantara",
     "group": "Minor Hotels",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
-    "openingYear": null,
-    "timing": "2027或之後",
+    "openingYear": 2027,
+    "timing": "品牌官網列2027",
     "sources": [
       {
         "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.anantara.com/en/thousand-island-lake",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "品牌官網列2027",
+        "previousYear": null
       }
     ],
     "legacy": {
@@ -2399,31 +2597,44 @@
     "brand": "Anantara",
     "group": "Minor Hotels",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
-    "openingYear": null,
-    "timing": "2027或之後",
+    "openingYear": 2027,
+    "timing": "品牌官網列2027",
     "sources": [
       {
         "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.anantara.com/en/clear-water-bay-sanya",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "品牌官網列2027",
+        "previousYear": null
       }
     ],
     "legacy": {
@@ -2452,33 +2663,52 @@
     "country": "中國大陸",
     "city": "深圳",
     "brand": "Upper House",
-    "group": null,
+    "group": "Swire Hotels",
     "groupVerification": null,
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "預計",
+    "timing": "太古酒店官方確認2027",
     "sources": [
       {
         "url": "https://www.thenewstays.com/journal/new-hotels-asia-2027/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.swirehotels.com/en/Our-Story/Media/Press-Release/SH/2025/UH-Rebrand/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
+      },
+      {
+        "url": "https://www.upperhouse.com/en/houses-not-hotels/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "太古酒店官方確認2027",
+        "previousYear": 2027
       }
     ],
     "legacy": {
@@ -3103,18 +3333,24 @@
     "brand": "Rosewood",
     "group": "Rosewood Hotel Group",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": null,
-    "timing": "2028或之後",
+    "timing": "品牌官網列未來開幕，年份未確認",
     "sources": [
       {
         "url": "https://saostay.com/hotel-openings/region/asia",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.rosewoodhotels.com/en/ningbo",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -3122,12 +3358,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "品牌官網列未來開幕，年份未確認",
+        "previousYear": null
       }
     ],
     "legacy": {
@@ -4217,6 +4460,129 @@
         "date": "2026-12-12",
         "event": "FIRST_RECORDED",
         "reason": "使用者提供線索；開發商簽約及年報支持，長期追蹤"
+      }
+    ],
+    "legacy": null
+  },
+  {
+    "id": "LHI-ASIA-00067",
+    "region": "asia",
+    "name": "Upper House Xi’an",
+    "country": "中國大陸",
+    "city": "西安",
+    "brand": "Upper House",
+    "group": "Swire Hotels",
+    "groupVerification": "VERIFIED",
+    "propertyType": "飯店",
+    "openingKind": null,
+    "openingYear": 2028,
+    "timing": "品牌公告預計2028年",
+    "sources": [
+      {
+        "url": "https://www.swirehotels.com/en/Our-Story/Media/Press-Release/SH/2025/UH-Rebrand/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
+      }
+    ],
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
+    "dates": {
+      "migrated": null,
+      "firstRecorded": "2026-12-12",
+      "lastVerified": "2026-12-12",
+      "lastSourceReview": "2026-12-12",
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "FIRST_RECORDED",
+        "reason": "品牌官方開發名單"
+      }
+    ],
+    "legacy": null
+  },
+  {
+    "id": "LHI-ASIA-00068",
+    "region": "asia",
+    "name": "The Langham Jinan",
+    "country": "中國大陸",
+    "city": "濟南",
+    "brand": "The Langham",
+    "group": "Langham Hospitality Group",
+    "groupVerification": "VERIFIED",
+    "propertyType": "飯店",
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "品牌目的地名單列即將開幕；年度未確認",
+    "sources": [
+      {
+        "url": "https://www.langhamhotels.com/en/hotels/destination-listing",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
+      }
+    ],
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": null,
+      "firstRecorded": "2026-12-12",
+      "lastVerified": null,
+      "lastSourceReview": "2026-12-12",
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "FIRST_RECORDED",
+        "reason": "品牌官方開發名單"
+      }
+    ],
+    "legacy": null
+  },
+  {
+    "id": "LHI-ASIA-00069",
+    "region": "asia",
+    "name": "The Langham Ningbo",
+    "country": "中國大陸",
+    "city": "寧波",
+    "brand": "The Langham",
+    "group": "Langham Hospitality Group",
+    "groupVerification": "VERIFIED",
+    "propertyType": "飯店",
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "品牌目的地名單列即將開幕；年度未確認",
+    "sources": [
+      {
+        "url": "https://www.langhamhotels.com/en/hotels/destination-listing",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
+      }
+    ],
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": null,
+      "firstRecorded": "2026-12-12",
+      "lastVerified": null,
+      "lastSourceReview": "2026-12-12",
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "FIRST_RECORDED",
+        "reason": "品牌官方開發名單"
       }
     ],
     "legacy": null
