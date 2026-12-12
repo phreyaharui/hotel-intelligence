@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-12",
+  "records": 215,
+  "uniqueIds": 215,
+  "partitionCounts": {
+    "data/upcoming/taiwan.json": 11,
+    "data/upcoming/japan.json": 13,
+    "data/upcoming/korea.json": 12,
+    "data/upcoming/asia.json": 65,
+    "data/upcoming/europe.json": 39,
+    "data/upcoming/mea.json": 37,
+    "data/upcoming/americas.json": 30,
+    "data/upcoming/oceania.json": 8
+  },
+  "pending": 215,
+  "countable": 0,
+  "tests": "PASS",
+  "limitations": [
+    "Synthetic tests, not Node runtime or browser tests",
+    "No actual lifecycle transitions performed",
+    "No automated persistence or correction workflow yet"
+  ]
+}
