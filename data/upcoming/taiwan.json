@@ -1,0 +1,607 @@
+[
+  {
+    "id": "LHI-TAIWAN-00001",
+    "region": "taiwan",
+    "name": "Four Seasons Hotel Taipei",
+    "country": "台灣",
+    "city": "台北",
+    "brand": "Four Seasons",
+    "group": "Four Seasons",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2028,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://www.fourseasons.com/newopenings/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Four Seasons Hotel Taipei",
+        "台灣",
+        "台北",
+        "Four Seasons",
+        "2028",
+        "未定",
+        "https://www.fourseasons.com/newopenings/",
+        ""
+      ],
+      "official": true,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-TAIWAN-00002",
+    "region": "taiwan",
+    "name": "Signia Hilton Tainan",
+    "country": "台灣",
+    "city": "台南",
+    "brand": "Signia Hilton",
+    "group": "Hilton",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "上半年 · 344間",
+    "sources": [
+      {
+        "url": "https://hospitalityasiamedia.com/news/hilton-luxury-outlines-2027-hotel-openings-across-asia",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Signia Hilton Tainan",
+        "台灣",
+        "台南",
+        "Signia Hilton",
+        "2027",
+        "上半年 · 344間",
+        "https://hospitalityasiamedia.com/news/hilton-luxury-outlines-2027-hotel-openings-across-asia",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-TAIWAN-00003",
+    "region": "taiwan",
+    "name": "Park Hyatt Taipei",
+    "country": "台灣",
+    "city": "台北信義區",
+    "brand": "Park Hyatt",
+    "group": "Hyatt",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "目標年，178間客房",
+    "sources": [
+      {
+        "url": "https://www.tatlerasia.com/lifestyle/travel/taipei-xinyi-4-new-hotels-zh-hant",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Park Hyatt Taipei",
+        "台灣",
+        "台北信義區",
+        "Park Hyatt",
+        "2027",
+        "目標年，178間客房",
+        "https://www.tatlerasia.com/lifestyle/travel/taipei-xinyi-4-new-hotels-zh-hant",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-TAIWAN-00004",
+    "region": "taiwan",
+    "name": "Andaz Taipei",
+    "country": "台灣",
+    "city": "台北信義區",
+    "brand": "Andaz",
+    "group": "Hyatt",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "目標年，243間客房",
+    "sources": [
+      {
+        "url": "https://www.tatlerasia.com/lifestyle/travel/taipei-xinyi-4-new-hotels-zh-hant",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Andaz Taipei",
+        "台灣",
+        "台北信義區",
+        "Andaz",
+        "2027",
+        "目標年，243間客房",
+        "https://www.tatlerasia.com/lifestyle/travel/taipei-xinyi-4-new-hotels-zh-hant",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-TAIWAN-00005",
+    "region": "taiwan",
+    "name": "Andaz Taichung",
+    "country": "台灣",
+    "city": "台中",
+    "brand": "Andaz",
+    "group": "Hyatt",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://www.harpersbazaar.com/tw/life/trips/g74459792/2027-new-hotels-opening-in-taiwan/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Andaz Taichung",
+        "台灣",
+        "台中",
+        "Andaz",
+        "2027",
+        "未定",
+        "https://www.harpersbazaar.com/tw/life/trips/g74459792/2027-new-hotels-opening-in-taiwan/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-TAIWAN-00006",
+    "region": "taiwan",
+    "name": "JW Marriott Taichung",
+    "country": "台灣",
+    "city": "台中",
+    "brand": "JW Marriott",
+    "group": "Marriott International",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://www.harpersbazaar.com/tw/life/trips/g74459792/2027-new-hotels-opening-in-taiwan/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "JW Marriott Taichung",
+        "台灣",
+        "台中",
+        "JW Marriott",
+        "2027",
+        "未定",
+        "https://www.harpersbazaar.com/tw/life/trips/g74459792/2027-new-hotels-opening-in-taiwan/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-TAIWAN-00007",
+    "region": "taiwan",
+    "name": "Kempinski Taichung",
+    "country": "台灣",
+    "city": "台中",
+    "brand": "Kempinski",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://www.harpersbazaar.com/tw/life/trips/g74459792/2027-new-hotels-opening-in-taiwan/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Kempinski Taichung",
+        "台灣",
+        "台中",
+        "Kempinski",
+        "2027",
+        "未定",
+        "https://www.harpersbazaar.com/tw/life/trips/g74459792/2027-new-hotels-opening-in-taiwan/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-TAIWAN-00008",
+    "region": "taiwan",
+    "name": "Hyatt Regency Kaohsiung",
+    "country": "台灣",
+    "city": "高雄",
+    "brand": "Hyatt Regency",
+    "group": "Hyatt",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://www.harpersbazaar.com/tw/life/trips/g74459792/2027-new-hotels-opening-in-taiwan/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Hyatt Regency Kaohsiung",
+        "台灣",
+        "高雄",
+        "Hyatt Regency",
+        "2027",
+        "未定",
+        "https://www.harpersbazaar.com/tw/life/trips/g74459792/2027-new-hotels-opening-in-taiwan/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-TAIWAN-00009",
+    "region": "taiwan",
+    "name": "Capella Kenting",
+    "country": "台灣",
+    "city": "屏東墾丁",
+    "brand": "Capella",
+    "group": "Capella Hotel Group",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "2027或之後",
+    "sources": [
+      {
+        "url": "https://saostay.com/hotel-openings/country/taiwan",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Capella Kenting",
+        "台灣",
+        "屏東墾丁",
+        "Capella",
+        "TBA",
+        "2027或之後",
+        "https://saostay.com/hotel-openings/country/taiwan",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-TAIWAN-00010",
+    "region": "taiwan",
+    "name": "Marriott Taipei Twin Towers",
+    "country": "台灣",
+    "city": "台北",
+    "brand": "Marriott",
+    "group": "Marriott International",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2028,
+    "timing": "另有2029報導",
+    "sources": [
+      {
+        "url": "https://twtv.jp/taipei/new-hotels-taipei-2027/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Marriott Taipei Twin Towers",
+        "台灣",
+        "台北",
+        "Marriott",
+        "2028",
+        "另有2029報導",
+        "https://twtv.jp/taipei/new-hotels-taipei-2027/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-TAIWAN-00011",
+    "region": "taiwan",
+    "name": "Hualien Farglory Hotel, Vignette Collection",
+    "country": "台灣",
+    "city": "花蓮",
+    "brand": "Vignette Collection",
+    "group": "IHG Hotels & Resorts",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": "REBRAND",
+    "openingYear": null,
+    "timing": "品牌轉換，日期未定",
+    "sources": [
+      {
+        "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-opens-intercontinental-taipei-expanding-luxury-portfolio-in-greater-china",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Hualien Farglory Hotel, Vignette Collection",
+        "台灣",
+        "花蓮",
+        "Vignette Collection",
+        "TBA",
+        "品牌轉換，日期未定",
+        "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-opens-intercontinental-taipei-expanding-luxury-portfolio-in-greater-china",
+        "品牌轉換"
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  }
+]
