@@ -487,37 +487,52 @@
   {
     "id": "LHI-ASIA-00009",
     "region": "asia",
-    "name": "Conrad Bangkok Sukhumvit",
+    "name": "Conrad Bangkok Sukhumvit Queen’s Park",
     "country": "泰國",
     "city": "曼谷",
     "brand": "Conrad",
     "group": "Hilton",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "Q1 · 300間",
+    "timing": "Hilton 2026年12月公告：2027 Q1",
     "sources": [
       {
         "url": "https://hospitalityasiamedia.com/news/hilton-luxury-outlines-2027-hotel-openings-across-asia",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://stories.hilton.com/apac/releases/hilton-luxury-sets-the-stage-for-2027",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12",
+        "scope": "品牌及日期"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "Hilton 2026年12月公告：2027 Q1",
+        "previousYear": 2027,
+        "previousName": "Conrad Bangkok Sukhumvit"
       }
     ],
     "legacy": {
@@ -1230,20 +1245,35 @@
     "country": "泰國",
     "city": "曼谷",
     "brand": "Nobu",
-    "group": null,
-    "groupVerification": null,
-    "propertyType": null,
+    "group": "Nobu Hospitality",
+    "groupVerification": "PENDING",
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2028,
-    "timing": "預計",
+    "timing": "品牌官網確認計畫；2028來自2026-12-01開發商法說資料轉載，非品牌確認日期",
     "sources": [
       {
         "url": "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.nobuhotels.com/hotel-collection/bangkok/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12",
+        "scope": "品牌參與"
+      },
+      {
+        "url": "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf#page=2",
+        "classification": "DEVELOPER_REPORTED",
+        "verified": true,
+        "checked": "2026-12-12",
+        "scope": "開發時程",
+        "inspection": "TEXT_ONLY_SCREENSHOT_UNAVAILABLE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -1251,12 +1281,20 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "品牌官網確認計畫；2028來自2026-12-01開發商法說資料轉載，非品牌確認日期",
+        "previousYear": 2028,
+        "previousName": "Nobu Hotel Bangkok"
       }
     ],
     "legacy": {
@@ -2769,18 +2807,25 @@
     "brand": "JW Marriott",
     "group": "Marriott International",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
-    "openingYear": 2028,
-    "timing": "Q1 · 165間",
+    "openingYear": null,
+    "timing": "萬豪官方徵才確認計畫；原2028日期尚未取得足夠證據",
     "sources": [
       {
         "url": "https://www.marriott.com/en-us/marriott-brands/portfolio/openings",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://careers.marriott.com/multi-property-director-of-sales-distribution/job/P1-7702776-0",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12",
+        "scope": "飯店名稱及計畫"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -2788,12 +2833,20 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "萬豪官方徵才確認計畫；原2028日期尚未取得足夠證據",
+        "previousYear": 2028,
+        "previousName": "JW Marriott Phuket Chalong Bay"
       }
     ],
     "legacy": {
@@ -3057,18 +3110,27 @@
     "brand": "Ritz-Carlton",
     "group": "Marriott International",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2028,
-    "timing": "官方目標；原訂2027",
+    "timing": "AWC近期公告預計2028；2025年6月已開始打樁",
     "sources": [
       {
+        "url": "https://www.assetworldcorp-th.com/en/newsroom/news-activities/1119/awc-expands-awc-riverside-journey-with-thb-29-billion-new-luxury-destination-in-one-of-the-most-prime-locations-along-the-chao-phraya-river",
+        "classification": "DEVELOPER_REPORTED",
+        "verified": true,
+        "checked": "2026-12-12",
+        "scope": "日期"
+      },
+      {
         "url": "https://www.assetworldcorp-th.com/en/newsroom/news-activities/931/awc-commences-first-piling-for-the-ritz-carlton-bangkok-the-riverside-preserving-and-transforming-the-lhong-1919-riverside-heritage-destination-and-song-wat-into-a-world-class-destination",
-        "classification": null,
-        "verified": false
+        "classification": "DEVELOPER_REPORTED",
+        "verified": true,
+        "checked": "2026-12-12",
+        "scope": "工程進度"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "DEVELOPER_REPORTED",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -3076,12 +3138,20 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "AWC近期公告預計2028；2025年6月已開始打樁",
+        "previousYear": 2028,
+        "previousName": "The Ritz-Carlton Bangkok, The Riverside"
       }
     ],
     "legacy": {
@@ -3112,18 +3182,33 @@
     "brand": "Ritz-Carlton",
     "group": "Marriott International",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": "REBRAND",
     "openingYear": 2027,
-    "timing": "預計",
+    "timing": "AWC確認與Marriott簽約；2026-12-01開發時程列2027品牌轉換",
     "sources": [
       {
         "url": "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.assetworldcorp-th.com/en/newsroom/news-activities/590/awc-signs-agreement-with-marriott-international-to-launch-the-ritz-carlton-phuket-creating-a-new-benchmark-in-luxury-hospitality-on-the-island",
+        "classification": "DEVELOPER_REPORTED",
+        "verified": true,
+        "checked": "2026-12-12",
+        "scope": "簽約"
+      },
+      {
+        "url": "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf#page=2",
+        "classification": "DEVELOPER_REPORTED",
+        "verified": true,
+        "checked": "2026-12-12",
+        "scope": "開發時程",
+        "inspection": "TEXT_ONLY_SCREENSHOT_UNAVAILABLE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "DEVELOPER_REPORTED",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -3131,12 +3216,20 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "AWC確認與Marriott簽約；2026-12-01開發時程列2027品牌轉換",
+        "previousYear": 2027,
+        "previousName": "The Ritz-Carlton Phuket Resort and Spa"
       }
     ],
     "legacy": {
@@ -3161,24 +3254,39 @@
   {
     "id": "LHI-ASIA-00055",
     "region": "asia",
-    "name": "The Hotel Plaza Athénée Bangkok",
+    "name": "Plaza Athénée Nobu Hotel & Spa Bangkok",
     "country": "泰國",
     "city": "曼谷",
-    "brand": "Plaza Athénée",
-    "group": "Dorchester Collection",
+    "brand": "Plaza Athénée Nobu",
+    "group": "Nobu Hospitality",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2028,
-    "timing": "預計",
+    "timing": "Nobu官網確認與Plaza Athénée合作；2028為開發時程",
     "sources": [
       {
         "url": "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.nobuhotels.com/hotel-collection/plaza-athenee-nobu-hotel-bangkok/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12",
+        "scope": "品牌參與"
+      },
+      {
+        "url": "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf#page=2",
+        "classification": "DEVELOPER_REPORTED",
+        "verified": true,
+        "checked": "2026-12-12",
+        "scope": "開發時程",
+        "inspection": "TEXT_ONLY_SCREENSHOT_UNAVAILABLE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -3186,12 +3294,20 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "Nobu官網確認與Plaza Athénée合作；2028為開發時程",
+        "previousYear": 2028,
+        "previousName": "The Hotel Plaza Athénée Bangkok"
       }
     ],
     "legacy": {
@@ -3220,33 +3336,56 @@
     "country": "泰國",
     "city": "曼谷",
     "brand": "Okura",
-    "group": null,
-    "groupVerification": null,
-    "propertyType": null,
+    "group": "Okura Nikko Hotels",
+    "groupVerification": "PENDING",
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2028,
-    "timing": "預計",
+    "timing": "大倉2025-01-07公告及2026-12-01開發時程均列2028",
     "sources": [
       {
         "url": "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.hotelokuramanila.com/pressroom/hotel-okura-and-asset-world-corporation-to-open-ryokan-style-accommodations-in-chiang-mai-and-bangkok-in-2028",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12",
+        "scope": "簽約及日期"
+      },
+      {
+        "url": "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf#page=2",
+        "classification": "DEVELOPER_REPORTED",
+        "verified": true,
+        "checked": "2026-12-12",
+        "scope": "開發時程",
+        "inspection": "TEXT_ONLY_SCREENSHOT_UNAVAILABLE"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "大倉2025-01-07公告及2026-12-01開發時程均列2028",
+        "previousYear": 2028,
+        "previousName": "The Okura Prestige Sukhumvit Bangkok Hotel and Spa"
       }
     ],
     "legacy": {
@@ -3275,20 +3414,35 @@
     "country": "泰國",
     "city": "清邁",
     "brand": "Okura",
-    "group": null,
-    "groupVerification": null,
-    "propertyType": null,
+    "group": "Okura Nikko Hotels",
+    "groupVerification": "PENDING",
+    "propertyType": "度假村",
     "openingKind": null,
-    "openingYear": 2029,
-    "timing": "預計",
+    "openingYear": null,
+    "timing": "大倉2025-01-07公告列2028；2026-12-01開發時程改列2029，待確認",
     "sources": [
       {
         "url": "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.hotelokuramanila.com/pressroom/hotel-okura-and-asset-world-corporation-to-open-ryokan-style-accommodations-in-chiang-mai-and-bangkok-in-2028",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12",
+        "scope": "品牌及原日期"
+      },
+      {
+        "url": "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf#page=2",
+        "classification": "DEVELOPER_REPORTED",
+        "verified": true,
+        "checked": "2026-12-12",
+        "scope": "更新開發時程",
+        "inspection": "TEXT_ONLY_SCREENSHOT_UNAVAILABLE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -3296,12 +3450,20 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "大倉2025-01-07公告列2028；2026-12-01開發時程改列2029，待確認",
+        "previousYear": 2029,
+        "previousName": "Okura Resort Chiang Mai"
       }
     ],
     "legacy": {
@@ -3332,18 +3494,26 @@
     "brand": "Banyan Tree",
     "group": null,
     "groupVerification": null,
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
     "openingYear": 2030,
-    "timing": "預計",
+    "timing": "2026-12-01開發商法說資料轉載列2030，品牌未確認日期",
     "sources": [
       {
         "url": "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf#page=2",
+        "classification": "DEVELOPER_REPORTED",
+        "verified": true,
+        "checked": "2026-12-12",
+        "scope": "開發時程",
+        "inspection": "TEXT_ONLY_SCREENSHOT_UNAVAILABLE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "DEVELOPER_REPORTED",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -3351,12 +3521,20 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "2026-12-01開發商法說資料轉載列2030，品牌未確認日期",
+        "previousYear": 2030,
+        "previousName": "Banyan Tree Jomtien Pattaya"
       }
     ],
     "legacy": {
@@ -3387,18 +3565,33 @@
     "brand": "InterContinental",
     "group": "IHG Hotels & Resorts",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2030,
-    "timing": "預計",
+    "timing": "IHG 2021簽約公告確認計畫；2030來自2026-12-01開發時程",
     "sources": [
       {
         "url": "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2021/intercontinental-chinatown-bangkok",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12",
+        "scope": "品牌參與"
+      },
+      {
+        "url": "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf#page=2",
+        "classification": "DEVELOPER_REPORTED",
+        "verified": true,
+        "checked": "2026-12-12",
+        "scope": "開發時程",
+        "inspection": "TEXT_ONLY_SCREENSHOT_UNAVAILABLE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -3406,12 +3599,20 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "IHG 2021簽約公告確認計畫；2030來自2026-12-01開發時程",
+        "previousYear": 2030,
+        "previousName": "InterContinental Bangkok Chinatown"
       }
     ],
     "legacy": {
@@ -3436,24 +3637,33 @@
   {
     "id": "LHI-ASIA-00060",
     "region": "asia",
-    "name": "Pathom House, Bangkok, a Luxury Collection Hotel",
+    "name": "Pathom House, Bangkok",
     "country": "泰國",
     "city": "曼谷",
-    "brand": "Luxury Collection",
-    "group": "Marriott International",
+    "brand": "Pathom House",
+    "group": "Pathom House",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "精品飯店",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "Q3 · 122間",
+    "timing": "萬豪名單列2027 Q3；One Bangkok 2026-11-23公告以Pathom House開幕、由萬豪管理，預計2032初加入Luxury Collection",
     "sources": [
       {
         "url": "https://www.marriott.com/marriott-brands/portfolio/openings",
-        "classification": null,
-        "verified": false
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12",
+        "scope": "日期及管理品牌名單"
+      },
+      {
+        "url": "https://www.onebangkok.com/en/press-media/pathom-house/",
+        "classification": "DEVELOPER_REPORTED",
+        "verified": true,
+        "checked": "2026-12-12",
+        "scope": "分階段品牌安排"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -3461,12 +3671,20 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "萬豪名單列2027 Q3；One Bangkok 2026-11-23公告以Pathom House開幕、由萬豪管理，預計2032初加入Luxury Collection",
+        "previousYear": 2027,
+        "previousName": "Pathom House, Bangkok, a Luxury Collection Hotel"
       }
     ],
     "legacy": {
@@ -3486,7 +3704,8 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
-    }
+    },
+    "affiliation": "Marriott International 管理；預計2032加入 The Luxury Collection"
   },
   {
     "id": "LHI-ASIA-00061",
