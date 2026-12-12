@@ -8,31 +8,39 @@
     "brand": "Four Seasons",
     "group": "Four Seasons",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2028,
-    "timing": "未定",
+    "timing": "官方預計2028年",
     "sources": [
       {
         "url": "https://www.fourseasons.com/newopenings/",
-        "classification": null,
-        "verified": false
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "官方預計2028年",
+        "previousYear": "2028"
       }
     ],
     "legacy": {
@@ -63,31 +71,50 @@
     "brand": "Signia Hilton",
     "group": "Hilton",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "上半年 · 344間",
+    "timing": "官方專頁3月、部分官方列表5月；月份待確認",
     "sources": [
       {
         "url": "https://hospitalityasiamedia.com/news/hilton-luxury-outlines-2027-hotel-openings-across-asia",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.hilton.com/en/hotels/tnnsasa-signia-tainan/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
+      },
+      {
+        "url": "https://www.hilton.com/en/locations/taiwan/tainan-city/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
     "lifecycle": "REVIEW",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "官方專頁3月、部分官方列表5月；月份待確認",
+        "previousYear": "2027"
       }
     ],
     "legacy": {
@@ -118,18 +145,30 @@
     "brand": "Park Hyatt",
     "group": "Hyatt",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "目標年，178間客房",
+    "timing": "品牌列入開發名單；2027為媒體預估",
     "sources": [
       {
         "url": "https://www.tatlerasia.com/lifestyle/travel/taipei-xinyi-4-new-hotels-zh-hant",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.hyatt.com/development/explore-hotels/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
+      },
+      {
+        "url": "https://www.harpersbazaar.com/tw/life/trips/g74459792/2027-new-hotels-opening-in-taiwan/",
+        "classification": "MEDIA_REPORTED",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -137,12 +176,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "品牌列入開發名單；2027為媒體預估",
+        "previousYear": "2027"
       }
     ],
     "legacy": {
@@ -173,18 +219,30 @@
     "brand": "Andaz",
     "group": "Hyatt",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "目標年，243間客房",
+    "timing": "品牌列入開發名單；2027為媒體預估",
     "sources": [
       {
         "url": "https://www.tatlerasia.com/lifestyle/travel/taipei-xinyi-4-new-hotels-zh-hant",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.hyatt.com/development/explore-hotels/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
+      },
+      {
+        "url": "https://www.harpersbazaar.com/tw/life/trips/g74459792/2027-new-hotels-opening-in-taiwan/",
+        "classification": "MEDIA_REPORTED",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -192,12 +250,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "品牌列入開發名單；2027為媒體預估",
+        "previousYear": "2027"
       }
     ],
     "legacy": {
@@ -228,18 +293,30 @@
     "brand": "Andaz",
     "group": "Hyatt",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
-    "openingYear": 2027,
-    "timing": "未定",
+    "openingYear": null,
+    "timing": "品牌確認開發中；開幕年度待確認",
     "sources": [
       {
         "url": "https://www.harpersbazaar.com/tw/life/trips/g74459792/2027-new-hotels-opening-in-taiwan/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.hyatt.com/development/explore-hotels/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
+      },
+      {
+        "url": "https://www.hyatt.com/development/explore-hotels/map",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -247,12 +324,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "品牌確認開發中；開幕年度待確認",
+        "previousYear": "2027"
       }
     ],
     "legacy": {
@@ -283,18 +367,19 @@
     "brand": "JW Marriott",
     "group": "Marriott International",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "未定",
+    "timing": "媒體預估2027年",
     "sources": [
       {
         "url": "https://www.harpersbazaar.com/tw/life/trips/g74459792/2027-new-hotels-opening-in-taiwan/",
-        "classification": null,
-        "verified": false
+        "classification": "MEDIA_REPORTED",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "MEDIA_REPORTED",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -302,12 +387,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "媒體預估2027年",
+        "previousYear": "2027"
       }
     ],
     "legacy": {
@@ -338,18 +430,19 @@
     "brand": "Kempinski",
     "group": null,
     "groupVerification": null,
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "未定",
+    "timing": "媒體預估2027年底",
     "sources": [
       {
         "url": "https://www.harpersbazaar.com/tw/life/trips/g74459792/2027-new-hotels-opening-in-taiwan/",
-        "classification": null,
-        "verified": false
+        "classification": "MEDIA_REPORTED",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "MEDIA_REPORTED",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -357,12 +450,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "媒體預估2027年底",
+        "previousYear": "2027"
       }
     ],
     "legacy": {
@@ -393,18 +493,25 @@
     "brand": "Hyatt Regency",
     "group": "Hyatt",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "未定",
+    "timing": "品牌列入開發名單；2027為媒體預估",
     "sources": [
       {
+        "url": "https://www.hyatt.com/development/explore-hotels/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
+      },
+      {
         "url": "https://www.harpersbazaar.com/tw/life/trips/g74459792/2027-new-hotels-opening-in-taiwan/",
-        "classification": null,
-        "verified": false
+        "classification": "MEDIA_REPORTED",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -412,12 +519,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "品牌列入開發名單；2027為媒體預估",
+        "previousYear": "2027"
       }
     ],
     "legacy": {
@@ -450,29 +564,42 @@
     "groupVerification": "PENDING",
     "propertyType": null,
     "openingKind": null,
-    "openingYear": null,
-    "timing": "2027或之後",
+    "openingYear": 2029,
+    "timing": "品牌官網預計2029年",
     "sources": [
       {
         "url": "https://saostay.com/hotel-openings/country/taiwan",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://capellahotels.com/en",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "品牌官網預計2029年",
+        "previousYear": "TBA"
       }
     ],
     "legacy": {
@@ -497,24 +624,30 @@
   {
     "id": "LHI-TAIWAN-00010",
     "region": "taiwan",
-    "name": "Marriott Taipei Twin Towers",
+    "name": "Taipei Twins hotel (brand TBA)",
     "country": "台灣",
     "city": "台北",
-    "brand": "Marriott",
+    "brand": null,
     "group": "Marriott International",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
-    "openingYear": 2028,
-    "timing": "另有2029報導",
+    "openingYear": null,
+    "timing": "媒體報導萬豪集團進駐，實際品牌、奢華定位及飯店開幕年度待確認",
     "sources": [
       {
         "url": "https://twtv.jp/taipei/new-hotels-taipei-2027/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.bella.tw/articles/travel%26foodies/55822/marriott-taipeitwins-hotel",
+        "classification": "MEDIA_REPORTED",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "MEDIA_REPORTED",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -522,12 +655,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "媒體報導萬豪集團進駐，實際品牌、奢華定位及飯店開幕年度待確認",
+        "previousYear": "2028"
       }
     ],
     "legacy": {
@@ -558,18 +698,24 @@
     "brand": "Vignette Collection",
     "group": "IHG Hotels & Resorts",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": "REBRAND",
-    "openingYear": null,
-    "timing": "品牌轉換，日期未定",
+    "openingYear": 2026,
+    "timing": "官方預計2026年第4季品牌轉換，實際日期待確認",
     "sources": [
       {
         "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-opens-intercontinental-taipei-expanding-luxury-portfolio-in-greater-china",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.ihg.com/vignettecollection/hotels/us/en/hualien/hunbo/hoteldetail",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-12"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -577,12 +723,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-12"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "SOURCE_REVIEW",
+        "reason": "官方預計2026年第4季品牌轉換，實際日期待確認",
+        "previousYear": "TBA"
       }
     ],
     "legacy": {
