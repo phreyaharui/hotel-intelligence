@@ -1,0 +1,2042 @@
+[
+  {
+    "id": "LHI-MEA-00001",
+    "region": "mea",
+    "name": "Four Seasons Hotel Madinah",
+    "country": "沙烏地阿拉伯",
+    "city": "麥地那",
+    "brand": "Four Seasons",
+    "group": "Four Seasons",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "年中",
+    "sources": [
+      {
+        "url": "https://www.fourseasons.com/newopenings/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Four Seasons Hotel Madinah",
+        "沙烏地阿拉伯",
+        "麥地那",
+        "Four Seasons",
+        "2027",
+        "年中",
+        "https://www.fourseasons.com/newopenings/",
+        ""
+      ],
+      "official": true,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-MEA-00002",
+    "region": "mea",
+    "name": "Four Seasons Hotel and Private Residences Jeddah",
+    "country": "沙烏地阿拉伯",
+    "city": "吉達",
+    "brand": "Four Seasons",
+    "group": "Four Seasons",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "年底",
+    "sources": [
+      {
+        "url": "https://www.fourseasons.com/newopenings/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Four Seasons Hotel and Private Residences Jeddah",
+        "沙烏地阿拉伯",
+        "吉達",
+        "Four Seasons",
+        "2027",
+        "年底",
+        "https://www.fourseasons.com/newopenings/",
+        ""
+      ],
+      "official": true,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-MEA-00003",
+    "region": "mea",
+    "name": "Four Seasons Hotel Diriyah",
+    "country": "沙烏地阿拉伯",
+    "city": "Diriyah",
+    "brand": "Four Seasons",
+    "group": "Four Seasons",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2028,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://www.fourseasons.com/newopenings/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Four Seasons Hotel Diriyah",
+        "沙烏地阿拉伯",
+        "Diriyah",
+        "Four Seasons",
+        "2028",
+        "未定",
+        "https://www.fourseasons.com/newopenings/",
+        ""
+      ],
+      "official": true,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-MEA-00004",
+    "region": "mea",
+    "name": "Four Seasons Resort NEOM at Sindalah",
+    "country": "沙烏地阿拉伯",
+    "city": "Sindalah",
+    "brand": "Four Seasons",
+    "group": "Four Seasons",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2028,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://www.fourseasons.com/newopenings/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Four Seasons Resort NEOM at Sindalah",
+        "沙烏地阿拉伯",
+        "Sindalah",
+        "Four Seasons",
+        "2028",
+        "未定",
+        "https://www.fourseasons.com/newopenings/",
+        ""
+      ],
+      "official": true,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-MEA-00005",
+    "region": "mea",
+    "name": "Four Seasons Resort Ajman at Al Zorah",
+    "country": "阿聯酋",
+    "city": "Ajman",
+    "brand": "Four Seasons",
+    "group": "Four Seasons",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2028,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://www.fourseasons.com/newopenings/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Four Seasons Resort Ajman at Al Zorah",
+        "阿聯酋",
+        "Ajman",
+        "Four Seasons",
+        "2028",
+        "未定",
+        "https://www.fourseasons.com/newopenings/",
+        ""
+      ],
+      "official": true,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-MEA-00006",
+    "region": "mea",
+    "name": "Four Seasons Resort and Residences Ras Al Khaimah at Mina",
+    "country": "阿聯酋",
+    "city": "Ras Al Khaimah",
+    "brand": "Four Seasons",
+    "group": "Four Seasons",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2030,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://www.fourseasons.com/newopenings/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Four Seasons Resort and Residences Ras Al Khaimah at Mina",
+        "阿聯酋",
+        "Ras Al Khaimah",
+        "Four Seasons",
+        "2030",
+        "未定",
+        "https://www.fourseasons.com/newopenings/",
+        ""
+      ],
+      "official": true,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-MEA-00007",
+    "region": "mea",
+    "name": "Regent Jeddah Corniche",
+    "country": "沙烏地阿拉伯",
+    "city": "吉達",
+    "brand": "Regent",
+    "group": "IHG Hotels & Resorts",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://thenewgrand.com/most-anticipated/2027/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Regent Jeddah Corniche",
+        "沙烏地阿拉伯",
+        "吉達",
+        "Regent",
+        "2027",
+        "未定",
+        "https://thenewgrand.com/most-anticipated/2027/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-MEA-00008",
+    "region": "mea",
+    "name": "1 Hotel Diriyah",
+    "country": "沙烏地阿拉伯",
+    "city": "Diriyah",
+    "brand": "1 Hotels",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://thenewgrand.com/most-anticipated/2027/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "1 Hotel Diriyah",
+        "沙烏地阿拉伯",
+        "Diriyah",
+        "1 Hotels",
+        "2027",
+        "未定",
+        "https://thenewgrand.com/most-anticipated/2027/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-MEA-00009",
+    "region": "mea",
+    "name": "Address Diriyah",
+    "country": "沙烏地阿拉伯",
+    "city": "Diriyah",
+    "brand": "Address",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2028,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://thenewgrand.com/most-anticipated/2028/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Address Diriyah",
+        "沙烏地阿拉伯",
+        "Diriyah",
+        "Address",
+        "2028",
+        "未定",
+        "https://thenewgrand.com/most-anticipated/2028/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-MEA-00010",
+    "region": "mea",
+    "name": "Baccarat Hotel Dubai",
+    "country": "阿聯酋",
+    "city": "杜拜",
+    "brand": "Baccarat",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://www.privata.travel/privatalist/the-openings-list-2026-2028",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Baccarat Hotel Dubai",
+        "阿聯酋",
+        "杜拜",
+        "Baccarat",
+        "TBA",
+        "未定",
+        "https://www.privata.travel/privatalist/the-openings-list-2026-2028",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-MEA-00011",
+    "region": "mea",
+    "name": "Rosewood Diriyah",
+    "country": "沙烏地阿拉伯",
+    "city": "Diriyah",
+    "brand": "Rosewood",
+    "group": "Rosewood Hotel Group",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://www.privata.travel/privatalist/the-openings-list-2026-2028",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Rosewood Diriyah",
+        "沙烏地阿拉伯",
+        "Diriyah",
+        "Rosewood",
+        "TBA",
+        "未定",
+        "https://www.privata.travel/privatalist/the-openings-list-2026-2028",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-11"
+    }
+  },
+  {
+    "id": "LHI-MEA-00012",
+    "region": "mea",
+    "name": "Six Senses Wadi Safar",
+    "country": "沙烏地阿拉伯",
+    "city": "Diriyah",
+    "brand": "Six Senses",
+    "group": "IHG Hotels & Resorts",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "年底",
+    "sources": [
+      {
+        "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Six Senses Wadi Safar",
+        "沙烏地阿拉伯",
+        "Diriyah",
+        "Six Senses",
+        "2027",
+        "年底",
+        "https://theluxuryofattention.com/luxury-hotel-openings/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-MEA-00013",
+    "region": "mea",
+    "name": "Amansamar",
+    "country": "沙烏地阿拉伯",
+    "city": "Wadi Safar",
+    "brand": "Aman",
+    "group": "Aman Group",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Amansamar",
+        "沙烏地阿拉伯",
+        "Wadi Safar",
+        "Aman",
+        "2027",
+        "未定",
+        "https://theluxuryofattention.com/luxury-hotel-openings/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-MEA-00014",
+    "region": "mea",
+    "name": "Baccarat Hotel & Residences Diriyah",
+    "country": "沙烏地阿拉伯",
+    "city": "Diriyah",
+    "brand": "Baccarat",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Baccarat Hotel & Residences Diriyah",
+        "沙烏地阿拉伯",
+        "Diriyah",
+        "Baccarat",
+        "2027",
+        "未定",
+        "https://theluxuryofattention.com/luxury-hotel-openings/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-MEA-00015",
+    "region": "mea",
+    "name": "Capella Diriyah",
+    "country": "沙烏地阿拉伯",
+    "city": "Diriyah",
+    "brand": "Capella",
+    "group": "Capella Hotel Group",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Capella Diriyah",
+        "沙烏地阿拉伯",
+        "Diriyah",
+        "Capella",
+        "2027",
+        "未定",
+        "https://theluxuryofattention.com/luxury-hotel-openings/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-MEA-00016",
+    "region": "mea",
+    "name": "Corinthia Riyadh",
+    "country": "沙烏地阿拉伯",
+    "city": "Riyadh",
+    "brand": "Corinthia",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Corinthia Riyadh",
+        "沙烏地阿拉伯",
+        "Riyadh",
+        "Corinthia",
+        "2027",
+        "未定",
+        "https://theluxuryofattention.com/luxury-hotel-openings/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-MEA-00017",
+    "region": "mea",
+    "name": "The Chedi Trojena",
+    "country": "沙烏地阿拉伯",
+    "city": "Trojena",
+    "brand": "Chedi",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2028,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "The Chedi Trojena",
+        "沙烏地阿拉伯",
+        "Trojena",
+        "Chedi",
+        "2028",
+        "未定",
+        "https://theluxuryofattention.com/luxury-hotel-openings/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-MEA-00018",
+    "region": "mea",
+    "name": "Chedi Soudah Peaks",
+    "country": "沙烏地阿拉伯",
+    "city": "Soudah",
+    "brand": "Chedi",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2030,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Chedi Soudah Peaks",
+        "沙烏地阿拉伯",
+        "Soudah",
+        "Chedi",
+        "2030",
+        "未定",
+        "https://theluxuryofattention.com/luxury-hotel-openings/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-MEA-00019",
+    "region": "mea",
+    "name": "Oberoi Sukoonvilas",
+    "country": "沙烏地阿拉伯",
+    "city": "Wadi Safar",
+    "brand": "Oberoi",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "Q1",
+    "sources": [
+      {
+        "url": "https://thenewgrand.com/hotels/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Oberoi Sukoonvilas",
+        "沙烏地阿拉伯",
+        "Wadi Safar",
+        "Oberoi",
+        "2027",
+        "Q1",
+        "https://thenewgrand.com/hotels/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-MEA-00020",
+    "region": "mea",
+    "name": "Andaz Jaumur Marina",
+    "country": "沙烏地阿拉伯",
+    "city": "Jaumur",
+    "brand": "Andaz",
+    "group": "Hyatt",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://thenewgrand.com/hotels/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Andaz Jaumur Marina",
+        "沙烏地阿拉伯",
+        "Jaumur",
+        "Andaz",
+        "2027",
+        "未定",
+        "https://thenewgrand.com/hotels/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-MEA-00021",
+    "region": "mea",
+    "name": "Clinique La Prairie AMAALA",
+    "country": "沙烏地阿拉伯",
+    "city": "AMAALA",
+    "brand": "Clinique La Prairie",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://thenewgrand.com/hotels/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Clinique La Prairie AMAALA",
+        "沙烏地阿拉伯",
+        "AMAALA",
+        "Clinique La Prairie",
+        "2027",
+        "未定",
+        "https://thenewgrand.com/hotels/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-MEA-00022",
+    "region": "mea",
+    "name": "Four Seasons Cairo Capital",
+    "country": "埃及",
+    "city": "Madinaty",
+    "brand": "Four Seasons",
+    "group": "Four Seasons",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://thenewgrand.com/hotels/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Four Seasons Cairo Capital",
+        "埃及",
+        "Madinaty",
+        "Four Seasons",
+        "2027",
+        "未定",
+        "https://thenewgrand.com/hotels/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-MEA-00023",
+    "region": "mea",
+    "name": "Four Seasons Hotel Luxor",
+    "country": "埃及",
+    "city": "Luxor",
+    "brand": "Four Seasons",
+    "group": "Four Seasons",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://thenewgrand.com/hotels/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Four Seasons Hotel Luxor",
+        "埃及",
+        "Luxor",
+        "Four Seasons",
+        "2027",
+        "未定",
+        "https://thenewgrand.com/hotels/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-MEA-00024",
+    "region": "mea",
+    "name": "Mandarin Oriental Winter Palace",
+    "country": "埃及",
+    "city": "Luxor",
+    "brand": "Mandarin Oriental",
+    "group": "Mandarin Oriental",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://thenewgrand.com/hotels/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Mandarin Oriental Winter Palace",
+        "埃及",
+        "Luxor",
+        "Mandarin Oriental",
+        "2027",
+        "未定",
+        "https://thenewgrand.com/hotels/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-MEA-00025",
+    "region": "mea",
+    "name": "Mandarin Oriental Old Cataract",
+    "country": "埃及",
+    "city": "Aswan",
+    "brand": "Mandarin Oriental",
+    "group": "Mandarin Oriental",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "07",
+    "sources": [
+      {
+        "url": "https://thenewgrand.com/hotels/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Mandarin Oriental Old Cataract",
+        "埃及",
+        "Aswan",
+        "Mandarin Oriental",
+        "2027",
+        "07",
+        "https://thenewgrand.com/hotels/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-MEA-00026",
+    "region": "mea",
+    "name": "Park Hyatt Jaumur",
+    "country": "沙烏地阿拉伯",
+    "city": "Jaumur",
+    "brand": "Park Hyatt",
+    "group": "Hyatt",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://thenewgrand.com/hotels/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Park Hyatt Jaumur",
+        "沙烏地阿拉伯",
+        "Jaumur",
+        "Park Hyatt",
+        "2027",
+        "未定",
+        "https://thenewgrand.com/hotels/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-MEA-00027",
+    "region": "mea",
+    "name": "The Okura Resort Muscat",
+    "country": "阿曼",
+    "city": "Muscat",
+    "brand": "Okura",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://thenewgrand.com/hotels/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "The Okura Resort Muscat",
+        "阿曼",
+        "Muscat",
+        "Okura",
+        "2027",
+        "未定",
+        "https://thenewgrand.com/hotels/",
+        ""
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-MEA-00028",
+    "region": "mea",
+    "name": "Vestige Xaudum",
+    "country": "納米比亞",
+    "city": "Khaudum National Park",
+    "brand": "Vestige Collection",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "3月15日 · 6間套房",
+    "sources": [
+      {
+        "url": "https://jameshenri.com/hotels/openings/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Vestige Xaudum",
+        "納米比亞",
+        "Khaudum National Park",
+        "Vestige Collection",
+        "2027",
+        "3月15日 · 6間套房",
+        "https://jameshenri.com/hotels/openings/",
+        "Luxury Lodge"
+      ],
+      "official": false,
+      "profile": "Vestige Collection 旗下小型自然度假旅宿，位於卡拉哈里沙丘地區；正式星級及業主待查證。",
+      "links": [
+        [
+          "情報來源",
+          "https://jameshenri.com/hotels/openings/"
+        ]
+      ],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-MEA-00029",
+    "region": "mea",
+    "name": "Four Seasons Resort Zanzibar",
+    "country": "坦尚尼亞",
+    "city": "桑給巴爾",
+    "brand": "Four Seasons",
+    "group": "Four Seasons",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "年底",
+    "sources": [
+      {
+        "url": "https://www.fourseasons.com/newopenings/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Four Seasons Resort Zanzibar",
+        "坦尚尼亞",
+        "桑給巴爾",
+        "Four Seasons",
+        "2027",
+        "年底",
+        "https://www.fourseasons.com/newopenings/",
+        ""
+      ],
+      "official": true,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-MEA-00030",
+    "region": "mea",
+    "name": "Raffles Diriyah",
+    "country": "沙烏地阿拉伯",
+    "city": "Diriyah",
+    "brand": "Raffles",
+    "group": "Accor",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://www.raffles.com/opening-soon/",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Raffles Diriyah",
+        "沙烏地阿拉伯",
+        "Diriyah",
+        "Raffles",
+        "2027",
+        "未定",
+        "https://www.raffles.com/opening-soon/",
+        ""
+      ],
+      "official": true,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-MEA-00031",
+    "region": "mea",
+    "name": "Casa Alba Casablanca",
+    "country": "摩洛哥",
+    "city": "卡薩布蘭卡",
+    "brand": "LXR Hotels & Resorts",
+    "group": "Hilton",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "未定",
+    "sources": [
+      {
+        "url": "https://stories.hilton.com/emea/releases/hilton-luxury-sets-the-stage-for-2027",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Casa Alba Casablanca",
+        "摩洛哥",
+        "卡薩布蘭卡",
+        "LXR Hotels & Resorts",
+        "2027",
+        "未定",
+        "https://stories.hilton.com/emea/releases/hilton-luxury-sets-the-stage-for-2027",
+        ""
+      ],
+      "official": true,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-MEA-00032",
+    "region": "mea",
+    "name": "Singita Elela",
+    "country": "波札那",
+    "city": "Okavango Delta",
+    "brand": "Singita",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "",
+    "sources": [
+      {
+        "url": "https://www.cntraveler.com/story/safari-openings-of-2027",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Singita Elela",
+        "波札那",
+        "Okavango Delta",
+        "Singita",
+        "2027",
+        "",
+        "https://www.cntraveler.com/story/safari-openings-of-2027",
+        "奢華野生動物旅宿"
+      ],
+      "official": false,
+      "profile": "Singita 專營非洲高端自然保育旅宿。",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-MEA-00033",
+    "region": "mea",
+    "name": "Khensani River Lodge",
+    "country": "南非",
+    "city": "Mala Mala",
+    "brand": "Khensani River Lodge",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "",
+    "sources": [
+      {
+        "url": "https://www.cntraveler.com/story/safari-openings-of-2027",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Khensani River Lodge",
+        "南非",
+        "Mala Mala",
+        "Khensani River Lodge",
+        "2027",
+        "",
+        "https://www.cntraveler.com/story/safari-openings-of-2027",
+        "奢華野生動物旅宿"
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-MEA-00034",
+    "region": "mea",
+    "name": "Musesenji River Camp",
+    "country": "尚比亞",
+    "city": "Musesenji River",
+    "brand": "Musesenji River Camp",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "",
+    "sources": [
+      {
+        "url": "https://www.cntraveler.com/story/safari-openings-of-2027",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Musesenji River Camp",
+        "尚比亞",
+        "Musesenji River",
+        "Musesenji River Camp",
+        "2027",
+        "",
+        "https://www.cntraveler.com/story/safari-openings-of-2027",
+        "精品野生動物營地"
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-MEA-00035",
+    "region": "mea",
+    "name": "Gorongosa Expedition Camp",
+    "country": "莫三比克",
+    "city": "Gorongosa",
+    "brand": "Gorongosa Expedition Camp",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "",
+    "sources": [
+      {
+        "url": "https://www.cntraveler.com/story/safari-openings-of-2027",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Gorongosa Expedition Camp",
+        "莫三比克",
+        "Gorongosa",
+        "Gorongosa Expedition Camp",
+        "2027",
+        "",
+        "https://www.cntraveler.com/story/safari-openings-of-2027",
+        "野生動物營地"
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-MEA-00036",
+    "region": "mea",
+    "name": "Shompole",
+    "country": "肯亞",
+    "city": "Shompole",
+    "brand": "Shompole",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": "REOPEN",
+    "openingYear": 2027,
+    "timing": "",
+    "sources": [
+      {
+        "url": "https://www.cntraveler.com/story/safari-openings-of-2027",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Shompole",
+        "肯亞",
+        "Shompole",
+        "Shompole",
+        "2027",
+        "",
+        "https://www.cntraveler.com/story/safari-openings-of-2027",
+        "重新開幕"
+      ],
+      "official": false,
+      "profile": "",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  },
+  {
+    "id": "LHI-MEA-00037",
+    "region": "mea",
+    "name": "Ngorongoro Explorer Lodge",
+    "country": "坦尚尼亞",
+    "city": "Ngorongoro",
+    "brand": "Elewana Collection",
+    "group": null,
+    "groupVerification": null,
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "6月",
+    "sources": [
+      {
+        "url": "https://www.hospitalitynet.org/africa/announcements/pipeline",
+        "classification": null,
+        "verified": false
+      }
+    ],
+    "sourceStatus": null,
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": "2026-12-12",
+      "firstRecorded": null,
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "MIGRATED_FROM_V19"
+      }
+    ],
+    "legacy": {
+      "row": [
+        "Ngorongoro Explorer Lodge",
+        "坦尚尼亞",
+        "Ngorongoro",
+        "Elewana Collection",
+        "2027",
+        "6月",
+        "https://www.hospitalitynet.org/africa/announcements/pipeline",
+        "奢華旅宿"
+      ],
+      "official": false,
+      "profile": "Elewana Collection 專營東非精品野生動物旅宿。",
+      "links": [],
+      "progress": "",
+      "risk": "",
+      "checked": "2026-12-12"
+    }
+  }
+]
