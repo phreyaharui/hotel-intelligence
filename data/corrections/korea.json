@@ -74,6 +74,82 @@
         "checked": "2026-12-12"
       },
       "exclusionReason": "NON_LODGING"
+    },
+    {
+      "id": "LHI-KOREA-00004",
+      "region": "korea",
+      "name": "Janu Jeju",
+      "country": "韓國",
+      "city": "濟州涯月",
+      "brand": "Janu",
+      "group": "Aman Group",
+      "groupVerification": "PENDING",
+      "propertyType": null,
+      "openingKind": null,
+      "openingYear": null,
+      "timing": "2024年媒體報導濟州計畫，品牌未明列地點及開幕年度；與韓國未定址項目可能重疊",
+      "sources": [
+        {
+          "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654455#page=3",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://m.mk.co.kr/news/culture/11114564",
+          "classification": "MEDIA_REPORTED",
+          "verified": true,
+          "checked": "2026-12-12"
+        }
+      ],
+      "sourceStatus": "MEDIA_REPORTED",
+      "verificationStatus": "PENDING",
+      "lifecycle": "REVIEW",
+      "dates": {
+        "migrated": "2026-12-12",
+        "firstRecorded": null,
+        "lastVerified": null,
+        "lastMaterialProgress": null,
+        "archived": null,
+        "lastSourceReview": "2026-12-12"
+      },
+      "history": [
+        {
+          "date": "2026-12-12",
+          "event": "MIGRATED_FROM_V19"
+        },
+        {
+          "date": "2026-12-12",
+          "event": "SOURCE_REVIEW",
+          "reason": "2024年媒體報導濟州計畫，品牌未明列地點及開幕年度；與韓國未定址項目可能重疊",
+          "previousYear": 2027
+        },
+        {
+          "date": "2026-12-12",
+          "event": "EXCLUDED_FROM_INDEX",
+          "reason": "疑似重複，非確認為同一計畫；保留待複查",
+          "relatedId": "LHI-KOREA-00003"
+        }
+      ],
+      "legacy": {
+        "row": [
+          "Janu Jeju",
+          "韓國",
+          "濟州涯月",
+          "Janu",
+          "2027",
+          "下半年 · 計畫階段",
+          "https://consensus.hankyung.com/analysis/downpdf?report_idx=654455#page=3",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-12"
+      },
+      "possibleDuplicateOf": "LHI-KOREA-00003",
+      "exclusionReason": "POSSIBLE_DUPLICATE"
     }
   ],
   "note": "不合收錄資格，非取消或停工；原始永久ID保留，不列入有效索引。"
