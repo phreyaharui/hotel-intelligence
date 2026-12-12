@@ -4011,5 +4011,57 @@
       "risk": "",
       "checked": "2026-12-12"
     }
+  },
+  {
+    "id": "LHI-ASIA-00066",
+    "region": "asia",
+    "name": "Ritz-Carlton Reserve at Asiatique",
+    "country": "泰國",
+    "city": "曼谷",
+    "brand": "Ritz-Carlton Reserve",
+    "group": "Marriott International",
+    "groupVerification": "VERIFIED",
+    "propertyType": "度假村",
+    "openingKind": "NEW_BUILD",
+    "openingYear": null,
+    "timing": "AWC 2025年度年報：設計及前期開發，預計2031年開始申請建築許可，約300間客房；開幕年度未公布。",
+    "trackingScope": "LONG_TERM",
+    "scopeNote": "2031年才預計申請建築許可，不納入2027–2030及一般TBA開幕統計。",
+    "sources": [
+      {
+        "url": "https://www.assetworldcorp-th.com/en/newsroom/news-activities/267/asset-world-corporation-signs-new-landmark-multi-agreement-with-marriott-international",
+        "classification": "DEVELOPER_REPORTED",
+        "verified": true,
+        "checked": "2026-12-12",
+        "scope": "2020-08-28簽約公告，原124間客房"
+      },
+      {
+        "url": "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=98",
+        "classification": "DEVELOPER_REPORTED",
+        "verified": true,
+        "checked": "2026-12-12",
+        "scope": "2025年度年報第98頁；約300間客房、2031預計申請建照",
+        "inspection": "TEXT_ONLY_SCREENSHOT_UNAVAILABLE"
+      }
+    ],
+    "sourceStatus": "DEVELOPER_REPORTED",
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": null,
+      "firstRecorded": "2026-12-12",
+      "lastVerified": null,
+      "lastSourceReview": "2026-12-12",
+      "lastMaterialProgress": null,
+      "archived": null
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "FIRST_RECORDED",
+        "reason": "使用者提供線索；開發商簽約及年報支持，長期追蹤"
+      }
+    ],
+    "legacy": null
   }
 ]
