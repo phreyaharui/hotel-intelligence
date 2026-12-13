@@ -20,3 +20,6 @@ BRAND_PORTFOLIO：官方品牌名單確認品牌列入集團營運或行銷體�
 
 ## 奢華集團百科及飯店聯盟擴充（使用者確認）
 集團收錄不以現有開幕追蹤紀錄為前提；全球多旅宿營運企業即使沒有新開幕計畫，仍可依證據收錄百科。新增 alliances 獨立陣列，永久 ID 為 LHI-ALL-xxxxx；networkType 區分 HOTEL_MEMBERSHIP、HOTEL_AND_RESTAURANT_MEMBERSHIP、BOOKING_COLLECTION、TRAVEL_TRADE_NETWORK、HERITAGE_NETWORK。此類項目不寫入 BRAND_PORTFOLIO 或現有 propertyLinks，不推定所有權、管理權、飯店星級或開幕資格。與集團品牌採同樣的50字、發源國來源及個別查證要求；未查證候選維持 PENDING 及 directoryEligible:false，不公開。未來如需飯店會員關聯，另建具有效期間與獨立證據的 membershipLinks，不使用品牌所有權欄位。
+
+## 直式雙層百科介面（使用者確認）
+第一層為等高直式墨綠／象牙白／香檳金索引卡，整張卡可點擊；第二層展示完整介紹、旗下品牌及折疊查證來源。返回上一層保留搜尋條件。國旗使用本地 SVG symbol，保留原始 viewBox 比例；未知發源國不顯示旗幟。集團、品牌與聯盟共用版型，飯店開幕卡不變。中文名稱使用既有別名或明確對照，無資料不推測。國旗圖檔來源：https://github.com/hampusborgos/country-flags 。
