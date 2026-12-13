@@ -16,7 +16,7 @@
     "progress": "",
     "risk": "",
     "checked": "2026-12-11",
-    "admin1": "新南威爾斯州"
+    "adminDivision1": "新南威爾斯州"
   },
   {
     "row": [
@@ -35,7 +35,7 @@
     "progress": "",
     "risk": "",
     "checked": "2026-12-11",
-    "admin1": "昆士蘭州"
+    "adminDivision1": "昆士蘭州"
   },
   {
     "row": [
@@ -54,7 +54,7 @@
     "progress": "",
     "risk": "",
     "checked": "2026-12-12",
-    "admin1": "坎特伯里大區"
+    "adminDivision1": "坎特伯里大區"
   },
   {
     "row": [
@@ -73,7 +73,7 @@
     "progress": "",
     "risk": "",
     "checked": "2026-12-12",
-    "admin1": "新南威爾斯州"
+    "adminDivision1": "新南威爾斯州"
   },
   {
     "row": [
@@ -92,7 +92,7 @@
     "progress": "",
     "risk": "",
     "checked": "2026-12-11",
-    "admin1": "昆士蘭州"
+    "adminDivision1": "昆士蘭州"
   },
   {
     "row": [
@@ -111,7 +111,7 @@
     "progress": "",
     "risk": "",
     "checked": "2026-12-11",
-    "admin1": "奧塔哥大區"
+    "adminDivision1": "奧塔哥大區"
   },
   {
     "row": [
@@ -130,7 +130,7 @@
     "progress": "",
     "risk": "",
     "checked": "2026-12-12",
-    "admin1": "背風群島"
+    "adminDivision1": "背風群島"
   },
   {
     "row": [
@@ -162,6 +162,6 @@
     "progress": "2026-05-16",
     "risk": "",
     "checked": "2026-12-12",
-    "admin1": "奧塔哥大區"
+    "adminDivision1": "奧塔哥大區"
   }
 ]
