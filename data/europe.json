@@ -135,22 +135,28 @@
   },
   {
     "row": [
-      "Cambridge House",
+      "Cambridge House, Auberge Collection",
       "英國",
       "倫敦",
       "Auberge",
       "2027",
-      "02/01",
-      "https://thenewgrand.com/most-anticipated/2027/",
+      "2月1日",
+      "https://auberge.com/press/cambridge-house-london-now-accepting-reservations/",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://thenewgrand.com/most-anticipated/2027/"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-11",
-    "adminDivision1": "英格蘭"
+    "checked": "2026-12-13",
+    "adminDivision1": "英格蘭",
+    "bookingStatus": "官方已宣布接受預訂（2026-09-15）"
   },
   {
     "row": [
@@ -276,15 +282,20 @@
       "Langham",
       "2027",
       "未定",
-      "https://thenewgrand.com/most-anticipated/2027/",
+      "https://www.langhamhotels.com/en/hotels/destination-listing/",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://thenewgrand.com/most-anticipated/2027/"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-11",
+    "checked": "2026-12-13",
     "adminDivision1": "威尼托大區"
   },
   {
