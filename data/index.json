@@ -364,7 +364,7 @@
     "verificationStatus": "VERIFIED",
     "lifecycle": "ACTIVE",
     "openingYear": 2028,
-    "openingKind": null,
+    "openingKind": "NEW_BUILD",
     "path": "data/upcoming/japan.json"
   },
   {
