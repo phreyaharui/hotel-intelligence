@@ -184,16 +184,25 @@
       "米蘭",
       "Rosewood",
       "2027",
-      "未定",
-      "https://thenewgrand.com/most-anticipated/2027/",
-      ""
+      "原官方目標年 · 70間，約20間套房",
+      "https://www.rosewoodhotels.com/en/milan",
+      "歷史建築改建"
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "Previous source",
+        "https://thenewgrand.com/most-anticipated/2027/"
+      ],
+      [
+        "Supporting source",
+        "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/rosewood-milan-to-open-in-2027/"
+      ]
+    ],
+    "progress": "品牌現行頁面仍列未來開幕，但未列日期；2022年公告目標2027年",
     "risk": "",
-    "checked": "2026-12-11",
+    "checked": "2026-12-13",
     "adminDivision1": "倫巴底大區"
   },
   {
@@ -204,15 +213,20 @@
       "Rosewood",
       "2027",
       "未定",
-      "https://thenewgrand.com/most-anticipated/2027/",
-      ""
+      "https://www.rosewoodhotels.com/en/rome",
+      "歷史建築改建"
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://thenewgrand.com/most-anticipated/2027/"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-11",
+    "checked": "2026-12-13",
     "adminDivision1": "拉吉歐大區"
   },
   {
@@ -324,16 +338,25 @@
       "Lecce",
       "Emblems",
       "2027",
-      "04",
-      "https://thenewgrand.com/most-anticipated/2027/",
+      "春季 · 60間套房",
+      "https://press.accor.com/emblems-collection-expands-in-italy-with-three-new-properties/?lang=eng",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
-    "risk": "",
-    "checked": "2026-12-11",
+    "links": [
+      [
+        "Previous source",
+        "https://thenewgrand.com/most-anticipated/2027/"
+      ],
+      [
+        "Supporting source",
+        "https://www.aghotels.it/it/"
+      ]
+    ],
+    "progress": "原官方目標2026年中；2026-12媒體列2027年4月，AG Hotels列3月",
+    "risk": "DELAYED",
+    "checked": "2026-12-13",
     "adminDivision1": "普利亞大區"
   },
   {
@@ -343,16 +366,25 @@
       "Siena",
       "Emblems",
       "2027",
-      "04",
-      "https://thenewgrand.com/most-anticipated/2027/",
+      "4月 · 媒體預估",
+      "https://press.accor.com/emblems-collection-expands-in-italy-with-three-new-properties/?lang=eng",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
-    "risk": "",
-    "checked": "2026-12-11",
+    "links": [
+      [
+        "Previous source",
+        "https://thenewgrand.com/most-anticipated/2027/"
+      ],
+      [
+        "Supporting source",
+        "https://thenewgrand.com/most-anticipated/2027/"
+      ]
+    ],
+    "progress": "原官方目標2026年中，2026-12產業媒體更新至2027年4月",
+    "risk": "DELAYED",
+    "checked": "2026-12-13",
     "adminDivision1": "托斯卡尼大區"
   },
   {
@@ -362,16 +394,25 @@
       "Perugia",
       "Emblems",
       "2027",
-      "03",
-      "https://thenewgrand.com/most-anticipated/2027/",
+      "3月 · 51間（媒體目標月份）",
+      "https://press.accor.com/emblems-collection-expands-in-italy-with-three-new-properties/?lang=eng",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
-    "risk": "",
-    "checked": "2026-12-11",
+    "links": [
+      [
+        "Previous source",
+        "https://thenewgrand.com/most-anticipated/2027/"
+      ],
+      [
+        "Supporting source",
+        "https://thenewgrand.com/most-anticipated/2027/"
+      ]
+    ],
+    "progress": "原官方目標2026年中，2026-12產業媒體更新至2027年3月",
+    "risk": "DELAYED",
+    "checked": "2026-12-13",
     "adminDivision1": "翁布里亞大區"
   },
   {
@@ -495,35 +536,45 @@
       "Oxfordshire",
       "Belmond",
       "2027",
-      "未定",
-      "https://thenewgrand.com/hotels/",
-      ""
+      "夏末",
+      "https://mediahub.belmond.com/2027visionunveiled/",
+      "翻修重開"
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "Previous source",
+        "https://thenewgrand.com/hotels/"
+      ]
+    ],
+    "progress": "2026-12 Belmond公布2027年夏末重開計畫",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "英格蘭"
   },
   {
     "row": [
-      "Mandarin Oriental Cristallo",
+      "Mandarin Oriental Cristallo, Cortina",
       "義大利",
       "Cortina",
       "Mandarin Oriental",
       "2027",
       "未定",
-      "https://thenewgrand.com/hotels/",
+      "https://press.mandarinoriental.com/rome-cortina-gm-appointment/?lang=eng",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "Previous source",
+        "https://thenewgrand.com/hotels/"
+      ]
+    ],
+    "progress": "2026年品牌公布總經理任命，維持2027開幕計畫",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "威尼托大區"
   },
   {
