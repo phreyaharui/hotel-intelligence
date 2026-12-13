@@ -1302,7 +1302,15 @@
       "risk": "",
       "checked": "2026-12-12"
     },
-    "locationVerification": "PENDING"
+    "locationVerification": "LOCALITY_MAPPING",
+    "adminArea1": "Belize",
+    "adminArea1Zh": "貝里斯區",
+    "adminArea1Type": "District",
+    "adminArea1Aliases": [],
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Caye Chapel"
+    }
   },
   {
     "id": "LHI-AMERICAS-00017",
@@ -1771,7 +1779,15 @@
       "checked": "2026-12-12"
     },
     "affiliation": "Preferred Hotels & Resorts",
-    "locationVerification": "PENDING"
+    "locationVerification": "LOCALITY_MAPPING",
+    "adminArea1": "Saint Thomas",
+    "adminArea1Zh": "聖托馬斯區",
+    "adminArea1Type": "District",
+    "adminArea1Aliases": [],
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Saint Thomas"
+    }
   },
   {
     "id": "LHI-AMERICAS-00023",
@@ -1846,7 +1862,7 @@
       "risk": "",
       "checked": "2026-12-12"
     },
-    "locationVerification": "PENDING"
+    "locationVerification": "NOT_APPLICABLE"
   },
   {
     "id": "LHI-AMERICAS-00025",
@@ -2003,7 +2019,7 @@
       "risk": "",
       "checked": "2026-12-12"
     },
-    "locationVerification": "PENDING"
+    "locationVerification": "NOT_APPLICABLE"
   },
   {
     "id": "LHI-AMERICAS-00027",
@@ -2073,7 +2089,15 @@
       "risk": "",
       "checked": "2026-12-12"
     },
-    "locationVerification": "PENDING"
+    "locationVerification": "LOCALITY_MAPPING",
+    "adminArea1": "Saint Peter",
+    "adminArea1Zh": "聖彼得堂區",
+    "adminArea1Type": "Parish",
+    "adminArea1Aliases": [],
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Speightstown"
+    }
   },
   {
     "id": "LHI-AMERICAS-00028",
