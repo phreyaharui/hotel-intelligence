@@ -139,17 +139,27 @@
       "溫哥華",
       "Park Hyatt",
       "2027",
-      "未定",
-      "https://thenewgrand.com/most-anticipated/2027/",
-      ""
+      "119間 · 2027完成翻修",
+      "https://newsroom.hyatt.com/parkhyattlisbon",
+      "品牌轉換"
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "原品牌轉換公告",
+        "https://newsroom.hyatt.com/ParkHyattLuxuryIsPersonal"
+      ],
+      [
+        "Previous source",
+        "https://thenewgrand.com/most-anticipated/2027/"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-11",
-    "adminDivision1": "卑詩省"
+    "checked": "2026-12-13",
+    "adminDivision1": "卑詩省",
+    "formerName": "Hyatt Vancouver Downtown Alberni"
   },
   {
     "row": [
@@ -158,16 +168,21 @@
       "墨西哥城",
       "Park Hyatt",
       "2027",
-      "未定",
-      "https://thenewgrand.com/most-anticipated/2027/",
+      "Q1（較新官方公告） · 155間",
+      "https://newsroom.hyatt.com/parkhyattlisbon",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://thenewgrand.com/most-anticipated/2027/"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-11",
+    "checked": "2026-12-13",
     "adminDivision1": "墨西哥城"
   },
   {
@@ -317,40 +332,50 @@
   },
   {
     "row": [
-      "Four Seasons Caye Chapel",
+      "Four Seasons Resort and Residences Caye Chapel",
       "貝里斯",
       "Caye Chapel",
       "Four Seasons",
       "2027",
       "未定",
-      "https://thenewgrand.com/hotels/",
+      "https://press.fourseasons.com/news-releases/2026/where-to-travel-in-2027/",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://thenewgrand.com/hotels/"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "貝里斯區"
   },
   {
     "row": [
-      "Four Seasons Tropicalia",
+      "Four Seasons Resort and Residences Dominican Republic at Tropicalia",
       "多明尼加",
       "Playa Esmeralda",
       "Four Seasons",
       "2027",
       "未定",
-      "https://thenewgrand.com/hotels/",
+      "https://press.fourseasons.com/news-releases/2026/where-to-travel-in-2027/",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://thenewgrand.com/hotels/"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "El Seibo 省"
   },
   {
@@ -875,15 +900,24 @@
       "墨西哥",
       "Riviera Maya",
       "Park Hyatt",
-      "2027",
-      "媒體預估",
-      "https://www.leading-hoteliers.com/post/notable-luxury-hotel-openings-set-to-define-2027",
+      "TBA",
+      "2026年底原官方目標，2027媒體估計；實際開幕待確認",
+      "https://newsroom.hyatt.com/MexicoOpenings2026",
       ""
     ],
     "adminDivision1": "金塔納羅奧州",
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "較早官方目標",
+        "https://newsroom.hyatt.com/ParkHyattRivieraMaya-GrandHyattLosCabos"
+      ],
+      [
+        "Previous source",
+        "https://www.leading-hoteliers.com/post/notable-luxury-hotel-openings-set-to-define-2027"
+      ]
+    ],
     "progress": "媒體情報，正式日期及開發進度待確認",
     "risk": "",
     "checked": "2026-12-13"
@@ -1113,6 +1147,82 @@
     "profile": "",
     "links": [],
     "progress": "媒體情報，正式日期及開發進度待確認",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Rosewood Exuma",
+      "巴哈馬",
+      "Exuma",
+      "Rosewood",
+      "2028",
+      "未定",
+      "https://www.rosewoodhotels.com/en/exuma",
+      ""
+    ],
+    "adminDivision1": "Exuma",
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "官方開發資訊",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Six Senses Belize",
+      "貝里斯",
+      "未定",
+      "Six Senses",
+      "TBA",
+      "未定",
+      "https://www.sixsenses.com/en/corporate/media-center/press-releases/2026/six-senses-camo-korongo-announcement/",
+      ""
+    ],
+    "adminDivision1": "",
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "官方開發資訊",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Six Senses Haciendas",
+      "墨西哥",
+      "尤卡坦半島",
+      "Six Senses",
+      "TBA",
+      "未定",
+      "https://www.sixsenses.com/en/corporate/media-center/press-releases/2026/six-senses-camo-korongo-announcement/",
+      ""
+    ],
+    "adminDivision1": "",
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "官方開發資訊",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Six Senses RiverStone Estate",
+      "美國",
+      "Foxburg",
+      "Six Senses",
+      "TBA",
+      "未定",
+      "https://www.sixsenses.com/en/corporate/media-center/press-releases/2026/six-senses-camo-korongo-announcement/",
+      ""
+    ],
+    "adminDivision1": "賓夕法尼亞州",
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "官方開發資訊",
     "risk": "",
     "checked": "2026-12-13"
   }
