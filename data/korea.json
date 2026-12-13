@@ -140,15 +140,20 @@
       "The Plaza",
       "2029",
       "全面翻新重開",
-      "https://www.sentv.co.kr/article/view/sentv202609280109?d=pc",
+      "https://www.hoteltheplaza.com/jp/",
       "翻新重開"
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "Previous opening-date source",
+        "https://www.sentv.co.kr/article/view/sentv202609280109?d=pc"
+      ]
+    ],
+    "progress": "2026-09-30 停業，官方目標2029年翻修重開",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "首爾特別市"
   },
   {
@@ -196,16 +201,21 @@
       "平澤",
       "InterContinental",
       "2027",
-      "244間",
-      "https://file.alphasquare.co.kr/media/pdfs/market-report/%EA%B8%B0%ED%83%80%EC%9D%B4%EB%AF%B820260115%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.#page=10",
+      "244間 · 年份待官方確認",
+      "https://www.ihgplc.com/news-and-media/news-releases/2022/intercontinental-hotels-and-resorts-to-pioneer-luxury-hospitality-in-pyeongtaek",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "Previous opening-date source",
+        "https://file.alphasquare.co.kr/media/pdfs/market-report/%EA%B8%B0%ED%83%80%EC%9D%B4%EB%AF%B820260115%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.#page=10"
+      ]
+    ],
+    "progress": "IHG 早期官方簽約公告確認；2027目標年仍待最新官方確認",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "京畿道"
   },
   {
