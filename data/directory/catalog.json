@@ -16227,5 +16227,178 @@
       "status": "PROVISIONAL",
       "basis": "Existing property labels; not independently verified ownership"
     }
+  ],
+  "alliances": [
+    {
+      "id": "LHI-ALL-00001",
+      "name": "The Leading Hotels of the World",
+      "aliases": [
+        "LHW",
+        "世界頂級酒店組織"
+      ],
+      "officialWebsite": "https://www.lhw.com/",
+      "networkType": "HOTEL_MEMBERSHIP",
+      "profile": "以獨立奢華飯店為核心的國際住宿合作網絡，成員保有各自名稱、設計及經營特色，透過共同的行銷與訂房服務接觸國際旅客。加入聯盟不代表飯店由聯盟持有或直接營運，會員資格與個別服務須依官方資料確認。",
+      "profileVerificationStatus": "PENDING",
+      "verificationStatus": "PENDING",
+      "directoryEligible": false,
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "proposedFoundingYear": 1928,
+      "sources": [],
+      "researchTargets": [
+        "https://www.lhw.com/"
+      ],
+      "profileReviewNote": "Candidate; official website and membership structure require independent verification before public display."
+    },
+    {
+      "id": "LHI-ALL-00002",
+      "name": "Small Luxury Hotels of the World",
+      "aliases": [
+        "SLH"
+      ],
+      "officialWebsite": "https://slh.com/",
+      "networkType": "HOTEL_MEMBERSHIP",
+      "profile": "以規模相對較小且具獨立識別的奢華旅宿為特色的住宿聯盟，成員涵蓋城市精品飯店及自然度假旅宿。聯盟透過共同的品牌識別與訂房網絡協助旅客探索不同住宿選擇，各館仍保有自身經營及服務特色。",
+      "profileVerificationStatus": "PENDING",
+      "verificationStatus": "PENDING",
+      "directoryEligible": false,
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "GB",
+      "proposedFoundingYear": null,
+      "sources": [],
+      "researchTargets": [
+        "https://slh.com/"
+      ],
+      "profileReviewNote": "Candidate; official website and membership structure require independent verification before public display."
+    },
+    {
+      "id": "LHI-ALL-00003",
+      "name": "Relais & Châteaux",
+      "aliases": [
+        "羅萊夏朵"
+      ],
+      "officialWebsite": "https://www.relaischateaux.com/",
+      "networkType": "HOTEL_AND_RESTAURANT_MEMBERSHIP",
+      "profile": "源自法國的獨立旅宿與餐飲合作組織，重視目的地文化、地方餐飲及個別經營者的待客理念。成員包含具特色的飯店及餐廳，透過共同的國際網絡呈現不同地區的飲食與住宿傳統，不等同統一管理的連鎖飯店。",
+      "profileVerificationStatus": "PENDING",
+      "verificationStatus": "PENDING",
+      "directoryEligible": false,
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "FR",
+      "proposedFoundingYear": 1954,
+      "sources": [],
+      "researchTargets": [
+        "https://www.relaischateaux.com/"
+      ],
+      "profileReviewNote": "Candidate; official website and membership structure require independent verification before public display."
+    },
+    {
+      "id": "LHI-ALL-00004",
+      "name": "Preferred Hotels & Resorts",
+      "aliases": [
+        "Preferred"
+      ],
+      "officialWebsite": "https://preferredhotels.com/",
+      "networkType": "HOTEL_MEMBERSHIP",
+      "profile": "為獨立飯店提供國際行銷與住宿合作網絡的組織，旗下會員旅宿涵蓋不同設計、服務及旅行目的地。各成員仍具有獨立品牌及營運背景，旅客可透過共同訂房與會員服務認識不同住宿選擇，不應將會員關係解讀為飯店所有權。",
+      "profileVerificationStatus": "PENDING",
+      "verificationStatus": "PENDING",
+      "directoryEligible": false,
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "proposedFoundingYear": null,
+      "sources": [],
+      "researchTargets": [
+        "https://preferredhotels.com/"
+      ],
+      "profileReviewNote": "Candidate; official website and membership structure require independent verification before public display."
+    },
+    {
+      "id": "LHI-ALL-00005",
+      "name": "Mr & Mrs Smith",
+      "aliases": [],
+      "officialWebsite": "https://www.mrandmrssmith.com/",
+      "networkType": "BOOKING_COLLECTION",
+      "profile": "以精品及設計旅宿為特色的住宿探索與訂房平台，透過選擇不同風格的飯店及度假住宿提供旅行選擇。平台與收錄旅宿之間主要屬於行銷或訂房合作關係，不代表所有飯店均由平台直接持有、經營或採用統一品牌。",
+      "profileVerificationStatus": "PENDING",
+      "verificationStatus": "PENDING",
+      "directoryEligible": false,
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "GB",
+      "proposedFoundingYear": null,
+      "sources": [],
+      "researchTargets": [
+        "https://www.mrandmrssmith.com/"
+      ],
+      "profileReviewNote": "Candidate; official website and membership structure require independent verification before public display."
+    },
+    {
+      "id": "LHI-ALL-00006",
+      "name": "Serandipians",
+      "aliases": [
+        "Traveller Made"
+      ],
+      "officialWebsite": "https://www.serandipians.com/",
+      "networkType": "TRAVEL_TRADE_NETWORK",
+      "profile": "以高端旅遊顧問及旅遊服務供應商為核心的國際合作網絡，透過專業旅遊業者與飯店等合作夥伴連結奢華旅行服務。其性質不同於單純的飯店會員聯盟，合作關係亦不代表旅宿由組織直接管理或持有。",
+      "profileVerificationStatus": "PENDING",
+      "verificationStatus": "PENDING",
+      "directoryEligible": false,
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": null,
+      "proposedFoundingYear": null,
+      "sources": [],
+      "researchTargets": [
+        "https://www.serandipians.com/"
+      ],
+      "profileReviewNote": "Candidate; official website and membership structure require independent verification before public display."
+    },
+    {
+      "id": "LHI-ALL-00007",
+      "name": "Historic Hotels Worldwide",
+      "aliases": [],
+      "officialWebsite": "https://www.historichotels.org/hotels-resorts/",
+      "networkType": "HERITAGE_NETWORK",
+      "profile": "以具有歷史及文化價值的住宿設施為主的國際合作網絡，著重旅宿建築、歷史傳承及所在地方的文化故事。成員仍保有個別飯店名稱及營運背景，歷史認定與會員資格須依官方資料確認，不等同統一的奢華住宿星級。",
+      "profileVerificationStatus": "PENDING",
+      "verificationStatus": "PENDING",
+      "directoryEligible": false,
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": null,
+      "proposedFoundingYear": null,
+      "sources": [],
+      "researchTargets": [
+        "https://www.historichotels.org/hotels-resorts/"
+      ],
+      "profileReviewNote": "Candidate; official website and membership structure require independent verification before public display."
+    },
+    {
+      "id": "LHI-ALL-00008",
+      "name": "Historic Hotels of Europe",
+      "aliases": [],
+      "officialWebsite": "https://historichotelsofeurope.com/",
+      "networkType": "HERITAGE_NETWORK",
+      "profile": "以歐洲歷史旅宿為特色的住宿合作網絡，連結具有地方歷史、建築及文化背景的個別飯店。成員可能包含歷史宅邸、城堡及其他特色住宿，各館的服務定位與實際設施仍須個別確認，聯盟資格不直接代表飯店星級。",
+      "profileVerificationStatus": "PENDING",
+      "verificationStatus": "PENDING",
+      "directoryEligible": false,
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": null,
+      "proposedFoundingYear": null,
+      "sources": [],
+      "researchTargets": [
+        "https://historichotelsofeurope.com/"
+      ],
+      "profileReviewNote": "Candidate; official website and membership structure require independent verification before public display."
+    }
   ]
 }
