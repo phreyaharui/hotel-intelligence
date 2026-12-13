@@ -177,6 +177,12 @@
         "classification": "OFFICIAL",
         "verified": true,
         "checked": "2026-12-12"
+      },
+      {
+        "url": "https://hoshinoresorts.com/en/news/09/2026/220408/",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -245,6 +251,12 @@
         "classification": "OFFICIAL",
         "verified": true,
         "checked": "2026-12-12"
+      },
+      {
+        "url": "https://newsroom.hyatt.com/102725-Hyatt-Announces-Plans-for-Andaz-Hiroshima",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -564,6 +576,12 @@
         "checked": "2026-12-13",
         "inspection": "PAGE_TEXT",
         "observation": "IHG 2025-05-29動工公告列2028，83間客房"
+      },
+      {
+        "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/the-revelation-of-regent-spa-and-wellness-an-all-new-well-being-concept-designed-to-elevate-above-the-noise",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -950,6 +968,12 @@
         "classification": "OFFICIAL",
         "verified": true,
         "checked": "2026-12-12"
+      },
+      {
+        "url": "https://www.tgn.co.jp/news/post/577/",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "OFFICIAL",
