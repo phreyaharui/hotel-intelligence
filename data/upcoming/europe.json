@@ -2929,7 +2929,16 @@
     "formerName": "Kempinski Palace Portorož",
     "formerSource": "https://www.slovenia.info/en/press-centre/news-of-the-tourism-press-agency/41313-hotel-palace-portoroz-to-become-the-world-s-first-minor-reserve-collection-property",
     "formerNameVerified": true,
-    "locationVerification": "NOT_APPLICABLE"
+    "locationVerification": "LOCALITY_MAPPING",
+    "adminArea1": "Piran",
+    "adminArea1Zh": "皮蘭市鎮",
+    "adminArea1Type": "Municipality",
+    "adminArea1Aliases": [],
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Portorož",
+      "url": "https://www.stat.si/obcine/en/Municip/Index/119"
+    }
   },
   {
     "id": "LHI-EUROPE-00036",
