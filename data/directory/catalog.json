@@ -127,15 +127,29 @@
       "id": "LHI-GRP-00007",
       "name": "Dorchester Collection",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
-      "foundingYear": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "2007年成立的奢華飯店營運集合，旗下飯店保留各自歷史、名稱與目的地特色。",
+      "foundingYear": 2007,
       "origin": null,
       "headquarters": null,
       "founders": [],
-      "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "officialWebsite": "https://www.dorchestercollection.com/about-us",
+      "sources": [
+        {
+          "url": "https://www.dorchestercollection.com/about-us",
+          "title": "Official group history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.dorchestercollection.com/our-hotels",
+          "title": "Official hotel portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true
     },
     {
       "id": "LHI-GRP-00008",
@@ -618,6 +632,40 @@
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-GRP-00030",
+      "name": "Take and Give Needs (T&G)",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": "日本",
+      "headquarters": null,
+      "founders": [],
+      "profile": "日本婚禮及旅宿營運企業，透過集團公司TRUNK拓展精品飯店，並推出GENTLE住宿品牌。",
+      "officialWebsite": "https://www.tgn.co.jp/business/hotel/",
+      "sources": [
+        {
+          "url": "https://www.tgn.co.jp/news/post/577/",
+          "title": "T&G official TRUNK subsidiary and hotel portfolio announcement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.trunk-base.com/en/about/",
+          "title": "TRUNK official company profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.tgn.co.jp/news/post/582/",
+          "title": "T&G official GENTLE brand launch",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "lastVerified": "2026-12-13"
     }
   ],
   "brands": [
@@ -1035,15 +1083,31 @@
       "id": "LHI-BRD-00024",
       "name": "Dorchester Collection",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "以共同集合識別呈現具獨特歷史及文化的奢華飯店，而非統一命名的標準化連鎖。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
-      "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "officialWebsite": "https://www.dorchestercollection.com/our-hotels",
+      "sources": [
+        {
+          "url": "https://www.dorchestercollection.com/about-us",
+          "title": "Official group history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.dorchestercollection.com/our-hotels",
+          "title": "Official hotel portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "segment": "奢華飯店集合",
+      "openingCoverage": "TRACKED",
+      "directoryEligible": true
     },
     {
       "id": "LHI-BRD-00025",
@@ -2255,15 +2319,31 @@
       "id": "LHI-BRD-00083",
       "name": "TRUNK",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "日本精品生活風格旅宿品牌，2017年首間CAT STREET開業，後續拓展HOUSE、YOYOGI PARK與札幌。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
-      "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "officialWebsite": "https://www.trunk-base.com/en/about/",
+      "sources": [
+        {
+          "url": "https://www.tgn.co.jp/news/post/577/",
+          "title": "T&G official TRUNK subsidiary and hotel portfolio announcement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.trunk-base.com/en/about/",
+          "title": "TRUNK official company profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "segment": "精品生活風格",
+      "openingCoverage": "PENDING",
+      "directoryEligible": true
     },
     {
       "id": "LHI-BRD-00084",
@@ -6690,6 +6770,30 @@
       "lastVerified": "2026-12-13",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED"
+    },
+    {
+      "id": "LHI-BRD-00260",
+      "name": "GENTLE",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "profile": "T&G於2026年公布的新住宿品牌，首個計畫位於鎌倉。",
+      "segment": null,
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://www.tgn.co.jp/news/post/582/",
+          "title": "T&G official GENTLE brand launch",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "officialWebsite": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "lastVerified": "2026-12-13"
     }
   ],
   "relationships": [
@@ -10411,6 +10515,66 @@
         }
       ],
       "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00007",
+      "toId": "LHI-BRD-00024",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.dorchestercollection.com/about-us",
+          "title": "Official group history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.dorchestercollection.com/our-hotels",
+          "title": "Official hotel portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00030",
+      "toId": "LHI-BRD-00083",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.tgn.co.jp/news/post/577/",
+          "title": "T&G official TRUNK subsidiary and hotel portfolio announcement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.trunk-base.com/en/about/",
+          "title": "TRUNK official company profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00030",
+      "toId": "LHI-BRD-00260",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.tgn.co.jp/news/post/582/",
+          "title": "T&G official GENTLE brand launch",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
     }
   ],
   "propertyLinks": [
@@ -10607,8 +10771,17 @@
       "propertyId": "LHI-JAPAN-00003",
       "groupId": "LHI-GRP-00026",
       "brandId": "LHI-BRD-00034",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named property and verified portfolio relationship; not legal ownership or opening-date confirmation",
+      "sources": [
+        {
+          "url": "https://hoshinoresorts.com/en/news/09/2026/220408/",
+          "title": "HOSHINOYA Asuka official opening announcement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-JAPAN-00004",
@@ -10663,8 +10836,17 @@
       "propertyId": "LHI-JAPAN-00007",
       "groupId": "LHI-GRP-00007",
       "brandId": "LHI-BRD-00024",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named property and verified portfolio relationship; not legal ownership or opening-date confirmation",
+      "sources": [
+        {
+          "url": "https://www.dorchestercollection.com/tokyo/tokyo-future-opening",
+          "title": "Official Tokyo property page",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-JAPAN-00008",
@@ -10687,8 +10869,17 @@
       "propertyId": "LHI-JAPAN-00009",
       "groupId": "LHI-GRP-00015",
       "brandId": "LHI-BRD-00078",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named property and verified portfolio relationship; not legal ownership or opening-date confirmation",
+      "sources": [
+        {
+          "url": "https://www.langhamhotels.com/en/hotels/destination-listing/",
+          "title": "Official Langham destination listing",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-JAPAN-00010",
@@ -10741,10 +10932,19 @@
     },
     {
       "propertyId": "LHI-JAPAN-00013",
-      "groupId": null,
+      "groupId": "LHI-GRP-00030",
       "brandId": "LHI-BRD-00083",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named property and verified portfolio relationship; not legal ownership or opening-date confirmation",
+      "sources": [
+        {
+          "url": "https://www.tgn.co.jp/news/post/577/",
+          "title": "T&G official TRUNK subsidiary and hotel portfolio announcement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-JAPAN-00014",
