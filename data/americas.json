@@ -110,13 +110,17 @@
       [
         "原追蹤來源",
         "https://www.fourseasons.com/newopenings/"
+      ],
+      [
+        "四季官方新聞稿",
+        "https://press.fourseasons.com/content/fourseasons_pressroom/printView.html?pageToPrint=%2Fcontent%2Ffourseasons_pressroom%2Fen%2Fnews%2Fcorporate%2F2025%2Fnew_four_seasons_in__958227572"
       ]
     ],
     "progress": "",
     "risk": "",
     "checked": "2026-12-13",
     "formerName": "Hotel Marina Palace",
-    "formerSource": "https://en.prefeitura.rio/cidade/rede-four-seasons-anuncia-sua-primeira-unidade-no-rio-no-leblon-onde-funcionava-o-hotel-marina-palace/"
+    "formerSource": "https://press.fourseasons.com/content/fourseasons_pressroom/printView.html?pageToPrint=%2Fcontent%2Ffourseasons_pressroom%2Fen%2Fnews%2Fcorporate%2F2025%2Fnew_four_seasons_in__958227572"
   },
   {
     "row": [
@@ -571,33 +575,6 @@
   },
   {
     "row": [
-      "Anamara by Anakata",
-      "厄瓜多",
-      "加拉巴哥群島",
-      "Anakata",
-      "2027",
-      "11月 · 9間套房",
-      "https://www.anakata.co/yacht",
-      "非飯店／探險遊艇"
-    ],
-    "official": false,
-    "profile": "Relais & Châteaux 2026年12月新成員名單所列的獨立旅宿；規模與開幕日期見報導。業主、經營歷史及正式星級尚待查證。",
-    "links": [
-      [
-        "品牌官方網站",
-        "https://www.anakata.co/yacht"
-      ],
-      [
-        "聯盟公告",
-        "https://www.relaischateaux.com/gb/about/press-room/relais-and-chateaux-welcomes-sixteen-new-members/"
-      ]
-    ],
-    "progress": "",
-    "risk": "官方確認為探險遊艇，非陸地飯店；待歸檔",
-    "checked": "2026-12-13"
-  },
-  {
-    "row": [
       "Mandarin Oriental Kanai, Riviera Maya",
       "墨西哥",
       "Riviera Maya",
@@ -621,24 +598,28 @@
       "Providenciales",
       "Andaz",
       "2027",
-      "4月（媒體預估）",
-      "https://www.hyatt.com/andaz/en-US/plsaz-andaz-turks-and-caicos-at-grace-bay",
+      "春季 · 59間；媒體報導4月1日起可預訂",
+      "https://www.turksandcaicosresidences.com/",
       "奢華度假村"
     ],
-    "official": false,
+    "official": true,
     "profile": "",
     "links": [
       [
-        "查證來源",
+        "開發商官方網站",
+        "https://www.turksandcaicosresidences.com/"
+      ],
+      [
+        "Hyatt 官網",
         "https://www.hyatt.com/andaz/en-US/plsaz-andaz-turks-and-caicos-at-grace-bay"
       ],
       [
-        "原追蹤來源",
-        "https://expertoenhoteles.com/en/new-hotels-latin-america-caribbean-2027/"
+        "訂房日期報導",
+        "https://www.paxnews.com/news/hotel/andaz-turks-caicos-accepting-reservations-april-2027-stays"
       ]
     ],
     "progress": "",
-    "risk": "日期待品牌確認",
+    "risk": "開發商確認春季；4月1日訂房日期為媒體報導，尚未獨立驗證訂房系統",
     "checked": "2026-12-13"
   },
   {
@@ -675,7 +656,7 @@
       "Punta del Este",
       "Cipriani",
       "2027",
-      "2027–2028旅遊季；10月媒體預估",
+      "10月（業主受訪目標）；2027–2028旅遊季",
       "https://mediospublicos.uy/cipriani-postergo-la-apertura-del-hotel-casino-san-rafael/",
       "原址重建"
     ],
@@ -689,10 +670,18 @@
       [
         "原追蹤來源",
         "https://expertoenhoteles.com/en/new-hotels-latin-america-caribbean-2027/"
+      ],
+      [
+        "業主受訪",
+        "https://www.puntanews.com.uy/cipriani-dijo-obra-terminara"
+      ],
+      [
+        "工程續行報導",
+        "https://www.montevideo.com.uy/Noticias/-El-proyecto-sigue--Cipriani-preve-retomar-obras-en-San-Rafael-la-proxima-semana-uc972152?plantilla=1685&proceso=amp"
       ]
     ],
     "progress": "",
-    "risk": "日期待品牌確認",
+    "risk": "曾延期；精確開幕日待正式訂房公告",
     "checked": "2026-12-13"
   },
   {
@@ -702,16 +691,31 @@
       "Punta del Este",
       "Fasano",
       "2027",
-      "年底分階段",
-      "https://expertoenhoteles.com/en/new-hotels-latin-america-caribbean-2027/",
-      "奢華度假村"
+      "9–10月目標完成整修；2026年底分階段轉換",
+      "https://fasano.com.br/en/hotel/fasano-peninsula/",
+      "品牌轉換／翻新"
     ],
     "official": false,
     "profile": "Fasano 為巴西高端餐飲及飯店品牌。",
-    "links": [],
+    "links": [
+      [
+        "品牌官網",
+        "https://fasano.com.br/en/hotel/fasano-peninsula/"
+      ],
+      [
+        "主管記者會報導",
+        "https://correopuntadeleste.com/jhsf-presenta-su-plan-de-transformacion-del-enjoy-punta-del-este/"
+      ],
+      [
+        "前身來源",
+        "https://www.fmgente.com.uy/noticias/enjoy-transforma-fasano-peninsula-como-83732.html"
+      ]
+    ],
     "progress": "",
-    "risk": "",
-    "checked": "2026-12-12"
+    "risk": "飯店整修時程來自主管記者會報導；住宅時程未公布",
+    "checked": "2026-12-13",
+    "formerName": "Enjoy Punta del Este (originally Conrad Punta del Este)",
+    "formerSource": "https://www.fmgente.com.uy/noticias/enjoy-transforma-fasano-peninsula-como-83732.html"
   },
   {
     "row": [
