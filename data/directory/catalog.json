@@ -9880,29 +9880,65 @@
       "propertyId": "LHI-TAIWAN-00001",
       "groupId": "LHI-GRP-00008",
       "brandId": "LHI-BRD-00031",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named property in brand portfolio or development pipeline; not legal ownership or opening-date confirmation",
+      "sources": [
+        {
+          "url": "https://www.fourseasons.com/newopenings/",
+          "title": "Four Seasons official new openings",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-TAIWAN-00002",
       "groupId": "LHI-GRP-00010",
       "brandId": "LHI-BRD-00072",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named property in brand portfolio or development pipeline; not legal ownership or opening-date confirmation",
+      "sources": [
+        {
+          "url": "https://stories.hilton.com/releases/signing-of-signia-by-hilton-tainan",
+          "title": "Hilton official signing announcement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-TAIWAN-00003",
       "groupId": "LHI-GRP-00011",
       "brandId": "LHI-BRD-00058",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named property in brand portfolio or development pipeline; not legal ownership or opening-date confirmation",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/news-releases?item=124568",
+          "title": "Hyatt official pipeline announcement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-TAIWAN-00004",
       "groupId": "LHI-GRP-00011",
       "brandId": "LHI-BRD-00007",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named property in brand portfolio or development pipeline; not legal ownership or opening-date confirmation",
+      "sources": [
+        {
+          "url": "https://www.hyatt.com/development/explore-hotels/",
+          "title": "Hyatt official pipeline listing",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-TAIWAN-00005",
