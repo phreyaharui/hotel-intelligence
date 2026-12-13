@@ -5,15 +5,24 @@
       "id": "LHI-GRP-00001",
       "name": "Accor",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "涵蓋奢華、生活風格、高端、中階及經濟型住宿的國際飯店集團。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
-      "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "officialWebsite": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true
     },
     {
       "id": "LHI-GRP-00002",
@@ -154,15 +163,24 @@
       "id": "LHI-GRP-00011",
       "name": "Hyatt",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "以多種住宿體驗為核心，官方品牌體系分為奢華、生活風格、全包式、經典及 Essentials 五類。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
-      "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "officialWebsite": "https://www.hyatt.com/",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true
     },
     {
       "id": "LHI-GRP-00012",
@@ -442,15 +460,26 @@
       "id": "LHI-BRD-00004",
       "name": "Alila",
       "aliases": [],
-      "verificationStatus": "PENDING",
+      "verificationStatus": "VERIFIED",
       "profile": null,
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true,
+      "segment": "Luxury",
+      "openingCoverage": "TRACKED"
     },
     {
       "id": "LHI-BRD-00005",
@@ -484,15 +513,26 @@
       "id": "LHI-BRD-00007",
       "name": "Andaz",
       "aliases": [],
-      "verificationStatus": "PENDING",
+      "verificationStatus": "VERIFIED",
       "profile": null,
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true,
+      "segment": "Lifestyle",
+      "openingCoverage": "TRACKED"
     },
     {
       "id": "LHI-BRD-00008",
@@ -554,15 +594,26 @@
       "id": "LHI-BRD-00012",
       "name": "Banyan Tree",
       "aliases": [],
-      "verificationStatus": "PENDING",
+      "verificationStatus": "VERIFIED",
       "profile": null,
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true,
+      "segment": "Luxury & Lifestyle",
+      "openingCoverage": "TRACKED"
     },
     {
       "id": "LHI-BRD-00013",
@@ -786,15 +837,26 @@
       "id": "LHI-BRD-00027",
       "name": "Emblems Collection",
       "aliases": [],
-      "verificationStatus": "PENDING",
+      "verificationStatus": "VERIFIED",
       "profile": null,
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true,
+      "segment": "Luxury & Lifestyle",
+      "openingCoverage": "TRACKED"
     },
     {
       "id": "LHI-BRD-00028",
@@ -814,15 +876,26 @@
       "id": "LHI-BRD-00029",
       "name": "Fairmont",
       "aliases": [],
-      "verificationStatus": "PENDING",
+      "verificationStatus": "VERIFIED",
       "profile": null,
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true,
+      "segment": "Luxury & Lifestyle",
+      "openingCoverage": "TRACKED"
     },
     {
       "id": "LHI-BRD-00030",
@@ -898,15 +971,26 @@
       "id": "LHI-BRD-00035",
       "name": "Hyatt Regency",
       "aliases": [],
-      "verificationStatus": "PENDING",
+      "verificationStatus": "VERIFIED",
       "profile": null,
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true,
+      "segment": "Classics",
+      "openingCoverage": "PENDING"
     },
     {
       "id": "LHI-BRD-00036",
@@ -1288,15 +1372,26 @@
       "id": "LHI-BRD-00058",
       "name": "Park Hyatt",
       "aliases": [],
-      "verificationStatus": "PENDING",
+      "verificationStatus": "VERIFIED",
       "profile": null,
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true,
+      "segment": "Luxury",
+      "openingCoverage": "TRACKED"
     },
     {
       "id": "LHI-BRD-00059",
@@ -1358,15 +1453,26 @@
       "id": "LHI-BRD-00063",
       "name": "Raffles",
       "aliases": [],
-      "verificationStatus": "PENDING",
+      "verificationStatus": "VERIFIED",
       "profile": null,
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true,
+      "segment": "Luxury & Lifestyle",
+      "openingCoverage": "TRACKED"
     },
     {
       "id": "LHI-BRD-00064",
@@ -3459,6 +3565,1806 @@
         }
       ],
       "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00155",
+      "name": "Orient Express",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Luxury & Lifestyle",
+      "openingCoverage": "TRACKED",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00156",
+      "name": "Sofitel Legend",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Luxury & Lifestyle",
+      "openingCoverage": "TRACKED",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00157",
+      "name": "Sofitel",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Luxury & Lifestyle",
+      "openingCoverage": "TRACKED",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00158",
+      "name": "MGallery",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Luxury & Lifestyle",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00159",
+      "name": "Faena",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Luxury & Lifestyle",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00160",
+      "name": "21c Museum Hotels",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Luxury & Lifestyle",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00161",
+      "name": "25hours",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Luxury & Lifestyle",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00162",
+      "name": "Delano",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Luxury & Lifestyle",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00163",
+      "name": "Hyde",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Luxury & Lifestyle",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00164",
+      "name": "Mama Shelter",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Luxury & Lifestyle",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00165",
+      "name": "Mondrian",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Luxury & Lifestyle",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00166",
+      "name": "Morgans Originals",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Luxury & Lifestyle",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00167",
+      "name": "Our Habitas",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Luxury & Lifestyle",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00168",
+      "name": "Rixos",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Luxury & Lifestyle",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00169",
+      "name": "SLS",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Luxury & Lifestyle",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00170",
+      "name": "SO/",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Luxury & Lifestyle",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00171",
+      "name": "The Hoxton",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Luxury & Lifestyle",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00172",
+      "name": "Swissôtel",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Premium, Midscale & Economy",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00173",
+      "name": "Pullman",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Premium, Midscale & Economy",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00174",
+      "name": "Mövenpick",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Premium, Midscale & Economy",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00175",
+      "name": "Grand Mercure",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Premium, Midscale & Economy",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00176",
+      "name": "Mantis",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Premium, Midscale & Economy",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00177",
+      "name": "Art Series",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Premium, Midscale & Economy",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00178",
+      "name": "Angsana",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Premium, Midscale & Economy",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00179",
+      "name": "Peppers",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Premium, Midscale & Economy",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00180",
+      "name": "The Sebel",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Premium, Midscale & Economy",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00181",
+      "name": "Handwritten Collection",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Premium, Midscale & Economy",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00182",
+      "name": "Novotel",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Premium, Midscale & Economy",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00183",
+      "name": "Mercure",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Premium, Midscale & Economy",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00184",
+      "name": "TRIBE",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Premium, Midscale & Economy",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00185",
+      "name": "Mantra",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Premium, Midscale & Economy",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00186",
+      "name": "NEQTA",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Premium, Midscale & Economy",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00187",
+      "name": "HotelF1",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Premium, Midscale & Economy",
+      "openingCoverage": "DIRECTORY_ONLY",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00188",
+      "name": "Adagio",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Premium, Midscale & Economy",
+      "openingCoverage": "DIRECTORY_ONLY",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00189",
+      "name": "ibis Styles",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Premium, Midscale & Economy",
+      "openingCoverage": "DIRECTORY_ONLY",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00190",
+      "name": "ibis",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Premium, Midscale & Economy",
+      "openingCoverage": "DIRECTORY_ONLY",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00191",
+      "name": "JO&JOE",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Premium, Midscale & Economy",
+      "openingCoverage": "DIRECTORY_ONLY",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00192",
+      "name": "ibis budget",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Premium, Midscale & Economy",
+      "openingCoverage": "DIRECTORY_ONLY",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00193",
+      "name": "greet",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Premium, Midscale & Economy",
+      "openingCoverage": "DIRECTORY_ONLY",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00194",
+      "name": "BreakFree",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Premium, Midscale & Economy",
+      "openingCoverage": "DIRECTORY_ONLY",
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00195",
+      "name": "Miraval",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Luxury",
+      "openingCoverage": "TRACKED",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00196",
+      "name": "Impression by Secrets",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Luxury",
+      "openingCoverage": "TRACKED",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00197",
+      "name": "The Unbound Collection by Hyatt",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Luxury",
+      "openingCoverage": "TRACKED",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00198",
+      "name": "Thompson Hotels",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Lifestyle",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00199",
+      "name": "The Standard",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Lifestyle",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00200",
+      "name": "Dream Hotels",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Lifestyle",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00201",
+      "name": "The StandardX",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Lifestyle",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00202",
+      "name": "Breathless Resorts & Spas",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Lifestyle",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00203",
+      "name": "JdV by Hyatt",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Lifestyle",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00204",
+      "name": "Bunkhouse Hotels",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Lifestyle",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00205",
+      "name": "Me and All Hotels",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Lifestyle",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00206",
+      "name": "Zoëtry Wellness & Spa Resorts",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Inclusive Collection",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00207",
+      "name": "Hyatt Ziva",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Inclusive Collection",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00208",
+      "name": "Hyatt Zilara",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Inclusive Collection",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00209",
+      "name": "Secrets Resorts & Spas",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Inclusive Collection",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00210",
+      "name": "Dreams Resorts & Spas",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Inclusive Collection",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00211",
+      "name": "Hyatt Vivid Hotels & Resorts",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Inclusive Collection",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00212",
+      "name": "Bahia Principe Hotels & Resorts",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Inclusive Collection",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00213",
+      "name": "Alua Hotels & Resorts",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Inclusive Collection",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00214",
+      "name": "Sunscape Resorts & Spas",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Inclusive Collection",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00215",
+      "name": "Grand Hyatt",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Classics",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00216",
+      "name": "Destination by Hyatt",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Classics",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00217",
+      "name": "Hyatt Centric",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Classics",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00218",
+      "name": "Hyatt Vacation Club",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Classics",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00219",
+      "name": "Hyatt",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Classics",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00220",
+      "name": "Caption by Hyatt",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Essentials",
+      "openingCoverage": "DIRECTORY_ONLY",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00221",
+      "name": "Unscripted by Hyatt",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Essentials",
+      "openingCoverage": "DIRECTORY_ONLY",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00222",
+      "name": "Hyatt Place",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Essentials",
+      "openingCoverage": "DIRECTORY_ONLY",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00223",
+      "name": "Hyatt House",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Essentials",
+      "openingCoverage": "DIRECTORY_ONLY",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00224",
+      "name": "Hyatt Studios",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Essentials",
+      "openingCoverage": "DIRECTORY_ONLY",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00225",
+      "name": "Hyatt Select",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Essentials",
+      "openingCoverage": "DIRECTORY_ONLY",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00226",
+      "name": "UrCove",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "segment": "Essentials",
+      "openingCoverage": "DIRECTORY_ONLY",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     }
   ],
   "relationships": [
@@ -4852,6 +6758,1366 @@
           "checkedAt": "2026-12-13",
           "inspection": "PAGE_TEXT",
           "snapshotNote": "網頁索引約四個月前擷取"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00155",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00063",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00029",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00156",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00027",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00157",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00012",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00158",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00159",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00160",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00161",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00162",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00163",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00164",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00165",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00166",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00167",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00168",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00169",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00170",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00171",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00172",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00173",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00174",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00175",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00176",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00177",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00178",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00179",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00180",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00181",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00182",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00183",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00184",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00185",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00186",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00187",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00188",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00189",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00190",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00191",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00192",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00193",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00001",
+      "toId": "LHI-BRD-00194",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00011",
+      "toId": "LHI-BRD-00058",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00011",
+      "toId": "LHI-BRD-00004",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00011",
+      "toId": "LHI-BRD-00195",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00011",
+      "toId": "LHI-BRD-00196",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00011",
+      "toId": "LHI-BRD-00197",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00011",
+      "toId": "LHI-BRD-00007",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00011",
+      "toId": "LHI-BRD-00198",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00011",
+      "toId": "LHI-BRD-00199",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00011",
+      "toId": "LHI-BRD-00200",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00011",
+      "toId": "LHI-BRD-00201",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00011",
+      "toId": "LHI-BRD-00202",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00011",
+      "toId": "LHI-BRD-00203",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00011",
+      "toId": "LHI-BRD-00204",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00011",
+      "toId": "LHI-BRD-00205",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00011",
+      "toId": "LHI-BRD-00206",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00011",
+      "toId": "LHI-BRD-00207",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00011",
+      "toId": "LHI-BRD-00208",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00011",
+      "toId": "LHI-BRD-00209",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00011",
+      "toId": "LHI-BRD-00210",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00011",
+      "toId": "LHI-BRD-00211",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00011",
+      "toId": "LHI-BRD-00212",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00011",
+      "toId": "LHI-BRD-00213",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00011",
+      "toId": "LHI-BRD-00214",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00011",
+      "toId": "LHI-BRD-00215",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00011",
+      "toId": "LHI-BRD-00035",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00011",
+      "toId": "LHI-BRD-00216",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00011",
+      "toId": "LHI-BRD-00217",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00011",
+      "toId": "LHI-BRD-00218",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00011",
+      "toId": "LHI-BRD-00219",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00011",
+      "toId": "LHI-BRD-00220",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00011",
+      "toId": "LHI-BRD-00221",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00011",
+      "toId": "LHI-BRD-00222",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00011",
+      "toId": "LHI-BRD-00223",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00011",
+      "toId": "LHI-BRD-00224",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00011",
+      "toId": "LHI-BRD-00225",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00011",
+      "toId": "LHI-BRD-00226",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "title": "Hyatt 2026 official newsroom brand list",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT",
+          "note": "Official search excerpt; full page retrieval failed"
         }
       ],
       "verificationStatus": "VERIFIED"
