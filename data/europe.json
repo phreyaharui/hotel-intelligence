@@ -826,5 +826,219 @@
     "risk": "",
     "checked": "2026-12-12",
     "adminDivision1": "里斯本區"
+  },
+  {
+    "row": [
+      "Cheval Blanc Pitrizza",
+      "義大利",
+      "Porto Cervo",
+      "Cheval Blanc",
+      "2027",
+      "夏季",
+      "https://www.chevalblanc.com/en/maison/pitrizza/",
+      "品牌轉換"
+    ],
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "官方網站公布2027夏季開幕",
+    "risk": "",
+    "checked": "2026-12-13",
+    "adminDivision1": "薩丁尼亞大區",
+    "formerName": "Hotel Pitrizza"
+  },
+  {
+    "row": [
+      "Baccarat Hotel Rome",
+      "義大利",
+      "羅馬",
+      "Baccarat",
+      "2027",
+      "媒體目標年，官方日期未公布",
+      "https://www.baccarathotels.com/rome",
+      "品牌轉換"
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "Supporting source",
+        "https://www.travelweekly.com/World-of-Luxury/rome-continues-to-open-iconic-luxury-hotels"
+      ],
+      [
+        "Supporting source",
+        "https://www.standardabroad.com/city/rome/articles/new-luxury-hotels-rome-2026"
+      ]
+    ],
+    "progress": "官方飯店頁面已建立；2026-11產業媒體列2027年",
+    "risk": "",
+    "checked": "2026-12-13",
+    "adminDivision1": "拉吉歐大區",
+    "formerName": "Hotel Majestic"
+  },
+  {
+    "row": [
+      "The Ritz-Carlton Bellagio",
+      "義大利",
+      "Bellagio",
+      "Ritz-Carlton",
+      "2027",
+      "媒體預估",
+      "https://marriott.pressarea.com/en/news/28022023/marriott-international-signs-agreement-to-bring-the-ritz-carlton-brand-to-bellagio",
+      "品牌轉換"
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "Supporting source",
+        "https://expertoenhoteles.com/en/new-hotels-italy-2027/"
+      ]
+    ],
+    "progress": "2023年官方確認簽約；2026-12媒體列2027年",
+    "risk": "",
+    "checked": "2026-12-13",
+    "adminDivision1": "倫巴底大區",
+    "formerName": "Hotel Grande Bretagne"
+  },
+  {
+    "row": [
+      "Palazzo Sirignano, Rocco Forte Hotels",
+      "義大利",
+      "那不勒斯",
+      "Rocco Forte",
+      "2027",
+      "未定",
+      "https://press.roccofortehotels.com/rocco-forte-hotels-and-capri-group-sign-a-management-agreement-for-palazzo-sirignano-in-naples/?lang=en",
+      "歷史建築改建"
+    ],
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "官方確認五星級飯店開發案",
+    "risk": "",
+    "checked": "2026-12-13",
+    "adminDivision1": "坎帕尼亞大區"
+  },
+  {
+    "row": [
+      "Palazzo Castelluccio, Rocco Forte Hotels",
+      "義大利",
+      "Noto",
+      "Rocco Forte",
+      "2027",
+      "31間",
+      "https://www.roccofortehotels.com/the-italy-collection/",
+      "歷史建築改建"
+    ],
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "官方列2027年",
+    "risk": "",
+    "checked": "2026-12-13",
+    "adminDivision1": "西西里大區"
+  },
+  {
+    "row": [
+      "Bellevue Hotel Cortina d’Ampezzo, Emblems Collection",
+      "義大利",
+      "Cortina d’Ampezzo",
+      "Emblems",
+      "2027",
+      "未定",
+      "https://www.emblemscollection.com/hotel/hotel-bellevue/",
+      "品牌轉換"
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "Supporting source",
+        "https://press.accor.com/accor-invel-real-estate-and-prodea-investments-announce-the-signing-of-hotel-bellevue-cortina-dampezzo-emblems-collection/?lang=eng"
+      ]
+    ],
+    "progress": "官方原定2026年底，現列2027年",
+    "risk": "DELAYED",
+    "checked": "2026-12-13",
+    "adminDivision1": "威尼托大區",
+    "formerName": "Hotel Bellevue"
+  },
+  {
+    "row": [
+      "Six Senses Lake Como",
+      "義大利",
+      "Cadenabbia di Griante",
+      "Six Senses",
+      "2028",
+      "未定",
+      "https://www.ihgplc.com/en/news-and-media/news-releases/2024/six-senses-introduces-two-new-gemstones-into-the-brand-prestigious-italian-collection",
+      "品牌轉換"
+    ],
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "官方公告完整修復計畫",
+    "risk": "",
+    "checked": "2026-12-13",
+    "adminDivision1": "倫巴底大區",
+    "formerName": "Grand Hotel Cadenabbia"
+  },
+  {
+    "row": [
+      "Hotel Principe di Savoia",
+      "義大利",
+      "米蘭",
+      "Dorchester Collection",
+      "2029",
+      "預計重開",
+      "https://media.dorchestercollection.com/dorchester-collection-announces-the-restoration-of-hotel-principe-di-savoia-milan/?lang=eng",
+      "翻修重開"
+    ],
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "2026-07-08 官方宣布將於2027-01-01暫停營業整修",
+    "risk": "",
+    "checked": "2026-12-13",
+    "adminDivision1": "倫巴底大區"
+  },
+  {
+    "row": [
+      "Six Senses Milan",
+      "義大利",
+      "米蘭",
+      "Six Senses",
+      "2027",
+      "未定",
+      "https://www.sixsenses.com/en/new-openings/milan/",
+      "新飯店"
+    ],
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "2026-12 集團開幕清單確認2027年",
+    "risk": "",
+    "checked": "2026-12-13",
+    "adminDivision1": "倫巴底大區"
+  },
+  {
+    "row": [
+      "The Maybourne Saint-Germain",
+      "法國",
+      "巴黎",
+      "Maybourne",
+      "2027",
+      "101間客房",
+      "https://www.maybourne.com/en/about-us/press-releases/the-maybourne-saint-germain",
+      "新飯店"
+    ],
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "官方確認2027年",
+    "risk": "",
+    "checked": "2026-12-13",
+    "adminDivision1": "法蘭西島大區"
   }
 ]
