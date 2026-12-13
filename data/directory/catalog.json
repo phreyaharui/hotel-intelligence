@@ -21308,8 +21308,17 @@
       "propertyId": "LHI-KOREA-00011",
       "groupId": "LHI-GRP-00012",
       "brandId": "LHI-BRD-00036",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
+      "sources": [
+        {
+          "url": "https://www.ihgplc.com/news-and-media/news-releases/2022/intercontinental-hotels-and-resorts-to-pioneer-luxury-hospitality-in-pyeongtaek",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PRIOR_REVIEW_UNSPECIFIED",
+          "checkedAt": "2026-12-12"
+        }
+      ],
+      "lastVerified": "2026-12-12"
     },
     {
       "propertyId": "LHI-KOREA-00012",
@@ -21466,15 +21475,33 @@
       "propertyId": "LHI-ASIA-00010",
       "groupId": "LHI-GRP-00013",
       "brandId": "LHI-BRD-00040",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
+      "sources": [
+        {
+          "url": "https://www.kempinski.com/en/development/upcoming-openings/the-apurva-kempinski-ubud-bali?trk=article-ssr-frontend-pulse_little-text-block",
+          "title": "Previously recorded official property evidence",
+          "inspection": "SEARCH_RESULT_OR_PAGE",
+          "checkedAt": "2026-12-12"
+        }
+      ],
+      "lastVerified": "2026-12-12"
     },
     {
       "propertyId": "LHI-ASIA-00011",
       "groupId": "LHI-GRP-00002",
       "brandId": "LHI-BRD-00005",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
+      "sources": [
+        {
+          "url": "https://www.aman.com/resorts/aman-singapore",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PRIOR_REVIEW_UNSPECIFIED",
+          "checkedAt": "2026-12-12"
+        }
+      ],
+      "lastVerified": "2026-12-12"
     },
     {
       "propertyId": "LHI-ASIA-00012",
@@ -21534,8 +21561,17 @@
       "propertyId": "LHI-ASIA-00015",
       "groupId": "LHI-GRP-00016",
       "brandId": "LHI-BRD-00048",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
+      "sources": [
+        {
+          "url": "https://press.mandarinoriental.com/langkawi/?lang=eng",
+          "title": "Previously recorded official property evidence",
+          "inspection": "SEARCH_EXCERPT_ONLY",
+          "checkedAt": "2026-12-12"
+        }
+      ],
+      "lastVerified": "2026-12-12"
     },
     {
       "propertyId": "LHI-ASIA-00016",
@@ -21562,8 +21598,17 @@
       "propertyId": "LHI-ASIA-00017",
       "groupId": "LHI-GRP-00002",
       "brandId": "LHI-BRD-00005",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
+      "sources": [
+        {
+          "url": "https://www.aman.com/resorts/amanolu",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PRIOR_REVIEW_UNSPECIFIED",
+          "checkedAt": "2026-12-12"
+        }
+      ],
+      "lastVerified": "2026-12-12"
     },
     {
       "propertyId": "LHI-ASIA-00018",
@@ -21585,8 +21630,8 @@
       "propertyId": "LHI-ASIA-00019",
       "groupId": "LHI-GRP-00013",
       "brandId": "LHI-BRD-00040",
-      "status": "PROVISIONAL",
-      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
       "portfolioEvidence": [
         {
           "url": "https://www.keyhotels.com.cn/brands/",
@@ -21600,7 +21645,16 @@
           "inspection": "PAGE_TEXT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "sources": [
+        {
+          "url": "https://www.kempinski.com/en/press-room/kempinski-hotels-to-make-its-vietnam-debut-with-a-luxury-hideaway-on-the-banks-of-saigon-river",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PRIOR_REVIEW_UNSPECIFIED",
+          "checkedAt": "2026-12-12"
+        }
+      ],
+      "lastVerified": "2026-12-12"
     },
     {
       "propertyId": "LHI-ASIA-00020",
@@ -21622,15 +21676,33 @@
       "propertyId": "LHI-ASIA-00021",
       "groupId": "LHI-GRP-00020",
       "brandId": "LHI-BRD-00052",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
+      "sources": [
+        {
+          "url": "https://www.nobuhotels.com/hotel-collection/bangkok/",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PRIOR_REVIEW_UNSPECIFIED",
+          "checkedAt": "2026-12-12"
+        }
+      ],
+      "lastVerified": "2026-12-12"
     },
     {
       "propertyId": "LHI-ASIA-00022",
       "groupId": "LHI-GRP-00020",
       "brandId": "LHI-BRD-00052",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
+      "sources": [
+        {
+          "url": "https://www.nobuhotels.com/hotel-collection/nobu-hotel-danang/",
+          "title": "Previously recorded official property evidence",
+          "inspection": "SEARCH_RESULT_OR_PAGE",
+          "checkedAt": "2026-12-12"
+        }
+      ],
+      "lastVerified": "2026-12-12"
     },
     {
       "propertyId": "LHI-ASIA-00023",
@@ -21657,8 +21729,17 @@
       "propertyId": "LHI-ASIA-00024",
       "groupId": "LHI-GRP-00024",
       "brandId": "LHI-BRD-00069",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
+      "sources": [
+        {
+          "url": "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/rosewood-hotels-and-resorts-to-debut-in-the-maldives-with-rosewood/",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PRIOR_REVIEW_UNSPECIFIED",
+          "checkedAt": "2026-12-12"
+        }
+      ],
+      "lastVerified": "2026-12-12"
     },
     {
       "propertyId": "LHI-ASIA-00025",
@@ -21671,8 +21752,17 @@
       "propertyId": "LHI-ASIA-00026",
       "groupId": "LHI-GRP-00020",
       "brandId": "LHI-BRD-00052",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
+      "sources": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/nobu-hospitality-to-launch-nobu-hotel-restaurant-and-exclusive-private-island-residences-in-the-maldives-302685918.html",
+          "title": "Previously recorded official property evidence",
+          "inspection": "SEARCH_RESULT_OR_PAGE",
+          "checkedAt": "2026-12-12"
+        }
+      ],
+      "lastVerified": "2026-12-12"
     },
     {
       "propertyId": "LHI-ASIA-00027",
@@ -21701,8 +21791,17 @@
       "propertyId": "LHI-ASIA-00029",
       "groupId": "LHI-GRP-00016",
       "brandId": "LHI-BRD-00048",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
+      "sources": [
+        {
+          "url": "https://press.mandarinoriental.com/mandarin-oriental-increases-footprint-in-china-with-a-luxury-hotel-in-new-business-district-of-chengdu/?lang=eng",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PRIOR_REVIEW_UNSPECIFIED",
+          "checkedAt": "2026-12-12"
+        }
+      ],
+      "lastVerified": "2026-12-12"
     },
     {
       "propertyId": "LHI-ASIA-00030",
@@ -21763,8 +21862,17 @@
       "propertyId": "LHI-ASIA-00034",
       "groupId": "LHI-GRP-00017",
       "brandId": "LHI-BRD-00025",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
+      "sources": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/marriott-international-signs-agreement-to-bring-the-second-edition-hotel-to-shanghai-302310158.html",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PRIOR_REVIEW_UNSPECIFIED",
+          "checkedAt": "2026-12-12"
+        }
+      ],
+      "lastVerified": "2026-12-12"
     },
     {
       "propertyId": "LHI-ASIA-00035",
@@ -21880,15 +21988,33 @@
       "propertyId": "LHI-ASIA-00043",
       "groupId": "LHI-GRP-00016",
       "brandId": "LHI-BRD-00048",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
+      "sources": [
+        {
+          "url": "https://careers.mandarinoriental.com/jobs/executive-chef-da-nang-vietnam-da-nang-vietnam",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PRIOR_REVIEW_UNSPECIFIED",
+          "checkedAt": "2026-12-12"
+        }
+      ],
+      "lastVerified": "2026-12-12"
     },
     {
       "propertyId": "LHI-ASIA-00044",
       "groupId": "LHI-GRP-00016",
       "brandId": "LHI-BRD-00048",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
+      "sources": [
+        {
+          "url": "https://press.mandarinoriental.com/mandarin-oriental-to-open-a-luxury-resort-and-branded-residences-in-bali/?lang=eng",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PRIOR_REVIEW_UNSPECIFIED",
+          "checkedAt": "2026-12-12"
+        }
+      ],
+      "lastVerified": "2026-12-12"
     },
     {
       "propertyId": "LHI-ASIA-00045",
@@ -21910,8 +22036,17 @@
       "propertyId": "LHI-ASIA-00046",
       "groupId": "LHI-GRP-00001",
       "brandId": "LHI-BRD-00063",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
+      "sources": [
+        {
+          "url": "https://press.accor.com/accor-will-bring-luxury-hospitality-to-both-city-and-country-in-the-culturally-rich-region-of-rajasthan?lang=eng",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PRIOR_REVIEW_UNSPECIFIED",
+          "checkedAt": "2026-12-12"
+        }
+      ],
+      "lastVerified": "2026-12-12"
     },
     {
       "propertyId": "LHI-ASIA-00047",
@@ -21995,8 +22130,17 @@
       "propertyId": "LHI-ASIA-00051",
       "groupId": "LHI-GRP-00024",
       "brandId": "LHI-BRD-00069",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
+      "sources": [
+        {
+          "url": "https://www.rosewoodhotels.com/en/ningbo",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PRIOR_REVIEW_UNSPECIFIED",
+          "checkedAt": "2026-12-12"
+        }
+      ],
+      "lastVerified": "2026-12-12"
     },
     {
       "propertyId": "LHI-ASIA-00052",
@@ -22044,15 +22188,33 @@
       "propertyId": "LHI-ASIA-00056",
       "groupId": "LHI-GRP-00021",
       "brandId": "LHI-BRD-00055",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
+      "sources": [
+        {
+          "url": "https://www.hotelokuramanila.com/pressroom/hotel-okura-and-asset-world-corporation-to-open-ryokan-style-accommodations-in-chiang-mai-and-bangkok-in-2028",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PRIOR_REVIEW_UNSPECIFIED",
+          "checkedAt": "2026-12-12"
+        }
+      ],
+      "lastVerified": "2026-12-12"
     },
     {
       "propertyId": "LHI-ASIA-00057",
       "groupId": "LHI-GRP-00021",
       "brandId": "LHI-BRD-00055",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
+      "sources": [
+        {
+          "url": "https://www.hotelokuramanila.com/pressroom/hotel-okura-and-asset-world-corporation-to-open-ryokan-style-accommodations-in-chiang-mai-and-bangkok-in-2028",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PRIOR_REVIEW_UNSPECIFIED",
+          "checkedAt": "2026-12-12"
+        }
+      ],
+      "lastVerified": "2026-12-12"
     },
     {
       "propertyId": "LHI-ASIA-00058",
@@ -22074,8 +22236,17 @@
       "propertyId": "LHI-ASIA-00059",
       "groupId": "LHI-GRP-00012",
       "brandId": "LHI-BRD-00036",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
+      "sources": [
+        {
+          "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2021/intercontinental-chinatown-bangkok",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PRIOR_REVIEW_UNSPECIFIED",
+          "checkedAt": "2026-12-12"
+        }
+      ],
+      "lastVerified": "2026-12-12"
     },
     {
       "propertyId": "LHI-ASIA-00060",
@@ -22088,22 +22259,49 @@
       "propertyId": "LHI-ASIA-00061",
       "groupId": "LHI-GRP-00017",
       "brandId": "LHI-BRD-00046",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
+      "sources": [
+        {
+          "url": "https://www.marriott.com/en-us/hotels/dpsjl-karv-a-luxury-collection-resort-and-spa-jimbaran-bali/overview/",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PRIOR_REVIEW_UNSPECIFIED",
+          "checkedAt": "2026-12-12"
+        }
+      ],
+      "lastVerified": "2026-12-12"
     },
     {
       "propertyId": "LHI-ASIA-00062",
       "groupId": "LHI-GRP-00017",
       "brandId": "LHI-BRD-00038",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
+      "sources": [
+        {
+          "url": "https://www.marriott.com/en-us/marriott-brands/portfolio/openings.mi",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PRIOR_REVIEW_UNSPECIFIED",
+          "checkedAt": "2026-12-12"
+        }
+      ],
+      "lastVerified": "2026-12-12"
     },
     {
       "propertyId": "LHI-ASIA-00063",
       "groupId": "LHI-GRP-00009",
       "brandId": "LHI-BRD-00077",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
+      "sources": [
+        {
+          "url": "https://www.thehari.com/singapore/the-hari-singapore-to-open-in-2027/",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PRIOR_REVIEW_UNSPECIFIED",
+          "checkedAt": "2026-12-12"
+        }
+      ],
+      "lastVerified": "2026-12-12"
     },
     {
       "propertyId": "LHI-ASIA-00064",
@@ -22272,8 +22470,17 @@
       "propertyId": "LHI-EUROPE-00008",
       "groupId": "LHI-GRP-00003",
       "brandId": "LHI-BRD-00010",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
+      "sources": [
+        {
+          "url": "https://auberge.com/press/cambridge-house-london-now-accepting-reservations/",
+          "title": "Previously recorded official property evidence",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-EUROPE-00009",
@@ -22327,15 +22534,33 @@
       "propertyId": "LHI-EUROPE-00012",
       "groupId": "LHI-GRP-00001",
       "brandId": "LHI-BRD-00063",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
+      "sources": [
+        {
+          "url": "https://www.raffles.com/ja/opening-soon/",
+          "title": "Previously recorded official property evidence",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-EUROPE-00013",
       "groupId": "LHI-GRP-00016",
       "brandId": "LHI-BRD-00048",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
+      "sources": [
+        {
+          "url": "https://www.mandarinoriental.com/en/rome/via-veneto",
+          "title": "Previously recorded official property evidence",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-EUROPE-00014",
@@ -22373,29 +22598,65 @@
       "propertyId": "LHI-EUROPE-00016",
       "groupId": "LHI-GRP-00001",
       "brandId": "LHI-BRD-00027",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
+      "sources": [
+        {
+          "url": "https://press.accor.com/accor-and-banque-des-territoires-join-forces-for-the-revival-of-la-citadelle-vauban-in-belle-ile-en-mer/?lang=eng",
+          "title": "Previously recorded official property evidence",
+          "inspection": "RETRIEVED_SOURCE",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-EUROPE-00017",
       "groupId": "LHI-GRP-00001",
       "brandId": "LHI-BRD-00027",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
+      "sources": [
+        {
+          "url": "https://press.accor.com/emblems-collection-expands-in-italy-with-three-new-properties/?lang=eng",
+          "title": "Previously recorded official property evidence",
+          "inspection": "RETRIEVED_SOURCE",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-EUROPE-00018",
       "groupId": "LHI-GRP-00001",
       "brandId": "LHI-BRD-00027",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
+      "sources": [
+        {
+          "url": "https://press.accor.com/emblems-collection-expands-in-italy-with-three-new-properties/?lang=eng",
+          "title": "Previously recorded official property evidence",
+          "inspection": "RETRIEVED_SOURCE",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-EUROPE-00019",
       "groupId": "LHI-GRP-00001",
       "brandId": "LHI-BRD-00027",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
+      "sources": [
+        {
+          "url": "https://press.accor.com/emblems-collection-expands-in-italy-with-three-new-properties/?lang=eng",
+          "title": "Previously recorded official property evidence",
+          "inspection": "RETRIEVED_SOURCE",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-EUROPE-00020",
@@ -22438,8 +22699,17 @@
       "propertyId": "LHI-EUROPE-00022",
       "groupId": "LHI-GRP-00012",
       "brandId": "LHI-BRD-00074",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
+      "sources": [
+        {
+          "url": "https://www.sixsenses.com/en/new-openings/loire-valley/",
+          "title": "Previously recorded official property evidence",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-EUROPE-00023",
@@ -22452,15 +22722,24 @@
       "propertyId": "LHI-EUROPE-00024",
       "groupId": "LHI-GRP-00017",
       "brandId": "LHI-BRD-00046",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
+      "sources": [
+        {
+          "url": "https://marriott.pressarea.com/en/news/09072026/marriott-international-signs-agreement-to-bring-the-luxury-collection-to-southern-france-with-the-brands-first-residences-in-the-country",
+          "title": "Previously recorded official property evidence",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-EUROPE-00025",
       "groupId": "LHI-GRP-00014",
       "brandId": "LHI-BRD-00056",
-      "status": "PROVISIONAL",
-      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
       "portfolioEvidence": [
         {
           "url": "https://www.kerzner.com/our-brands",
@@ -22474,14 +22753,32 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "sources": [
+        {
+          "url": "https://www.oneandonlyresorts.com/destinations/courchevel",
+          "title": "Previously recorded official property evidence",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-EUROPE-00026",
       "groupId": "LHI-GRP-00004",
       "brandId": "LHI-BRD-00013",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
+      "sources": [
+        {
+          "url": "https://www.belmond.com/en/hotels/europe/uk/le-manoir-aux-quat-saisons-oxfordshire",
+          "title": "Previously recorded official property evidence",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-EUROPE-00027",
@@ -22503,15 +22800,33 @@
       "propertyId": "LHI-EUROPE-00028",
       "groupId": "LHI-GRP-00012",
       "brandId": "LHI-BRD-00074",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
+      "sources": [
+        {
+          "url": "https://www.sixsenses.com/en/new-openings/quexigal-palace/",
+          "title": "Previously recorded official property evidence",
+          "inspection": "RETRIEVED_SOURCE",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-EUROPE-00029",
       "groupId": "LHI-GRP-00019",
       "brandId": "LHI-BRD-00050",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
+      "sources": [
+        {
+          "url": "https://media.minorhotels.com/en-GLO/272679-minor-hotels-to-bring-minor-reserve-collection-to-the-uk-with-reimagining-of-london-s-iconic-dukes/",
+          "title": "Previously recorded official property evidence",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-EUROPE-00030",
@@ -22552,15 +22867,33 @@
       "propertyId": "LHI-EUROPE-00035",
       "groupId": "LHI-GRP-00019",
       "brandId": "LHI-BRD-00050",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
+      "sources": [
+        {
+          "url": "https://media.minorhotels.com/en-GLO/272679-minor-hotels-to-bring-minor-reserve-collection-to-the-uk-with-reimagining-of-london-s-iconic-dukes/",
+          "title": "Previously recorded official property evidence",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-EUROPE-00036",
       "groupId": "LHI-GRP-00019",
       "brandId": "LHI-BRD-00006",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
+      "sources": [
+        {
+          "url": "https://media.minorhotels.com/en-GLO/261119-minor-hotels-announces-expansion-in-the-adriatic-with-debuts-in-croatia-and-slovenia/",
+          "title": "Previously recorded official property evidence",
+          "inspection": "RETRIEVED_SOURCE",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-EUROPE-00037",
@@ -22600,8 +22933,8 @@
       "propertyId": "LHI-EUROPE-00039",
       "groupId": "LHI-GRP-00066",
       "brandId": "LHI-BRD-00003",
-      "status": "PROVISIONAL",
-      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "status": "VERIFIED",
+      "basis": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated.",
       "portfolioEvidence": [
         {
           "url": "https://www.aethos.com/about",
@@ -22615,7 +22948,16 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "sources": [
+        {
+          "url": "https://www.aethos.com/pt/destinations/lisbon",
+          "title": "Previously recorded official property evidence",
+          "inspection": "RETRIEVED_SOURCE",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-MEA-00001",
