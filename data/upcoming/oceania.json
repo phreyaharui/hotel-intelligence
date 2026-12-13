@@ -11,15 +11,22 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "Q3",
+    "timing": "Hilton開幕展望列2027 Q3",
     "sources": [
       {
         "url": "https://stories.hilton.com/releases/hilton-luxury-sets-the-stage-for-2027",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://stories.hilton.com/releases/new-hilton-openings-in-2027",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -27,12 +34,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "Hilton開幕展望列2027 Q3"
       }
     ],
     "legacy": {
@@ -66,15 +80,22 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "Q3",
+    "timing": "Hilton開幕展望列2027 Q3",
     "sources": [
       {
         "url": "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://stories.hilton.com/releases/new-hilton-openings-in-2027",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -82,12 +103,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "Hilton開幕展望列2027 Q3"
       }
     ],
     "legacy": {
@@ -121,15 +149,17 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "Q4",
+    "timing": "萬豪2026-12新聞稿列2027 Q3；五星級定位另待確認",
     "sources": [
       {
         "url": "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
         "classification": null,
-        "verified": false
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -137,12 +167,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "萬豪2026-12新聞稿列2027 Q3；五星級定位另待確認"
       }
     ],
     "legacy": {
@@ -173,18 +210,27 @@
     "brand": "Ritz-Carlton",
     "group": "Marriott International",
     "groupVerification": "PENDING",
-    "propertyType": null,
-    "openingKind": null,
+    "propertyType": "野生動物旅宿",
+    "openingKind": "REBRAND",
     "openingYear": 2027,
-    "timing": "未定",
+    "timing": "萬豪2027開幕展望及澳洲觀光局確認翻修重開，全球首間Ritz-Carlton Lodge",
     "sources": [
       {
         "url": "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
         "classification": null,
-        "verified": false
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+      },
+      {
+        "url": "https://www.businessevents.australia.com/en/news/infrastructure-developments-2026-and-beyond",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -192,12 +238,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "萬豪2027開幕展望及澳洲觀光局確認翻修重開，全球首間Ritz-Carlton Lodge"
       }
     ],
     "legacy": {
@@ -231,15 +284,22 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2028,
-    "timing": "Q1",
+    "timing": "萬豪開幕名單確認Lindeman Island；2028日期尚未取得完整段落",
     "sources": [
       {
         "url": "https://www.marriott.com/meeting-event-hotels/group-reservations/anzp-meetings",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.marriott.com/en-us/marriott-brands/portfolio/openings",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -247,12 +307,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2028,
+        "reason": "萬豪開幕名單確認Lindeman Island；2028日期尚未取得完整段落"
       }
     ],
     "legacy": {
@@ -286,12 +353,19 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "Q4",
+    "timing": "皇后鎮官方目的地機構電子報列2027年底；品牌日期待確認",
     "sources": [
       {
         "url": "https://thenewgrand.com/most-anticipated/2027/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://marketing.queenstownnz.nz/acton/media/44251/qcb-newsletter-mar-2026",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
     "sourceStatus": null,
@@ -302,12 +376,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "皇后鎮官方目的地機構電子報列2027年底；品牌日期待確認"
       }
     ],
     "legacy": {
@@ -339,17 +420,31 @@
     "group": "IHG Hotels & Resorts",
     "groupVerification": "PENDING",
     "propertyType": null,
-    "openingKind": null,
+    "openingKind": "REBRAND",
     "openingYear": 2027,
-    "timing": "未定",
+    "timing": "IHG 2026-09-16確認原InterContinental Bora Bora Thalasso Spa轉換；近期2027品牌展望",
     "sources": [
       {
         "url": "https://thenewgrand.com/hotels/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/regent-hotels-and-resorts-to-debut-in-french-polynesia-with-signing-of-regent-bora-bora",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+      },
+      {
+        "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-prepares-for-a-landmark-year-of-regent-and-six-senses-openings",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -357,12 +452,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "IHG 2026-09-16確認原InterContinental Bora Bora Thalasso Spa轉換；近期2027品牌展望"
       }
     ],
     "legacy": {
@@ -396,12 +498,19 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "年底 · 10棟別墅",
+    "timing": "皇后鎮官方觀光網站列2027，開發商PDF本輪僅搜尋摘要未檢視",
     "sources": [
       {
         "url": "https://www.toda.co.jp/english/investor_relations/pdf/results-briefing-202509.pdf#page=51",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.queenstownnz.co.nz/stories/post/whats-new-in-queenstowns-business-events-scene/",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
     "sourceStatus": null,
@@ -412,12 +521,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "皇后鎮官方觀光網站列2027，開發商PDF本輪僅搜尋摘要未檢視"
       }
     ],
     "legacy": {
