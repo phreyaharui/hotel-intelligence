@@ -44,16 +44,21 @@
       "基督城",
       "Sheraton",
       "2027",
-      "Q4",
-      "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
+      "年中（2026-12最新品牌公告；舊資料Q4）",
+      "https://www.aap.com.au/aapreleases/cision20261207ae14478/",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "坎特伯里大區"
   },
   {
@@ -283,6 +288,45 @@
     "profile": "",
     "links": [],
     "progress": "媒體情報，正式日期及開發進度待確認",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "The Grand Resort Rarotonga",
+      "庫克群島",
+      "Rarotonga",
+      "The Grand Resort",
+      "2027",
+      "4月1日 · 61間套房",
+      "https://www.grandrarotonga.com/resort",
+      ""
+    ],
+    "adminDivision1": "",
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "官方開發資訊",
+    "risk": "",
+    "checked": "2026-12-13",
+    "bookingStatus": "官網已提供訂房入口，2027年4月1日開幕"
+  },
+  {
+    "row": [
+      "Waimarino Lodge",
+      "紐西蘭",
+      "Bob’s Cove, Queenstown",
+      "Waimarino",
+      "2027",
+      "媒體預估",
+      "https://www.staysomedays.com/en/blog/new-hotels-2027",
+      ""
+    ],
+    "adminDivision1": "奧塔哥大區",
+    "official": false,
+    "profile": "",
+    "links": [],
+    "progress": "媒體情報",
     "risk": "",
     "checked": "2026-12-13"
   }
