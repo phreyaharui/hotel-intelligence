@@ -293,16 +293,33 @@
     {
       "id": "LHI-GRP-00015",
       "name": "Langham Hospitality Group",
-      "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "aliases": [
+        "朗廷酒店集團",
+        "LHG"
+      ],
+      "verificationStatus": "VERIFIED",
+      "profile": "鷹君集團全資擁有的國際飯店營運集團，旗下住宿品牌涵蓋奢華、五星級、生活風格及精選服務。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
-      "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "officialWebsite": "https://www.langhamhospitalitygroup.com/en/brands/",
+      "sources": [
+        {
+          "url": "https://www.langhamhospitalitygroup.com/en/brands/",
+          "title": "Langham Hospitality Group official brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.langhamhospitalitygroup.com/en/media/latest-news/langham-hospitality-group-names-josh-littman-as-emea-development-lead/",
+          "title": "Langham official corporate and brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true
     },
     {
       "id": "LHI-GRP-00016",
@@ -489,16 +506,33 @@
     {
       "id": "LHI-GRP-00026",
       "name": "星野集團",
-      "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "aliases": [
+        "Hoshino Resorts",
+        "星野リゾート"
+      ],
+      "verificationStatus": "VERIFIED",
+      "profile": "源自日本輕井澤的旅宿營運集團，以地方文化及日式待客服務為核心，經營六個住宿品牌及其他特色旅宿。",
       "foundingYear": null,
-      "origin": null,
+      "origin": "日本輕井澤",
       "headquarters": null,
       "founders": [],
-      "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "officialWebsite": "https://hoshinoresorts.com/en/brands/",
+      "sources": [
+        {
+          "url": "https://hoshinoresorts.com/en/brands/",
+          "title": "Hoshino Resorts official brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://hoshinoresorts.com/en/aboutus/",
+          "title": "Hoshino Resorts company overview",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true
     },
     {
       "id": "LHI-GRP-00027",
@@ -1201,15 +1235,31 @@
       "id": "LHI-BRD-00034",
       "name": "HOSHINOYA",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "以地方歷史、文化及自然環境為核心的奢華旅宿。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://hoshinoresorts.com/en/brands/",
+          "title": "Hoshino Resorts official brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://hoshinoresorts.com/en/aboutus/",
+          "title": "Hoshino Resorts company overview",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "segment": "奢華旅宿",
+      "openingCoverage": "TRACKED",
+      "directoryEligible": true
     },
     {
       "id": "LHI-BRD-00035",
@@ -2100,15 +2150,37 @@
       "aliases": [
         "Langham"
       ],
-      "verificationStatus": "PENDING",
-      "profile": null,
-      "foundingYear": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "延續倫敦旗艦飯店的英式傳統，定位為集團奢華品牌。",
+      "foundingYear": 1865,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://www.langhamhospitalitygroup.com/en/brands/",
+          "title": "Langham Hospitality Group official brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.langhamhospitalitygroup.com/en/media/latest-news/langham-hospitality-group-names-josh-littman-as-emea-development-lead/",
+          "title": "Langham official corporate and brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.langhamhospitalitygroup.com/en/media/latest-news/xiamen-seaworld/",
+          "title": "Langham heritage: London flagship opened 1865",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "segment": "奢華",
+      "openingCoverage": "TRACKED",
+      "directoryEligible": true
     },
     {
       "id": "LHI-BRD-00079",
@@ -6372,6 +6444,252 @@
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00252",
+      "name": "KAI",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "segment": "溫泉旅館",
+      "openingCoverage": "PENDING",
+      "profile": "融合傳統日式旅館、地方工藝及季節料理的溫泉旅宿。",
+      "sources": [
+        {
+          "url": "https://hoshinoresorts.com/en/brands/",
+          "title": "Hoshino Resorts official brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://hoshinoresorts.com/en/aboutus/",
+          "title": "Hoshino Resorts company overview",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "id": "LHI-BRD-00253",
+      "name": "RISONARE",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "segment": "度假飯店",
+      "openingCoverage": "PENDING",
+      "profile": "以地方飲食文化及自然環境為特色的度假住宿。",
+      "sources": [
+        {
+          "url": "https://hoshinoresorts.com/en/brands/",
+          "title": "Hoshino Resorts official brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://hoshinoresorts.com/en/aboutus/",
+          "title": "Hoshino Resorts company overview",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "id": "LHI-BRD-00254",
+      "name": "OMO",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "segment": "都市觀光飯店",
+      "openingCoverage": "DIRECTORY_ONLY",
+      "profile": "以探索城市及鄰近街區為主題的住宿品牌。",
+      "sources": [
+        {
+          "url": "https://hoshinoresorts.com/en/brands/",
+          "title": "Hoshino Resorts official brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://hoshinoresorts.com/en/aboutus/",
+          "title": "Hoshino Resorts company overview",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "id": "LHI-BRD-00255",
+      "name": "BEB",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "segment": "休閒住宿",
+      "openingCoverage": "DIRECTORY_ONLY",
+      "profile": "著重朋友同行及自在休閒的住宿體驗。",
+      "sources": [
+        {
+          "url": "https://hoshinoresorts.com/en/brands/",
+          "title": "Hoshino Resorts official brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://hoshinoresorts.com/en/aboutus/",
+          "title": "Hoshino Resorts company overview",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "id": "LHI-BRD-00256",
+      "name": "LUCY",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "segment": "山岳旅宿",
+      "openingCoverage": "DIRECTORY_ONLY",
+      "profile": "提供登山及山岳活動旅客舒適住宿的品牌。",
+      "sources": [
+        {
+          "url": "https://hoshinoresorts.com/en/brands/",
+          "title": "Hoshino Resorts official brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://hoshinoresorts.com/en/aboutus/",
+          "title": "Hoshino Resorts company overview",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "id": "LHI-BRD-00257",
+      "name": "Cordis",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "segment": "五星級",
+      "openingCoverage": "TRACKED",
+      "profile": "現代五星級飯店及度假村品牌，名稱源於拉丁文的心。",
+      "sources": [
+        {
+          "url": "https://www.langhamhospitalitygroup.com/en/brands/",
+          "title": "Langham Hospitality Group official brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.langhamhospitalitygroup.com/en/media/latest-news/langham-hospitality-group-names-josh-littman-as-emea-development-lead/",
+          "title": "Langham official corporate and brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "id": "LHI-BRD-00258",
+      "name": "Eaton",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "segment": "生活風格",
+      "openingCoverage": "PENDING",
+      "profile": "結合旅宿、文化、社會影響及身心健康的品牌。",
+      "sources": [
+        {
+          "url": "https://www.langhamhospitalitygroup.com/en/brands/",
+          "title": "Langham Hospitality Group official brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.langhamhospitalitygroup.com/en/media/latest-news/langham-hospitality-group-names-josh-littman-as-emea-development-lead/",
+          "title": "Langham official corporate and brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "id": "LHI-BRD-00259",
+      "name": "Ying’nFlo",
+      "aliases": [],
+      "foundingYear": 2022,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "segment": "精選服務",
+      "openingCoverage": "DIRECTORY_ONLY",
+      "profile": "2022年推出的精選服務品牌，著重自在生活與旅行。",
+      "sources": [
+        {
+          "url": "https://www.langhamhospitalitygroup.com/en/brands/",
+          "title": "Langham Hospitality Group official brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.langhamhospitalitygroup.com/en/media/latest-news/langham-hospitality-group-names-josh-littman-as-emea-development-lead/",
+          "title": "Langham official corporate and brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.langhamhospitalitygroup.com/en/brands/yingnflo/",
+          "title": "Ying’nFlo official profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED"
     }
   ],
   "relationships": [
@@ -9868,6 +10186,226 @@
         {
           "url": "https://www.theluxcollective.com/membership-terms-conditions",
           "title": "The Lux Collective brand ownership statement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00026",
+      "toId": "LHI-BRD-00034",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://hoshinoresorts.com/en/brands/",
+          "title": "Hoshino Resorts official brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://hoshinoresorts.com/en/aboutus/",
+          "title": "Hoshino Resorts company overview",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00026",
+      "toId": "LHI-BRD-00252",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://hoshinoresorts.com/en/brands/",
+          "title": "Hoshino Resorts official brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://hoshinoresorts.com/en/aboutus/",
+          "title": "Hoshino Resorts company overview",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00026",
+      "toId": "LHI-BRD-00253",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://hoshinoresorts.com/en/brands/",
+          "title": "Hoshino Resorts official brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://hoshinoresorts.com/en/aboutus/",
+          "title": "Hoshino Resorts company overview",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00026",
+      "toId": "LHI-BRD-00254",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://hoshinoresorts.com/en/brands/",
+          "title": "Hoshino Resorts official brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://hoshinoresorts.com/en/aboutus/",
+          "title": "Hoshino Resorts company overview",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00026",
+      "toId": "LHI-BRD-00255",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://hoshinoresorts.com/en/brands/",
+          "title": "Hoshino Resorts official brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://hoshinoresorts.com/en/aboutus/",
+          "title": "Hoshino Resorts company overview",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00026",
+      "toId": "LHI-BRD-00256",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://hoshinoresorts.com/en/brands/",
+          "title": "Hoshino Resorts official brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://hoshinoresorts.com/en/aboutus/",
+          "title": "Hoshino Resorts company overview",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00015",
+      "toId": "LHI-BRD-00078",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.langhamhospitalitygroup.com/en/brands/",
+          "title": "Langham Hospitality Group official brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.langhamhospitalitygroup.com/en/media/latest-news/langham-hospitality-group-names-josh-littman-as-emea-development-lead/",
+          "title": "Langham official corporate and brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00015",
+      "toId": "LHI-BRD-00257",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.langhamhospitalitygroup.com/en/brands/",
+          "title": "Langham Hospitality Group official brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.langhamhospitalitygroup.com/en/media/latest-news/langham-hospitality-group-names-josh-littman-as-emea-development-lead/",
+          "title": "Langham official corporate and brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00015",
+      "toId": "LHI-BRD-00258",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.langhamhospitalitygroup.com/en/brands/",
+          "title": "Langham Hospitality Group official brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.langhamhospitalitygroup.com/en/media/latest-news/langham-hospitality-group-names-josh-littman-as-emea-development-lead/",
+          "title": "Langham official corporate and brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00015",
+      "toId": "LHI-BRD-00259",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.langhamhospitalitygroup.com/en/brands/",
+          "title": "Langham Hospitality Group official brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.langhamhospitalitygroup.com/en/media/latest-news/langham-hospitality-group-names-josh-littman-as-emea-development-lead/",
+          "title": "Langham official corporate and brand portfolio",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
