@@ -173,6 +173,7 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": "REBRAND",
+    "formerName": "Farglory Hotel Hualien",
     "path": "data/upcoming/taiwan.json"
   },
   {
@@ -1373,8 +1374,8 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": "REBRAND",
-    "path": "data/upcoming/asia.json",
-    "formerName": "Hilton Hanoi Opera"
+    "formerName": "Hilton Hanoi Opera",
+    "path": "data/upcoming/asia.json"
   },
   {
     "id": "LHI-ASIA-00048",
@@ -1486,8 +1487,8 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": "REBRAND",
-    "path": "data/upcoming/asia.json",
-    "formerName": "The Westin Siray Bay Resort & Spa, Phuket"
+    "formerName": "The Westin Siray Bay Resort & Spa, Phuket",
+    "path": "data/upcoming/asia.json"
   },
   {
     "id": "LHI-ASIA-00055",
@@ -1631,8 +1632,8 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": "REBRAND",
-    "path": "data/upcoming/asia.json",
-    "formerName": "Holiday Inn Singapore Orchard City Centre"
+    "formerName": "Holiday Inn Singapore Orchard City Centre",
+    "path": "data/upcoming/asia.json"
   },
   {
     "id": "LHI-ASIA-00064",
@@ -1745,8 +1746,8 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": "REBRAND",
-    "path": "data/upcoming/europe.json",
-    "formerName": "Hotel de Rome"
+    "formerName": "Hotel de Rome",
+    "path": "data/upcoming/europe.json"
   },
   {
     "id": "LHI-EUROPE-00002",
@@ -1762,8 +1763,8 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": "REBRAND",
-    "path": "data/upcoming/europe.json",
-    "formerName": "The Park Gstaad"
+    "formerName": "The Park Gstaad",
+    "path": "data/upcoming/europe.json"
   },
   {
     "id": "LHI-EUROPE-00003",
@@ -1955,8 +1956,8 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": "REBRAND",
-    "path": "data/upcoming/europe.json",
-    "formerName": "Blue Palace (former resort)"
+    "formerName": "Blue Palace (former resort)",
+    "path": "data/upcoming/europe.json"
   },
   {
     "id": "LHI-EUROPE-00015",
@@ -2164,6 +2165,7 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": "REBRAND",
+    "formerName": "Hotel Cristallo",
     "path": "data/upcoming/europe.json"
   },
   {
@@ -2196,8 +2198,8 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": "REBRAND",
-    "path": "data/upcoming/europe.json",
-    "formerName": "Dukes London"
+    "formerName": "Dukes London",
+    "path": "data/upcoming/europe.json"
   },
   {
     "id": "LHI-EUROPE-00030",
@@ -2293,6 +2295,7 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": "REBRAND",
+    "formerName": "Kempinski Palace Portorož",
     "path": "data/upcoming/europe.json"
   },
   {
@@ -2309,6 +2312,7 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": "REBRAND",
+    "formerName": "Adriatic Istria Resort",
     "path": "data/upcoming/europe.json"
   },
   {
@@ -2824,6 +2828,7 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": "REBRAND",
+    "formerName": "Winter Palace, Luxor",
     "path": "data/upcoming/mea.json"
   },
   {
@@ -2840,6 +2845,7 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": "REBRAND",
+    "formerName": "Old Cataract, Aswan",
     "path": "data/upcoming/mea.json"
   },
   {
@@ -3245,8 +3251,8 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": "REBRAND",
-    "path": "data/upcoming/americas.json",
-    "formerName": "Hyatt Vancouver Downtown Alberni (originally Shangri-La Vancouver)"
+    "formerName": "Hyatt Vancouver Downtown Alberni (originally Shangri-La Vancouver)",
+    "path": "data/upcoming/americas.json"
   },
   {
     "id": "LHI-AMERICAS-00009",
@@ -3322,10 +3328,11 @@
     "region": "americas",
     "propertyType": null,
     "sourceStatus": "OFFICIAL",
-    "verificationStatus": "PENDING",
+    "verificationStatus": "VERIFIED",
     "lifecycle": "REVIEW",
-    "openingYear": 2028,
+    "openingYear": 2027,
     "openingKind": "REBRAND",
+    "formerName": "W South Beach",
     "path": "data/upcoming/americas.json"
   },
   {
@@ -3614,8 +3621,8 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": "REBRAND",
-    "path": "data/upcoming/oceania.json",
-    "formerName": "The Imperial Hotel (originally Palazzo Versace)"
+    "formerName": "The Imperial Hotel (originally Palazzo Versace)",
+    "path": "data/upcoming/oceania.json"
   },
   {
     "id": "LHI-OCEANIA-00003",
@@ -3647,6 +3654,7 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": "REBRAND",
+    "formerName": "Emirates One&Only Wolgan Valley",
     "path": "data/upcoming/oceania.json"
   },
   {
@@ -3695,8 +3703,8 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": "REBRAND",
-    "path": "data/upcoming/oceania.json",
-    "formerName": "InterContinental Bora Bora Resort & Thalasso Spa"
+    "formerName": "InterContinental Bora Bora Resort & Thalasso Spa",
+    "path": "data/upcoming/oceania.json"
   },
   {
     "id": "LHI-OCEANIA-00008",
