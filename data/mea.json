@@ -20,7 +20,7 @@
   },
   {
     "row": [
-      "Four Seasons Hotel and Private Residences Jeddah",
+      "Four Seasons Hotel and Private Residences Jeddah at the Corniche",
       "沙烏地阿拉伯",
       "吉達",
       "Four Seasons",
@@ -34,7 +34,7 @@
     "links": [],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-11",
+    "checked": "2026-12-13",
     "adminDivision1": "麥加省"
   },
   {
@@ -159,15 +159,20 @@
       "Address",
       "2028",
       "未定",
-      "https://thenewgrand.com/most-anticipated/2028/",
+      "https://www.diriyah.sa/en/news/plethora-of-world-renowned-hotels-come-to-diriyah",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "Previous source",
+        "https://thenewgrand.com/most-anticipated/2028/"
+      ]
+    ],
+    "progress": "開發商確認品牌簽約；原開幕目標年仍待重新確認",
     "risk": "",
-    "checked": "2026-12-11",
+    "checked": "2026-12-13",
     "adminDivision1": "利雅德省"
   },
   {
@@ -197,15 +202,20 @@
       "Rosewood",
       "TBA",
       "未定",
-      "https://www.privata.travel/privatalist/the-openings-list-2026-2028",
+      "https://www.diriyah.sa/en/news/plethora-of-world-renowned-hotels-come-to-diriyah",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "Previous source",
+        "https://www.privata.travel/privatalist/the-openings-list-2026-2028"
+      ]
+    ],
+    "progress": "開發商確認品牌簽約；原開幕目標年仍待重新確認",
     "risk": "",
-    "checked": "2026-12-11",
+    "checked": "2026-12-13",
     "adminDivision1": "利雅德省"
   },
   {
@@ -254,15 +264,20 @@
       "Baccarat",
       "2027",
       "未定",
-      "https://theluxuryofattention.com/luxury-hotel-openings/",
+      "https://www.diriyah.sa/en/news/plethora-of-world-renowned-hotels-come-to-diriyah",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "Previous source",
+        "https://theluxuryofattention.com/luxury-hotel-openings/"
+      ]
+    ],
+    "progress": "開發商確認品牌簽約；原開幕目標年仍待重新確認",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "利雅德省"
   },
   {
@@ -273,15 +288,20 @@
       "Capella",
       "2027",
       "未定",
-      "https://theluxuryofattention.com/luxury-hotel-openings/",
+      "https://www.diriyah.sa/en/news/plethora-of-world-renowned-hotels-come-to-diriyah",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "Previous source",
+        "https://theluxuryofattention.com/luxury-hotel-openings/"
+      ]
+    ],
+    "progress": "開發商確認品牌簽約；原開幕目標年仍待重新確認",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "利雅德省"
   },
   {
@@ -316,10 +336,15 @@
     ],
     "official": false,
     "profile": "",
-    "links": [],
-    "progress": "",
-    "risk": "",
-    "checked": "2026-12-12",
+    "links": [
+      [
+        "區域工程合約更新",
+        "https://www.webuildgroup.com/en/media/press-releases/update-trojena-contract-saudi-arabia-neom/"
+      ]
+    ],
+    "progress": "2026-03 NEOM終止部分Trojena大型工程合約，飯店個別進度及原2028目標待確認",
+    "risk": "UNKNOWN",
+    "checked": "2026-12-13",
     "adminDivision1": "塔布克省"
   },
   {
@@ -343,21 +368,26 @@
   },
   {
     "row": [
-      "Oberoi Sukoonvilas",
+      "The Oberoi Sukoonvilas, Wadi Safar",
       "沙烏地阿拉伯",
       "Wadi Safar",
       "Oberoi",
       "2027",
-      "Q1",
-      "https://thenewgrand.com/hotels/",
+      "Q1（媒體預估）",
+      "https://www.oberoihotels.com/hotels-in-wadisafar-sukoonvilas-resort/",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://thenewgrand.com/hotels/"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "利雅德省"
   },
   {
@@ -368,15 +398,20 @@
       "Andaz",
       "2027",
       "未定",
-      "https://thenewgrand.com/hotels/",
+      "https://newsroom.hyatt.com/2024-09-30-Hyatt-Announces-Plans-for-Two-Hotels-in-Magna%2C-NEOMs-Luxury-Coastal-Destination",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "Previous source",
+        "https://thenewgrand.com/hotels/"
+      ]
+    ],
+    "progress": "2024正式簽約；NEOM整體調整後，原2027目標待確認",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "塔布克省"
   },
   {
@@ -387,34 +422,44 @@
       "Clinique La Prairie",
       "2027",
       "未定",
-      "https://thenewgrand.com/hotels/",
+      "https://www.redseaglobal.com/en/portfolio/amaala/",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "Previous source",
+        "https://thenewgrand.com/hotels/"
+      ]
+    ],
+    "progress": "開發商確認2027年開幕",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "塔布克省"
   },
   {
     "row": [
-      "Four Seasons Cairo Capital",
+      "Four Seasons Hotel and Private Residences New Cairo Capital at Madinaty",
       "埃及",
       "Madinaty",
       "Four Seasons",
       "2027",
       "未定",
-      "https://thenewgrand.com/hotels/",
+      "https://www.fourseasons.com/newopenings/",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://thenewgrand.com/hotels/"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "開羅省"
   },
   {
@@ -425,15 +470,20 @@
       "Four Seasons",
       "2027",
       "未定",
-      "https://thenewgrand.com/hotels/",
+      "https://www.fourseasons.com/newopenings/",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://thenewgrand.com/hotels/"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "盧克索省"
   },
   {
@@ -484,15 +534,20 @@
       "Park Hyatt",
       "2027",
       "未定",
-      "https://thenewgrand.com/hotels/",
+      "https://newsroom.hyatt.com/2024-09-30-Hyatt-Announces-Plans-for-Two-Hotels-in-Magna%2C-NEOMs-Luxury-Coastal-Destination",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "Previous source",
+        "https://thenewgrand.com/hotels/"
+      ]
+    ],
+    "progress": "2024正式簽約；NEOM整體調整後，原2027目標待確認",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "塔布克省"
   },
   {
@@ -601,17 +656,22 @@
       "波札那",
       "Okavango Delta",
       "Singita",
-      "2027",
-      "",
-      "https://www.cntraveler.com/story/safari-openings-of-2027",
+      "2026",
+      "12月 · 範圍外",
+      "https://singita.com/2026/11/an-invitation-into-natures-flow-jo-bailes-on-elela/",
       "奢華野生動物旅宿"
     ],
-    "official": false,
+    "official": true,
     "profile": "Singita 專營非洲高端自然保育旅宿。",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "Previous source",
+        "https://www.cntraveler.com/story/safari-openings-of-2027"
+      ]
+    ],
+    "progress": "品牌公告2026年12月開幕，保留歷史追蹤；不應計入2027–2030開幕",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "西北區"
   },
   {
@@ -620,17 +680,17 @@
       "南非",
       "Mala Mala",
       "Khensani River Lodge",
-      "2027",
-      "",
+      "2026",
+      "12月 · 媒體預估，範圍外",
       "https://www.cntraveler.com/story/safari-openings-of-2027",
       "奢華野生動物旅宿"
     ],
     "official": false,
     "profile": "",
     "links": [],
-    "progress": "",
+    "progress": "Condé Nast Traveler列2026年12月開幕，保留歷史追蹤",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "普馬蘭加省"
   },
   {
@@ -640,16 +700,21 @@
       "Musesenji River",
       "Musesenji River Camp",
       "2027",
-      "",
+      "4月1日 · 媒體預估",
       "https://www.cntraveler.com/story/safari-openings-of-2027",
       "精品野生動物營地"
     ],
     "official": false,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Additional timing source",
+        "https://anemoialuxurytravel.com/new-safari-lodges-2027/"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "路沙卡省"
   },
   {
@@ -659,7 +724,7 @@
       "Gorongosa",
       "Gorongosa Expedition Camp",
       "2027",
-      "",
+      "5月 · 媒體預估",
       "https://www.cntraveler.com/story/safari-openings-of-2027",
       "野生動物營地"
     ],
@@ -668,7 +733,7 @@
     "links": [],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "索法拉省"
   },
   {
@@ -678,7 +743,7 @@
       "Shompole",
       "Shompole",
       "2027",
-      "",
+      "6月 · 媒體預估",
       "https://www.cntraveler.com/story/safari-openings-of-2027",
       "重新開幕"
     ],
@@ -687,7 +752,7 @@
     "links": [],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "卡賈多郡"
   },
   {
@@ -727,5 +792,594 @@
     "risk": "",
     "checked": "2026-12-13",
     "adminDivision1": "利雅德省"
+  },
+  {
+    "row": [
+      "Chedi Wadi Safar",
+      "沙烏地阿拉伯",
+      "Wadi Safar",
+      "Chedi",
+      "2027",
+      "未定",
+      "https://www.chedihotels.com/wadi-safar/",
+      ""
+    ],
+    "adminDivision1": "利雅德省",
+    "official": true,
+    "progress": "",
+    "risk": "",
+    "profile": "",
+    "links": [],
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "The Alba, Dubai, Dorchester Collection",
+      "阿聯酋",
+      "杜拜",
+      "Dorchester Collection",
+      "2028",
+      "未定",
+      "https://media.dorchestercollection.com/the-alba/?lang=eng",
+      ""
+    ],
+    "adminDivision1": "杜拜酋長國",
+    "official": true,
+    "progress": "",
+    "risk": "",
+    "profile": "",
+    "links": [],
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Rosewood Dubai",
+      "阿聯酋",
+      "杜拜",
+      "Rosewood",
+      "2029",
+      "195間",
+      "https://www.rosewoodhotels.com/en/dubai",
+      ""
+    ],
+    "adminDivision1": "杜拜酋長國",
+    "official": true,
+    "progress": "",
+    "risk": "",
+    "profile": "",
+    "links": [],
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Wynn Al Marjan Island",
+      "阿聯酋",
+      "Al Marjan Island",
+      "Wynn",
+      "2027",
+      "9月",
+      "https://investors.wynnresorts.com/node/21671/html",
+      ""
+    ],
+    "adminDivision1": "哈伊馬角酋長國",
+    "official": true,
+    "progress": "2026第三季財報更新開幕目標",
+    "risk": "",
+    "profile": "",
+    "links": [],
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Janu Al Marjan Island",
+      "阿聯酋",
+      "Al Marjan Island",
+      "Janu",
+      "2029",
+      "未定",
+      "https://investors.wynnresorts.com/node/21671/html",
+      ""
+    ],
+    "adminDivision1": "哈伊馬角酋長國",
+    "official": true,
+    "progress": "2026第三季財報目標2029；先前財報為2028",
+    "risk": "DELAYED",
+    "profile": "",
+    "links": [],
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Bvlgari Resort & Mansions Abu Dhabi",
+      "阿聯酋",
+      "阿布達比",
+      "Bulgari",
+      "2030",
+      "未定",
+      "https://www.bulgarihotels.com/en_US/dubai/whats-on/article/dubai/at-the-resort/New-Bvlgari-Resort-set-to-open-in-Abu-Dhabi-in-2030?articleTopic=Celebration",
+      ""
+    ],
+    "adminDivision1": "阿布達比酋長國",
+    "official": true,
+    "progress": "",
+    "risk": "",
+    "profile": "",
+    "links": [],
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Corinthia Gewan Island",
+      "卡達",
+      "Gewan Island",
+      "Corinthia",
+      "2027",
+      "未定",
+      "https://www.corinthia.com/",
+      ""
+    ],
+    "adminDivision1": "杜哈市",
+    "official": true,
+    "progress": "",
+    "risk": "",
+    "profile": "",
+    "links": [],
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Anantara Sharjah Resort",
+      "阿聯酋",
+      "沙迦",
+      "Anantara",
+      "2027",
+      "未定",
+      "https://www.minorhotels.com/en/upcoming-openings",
+      ""
+    ],
+    "adminDivision1": "沙迦酋長國",
+    "official": true,
+    "progress": "",
+    "risk": "",
+    "profile": "",
+    "links": [],
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Anantara Bandar Al Khairan Resort",
+      "阿曼",
+      "Bandar Al Khairan",
+      "Anantara",
+      "2027",
+      "未定",
+      "https://www.minorhotels.com/en/upcoming-openings",
+      ""
+    ],
+    "adminDivision1": "馬斯喀特省",
+    "official": true,
+    "progress": "",
+    "risk": "",
+    "profile": "",
+    "links": [],
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Anantara Zanzibar Resort & Residences",
+      "坦尚尼亞",
+      "桑給巴爾",
+      "Anantara",
+      "2027",
+      "未定",
+      "https://www.minorhotels.com/en/upcoming-openings",
+      ""
+    ],
+    "adminDivision1": "",
+    "official": true,
+    "progress": "",
+    "risk": "",
+    "profile": "",
+    "links": [],
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Anantara Trojena Resort",
+      "沙烏地阿拉伯",
+      "Trojena",
+      "Anantara",
+      "2030",
+      "官方目標年",
+      "https://www.minorhotels.com/en/upcoming-openings",
+      ""
+    ],
+    "adminDivision1": "塔布克省",
+    "official": true,
+    "progress": "2026-03區域部分工程合約終止；飯店個別工程進度待確認",
+    "risk": "",
+    "profile": "",
+    "links": [],
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Aman Dubai",
+      "阿聯酋",
+      "杜拜",
+      "Aman",
+      "2029",
+      "產業媒體目標年，官方未列日期",
+      "https://www.aman.com/resorts/aman-dubai",
+      ""
+    ],
+    "adminDivision1": "杜拜酋長國",
+    "official": true,
+    "progress": "",
+    "risk": "",
+    "profile": "",
+    "links": [],
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Aman AlUla",
+      "沙烏地阿拉伯",
+      "AlUla",
+      "Aman",
+      "TBA",
+      "未定",
+      "https://www.aman.com/new-developments",
+      ""
+    ],
+    "adminDivision1": "麥地那省",
+    "official": true,
+    "progress": "",
+    "risk": "",
+    "profile": "",
+    "links": [],
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Aman Karingani",
+      "莫三比克",
+      "Karingani Game Reserve",
+      "Aman",
+      "TBA",
+      "未定",
+      "https://www.aman.com/resorts/aman-karingani",
+      ""
+    ],
+    "adminDivision1": "",
+    "official": true,
+    "progress": "官方確認新建Safari度假村",
+    "risk": "",
+    "profile": "",
+    "links": [],
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Janu Dubai",
+      "阿聯酋",
+      "杜拜",
+      "Janu",
+      "2029",
+      "媒體目標年",
+      "https://www.janu.com/destinations/",
+      ""
+    ],
+    "adminDivision1": "杜拜酋長國",
+    "official": true,
+    "progress": "",
+    "risk": "",
+    "profile": "",
+    "links": [],
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Janu AlUla",
+      "沙烏地阿拉伯",
+      "AlUla",
+      "Janu",
+      "TBA",
+      "未定",
+      "https://www.janu.com/destinations/",
+      ""
+    ],
+    "adminDivision1": "麥地那省",
+    "official": true,
+    "progress": "",
+    "risk": "",
+    "profile": "",
+    "links": [],
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Janu Diriyah",
+      "沙烏地阿拉伯",
+      "Diriyah",
+      "Janu",
+      "TBA",
+      "未定",
+      "https://www.janu.com/destinations/",
+      ""
+    ],
+    "adminDivision1": "利雅德省",
+    "official": true,
+    "progress": "",
+    "risk": "",
+    "profile": "",
+    "links": [],
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Four Seasons Hotel Beirut",
+      "黎巴嫩",
+      "貝魯特",
+      "Four Seasons",
+      "2027",
+      "夏季",
+      "https://www.fourseasons.com/newopenings/",
+      "翻修重開"
+    ],
+    "adminDivision1": "貝魯特省",
+    "official": true,
+    "progress": "官方列2027夏季重開",
+    "risk": "",
+    "profile": "",
+    "links": [],
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Four Seasons Resort and Private Residences Muscat",
+      "阿曼",
+      "Muscat",
+      "Four Seasons",
+      "TBA",
+      "未定",
+      "https://press.fourseasons.com/news-releases/2026/ramadan-at-four-seasons/",
+      ""
+    ],
+    "adminDivision1": "馬斯喀特省",
+    "official": true,
+    "progress": "",
+    "risk": "",
+    "profile": "",
+    "links": [],
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Wilderness Etosha",
+      "納米比亞",
+      "Hobatere Concession",
+      "Wilderness",
+      "2027",
+      "6月",
+      "https://www.wildernessdestinations.com/journal/your-guide-to-africa/2026-with-wilderness",
+      "奢華野生動物旅宿"
+    ],
+    "adminDivision1": "庫內內區",
+    "official": true,
+    "progress": "品牌年終回顧確認2027年6月開幕",
+    "risk": "",
+    "profile": "",
+    "links": [],
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Armani Hotel Diriyah",
+      "沙烏地阿拉伯",
+      "Diriyah",
+      "Armani",
+      "TBA",
+      "未定",
+      "https://www.diriyah.sa/en/news/plethora-of-world-renowned-hotels-come-to-diriyah",
+      ""
+    ],
+    "adminDivision1": "利雅德省",
+    "official": true,
+    "progress": "開發商確認品牌，最新開幕年份待確認",
+    "risk": "",
+    "profile": "",
+    "links": [],
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "The Ritz-Carlton Diriyah",
+      "沙烏地阿拉伯",
+      "Diriyah",
+      "Ritz-Carlton",
+      "TBA",
+      "未定",
+      "https://www.diriyah.sa/en/news/plethora-of-world-renowned-hotels-come-to-diriyah",
+      ""
+    ],
+    "adminDivision1": "利雅德省",
+    "official": true,
+    "progress": "開發商確認品牌，最新開幕年份待確認",
+    "risk": "",
+    "profile": "",
+    "links": [],
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Orient Express Diriyah",
+      "沙烏地阿拉伯",
+      "Diriyah",
+      "Orient Express",
+      "TBA",
+      "未定",
+      "https://www.diriyah.sa/en/news/plethora-of-world-renowned-hotels-come-to-diriyah",
+      ""
+    ],
+    "adminDivision1": "利雅德省",
+    "official": true,
+    "progress": "開發商確認品牌，最新開幕年份待確認",
+    "risk": "",
+    "profile": "",
+    "links": [],
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Park Hyatt Diriyah",
+      "沙烏地阿拉伯",
+      "Diriyah",
+      "Park Hyatt",
+      "TBA",
+      "未定",
+      "https://www.diriyah.sa/en/news/plethora-of-world-renowned-hotels-come-to-diriyah",
+      ""
+    ],
+    "adminDivision1": "利雅德省",
+    "official": true,
+    "progress": "開發商確認品牌，最新開幕年份待確認",
+    "risk": "",
+    "profile": "",
+    "links": [],
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Fauchon L’Hotel Diriyah",
+      "沙烏地阿拉伯",
+      "Diriyah",
+      "Fauchon",
+      "TBA",
+      "未定",
+      "https://www.diriyah.sa/en/news/plethora-of-world-renowned-hotels-come-to-diriyah",
+      ""
+    ],
+    "adminDivision1": "利雅德省",
+    "official": true,
+    "progress": "開發商確認品牌，最新開幕年份待確認",
+    "risk": "",
+    "profile": "",
+    "links": [],
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "LXR Diriyah",
+      "沙烏地阿拉伯",
+      "Diriyah",
+      "LXR Hotels & Resorts",
+      "TBA",
+      "未定",
+      "https://www.diriyah.sa/en/news/plethora-of-world-renowned-hotels-come-to-diriyah",
+      ""
+    ],
+    "adminDivision1": "利雅德省",
+    "official": true,
+    "progress": "開發商確認品牌，最新開幕年份待確認",
+    "risk": "",
+    "profile": "",
+    "links": [],
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Mapula Lodge",
+      "波札那",
+      "Okavango Delta",
+      "Mapula Lodge",
+      "2027",
+      "3月1日（媒體預估）",
+      "https://anemoialuxurytravel.com/new-safari-lodges-2027/",
+      "翻修重開"
+    ],
+    "adminDivision1": "西北區",
+    "official": false,
+    "progress": "產業旅遊報導列重建後開幕",
+    "risk": "",
+    "profile": "",
+    "links": [],
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Mokolwane Plains",
+      "波札那",
+      "Okavango Delta",
+      "Mokolwane Plains",
+      "2027",
+      "7月（媒體預估）",
+      "https://anemoialuxurytravel.com/new-safari-lodges-2027/",
+      "奢華野生動物旅宿"
+    ],
+    "adminDivision1": "西北區",
+    "official": false,
+    "progress": "",
+    "risk": "",
+    "profile": "",
+    "links": [],
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Ulusaba Safari Lodge",
+      "南非",
+      "Sabi Sand",
+      "Virgin Limited Edition",
+      "2027",
+      "1月分階段重開，4月全面重開（媒體）",
+      "https://anemoialuxurytravel.com/new-safari-lodges-2027/",
+      "翻修重開"
+    ],
+    "adminDivision1": "普馬蘭加省",
+    "official": false,
+    "progress": "",
+    "risk": "",
+    "profile": "",
+    "links": [],
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Achikunda Luxury Camp",
+      "尚比亞",
+      "Lower Zambezi",
+      "Achikunda Luxury Camp",
+      "2027",
+      "媒體預估",
+      "https://www.privatetourscapetown.com/blog/luxury-safari-lodges-opening-africa-2027",
+      "奢華野生動物旅宿"
+    ],
+    "adminDivision1": "",
+    "official": false,
+    "progress": "",
+    "risk": "",
+    "profile": "",
+    "links": [],
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "LUX* Xinii Mababe",
+      "波札那",
+      "Mababe",
+      "LUX*",
+      "2027",
+      "年初（媒體預估）",
+      "https://theluxuryofattention.com/luxury-hotel-openings/",
+      "奢華野生動物旅宿"
+    ],
+    "adminDivision1": "西北區",
+    "official": false,
+    "progress": "",
+    "risk": "",
+    "profile": "",
+    "links": [],
+    "checked": "2026-12-13"
   }
 ]
