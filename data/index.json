@@ -13,6 +13,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2028,
     "openingKind": null,
+    "adminArea1": "Taipei",
+    "adminArea1Zh": "台北市",
+    "adminArea1Type": "Municipality",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/taiwan.json"
   },
   {
@@ -29,6 +33,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Tainan",
+    "adminArea1Zh": "台南市",
+    "adminArea1Type": "Municipality",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/taiwan.json"
   },
   {
@@ -45,6 +53,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": "NEW_BUILD",
+    "adminArea1": "Taipei",
+    "adminArea1Zh": "台北市",
+    "adminArea1Type": "Municipality",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/taiwan.json"
   },
   {
@@ -61,6 +73,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": "NEW_BUILD",
+    "adminArea1": "Taipei",
+    "adminArea1Zh": "台北市",
+    "adminArea1Type": "Municipality",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/taiwan.json"
   },
   {
@@ -77,6 +93,10 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Taichung",
+    "adminArea1Zh": "台中市",
+    "adminArea1Type": "Municipality",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/taiwan.json"
   },
   {
@@ -93,6 +113,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": "NEW_BUILD",
+    "adminArea1": "Taichung",
+    "adminArea1Zh": "台中市",
+    "adminArea1Type": "Municipality",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/taiwan.json"
   },
   {
@@ -109,6 +133,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": "NEW_BUILD",
+    "adminArea1": "Taichung",
+    "adminArea1Zh": "台中市",
+    "adminArea1Type": "Municipality",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/taiwan.json"
   },
   {
@@ -125,6 +153,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": "NEW_BUILD",
+    "adminArea1": "Kaohsiung",
+    "adminArea1Zh": "高雄市",
+    "adminArea1Type": "Municipality",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/taiwan.json"
   },
   {
@@ -141,6 +173,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2029,
     "openingKind": null,
+    "adminArea1": "Pingtung",
+    "adminArea1Zh": "屏東縣",
+    "adminArea1Type": "County",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/taiwan.json"
   },
   {
@@ -157,6 +193,10 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Taipei",
+    "adminArea1Zh": "台北市",
+    "adminArea1Type": "Municipality",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/taiwan.json"
   },
   {
@@ -174,6 +214,10 @@
     "openingYear": 2027,
     "openingKind": "REBRAND",
     "formerName": "Farglory Hotel Hualien",
+    "adminArea1": "Hualien",
+    "adminArea1Zh": "花蓮縣",
+    "adminArea1Type": "County",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/taiwan.json"
   },
   {
@@ -190,6 +234,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Okinawa",
+    "adminArea1Zh": "沖繩縣",
+    "adminArea1Type": "Prefecture",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/japan.json"
   },
   {
@@ -206,6 +254,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Tokyo",
+    "adminArea1Zh": "東京都",
+    "adminArea1Type": "Metropolis",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/japan.json"
   },
   {
@@ -222,6 +274,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Nara",
+    "adminArea1Zh": "奈良縣",
+    "adminArea1Type": "Prefecture",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/japan.json"
   },
   {
@@ -238,6 +294,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Hiroshima",
+    "adminArea1Zh": "廣島縣",
+    "adminArea1Type": "Prefecture",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/japan.json"
   },
   {
@@ -254,6 +314,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2028,
     "openingKind": null,
+    "adminArea1": "Kanagawa",
+    "adminArea1Zh": "神奈川縣",
+    "adminArea1Type": "Prefecture",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/japan.json"
   },
   {
@@ -270,6 +334,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2030,
     "openingKind": null,
+    "adminArea1": "Hokkaido",
+    "adminArea1Zh": "北海道",
+    "adminArea1Type": "Prefecture",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/japan.json"
   },
   {
@@ -286,6 +354,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2028,
     "openingKind": "NEW_BUILD",
+    "adminArea1": "Tokyo",
+    "adminArea1Zh": "東京都",
+    "adminArea1Type": "Metropolis",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/japan.json"
   },
   {
@@ -302,6 +374,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2028,
     "openingKind": null,
+    "adminArea1": "Kyoto",
+    "adminArea1Zh": "京都府",
+    "adminArea1Type": "Prefecture",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/japan.json"
   },
   {
@@ -318,6 +394,10 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Tokyo",
+    "adminArea1Zh": "東京都",
+    "adminArea1Type": "Metropolis",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/japan.json"
   },
   {
@@ -334,6 +414,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Tokyo",
+    "adminArea1Zh": "東京都",
+    "adminArea1Type": "Metropolis",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/japan.json"
   },
   {
@@ -350,6 +434,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2028,
     "openingKind": null,
+    "adminArea1": "Kagawa",
+    "adminArea1Zh": "香川縣",
+    "adminArea1Type": "Prefecture",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/japan.json"
   },
   {
@@ -366,6 +454,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2028,
     "openingKind": "NEW_BUILD",
+    "adminArea1": "Hokkaido",
+    "adminArea1Zh": "北海道",
+    "adminArea1Type": "Prefecture",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/japan.json"
   },
   {
@@ -382,6 +474,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Hokkaido",
+    "adminArea1Zh": "北海道",
+    "adminArea1Type": "Prefecture",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/japan.json"
   },
   {
@@ -398,6 +494,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2028,
     "openingKind": "NEW_BUILD",
+    "adminArea1": "Nagano",
+    "adminArea1Zh": "長野縣",
+    "adminArea1Type": "Prefecture",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/japan.json"
   },
   {
@@ -414,6 +514,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": "NEW_BUILD",
+    "adminArea1": "Kanagawa",
+    "adminArea1Zh": "神奈川縣",
+    "adminArea1Type": "Prefecture",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/japan.json"
   },
   {
@@ -430,6 +534,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2028,
     "openingKind": "NEW_BUILD",
+    "adminArea1": "Tokyo",
+    "adminArea1Zh": "東京都",
+    "adminArea1Type": "Metropolis",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/japan.json"
   },
   {
@@ -446,6 +554,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2029,
     "openingKind": "NEW_BUILD",
+    "adminArea1": "Hokkaido",
+    "adminArea1Zh": "北海道",
+    "adminArea1Type": "Prefecture",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/japan.json"
   },
   {
@@ -462,6 +574,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2030,
     "openingKind": "NEW_BUILD",
+    "adminArea1": "Hyogo",
+    "adminArea1Zh": "兵庫縣",
+    "adminArea1Type": "Prefecture",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/japan.json"
   },
   {
@@ -478,6 +594,12 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": "NEW_BUILD",
+    "adminArea1": "Seoul",
+    "adminArea1Zh": "首爾特別市",
+    "adminArea1Type": "Special city",
+    "adminArea1Aliases": [
+      "首爾"
+    ],
     "path": "data/upcoming/korea.json"
   },
   {
@@ -494,6 +616,12 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2030,
     "openingKind": "NEW_BUILD",
+    "adminArea1": "Seoul",
+    "adminArea1Zh": "首爾特別市",
+    "adminArea1Type": "Special city",
+    "adminArea1Aliases": [
+      "首爾"
+    ],
     "path": "data/upcoming/korea.json"
   },
   {
@@ -526,6 +654,12 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2028,
     "openingKind": null,
+    "adminArea1": "Seoul",
+    "adminArea1Zh": "首爾特別市",
+    "adminArea1Type": "Special city",
+    "adminArea1Aliases": [
+      "首爾"
+    ],
     "path": "data/upcoming/korea.json"
   },
   {
@@ -542,6 +676,12 @@
     "lifecycle": "REVIEW",
     "openingYear": 2029,
     "openingKind": null,
+    "adminArea1": "Seoul",
+    "adminArea1Zh": "首爾特別市",
+    "adminArea1Type": "Special city",
+    "adminArea1Aliases": [
+      "首爾"
+    ],
     "path": "data/upcoming/korea.json"
   },
   {
@@ -558,6 +698,12 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": "NEW_BUILD",
+    "adminArea1": "Seoul",
+    "adminArea1Zh": "首爾特別市",
+    "adminArea1Type": "Special city",
+    "adminArea1Aliases": [
+      "首爾"
+    ],
     "path": "data/upcoming/korea.json"
   },
   {
@@ -574,6 +720,12 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2029,
     "openingKind": "REOPEN",
+    "adminArea1": "Seoul",
+    "adminArea1Zh": "首爾特別市",
+    "adminArea1Type": "Special city",
+    "adminArea1Aliases": [
+      "首爾"
+    ],
     "path": "data/upcoming/korea.json"
   },
   {
@@ -590,6 +742,12 @@
     "lifecycle": "REVIEW",
     "openingYear": 2031,
     "openingKind": null,
+    "adminArea1": "Seoul",
+    "adminArea1Zh": "首爾特別市",
+    "adminArea1Type": "Special city",
+    "adminArea1Aliases": [
+      "首爾"
+    ],
     "path": "data/upcoming/korea.json"
   },
   {
@@ -606,6 +764,10 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": "NEW_BUILD",
+    "adminArea1": "Gyeonggi",
+    "adminArea1Zh": "京畿道",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/korea.json"
   },
   {
@@ -622,6 +784,12 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": "NEW_BUILD",
+    "adminArea1": "South Jeolla",
+    "adminArea1Zh": "全羅南道",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [
+      "Jeollanam-do"
+    ],
     "path": "data/upcoming/korea.json"
   },
   {
@@ -638,6 +806,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Shanghai",
+    "adminArea1Zh": "上海市",
+    "adminArea1Type": "Municipality",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -654,6 +826,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2026,
     "openingKind": null,
+    "adminArea1": "Kuala Lumpur",
+    "adminArea1Zh": "吉隆坡聯邦直轄區",
+    "adminArea1Type": "Federal territory",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -670,6 +846,12 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "An Giang",
+    "adminArea1Zh": "安江省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [
+      "An Giang Province"
+    ],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -686,6 +868,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Rajasthan",
+    "adminArea1Zh": "拉賈斯坦邦",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -718,6 +904,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Zhejiang",
+    "adminArea1Zh": "浙江省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -734,6 +924,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Jiangsu",
+    "adminArea1Zh": "江蘇省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -750,6 +944,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Kuala Lumpur",
+    "adminArea1Zh": "吉隆坡聯邦直轄區",
+    "adminArea1Type": "Federal territory",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -766,6 +964,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Bangkok",
+    "adminArea1Zh": "曼谷",
+    "adminArea1Type": "Special administrative area",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -782,6 +984,13 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Bali",
+    "adminArea1Zh": "峇里省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [
+      "峇里島",
+      "巴厘島"
+    ],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -830,6 +1039,12 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2028,
     "openingKind": null,
+    "adminArea1": "An Giang",
+    "adminArea1Zh": "安江省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [
+      "An Giang Province"
+    ],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -846,6 +1061,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Kuala Lumpur",
+    "adminArea1Zh": "吉隆坡聯邦直轄區",
+    "adminArea1Type": "Federal territory",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -862,6 +1081,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2030,
     "openingKind": null,
+    "adminArea1": "Kedah",
+    "adminArea1Zh": "吉打州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -878,6 +1101,12 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Raa",
+    "adminArea1Zh": "拉環礁",
+    "adminArea1Type": "Administrative atoll",
+    "adminArea1Aliases": [
+      "Raa Atoll"
+    ],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -894,6 +1123,10 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Vaavu",
+    "adminArea1Zh": "瓦武環礁",
+    "adminArea1Type": "Administrative atoll",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -910,6 +1143,13 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2029,
     "openingKind": null,
+    "adminArea1": "Kaafu",
+    "adminArea1Zh": "卡夫環礁",
+    "adminArea1Type": "Administrative atoll",
+    "adminArea1Aliases": [
+      "South Malé Atoll",
+      "南馬列環礁"
+    ],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -926,6 +1166,10 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Ho Chi Minh City",
+    "adminArea1Zh": "胡志明市",
+    "adminArea1Type": "Municipality",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -942,6 +1186,13 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2028,
     "openingKind": null,
+    "adminArea1": "Bali",
+    "adminArea1Zh": "峇里省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [
+      "峇里島",
+      "巴厘島"
+    ],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -958,6 +1209,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2028,
     "openingKind": null,
+    "adminArea1": "Bangkok",
+    "adminArea1Zh": "曼谷",
+    "adminArea1Type": "Special administrative area",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -974,6 +1229,10 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Da Nang",
+    "adminArea1Zh": "峴港市",
+    "adminArea1Type": "Municipality",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -990,6 +1249,13 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Kaafu",
+    "adminArea1Zh": "卡夫環礁",
+    "adminArea1Type": "Administrative atoll",
+    "adminArea1Aliases": [
+      "South Malé Atoll",
+      "南馬列環礁"
+    ],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1006,6 +1272,13 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Kaafu",
+    "adminArea1Zh": "卡夫環礁",
+    "adminArea1Type": "Administrative atoll",
+    "adminArea1Aliases": [
+      "South Malé Atoll",
+      "南馬列環礁"
+    ],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1038,6 +1311,10 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Laamu",
+    "adminArea1Zh": "拉姆環礁",
+    "adminArea1Type": "Administrative atoll",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1054,6 +1331,13 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Kaafu",
+    "adminArea1Zh": "卡夫環礁",
+    "adminArea1Type": "Administrative atoll",
+    "adminArea1Aliases": [
+      "South Malé Atoll",
+      "南馬列環礁"
+    ],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1070,6 +1354,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2028,
     "openingKind": null,
+    "adminArea1": "Shaanxi",
+    "adminArea1Zh": "陝西省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1086,6 +1374,10 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Sichuan",
+    "adminArea1Zh": "四川省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1102,6 +1394,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2029,
     "openingKind": null,
+    "adminArea1": "Hainan",
+    "adminArea1Zh": "海南省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1118,6 +1414,10 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Shanghai",
+    "adminArea1Zh": "上海市",
+    "adminArea1Type": "Municipality",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1134,6 +1434,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2029,
     "openingKind": null,
+    "adminArea1": "Guangdong",
+    "adminArea1Zh": "廣東省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1150,6 +1454,10 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Hainan",
+    "adminArea1Zh": "海南省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1166,6 +1474,10 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Shanghai",
+    "adminArea1Zh": "上海市",
+    "adminArea1Type": "Municipality",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1182,6 +1494,10 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Fujian",
+    "adminArea1Zh": "福建省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1198,6 +1514,10 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Sichuan",
+    "adminArea1Zh": "四川省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1214,6 +1534,10 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Jiangsu",
+    "adminArea1Zh": "江蘇省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1230,6 +1554,10 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Guangdong",
+    "adminArea1Zh": "廣東省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1246,6 +1574,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Zhejiang",
+    "adminArea1Zh": "浙江省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1262,6 +1594,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Hainan",
+    "adminArea1Zh": "海南省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1278,6 +1614,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Guangdong",
+    "adminArea1Zh": "廣東省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1294,6 +1634,10 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Hanoi",
+    "adminArea1Zh": "河內市",
+    "adminArea1Type": "Municipality",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1310,6 +1654,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Da Nang",
+    "adminArea1Zh": "峴港市",
+    "adminArea1Type": "Municipality",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1326,6 +1674,13 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Bali",
+    "adminArea1Zh": "峇里省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [
+      "峇里島",
+      "巴厘島"
+    ],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1342,6 +1697,13 @@
     "lifecycle": "REVIEW",
     "openingYear": 2029,
     "openingKind": null,
+    "adminArea1": "Bali",
+    "adminArea1Zh": "峇里省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [
+      "峇里島",
+      "巴厘島"
+    ],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1358,6 +1720,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Rajasthan",
+    "adminArea1Zh": "拉賈斯坦邦",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1375,6 +1741,10 @@
     "openingYear": null,
     "openingKind": "REBRAND",
     "formerName": "Hilton Hanoi Opera",
+    "adminArea1": "Hanoi",
+    "adminArea1Zh": "河內市",
+    "adminArea1Type": "Municipality",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1391,6 +1761,10 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Phuket",
+    "adminArea1Zh": "普吉府",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1407,6 +1781,12 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "An Giang",
+    "adminArea1Zh": "安江省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [
+      "An Giang Province"
+    ],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1423,6 +1803,13 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2028,
     "openingKind": null,
+    "adminArea1": "Kaafu",
+    "adminArea1Zh": "卡夫環礁",
+    "adminArea1Type": "Administrative atoll",
+    "adminArea1Aliases": [
+      "South Malé Atoll",
+      "南馬列環礁"
+    ],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1439,6 +1826,10 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Zhejiang",
+    "adminArea1Zh": "浙江省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1455,6 +1846,10 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": "REOPEN",
+    "adminArea1": "West Bengal",
+    "adminArea1Zh": "西孟加拉邦",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1471,6 +1866,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2028,
     "openingKind": null,
+    "adminArea1": "Bangkok",
+    "adminArea1Zh": "曼谷",
+    "adminArea1Type": "Special administrative area",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1488,6 +1887,10 @@
     "openingYear": 2027,
     "openingKind": "REBRAND",
     "formerName": "The Westin Siray Bay Resort & Spa, Phuket",
+    "adminArea1": "Phuket",
+    "adminArea1Zh": "普吉府",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1504,6 +1907,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2028,
     "openingKind": null,
+    "adminArea1": "Bangkok",
+    "adminArea1Zh": "曼谷",
+    "adminArea1Type": "Special administrative area",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1520,6 +1927,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2028,
     "openingKind": null,
+    "adminArea1": "Bangkok",
+    "adminArea1Zh": "曼谷",
+    "adminArea1Type": "Special administrative area",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1536,6 +1947,10 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Chiang Mai",
+    "adminArea1Zh": "清邁府",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1552,6 +1967,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2030,
     "openingKind": null,
+    "adminArea1": "Chon Buri",
+    "adminArea1Zh": "春武里府",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1568,6 +1987,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2030,
     "openingKind": null,
+    "adminArea1": "Bangkok",
+    "adminArea1Zh": "曼谷",
+    "adminArea1Type": "Special administrative area",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1584,6 +2007,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Bangkok",
+    "adminArea1Zh": "曼谷",
+    "adminArea1Type": "Special administrative area",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1600,6 +2027,13 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Bali",
+    "adminArea1Zh": "峇里省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [
+      "峇里島",
+      "巴厘島"
+    ],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1616,6 +2050,13 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Bali",
+    "adminArea1Zh": "峇里省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [
+      "峇里島",
+      "巴厘島"
+    ],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1649,6 +2090,13 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Bali",
+    "adminArea1Zh": "峇里省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [
+      "峇里島",
+      "巴厘島"
+    ],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1665,6 +2113,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Ladakh",
+    "adminArea1Zh": "拉達克",
+    "adminArea1Type": "Union territory",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1682,6 +2134,10 @@
     "openingYear": null,
     "openingKind": "NEW_BUILD",
     "trackingScope": "LONG_TERM",
+    "adminArea1": "Bangkok",
+    "adminArea1Zh": "曼谷",
+    "adminArea1Type": "Special administrative area",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1698,6 +2154,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2028,
     "openingKind": null,
+    "adminArea1": "Shaanxi",
+    "adminArea1Zh": "陝西省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1714,6 +2174,10 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Shandong",
+    "adminArea1Zh": "山東省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1730,6 +2194,10 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Zhejiang",
+    "adminArea1Zh": "浙江省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/asia.json"
   },
   {
@@ -1747,6 +2215,10 @@
     "openingYear": 2027,
     "openingKind": "REBRAND",
     "formerName": "Hotel de Rome",
+    "adminArea1": "Berlin",
+    "adminArea1Zh": "柏林邦",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -1764,6 +2236,10 @@
     "openingYear": 2027,
     "openingKind": "REBRAND",
     "formerName": "The Park Gstaad",
+    "adminArea1": "Bern",
+    "adminArea1Zh": "伯恩邦",
+    "adminArea1Type": "Canton",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -1780,6 +2256,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2028,
     "openingKind": null,
+    "adminArea1": "Andalusia",
+    "adminArea1Zh": "安達魯西亞自治區",
+    "adminArea1Type": "Autonomous community",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -1796,6 +2276,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2028,
     "openingKind": null,
+    "adminArea1": "Peloponnese",
+    "adminArea1Zh": "伯羅奔尼撒大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -1812,6 +2296,12 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2028,
     "openingKind": null,
+    "adminArea1": "Apulia",
+    "adminArea1Zh": "普利亞大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [
+      "Puglia"
+    ],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -1828,6 +2318,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "England",
+    "adminArea1Zh": "英格蘭",
+    "adminArea1Type": "Constituent country",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -1844,6 +2338,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Ionian Islands",
+    "adminArea1Zh": "愛奧尼亞群島大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -1860,6 +2358,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "England",
+    "adminArea1Zh": "英格蘭",
+    "adminArea1Type": "Constituent country",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -1876,6 +2378,12 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2028,
     "openingKind": null,
+    "adminArea1": "Tuscany",
+    "adminArea1Zh": "托斯卡尼大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [
+      "Toscana"
+    ],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -1892,6 +2400,12 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Lombardy",
+    "adminArea1Zh": "倫巴底大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [
+      "Lombardia"
+    ],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -1908,6 +2422,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Lazio",
+    "adminArea1Zh": "拉齊奧大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -1924,6 +2442,12 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Lombardy",
+    "adminArea1Zh": "倫巴底大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [
+      "Lombardia"
+    ],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -1940,6 +2464,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2028,
     "openingKind": null,
+    "adminArea1": "Lazio",
+    "adminArea1Zh": "拉齊奧大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -1957,6 +2485,10 @@
     "openingYear": 2027,
     "openingKind": "REBRAND",
     "formerName": "Blue Palace (former resort)",
+    "adminArea1": "Crete",
+    "adminArea1Zh": "克里特大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -1973,6 +2505,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Veneto",
+    "adminArea1Zh": "威尼托大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -1989,6 +2525,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Brittany",
+    "adminArea1Zh": "布列塔尼大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -2005,6 +2545,12 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Apulia",
+    "adminArea1Zh": "普利亞大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [
+      "Puglia"
+    ],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -2021,6 +2567,12 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Tuscany",
+    "adminArea1Zh": "托斯卡尼大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [
+      "Toscana"
+    ],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -2037,6 +2589,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Umbria",
+    "adminArea1Zh": "翁布里亞大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -2053,6 +2609,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2028,
     "openingKind": "REOPEN",
+    "adminArea1": "Grand Est",
+    "adminArea1Zh": "大東部大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -2069,6 +2629,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2028,
     "openingKind": null,
+    "adminArea1": "Auvergne-Rhône-Alpes",
+    "adminArea1Zh": "奧弗涅－隆河－阿爾卑斯大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -2085,6 +2649,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2029,
     "openingKind": null,
+    "adminArea1": "Centre-Val de Loire",
+    "adminArea1Zh": "中央－羅亞爾河谷大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -2101,6 +2669,10 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Auvergne-Rhône-Alpes",
+    "adminArea1Zh": "奧弗涅－隆河－阿爾卑斯大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -2117,6 +2689,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2029,
     "openingKind": null,
+    "adminArea1": "Occitanie",
+    "adminArea1Zh": "奧克西塔尼大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -2133,6 +2709,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2030,
     "openingKind": null,
+    "adminArea1": "Auvergne-Rhône-Alpes",
+    "adminArea1Zh": "奧弗涅－隆河－阿爾卑斯大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -2149,6 +2729,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": "REOPEN",
+    "adminArea1": "England",
+    "adminArea1Zh": "英格蘭",
+    "adminArea1Type": "Constituent country",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -2166,6 +2750,10 @@
     "openingYear": 2027,
     "openingKind": "REBRAND",
     "formerName": "Hotel Cristallo",
+    "adminArea1": "Veneto",
+    "adminArea1Zh": "威尼托大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -2182,6 +2770,12 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Castile and León",
+    "adminArea1Zh": "卡斯提亞－雷昂自治區",
+    "adminArea1Type": "Autonomous community",
+    "adminArea1Aliases": [
+      "Castilla y León"
+    ],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -2199,6 +2793,10 @@
     "openingYear": 2027,
     "openingKind": "REBRAND",
     "formerName": "Dukes London",
+    "adminArea1": "England",
+    "adminArea1Zh": "英格蘭",
+    "adminArea1Type": "Constituent country",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -2215,6 +2813,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Veneto",
+    "adminArea1Zh": "威尼托大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -2231,6 +2833,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Grand Est",
+    "adminArea1Zh": "大東部大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -2247,6 +2853,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Nouvelle-Aquitaine",
+    "adminArea1Zh": "新阿基坦大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -2263,6 +2873,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "North Brabant",
+    "adminArea1Zh": "北布拉班特省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -2279,6 +2893,12 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Lisbon",
+    "adminArea1Zh": "里斯本區",
+    "adminArea1Type": "District",
+    "adminArea1Aliases": [
+      "Lisboa"
+    ],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -2296,6 +2916,10 @@
     "openingYear": 2027,
     "openingKind": "REBRAND",
     "formerName": "Kempinski Palace Portorož",
+    "adminArea1": "Piran",
+    "adminArea1Zh": "皮蘭市鎮",
+    "adminArea1Type": "Municipality",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -2313,6 +2937,10 @@
     "openingYear": 2027,
     "openingKind": "REBRAND",
     "formerName": "Adriatic Istria Resort",
+    "adminArea1": "Istria",
+    "adminArea1Zh": "伊斯特拉縣",
+    "adminArea1Type": "County",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -2329,6 +2957,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": "EXPANSION",
+    "adminArea1": "Centre-Val de Loire",
+    "adminArea1Zh": "中央－羅亞爾河谷大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -2345,6 +2977,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Campania",
+    "adminArea1Zh": "坎帕尼亞大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -2361,6 +2997,12 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Lisbon",
+    "adminArea1Zh": "里斯本區",
+    "adminArea1Type": "District",
+    "adminArea1Aliases": [
+      "Lisboa"
+    ],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -2378,6 +3020,10 @@
     "openingYear": null,
     "openingKind": "REBRAND",
     "formerName": "Hotel Bauer",
+    "adminArea1": "Veneto",
+    "adminArea1Zh": "威尼托大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -2394,6 +3040,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Lazio",
+    "adminArea1Zh": "拉齊奧大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -2410,6 +3060,12 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Provence-Alpes-Côte d’Azur",
+    "adminArea1Zh": "普羅旺斯－阿爾卑斯－蔚藍海岸大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [
+      "PACA"
+    ],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -2427,6 +3083,10 @@
     "openingYear": 2027,
     "openingKind": "REBRAND",
     "formerName": "Elatos Resort",
+    "adminArea1": "Central Greece",
+    "adminArea1Zh": "中希臘大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -2444,6 +3104,10 @@
     "openingYear": 2027,
     "openingKind": "REBRAND",
     "formerName": "Hotel Bellevue Cortina d’Ampezzo",
+    "adminArea1": "Veneto",
+    "adminArea1Zh": "威尼托大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/europe.json"
   },
   {
@@ -2460,6 +3124,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Al Madinah",
+    "adminArea1Zh": "麥地那省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -2476,6 +3144,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Makkah",
+    "adminArea1Zh": "麥加省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -2492,6 +3164,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2028,
     "openingKind": null,
+    "adminArea1": "Riyadh",
+    "adminArea1Zh": "利雅德省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -2508,6 +3184,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2028,
     "openingKind": null,
+    "adminArea1": "Tabuk",
+    "adminArea1Zh": "塔布克省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -2524,6 +3204,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2028,
     "openingKind": "REBRAND",
+    "adminArea1": "Ajman",
+    "adminArea1Zh": "阿治曼",
+    "adminArea1Type": "Emirate",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -2540,6 +3224,10 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Ras Al Khaimah",
+    "adminArea1Zh": "哈伊馬角",
+    "adminArea1Type": "Emirate",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -2556,6 +3244,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Makkah",
+    "adminArea1Zh": "麥加省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -2572,6 +3264,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Riyadh",
+    "adminArea1Zh": "利雅德省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -2588,6 +3284,10 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Riyadh",
+    "adminArea1Zh": "利雅德省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -2604,6 +3304,10 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Dubai",
+    "adminArea1Zh": "杜拜",
+    "adminArea1Type": "Emirate",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -2620,6 +3324,10 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Riyadh",
+    "adminArea1Zh": "利雅德省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -2636,6 +3344,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Riyadh",
+    "adminArea1Zh": "利雅德省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -2652,6 +3364,10 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Riyadh",
+    "adminArea1Zh": "利雅德省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -2668,6 +3384,10 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Riyadh",
+    "adminArea1Zh": "利雅德省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -2684,6 +3404,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Riyadh",
+    "adminArea1Zh": "利雅德省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -2700,6 +3424,10 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Riyadh",
+    "adminArea1Zh": "利雅德省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -2716,6 +3444,10 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Tabuk",
+    "adminArea1Zh": "塔布克省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -2732,6 +3464,10 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Asir",
+    "adminArea1Zh": "阿西爾省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -2748,6 +3484,10 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Riyadh",
+    "adminArea1Zh": "利雅德省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -2764,6 +3504,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Tabuk",
+    "adminArea1Zh": "塔布克省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -2780,6 +3524,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Tabuk",
+    "adminArea1Zh": "塔布克省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -2796,6 +3544,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Cairo",
+    "adminArea1Zh": "開羅省",
+    "adminArea1Type": "Governorate",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -2812,6 +3564,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Luxor",
+    "adminArea1Zh": "路克索省",
+    "adminArea1Type": "Governorate",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -2829,6 +3585,10 @@
     "openingYear": 2027,
     "openingKind": "REBRAND",
     "formerName": "Winter Palace, Luxor",
+    "adminArea1": "Luxor",
+    "adminArea1Zh": "路克索省",
+    "adminArea1Type": "Governorate",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -2846,6 +3606,10 @@
     "openingYear": 2027,
     "openingKind": "REBRAND",
     "formerName": "Old Cataract, Aswan",
+    "adminArea1": "Aswan",
+    "adminArea1Zh": "亞斯文省",
+    "adminArea1Type": "Governorate",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -2862,6 +3626,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Tabuk",
+    "adminArea1Zh": "塔布克省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -2878,6 +3646,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Muscat",
+    "adminArea1Zh": "馬斯喀特省",
+    "adminArea1Type": "Governorate",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -2894,6 +3666,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Kavango East",
+    "adminArea1Zh": "東卡萬戈區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -2926,6 +3702,10 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Riyadh",
+    "adminArea1Zh": "利雅德省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -2942,6 +3722,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Casablanca-Settat",
+    "adminArea1Zh": "卡薩布蘭卡－塞塔特大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -2959,6 +3743,10 @@
     "openingYear": 2026,
     "openingKind": null,
     "trackingScope": "RECENT_OPENING_REVIEW",
+    "adminArea1": "North-West",
+    "adminArea1Zh": "西北區",
+    "adminArea1Type": "District",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -2976,6 +3764,10 @@
     "openingYear": 2026,
     "openingKind": null,
     "trackingScope": "RECENT_OPENING_REVIEW",
+    "adminArea1": "Mpumalanga",
+    "adminArea1Zh": "普馬蘭加省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -2992,6 +3784,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Lusaka",
+    "adminArea1Zh": "路沙卡省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -3009,6 +3805,10 @@
     "openingYear": null,
     "openingKind": null,
     "trackingScope": "EXISTING_PROPERTY_REVIEW",
+    "adminArea1": "Sofala",
+    "adminArea1Zh": "索法拉省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -3025,6 +3825,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": "REOPEN",
+    "adminArea1": "Kajiado",
+    "adminArea1Zh": "卡賈多郡",
+    "adminArea1Type": "County",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -3042,6 +3846,10 @@
     "openingYear": null,
     "openingKind": null,
     "trackingScope": "UNSUBSTANTIATED",
+    "adminArea1": "Arusha",
+    "adminArea1Zh": "阿魯沙區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -3059,6 +3867,10 @@
     "openingYear": 2027,
     "openingKind": "REBRAND",
     "formerName": "Shepheard Hotel",
+    "adminArea1": "Cairo",
+    "adminArea1Zh": "開羅省",
+    "adminArea1Type": "Governorate",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -3075,6 +3887,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Tel Aviv",
+    "adminArea1Zh": "特拉維夫區",
+    "adminArea1Type": "District",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -3091,6 +3907,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Al Madinah",
+    "adminArea1Zh": "麥地那省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -3107,6 +3927,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Matabeleland North",
+    "adminArea1Zh": "北馬塔貝萊蘭省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -3123,6 +3947,10 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": null,
+    "adminArea1": "Tabuk",
+    "adminArea1Zh": "塔布克省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/mea.json"
   },
   {
@@ -3139,6 +3967,12 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Florida",
+    "adminArea1Zh": "佛羅里達州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [
+      "佛州"
+    ],
     "path": "data/upcoming/americas.json"
   },
   {
@@ -3155,6 +3989,12 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": "REOPEN",
+    "adminArea1": "California",
+    "adminArea1Zh": "加利福尼亞州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [
+      "加州"
+    ],
     "path": "data/upcoming/americas.json"
   },
   {
@@ -3171,6 +4011,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2028,
     "openingKind": null,
+    "adminArea1": "Utah",
+    "adminArea1Zh": "猶他州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/americas.json"
   },
   {
@@ -3187,6 +4031,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2028,
     "openingKind": null,
+    "adminArea1": "Colorado",
+    "adminArea1Zh": "科羅拉多州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/americas.json"
   },
   {
@@ -3203,6 +4051,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2030,
     "openingKind": null,
+    "adminArea1": "South Carolina",
+    "adminArea1Zh": "南卡羅來納州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/americas.json"
   },
   {
@@ -3219,6 +4071,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2029,
     "openingKind": null,
+    "adminArea1": "Rio de Janeiro",
+    "adminArea1Zh": "里約熱內盧州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/americas.json"
   },
   {
@@ -3235,6 +4091,12 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Michigan",
+    "adminArea1Zh": "密西根州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [
+      "密歇根州"
+    ],
     "path": "data/upcoming/americas.json"
   },
   {
@@ -3252,6 +4114,13 @@
     "openingYear": 2027,
     "openingKind": "REBRAND",
     "formerName": "Hyatt Vancouver Downtown Alberni (originally Shangri-La Vancouver)",
+    "adminArea1": "British Columbia",
+    "adminArea1Zh": "卑詩省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [
+      "不列顛哥倫比亞省",
+      "BC"
+    ],
     "path": "data/upcoming/americas.json"
   },
   {
@@ -3268,6 +4137,13 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Mexico City",
+    "adminArea1Zh": "墨西哥城",
+    "adminArea1Type": "Federal entity",
+    "adminArea1Aliases": [
+      "Ciudad de México",
+      "CDMX"
+    ],
     "path": "data/upcoming/americas.json"
   },
   {
@@ -3284,6 +4160,12 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "California",
+    "adminArea1Zh": "加利福尼亞州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [
+      "加州"
+    ],
     "path": "data/upcoming/americas.json"
   },
   {
@@ -3300,6 +4182,13 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Texas",
+    "adminArea1Zh": "德克薩斯州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [
+      "德州",
+      "得克薩斯州"
+    ],
     "path": "data/upcoming/americas.json"
   },
   {
@@ -3316,6 +4205,13 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Texas",
+    "adminArea1Zh": "德克薩斯州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [
+      "德州",
+      "得克薩斯州"
+    ],
     "path": "data/upcoming/americas.json"
   },
   {
@@ -3333,6 +4229,12 @@
     "openingYear": 2027,
     "openingKind": "REBRAND",
     "formerName": "W South Beach",
+    "adminArea1": "Florida",
+    "adminArea1Zh": "佛羅里達州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [
+      "佛州"
+    ],
     "path": "data/upcoming/americas.json"
   },
   {
@@ -3349,6 +4251,12 @@
     "lifecycle": "REVIEW",
     "openingYear": 2028,
     "openingKind": null,
+    "adminArea1": "California",
+    "adminArea1Zh": "加利福尼亞州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [
+      "加州"
+    ],
     "path": "data/upcoming/americas.json"
   },
   {
@@ -3365,6 +4273,12 @@
     "lifecycle": "REVIEW",
     "openingYear": 2028,
     "openingKind": null,
+    "adminArea1": "Florida",
+    "adminArea1Zh": "佛羅里達州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [
+      "佛州"
+    ],
     "path": "data/upcoming/americas.json"
   },
   {
@@ -3381,6 +4295,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Belize",
+    "adminArea1Zh": "貝里斯區",
+    "adminArea1Type": "District",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/americas.json"
   },
   {
@@ -3397,6 +4315,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "El Seibo",
+    "adminArea1Zh": "塞沃省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/americas.json"
   },
   {
@@ -3413,6 +4335,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Nayarit",
+    "adminArea1Zh": "納亞里特州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/americas.json"
   },
   {
@@ -3429,6 +4355,12 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Florida",
+    "adminArea1Zh": "佛羅里達州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [
+      "佛州"
+    ],
     "path": "data/upcoming/americas.json"
   },
   {
@@ -3445,6 +4377,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "New York",
+    "adminArea1Zh": "紐約州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/americas.json"
   },
   {
@@ -3461,6 +4397,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "New York",
+    "adminArea1Zh": "紐約州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/americas.json"
   },
   {
@@ -3477,6 +4417,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Saint Thomas",
+    "adminArea1Zh": "聖托馬斯區",
+    "adminArea1Type": "District",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/americas.json"
   },
   {
@@ -3509,6 +4453,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2028,
     "openingKind": null,
+    "adminArea1": "Quintana Roo",
+    "adminArea1Zh": "金塔納羅奧州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/americas.json"
   },
   {
@@ -3525,6 +4473,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Providenciales",
+    "adminArea1Zh": "普羅維登西亞萊斯區",
+    "adminArea1Type": "District",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/americas.json"
   },
   {
@@ -3541,6 +4493,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Saint Peter",
+    "adminArea1Zh": "聖彼得堂區",
+    "adminArea1Type": "Parish",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/americas.json"
   },
   {
@@ -3557,6 +4513,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Maldonado",
+    "adminArea1Zh": "馬爾多納多省",
+    "adminArea1Type": "Department",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/americas.json"
   },
   {
@@ -3573,6 +4533,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": "REBRAND",
+    "adminArea1": "Maldonado",
+    "adminArea1Zh": "馬爾多納多省",
+    "adminArea1Type": "Department",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/americas.json"
   },
   {
@@ -3589,6 +4553,10 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Mendoza",
+    "adminArea1Zh": "門多薩省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/americas.json"
   },
   {
@@ -3605,6 +4573,13 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "New South Wales",
+    "adminArea1Zh": "新南威爾斯州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [
+      "NSW",
+      "新南威爾士州"
+    ],
     "path": "data/upcoming/oceania.json"
   },
   {
@@ -3622,6 +4597,12 @@
     "openingYear": 2027,
     "openingKind": "REBRAND",
     "formerName": "The Imperial Hotel (originally Palazzo Versace)",
+    "adminArea1": "Queensland",
+    "adminArea1Zh": "昆士蘭州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [
+      "QLD"
+    ],
     "path": "data/upcoming/oceania.json"
   },
   {
@@ -3638,6 +4619,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Canterbury",
+    "adminArea1Zh": "坎特伯雷大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/oceania.json"
   },
   {
@@ -3655,6 +4640,13 @@
     "openingYear": 2027,
     "openingKind": "REBRAND",
     "formerName": "Emirates One&Only Wolgan Valley",
+    "adminArea1": "New South Wales",
+    "adminArea1Zh": "新南威爾斯州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [
+      "NSW",
+      "新南威爾士州"
+    ],
     "path": "data/upcoming/oceania.json"
   },
   {
@@ -3671,6 +4663,12 @@
     "lifecycle": "REVIEW",
     "openingYear": 2028,
     "openingKind": null,
+    "adminArea1": "Queensland",
+    "adminArea1Zh": "昆士蘭州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [
+      "QLD"
+    ],
     "path": "data/upcoming/oceania.json"
   },
   {
@@ -3687,6 +4685,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Otago",
+    "adminArea1Zh": "奧塔哥大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/oceania.json"
   },
   {
@@ -3704,6 +4706,10 @@
     "openingYear": 2027,
     "openingKind": "REBRAND",
     "formerName": "InterContinental Bora Bora Resort & Thalasso Spa",
+    "adminArea1": "Leeward Islands",
+    "adminArea1Zh": "背風群島",
+    "adminArea1Type": "Administrative subdivision",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/oceania.json"
   },
   {
@@ -3720,6 +4726,10 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": null,
+    "adminArea1": "Otago",
+    "adminArea1Zh": "奧塔哥大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/oceania.json"
   },
   {
@@ -3737,6 +4747,10 @@
     "openingYear": 2027,
     "openingKind": "REBRAND",
     "formerName": "The Westin (originally Regent Hotel)",
+    "adminArea1": "Western Division",
+    "adminArea1Zh": "西部行政區",
+    "adminArea1Type": "Division",
+    "adminArea1Aliases": [],
     "path": "data/upcoming/oceania.json"
   },
   {
@@ -3753,6 +4767,12 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2028,
     "openingKind": "NEW_BUILD",
+    "adminArea1": "Victoria",
+    "adminArea1Zh": "維多利亞州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [
+      "維州"
+    ],
     "path": "data/upcoming/oceania.json"
   }
 ]
