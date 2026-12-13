@@ -53,16 +53,21 @@
       "富國島",
       "Conrad",
       "2027",
-      "年底 · 208間",
-      "https://hospitalityasiamedia.com/news/hilton-luxury-outlines-2027-hotel-openings-across-asia",
+      "年底",
+      "https://stories.hilton.com/releases/new-hilton-openings-in-2027",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://hospitalityasiamedia.com/news/hilton-luxury-outlines-2027-hotel-openings-across-asia"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "安江省"
   },
   {
@@ -182,21 +187,26 @@
   },
   {
     "row": [
-      "Conrad Bangkok Sukhumvit",
+      "Conrad Bangkok Sukhumvit Queen’s Park",
       "泰國",
       "曼谷",
       "Conrad",
       "2027",
-      "Q1 · 300間",
-      "https://hospitalityasiamedia.com/news/hilton-luxury-outlines-2027-hotel-openings-across-asia",
+      "Q1（原資料）",
+      "https://stories.hilton.com/releases/new-hilton-openings-in-2027",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://hospitalityasiamedia.com/news/hilton-luxury-outlines-2027-hotel-openings-across-asia"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "曼谷"
   },
   {
@@ -330,21 +340,26 @@
   },
   {
     "row": [
-      "Bulgari Resort Ranfushi",
+      "Bvlgari Resort Ranfushi",
       "馬爾地夫",
       "Raa Atoll",
       "Bulgari",
       "2027",
-      "年底",
-      "https://theluxuryofattention.com/luxury-hotel-openings/",
+      "官方目標年",
+      "https://www.bulgarihotels.com/en_US/shanghai/whats-on/article/shanghai/at-the-hotel/Bvlgari-Hotels---Resorts-announces-plans-for-newest-gem-in-the-collection?articleTopic=Bvlgari",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://theluxuryofattention.com/luxury-hotel-openings/"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "Raa Atoll"
   },
   {
@@ -354,16 +369,21 @@
       "Vaavu Atoll",
       "Aman",
       "2028",
-      "年初",
-      "https://theluxuryofattention.com/luxury-hotel-openings/",
+      "未定",
+      "https://www.aman.com/residences/amanolu",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "Previous source",
+        "https://theluxuryofattention.com/luxury-hotel-openings/"
+      ]
+    ],
+    "progress": "官方住宅銷售已開始，預計2028年開幕；飯店訂房尚待確認",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "Vaavu Atoll"
   },
   {
@@ -430,16 +450,21 @@
       "曼谷",
       "Nobu",
       "2028",
-      "預計",
-      "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
+      "媒體目標年，官方未列日期",
+      "https://www.nobuhotels.com/hotel-collection/",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "曼谷"
   },
   {
@@ -449,16 +474,21 @@
       "峴港",
       "Nobu",
       "TBA",
-      "2027或之後",
-      "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+      "未定",
+      "https://www.nobuhotels.com/hotel-collection/nobu-hotel-danang/",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "峴港市"
   },
   {
@@ -486,17 +516,22 @@
       "馬爾地夫",
       "Ranfaru",
       "Rosewood",
-      "TBA",
-      "2027或之後",
-      "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+      "2027",
+      "原官方目標年，最新日期待確認",
+      "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/rosewood-hotels-and-resorts-to-debut-in-the-maldives-with-rosewood/",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "Kaafu Atoll"
   },
   {
@@ -525,16 +560,21 @@
       "Laamu Atoll",
       "Nobu",
       "TBA",
-      "2027或之後",
-      "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+      "未定",
+      "https://www.nobuhotels.com/hotel-collection/",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "Laamu Atoll"
   },
   {
@@ -927,16 +967,21 @@
       "峇里島",
       "Mandarin Oriental",
       "2027",
-      "預計",
-      "https://www.thenewstays.com/journal/new-hotels-asia-2027/",
+      "原目標年，最新日期待確認",
+      "https://press.mandarinoriental.com/mandarin-oriental-to-open-a-luxury-resort-and-branded-residences-in-bali",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://www.thenewstays.com/journal/new-hotels-asia-2027/"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "峇里省"
   },
   {
