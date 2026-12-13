@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-13",
+  "stage": "BETA_SECOND_PASS_PARTIAL",
+  "records": 221,
+  "byRegion": [
+    {
+      "region": "taiwan",
+      "total": 11,
+      "verified": 1,
+      "pending": 10
+    },
+    {
+      "region": "japan",
+      "total": 18,
+      "verified": 15,
+      "pending": 3
+    },
+    {
+      "region": "korea",
+      "total": 10,
+      "verified": 4,
+      "pending": 6
+    },
+    {
+      "region": "asia",
+      "total": 69,
+      "verified": 28,
+      "pending": 41
+    },
+    {
+      "region": "europe",
+      "total": 39,
+      "verified": 24,
+      "pending": 15
+    },
+    {
+      "region": "mea",
+      "total": 37,
+      "verified": 10,
+      "pending": 27
+    },
+    {
+      "region": "americas",
+      "total": 29,
+      "verified": 7,
+      "pending": 22
+    },
+    {
+      "region": "oceania",
+      "total": 8,
+      "verified": 0,
+      "pending": 8
+    }
+  ],
+  "reviewedThisBatch": [
+    "LHI-TAIWAN-00001",
+    "LHI-TAIWAN-00002",
+    "LHI-TAIWAN-00011",
+    "LHI-JAPAN-00011"
+  ],
+  "limitations": [
+    "Search excerpts only; retained PENDING until full-page verification.",
+    "Counts derived from current index; earlier first-pass report retained unchanged."
+  ]
+}
