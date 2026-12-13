@@ -15,3 +15,5 @@ dates.lastSourceReview 為查閱日期；lastVerified 為支持目前紀錄的�
 詳見 docs/brand-directory.md。data/directory/catalog.json 獨立管理 groups、brands、relationships、propertyLinks；候選名稱與關係必須標記 PENDING 或 PROVISIONAL，不能當作已確認所有權。
 
 集團品牌百科僅公開已確認符合多旅宿品牌／營運體系的集團及其品牌。單體獨立飯店保留原有識別碼，背景直接整合至 propertyProfile（summary、history、design、positioning、features、officialWebsite、sources、lastVerified；未知可省略或為 null）。sources 僅為支持客觀介紹的來源（title、url、checkedAt），與開幕證據分開管理；不收錄住宿評論、評分、排名或另設 reviews 陣列。候選品牌 ID 不刪除，待查資格者不公開。
+
+品牌百科涵蓋符合資格集團的完整住宿品牌體系（含平價、中階、高端、長住與奢華），與開幕資料庫收錄條件獨立。品牌可設 segment（官方定位文字）、openingCoverage（TRACKED / DIRECTORY_ONLY / PENDING）；未查證不推定。DIRECTORY_ONLY 不主動蒐集開幕紀錄，亦不顯示誤導性的零開幕統計；個別符合原收錄條件的飯店可經獨立審核。品牌目錄不得自動建立飯店紀錄。
