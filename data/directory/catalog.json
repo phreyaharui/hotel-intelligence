@@ -69,8 +69,8 @@
       "aliases": [],
       "verificationStatus": "VERIFIED",
       "profile": "安縵集團以高端旅宿及個人化住宿體驗為發展核心，從安縵品牌拓展至另一系列生活風格及健康相關住宿概念。旗下各品牌依不同客群需求呈現地方文化、空間設計與身心休養特色，並延伸至住宅等相關業務。",
-      "foundingYear": null,
-      "origin": null,
+      "foundingYear": 1988,
+      "origin": "泰國普吉島；首間 Amanpuri 為集團歷史起點",
       "headquarters": null,
       "founders": [],
       "officialWebsite": "https://www.aman.com/aman-group",
@@ -92,12 +92,33 @@
           "title": "Aman careers brand portfolio",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.aman.com/destinations/country/thailand",
+          "title": "Official original home",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "directoryEligible": true,
       "profileVerificationStatus": "PENDING",
-      "profileReviewNote": "Expanded editorial draft; independent source review required."
+      "profileReviewNote": "Expanded editorial draft; independent source review required.",
+      "originCountry": "TH",
+      "originSources": [
+        {
+          "url": "https://www.aman.com/aman-group",
+          "title": "Official group history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.aman.com/destinations/country/thailand",
+          "title": "Official original home",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-GRP-00003",
@@ -106,7 +127,7 @@
       "verificationStatus": "VERIFIED",
       "profile": "以奢華酒店及度假村為主要住宿事業的營運集合，二〇二五年九月由原度假村集合名稱改為現名，以反映事業拓展至城市及文化目的地。旗下亦包含住宅等相關業務，本站將住宿與純住宅項目分開管理。",
       "foundingYear": null,
-      "origin": null,
+      "origin": "美國加州納帕谷；1981年為 Auberge du Soleil 餐飲事業起點，非管理公司成立年",
       "headquarters": null,
       "founders": [],
       "officialWebsite": "https://auberge.com/",
@@ -122,12 +143,25 @@
           "title": "Auberge corporate profile",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://auberge.com/auberge-du-soleil/",
+          "title": "Official original restaurant history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "profileVerificationStatus": "VERIFIED",
-      "originCountry": null,
-      "originSources": [],
+      "originCountry": "US",
+      "originSources": [
+        {
+          "url": "https://auberge.com/auberge-du-soleil/",
+          "title": "Official original restaurant history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "proposedOriginCountry": "US",
       "researchTargets": [
         "https://auberge.com/"
@@ -142,7 +176,7 @@
       "verificationStatus": "VERIFIED",
       "profile": "自一九七六年威尼斯旅宿事業發展而來的奢華旅行企業，逐步建立跨國酒店及其他旅行體驗的營運集合。旗下飯店保留個別名稱與歷史文化，本站將其住宿業務與鐵路及船舶等旅行產品分開介紹。",
       "foundingYear": 1976,
-      "origin": null,
+      "origin": "義大利威尼斯；以收購 Hotel Cipriani 為旅宿事業起點，非法律註冊地；2019年加入法國 LVMH",
       "headquarters": null,
       "founders": [],
       "officialWebsite": "https://www.belmond.com/",
@@ -152,12 +186,31 @@
           "title": "Belmond official history",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.lvmh.com/en/our-maisons/other-activities/belmond",
+          "title": "Parent company history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "profileVerificationStatus": "VERIFIED",
-      "originCountry": null,
-      "originSources": [],
+      "originCountry": "IT",
+      "originSources": [
+        {
+          "url": "https://www.belmond.com/en/about",
+          "title": "Official Belmond history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.lvmh.com/en/our-maisons/other-activities/belmond",
+          "title": "Parent company history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "proposedOriginCountry": "GB",
       "researchTargets": [
         "https://www.belmond.com/"
@@ -1264,9 +1317,22 @@
       "profileVerificationStatus": "VERIFIED",
       "verificationStatus": "VERIFIED",
       "directoryEligible": true,
-      "originCountry": null,
-      "originSources": [],
-      "foundingYear": null,
+      "originCountry": "GB",
+      "originSources": [
+        {
+          "url": "https://www.rte.ie/news/business/2005/0124/59110-quinlan-business/",
+          "title": "Contemporary formation and London base",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.irishtimes.com/news/quinlan-private-unveils-luxury-hotel-group-1.1311831",
+          "title": "Contemporary formation report",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "foundingYear": 2005,
       "officialWebsite": "https://www.maybourne.com/en/about-us",
       "sources": [
         {
@@ -1280,12 +1346,25 @@
           "title": "Maybourne history",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.rte.ie/news/business/2005/0124/59110-quinlan-business/",
+          "title": "Contemporary formation and London base",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.irishtimes.com/news/quinlan-private-unveils-luxury-hotel-group-1.1311831",
+          "title": "Contemporary formation report",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "directoryScope": "ENCYCLOPEDIA",
       "headquarters": null,
-      "founders": []
+      "founders": [],
+      "origin": "英國倫敦 Mayfair；2005年成立新飯店集團，與前身酒店歷史分開"
     },
     {
       "id": "LHI-GRP-00034",
@@ -1354,9 +1433,22 @@
       "profileVerificationStatus": "VERIFIED",
       "verificationStatus": "VERIFIED",
       "directoryEligible": true,
-      "originCountry": null,
-      "originSources": [],
-      "foundingYear": null,
+      "originCountry": "GB",
+      "originSources": [
+        {
+          "url": "https://www.comohotels.com/stories/the-como-conversation?updatelang=yes",
+          "title": "Official founder interview",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.thewalpole.co.uk/news/javier-beneyto-introduces-como-metropolitan-london",
+          "title": "Brand representative history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "foundingYear": 1991,
       "officialWebsite": "https://www.comogroup.com/hotels-resorts/",
       "sources": [
         {
@@ -1370,12 +1462,25 @@
           "title": "COMO brand philosophy",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.comohotels.com/stories/the-como-conversation?updatelang=yes",
+          "title": "Official founder interview",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.thewalpole.co.uk/news/javier-beneyto-introduces-como-metropolitan-london",
+          "title": "Brand representative history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "directoryScope": "ENCYCLOPEDIA",
       "headquarters": null,
-      "founders": []
+      "founders": [],
+      "origin": "英國倫敦；以首間 COMO The Halkin 為住宿品牌起點，創辦人來自新加坡，非企業註冊地判定"
     },
     {
       "id": "LHI-GRP-00036",
