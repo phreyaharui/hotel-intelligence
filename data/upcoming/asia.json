@@ -3365,6 +3365,11 @@
         "event": "SOURCE_REVIEW",
         "previousYear": 2027,
         "reason": "Hilton 2025年展望確認由Hilton Hanoi Opera轉換；2022公告原訂2025，現行年度尚待確認"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "FORMER_NAME_VERIFIED",
+        "reason": "Brand announcement identifies predecessor; opening verification unchanged"
       }
     ],
     "legacy": {
@@ -3384,7 +3389,10 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
-    }
+    },
+    "formerName": "Hilton Hanoi Opera",
+    "formerSource": "https://stories.hilton.com/apac/releases/waldorf-astoria-hanoi-vietnam-signing",
+    "formerNameVerified": true
   },
   {
     "id": "LHI-ASIA-00048",
@@ -4501,7 +4509,7 @@
     "propertyType": "飯店",
     "openingKind": "REBRAND",
     "openingYear": 2027,
-    "timing": "2027春季；Holiday Inn改造為The Hari Singapore, Vignette Collection",
+    "timing": "2027春季；Holiday Inn改造為The Hari Singapore, Vignette Collection；原飯店官方訂房頁列2027年1月19日更名，與春季正式推出時點需區分",
     "sources": [
       {
         "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
@@ -4519,6 +4527,13 @@
         "classification": "OFFICIAL",
         "verified": true,
         "checked": "2026-12-12"
+      },
+      {
+        "url": "https://www.ihg.com/holidayinn/hotels/gb/en/singapore/sinpv/hoteldetail",
+        "classification": "OFFICIAL",
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -4542,6 +4557,11 @@
         "event": "SOURCE_REVIEW",
         "reason": "2027春季；Holiday Inn改造為The Hari Singapore, Vignette Collection",
         "previousYear": 2027
+      },
+      {
+        "date": "2026-12-13",
+        "event": "FORMER_NAME_VERIFIED",
+        "reason": "Brand announcement identifies predecessor; opening verification unchanged"
       }
     ],
     "legacy": {
@@ -4562,7 +4582,10 @@
       "risk": "",
       "checked": "2026-12-12"
     },
-    "affiliation": "IHG Vignette Collection"
+    "affiliation": "IHG Vignette Collection",
+    "formerName": "Holiday Inn Singapore Orchard City Centre",
+    "formerSource": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-and-harilela-group-announce-the-haris-three-hotels-will-join-luxury-collection-brand-vignette-collection",
+    "formerNameVerified": true
   },
   {
     "id": "LHI-ASIA-00064",
