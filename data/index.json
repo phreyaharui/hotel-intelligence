@@ -171,7 +171,7 @@
     "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
-    "openingYear": 2026,
+    "openingYear": 2027,
     "openingKind": "REBRAND",
     "path": "data/upcoming/taiwan.json"
   },
@@ -344,10 +344,10 @@
     "group": "Mandarin Oriental",
     "region": "japan",
     "propertyType": "奢華日式旅館",
-    "sourceStatus": "OFFICIAL",
+    "sourceStatus": "DEVELOPER_REPORTED",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
-    "openingYear": 2027,
+    "openingYear": 2028,
     "openingKind": null,
     "path": "data/upcoming/japan.json"
   },
