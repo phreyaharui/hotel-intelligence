@@ -131,15 +131,23 @@
       "id": "LHI-GRP-00010",
       "name": "Hilton",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "國際飯店品牌及營運集團，旗下涵蓋奢華、生活風格及商務等不同市場。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
-      "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "officialWebsite": "https://www.hilton.com/en/brands/",
+      "sources": [
+        {
+          "url": "https://www.hilton.com/en/brands/",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true
     },
     {
       "id": "LHI-GRP-00011",
@@ -159,15 +167,23 @@
       "id": "LHI-GRP-00012",
       "name": "IHG Hotels & Resorts",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "國際飯店集團，品牌組合涵蓋奢華生活風格及其他住宿市場。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
-      "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "officialWebsite": "https://www.ihgplc.com/en/our-brands",
+      "sources": [
+        {
+          "url": "https://www.ihgplc.com/en/our-brands",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true
     },
     {
       "id": "LHI-GRP-00013",
@@ -231,15 +247,23 @@
       "id": "LHI-GRP-00017",
       "name": "Marriott International",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "國際飯店營運與品牌管理集團，旗下涵蓋奢華、優質及其他住宿品牌。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
-      "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "officialWebsite": "https://www.marriott.com/brands.mi",
+      "sources": [
+        {
+          "url": "https://www.marriott.com/brands.mi",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true
     },
     {
       "id": "LHI-GRP-00018",
@@ -667,15 +691,23 @@
       "id": "LHI-BRD-00022",
       "name": "Conrad",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "以當代設計與目的地體驗為特色。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://www.hilton.com/en/brands/",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true
     },
     {
       "id": "LHI-BRD-00023",
@@ -709,15 +741,23 @@
       "id": "LHI-BRD-00025",
       "name": "EDITION",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "結合當代設計、餐飲及生活風格。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://www.marriott.com/brands.mi",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true
     },
     {
       "id": "LHI-BRD-00026",
@@ -863,15 +903,23 @@
       "id": "LHI-BRD-00036",
       "name": "InterContinental",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "以國際高端飯店及度假村為主。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://www.ihgplc.com/en/our-brands",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true
     },
     {
       "id": "LHI-BRD-00037",
@@ -891,15 +939,23 @@
       "id": "LHI-BRD-00038",
       "name": "JW Marriott",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "重視身心平衡及舒適的奢華住宿。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://www.marriott.com/brands.mi",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true
     },
     {
       "id": "LHI-BRD-00039",
@@ -1003,15 +1059,23 @@
       "id": "LHI-BRD-00046",
       "name": "Luxury Collection",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "匯集具有地方歷史及文化特色的飯店。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://www.marriott.com/brands.mi",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true
     },
     {
       "id": "LHI-BRD-00047",
@@ -1019,15 +1083,23 @@
       "aliases": [
         "LXR"
       ],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "匯集具有獨特風格的高端飯店。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://www.hilton.com/en/brands/",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true
     },
     {
       "id": "LHI-BRD-00048",
@@ -1103,15 +1175,23 @@
       "id": "LHI-BRD-00053",
       "name": "NoMad",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "融合住宅般的空間氛圍、藝術及生活風格。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://www.hilton.com/en/brands/",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true
     },
     {
       "id": "LHI-BRD-00054",
@@ -1257,15 +1337,23 @@
       "id": "LHI-BRD-00064",
       "name": "Regent",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "以奢華住宿與細緻服務為定位。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://www.ihgplc.com/en/our-brands",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true
     },
     {
       "id": "LHI-BRD-00065",
@@ -1285,29 +1373,45 @@
       "id": "LHI-BRD-00066",
       "name": "Ritz-Carlton",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "以精緻服務與經典奢華為定位。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://www.marriott.com/brands.mi",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true
     },
     {
       "id": "LHI-BRD-00067",
       "name": "Ritz-Carlton Reserve",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "著重目的地特色與較私密的度假體驗。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://www.marriott.com/brands.mi",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true
     },
     {
       "id": "LHI-BRD-00068",
@@ -1369,15 +1473,23 @@
       "id": "LHI-BRD-00072",
       "name": "Signia Hilton",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "著重高端商務、會議及活動設施。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://www.hilton.com/en/brands/",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true
     },
     {
       "id": "LHI-BRD-00073",
@@ -1397,29 +1509,45 @@
       "id": "LHI-BRD-00074",
       "name": "Six Senses",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "著重身心健康、永續理念及目的地體驗。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://www.ihgplc.com/en/our-brands",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true
     },
     {
       "id": "LHI-BRD-00075",
       "name": "St. Regis",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "以傳統儀式及個人化服務為特色。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://www.marriott.com/brands.mi",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true
     },
     {
       "id": "LHI-BRD-00076",
@@ -1567,15 +1695,23 @@
       "id": "LHI-BRD-00086",
       "name": "Vignette Collection",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "匯集保有自身特色的高端飯店。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://www.ihgplc.com/en/our-brands",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true
     },
     {
       "id": "LHI-BRD-00087",
@@ -1611,32 +1747,343 @@
       "aliases": [
         "W"
       ],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "以鮮明設計及社交生活風格為特色。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://www.marriott.com/brands.mi",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true
     },
     {
       "id": "LHI-BRD-00090",
       "name": "Waldorf Astoria",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "以高端服務與經典奢華住宿為定位。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://www.hilton.com/en/brands/",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true
+    },
+    {
+      "id": "LHI-BRD-00091",
+      "name": "Kimpton",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "profile": "著重精品飯店及生活風格體驗。",
+      "sources": [
+        {
+          "url": "https://www.ihgplc.com/en/our-brands",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     }
   ],
-  "relationships": [],
+  "relationships": [
+    {
+      "fromId": "LHI-GRP-00017",
+      "toId": "LHI-BRD-00066",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.marriott.com/brands.mi",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00017",
+      "toId": "LHI-BRD-00067",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.marriott.com/brands.mi",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00017",
+      "toId": "LHI-BRD-00075",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.marriott.com/brands.mi",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00017",
+      "toId": "LHI-BRD-00025",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.marriott.com/brands.mi",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00017",
+      "toId": "LHI-BRD-00046",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.marriott.com/brands.mi",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00017",
+      "toId": "LHI-BRD-00038",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.marriott.com/brands.mi",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00017",
+      "toId": "LHI-BRD-00089",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.marriott.com/brands.mi",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00010",
+      "toId": "LHI-BRD-00090",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.hilton.com/en/brands/",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00010",
+      "toId": "LHI-BRD-00022",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.hilton.com/en/brands/",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00010",
+      "toId": "LHI-BRD-00047",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.hilton.com/en/brands/",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00010",
+      "toId": "LHI-BRD-00053",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.hilton.com/en/brands/",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00010",
+      "toId": "LHI-BRD-00072",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.hilton.com/en/brands/",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00012",
+      "toId": "LHI-BRD-00064",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.ihgplc.com/en/our-brands",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00012",
+      "toId": "LHI-BRD-00074",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.ihgplc.com/en/our-brands",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00012",
+      "toId": "LHI-BRD-00036",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.ihgplc.com/en/our-brands",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00012",
+      "toId": "LHI-BRD-00086",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.ihgplc.com/en/our-brands",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00012",
+      "toId": "LHI-BRD-00091",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.ihgplc.com/en/our-brands",
+          "title": "集團官方品牌名單",
+          "checkedAt": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    }
+  ],
   "propertyLinks": [
     {
       "propertyId": "LHI-TAIWAN-00001",
