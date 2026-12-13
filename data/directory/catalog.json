@@ -2113,7 +2113,7 @@
       "name": "Le Méridien",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": null,
+      "profile": "艾美酒店由法國航空發展，首間飯店於一九七二年在巴黎開幕，後經不同企業營運並納入萬豪集團。品牌承襲歐洲旅行文化，以藝術、設計、咖啡與地方文化作為住宿體驗的特色，面向商務及休閒旅客。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
@@ -2131,7 +2131,14 @@
       "lastVerified": "2026-12-13",
       "directoryEligible": true,
       "segment": "Premium",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "FR",
+      "proposedOrigin": "法國巴黎",
+      "proposedFoundingYear": 1972,
+      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Brand history, origin and specific claims require independent source review before publication."
     },
     {
       "id": "LHI-BRD-00044",
@@ -2851,7 +2858,7 @@
       "name": "Sheraton",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": null,
+      "profile": "喜來登於一九三七年在美國展開飯店事業，逐步發展為跨國全服務品牌，後隨喜達屋併入萬豪國際。品牌重視公共空間與旅客之間的連結，城市飯店及度假村兼顧商務會議、社交活動與休閒住宿需求。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
@@ -2869,7 +2876,14 @@
       "lastVerified": "2026-12-13",
       "directoryEligible": true,
       "segment": "Premium",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "proposedOrigin": "美國麻薩諸塞州",
+      "proposedFoundingYear": 1937,
+      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Brand history, origin and specific claims require independent source review before publication."
     },
     {
       "id": "LHI-BRD-00071",
@@ -3887,7 +3901,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "萬豪酒店是集團的核心全服務住宿品牌，歷史可追溯至萬豪於美國開設首間飯店的時期。旗下旅宿以商務與休閒客群為主要服務對象，結合會議空間、餐飲、客房及公共交流區域，提供適合不同旅行目的的住宿體驗。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Premium",
@@ -3901,7 +3915,14 @@
           "snapshotNote": "網頁索引約四個月前擷取"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "proposedOrigin": "美國",
+      "proposedFoundingYear": 1957,
+      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Brand history, origin and specific claims require independent source review before publication."
     },
     {
       "id": "LHI-BRD-00113",
@@ -3912,7 +3933,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "萬豪度假會籍體系集合多個度假所有權品牌，提供以會員及度假住宿為核心的旅行服務，部分旅宿採用公寓或別墅式配置。其經營模式與一般飯店訂房有所不同，百科介紹品牌體系，但不將會籍據點自動列為新增奢華飯店。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Premium",
@@ -3926,7 +3947,14 @@
           "snapshotNote": "網頁索引約四個月前擷取"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "proposedOrigin": "美國度假會籍業務",
+      "proposedFoundingYear": null,
+      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Brand history, origin and specific claims require independent source review before publication."
     },
     {
       "id": "LHI-BRD-00114",
@@ -3937,7 +3965,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "德爾塔酒店起源於加拿大，後成為萬豪國際旗下的高端住宿品牌。其服務理念著重旅行過程中的實用需求，透過舒適客房、餐飲與商務設施提供較直接的住宿體驗，並逐步從加拿大拓展至其他國際市場。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Premium",
@@ -3951,7 +3979,14 @@
           "snapshotNote": "網頁索引約四個月前擷取"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "CA",
+      "proposedOrigin": "加拿大",
+      "proposedFoundingYear": 1962,
+      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Brand history, origin and specific claims require independent source review before publication."
     },
     {
       "id": "LHI-BRD-00115",
@@ -3962,7 +3997,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "威斯汀的歷史可追溯至美國西北部的飯店營運體系，現以身心健康為高端住宿的核心特色。品牌透過睡眠設備、運動設施及餐飲理念回應旅客在工作與休閒期間維持生活平衡的需求，旗下涵蓋城市飯店及度假村。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Premium",
@@ -3976,7 +4011,14 @@
           "snapshotNote": "網頁索引約四個月前擷取"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "proposedOrigin": "美國西雅圖的 Western Hotels 體系",
+      "proposedFoundingYear": null,
+      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Brand history, origin and specific claims require independent source review before publication."
     },
     {
       "id": "LHI-BRD-00116",
@@ -3987,7 +4029,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "萬麗酒店以探索目的地為品牌特色，著重透過飯店設計、餐飲及地方資訊呈現所在城市的文化。旗下住宿涵蓋商務與休閒市場，鼓勵旅客在既定行程之外探索街區，並以公共空間及活動增進住宿與地方生活的連結。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Premium",
@@ -4001,7 +4043,14 @@
           "snapshotNote": "網頁索引約四個月前擷取"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": null,
+      "proposedOrigin": null,
+      "proposedFoundingYear": null,
+      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Brand history, origin and specific claims require independent source review before publication."
     },
     {
       "id": "LHI-BRD-00117",
@@ -4012,7 +4061,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "蓋洛德酒店以大型會議及度假住宿設施為特色，主要在美國發展。旗下旅宿整合住宿、展覽會議、餐飲及休閒娛樂空間，能同時服務大型團體活動與家庭旅行客群，其營運規模及設施配置有別於一般都市商務飯店。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Premium",
@@ -4026,7 +4075,14 @@
           "snapshotNote": "網頁索引約四個月前擷取"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "proposedOrigin": "美國田納西州",
+      "proposedFoundingYear": null,
+      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Brand history, origin and specific claims require independent source review before publication."
     },
     {
       "id": "LHI-BRD-00118",
@@ -4487,7 +4543,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "傲途格精選於二〇一〇年由萬豪推出，以具有獨立識別的飯店組成品牌集合。各館保留自身名稱、建築設計及地方故事，透過共同的營運與行銷網絡接觸國際旅客，適合偏好個別飯店特色而非一致裝潢的住宿客群。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Collections",
@@ -4501,7 +4557,14 @@
           "snapshotNote": "網頁索引約四個月前擷取"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "proposedOrigin": "美國萬豪國際推出",
+      "proposedFoundingYear": 2010,
+      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Brand history, origin and specific claims require independent source review before publication."
     },
     {
       "id": "LHI-BRD-00137",
@@ -4512,7 +4575,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "設計酒店於一九九三年在德國創立，以獨立設計旅宿的集合及行銷網絡為特色。成員飯店透過建築、室內設計、創意經營及地方文化形成各自識別，加入集合並不表示每間旅宿皆由萬豪直接持有或管理。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Collections",
@@ -4526,7 +4589,14 @@
           "snapshotNote": "網頁索引約四個月前擷取"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "DE",
+      "proposedOrigin": "德國",
+      "proposedFoundingYear": 1993,
+      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Brand history, origin and specific claims require independent source review before publication."
     },
     {
       "id": "LHI-BRD-00138",
@@ -4537,7 +4607,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "臻品之選於二〇一五年由喜達屋推出，後納入萬豪品牌體系，以具個性及地方特色的獨立飯店為核心。各館保留自己的設計理念與服務風格，透過共同的品牌網絡連結旅客，強調社交空間及目的地文化體驗。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Collections",
@@ -4551,7 +4621,14 @@
           "snapshotNote": "網頁索引約四個月前擷取"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "proposedOrigin": "美國喜達屋酒店集團推出",
+      "proposedFoundingYear": 2015,
+      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Brand history, origin and specific claims require independent source review before publication."
     },
     {
       "id": "LHI-BRD-00139",
@@ -4562,7 +4639,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "萬豪旅享家戶外住宿集合以接近自然環境的旅宿為主，將傳統飯店以外的戶外住宿形式納入品牌網絡。各據點依自然景觀與住宿設施提供不同體驗，本站仍依個別旅宿的奢華定位及開幕證據判斷是否納入追蹤。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Collections",
@@ -4576,7 +4653,14 @@
           "snapshotNote": "網頁索引約四個月前擷取"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": null,
+      "proposedOrigin": null,
+      "proposedFoundingYear": null,
+      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Brand history, origin and specific claims require independent source review before publication."
     },
     {
       "id": "LHI-BRD-00140",
