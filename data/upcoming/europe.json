@@ -2775,5 +2775,219 @@
       "risk": "",
       "checked": "2026-12-12"
     }
+  },
+  {
+    "id": "LHI-EUROPE-00040",
+    "region": "europe",
+    "name": "Rosewood Hotel Bauer",
+    "country": "義大利",
+    "city": "威尼斯",
+    "brand": "Rosewood",
+    "group": "Rosewood Hotels & Resorts",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": "REBRAND",
+    "openingYear": null,
+    "timing": "官方仍列未來開幕；年度未公布",
+    "sources": [
+      {
+        "url": "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/a-taste-of-italy-arrives-at-rosewood-schloss-fuschl-this-summer/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
+      }
+    ],
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
+    "dates": {
+      "migrated": null,
+      "firstRecorded": "2026-12-13",
+      "lastVerified": "2026-12-13",
+      "lastMaterialProgress": null,
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
+    },
+    "history": [
+      {
+        "date": "2026-12-13",
+        "event": "ADDED_FROM_RECONCILIATION",
+        "reason": "官方仍列未來開幕；年度未公布"
+      }
+    ],
+    "formerName": "Hotel Bauer",
+    "formerSource": "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/rosewood-hotels-and-resorts-to-manage-the-legendary-hotel-bauer-in/",
+    "formerNameVerified": true
+  },
+  {
+    "id": "LHI-EUROPE-00041",
+    "region": "europe",
+    "name": "Brach Roma",
+    "country": "義大利",
+    "city": "羅馬",
+    "brand": "Brach",
+    "group": "Evok Collection",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "Q1 · 58間客房及套房；原校舍改建",
+    "sources": [
+      {
+        "url": "https://www.evokcollection.com/press/brach-roma-opening-2027/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
+      }
+    ],
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
+    "dates": {
+      "migrated": null,
+      "firstRecorded": "2026-12-13",
+      "lastVerified": "2026-12-13",
+      "lastMaterialProgress": null,
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
+    },
+    "history": [
+      {
+        "date": "2026-12-13",
+        "event": "ADDED_FROM_RECONCILIATION",
+        "reason": "Q1 · 58間客房及套房；原校舍改建"
+      }
+    ]
+  },
+  {
+    "id": "LHI-EUROPE-00042",
+    "region": "europe",
+    "name": "Nolinski Golfe de Saint-Tropez",
+    "country": "法國",
+    "city": "Gassin",
+    "brand": "Nolinski",
+    "group": "Evok Collection",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "官方目標；月份未確認",
+    "sources": [
+      {
+        "url": "https://www.evokcollection.com/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
+      }
+    ],
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
+    "dates": {
+      "migrated": null,
+      "firstRecorded": "2026-12-13",
+      "lastVerified": "2026-12-13",
+      "lastMaterialProgress": null,
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
+    },
+    "history": [
+      {
+        "date": "2026-12-13",
+        "event": "ADDED_FROM_RECONCILIATION",
+        "reason": "官方目標；月份未確認"
+      }
+    ]
+  },
+  {
+    "id": "LHI-EUROPE-00043",
+    "region": "europe",
+    "name": "Elatos Mountain Resort, Emblems Collection",
+    "country": "希臘",
+    "city": "Parnassus",
+    "brand": "Emblems",
+    "group": "Accor",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": "REBRAND",
+    "openingYear": 2027,
+    "timing": "39棟木屋及15間客房",
+    "sources": [
+      {
+        "url": "https://www.emblemscollection.com/hotel/elatos-resort/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
+      }
+    ],
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
+    "dates": {
+      "migrated": null,
+      "firstRecorded": "2026-12-13",
+      "lastVerified": "2026-12-13",
+      "lastMaterialProgress": null,
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
+    },
+    "history": [
+      {
+        "date": "2026-12-13",
+        "event": "ADDED_FROM_RECONCILIATION",
+        "reason": "39棟木屋及15間客房"
+      }
+    ],
+    "formerName": "Elatos Resort",
+    "formerSource": "https://press.accor.com/accor-is-thrilled-to-announce-that-elatos-resort-a-luxurious-chalet-set-in-the-heart-of-greeces-alpine-wilderness-will-join-the-emblems-collection-the-transformation-of-elatos-resort-will-set-new-sta/?lang=eng",
+    "formerNameVerified": true
+  },
+  {
+    "id": "LHI-EUROPE-00044",
+    "region": "europe",
+    "name": "Bellevue Hotel Cortina d’Ampezzo, Emblems Collection",
+    "country": "義大利",
+    "city": "Cortina",
+    "brand": "Emblems",
+    "group": "Accor",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": "REBRAND",
+    "openingYear": 2027,
+    "timing": "官方目標",
+    "sources": [
+      {
+        "url": "https://www.emblemscollection.com/hotel/hotel-bellevue/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
+      }
+    ],
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
+    "dates": {
+      "migrated": null,
+      "firstRecorded": "2026-12-13",
+      "lastVerified": "2026-12-13",
+      "lastMaterialProgress": null,
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
+    },
+    "history": [
+      {
+        "date": "2026-12-13",
+        "event": "ADDED_FROM_RECONCILIATION",
+        "reason": "官方目標"
+      }
+    ],
+    "formerName": "Hotel Bellevue Cortina d’Ampezzo",
+    "formerSource": "https://press.accor.com/accor-invel-real-estate-and-prodea-investments-announce-the-signing-of-hotel-bellevue-cortina-dampezzo-emblems-collection/?lang=eng",
+    "formerNameVerified": true
   }
 ]
