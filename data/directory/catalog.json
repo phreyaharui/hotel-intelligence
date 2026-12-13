@@ -21418,8 +21418,17 @@
       "propertyId": "LHI-ASIA-00007",
       "groupId": "LHI-GRP-00016",
       "brandId": "LHI-BRD-00048",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership.",
+      "sources": [
+        {
+          "url": "https://careers.mandarinoriental.com/jobs/external-expression-of-interest-suzhou-suzhou-china-jiangsu-china",
+          "title": "Official property listing or announcement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-ASIA-00008",
@@ -21471,8 +21480,17 @@
       "propertyId": "LHI-ASIA-00012",
       "groupId": "LHI-GRP-00017",
       "brandId": "LHI-BRD-00089",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership.",
+      "sources": [
+        {
+          "url": "https://www.marriott.com/en-us/marriott-brands/portfolio/openings.mi",
+          "title": "Official property listing or announcement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-ASIA-00013",
@@ -21500,8 +21518,17 @@
       "propertyId": "LHI-ASIA-00014",
       "groupId": "LHI-GRP-00012",
       "brandId": "LHI-BRD-00064",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership.",
+      "sources": [
+        {
+          "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-prepares-for-a-landmark-year-of-regent-and-six-senses-openings",
+          "title": "Official property listing or announcement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-ASIA-00015",
@@ -21720,8 +21747,17 @@
       "propertyId": "LHI-ASIA-00033",
       "groupId": "LHI-GRP-00012",
       "brandId": "LHI-BRD-00064",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership.",
+      "sources": [
+        {
+          "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-prepares-for-a-landmark-year-of-regent-and-six-senses-openings",
+          "title": "Official property listing or announcement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-ASIA-00034",
@@ -21734,8 +21770,17 @@
       "propertyId": "LHI-ASIA-00035",
       "groupId": "LHI-GRP-00015",
       "brandId": "LHI-BRD-00078",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership.",
+      "sources": [
+        {
+          "url": "https://www.langhamhotels.com/en/hotels/destination-listing",
+          "title": "Official property listing or announcement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-ASIA-00036",
@@ -21748,15 +21793,33 @@
       "propertyId": "LHI-ASIA-00037",
       "groupId": "LHI-GRP-00015",
       "brandId": "LHI-BRD-00078",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership.",
+      "sources": [
+        {
+          "url": "https://www.langhamhotels.com/en/hotels/destination-listing",
+          "title": "Official property listing or announcement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-ASIA-00038",
       "groupId": "LHI-GRP-00015",
       "brandId": "LHI-BRD-00078",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership.",
+      "sources": [
+        {
+          "url": "https://www.langhamhotels.com/en/hotels/destination-listing",
+          "title": "Official property listing or announcement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-ASIA-00039",
@@ -21870,15 +21933,33 @@
       "propertyId": "LHI-ASIA-00048",
       "groupId": "LHI-GRP-00017",
       "brandId": "LHI-BRD-00038",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership.",
+      "sources": [
+        {
+          "url": "https://www.marriott.com/en-us/marriott-brands/portfolio/openings.mi",
+          "title": "Official property listing or announcement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-ASIA-00049",
       "groupId": "LHI-GRP-00017",
       "brandId": "LHI-BRD-00089",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership.",
+      "sources": [
+        {
+          "url": "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
+          "title": "Official property listing or announcement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-ASIA-00050",
@@ -22056,8 +22137,17 @@
       "propertyId": "LHI-ASIA-00068",
       "groupId": "LHI-GRP-00015",
       "brandId": "LHI-BRD-00078",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership.",
+      "sources": [
+        {
+          "url": "https://www.langhamhotels.com/en/hotels/destination-listing",
+          "title": "Official property listing or announcement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-ASIA-00069",
@@ -22205,15 +22295,33 @@
       "propertyId": "LHI-EUROPE-00010",
       "groupId": "LHI-GRP-00024",
       "brandId": "LHI-BRD-00069",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership.",
+      "sources": [
+        {
+          "url": "https://www.rosewoodhotels.com/en/discover",
+          "title": "Official property listing or announcement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-EUROPE-00011",
       "groupId": "LHI-GRP-00024",
       "brandId": "LHI-BRD-00069",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership.",
+      "sources": [
+        {
+          "url": "https://www.rosewoodhotels.com/en/discover",
+          "title": "Official property listing or announcement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-EUROPE-00012",
@@ -22233,15 +22341,33 @@
       "propertyId": "LHI-EUROPE-00014",
       "groupId": "LHI-GRP-00024",
       "brandId": "LHI-BRD-00069",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership.",
+      "sources": [
+        {
+          "url": "https://www.rosewoodhotels.com/en/discover",
+          "title": "Official property listing or announcement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-EUROPE-00015",
       "groupId": "LHI-GRP-00015",
       "brandId": "LHI-BRD-00078",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership.",
+      "sources": [
+        {
+          "url": "https://www.langhamhotels.com/en/hotels/destination-listing",
+          "title": "Official property listing or announcement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-EUROPE-00016",
@@ -22361,8 +22487,17 @@
       "propertyId": "LHI-EUROPE-00027",
       "groupId": "LHI-GRP-00016",
       "brandId": "LHI-BRD-00048",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership.",
+      "sources": [
+        {
+          "url": "https://careers.mandarinoriental.com/jobs/restaurant-manager-new-opening-2027-cortina-d-ampezzo-italy",
+          "title": "Official property listing or announcement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-EUROPE-00028",
@@ -22582,8 +22717,17 @@
       "propertyId": "LHI-MEA-00007",
       "groupId": "LHI-GRP-00012",
       "brandId": "LHI-BRD-00064",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership.",
+      "sources": [
+        {
+          "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-prepares-for-a-landmark-year-of-regent-and-six-senses-openings",
+          "title": "Official property listing or announcement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-MEA-00008",
@@ -23148,8 +23292,17 @@
       "propertyId": "LHI-AMERICAS-00010",
       "groupId": "LHI-GRP-00024",
       "brandId": "LHI-BRD-00069",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership.",
+      "sources": [
+        {
+          "url": "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/a-new-chapter-unfolds-on-calistoga-s-ridgeline/",
+          "title": "Official property listing or announcement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-AMERICAS-00011",
@@ -23448,22 +23601,49 @@
       "propertyId": "LHI-OCEANIA-00003",
       "groupId": "LHI-GRP-00017",
       "brandId": "LHI-BRD-00070",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership.",
+      "sources": [
+        {
+          "url": "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
+          "title": "Official property listing or announcement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-OCEANIA-00004",
       "groupId": "LHI-GRP-00017",
       "brandId": "LHI-BRD-00066",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership.",
+      "sources": [
+        {
+          "url": "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
+          "title": "Official property listing or announcement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-OCEANIA-00005",
       "groupId": "LHI-GRP-00017",
       "brandId": "LHI-BRD-00043",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership.",
+      "sources": [
+        {
+          "url": "https://www.marriott.com/meeting-event-hotels/group-reservations/anzp-meetings",
+          "title": "Official property listing or announcement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-OCEANIA-00006",
@@ -23476,8 +23656,17 @@
       "propertyId": "LHI-OCEANIA-00007",
       "groupId": "LHI-GRP-00012",
       "brandId": "LHI-BRD-00064",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership.",
+      "sources": [
+        {
+          "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/regent-hotels-and-resorts-to-debut-in-french-polynesia-with-signing-of-regent-bora-bora",
+          "title": "Official property listing or announcement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-OCEANIA-00008",
