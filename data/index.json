@@ -177,7 +177,8 @@
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": 2027,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": "REBRAND"
   },
   {
     "id": "LHI-EUROPE-00002",
@@ -187,12 +188,13 @@
     "brand": "Four Seasons",
     "group": "Four Seasons",
     "region": "europe",
-    "propertyType": null,
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "propertyType": "度假村",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "openingYear": 2027,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": "REBRAND"
   },
   {
     "id": "LHI-EUROPE-00003",
@@ -207,7 +209,8 @@
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": 2028,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": null
   },
   {
     "id": "LHI-EUROPE-00004",
@@ -222,7 +225,8 @@
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": 2028,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": null
   },
   {
     "id": "LHI-EUROPE-00005",
@@ -237,7 +241,8 @@
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": null,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": null
   },
   {
     "id": "LHI-EUROPE-00006",
@@ -247,12 +252,13 @@
     "brand": "Waldorf Astoria",
     "group": "Hilton",
     "region": "europe",
-    "propertyType": null,
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "propertyType": "飯店",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "openingYear": 2027,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": null
   },
   {
     "id": "LHI-EUROPE-00007",
@@ -262,12 +268,13 @@
     "brand": "Conrad",
     "group": "Hilton",
     "region": "europe",
-    "propertyType": null,
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "propertyType": "度假村",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "openingYear": 2027,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": null
   },
   {
     "id": "LHI-EUROPE-00008",
@@ -275,14 +282,15 @@
     "country": "英國",
     "city": "倫敦",
     "brand": "Auberge",
-    "group": null,
+    "group": "Auberge Collection",
     "region": "europe",
-    "propertyType": null,
-    "sourceStatus": null,
+    "propertyType": "飯店",
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": 2027,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": null
   },
   {
     "id": "LHI-EUROPE-00009",
@@ -297,7 +305,8 @@
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": 2027,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": null
   },
   {
     "id": "LHI-EUROPE-00010",
@@ -312,7 +321,8 @@
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": 2027,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": null
   },
   {
     "id": "LHI-EUROPE-00011",
@@ -322,12 +332,13 @@
     "brand": "Rosewood",
     "group": "Rosewood Hotel Group",
     "region": "europe",
-    "propertyType": null,
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "propertyType": "飯店",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "openingYear": 2027,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": null
   },
   {
     "id": "LHI-EUROPE-00012",
@@ -342,7 +353,8 @@
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": 2027,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": null
   },
   {
     "id": "LHI-EUROPE-00013",
@@ -357,7 +369,8 @@
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": 2027,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": null
   },
   {
     "id": "LHI-EUROPE-00014",
@@ -372,7 +385,8 @@
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": 2027,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": null
   },
   {
     "id": "LHI-EUROPE-00015",
@@ -382,12 +396,13 @@
     "brand": "Langham",
     "group": "Langham Hospitality Group",
     "region": "europe",
-    "propertyType": null,
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "propertyType": "飯店",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "openingYear": 2027,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": null
   },
   {
     "id": "LHI-EUROPE-00016",
@@ -402,7 +417,8 @@
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": 2027,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": null
   },
   {
     "id": "LHI-EUROPE-00017",
@@ -417,7 +433,8 @@
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": 2027,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": null
   },
   {
     "id": "LHI-EUROPE-00018",
@@ -432,7 +449,8 @@
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": 2027,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": null
   },
   {
     "id": "LHI-EUROPE-00019",
@@ -447,7 +465,8 @@
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": 2027,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": null
   },
   {
     "id": "LHI-EUROPE-00020",
@@ -462,7 +481,8 @@
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": 2028,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": null
   },
   {
     "id": "LHI-EUROPE-00021",
@@ -477,7 +497,8 @@
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": 2028,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": null
   },
   {
     "id": "LHI-EUROPE-00022",
@@ -492,7 +513,8 @@
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": 2028,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": null
   },
   {
     "id": "LHI-EUROPE-00023",
@@ -507,7 +529,8 @@
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": 2029,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": null
   },
   {
     "id": "LHI-EUROPE-00024",
@@ -522,7 +545,8 @@
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": 2029,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": null
   },
   {
     "id": "LHI-EUROPE-00025",
@@ -537,7 +561,8 @@
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": 2030,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": null
   },
   {
     "id": "LHI-EUROPE-00026",
@@ -545,14 +570,15 @@
     "country": "英國",
     "city": "Oxfordshire",
     "brand": "Belmond",
-    "group": null,
+    "group": "Belmond",
     "region": "europe",
-    "propertyType": null,
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "propertyType": "飯店",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "openingYear": 2027,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": "REOPEN"
   },
   {
     "id": "LHI-EUROPE-00027",
@@ -560,14 +586,15 @@
     "country": "義大利",
     "city": "Cortina",
     "brand": "Mandarin Oriental",
-    "group": "Mandarin Oriental",
+    "group": "Mandarin Oriental Hotel Group",
     "region": "europe",
-    "propertyType": null,
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "propertyType": "度假村",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "openingYear": 2027,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": "REBRAND"
   },
   {
     "id": "LHI-EUROPE-00028",
@@ -582,7 +609,8 @@
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": 2027,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": null
   },
   {
     "id": "LHI-EUROPE-00029",
@@ -592,12 +620,13 @@
     "brand": "Minor Reserve Collection",
     "group": "Minor Hotels",
     "region": "europe",
-    "propertyType": null,
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "propertyType": "飯店",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "openingYear": 2027,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": "REBRAND"
   },
   {
     "id": "LHI-EUROPE-00030",
@@ -612,7 +641,8 @@
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": 2027,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": null
   },
   {
     "id": "LHI-EUROPE-00031",
@@ -627,7 +657,8 @@
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": 2027,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": null
   },
   {
     "id": "LHI-EUROPE-00032",
@@ -642,7 +673,8 @@
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": 2027,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": null
   },
   {
     "id": "LHI-EUROPE-00033",
@@ -657,7 +689,8 @@
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": 2027,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": null
   },
   {
     "id": "LHI-EUROPE-00034",
@@ -672,7 +705,8 @@
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": 2027,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": null
   },
   {
     "id": "LHI-EUROPE-00035",
@@ -682,12 +716,13 @@
     "brand": "Minor Reserve Collection",
     "group": "Minor Hotels",
     "region": "europe",
-    "propertyType": null,
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "propertyType": "飯店",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "openingYear": 2027,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": "REBRAND"
   },
   {
     "id": "LHI-EUROPE-00036",
@@ -702,7 +737,8 @@
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": 2027,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": "REOPEN"
   },
   {
     "id": "LHI-EUROPE-00037",
@@ -717,7 +753,8 @@
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": 2027,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": "EXPANSION"
   },
   {
     "id": "LHI-EUROPE-00038",
@@ -732,7 +769,8 @@
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": 2027,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": null
   },
   {
     "id": "LHI-EUROPE-00039",
@@ -747,7 +785,8 @@
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": 2027,
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "openingKind": null
   },
   {
     "id": "LHI-MEA-00001",
