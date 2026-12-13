@@ -3648,7 +3648,16 @@
       "risk": "",
       "checked": "2026-12-12"
     },
-    "locationVerification": "PENDING"
+    "locationVerification": "LOCALITY_MAPPING",
+    "adminArea1": "Da Nang",
+    "adminArea1Zh": "峴港市",
+    "adminArea1Type": "Municipality",
+    "adminArea1Aliases": [],
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "峴港",
+      "url": "https://press.mandarinoriental.com/mandarin-oriental-announces-luxury-resort-and-residences-project-in-da-nang-vietnam/?lang=eng"
+    }
   },
   {
     "id": "LHI-ASIA-00044",
