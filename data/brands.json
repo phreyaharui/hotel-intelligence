@@ -529,13 +529,14 @@
         {
           "id": "LHI-BRD-00037",
           "name": "Janu",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "奢華",
+          "category": "luxury",
           "originalSegment": "",
           "description": "安縵集團於二〇二〇年推出的姊妹品牌，名稱源自梵文中靈魂的概念。與安縵著重安靜私密的住宿方式相比，品牌更強調人際交流、共享體驗與身心平衡，結合飯店、住宅及生活風格服務發展不同的奢華旅宿模式。",
           "source": "https://www.aman.com/aman-group",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         }
       ]
     },
@@ -609,13 +610,14 @@
         {
           "id": "LHI-BRD-00060",
           "name": "Patina",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "奢華",
+          "category": "luxury",
           "originalSegment": "",
           "description": "柏典是嘉佩樂酒店集團旗下的當代奢華生活風格品牌，以藝術、創意交流及自然環境為住宿體驗的重要元素。品牌從馬爾地夫度假村拓展至大阪城市飯店，透過地方藝術合作、餐飲及空間設計呈現不同的旅宿特色。",
           "source": "https://patinahotels.com/",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         }
       ]
     },
@@ -697,13 +699,14 @@
         {
           "id": "LHI-BRD-00102",
           "name": "Apartment Collection by Hilton",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "長住",
+          "category": "extended",
           "originalSegment": "Curated collections",
           "description": "希爾頓品牌目錄中的公寓式住宿集合，住宿形式著重與傳統飯店不同的生活空間及自主安排需求。個別據點的房型、廚房設備、管理及服務模式須依官方住宿資料確認，適合納入品牌百科與公寓旅宿類型的研究。",
           "source": "https://www.hilton.com/en/brands/",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         },
         {
           "id": "LHI-BRD-00092",
@@ -730,13 +733,14 @@
         {
           "id": "LHI-BRD-00099",
           "name": "Curio Collection by Hilton",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "高端",
+          "category": "premium",
           "originalSegment": "Curated collections",
           "description": "由具獨立特色的飯店構成的精選住宿集合，各館保有自己的名稱、建築風格與文化故事。透過希爾頓的共同品牌及會員網絡提供住宿服務，面向希望享有國際品牌便利性又重視個別飯店特色的旅客。",
           "source": "https://www.hilton.com/en/brands/",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         },
         {
           "id": "LHI-BRD-00098",
@@ -919,13 +923,14 @@
         {
           "id": "LHI-BRD-00100",
           "name": "Tapestry Collection by Hilton",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "生活風格",
+          "category": "lifestyle",
           "originalSegment": "Curated collections",
           "description": "希爾頓旗下著重個別旅宿特色的飯店集合，成員飯店透過地方文化、設計及餐飲建立不同識別。品牌提供既有獨立飯店加入共同住宿網絡的途徑，讓旅客在商務或休閒行程中接觸不同城市的生活風格。",
           "source": "https://www.hilton.com/en/brands/",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         },
         {
           "id": "LHI-BRD-00094",
@@ -1106,13 +1111,14 @@
         {
           "id": "LHI-BRD-00219",
           "name": "Hyatt",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "高端",
+          "category": "premium",
           "originalSegment": "Classics",
           "description": "凱悅品牌以全服務住宿及基本旅宿品質為核心，旗下飯店依地點提供商務、休閒及餐飲設施。作為集團經典品牌體系的一員，其定位與君悅、凱悅酒店等品牌有所區別，個別飯店的服務及市場等級須逐館確認。",
           "source": "https://newsroom.hyatt.com/EssentialsGrowth2026",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         },
         {
           "id": "LHI-BRD-00217",
@@ -1194,13 +1200,14 @@
         {
           "id": "LHI-BRD-00211",
           "name": "Hyatt Vivid Hotels & Resorts",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "生活風格",
+          "category": "lifestyle",
           "originalSegment": "Inclusive Collection",
           "description": "凱悅全包式住宿體系中的成人度假品牌，著重較自在的休閒氛圍、社交活動及彈性度假體驗。品牌與傳統正式服務風格有所區隔，透過餐飲、公共空間及目的地文化安排適合現代休閒旅客的住宿選擇。",
           "source": "https://newsroom.hyatt.com/EssentialsGrowth2026",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         },
         {
           "id": "LHI-BRD-00208",
@@ -1392,13 +1399,14 @@
         {
           "id": "LHI-BRD-00153",
           "name": "Atwell Suites",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "長住",
+          "category": "extended",
           "originalSegment": "Suites",
           "description": "洲際旗下著重套房空間及彈性住宿體驗的品牌，透過客房生活區域與公共工作休憩場所提供不同使用方式。面向商務及休閒旅行需求，讓較短或較長的停留皆可兼顧工作、社交與日常生活便利性。",
           "source": "https://development.ihg.com/hotel-brands",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         },
         {
           "id": "LHI-BRD-00149",
@@ -1414,13 +1422,14 @@
         {
           "id": "LHI-BRD-00154",
           "name": "Candlewood Suites",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "長住",
+          "category": "extended",
           "originalSegment": "Suites",
           "description": "以長住住宿為主要定位的洲際品牌，採用具廚房功能的客房及精簡服務模式，回應較長期停留的生活需求。服務對象包含工作派駐、搬遷過渡及其他需要自主安排日常生活的客群，著重實用性與住宿成本。",
           "source": "https://development.ihg.com/hotel-brands",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         },
         {
           "id": "LHI-BRD-00145",
@@ -1678,13 +1687,14 @@
         {
           "id": "LHI-BRD-00267",
           "name": "SIRO",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "生活風格",
+          "category": "lifestyle",
           "originalSegment": "Wellness",
           "description": "以健康生活為核心的住宿品牌，主要面向在旅行期間重視運動及身心狀態的現代旅客。品牌將健康與住宿體驗結合，與集團以私密奢華度假或大型娛樂度假為特色的其他住宿系列形成不同的市場定位及旅行選擇。",
           "source": "https://www.kerzner.com/our-brands",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         }
       ]
     },
@@ -1812,13 +1822,14 @@
         {
           "id": "LHI-BRD-00136",
           "name": "Autograph Collection",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "高端",
+          "category": "premium",
           "originalSegment": "Collections",
           "description": "萬豪於二〇〇九年推出傲途格精選，集合具有獨立識別的高端及奢華飯店。各館保留個別設計、建築與待客理念，透過共同品牌網絡服務旅客，適合重視不同飯店特色而非統一裝潢的客群；品牌推出年份與個別飯店開幕年份應分開記錄。",
           "source": "https://www.marriott.com/brands.mi",
           "aliases": [],
-          "countryCode": "US"
+          "countryCode": "US",
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         },
         {
           "id": "LHI-BRD-00014",
@@ -1881,13 +1892,14 @@
         {
           "id": "LHI-BRD-00137",
           "name": "Design Hotels",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "生活風格",
+          "category": "lifestyle",
           "originalSegment": "Collections",
           "description": "設計酒店自一九九三年開始建立獨立旅宿集合，成員以個別經營者的理念、建築及文化背景呈現不同住宿特色。二〇一五年與喜達屋擴大行銷合作，現列入萬豪品牌網絡，但集合成員仍保有個別經營識別，不等同於萬豪持有其飯店資產。",
           "source": "https://www.marriott.com/brands.mi",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         },
         {
           "id": "LHI-BRD-00025",
@@ -2167,13 +2179,14 @@
         {
           "id": "LHI-BRD-00138",
           "name": "Tribute Portfolio",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "生活風格",
+          "category": "lifestyle",
           "originalSegment": "Collections",
           "description": "臻品之選於二〇一五年由喜達屋推出，後納入萬豪住宿品牌體系。其核心為集合具有個別特色的獨立飯店，讓旅客透過不同設計、社交空間及地方文化體驗選擇住宿，並保留各成員旅宿自身的品牌故事與服務風格。",
           "source": "https://www.marriott.com/brands.mi",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         },
         {
           "id": "LHI-BRD-00089",
@@ -2402,35 +2415,38 @@
         {
           "id": "LHI-BRD-00285",
           "name": "Hotel JAL City",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "中階",
+          "category": "midscale",
           "originalSegment": "Hotel portfolio",
           "description": "日航城市酒店是大倉日航住宿網絡中的獨立命名系列，據點包括札幌、仙台、東京及其他日本城市，也延伸至曼谷。其旅宿與大倉及其他日航系列分開記錄，個別飯店的市場定位與服務設施依官方資料確認。",
           "source": "https://okura.com/our-brands/",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         },
         {
           "id": "LHI-BRD-00284",
           "name": "Nikko Hotels International",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "高端",
+          "category": "premium",
           "originalSegment": "Hotel portfolio",
           "description": "日航酒店系列在日本及海外擁有多個住宿據點，官方目錄列有大阪、台北、高雄及曼谷等地的日航飯店。品牌涵蓋不同城市及旅客住宿需求，個別飯店的星級與營運方式仍須依實際旅宿資料確認。",
           "source": "https://okura.com/our-brands/",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         },
         {
           "id": "LHI-BRD-00055",
           "name": "Okura",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "奢華",
+          "category": "luxury",
           "originalSegment": "Hotel portfolio",
           "description": "大倉系列以日本及海外的城市住宿為主要發展據點，官方目錄列有東京大倉、京都大倉及台北大倉等旅宿。旗下飯店各有個別名稱與服務定位，百科以住宿系列及其營運關係為主，不將合作飯店直接視為大倉所有。",
           "source": "https://okura.com/our-brands/",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         }
       ]
     },
@@ -2517,13 +2533,14 @@
         {
           "id": "LHI-BRD-00255",
           "name": "BEB",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "生活風格",
+          "category": "lifestyle",
           "originalSegment": "休閒住宿",
           "description": "以朋友結伴旅行及輕鬆自在的住宿方式為主題的品牌，與傳統正式飯店服務形成區別。公共空間著重交流與休閒，旅客可以依自己的步調安排活動，適合希望與同行者共享時間、享受彈性旅行體驗的客群。",
           "source": "https://hoshinoresorts.com/en/brands/",
           "aliases": [],
-          "countryCode": "JP"
+          "countryCode": "JP",
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         },
         {
           "id": "LHI-BRD-00034",
@@ -2561,13 +2578,14 @@
         {
           "id": "LHI-BRD-00254",
           "name": "OMO",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "生活風格",
+          "category": "lifestyle",
           "originalSegment": "都市觀光飯店",
           "description": "面向都市觀光旅客的飯店品牌，以探索住宿地點周邊的街區與地方生活為特色。飯店不只是休息場所，也作為認識城市的出發點，透過在地資訊及各館設計的導覽體驗，協助旅客發掘一般觀光路線之外的景點。",
           "source": "https://hoshinoresorts.com/en/brands/",
           "aliases": [],
-          "countryCode": "JP"
+          "countryCode": "JP",
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         },
         {
           "id": "LHI-BRD-00253",
@@ -2594,90 +2612,98 @@
         {
           "id": "LHI-BRD-00244",
           "name": "art’otel",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "生活風格",
+          "category": "lifestyle",
           "originalSegment": "",
           "description": "以藝術及設計為核心的生活風格住宿品牌，各間旅宿透過藝術家合作、作品展示及公共空間呈現不同創意主題。住宿體驗結合餐飲、社交與城市文化，品牌於各地的營運及合作關係須依個別飯店官方資訊確認。",
           "source": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         },
         {
           "id": "LHI-BRD-00242",
           "name": "Country Inn & Suites by Radisson",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "中階",
+          "category": "midscale",
           "originalSegment": "",
           "description": "源於北美住宿市場的品牌，以親切的接待氛圍、實用客房及套房配置服務家庭與商務旅行客群。品牌著重基本住宿便利性與日常休息需求，其現行區域品牌權利與營運企業須依不同市場的正式資料分別確認。",
           "source": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         },
         {
           "id": "LHI-BRD-00241",
           "name": "Park Inn by Radisson",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "中階",
+          "category": "midscale",
           "originalSegment": "",
           "description": "麗笙體系中著重實用住宿及旅行便利性的品牌，以色彩活潑的設計、基本客房品質及餐飲服務提供住宿選擇。主要面向商務短住與一般休閒旅客，在服務配置及住宿成本方面與高端全服務品牌有所區隔。",
           "source": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         },
         {
           "id": "LHI-BRD-00240",
           "name": "Park Plaza",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "高端",
+          "category": "premium",
           "originalSegment": "",
           "description": "以都市全服務住宿及商務休閒旅客為主要市場的飯店品牌，透過客房、餐飲及會議空間回應不同旅行需求。品牌於不同地區的營運及授權關係可能有所差異，旗下各館的設計特色與設施配置須依個別飯店確認。",
           "source": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         },
         {
           "id": "LHI-BRD-00243",
           "name": "Prize by Radisson",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "經濟",
+          "category": "economy",
           "originalSegment": "",
           "description": "源自德國的設計導向住宿概念，透過簡潔客房、鮮明色彩及精簡服務模式提供重視價格與設計的旅行客群住宿選擇。品牌著重城市短住及日常住宿效率，與麗笙旗下較完整服務的高端飯店形成不同市場定位。",
           "source": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         },
         {
           "id": "LHI-BRD-00237",
           "name": "Radisson",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "高端",
+          "category": "premium",
           "originalSegment": "",
           "description": "麗笙住宿品牌的歷史與美國旅宿發展有關，現行營運及區域品牌權利涉及不同企業體系。品牌著重舒適住宿、餐飲及旅行便利性，服務商務與休閒旅客，各地飯店的實際營運關係及住宿定位須依官方資料分別確認。",
           "source": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         },
         {
           "id": "LHI-BRD-00236",
           "name": "Radisson Blu",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "高端",
+          "category": "premium",
           "originalSegment": "",
           "description": "麗笙體系中的全服務飯店品牌，以現代住宿空間及商務休閒服務為主要特色。旗下旅宿涵蓋都市商務據點及度假目的地，透過客房、餐飲與會議設施回應多元旅客需求，並依所在地文化及建築環境發展不同設計。",
           "source": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         },
         {
           "id": "LHI-BRD-00235",
           "name": "Radisson Collection",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "奢華",
+          "category": "luxury",
           "originalSegment": "",
           "description": "麗笙旗下的高端飯店集合，著重個別旅宿的建築設計、所在地文化及住宿品質。各館透過餐飲、藝術與服務呈現不同目的地特色，並藉共同品牌網絡建立國際識別，實際設施及服務配置依個別飯店而異。",
           "source": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         },
         {
           "id": "LHI-BRD-00239",
@@ -2693,13 +2719,14 @@
         {
           "id": "LHI-BRD-00238",
           "name": "Radisson RED",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "生活風格",
+          "category": "lifestyle",
           "originalSegment": "",
           "description": "以都市文化、當代藝術及生活風格為重點的麗笙住宿品牌，透過鮮明設計與公共交流空間提供不同於傳統商務飯店的體驗。客房及餐飲設施著重實用性，面向偏好自由旅行節奏及創意環境的商務與休閒客群。",
           "source": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         }
       ]
     },
@@ -2770,13 +2797,14 @@
         {
           "id": "LHI-BRD-00249",
           "name": "SALT",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "生活風格",
+          "category": "lifestyle",
           "originalSegment": "",
           "description": "以地方文化、社區交流及較具個人特色的度假住宿為主題的旅宿品牌，與模里西斯旅宿市場具有關聯。品牌著重地方餐飲、設計及生活體驗，讓旅客透過住宿接觸目的地居民與文化，實際服務內容依各館而異。",
           "source": "https://www.saltresorts.com/",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         },
         {
           "id": "LHI-BRD-00251",
@@ -3117,15 +3145,16 @@
         {
           "id": "LHI-BRD-00276",
           "name": "Traders",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "中階",
+          "category": "midscale",
           "originalSegment": "商務住宿",
           "description": "商貿酒店為香格里拉集團旗下著重實用性的住宿品牌，據點分布於亞洲及中東的商務中心。主要面向商務及休閒旅行需求，與集團旗艦奢華住宿形成市場區隔，提供以日常旅行便利性為核心的住宿選擇。",
           "source": "https://www.shangri-la.com/group/cn/our-story/about-shangri-la",
           "aliases": [
             "Traders Hotels"
           ],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         }
       ]
     },
@@ -3420,13 +3449,14 @@
         {
           "id": "LHI-BRD-00292",
           "name": "LOTTE City Hotel",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "中階",
+          "category": "midscale",
           "originalSegment": "Business",
           "description": "樂天旗下著重城市商務住宿的酒店系列，於二十一世紀初開始發展，設有韓國及海外據點。品牌以便利住宿及現代客房服務回應商務旅行需求，與奢華及度假系列採取不同設施配置和市場定位。",
           "source": "https://app.lottehotel.com/global/en/about-lottehotel/history",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         },
         {
           "id": "LHI-BRD-00290",
@@ -3717,24 +3747,26 @@
         {
           "id": "LHI-BRD-00001",
           "name": "1 Hotels",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "奢華",
+          "category": "luxury",
           "originalSegment": "",
           "description": "以自然環境與永續理念為核心的住宿品牌，透過設計及旅宿營運呈現與自然的連結。其住宿系列為星伍德酒店旗下不同理念之一，與集團水晶工藝導向的奢華酒店及生活風格品牌形成不同的市場識別。",
           "source": "https://www.starwoodhotels.com/our-company/our-brands",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         },
         {
           "id": "LHI-BRD-00011",
           "name": "Baccarat",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "奢華",
+          "category": "luxury",
           "originalSegment": "",
           "description": "承襲法國巴卡拉水晶工藝的奢華住宿品牌，以精緻設計及細節服務呈現其住宿理念。旗下旅宿將水晶品牌的文化識別延伸至酒店體驗，與集團其他自然環境及生活風格住宿系列分別建立自身定位。",
           "source": "https://www.starwoodhotels.com/our-company/our-brands",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         },
         {
           "id": "LHI-BRD-00320",
@@ -3750,13 +3782,14 @@
         {
           "id": "LHI-BRD-00301",
           "name": "Treehouse Hotels",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "生活風格",
+          "category": "lifestyle",
           "originalSegment": "",
           "description": "星伍德酒店旗下以自在氛圍及生活風格為特色的住宿品牌，與集團其他奢華及自然環境導向的住宿系列共同構成多元旅宿體系。品牌著重不同於傳統正式酒店的住宿風格，各館設計與設施依官方資料確認。",
           "source": "https://www.starwoodhotels.com/our-company/our-brands",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         }
       ]
     },
@@ -3772,13 +3805,14 @@
         {
           "id": "LHI-BRD-00302",
           "name": "Imperial Hotel",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "奢華",
+          "category": "luxury",
           "originalSegment": "",
           "description": "帝國酒店的品牌歷史可追溯至一八九〇年東京飯店的創立，當時以接待海外訪客為重要任務。住宿事業其後拓展至不同日本目的地，旗下各館延續待客傳統與自身地方歷史，呈現日本近代飯店文化的發展。",
           "source": "https://www.imperialhotel.co.jp/en/special/brand-story",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         }
       ]
     },
@@ -3794,24 +3828,26 @@
         {
           "id": "LHI-BRD-00303",
           "name": "Palace Hotel",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "奢華",
+          "category": "luxury",
           "originalSegment": "",
           "description": "皇宮酒店是日本皇宮酒店公司旗下的住宿系列，以東京皇宮酒店等據點呈現品牌的住宿識別。與同集團禪提斯品牌分開營運及定位，個別旅宿的餐飲、設計與服務內容依各館官方資料介紹，不以企業名稱推定所有成員星級。",
           "source": "https://www.palacehotel.co.jp/",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         },
         {
           "id": "LHI-BRD-00321",
           "name": "Zentis",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "生活風格",
+          "category": "lifestyle",
           "originalSegment": "",
           "description": "禪提斯是日本皇宮酒店公司旗下的另一住宿品牌，官方目錄列有大阪堂島濱據點。品牌與集團皇宮酒店系列分別建立住宿風格，旅客可依目的地及需求選擇不同旅宿，個別飯店的服務設施與市場定位須依官方資料確認。",
           "source": "https://www.palacehotel.co.jp/",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         }
       ]
     },
@@ -3827,13 +3863,14 @@
         {
           "id": "LHI-BRD-00019",
           "name": "Chedi",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "奢華",
+          "category": "luxury",
           "originalSegment": "",
           "description": "澈笛品牌於一九九五年以普吉島首間飯店建立住宿識別，強調寧靜環境與亞洲設計理念，並依不同目的地的文化與自然條件呈現各館特色。品牌其後拓展至亞洲以外市場，延續相對私密的高端住宿體驗。",
           "source": "https://www.ghmhotels.com/en/about-ghm/company-profile/",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         }
       ]
     },
@@ -3937,13 +3974,14 @@
         {
           "id": "LHI-BRD-00073",
           "name": "Singita",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "奢華",
+          "category": "luxury",
           "originalSegment": "",
           "description": "辛吉塔以非洲自然環境中的奢華旅宿為核心，自一九九三年首間旅宿開幕以來，將住宿服務與自然保育及社區發展理念結合。旗下山林旅宿與私人別墅依不同地點提供自然探索體驗，並保有各自住宿識別。",
           "source": "https://singita.com/about/",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         }
       ]
     },
@@ -3959,13 +3997,14 @@
         {
           "id": "LHI-BRD-00305",
           "name": "&Beyond",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "奢華",
+          "category": "luxury",
           "originalSegment": "",
           "description": "以自然旅行及高端山林旅宿為核心的住宿系列，源自一九九一年成立的旅遊企業，將野生動物探索及地方保育理念融入旅程。其住宿設施與一般客製行程所使用的合作飯店須區分，個別營運關係依官方資料確認。",
           "source": "https://www.andbeyond.com/our-dream/",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         }
       ]
     },
@@ -3981,13 +4020,14 @@
         {
           "id": "LHI-BRD-00306",
           "name": "Wilderness",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "奢華",
+          "category": "luxury",
           "originalSegment": "",
           "description": "荒野住宿系列承襲一九八三年波札那自然旅行事業的歷史，透過不同自然保護區的營地及山林旅宿提供高端度假體驗。各營地依所在地景觀與野生動物環境發展個別特色，並結合企業自然保育理念。",
           "source": "https://www.wildernessdestinations.com/about/our-story",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
         }
       ]
     },
