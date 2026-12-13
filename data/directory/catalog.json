@@ -10029,15 +10029,41 @@
       "propertyId": "LHI-JAPAN-00001",
       "groupId": "LHI-GRP-00008",
       "brandId": "LHI-BRD-00031",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Existing verified official property announcement or listing, together with verified group-brand portfolio relationship; does not establish legal ownership or opening date.",
+      "sources": [
+        {
+          "url": "https://www.fourseasons.com/newopenings/",
+          "title": "Previously reviewed official property source: Four Seasons Resort and Residences Okinawa",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "Okinawa 2027"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-JAPAN-00002",
       "groupId": "LHI-GRP-00010",
       "brandId": "LHI-BRD-00090",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Existing verified official property announcement or listing, together with verified group-brand portfolio relationship; does not establish legal ownership or opening date.",
+      "sources": [
+        {
+          "url": "https://stories.hilton.com/releases/new-hilton-openings-in-2027",
+          "title": "Previously reviewed official property source: Waldorf Astoria Tokyo Nihonbashi",
+          "inspection": "PRIOR_REVIEW_UNSPECIFIED",
+          "checkedAt": "2026-12-12"
+        },
+        {
+          "url": "https://stories.hilton.com/releases/hilton-luxury-growth-in-japan-signing-of-conrad-kobe",
+          "title": "Previously reviewed official property source: Waldorf Astoria Tokyo Nihonbashi",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "Hilton神戶簽約公告再次確認2027；2027開幕展望摘要列秋季"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-JAPAN-00003",
@@ -10050,22 +10076,50 @@
       "propertyId": "LHI-JAPAN-00004",
       "groupId": "LHI-GRP-00011",
       "brandId": "LHI-BRD-00007",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Existing verified official property announcement or listing, together with verified group-brand portfolio relationship; does not establish legal ownership or opening date.",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/102725-Hyatt-Announces-Plans-for-Andaz-Hiroshima?asPDF=1",
+          "title": "Previously reviewed official property source: Andaz Hiroshima",
+          "inspection": "PRIOR_REVIEW_UNSPECIFIED",
+          "checkedAt": "2026-12-12"
+        }
+      ],
+      "lastVerified": "2026-12-12"
     },
     {
       "propertyId": "LHI-JAPAN-00005",
       "groupId": "LHI-GRP-00011",
       "brandId": "LHI-BRD-00004",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Existing verified official property announcement or listing, together with verified group-brand portfolio relationship; does not establish legal ownership or opening date.",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/Introducing_Alila_Sengokuhara_Hakone_A_Mindful_Mountain_Retreat_for_Japans_Onsen_Country",
+          "title": "Previously reviewed official property source: Alila Sengokuhara Hakone",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "Hyatt官方簽約公告列2028，日本首間Alila"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-JAPAN-00006",
       "groupId": "LHI-GRP-00002",
       "brandId": "LHI-BRD-00005",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Existing verified official property announcement or listing, together with verified group-brand portfolio relationship; does not establish legal ownership or opening date.",
+      "sources": [
+        {
+          "url": "https://www.aman.com/resorts/aman-niseko",
+          "title": "Previously reviewed official property source: Aman Niseko",
+          "inspection": "PRIOR_REVIEW_UNSPECIFIED",
+          "checkedAt": "2026-12-12"
+        }
+      ],
+      "lastVerified": "2026-12-12"
     },
     {
       "propertyId": "LHI-JAPAN-00007",
@@ -10078,8 +10132,18 @@
       "propertyId": "LHI-JAPAN-00008",
       "groupId": "LHI-GRP-00012",
       "brandId": "LHI-BRD-00064",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Existing verified official property announcement or listing, together with verified group-brand portfolio relationship; does not establish legal ownership or opening date.",
+      "sources": [
+        {
+          "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-and-gi-capital-management-break-ground-on-the-much-anticipated-regent-kyoto",
+          "title": "Previously reviewed official property source: Regent Kyoto",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "IHG 2025-05-29動工公告列2028，83間客房"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-JAPAN-00009",
@@ -10092,22 +10156,50 @@
       "propertyId": "LHI-JAPAN-00010",
       "groupId": "LHI-GRP-00024",
       "brandId": "LHI-BRD-00069",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Existing verified official property announcement or listing, together with verified group-brand portfolio relationship; does not establish legal ownership or opening date.",
+      "sources": [
+        {
+          "url": "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/rosewood-makes-its-urban-debut-in-japan-with-landmark-tokyo-opening/",
+          "title": "Previously reviewed official property source: Rosewood Tokyo",
+          "inspection": "PRIOR_REVIEW_UNSPECIFIED",
+          "checkedAt": "2026-12-12"
+        }
+      ],
+      "lastVerified": "2026-12-12"
     },
     {
       "propertyId": "LHI-JAPAN-00011",
       "groupId": "LHI-GRP-00016",
       "brandId": "LHI-BRD-00048",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Existing verified official property announcement or listing, together with verified group-brand portfolio relationship; does not establish legal ownership or opening date.",
+      "sources": [
+        {
+          "url": "https://press.mandarinoriental.com/mandarin-oriental-announces-second-japanese-location-with-a-trio-of-new-resorts-around-setouchi/?lang=eng",
+          "title": "Previously reviewed official property source: Mandarin Oriental Setouchi at Naoshima",
+          "inspection": "PRIOR_REVIEW_UNSPECIFIED",
+          "checkedAt": "2026-12-12"
+        }
+      ],
+      "lastVerified": "2026-12-12"
     },
     {
       "propertyId": "LHI-JAPAN-00012",
       "groupId": "LHI-GRP-00001",
       "brandId": "LHI-BRD-00029",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Existing verified official property announcement or listing, together with verified group-brand portfolio relationship; does not establish legal ownership or opening date.",
+      "sources": [
+        {
+          "url": "https://press.accor.com/fairmont-hotels-resorts-announces-signing-of-fairmont-niseko/?lang=eng",
+          "title": "Previously reviewed official property source: Fairmont Niseko",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "Accor 2026-07-22簽約公告列2028年初，165間客房"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-JAPAN-00013",
@@ -10120,36 +10212,97 @@
       "propertyId": "LHI-JAPAN-00014",
       "groupId": "LHI-GRP-00012",
       "brandId": "LHI-BRD-00064",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Existing verified official property announcement or listing, together with verified group-brand portfolio relationship; does not establish legal ownership or opening date.",
+      "sources": [
+        {
+          "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2025/setting-the-standard-ihg-announces-first-regent-in-a-japan-resort-location",
+          "title": "Previously reviewed official property source: Regent Karuizawa",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "IHG 2025-09-18公告列2028，新建58間住宿單位，隈研吾設計"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-JAPAN-00015",
       "groupId": "LHI-GRP-00010",
       "brandId": "LHI-BRD-00022",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Existing verified official property announcement or listing, together with verified group-brand portfolio relationship; does not establish legal ownership or opening date.",
+      "sources": [
+        {
+          "url": "https://stories.hilton.com/releases/hilton-to-expand-luxury-portfolio-in-japan-with-conrad-yokohama",
+          "title": "Previously reviewed official property source: Conrad Yokohama",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://stories.hilton.com/releases/hilton-luxury-growth-in-japan-signing-of-conrad-kobe",
+          "title": "Previously reviewed official property source: Conrad Yokohama",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "Hilton 2026年神戶簽約公告再次列橫濱2027"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-JAPAN-00016",
       "groupId": "LHI-GRP-00001",
       "brandId": "LHI-BRD-00063",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Existing verified official property announcement or listing, together with verified group-brand portfolio relationship; does not establish legal ownership or opening date.",
+      "sources": [
+        {
+          "url": "https://press.accor.com/raffles-hotels-amp-resorts-to-bring-its-legendary-service-and-enchanted-glamour-to-tokyo/?lang=eng",
+          "title": "Previously reviewed official property source: Raffles Tokyo",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "Accor 2024-07-22公告列2028，130間客房；現行工期另待追蹤"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-JAPAN-00017",
       "groupId": "LHI-GRP-00011",
       "brandId": "LHI-BRD-00058",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Existing verified official property announcement or listing, together with verified group-brand portfolio relationship; does not establish legal ownership or opening date.",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/1-26-2026-RecordPipeline",
+          "title": "Previously reviewed official property source: Park Hyatt Sapporo",
+          "inspection": "PRIOR_REVIEW_UNSPECIFIED",
+          "checkedAt": "2026-12-12"
+        },
+        {
+          "url": "https://newsroom.hyatt.com/2024-08-20-Hyatt-Announces-Plans-for-Park-Hyatt-Sapporo",
+          "title": "Previously reviewed official property source: Park Hyatt Sapporo",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-JAPAN-00018",
       "groupId": "LHI-GRP-00010",
       "brandId": "LHI-BRD-00022",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Existing verified official property announcement or listing, together with verified group-brand portfolio relationship; does not establish legal ownership or opening date.",
+      "sources": [
+        {
+          "url": "https://stories.hilton.com/releases/hilton-luxury-growth-in-japan-signing-of-conrad-kobe",
+          "title": "Previously reviewed official property source: Conrad Kobe",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "Hilton簽約公告列2030，136間客房，神戶市役所二號館重建計畫"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-KOREA-00001",
