@@ -121,15 +121,20 @@
       "Regent",
       "2027",
       "未定",
-      "https://thenewgrand.com/most-anticipated/2027/",
+      "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-prepares-for-a-landmark-year-of-regent-and-six-senses-openings",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "Previous source",
+        "https://thenewgrand.com/most-anticipated/2027/"
+      ]
+    ],
+    "progress": "2026-12-01 IHG確認2027開幕計畫",
     "risk": "",
-    "checked": "2026-12-11",
+    "checked": "2026-12-13",
     "adminDivision1": "麥加省"
   },
   {
@@ -306,21 +311,26 @@
   },
   {
     "row": [
-      "Corinthia Riyadh",
+      "Corinthia Diriyah Gate",
       "沙烏地阿拉伯",
-      "Riyadh",
+      "Diriyah",
       "Corinthia",
       "2027",
       "未定",
-      "https://theluxuryofattention.com/luxury-hotel-openings/",
+      "https://www.corinthia.com/en-gb/development/our-portfolio/",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "Previous source",
+        "https://theluxuryofattention.com/luxury-hotel-openings/"
+      ]
+    ],
+    "progress": "品牌現行開發名單確認2027年，位於Diriyah Gate",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "利雅德省"
   },
   {
@@ -672,7 +682,8 @@
     "progress": "品牌公告2026年12月開幕，保留歷史追蹤；不應計入2027–2030開幕",
     "risk": "",
     "checked": "2026-12-13",
-    "adminDivision1": "西北區"
+    "adminDivision1": "西北區",
+    "outOfScope": true
   },
   {
     "row": [
@@ -691,7 +702,8 @@
     "progress": "Condé Nast Traveler列2026年12月開幕，保留歷史追蹤",
     "risk": "",
     "checked": "2026-12-13",
-    "adminDivision1": "普馬蘭加省"
+    "adminDivision1": "普馬蘭加省",
+    "outOfScope": true
   },
   {
     "row": [
@@ -1380,6 +1392,63 @@
     "risk": "",
     "profile": "",
     "links": [],
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Regent Riyadh KAFD",
+      "沙烏地阿拉伯",
+      "Riyadh",
+      "Regent",
+      "2027",
+      "1月（2024年官方目標，最新日期待確認）",
+      "https://www.ihgplc.com/en/news-and-media/news-releases/2024/regent-and-intercontinental-hotels-to-open-in-the-king-abdullah-financial-district-kafd",
+      ""
+    ],
+    "adminDivision1": "利雅德省",
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "官方簽約公告確認開發計畫，最新工程進度待確認",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "InterContinental Riyadh KAFD",
+      "沙烏地阿拉伯",
+      "Riyadh",
+      "InterContinental",
+      "2027",
+      "1月（2024年官方目標，最新日期待確認）",
+      "https://www.ihgplc.com/en/news-and-media/news-releases/2024/regent-and-intercontinental-hotels-to-open-in-the-king-abdullah-financial-district-kafd",
+      ""
+    ],
+    "adminDivision1": "利雅德省",
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "官方簽約公告確認開發計畫，最新工程進度待確認",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Sofitel Legend Pyramids Giza",
+      "埃及",
+      "Giza",
+      "Sofitel Legend",
+      "2027",
+      "年底（官方簽約目標）",
+      "https://press.accor.com/accor-and-adtic-announce-the-signing-of-sofitel-legend-pyramids-giza-in-egypt-just-steps-away-from-the-grand-egyptian-museum/?lang=eng",
+      ""
+    ],
+    "adminDivision1": "吉薩省",
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "官方簽約公告確認開發計畫，最新工程進度待確認",
+    "risk": "",
     "checked": "2026-12-13"
   }
 ]
