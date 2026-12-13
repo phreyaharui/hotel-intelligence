@@ -44,16 +44,21 @@
       "台北信義區",
       "Park Hyatt",
       "2027",
-      "目標年，178間客房",
-      "https://www.tatlerasia.com/lifestyle/travel/taipei-xinyi-4-new-hotels-zh-hant",
+      "目標年，178間客房 · 年份待官方確認",
+      "https://www.acnnewswire.com/press-release/english/41025/taipei-sky-tower-unveils-taipei%27s-latest-mixed-use-development",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "Previous opening-date source",
+        "https://www.tatlerasia.com/lifestyle/travel/taipei-xinyi-4-new-hotels-zh-hant"
+      ]
+    ],
+    "progress": "2018-01-23 開發商正式公布品牌合作；2027目標年仍待最新官方確認",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "臺北市"
   },
   {
@@ -63,16 +68,21 @@
       "台北信義區",
       "Andaz",
       "2027",
-      "目標年，243間客房",
-      "https://www.tatlerasia.com/lifestyle/travel/taipei-xinyi-4-new-hotels-zh-hant",
+      "目標年，243間客房 · 年份待官方確認",
+      "https://www.hyatt.com/development/explore-hotels",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "Previous opening-date source",
+        "https://www.tatlerasia.com/lifestyle/travel/taipei-xinyi-4-new-hotels-zh-hant"
+      ]
+    ],
+    "progress": "Hyatt 官方開發名單確認；2027目標年仍待官方確認",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "臺北市"
   },
   {
@@ -139,16 +149,21 @@
       "高雄",
       "Hyatt Regency",
       "2027",
-      "未定",
-      "https://www.harpersbazaar.com/tw/life/trips/g74459792/2027-new-hotels-opening-in-taiwan/",
+      "未定 · 年份待官方確認",
+      "https://www.hyatt.com/development/explore-hotels/",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "Previous opening-date source",
+        "https://www.harpersbazaar.com/tw/life/trips/g74459792/2027-new-hotels-opening-in-taiwan/"
+      ]
+    ],
+    "progress": "Hyatt 官方開發名單確認；2027目標年仍待官方確認",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "高雄市"
   },
   {
