@@ -731,8 +731,8 @@
     "groupVerification": "PENDING",
     "propertyType": "奢華日式旅館",
     "openingKind": null,
-    "openingYear": 2027,
-    "timing": "2023年官方公告預計2027年；22間客房，需複查最新進度",
+    "openingYear": 2028,
+    "timing": "2026-07-31四國電力社長說明高松及直島延期至2028年，春季為開發方目標；非品牌正式新日期",
     "sources": [
       {
         "url": "https://www.thenewstays.com/journal/new-hotels-asia-2027/",
@@ -744,9 +744,25 @@
         "classification": "OFFICIAL",
         "verified": true,
         "checked": "2026-12-12"
+      },
+      {
+        "url": "https://www.ohk.co.jp/ohknews/20260731-00000006/",
+        "classification": "DEVELOPER_REPORTED",
+        "inspection": "SEARCH_EXCERPT_ONLY",
+        "verified": false,
+        "checked": "2026-12-13",
+        "observation": "出資方社長宣布延期至2028"
+      },
+      {
+        "url": "https://hotelbank.jp/area-analysis/takamatsu-foreign-brand-hotels-mandarin-oriental-setouchi-92-rooms-2028-adr-2026/",
+        "classification": "DEVELOPER_REPORTED",
+        "inspection": "SEARCH_EXCERPT_ONLY",
+        "verified": false,
+        "checked": "2026-12-13",
+        "observation": "高松及直島2028年春季目標"
       }
     ],
-    "sourceStatus": "OFFICIAL",
+    "sourceStatus": "DEVELOPER_REPORTED",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -755,7 +771,7 @@
       "lastVerified": null,
       "lastMaterialProgress": null,
       "archived": null,
-      "lastSourceReview": "2026-12-12"
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
@@ -767,6 +783,13 @@
         "event": "SOURCE_REVIEW",
         "reason": "2023年官方公告預計2027年；22間客房，需複查最新進度",
         "previousYear": 2027
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "previousVerificationStatus": "PENDING",
+        "reason": "2026-07-31四國電力社長說明高松及直島延期至2028年，春季為開發方目標；非品牌正式新日期"
       }
     ],
     "legacy": {
