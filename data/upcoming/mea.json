@@ -980,7 +980,7 @@
     "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "官方首頁搜尋摘要列2027，飯店專頁無法完整讀取",
+    "timing": "嘉佩樂官網目的地名單列Diriyah (2027)；確切日期未定",
     "sources": [
       {
         "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
@@ -1000,15 +1000,23 @@
         "verified": false,
         "checked": "2026-12-13",
         "inspection": "SEARCH_EXCERPT_ONLY"
+      },
+      {
+        "url": "https://capellahotels.com/en",
+        "classification": "OFFICIAL",
+        "inspection": "PAGE_TEXT",
+        "verified": true,
+        "checked": "2026-12-13",
+        "observation": "Diriyah (2027)"
       }
     ],
     "sourceStatus": "OFFICIAL",
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
       "archived": null,
       "lastSourceReview": "2026-12-13"
@@ -1023,6 +1031,13 @@
         "event": "SOURCE_REVIEW",
         "previousYear": 2027,
         "reason": "官方首頁搜尋摘要列2027，飯店專頁無法完整讀取"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "previousVerificationStatus": "PENDING",
+        "reason": "嘉佩樂官網目的地名單列Diriyah (2027)；確切日期未定"
       }
     ],
     "legacy": {
