@@ -17,3 +17,6 @@ BRAND_PORTFOLIO：官方品牌名單確認品牌列入集團營運或行銷體�
 
 ## 國家標籤與百科內容最低規格（2026-12-13）
 集團與品牌分別保存 originCountry（ISO 3166-1 alpha-2，未確認為 null），發源國依歷史證據判定，不以現任母公司國籍、總部或第一筆飯店資料推定；跨境或多地起源另於 origin 說明。國家欄位須有對應的 originSources（官方或可靠歷史來源）才視為完成。前端顯示繁體中文國名與代碼，未知顯示「發源國待查證」。品牌 profile 至少含 50 個漢字（Unicode Han），目標80–150字；不計品牌名稱欄、標籤、日期欄、來源欄及標點。內容須為有來源的客觀原創摘要，不以重複或無證據敘述湊字數。集團介紹亦以同等標準為目標。既有 VERIFIED 僅代表目錄資格查證，不代表內容完整；不取消既有關聯，未達規格顯示「百科待補充」，正式發布前完成內容稽核。獨立飯店仍維持原收錄界線。
+
+## 奢華集團百科及飯店聯盟擴充（使用者確認）
+集團收錄不以現有開幕追蹤紀錄為前提；全球多旅宿營運企業即使沒有新開幕計畫，仍可依證據收錄百科。新增 alliances 獨立陣列，永久 ID 為 LHI-ALL-xxxxx；networkType 區分 HOTEL_MEMBERSHIP、HOTEL_AND_RESTAURANT_MEMBERSHIP、BOOKING_COLLECTION、TRAVEL_TRADE_NETWORK、HERITAGE_NETWORK。此類項目不寫入 BRAND_PORTFOLIO 或現有 propertyLinks，不推定所有權、管理權、飯店星級或開幕資格。與集團品牌採同樣的50字、發源國來源及個別查證要求；未查證候選維持 PENDING 及 directoryEligible:false，不公開。未來如需飯店會員關聯，另建具有效期間與獨立證據的 membershipLinks，不使用品牌所有權欄位。
