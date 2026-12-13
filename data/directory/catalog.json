@@ -28,15 +28,35 @@
       "id": "LHI-GRP-00002",
       "name": "Aman Group",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "以安靜、私密的高端旅宿為起點，後續擴展至 Janu 及 ATMA。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
-      "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "officialWebsite": "https://www.aman.com/aman-group",
+      "sources": [
+        {
+          "url": "https://www.aman.com/aman-group",
+          "title": "Aman Group official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.aman.com/about-us",
+          "title": "Aman history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://careers.aman.com/",
+          "title": "Aman careers brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true
     },
     {
       "id": "LHI-GRP-00003",
@@ -70,15 +90,24 @@
       "id": "LHI-GRP-00005",
       "name": "Capella Hotel Group",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "經營 Capella 與 Patina 兩個住宿品牌。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
-      "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "officialWebsite": "https://capellahotelgroup.com/",
+      "sources": [
+        {
+          "url": "https://capellahotelgroup.com/",
+          "title": "Capella group official portfolio",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "Retrieved page snapshot approximately four months old; newer search excerpts also support portfolio."
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true
     },
     {
       "id": "LHI-GRP-00006",
@@ -112,15 +141,29 @@
       "id": "LHI-GRP-00008",
       "name": "Four Seasons",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "1961年開設首間飯店，2026年官方公告重申單一品牌策略。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
-      "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "officialWebsite": "https://www.fourseasons.com/",
+      "sources": [
+        {
+          "url": "https://www.fourseasons.com/about_four_seasons/four_seasons_history/",
+          "title": "Four Seasons history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://press.fourseasons.com/news-releases/2026/strategic-growth-and-expansion/",
+          "title": "Four Seasons single brand strategy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true
     },
     {
       "id": "LHI-GRP-00009",
@@ -267,15 +310,29 @@
       "aliases": [
         "Mandarin Oriental"
       ],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "歷史源於1963年香港 The Mandarin；1974年部分收購曼谷 The Oriental，形成雙重亞洲文化根源。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
-      "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "officialWebsite": "https://www.mandarinoriental.com/",
+      "sources": [
+        {
+          "url": "https://www.mandarinoriental.com/en/our-company",
+          "title": "Mandarin Oriental company",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.mandarinoriental.com/en/our-company/our-history",
+          "title": "Mandarin Oriental history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true
     },
     {
       "id": "LHI-GRP-00017",
@@ -397,15 +454,23 @@
       "id": "LHI-GRP-00024",
       "name": "Rosewood Hotel Group",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "旗下住宿品牌為 Rosewood 及 New World；另有健康管理概念 Asaya 與私人會所 Carlyle & Co.，後兩者不列住宿品牌。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
-      "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "officialWebsite": "https://www.rosewoodhotelgroup.com/",
+      "sources": [
+        {
+          "url": "https://www.rosewoodhotelgroup.com/",
+          "title": "Rosewood group portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true
     },
     {
       "id": "LHI-GRP-00025",
@@ -490,6 +555,35 @@
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-GRP-00029",
+      "name": "The Lux Collective",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": "https://www.theluxcollective.com/",
+      "profile": "管理模里西斯上市公司 Lux Island Resorts 旗下飯店，並經營四個不同定位的住宿品牌。",
+      "sources": [
+        {
+          "url": "https://www.theluxcollective.com/en/development/our-hotel-brands",
+          "title": "The Lux Collective official brands",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "Retrieved page snapshot approximately four months old; newer search excerpts also support portfolio."
+        },
+        {
+          "url": "https://www.theluxcollective.com/membership-terms-conditions",
+          "title": "The Lux Collective brand ownership statement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "lastVerified": "2026-12-13"
     }
   ],
   "brands": [
@@ -564,15 +658,37 @@
       "id": "LHI-BRD-00005",
       "name": "Aman",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
-      "foundingYear": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "1988年於泰國普吉島開設 Amanpuri，其後拓展至城市及度假目的地。",
+      "foundingYear": 1988,
       "origin": null,
       "headquarters": null,
       "founders": [],
-      "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "officialWebsite": "https://www.aman.com/",
+      "sources": [
+        {
+          "url": "https://www.aman.com/aman-group",
+          "title": "Aman Group official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.aman.com/about-us",
+          "title": "Aman history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://careers.aman.com/",
+          "title": "Aman careers brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "segment": "奢華",
+      "openingCoverage": "TRACKED",
+      "directoryEligible": true
     },
     {
       "id": "LHI-BRD-00006",
@@ -737,15 +853,26 @@
       "id": "LHI-BRD-00015",
       "name": "Capella",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "重視個人化服務、設計與目的地文化。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
-      "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "officialWebsite": "https://www.capellahotels.com/",
+      "sources": [
+        {
+          "url": "https://capellahotelgroup.com/",
+          "title": "Capella group official portfolio",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "Retrieved page snapshot approximately four months old; newer search excerpts also support portfolio."
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "segment": "奢華",
+      "openingCoverage": "TRACKED",
+      "directoryEligible": true
     },
     {
       "id": "LHI-BRD-00016",
@@ -1016,15 +1143,31 @@
       "id": "LHI-BRD-00031",
       "name": "Four Seasons",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
-      "foundingYear": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "以一致的品牌服務理念經營城市飯店與度假村。",
+      "foundingYear": 1961,
       "origin": null,
       "headquarters": null,
       "founders": [],
-      "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "officialWebsite": "https://www.fourseasons.com/",
+      "sources": [
+        {
+          "url": "https://www.fourseasons.com/about_four_seasons/four_seasons_history/",
+          "title": "Four Seasons history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://press.fourseasons.com/news-releases/2026/strategic-growth-and-expansion/",
+          "title": "Four Seasons single brand strategy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "segment": "奢華",
+      "openingCoverage": "TRACKED",
+      "directoryEligible": true
     },
     {
       "id": "LHI-BRD-00032",
@@ -1122,15 +1265,37 @@
       "id": "LHI-BRD-00037",
       "name": "Janu",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "Aman 的姊妹品牌，以社群連結及目的地活力為特色。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://www.aman.com/aman-group",
+          "title": "Aman Group official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.aman.com/about-us",
+          "title": "Aman history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://careers.aman.com/",
+          "title": "Aman careers brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "segment": null,
+      "openingCoverage": "TRACKED",
+      "directoryEligible": true
     },
     {
       "id": "LHI-BRD-00038",
@@ -1272,15 +1437,32 @@
       "id": "LHI-BRD-00045",
       "name": "LUX*",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "以高端度假體驗為核心。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
-      "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "officialWebsite": "https://www.luxresorts.com/",
+      "sources": [
+        {
+          "url": "https://www.theluxcollective.com/en/development/our-hotel-brands",
+          "title": "The Lux Collective official brands",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "Retrieved page snapshot approximately four months old; newer search excerpts also support portfolio."
+        },
+        {
+          "url": "https://www.theluxcollective.com/membership-terms-conditions",
+          "title": "The Lux Collective brand ownership statement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "segment": "奢華",
+      "openingCoverage": "TRACKED",
+      "directoryEligible": true
     },
     {
       "id": "LHI-BRD-00046",
@@ -1338,15 +1520,31 @@
       "id": "LHI-BRD-00048",
       "name": "Mandarin Oriental",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "以香港與曼谷兩間旗艦飯店的歷史為品牌發展基礎。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
-      "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "officialWebsite": "https://www.mandarinoriental.com/",
+      "sources": [
+        {
+          "url": "https://www.mandarinoriental.com/en/our-company",
+          "title": "Mandarin Oriental company",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.mandarinoriental.com/en/our-company/our-history",
+          "title": "Mandarin Oriental history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "segment": "奢華",
+      "openingCoverage": "TRACKED",
+      "directoryEligible": true
     },
     {
       "id": "LHI-BRD-00049",
@@ -1539,15 +1737,26 @@
       "id": "LHI-BRD-00060",
       "name": "Patina",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "集團旗下另一住宿品牌，現有旅宿包括馬爾地夫與大阪。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
-      "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "officialWebsite": "https://patinahotels.com/",
+      "sources": [
+        {
+          "url": "https://capellahotelgroup.com/",
+          "title": "Capella group official portfolio",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "Retrieved page snapshot approximately four months old; newer search excerpts also support portfolio."
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "segment": null,
+      "openingCoverage": "TRACKED",
+      "directoryEligible": true
     },
     {
       "id": "LHI-BRD-00061",
@@ -1709,15 +1918,25 @@
       "id": "LHI-BRD-00069",
       "name": "Rosewood",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "集團定位為超奢華住宿品牌。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://www.rosewoodhotelgroup.com/",
+          "title": "Rosewood group portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "segment": "Ultra-luxury",
+      "openingCoverage": "TRACKED",
+      "directoryEligible": true
     },
     {
       "id": "LHI-BRD-00070",
@@ -6000,6 +6219,159 @@
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00247",
+      "name": "ATMA",
+      "aliases": [],
+      "foundingYear": 2026,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": "2026年推出，以運動、健康管理及生活方式為核心。",
+      "segment": "超奢華",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://www.aman.com/aman-group",
+          "title": "Aman Group official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.aman.com/about-us",
+          "title": "Aman history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://careers.aman.com/",
+          "title": "Aman careers brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00248",
+      "name": "New World Hotels & Resorts",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": "集團定位為高端住宿品牌。",
+      "segment": "Upper-upscale",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://www.rosewoodhotelgroup.com/",
+          "title": "Rosewood group portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00249",
+      "name": "SALT",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": "https://www.saltresorts.com/",
+      "profile": "重視地方文化、居民連結及負責任旅遊。",
+      "segment": null,
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://www.theluxcollective.com/en/development/our-hotel-brands",
+          "title": "The Lux Collective official brands",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "Retrieved page snapshot approximately four months old; newer search excerpts also support portfolio."
+        },
+        {
+          "url": "https://www.theluxcollective.com/membership-terms-conditions",
+          "title": "The Lux Collective brand ownership statement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00250",
+      "name": "Tamassa",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": "https://www.tamassaresort.com/",
+      "profile": "以社交、歡聚及休閒度假為特色。",
+      "segment": null,
+      "openingCoverage": "DIRECTORY_ONLY",
+      "sources": [
+        {
+          "url": "https://www.theluxcollective.com/en/development/our-hotel-brands",
+          "title": "The Lux Collective official brands",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "Retrieved page snapshot approximately four months old; newer search excerpts also support portfolio."
+        },
+        {
+          "url": "https://www.theluxcollective.com/membership-terms-conditions",
+          "title": "The Lux Collective brand ownership statement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00251",
+      "name": "SOCIO",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": "https://www.sociohotels.com/",
+      "profile": "結合住宿、工作、餐飲及社交的彈性空間。",
+      "segment": null,
+      "openingCoverage": "DIRECTORY_ONLY",
+      "sources": [
+        {
+          "url": "https://www.theluxcollective.com/en/development/our-hotel-brands",
+          "title": "The Lux Collective official brands",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "Retrieved page snapshot approximately four months old; newer search excerpts also support portfolio."
+        },
+        {
+          "url": "https://www.theluxcollective.com/membership-terms-conditions",
+          "title": "The Lux Collective brand ownership statement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "lastVerified": "2026-12-13"
     }
   ],
   "relationships": [
@@ -9215,6 +9587,292 @@
       ],
       "verificationStatus": "VERIFIED",
       "regionScope": "中國及蒙古的區域管理體系"
+    },
+    {
+      "fromId": "LHI-GRP-00002",
+      "toId": "LHI-BRD-00005",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.aman.com/aman-group",
+          "title": "Aman Group official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.aman.com/about-us",
+          "title": "Aman history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://careers.aman.com/",
+          "title": "Aman careers brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00002",
+      "toId": "LHI-BRD-00037",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.aman.com/aman-group",
+          "title": "Aman Group official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.aman.com/about-us",
+          "title": "Aman history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://careers.aman.com/",
+          "title": "Aman careers brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00002",
+      "toId": "LHI-BRD-00247",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.aman.com/aman-group",
+          "title": "Aman Group official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.aman.com/about-us",
+          "title": "Aman history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://careers.aman.com/",
+          "title": "Aman careers brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00008",
+      "toId": "LHI-BRD-00031",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.fourseasons.com/about_four_seasons/four_seasons_history/",
+          "title": "Four Seasons history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://press.fourseasons.com/news-releases/2026/strategic-growth-and-expansion/",
+          "title": "Four Seasons single brand strategy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00024",
+      "toId": "LHI-BRD-00069",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.rosewoodhotelgroup.com/",
+          "title": "Rosewood group portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00024",
+      "toId": "LHI-BRD-00248",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.rosewoodhotelgroup.com/",
+          "title": "Rosewood group portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00016",
+      "toId": "LHI-BRD-00048",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.mandarinoriental.com/en/our-company",
+          "title": "Mandarin Oriental company",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.mandarinoriental.com/en/our-company/our-history",
+          "title": "Mandarin Oriental history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00005",
+      "toId": "LHI-BRD-00015",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://capellahotelgroup.com/",
+          "title": "Capella group official portfolio",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "Retrieved page snapshot approximately four months old; newer search excerpts also support portfolio."
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00005",
+      "toId": "LHI-BRD-00060",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://capellahotelgroup.com/",
+          "title": "Capella group official portfolio",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "Retrieved page snapshot approximately four months old; newer search excerpts also support portfolio."
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00029",
+      "toId": "LHI-BRD-00045",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.theluxcollective.com/en/development/our-hotel-brands",
+          "title": "The Lux Collective official brands",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "Retrieved page snapshot approximately four months old; newer search excerpts also support portfolio."
+        },
+        {
+          "url": "https://www.theluxcollective.com/membership-terms-conditions",
+          "title": "The Lux Collective brand ownership statement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00029",
+      "toId": "LHI-BRD-00249",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.theluxcollective.com/en/development/our-hotel-brands",
+          "title": "The Lux Collective official brands",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "Retrieved page snapshot approximately four months old; newer search excerpts also support portfolio."
+        },
+        {
+          "url": "https://www.theluxcollective.com/membership-terms-conditions",
+          "title": "The Lux Collective brand ownership statement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00029",
+      "toId": "LHI-BRD-00250",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.theluxcollective.com/en/development/our-hotel-brands",
+          "title": "The Lux Collective official brands",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "Retrieved page snapshot approximately four months old; newer search excerpts also support portfolio."
+        },
+        {
+          "url": "https://www.theluxcollective.com/membership-terms-conditions",
+          "title": "The Lux Collective brand ownership statement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00029",
+      "toId": "LHI-BRD-00251",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.theluxcollective.com/en/development/our-hotel-brands",
+          "title": "The Lux Collective official brands",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "Retrieved page snapshot approximately four months old; newer search excerpts also support portfolio."
+        },
+        {
+          "url": "https://www.theluxcollective.com/membership-terms-conditions",
+          "title": "The Lux Collective brand ownership statement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
     }
   ],
   "propertyLinks": [
