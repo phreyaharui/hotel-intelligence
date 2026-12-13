@@ -103,45 +103,67 @@
       "id": "LHI-GRP-00003",
       "name": "Auberge Collection",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": "以獨特自然環境、地方文化與個人化服務為核心的奢華旅宿營運體系，涵蓋海濱、山岳及城市住宿。旗下各館依建築背景及目的地特色設計住宿體驗，並保留個別旅宿名稱與服務識別。",
+      "verificationStatus": "VERIFIED",
+      "profile": "以奢華酒店及度假村為主要住宿事業的營運集合，二〇二五年九月由原度假村集合名稱改為現名，以反映事業拓展至城市及文化目的地。旗下亦包含住宅等相關業務，本站將住宿與純住宅項目分開管理。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": "https://auberge.com/",
-      "sources": [],
-      "lastVerified": null,
-      "profileVerificationStatus": "PENDING",
+      "sources": [
+        {
+          "url": "https://auberge.com/faqs/",
+          "title": "Official brand rename September 2025",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://auberge.com/about-us/",
+          "title": "Auberge corporate profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "VERIFIED",
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
       "researchTargets": [
         "https://auberge.com/"
       ],
-      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims."
+      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
+      "directoryEligible": true
     },
     {
       "id": "LHI-GRP-00004",
       "name": "Belmond",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": "以歷史飯店及具目的地特色的奢華旅宿為重要業務，並將住宿延伸至鐵路及其他旅行體驗。各館保有自身歷史與建築識別；本站百科介紹酒店營運體系，非住宿產品不納入飯店開幕統計。",
-      "foundingYear": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "自一九七六年威尼斯旅宿事業發展而來的奢華旅行企業，逐步建立跨國酒店及其他旅行體驗的營運集合。旗下飯店保留個別名稱與歷史文化，本站將其住宿業務與鐵路及船舶等旅行產品分開介紹。",
+      "foundingYear": 1976,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": "https://www.belmond.com/",
-      "sources": [],
-      "lastVerified": null,
-      "profileVerificationStatus": "PENDING",
+      "sources": [
+        {
+          "url": "https://www.belmond.com/en/about",
+          "title": "Belmond official history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "VERIFIED",
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "GB",
       "researchTargets": [
         "https://www.belmond.com/"
       ],
-      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims."
+      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
+      "directoryEligible": true
     },
     {
       "id": "LHI-GRP-00005",
@@ -1228,10 +1250,10 @@
       "id": "LHI-GRP-00038",
       "name": "Jumeirah",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": "源自杜拜的高端旅宿營運體系，以都市地標飯店與海濱度假住宿為特色，將當地待客傳統與國際奢華旅宿服務結合。旗下飯店在不同目的地呈現個別建築及休閒特色，並提供多元餐飲及住宿體驗。",
-      "profileVerificationStatus": "PENDING",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "卓美亞於一九九七年成立，二〇〇四年加入杜拜控股企業，旗下住宿涵蓋海濱度假村、城市飯店及高端住宅相關業務。其發展由中東向其他國際目的地延伸，並以各地旅宿的建築與服務建立住宿特色。",
+      "profileVerificationStatus": "VERIFIED",
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "AE",
@@ -1239,8 +1261,23 @@
       "researchTargets": [
         "https://www.jumeirah.com/"
       ],
-      "sources": [],
-      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims."
+      "sources": [
+        {
+          "url": "https://www.jumeirah.com/pt/Jumeirah-Group/About-Jumeirah/Our-Brand-Story",
+          "title": "Official founding history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.jumeirah.com/jumeirah-group/about-jumeirah",
+          "title": "Official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
+      "foundingYear": 1997,
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-GRP-00039",
@@ -1278,19 +1315,47 @@
       "id": "LHI-GRP-00040",
       "name": "Soneva",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": "以自然環境及島嶼度假體驗為核心的奢華旅宿營運體系，透過相對私密的住宿空間、餐飲及環境相關活動呈現目的地特色。品牌重視自然資源與旅宿設計之關係，各據點的服務內容依個別飯店資料確認。",
-      "profileVerificationStatus": "PENDING",
-      "originCountry": null,
-      "originSources": [],
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "索尼娃於一九九五年從馬爾地夫度假村事業起步，以減少不必要的形式及關懷自然環境的理念建立奢華住宿定位。旗下多個海島度假村提供具個別特色的住宿體驗，並持續發展其自然環境與旅宿服務相結合的概念。",
+      "profileVerificationStatus": "VERIFIED",
+      "originCountry": "MV",
+      "originSources": [
+        {
+          "url": "https://soneva.com/about-soneva/",
+          "title": "Soneva first resort and philosophy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://soneva.com/press-release/sonevas-new-chapter-introducing-bare-luxury/",
+          "title": "Official Maldives portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "proposedOriginCountry": null,
       "officialWebsite": "https://soneva.com/",
       "researchTargets": [
         "https://soneva.com/"
       ],
-      "sources": [],
-      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims."
+      "sources": [
+        {
+          "url": "https://soneva.com/about-soneva/",
+          "title": "Soneva first resort and philosophy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://soneva.com/press-release/sonevas-new-chapter-introducing-bare-luxury/",
+          "title": "Official Maldives portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
+      "foundingYear": 1995,
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-GRP-00041",
@@ -1358,10 +1423,10 @@
       "id": "LHI-GRP-00044",
       "name": "The Shilla",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": "韓國旅宿營運體系，以高端住宿、餐飲及待客服務為重要特色，並透過其他品牌回應商務及休閒旅客需求。旗下住宿品牌各有不同市場定位，品牌百科與個別飯店星級及開幕資格應分別查證。",
-      "profileVerificationStatus": "PENDING",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "新羅酒店及度假村以高端住宿事業為基礎，透過新羅酒店、新羅莫諾格蘭及新羅舒泰三個品牌形成不同住宿定位。其品牌體系涵蓋奢華旅宿、地方文化導向的生活風格酒店及較實惠的商務住宿選擇。",
+      "profileVerificationStatus": "VERIFIED",
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "KR",
@@ -1369,8 +1434,22 @@
       "researchTargets": [
         "https://www.shilla.net/"
       ],
-      "sources": [],
-      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims."
+      "sources": [
+        {
+          "url": "https://www.shillahotels.com/en/shillahotels/hub/footer/inquires/hotelDevelopment.do",
+          "title": "Official three-brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.shillahotels.com/en/shillahotels/hub/brand/index.do",
+          "title": "Official brand positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-GRP-00045",
@@ -1973,16 +2052,38 @@
     {
       "id": "LHI-BRD-00010",
       "name": "Auberge",
-      "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "aliases": [
+        "Auberge Resorts Collection",
+        "Auberge Collection"
+      ],
+      "verificationStatus": "VERIFIED",
+      "profile": "奧貝格以各具特色的奢華飯店與度假旅宿構成住宿集合，二〇二五年更新品牌名稱以呈現其從度假住宿延伸至城市文化旅宿的發展。各館保有個別名稱與所在地特色，旅客可依不同目的地選擇住宿體驗。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://auberge.com/faqs/",
+          "title": "Official brand rename September 2025",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://auberge.com/about-us/",
+          "title": "Auberge corporate profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "segment": "Luxury",
+      "openingCoverage": "PENDING"
     },
     {
       "id": "LHI-BRD-00011",
@@ -2066,15 +2167,28 @@
       "id": "LHI-BRD-00013",
       "name": "Belmond",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
-      "foundingYear": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "貝夢德的奢華旅宿集合以威尼斯飯店事業為歷史起點，涵蓋不同國家具有個別識別的住宿據點，並延伸至鐵路及其他旅行體驗。品牌百科著重飯店及度假住宿的歷史背景，不將非住宿交通產品計入飯店開幕資訊。",
+      "foundingYear": 1976,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://www.belmond.com/en/about",
+          "title": "Belmond official history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "segment": "Luxury",
+      "openingCoverage": "PENDING"
     },
     {
       "id": "LHI-BRD-00014",
@@ -11005,16 +11119,33 @@
       "id": "LHI-BRD-00272",
       "name": "Jumeirah",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "卓美亞以杜拜地標飯店及奢華度假旅宿建立國際品牌識別，一九九九年開幕的帆船酒店是其重要歷史節點。品牌涵蓋城市及海濱住宿，透過不同旅宿的建築、餐飲與服務呈現各地特色，純住宅業務另行區分。",
       "originCountry": null,
       "originSources": [],
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://www.jumeirah.com/pt/Jumeirah-Group/About-Jumeirah/Our-Brand-Story",
+          "title": "Official founding history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.jumeirah.com/jumeirah-group/about-jumeirah",
+          "title": "Official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://www.jumeirah.com/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "foundingYear": 1997,
+      "lastVerified": "2026-12-13",
+      "segment": "Luxury"
     },
     {
       "id": "LHI-BRD-00273",
@@ -11152,16 +11283,46 @@
       "id": "LHI-BRD-00277",
       "name": "Soneva",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
-      "originCountry": null,
-      "originSources": [],
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "索尼娃的歷史起於一九九五年開幕的馬爾地夫度假村，品牌強調自然環境、自在生活與去除不必要的繁複形式。旗下住宿包括不同海島度假據點，以各自環境特色呈現休閒體驗，並將關懷自然的理念融入旅宿定位。",
+      "originCountry": "MV",
+      "originSources": [
+        {
+          "url": "https://soneva.com/about-soneva/",
+          "title": "Soneva first resort and philosophy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://soneva.com/press-release/sonevas-new-chapter-introducing-bare-luxury/",
+          "title": "Official Maldives portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://soneva.com/about-soneva/",
+          "title": "Soneva first resort and philosophy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://soneva.com/press-release/sonevas-new-chapter-introducing-bare-luxury/",
+          "title": "Official Maldives portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://soneva.com/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "foundingYear": 1995,
+      "lastVerified": "2026-12-13",
+      "segment": "Luxury"
     },
     {
       "id": "LHI-BRD-00278",
@@ -11299,46 +11460,97 @@
       "id": "LHI-BRD-00286",
       "name": "The Shilla",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "新羅是集團核心高端住宿品牌，亦為其他住宿系列的品牌價值及服務傳承基礎。旗下飯店面向重視精緻住宿體驗的旅客，與集團生活風格系列及較實惠的商務住宿系列形成不同定位，供旅客依旅行需求選擇。",
       "originCountry": null,
       "originSources": [],
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://www.shillahotels.com/en/shillahotels/hub/footer/inquires/hotelDevelopment.do",
+          "title": "Official three-brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.shillahotels.com/en/shillahotels/hub/brand/index.do",
+          "title": "Official brand positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://www.shilla.net/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "foundingYear": null,
+      "lastVerified": "2026-12-13",
+      "segment": "Luxury"
     },
     {
       "id": "LHI-BRD-00287",
       "name": "Shilla Stay",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "新羅舒泰以較實惠的住宿價格提供承襲新羅品牌價值的商務住宿選擇，重視實用性與具現代感的旅行體驗。品牌與集團旗艦奢華住宿及生活風格系列採取不同市場定位，面向一般商務及休閒旅行需求。",
       "originCountry": null,
       "originSources": [],
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://www.shillahotels.com/en/shillahotels/hub/footer/inquires/hotelDevelopment.do",
+          "title": "Official three-brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.shillahotels.com/en/shillahotels/hub/brand/index.do",
+          "title": "Official brand positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://www.shilla.net/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "foundingYear": null,
+      "lastVerified": "2026-12-13",
+      "segment": "Premium business"
     },
     {
       "id": "LHI-BRD-00288",
       "name": "Shilla Monogram",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "新羅莫諾格蘭是集團以地方文化與生活風格為重點的住宿品牌，將新羅的待客傳統與各目的地特色結合。透過個別旅宿的空間及服務呈現所在地文化，與集團旗艦高端住宿及精選商務住宿系列形成區隔。",
       "originCountry": null,
       "originSources": [],
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://www.shillahotels.com/en/shillahotels/hub/footer/inquires/hotelDevelopment.do",
+          "title": "Official three-brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.shillahotels.com/en/shillahotels/hub/brand/index.do",
+          "title": "Official brand positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://www.shilla.net/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "foundingYear": null,
+      "lastVerified": "2026-12-13",
+      "segment": "Lifestyle"
     },
     {
       "id": "LHI-BRD-00289",
@@ -15703,8 +15915,15 @@
       "fromId": "LHI-GRP-00004",
       "toId": "LHI-BRD-00013",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.belmond.com/en/about",
+          "title": "Belmond official history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.belmond.com/"
       ],
@@ -15715,8 +15934,21 @@
       "fromId": "LHI-GRP-00003",
       "toId": "LHI-BRD-00010",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://auberge.com/faqs/",
+          "title": "Official brand rename September 2025",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://auberge.com/about-us/",
+          "title": "Auberge corporate profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://auberge.com/"
       ],
@@ -15783,8 +16015,21 @@
       "fromId": "LHI-GRP-00038",
       "toId": "LHI-BRD-00272",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.jumeirah.com/pt/Jumeirah-Group/About-Jumeirah/Our-Brand-Story",
+          "title": "Official founding history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.jumeirah.com/jumeirah-group/about-jumeirah",
+          "title": "Official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.jumeirah.com/"
       ],
@@ -15895,8 +16140,21 @@
       "fromId": "LHI-GRP-00040",
       "toId": "LHI-BRD-00277",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://soneva.com/about-soneva/",
+          "title": "Soneva first resort and philosophy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://soneva.com/press-release/sonevas-new-chapter-introducing-bare-luxury/",
+          "title": "Official Maldives portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://soneva.com/"
       ],
@@ -16041,8 +16299,21 @@
       "fromId": "LHI-GRP-00044",
       "toId": "LHI-BRD-00286",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.shillahotels.com/en/shillahotels/hub/footer/inquires/hotelDevelopment.do",
+          "title": "Official three-brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.shillahotels.com/en/shillahotels/hub/brand/index.do",
+          "title": "Official brand positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.shilla.net/"
       ],
@@ -16053,8 +16324,21 @@
       "fromId": "LHI-GRP-00044",
       "toId": "LHI-BRD-00287",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.shillahotels.com/en/shillahotels/hub/footer/inquires/hotelDevelopment.do",
+          "title": "Official three-brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.shillahotels.com/en/shillahotels/hub/brand/index.do",
+          "title": "Official brand positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.shilla.net/"
       ],
@@ -16065,8 +16349,21 @@
       "fromId": "LHI-GRP-00044",
       "toId": "LHI-BRD-00288",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.shillahotels.com/en/shillahotels/hub/footer/inquires/hotelDevelopment.do",
+          "title": "Official three-brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.shillahotels.com/en/shillahotels/hub/brand/index.do",
+          "title": "Official brand positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.shilla.net/"
       ],
