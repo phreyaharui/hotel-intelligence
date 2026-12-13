@@ -794,23 +794,37 @@
       "id": "LHI-GRP-00025",
       "name": "Swire Hotels",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": "太古酒店以城市精品及生活風格住宿為主要發展方向，透過不同住宿系列呈現設計、餐飲及地方文化。集團品牌名稱與架構可能隨企業策略調整，百科須依最新官方資料釐清各品牌與個別飯店之關係。",
+      "verificationStatus": "VERIFIED",
+      "profile": "太古酒店以城市精品與生活風格旅宿為核心，現有居舍及東隅兩個品牌，在香港、中國內地與美國等地發展住宿。二〇二五年十月將原居舍系列整合為統一品牌，延續個別旅宿的設計及個人化待客理念。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": "https://www.swirehotels.com/",
-      "sources": [],
-      "lastVerified": null,
-      "profileVerificationStatus": "PENDING",
+      "sources": [
+        {
+          "url": "https://www.swirehotels.com/en/our-story/who-we-are/",
+          "title": "Swire official brand list",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.swirehotels.com/en/Our-Story/Media/Press-Release/SH/2025/UH-Rebrand/",
+          "title": "Upper House launch 2025-10-15",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "VERIFIED",
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "HK",
       "researchTargets": [
         "https://www.swirehotels.com/"
       ],
-      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims."
+      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
+      "directoryEligible": true
     },
     {
       "id": "LHI-GRP-00026",
@@ -1232,10 +1246,10 @@
       "id": "LHI-GRP-00039",
       "name": "Shangri-La Group",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": "以亞洲待客文化為重要基礎的國際飯店營運集團，透過不同住宿品牌服務奢華、商務及生活風格市場。旗下酒店涵蓋城市及度假目的地，各品牌的歷史及定位應分別介紹，不以企業現址推定發源國。",
-      "profileVerificationStatus": "PENDING",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "香格里拉集團以亞洲待客文化為核心發展國際旅宿，官方品牌體系包含香格里拉、香格里拉臻選、嘉里、旅之及商貿酒店五個系列。各系列依不同住宿需求形成定位，涵蓋奢華度假、都市商務與生活風格市場。",
+      "profileVerificationStatus": "VERIFIED",
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
@@ -1243,8 +1257,22 @@
       "researchTargets": [
         "https://www.shangri-la.com/"
       ],
-      "sources": [],
-      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims."
+      "sources": [
+        {
+          "url": "https://www.shangri-la.com/group/cn/our-story/about-shangri-la",
+          "title": "Shangri-La five brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.shangri-la.com/brand/",
+          "title": "Shangri-La brand positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-GRP-00040",
@@ -1268,10 +1296,10 @@
       "id": "LHI-GRP-00041",
       "name": "Montage International",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": "源自美國的奢華旅宿營運集團，透過不同住宿品牌發展度假及都市生活風格市場。旗下旅宿以個別設計、餐飲及個人化接待呈現不同特色，品牌及住宅業務的實際範圍應依官方資料分別確認。",
-      "profileVerificationStatus": "PENDING",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "此美國旅宿企業旗下設有超奢華的蒙太奇酒店及度假村，以及當代奢華定位的彭德里酒店及度假村，兩者另有品牌住宅業務。集團透過不同品牌回應高端旅客需求，住宿與住宅業務在本站分開記錄。",
+      "profileVerificationStatus": "VERIFIED",
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
@@ -1279,8 +1307,16 @@
       "researchTargets": [
         "https://www.montage.com/"
       ],
-      "sources": [],
-      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims."
+      "sources": [
+        {
+          "url": "https://www.montage.com/press-room/montage-international-receives-investment-from-luxor-capital-group-goldman-sachs-blackrock/",
+          "title": "Montage official two-brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-GRP-00042",
@@ -3463,16 +3499,31 @@
     {
       "id": "LHI-BRD-00061",
       "name": "Pendry",
-      "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "aliases": [
+        "Pendry Hotels & Resorts"
+      ],
+      "verificationStatus": "VERIFIED",
+      "profile": "彭德里是蒙太奇國際旗下的當代奢華酒店及度假村品牌，與集團超奢華住宿系列形成不同定位。旗下亦有品牌住宅業務，百科以住宿品牌與營運體系為介紹重點，純住宅與實際提供住宿服務的旅宿分別管理。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://www.montage.com/press-room/montage-international-receives-investment-from-luxor-capital-group-goldman-sachs-blackrock/",
+          "title": "Montage official two-brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "segment": "Luxury",
+      "originCountry": null,
+      "originSources": [],
+      "openingCoverage": "PENDING"
     },
     {
       "id": "LHI-BRD-00062",
@@ -4142,16 +4193,38 @@
     {
       "id": "LHI-BRD-00084",
       "name": "Upper House",
-      "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "aliases": [
+        "The House Collective",
+        "居舍"
+      ],
+      "verificationStatus": "VERIFIED",
+      "profile": "居舍於二〇二五年十月正式整合原居舍系列，成為太古酒店的統一全球品牌。旗下香港、成都與上海據點各具地方文化及建築特色，以具個人風格的設計、親切接待及相對私密的住宿體驗建立品牌識別。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://www.swirehotels.com/en/our-story/who-we-are/",
+          "title": "Swire official brand list",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.swirehotels.com/en/Our-Story/Media/Press-Release/SH/2025/UH-Rebrand/",
+          "title": "Upper House launch 2025-10-15",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "segment": "奢華",
+      "originCountry": null,
+      "originSources": [],
+      "openingCoverage": "PENDING"
     },
     {
       "id": "LHI-BRD-00085",
@@ -10889,17 +10962,29 @@
     {
       "id": "LHI-BRD-00270",
       "name": "EAST",
-      "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
+      "aliases": [
+        "東隅"
+      ],
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "東隅酒店是太古酒店旗下的生活風格住宿品牌，在香港、北京及邁阿密設有據點。與集團另一個奢華住宿品牌形成區隔，透過餐飲及交流空間連結都市生活，面向在旅行中兼顧工作、休閒及社交需求的客群。",
       "originCountry": null,
       "originSources": [],
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://www.swirehotels.com/en/our-story/who-we-are/",
+          "title": "Swire official brand list",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://www.swirehotels.com/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "segment": "生活風格",
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00271",
@@ -10934,62 +11019,134 @@
     {
       "id": "LHI-BRD-00273",
       "name": "Shangri-La",
-      "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
+      "aliases": [
+        "香格里拉"
+      ],
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "香格里拉是集團核心奢華住宿品牌，以亞洲待客文化及服務理念為特色，旗下涵蓋城市酒店與度假村。品牌面向國際商務和休閒旅客，透過各地住宿據點呈現不同目的地文化及高端住宿體驗。",
       "originCountry": null,
       "originSources": [],
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://www.shangri-la.com/group/cn/our-story/about-shangri-la",
+          "title": "Shangri-La five brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.shangri-la.com/brand/",
+          "title": "Shangri-La brand positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://www.shangri-la.com/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "segment": "奢華",
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00274",
       "name": "Kerry Hotels",
-      "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
+      "aliases": [
+        "嘉里酒店"
+      ],
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "嘉里酒店於二〇一一年在上海與北京推出首批據點，著重飯店與所在地社區之間的連結。作為香格里拉集團的住宿系列之一，品牌面向都市商務及休閒客群，將住宿與地方生活及公共交流的理念相互結合。",
       "originCountry": null,
       "originSources": [],
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://www.shangri-la.com/group/cn/our-story/about-shangri-la",
+          "title": "Shangri-La five brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.shangri-la.com/brand/",
+          "title": "Shangri-La brand positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://www.shangri-la.com/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "segment": "高端",
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00275",
       "name": "JEN",
-      "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
+      "aliases": [
+        "JEN by Shangri-La"
+      ],
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "旅之酒店是香格里拉旗下以都市生活及設計為特色的住宿品牌，主要在亞洲交通與商務樞紐城市發展。品牌透過科技輔助、彈性空間與全天候便利服務，回應旅客探索城市及自主安排旅行節奏的需求。",
       "originCountry": null,
       "originSources": [],
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://www.shangri-la.com/group/cn/our-story/about-shangri-la",
+          "title": "Shangri-La five brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.shangri-la.com/brand/",
+          "title": "Shangri-La brand positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://www.shangri-la.com/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "segment": "生活風格",
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00276",
       "name": "Traders",
-      "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
+      "aliases": [
+        "Traders Hotels"
+      ],
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "商貿酒店為香格里拉集團旗下著重實用性的住宿品牌，據點分布於亞洲及中東的商務中心。主要面向商務及休閒旅行需求，與集團旗艦奢華住宿形成市場區隔，提供以日常旅行便利性為核心的住宿選擇。",
       "originCountry": null,
       "originSources": [],
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://www.shangri-la.com/group/cn/our-story/about-shangri-la",
+          "title": "Shangri-La five brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.shangri-la.com/brand/",
+          "title": "Shangri-La brand positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://www.shangri-la.com/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "segment": "商務住宿",
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00277",
@@ -11009,17 +11166,29 @@
     {
       "id": "LHI-BRD-00278",
       "name": "Montage",
-      "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
+      "aliases": [
+        "Montage Hotels & Resorts"
+      ],
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "蒙太奇是集團定位超奢華的酒店及度假村品牌，另發展同名高端住宅業務。品牌與集團旗下當代奢華定位的彭德里共同構成住宿系列，本站只收錄符合旅宿資格的飯店及度假村，不將純住宅案計入開幕情報。",
       "originCountry": null,
       "originSources": [],
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://www.montage.com/press-room/montage-international-receives-investment-from-luxor-capital-group-goldman-sachs-blackrock/",
+          "title": "Montage official two-brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://www.montage.com/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "segment": "Ultra-luxury",
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00279",
@@ -11440,6 +11609,28 @@
       "researchTargets": [
         "https://www.wildernessdestinations.com/"
       ]
+    },
+    {
+      "id": "LHI-BRD-00307",
+      "name": "Shangri-La Signatures",
+      "aliases": [],
+      "profile": null,
+      "profileVerificationStatus": "PENDING",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "segment": "奢華",
+      "originCountry": null,
+      "originSources": [],
+      "sources": [
+        {
+          "url": "https://www.shangri-la.com/group/cn/our-story/about-shangri-la",
+          "title": "Shangri-La five brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "openingCoverage": "PENDING"
     }
   ],
   "relationships": [
@@ -15536,8 +15727,21 @@
       "fromId": "LHI-GRP-00025",
       "toId": "LHI-BRD-00084",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.swirehotels.com/en/our-story/who-we-are/",
+          "title": "Swire official brand list",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.swirehotels.com/en/Our-Story/Media/Press-Release/SH/2025/UH-Rebrand/",
+          "title": "Upper House launch 2025-10-15",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.swirehotels.com/"
       ],
@@ -15548,8 +15752,15 @@
       "fromId": "LHI-GRP-00025",
       "toId": "LHI-BRD-00270",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.swirehotels.com/en/our-story/who-we-are/",
+          "title": "Swire official brand list",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.swirehotels.com/"
       ],
@@ -15584,8 +15795,21 @@
       "fromId": "LHI-GRP-00039",
       "toId": "LHI-BRD-00273",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.shangri-la.com/group/cn/our-story/about-shangri-la",
+          "title": "Shangri-La five brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.shangri-la.com/brand/",
+          "title": "Shangri-La brand positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.shangri-la.com/"
       ],
@@ -15596,8 +15820,21 @@
       "fromId": "LHI-GRP-00039",
       "toId": "LHI-BRD-00274",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.shangri-la.com/group/cn/our-story/about-shangri-la",
+          "title": "Shangri-La five brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.shangri-la.com/brand/",
+          "title": "Shangri-La brand positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.shangri-la.com/"
       ],
@@ -15608,8 +15845,21 @@
       "fromId": "LHI-GRP-00039",
       "toId": "LHI-BRD-00275",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.shangri-la.com/group/cn/our-story/about-shangri-la",
+          "title": "Shangri-La five brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.shangri-la.com/brand/",
+          "title": "Shangri-La brand positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.shangri-la.com/"
       ],
@@ -15620,8 +15870,21 @@
       "fromId": "LHI-GRP-00039",
       "toId": "LHI-BRD-00276",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.shangri-la.com/group/cn/our-story/about-shangri-la",
+          "title": "Shangri-La five brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.shangri-la.com/brand/",
+          "title": "Shangri-La brand positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.shangri-la.com/"
       ],
@@ -15644,8 +15907,15 @@
       "fromId": "LHI-GRP-00041",
       "toId": "LHI-BRD-00278",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.montage.com/press-room/montage-international-receives-investment-from-luxor-capital-group-goldman-sachs-blackrock/",
+          "title": "Montage official two-brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.montage.com/"
       ],
@@ -15656,8 +15926,15 @@
       "fromId": "LHI-GRP-00041",
       "toId": "LHI-BRD-00061",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.montage.com/press-room/montage-international-receives-investment-from-luxor-capital-group-goldman-sachs-blackrock/",
+          "title": "Montage official two-brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.montage.com/"
       ],
@@ -16095,6 +16372,22 @@
       ],
       "effectiveFrom": null,
       "effectiveTo": null
+    },
+    {
+      "fromId": "LHI-GRP-00039",
+      "toId": "LHI-BRD-00307",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.shangri-la.com/group/cn/our-story/about-shangri-la",
+          "title": "Shangri-La five brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     }
   ],
   "propertyLinks": [
