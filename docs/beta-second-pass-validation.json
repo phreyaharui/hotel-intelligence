@@ -53,16 +53,19 @@
     }
   ],
   "reviewedThisBatch": [
-    "LHI-TAIWAN-00003",
-    "LHI-TAIWAN-00004",
-    "LHI-TAIWAN-00005",
-    "LHI-TAIWAN-00006",
-    "LHI-TAIWAN-00007",
-    "LHI-TAIWAN-00008"
+    "LHI-TAIWAN-00010",
+    "LHI-JAPAN-00007",
+    "LHI-JAPAN-00009",
+    "LHI-KOREA-00003",
+    "LHI-KOREA-00006",
+    "LHI-KOREA-00007",
+    "LHI-KOREA-00010",
+    "LHI-KOREA-00011",
+    "LHI-KOREA-00012"
   ],
   "limitations": [
-    "Media text reviewed where available; conflicting dates and lack of direct brand confirmation retain PENDING.",
-    "Counts derived from current index; prior first-pass report retained."
+    "Second-pass evidence review does not mean final verification; unresolved date, eligibility and source conflicts retain PENDING.",
+    "Counts derived from current index."
   ],
   "reviewedSecondPassIds": [
     "LHI-TAIWAN-00001",
@@ -74,6 +77,15 @@
     "LHI-TAIWAN-00005",
     "LHI-TAIWAN-00006",
     "LHI-TAIWAN-00007",
-    "LHI-TAIWAN-00008"
+    "LHI-TAIWAN-00008",
+    "LHI-TAIWAN-00010",
+    "LHI-JAPAN-00007",
+    "LHI-JAPAN-00009",
+    "LHI-KOREA-00003",
+    "LHI-KOREA-00006",
+    "LHI-KOREA-00007",
+    "LHI-KOREA-00010",
+    "LHI-KOREA-00011",
+    "LHI-KOREA-00012"
   ]
 }
