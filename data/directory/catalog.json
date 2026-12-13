@@ -5481,15 +5481,15 @@
       "id": "LHI-BRD-00172",
       "name": "Swissôtel",
       "aliases": [],
-      "foundingYear": null,
+      "foundingYear": 1980,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "由瑞士航空與雀巢於一九八〇年共同創立，將瑞士待客文化及重視生活品質的理念融入國際飯店。品牌涵蓋城市住宿及度假村，強調舒適的空間設計、健康生活與地方特色，服務商務及休閒旅客。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
-      "segment": "Premium, Midscale & Economy",
+      "segment": "Premium",
       "openingCoverage": "PENDING",
       "sources": [
         {
@@ -5498,23 +5498,50 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://swissotel.accor.com/en/about-swissotel.html",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.swissotel.com/news/announcements/swissotel-30th-anniversary/",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": "CH",
+      "originSources": [
+        {
+          "url": "https://swissotel.accor.com/en/about-swissotel.html",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.swissotel.com/news/announcements/swissotel-30th-anniversary/",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00173",
       "name": "Pullman",
       "aliases": [],
-      "foundingYear": null,
+      "foundingYear": 2007,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "雅高於二〇〇七年推出現代鉑爾曼飯店品牌，延續歷史旅行名稱的文化意象。定位高端商務及休閒住宿，透過會議設施、餐飲及公共交流空間，回應跨城市工作與旅行需求，並融入藝術與當代設計。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
-      "segment": "Premium, Midscale & Economy",
+      "segment": "Premium",
       "openingCoverage": "PENDING",
       "sources": [
         {
@@ -5523,23 +5550,50 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://group.accor.com/en/group/our-history",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/pullman",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": "FR",
+      "originSources": [
+        {
+          "url": "https://group.accor.com/en/group/our-history",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/pullman",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00174",
       "name": "Mövenpick",
       "aliases": [],
-      "foundingYear": null,
+      "foundingYear": 1973,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "源自瑞士餐飲事業，於一九七三年正式拓展飯店業務，保留品牌對餐飲品質及親切服務的重視。旗下都市飯店及度假村服務商務與休閒客群，將飲食體驗與住宿結合，並隨不同目的地發展地方特色。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
-      "segment": "Premium, Midscale & Economy",
+      "segment": "Premium",
       "openingCoverage": "PENDING",
       "sources": [
         {
@@ -5548,9 +5602,36 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://www.swissinfo.ch/eng/business/the-man-who-made-moevenpick/31391742",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/group/our-history",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": "CH",
+      "originSources": [
+        {
+          "url": "https://www.swissinfo.ch/eng/business/the-man-who-made-moevenpick/31391742",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/group/our-history",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00175",
@@ -5561,10 +5642,10 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "美爵是雅高高端住宿體系的一員，強調以所在地文化建立飯店特色。各館透過地方料理、設計語彙及待客方式展現區域識別，涵蓋都市飯店及度假住宿，並非所有館別均採用相同的建築或服務形式。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
-      "segment": "Premium, Midscale & Economy",
+      "segment": "Premium",
       "openingCoverage": "PENDING",
       "sources": [
         {
@@ -5573,23 +5654,37 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://group.accor.com/en/news-stories/500-premium-hotels-milestone-camil-yazbeck-benoit-racle",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://umbrex.com/resources/global-hotel-brand-guide/grand-mercure/",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": null,
+      "originSources": []
     },
     {
       "id": "LHI-BRD-00176",
       "name": "Mantis",
       "aliases": [],
-      "foundingYear": null,
+      "foundingYear": 2000,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "由南非自然保育人士於二〇〇〇年創立，起點為東開普地區的生態旅遊事業。旗下旅宿包括自然保護區住宿與生態度假設施，重視野生動物保育、地方社區及環境教育，讓住宿與自然探索相互結合。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
-      "segment": "Premium, Midscale & Economy",
+      "segment": "Premium",
       "openingCoverage": "PENDING",
       "sources": [
         {
@@ -5598,23 +5693,50 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://www.mantiscollection.com/about-mantis/",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.mantiscollection.com/sustainable-travel-adventures-unearthed/",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": "ZA",
+      "originSources": [
+        {
+          "url": "https://www.mantiscollection.com/about-mantis/",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.mantiscollection.com/sustainable-travel-adventures-unearthed/",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00177",
       "name": "Art Series",
       "aliases": [],
-      "foundingYear": null,
+      "foundingYear": 2009,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "起源於澳洲墨爾本的藝術主題精品飯店，每間旅宿以一位澳洲當代藝術家為核心發展空間識別。客房及公共區域展示藝術作品，讓旅客在日常住宿中接觸地方藝術文化，並保留各間飯店獨立的設計特色。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
-      "segment": "Premium, Midscale & Economy",
+      "segment": "Premium",
       "openingCoverage": "PENDING",
       "sources": [
         {
@@ -5623,23 +5745,50 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/art-series",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://umbrex.com/resources/global-hotel-brand-guide/art-series/",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": "AU",
+      "originSources": [
+        {
+          "url": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/art-series",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://umbrex.com/resources/global-hotel-brand-guide/art-series/",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00178",
       "name": "Angsana",
       "aliases": [],
-      "foundingYear": null,
+      "foundingYear": 2000,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "悅椿由悅榕集團發展，首間度假村於二〇〇〇年在印尼民丹島開幕。品牌著重自然環境、家庭及同行旅客的共享活動，結合地方文化與身心休養體驗；與雅高的合作關係不等同於雅高全資持有。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
-      "segment": "Premium, Midscale & Economy",
+      "segment": "Premium",
       "openingCoverage": "PENDING",
       "sources": [
         {
@@ -5648,9 +5797,48 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://www.groupbanyan.com/origins",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.angsana.com/brand-story",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/angsana",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": "ID",
+      "originSources": [
+        {
+          "url": "https://www.groupbanyan.com/origins",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.angsana.com/brand-story",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/angsana",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00179",
@@ -5661,10 +5849,10 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "主要於澳洲及紐西蘭經營高端度假住宿，旅宿形式包括海濱度假村、鄉間休憩空間與城市飯店。品牌著重舒適環境及各地不同的餐飲與休閒特色，後隨曼特拉集團併購納入雅高的住宿品牌體系。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
-      "segment": "Premium, Midscale & Economy",
+      "segment": "Premium",
       "openingCoverage": "PENDING",
       "sources": [
         {
@@ -5673,23 +5861,43 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://www.accorrealtyandasset.com/about-us/our-brands/",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/group/our-history",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/peppers",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": null,
+      "originSources": []
     },
     {
       "id": "LHI-BRD-00180",
       "name": "The Sebel",
       "aliases": [],
-      "foundingYear": null,
+      "foundingYear": 1963,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "歷史可追溯至一九六三年開幕的澳洲塞貝爾飯店，現主要在澳洲及紐西蘭提供高端公寓式住宿。品牌結合住宅般的空間與飯店服務，適合家庭、商務及較長停留的旅客，並強調熟悉當地環境的服務。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
-      "segment": "Premium, Midscale & Economy",
+      "segment": "Premium",
       "openingCoverage": "PENDING",
       "sources": [
         {
@@ -5698,23 +5906,50 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://www.thesebel.com/our-story/",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.accorrealtyandasset.com/about-us/our-brands/",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": "AU",
+      "originSources": [
+        {
+          "url": "https://www.thesebel.com/our-story/",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.accorrealtyandasset.com/about-us/our-brands/",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00181",
       "name": "Handwritten Collection",
       "aliases": [],
-      "foundingYear": null,
+      "foundingYear": 2023,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "雅高於二〇二三年推出的中階獨立飯店集合，重視經營者的個人風格與旅宿自身故事。各館保留原有名稱及設計特色，藉由地方文化、建築細節與接待方式呈現個別識別，而非全面採用標準化裝潢。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
-      "segment": "Premium, Midscale & Economy",
+      "segment": "Midscale",
       "openingCoverage": "PENDING",
       "sources": [
         {
@@ -5723,23 +5958,50 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://group.accor.com/en/news-stories/handwritten-fast-growing-portfolio",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/news-stories/handwritten-collection-50-hotels",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": "FR",
+      "originSources": [
+        {
+          "url": "https://group.accor.com/en/news-stories/handwritten-fast-growing-portfolio",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/news-stories/handwritten-collection-50-hotels",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00182",
       "name": "Novotel",
       "aliases": [],
-      "foundingYear": null,
+      "foundingYear": 1967,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "諾富特首間飯店於一九六七年在法國里爾附近開幕，也是雅高旅宿事業的起點。定位中階住宿，兼顧商務與家庭旅行需求，透過實用客房、餐飲及休閒空間，提供適合不同旅行目的的住宿服務。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
-      "segment": "Premium, Midscale & Economy",
+      "segment": "Midscale",
       "openingCoverage": "PENDING",
       "sources": [
         {
@@ -5748,9 +6010,36 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://group.accor.com/en/news-stories/novotel-growth-dynamic",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/novotel",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": "FR",
+      "originSources": [
+        {
+          "url": "https://group.accor.com/en/news-stories/novotel-growth-dynamic",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/novotel",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00183",
@@ -5761,10 +6050,10 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "美居源自法國，後加入雅高集團並逐步拓展國際市場。品牌以中階飯店為定位，著重將地方飲食、文化及設計特色融入住宿服務，在維持基本舒適度與品質的同時，讓不同城市的飯店保有各自特色。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
-      "segment": "Premium, Midscale & Economy",
+      "segment": "Midscale",
       "openingCoverage": "PENDING",
       "sources": [
         {
@@ -5773,23 +6062,50 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://mercure.accor.com/en/about-mercure.html",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/group/our-history",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": "FR",
+      "originSources": [
+        {
+          "url": "https://mercure.accor.com/en/about-mercure.html",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/group/our-history",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00184",
       "name": "TRIBE",
       "aliases": [],
-      "foundingYear": null,
+      "foundingYear": 2017,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "首間飯店於二〇一七年在澳洲伯斯開幕，之後透過雅高拓展國際市場。品牌以具設計感且實用的客房、共享公共空間為重點，減少不必要的服務配置，讓重視設計及住宿價值的旅客享有中階住宿選擇。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
-      "segment": "Premium, Midscale & Economy",
+      "segment": "Midscale",
       "openingCoverage": "PENDING",
       "sources": [
         {
@@ -5798,9 +6114,36 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://tribehotels.com/en/editorials/the-founders/",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://press.accor.com/accor-launches-its-new-lifestyle-brand-tribe/?lang=eng",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": "AU",
+      "originSources": [
+        {
+          "url": "https://tribehotels.com/en/editorials/the-founders/",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://press.accor.com/accor-launches-its-new-lifestyle-brand-tribe/?lang=eng",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00185",
@@ -5811,10 +6154,10 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "曼特拉主要服務澳洲及紐西蘭的商務與休閒住宿市場，提供城市飯店、度假住宿及公寓式客房等選擇。其住宿形式適合不同停留時間與同行人數，品牌後隨曼特拉集團併購納入雅高的中階住宿體系。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
-      "segment": "Premium, Midscale & Economy",
+      "segment": "Midscale",
       "openingCoverage": "PENDING",
       "sources": [
         {
@@ -5823,9 +6166,23 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://www.accorrealtyandasset.com/about-us/our-brands/",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/group/our-history",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": null,
+      "originSources": []
     },
     {
       "id": "LHI-BRD-00186",
@@ -5861,10 +6218,10 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "源自法國的經濟型汽車旅館概念，以自駕及重視住宿成本的旅客為主要對象。品牌強調基本住宿功能與實惠價格，並透過公路旅行主題及共享空間更新住宿體驗，適合將旅宿視為旅程中短暫休息據點的客群。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
-      "segment": "Premium, Midscale & Economy",
+      "segment": "Economy",
       "openingCoverage": "DIRECTORY_ONLY",
       "sources": [
         {
@@ -5873,9 +6230,36 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/hotel-f1",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/group/our-history",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": "FR",
+      "originSources": [
+        {
+          "url": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/hotel-f1",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/group/our-history",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00188",
@@ -5886,10 +6270,10 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "以公寓式飯店為核心的中階住宿品牌，結合居家生活空間與飯店服務，提供短期旅行及較長期間停留的住宿選擇。旅客可依需求自行安排日常生活，適合商務派駐、家庭旅行及需要較高住宿自主性的客群。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
-      "segment": "Premium, Midscale & Economy",
+      "segment": "Midscale",
       "openingCoverage": "DIRECTORY_ONLY",
       "sources": [
         {
@@ -5898,23 +6282,31 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/adagio",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": null,
+      "originSources": []
     },
     {
       "id": "LHI-BRD-00189",
       "name": "ibis Styles",
       "aliases": [],
-      "foundingYear": null,
+      "foundingYear": 2011,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "由雅高原有的經濟型住宿品牌發展而來，於宜必思品牌體系整合後採用現名。各館以不同主題及色彩營造設計特色，並著重舒適客房與公共交流空間，在經濟型住宿市場提供有別於統一設計的選擇。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
-      "segment": "Premium, Midscale & Economy",
+      "segment": "Economy",
       "openingCoverage": "DIRECTORY_ONLY",
       "sources": [
         {
@@ -5923,23 +6315,62 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://ibis.accor.com/en/about-us.html",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/group/our-history",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/ibis-styles",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": "FR",
+      "originSources": [
+        {
+          "url": "https://ibis.accor.com/en/about-us.html",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/group/our-history",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/ibis-styles",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00190",
       "name": "ibis",
       "aliases": [],
-      "foundingYear": null,
+      "foundingYear": 1974,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "宜必思首間飯店於一九七四年在法國波爾多開幕，逐步形成以基本住宿品質與實惠價格為重點的經濟型旅宿網絡。品牌著重可靠的客房舒適度及方便的服務，面向商務短住與一般休閒旅行需求。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
-      "segment": "Premium, Midscale & Economy",
+      "segment": "Economy",
       "openingCoverage": "DIRECTORY_ONLY",
       "sources": [
         {
@@ -5948,23 +6379,50 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://ibis.accor.com/en/about-us.html",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/group/our-history",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": "FR",
+      "originSources": [
+        {
+          "url": "https://ibis.accor.com/en/about-us.html",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/group/our-history",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00191",
       "name": "JO&JOE",
       "aliases": [],
-      "foundingYear": null,
+      "foundingYear": 2017,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "由雅高發展的混合型住宿概念，首批旅宿源於法國，結合青年旅舍的社交氛圍與飯店住宿功能。公共空間及餐飲活動鼓勵旅客與居民交流，提供較彈性的住宿方式，面向重視價格與社交體驗的客群。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
-      "segment": "Premium, Midscale & Economy",
+      "segment": "Economy",
       "openingCoverage": "DIRECTORY_ONLY",
       "sources": [
         {
@@ -5973,23 +6431,62 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/jo-and-joe",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/group/our-history",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://hr-infos.fr/accor-lance-greet-marque-economique-ciblant-les-independants/",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": "FR",
+      "originSources": [
+        {
+          "url": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/jo-and-joe",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/group/our-history",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://hr-infos.fr/accor-lance-greet-marque-economique-ciblant-les-independants/",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00192",
       "name": "ibis budget",
       "aliases": [],
-      "foundingYear": null,
+      "foundingYear": 2011,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "前身為雅高的經濟型住宿品牌，後整合至宜必思體系並採用現名。品牌著重簡潔客房、基本舒適度與可負擔的住宿費用，減少非必要設施，適合短期停留、自駕旅遊及希望控制旅行預算的客群。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
-      "segment": "Premium, Midscale & Economy",
+      "segment": "Economy",
       "openingCoverage": "DIRECTORY_ONLY",
       "sources": [
         {
@@ -5998,23 +6495,62 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://ibis.accor.com/en/about-us.html",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/ibis-budget",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/group/our-history",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": "FR",
+      "originSources": [
+        {
+          "url": "https://ibis.accor.com/en/about-us.html",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/ibis-budget",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/group/our-history",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00193",
       "name": "greet",
       "aliases": [],
-      "foundingYear": null,
+      "foundingYear": 2019,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "雅高於二〇一九年在法國推出的經濟型飯店品牌，首間旅宿位於勃艮第地區的博訥。品牌以實用住宿、再利用家具及地方合作為特色，透過簡單餐飲與共享空間呈現社區生活，兼顧價格及環境理念。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
-      "segment": "Premium, Midscale & Economy",
+      "segment": "Economy",
       "openingCoverage": "DIRECTORY_ONLY",
       "sources": [
         {
@@ -6023,9 +6559,36 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/greet",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.businesstraveller.com/business-travel/accor-opens-first-property-under-new-brand-greet/",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": "FR",
+      "originSources": [
+        {
+          "url": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/greet",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.businesstraveller.com/business-travel/accor-opens-first-property-under-new-brand-greet/",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00194",
@@ -6036,10 +6599,10 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "以澳洲及紐西蘭度假市場為主要發展區域，提供價格相對實惠的公寓式住宿與飯店客房。住宿空間著重實用性及家庭旅行需求，適合多人同行或希望自行安排餐飲與休閒活動的旅客，現列入雅高經濟型體系。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
-      "segment": "Premium, Midscale & Economy",
+      "segment": "Economy",
       "openingCoverage": "DIRECTORY_ONLY",
       "sources": [
         {
@@ -6048,9 +6611,29 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/breakfree-hotels",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.accorrealtyandasset.com/about-us/our-brands/",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/group/our-history",
+          "title": "Brand profile or historical source",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": null,
+      "originSources": []
     },
     {
       "id": "LHI-BRD-00195",
