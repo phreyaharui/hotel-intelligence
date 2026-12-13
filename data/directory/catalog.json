@@ -436,15 +436,39 @@
       "id": "LHI-GRP-00014",
       "name": "Kerzner International",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
-      "foundingYear": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "自一九九三年發展的國際度假旅宿營運企業，旗下包含超奢華度假品牌、大型目的地度假村、健康生活住宿及特色旅宿集合。集團依不同旅行需求規劃住宿體驗，並透過各品牌的獨立定位拓展國際休閒市場。",
+      "foundingYear": 1993,
       "origin": null,
       "headquarters": null,
       "founders": [],
-      "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "officialWebsite": "https://www.kerzner.com/our-brands",
+      "sources": [
+        {
+          "url": "https://www.kerzner.com/our-brands",
+          "title": "Kerzner brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.kerznercommunications.com/section/our-brands/?lang=eng",
+          "title": "Kerzner brand descriptions",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.kerzner.com/",
+          "title": "Kerzner history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "directoryScope": "ENCYCLOPEDIA"
     },
     {
       "id": "LHI-GRP-00015",
@@ -924,6 +948,217 @@
       "lastVerified": "2026-12-13",
       "profileVerificationStatus": "PENDING",
       "profileReviewNote": "Expanded editorial draft; independent source review required."
+    },
+    {
+      "id": "LHI-GRP-00031",
+      "name": "The Hongkong and Shanghai Hotels",
+      "aliases": [
+        "HSH",
+        "香港上海大酒店"
+      ],
+      "profile": "香港上海大酒店於一八六六年在香港成立，以奢華酒店及房地產營運為主要業務，旗下半島酒店是核心住宿品牌。一九二八年香港半島開幕後，逐步向亞洲、歐洲及北美拓展，旗下酒店兼顧歷史傳承與地方設計特色。",
+      "profileVerificationStatus": "VERIFIED",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": "HK",
+      "originSources": [
+        {
+          "url": "https://www.hshgroup.com/en/about/corporate-profile",
+          "title": "HSH corporate profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.hshgroup.com/en/our-businesses/hotels/the-peninsula-hong-kong",
+          "title": "First Peninsula hotel",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "foundingYear": 1866,
+      "officialWebsite": "https://www.hshgroup.com/en/about/corporate-profile",
+      "sources": [
+        {
+          "url": "https://www.hshgroup.com/en/about/corporate-profile",
+          "title": "HSH corporate profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.hshgroup.com/en/our-businesses/hotels/the-peninsula-hong-kong",
+          "title": "First Peninsula hotel",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryScope": "ENCYCLOPEDIA",
+      "headquarters": null,
+      "founders": []
+    },
+    {
+      "id": "LHI-GRP-00032",
+      "name": "Oetker Hotels",
+      "aliases": [
+        "Oetker Collection",
+        "奧特克酒店"
+      ],
+      "profile": "奧特克家族自二十世紀二十年代參與歐洲歷史飯店事業，二〇〇八年成立酒店營運公司，將家族既有旅宿與精選合作飯店納入共同體系。集團著重具獨立歷史、建築及文化識別的奢華住宿，保留各館原有名稱與特色。",
+      "profileVerificationStatus": "VERIFIED",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "foundingYear": 2008,
+      "officialWebsite": "https://www.oetkerhotels.com/about/history/",
+      "sources": [
+        {
+          "url": "https://www.oetkerhotels.com/about/history/",
+          "title": "Oetker Hotels official history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.oetkerhotels.com/about/",
+          "title": "Oetker Hotels positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryScope": "ENCYCLOPEDIA",
+      "headquarters": null,
+      "founders": []
+    },
+    {
+      "id": "LHI-GRP-00033",
+      "name": "Maybourne",
+      "aliases": [
+        "Maybourne Hotel Group"
+      ],
+      "profile": "以倫敦歷史奢華酒店為重要基礎的國際旅宿營運集團，旗下包括克拉里奇酒店、康諾酒店及伯克利酒店等具個別識別的旅宿。集團延伸至法國及美國等市場，保留各館自身的設計、歷史故事及細緻服務傳統。",
+      "profileVerificationStatus": "VERIFIED",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "foundingYear": null,
+      "officialWebsite": "https://www.maybourne.com/en/about-us",
+      "sources": [
+        {
+          "url": "https://www.maybourne.com/en/about-us",
+          "title": "Maybourne hotel portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.maybourne.com/en/about-us/history",
+          "title": "Maybourne history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryScope": "ENCYCLOPEDIA",
+      "headquarters": null,
+      "founders": []
+    },
+    {
+      "id": "LHI-GRP-00034",
+      "name": "Rocco Forte Hotels",
+      "aliases": [],
+      "profile": "由羅科福特家族發展的奢華酒店營運體系，承襲家族在英國餐旅業的歷史，首批飯店於一九九八年在愛丁堡與佛羅倫斯開幕。旗下旅宿涵蓋歐洲歷史地標與度假村，重視個別建築、地方文化及家族式待客理念。",
+      "profileVerificationStatus": "VERIFIED",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "foundingYear": null,
+      "officialWebsite": "https://www.roccofortehotels.com/forte-family/the-rocco-forte-hotels-story/",
+      "sources": [
+        {
+          "url": "https://www.roccofortehotels.com/forte-family/the-rocco-forte-hotels-story/",
+          "title": "Rocco Forte history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.roccofortehotels.com/forte-family/history/",
+          "title": "Forte family history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryScope": "ENCYCLOPEDIA",
+      "headquarters": null,
+      "founders": []
+    },
+    {
+      "id": "LHI-GRP-00035",
+      "name": "COMO Hotels and Resorts",
+      "aliases": [
+        "COMO Hotels & Resorts"
+      ],
+      "profile": "隸屬科莫集團的高端旅宿營運體系，以都市精品飯店及自然度假村為重要住宿形式，旗下包含都會型及探索型住宿品牌。集團將設計、健康生活及目的地體驗融入旅宿業務，並依不同城市與自然環境發展個別特色。",
+      "profileVerificationStatus": "VERIFIED",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "foundingYear": null,
+      "officialWebsite": "https://www.comogroup.com/hotels-resorts/",
+      "sources": [
+        {
+          "url": "https://www.comogroup.com/hotels-resorts/",
+          "title": "COMO hotel brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.comohotels.com/about",
+          "title": "COMO brand philosophy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryScope": "ENCYCLOPEDIA",
+      "headquarters": null,
+      "founders": []
+    },
+    {
+      "id": "LHI-GRP-00036",
+      "name": "The Oberoi Group",
+      "aliases": [
+        "Oberoi Group"
+      ],
+      "profile": "以歐貝羅伊及三叉戟兩個住宿品牌發展國際旅宿事業的飯店營運集團，旗下品牌分別面向奢華與五星級住宿市場。集團透過不同品牌定位提供商務及休閒住宿選擇，並依各地飯店的文化環境建立個別旅宿特色。",
+      "profileVerificationStatus": "VERIFIED",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "foundingYear": null,
+      "officialWebsite": "https://www.oberoihotels.com/en/about-us/",
+      "sources": [
+        {
+          "url": "https://www.oberoihotels.com/en/about-us/",
+          "title": "Oberoi and Trident portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.eihltd.com/about/",
+          "title": "EIH brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryScope": "ENCYCLOPEDIA",
+      "headquarters": null,
+      "founders": []
     }
   ],
   "brands": [
@@ -1134,15 +1369,34 @@
       "id": "LHI-BRD-00009",
       "name": "Atlantis",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "以大型目的地度假村為主要住宿形式的品牌，旗下在杜拜及中國等地發展結合旅宿與休閒娛樂的設施。住宿體驗著重完整的度假目的地安排，透過不同規模的飯店及娛樂活動服務家庭與一般休閒旅行客群。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
-      "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "officialWebsite": "https://www.kerzner.com/our-brands",
+      "sources": [
+        {
+          "url": "https://www.kerzner.com/our-brands",
+          "title": "Kerzner brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.kerznercommunications.com/section/our-brands/?lang=eng",
+          "title": "Kerzner brand descriptions",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "segment": "Luxury",
+      "openingCoverage": "PENDING"
     },
     {
       "id": "LHI-BRD-00010",
@@ -2494,16 +2748,37 @@
     {
       "id": "LHI-BRD-00054",
       "name": "Oberoi",
-      "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "aliases": [
+        "Oberoi Hotels & Resorts"
+      ],
+      "verificationStatus": "VERIFIED",
+      "profile": "歐貝羅伊為集團旗下的奢華住宿品牌，透過不同國家與目的地的飯店提供高端旅宿體驗。品牌著重精緻服務及個別飯店特色，與集團旗下定位五星級的三叉戟酒店形成區隔，讓旅客依住宿需求選擇不同品牌系列。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
-      "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "officialWebsite": "https://www.oberoihotels.com/en/about-us/",
+      "sources": [
+        {
+          "url": "https://www.oberoihotels.com/en/about-us/",
+          "title": "Oberoi and Trident portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.eihltd.com/about/",
+          "title": "EIH brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "segment": "Luxury",
+      "openingCoverage": "PENDING"
     },
     {
       "id": "LHI-BRD-00055",
@@ -2523,15 +2798,34 @@
       "id": "LHI-BRD-00056",
       "name": "One&Only",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "以具獨特自然環境的超奢華度假村及私人住宅為主要特色，透過個別旅宿的設計、地方文化及細緻服務呈現目的地風貌。品牌在多個國際休閒市場發展高端住宿，著重有別於大型標準化連鎖的個人化度假體驗。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
-      "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "officialWebsite": "https://www.kerzner.com/our-brands",
+      "sources": [
+        {
+          "url": "https://www.kerzner.com/our-brands",
+          "title": "Kerzner brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.kerznercommunications.com/section/our-brands/?lang=eng",
+          "title": "Kerzner brand descriptions",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "segment": "Luxury",
+      "openingCoverage": "PENDING"
     },
     {
       "id": "LHI-BRD-00057",
@@ -9745,6 +10039,316 @@
       "originSources": [],
       "proposedOriginCountry": "JP",
       "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles."
+    },
+    {
+      "id": "LHI-BRD-00261",
+      "name": "The Peninsula",
+      "aliases": [
+        "Peninsula",
+        "半島酒店"
+      ],
+      "profile": "半島酒店始於一九二八年開幕的香港旗艦酒店，以精緻待客及個別旅宿設計建立奢華品牌識別。旗下飯店將香港上海大酒店的服務傳統與所在城市的歷史文化結合，並依不同地點發展各自的建築及住宿特色。",
+      "profileVerificationStatus": "VERIFIED",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": "HK",
+      "originSources": [
+        {
+          "url": "https://www.hshgroup.com/en/our-businesses/hotels/the-peninsula-hong-kong",
+          "title": "First Peninsula hotel",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.peninsula.com/en/global-pages/about-us",
+          "title": "Peninsula brand philosophy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "foundingYear": 1928,
+      "segment": "Luxury",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://www.hshgroup.com/en/our-businesses/hotels/the-peninsula-hong-kong",
+          "title": "First Peninsula hotel",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.peninsula.com/en/global-pages/about-us",
+          "title": "Peninsula brand philosophy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "officialWebsite": "https://www.hshgroup.com/en/our-businesses/hotels/the-peninsula-hong-kong",
+      "lastVerified": "2026-12-13",
+      "headquarters": null,
+      "founders": []
+    },
+    {
+      "id": "LHI-BRD-00262",
+      "name": "Oetker Hotels",
+      "aliases": [
+        "Oetker Collection"
+      ],
+      "profile": "以具歷史及文化特色的奢華飯店組成的住宿集合，承襲奧特克家族經營歐洲旅宿的傳統。成員酒店保留各自的建築、名稱與待客文化，透過共同管理理念延續精緻住宿服務，並將其營運體系拓展至歐洲以外的目的地。",
+      "profileVerificationStatus": "VERIFIED",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "foundingYear": 2008,
+      "segment": "Luxury collection",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://www.oetkerhotels.com/about/history/",
+          "title": "Oetker Hotels official history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.oetkerhotels.com/about/",
+          "title": "Oetker Hotels positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "officialWebsite": "https://www.oetkerhotels.com/about/history/",
+      "lastVerified": "2026-12-13",
+      "headquarters": null,
+      "founders": []
+    },
+    {
+      "id": "LHI-BRD-00263",
+      "name": "Maybourne",
+      "aliases": [
+        "Maybourne Hotel Collection"
+      ],
+      "profile": "梅博恩酒店集合以各館的個別歷史及文化識別為住宿特色，旗下既有倫敦經典地標飯店，也有現代城市與海濱旅宿。品牌透過設計、餐飲及個人化接待呈現不同目的地的風格，並不要求所有飯店採用統一名稱。",
+      "profileVerificationStatus": "VERIFIED",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "foundingYear": null,
+      "segment": "Luxury collection",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://www.maybourne.com/en/about-us",
+          "title": "Maybourne hotel portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.maybourne.com/en/about-us/history",
+          "title": "Maybourne history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "officialWebsite": "https://www.maybourne.com/en/about-us",
+      "lastVerified": "2026-12-13",
+      "headquarters": null,
+      "founders": []
+    },
+    {
+      "id": "LHI-BRD-00264",
+      "name": "Rocco Forte Hotels",
+      "aliases": [],
+      "profile": "羅科福特酒店以歐洲城市地標及度假旅宿為重要住宿特色，旗下包括倫敦布朗酒店與西西里島歷史建築改建旅宿。品牌透過個別飯店的文化背景、空間設計及身心休養服務，呈現有別於標準化連鎖的奢華住宿體驗。",
+      "profileVerificationStatus": "VERIFIED",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "foundingYear": null,
+      "segment": "Luxury",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://www.roccofortehotels.com/forte-family/the-rocco-forte-hotels-story/",
+          "title": "Rocco Forte history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.roccofortehotels.com/forte-family/history/",
+          "title": "Forte family history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "officialWebsite": "https://www.roccofortehotels.com/forte-family/the-rocco-forte-hotels-story/",
+      "lastVerified": "2026-12-13",
+      "headquarters": null,
+      "founders": []
+    },
+    {
+      "id": "LHI-BRD-00265",
+      "name": "COMO Metropolitan",
+      "aliases": [],
+      "profile": "科莫旗下的都市精品住宿品牌，承襲倫敦公園巷飯店的當代設計理念，以兼具舒適與現代感的空間呈現城市生活。住宿體驗重視設計及自在的接待氛圍，面向偏好時尚、創意文化與都市探索的高端旅行客群。",
+      "profileVerificationStatus": "VERIFIED",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "foundingYear": null,
+      "segment": "Luxury",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://www.comogroup.com/hotels-resorts/",
+          "title": "COMO hotel brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.comohotels.com/about",
+          "title": "COMO brand philosophy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "officialWebsite": "https://www.comogroup.com/hotels-resorts/",
+      "lastVerified": "2026-12-13",
+      "headquarters": null,
+      "founders": []
+    },
+    {
+      "id": "LHI-BRD-00266",
+      "name": "COMO Uma",
+      "aliases": [],
+      "profile": "科莫旗下著重探索與冒險體驗的度假旅宿品牌，以自然環境及目的地特色作為住宿安排的重要基礎。不同於集團的都市精品住宿系列，此品牌以休閒旅程及探索活動為重點，讓旅客透過旅宿深入接觸所在地的自然風貌。",
+      "profileVerificationStatus": "VERIFIED",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "foundingYear": null,
+      "segment": "Luxury",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://www.comogroup.com/hotels-resorts/",
+          "title": "COMO hotel brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.comohotels.com/about",
+          "title": "COMO brand philosophy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "officialWebsite": "https://www.comogroup.com/hotels-resorts/",
+      "lastVerified": "2026-12-13",
+      "headquarters": null,
+      "founders": []
+    },
+    {
+      "id": "LHI-BRD-00267",
+      "name": "SIRO",
+      "aliases": [],
+      "profile": "以健康生活為核心的住宿品牌，主要面向在旅行期間重視運動及身心狀態的現代旅客。品牌將健康與住宿體驗結合，與集團以私密奢華度假或大型娛樂度假為特色的其他住宿系列形成不同的市場定位及旅行選擇。",
+      "profileVerificationStatus": "VERIFIED",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "foundingYear": null,
+      "segment": "Wellness",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://www.kerzner.com/our-brands",
+          "title": "Kerzner brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.kerznercommunications.com/section/our-brands/?lang=eng",
+          "title": "Kerzner brand descriptions",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "officialWebsite": "https://www.kerzner.com/our-brands",
+      "lastVerified": "2026-12-13",
+      "headquarters": null,
+      "founders": []
+    },
+    {
+      "id": "LHI-BRD-00268",
+      "name": "Rare Finds",
+      "aliases": [],
+      "profile": "以具獨特地方文化的旅宿組成的住宿集合，著重各個目的地自身的故事及體驗。旗下飯店依所在環境發展不同文化與娛樂特色，透過共同營運體系呈現個別旅宿識別，並與集團其他度假及健康住宿品牌形成區隔。",
+      "profileVerificationStatus": "VERIFIED",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "foundingYear": null,
+      "segment": "Luxury collection",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://www.kerzner.com/our-brands",
+          "title": "Kerzner brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.kerznercommunications.com/section/our-brands/?lang=eng",
+          "title": "Kerzner brand descriptions",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "officialWebsite": "https://www.kerzner.com/our-brands",
+      "lastVerified": "2026-12-13",
+      "headquarters": null,
+      "founders": []
+    },
+    {
+      "id": "LHI-BRD-00269",
+      "name": "Trident",
+      "aliases": [
+        "Trident Hotels"
+      ],
+      "profile": "三叉戟是歐貝羅伊集團旗下定位五星級的住宿品牌，與集團旗艦奢華品牌共同構成其住宿營運體系。品牌面向需要高品質住宿的商務及休閒旅行客群，各館的實際設施、服務與住宿特色依個別飯店官方資料確認。",
+      "profileVerificationStatus": "VERIFIED",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "foundingYear": null,
+      "segment": "Five-star",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://www.oberoihotels.com/en/about-us/",
+          "title": "Oberoi and Trident portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.eihltd.com/about/",
+          "title": "EIH brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "officialWebsite": "https://www.oberoihotels.com/en/about-us/",
+      "lastVerified": "2026-12-13",
+      "headquarters": null,
+      "founders": []
     }
   ],
   "relationships": [
@@ -13544,6 +14148,270 @@
         {
           "url": "https://careers.marriott.com/brands/bulgari/",
           "title": "Marriott Bulgari brand profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "fromId": "LHI-GRP-00031",
+      "toId": "LHI-BRD-00261",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.hshgroup.com/en/our-businesses/hotels/the-peninsula-hong-kong",
+          "title": "First Peninsula hotel",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.peninsula.com/en/global-pages/about-us",
+          "title": "Peninsula brand philosophy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "fromId": "LHI-GRP-00032",
+      "toId": "LHI-BRD-00262",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.oetkerhotels.com/about/history/",
+          "title": "Oetker Hotels official history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.oetkerhotels.com/about/",
+          "title": "Oetker Hotels positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "fromId": "LHI-GRP-00033",
+      "toId": "LHI-BRD-00263",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.maybourne.com/en/about-us",
+          "title": "Maybourne hotel portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.maybourne.com/en/about-us/history",
+          "title": "Maybourne history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "fromId": "LHI-GRP-00034",
+      "toId": "LHI-BRD-00264",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.roccofortehotels.com/forte-family/the-rocco-forte-hotels-story/",
+          "title": "Rocco Forte history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.roccofortehotels.com/forte-family/history/",
+          "title": "Forte family history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "fromId": "LHI-GRP-00035",
+      "toId": "LHI-BRD-00265",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.comogroup.com/hotels-resorts/",
+          "title": "COMO hotel brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.comohotels.com/about",
+          "title": "COMO brand philosophy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "fromId": "LHI-GRP-00035",
+      "toId": "LHI-BRD-00266",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.comogroup.com/hotels-resorts/",
+          "title": "COMO hotel brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.comohotels.com/about",
+          "title": "COMO brand philosophy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "fromId": "LHI-GRP-00014",
+      "toId": "LHI-BRD-00056",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.kerzner.com/our-brands",
+          "title": "Kerzner brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.kerznercommunications.com/section/our-brands/?lang=eng",
+          "title": "Kerzner brand descriptions",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "fromId": "LHI-GRP-00014",
+      "toId": "LHI-BRD-00009",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.kerzner.com/our-brands",
+          "title": "Kerzner brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.kerznercommunications.com/section/our-brands/?lang=eng",
+          "title": "Kerzner brand descriptions",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "fromId": "LHI-GRP-00014",
+      "toId": "LHI-BRD-00267",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.kerzner.com/our-brands",
+          "title": "Kerzner brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.kerznercommunications.com/section/our-brands/?lang=eng",
+          "title": "Kerzner brand descriptions",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "fromId": "LHI-GRP-00014",
+      "toId": "LHI-BRD-00268",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.kerzner.com/our-brands",
+          "title": "Kerzner brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.kerznercommunications.com/section/our-brands/?lang=eng",
+          "title": "Kerzner brand descriptions",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "fromId": "LHI-GRP-00036",
+      "toId": "LHI-BRD-00054",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.oberoihotels.com/en/about-us/",
+          "title": "Oberoi and Trident portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.eihltd.com/about/",
+          "title": "EIH brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "fromId": "LHI-GRP-00036",
+      "toId": "LHI-BRD-00269",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.oberoihotels.com/en/about-us/",
+          "title": "Oberoi and Trident portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.eihltd.com/about/",
+          "title": "EIH brand portfolio",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
