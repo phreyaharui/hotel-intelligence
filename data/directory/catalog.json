@@ -526,8 +526,8 @@
       ],
       "verificationStatus": "VERIFIED",
       "profile": "源自日本輕井澤的旅宿營運集團，以地方文化及日式待客服務為核心，經營六個住宿品牌及其他特色旅宿。",
-      "foundingYear": null,
-      "origin": "日本輕井澤",
+      "foundingYear": 1914,
+      "origin": "日本長野縣輕井澤",
       "headquarters": null,
       "founders": [],
       "officialWebsite": "https://hoshinoresorts.com/en/brands/",
@@ -546,7 +546,16 @@
         }
       ],
       "lastVerified": "2026-12-13",
-      "directoryEligible": true
+      "directoryEligible": true,
+      "originCountry": "JP",
+      "originSources": [
+        {
+          "url": "https://hoshinoresorts.com/en/aboutus/",
+          "title": "Official company origin",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-GRP-00027",
@@ -741,9 +750,9 @@
       "name": "Aman",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": "1988年於泰國普吉島開設 Amanpuri，其後拓展至城市及度假目的地。",
+      "profile": "品牌始於一九八八年在泰國普吉島開幕的安縵普瑞，以安靜私密的住宿環境、低調設計與地方文化為核心。其旅宿由海濱及自然度假目的地逐步拓展至東京、紐約等城市，並延伸至住宅及生活風格領域。",
       "foundingYear": 1988,
-      "origin": null,
+      "origin": "泰國普吉島",
       "headquarters": null,
       "founders": [],
       "officialWebsite": "https://www.aman.com/",
@@ -756,7 +765,7 @@
         },
         {
           "url": "https://www.aman.com/about-us",
-          "title": "Aman history",
+          "title": "Official brand history or profile",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         },
@@ -765,12 +774,33 @@
           "title": "Aman careers brand portfolio",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.aman.com/sustainability",
+          "title": "Official brand history or profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "segment": "奢華",
       "openingCoverage": "TRACKED",
-      "directoryEligible": true
+      "directoryEligible": true,
+      "originCountry": "TH",
+      "originSources": [
+        {
+          "url": "https://www.aman.com/about-us",
+          "title": "Official brand history or profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.aman.com/sustainability",
+          "title": "Official brand history or profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00006",
@@ -1300,16 +1330,16 @@
       "name": "HOSHINOYA",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": "以地方歷史、文化及自然環境為核心的奢華旅宿。",
+      "profile": "星野集團的奢華旅宿品牌，從日本輕井澤發展而來，將所在地的自然環境、歷史及生活文化融入住宿設計。各地飯店保有不同的空間特色，服務與活動著重深入體驗目的地，而非複製統一的飯店形式。",
       "foundingYear": null,
-      "origin": null,
+      "origin": "日本輕井澤",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
       "sources": [
         {
           "url": "https://hoshinoresorts.com/en/brands/",
-          "title": "Hoshino Resorts official brands",
+          "title": "Official brand history or profile",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         },
@@ -1318,12 +1348,33 @@
           "title": "Hoshino Resorts company overview",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://hoshinoresorts.com/en/aboutus/history/",
+          "title": "Official brand history or profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "segment": "奢華旅宿",
       "openingCoverage": "TRACKED",
-      "directoryEligible": true
+      "directoryEligible": true,
+      "originCountry": "JP",
+      "originSources": [
+        {
+          "url": "https://hoshinoresorts.com/en/brands/",
+          "title": "Official brand history or profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://hoshinoresorts.com/en/aboutus/history/",
+          "title": "Official brand history or profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00035",
@@ -1380,7 +1431,7 @@
       "name": "Janu",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": "Aman 的姊妹品牌，以社群連結及目的地活力為特色。",
+      "profile": "安縵集團於二〇二〇年推出的姊妹品牌，名稱源自梵文中靈魂的概念。與安縵著重安靜私密的住宿方式相比，品牌更強調人際交流、共享體驗與身心平衡，結合飯店、住宅及生活風格服務發展不同的奢華旅宿模式。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
@@ -1389,13 +1440,13 @@
       "sources": [
         {
           "url": "https://www.aman.com/aman-group",
-          "title": "Aman Group official portfolio",
+          "title": "Official brand history or profile",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         },
         {
           "url": "https://www.aman.com/about-us",
-          "title": "Aman history",
+          "title": "Official brand history or profile",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         },
@@ -1409,7 +1460,9 @@
       "lastVerified": "2026-12-13",
       "segment": null,
       "openingCoverage": "TRACKED",
-      "directoryEligible": true
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": []
     },
     {
       "id": "LHI-BRD-00038",
@@ -2215,16 +2268,16 @@
         "Langham"
       ],
       "verificationStatus": "VERIFIED",
-      "profile": "延續倫敦旗艦飯店的英式傳統，定位為集團奢華品牌。",
+      "profile": "品牌歷史可追溯至一八六五年開幕的倫敦朗廷飯店，現為朗廷酒店集團的旗艦奢華品牌。以英式待客傳統為基礎，結合精緻服務及各地城市特色，在國際主要門戶城市發展飯店與度假住宿。",
       "foundingYear": 1865,
-      "origin": null,
+      "origin": "英國倫敦",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
       "sources": [
         {
           "url": "https://www.langhamhospitalitygroup.com/en/brands/",
-          "title": "Langham Hospitality Group official brands",
+          "title": "Official brand history or profile",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         },
@@ -2236,7 +2289,7 @@
         },
         {
           "url": "https://www.langhamhospitalitygroup.com/en/media/latest-news/xiamen-seaworld/",
-          "title": "Langham heritage: London flagship opened 1865",
+          "title": "Official brand history or profile",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
@@ -2244,7 +2297,22 @@
       "lastVerified": "2026-12-13",
       "segment": "奢華",
       "openingCoverage": "TRACKED",
-      "directoryEligible": true
+      "directoryEligible": true,
+      "originCountry": "GB",
+      "originSources": [
+        {
+          "url": "https://www.langhamhospitalitygroup.com/en/brands/",
+          "title": "Official brand history or profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.langhamhospitalitygroup.com/en/media/latest-news/xiamen-seaworld/",
+          "title": "Official brand history or profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00079",
@@ -6381,13 +6449,13 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": "2026年推出，以運動、健康管理及生活方式為核心。",
+      "profile": "安縵集團新推出的超奢華生活風格品牌，結合運動設施、進階健康管理、營養導向餐飲及建築設計。品牌將住宿延伸至日常生活與運動表現，透過整合不同服務，為重視健康及積極生活方式的旅客提供另一種旅宿選擇。",
       "segment": "超奢華",
       "openingCoverage": "PENDING",
       "sources": [
         {
           "url": "https://www.aman.com/aman-group",
-          "title": "Aman Group official portfolio",
+          "title": "Official brand history or profile",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         },
@@ -6402,11 +6470,19 @@
           "title": "Aman careers brand portfolio",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.aman.com/",
+          "title": "Official brand history or profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": null,
+      "originSources": []
     },
     {
       "id": "LHI-BRD-00248",
@@ -6530,17 +6606,17 @@
       "name": "KAI",
       "aliases": [],
       "foundingYear": null,
-      "origin": null,
+      "origin": "日本",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
       "segment": "溫泉旅館",
       "openingCoverage": "PENDING",
-      "profile": "融合傳統日式旅館、地方工藝及季節料理的溫泉旅宿。",
+      "profile": "以日本溫泉旅館為基礎的住宿品牌，將傳統旅館文化與現代住宿舒適度結合。各館透過地方工藝、季節性會席料理、溫泉及在地文化活動呈現區域特色，適合希望深入了解日本不同地方生活方式的旅客。",
       "sources": [
         {
           "url": "https://hoshinoresorts.com/en/brands/",
-          "title": "Hoshino Resorts official brands",
+          "title": "Official brand history or profile",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         },
@@ -6549,28 +6625,49 @@
           "title": "Hoshino Resorts company overview",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://hoshinoresorts.com/en/aboutus/history/",
+          "title": "Official brand history or profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "directoryEligible": true,
-      "verificationStatus": "VERIFIED"
+      "verificationStatus": "VERIFIED",
+      "originCountry": "JP",
+      "originSources": [
+        {
+          "url": "https://hoshinoresorts.com/en/brands/",
+          "title": "Official brand history or profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://hoshinoresorts.com/en/aboutus/history/",
+          "title": "Official brand history or profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00253",
       "name": "RISONARE",
       "aliases": [],
       "foundingYear": null,
-      "origin": null,
+      "origin": "日本",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
       "segment": "度假飯店",
       "openingCoverage": "PENDING",
-      "profile": "以地方飲食文化及自然環境為特色的度假住宿。",
+      "profile": "星野集團以地方飲食文化為核心的度假飯店品牌，藉由各地自然景觀及當地食材發展住宿體驗。品牌著重在度假期間探索目的地，透過餐飲及依各館環境規劃的活動，呈現不同地區的風土與休閒特色。",
       "sources": [
         {
           "url": "https://hoshinoresorts.com/en/brands/",
-          "title": "Hoshino Resorts official brands",
+          "title": "Official brand history or profile",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         },
@@ -6579,28 +6676,49 @@
           "title": "Hoshino Resorts company overview",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://hoshinoresorts.com/en/aboutus/history/",
+          "title": "Official brand history or profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "directoryEligible": true,
-      "verificationStatus": "VERIFIED"
+      "verificationStatus": "VERIFIED",
+      "originCountry": "JP",
+      "originSources": [
+        {
+          "url": "https://hoshinoresorts.com/en/brands/",
+          "title": "Official brand history or profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://hoshinoresorts.com/en/aboutus/history/",
+          "title": "Official brand history or profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00254",
       "name": "OMO",
       "aliases": [],
       "foundingYear": null,
-      "origin": null,
+      "origin": "日本",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
       "segment": "都市觀光飯店",
       "openingCoverage": "DIRECTORY_ONLY",
-      "profile": "以探索城市及鄰近街區為主題的住宿品牌。",
+      "profile": "面向都市觀光旅客的飯店品牌，以探索住宿地點周邊的街區與地方生活為特色。飯店不只是休息場所，也作為認識城市的出發點，透過在地資訊及各館設計的導覽體驗，協助旅客發掘一般觀光路線之外的景點。",
       "sources": [
         {
           "url": "https://hoshinoresorts.com/en/brands/",
-          "title": "Hoshino Resorts official brands",
+          "title": "Official brand history or profile",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         },
@@ -6609,28 +6727,49 @@
           "title": "Hoshino Resorts company overview",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://hoshinoresorts.com/en/aboutus/history/",
+          "title": "Official brand history or profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "directoryEligible": true,
-      "verificationStatus": "VERIFIED"
+      "verificationStatus": "VERIFIED",
+      "originCountry": "JP",
+      "originSources": [
+        {
+          "url": "https://hoshinoresorts.com/en/brands/",
+          "title": "Official brand history or profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://hoshinoresorts.com/en/aboutus/history/",
+          "title": "Official brand history or profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00255",
       "name": "BEB",
       "aliases": [],
       "foundingYear": null,
-      "origin": null,
+      "origin": "日本",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
       "segment": "休閒住宿",
       "openingCoverage": "DIRECTORY_ONLY",
-      "profile": "著重朋友同行及自在休閒的住宿體驗。",
+      "profile": "以朋友結伴旅行及輕鬆自在的住宿方式為主題的品牌，與傳統正式飯店服務形成區別。公共空間著重交流與休閒，旅客可以依自己的步調安排活動，適合希望與同行者共享時間、享受彈性旅行體驗的客群。",
       "sources": [
         {
           "url": "https://hoshinoresorts.com/en/brands/",
-          "title": "Hoshino Resorts official brands",
+          "title": "Official brand history or profile",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         },
@@ -6639,28 +6778,49 @@
           "title": "Hoshino Resorts company overview",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://hoshinoresorts.com/en/aboutus/history/",
+          "title": "Official brand history or profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "directoryEligible": true,
-      "verificationStatus": "VERIFIED"
+      "verificationStatus": "VERIFIED",
+      "originCountry": "JP",
+      "originSources": [
+        {
+          "url": "https://hoshinoresorts.com/en/brands/",
+          "title": "Official brand history or profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://hoshinoresorts.com/en/aboutus/history/",
+          "title": "Official brand history or profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00256",
       "name": "LUCY",
       "aliases": [],
       "foundingYear": null,
-      "origin": null,
+      "origin": "日本",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
       "segment": "山岳旅宿",
       "openingCoverage": "DIRECTORY_ONLY",
-      "profile": "提供登山及山岳活動旅客舒適住宿的品牌。",
+      "profile": "星野集團於二〇二五年公布的山岳住宿品牌，以改善登山旅客的住宿舒適度為出發點。品牌將山岳觀光與自然體驗結合，透過適合戶外活動的住宿環境，降低旅客探索山林時對傳統山屋住宿條件的顧慮。",
       "sources": [
         {
           "url": "https://hoshinoresorts.com/en/brands/",
-          "title": "Hoshino Resorts official brands",
+          "title": "Official brand history or profile",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         },
@@ -6669,28 +6829,49 @@
           "title": "Hoshino Resorts company overview",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://hoshinoresorts.com/en/news/04/2025/171487/",
+          "title": "Official brand history or profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "directoryEligible": true,
-      "verificationStatus": "VERIFIED"
+      "verificationStatus": "VERIFIED",
+      "originCountry": "JP",
+      "originSources": [
+        {
+          "url": "https://hoshinoresorts.com/en/brands/",
+          "title": "Official brand history or profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://hoshinoresorts.com/en/news/04/2025/171487/",
+          "title": "Official brand history or profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00257",
       "name": "Cordis",
       "aliases": [],
       "foundingYear": null,
-      "origin": null,
+      "origin": "香港",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
       "segment": "五星級",
       "openingCoverage": "TRACKED",
-      "profile": "現代五星級飯店及度假村品牌，名稱源於拉丁文的心。",
+      "profile": "二〇一五年於香港創立的五星級飯店品牌，名稱取自拉丁文中代表心的詞語。品牌強調與所在地社區的連結及親切服務，除都市飯店外亦拓展度假村，並透過地方藝術及永續相關計畫發展不同旅宿體驗。",
       "sources": [
         {
           "url": "https://www.langhamhospitalitygroup.com/en/brands/",
-          "title": "Langham Hospitality Group official brands",
+          "title": "Official brand history or profile",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         },
@@ -6699,11 +6880,32 @@
           "title": "Langham official corporate and brand portfolio",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.langhamhospitalitygroup.com/en/media/latest-news/global-art-showcase-celebrates-anniversary-and-growth-of-cordis-brand/",
+          "title": "Official brand history or profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "directoryEligible": true,
-      "verificationStatus": "VERIFIED"
+      "verificationStatus": "VERIFIED",
+      "originCountry": "HK",
+      "originSources": [
+        {
+          "url": "https://www.langhamhospitalitygroup.com/en/brands/",
+          "title": "Official brand history or profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.langhamhospitalitygroup.com/en/media/latest-news/global-art-showcase-celebrates-anniversary-and-growth-of-cordis-brand/",
+          "title": "Official brand history or profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00258",
@@ -6716,11 +6918,11 @@
       "officialWebsite": null,
       "segment": "生活風格",
       "openingCoverage": "PENDING",
-      "profile": "結合旅宿、文化、社會影響及身心健康的品牌。",
+      "profile": "以文化交流及社會參與為核心的生活風格旅宿品牌，將住宿與藝術、社區活動及身心健康概念結合。相較於傳統奢華飯店的服務模式，品牌更注重公共空間所形成的交流機會，目前在香港及華盛頓設有旅宿。",
       "sources": [
         {
           "url": "https://www.langhamhospitalitygroup.com/en/brands/",
-          "title": "Langham Hospitality Group official brands",
+          "title": "Official brand history or profile",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         },
@@ -6729,28 +6931,36 @@
           "title": "Langham official corporate and brand portfolio",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.langhamhospitalitygroup.com/en/about-us/parent-company/",
+          "title": "Official brand history or profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "directoryEligible": true,
-      "verificationStatus": "VERIFIED"
+      "verificationStatus": "VERIFIED",
+      "originCountry": null,
+      "originSources": []
     },
     {
       "id": "LHI-BRD-00259",
       "name": "Ying’nFlo",
       "aliases": [],
       "foundingYear": 2022,
-      "origin": null,
+      "origin": "香港灣仔",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
       "segment": "精選服務",
       "openingCoverage": "DIRECTORY_ONLY",
-      "profile": "2022年推出的精選服務品牌，著重自在生活與旅行。",
+      "profile": "朗廷集團於二〇二二年推出的精選服務飯店品牌，首間概念飯店位於香港灣仔。以較簡化的飯店服務及輕鬆的住宿方式回應不同旅行需求，並在香港之外拓展中國內地市場，與集團旗艦奢華品牌形成區隔。",
       "sources": [
         {
           "url": "https://www.langhamhospitalitygroup.com/en/brands/",
-          "title": "Langham Hospitality Group official brands",
+          "title": "Official brand history or profile",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         },
@@ -6765,11 +6975,32 @@
           "title": "Ying’nFlo official profile",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.langhamhospitalitygroup.com/en/media/latest-news/langham-hospitality-group-signs-deal-for-new-yingnflo-in-admiralty-hong-kong/",
+          "title": "Official brand history or profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "directoryEligible": true,
-      "verificationStatus": "VERIFIED"
+      "verificationStatus": "VERIFIED",
+      "originCountry": "HK",
+      "originSources": [
+        {
+          "url": "https://www.langhamhospitalitygroup.com/en/brands/",
+          "title": "Official brand history or profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.langhamhospitalitygroup.com/en/media/latest-news/langham-hospitality-group-signs-deal-for-new-yingnflo-in-admiralty-hong-kong/",
+          "title": "Official brand history or profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00260",
