@@ -1167,5 +1167,201 @@
     "progress": "",
     "risk": "",
     "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Park Hyatt Lisbon",
+      "葡萄牙",
+      "里斯本",
+      "Park Hyatt",
+      "2030",
+      "官方目標年",
+      "https://newsroom.hyatt.com/parkhyattlisbon",
+      "歷史建築改建"
+    ],
+    "adminDivision1": "里斯本區",
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "官方確認開發計畫",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Park Hyatt Comporta",
+      "葡萄牙",
+      "Comporta",
+      "Park Hyatt",
+      "2029",
+      "58間客房及套房、6棟別墅",
+      "https://newsroom.hyatt.com/parkhyattcomporta",
+      ""
+    ],
+    "adminDivision1": "塞圖巴爾區",
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "官方確認開發計畫",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Six Senses Comporta",
+      "葡萄牙",
+      "Comporta",
+      "Six Senses",
+      "2028",
+      "官方目標年",
+      "https://www.ihgplc.com/en/news-and-media/news-releases/2025/a-natural-haven-on-portugals-blue-coast-six-senses-comporta-unveils-masterplan-for-new-resort-spa",
+      ""
+    ],
+    "adminDivision1": "塞圖巴爾區",
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "官方確認開發計畫",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Nobu Hotel Monte Rei",
+      "葡萄牙",
+      "Monte Rei",
+      "Nobu",
+      "2029",
+      "2027預計動工",
+      "https://www.nobuhotels.com/hotel-collection/algarve/",
+      ""
+    ],
+    "adminDivision1": "法魯區",
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "官方確認開發計畫",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Nobu Hotel Lisbon",
+      "葡萄牙",
+      "里斯本",
+      "Nobu",
+      "TBA",
+      "未定",
+      "https://www.nobuhotels.com/hotel-collection/",
+      ""
+    ],
+    "adminDivision1": "里斯本區",
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "官方確認開發計畫",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Nobu Hotel Sofia",
+      "保加利亞",
+      "索菲亞",
+      "Nobu",
+      "TBA",
+      "未定",
+      "https://www.nobuhotels.com/hotel-collection/sofia/",
+      "歷史建築改建"
+    ],
+    "adminDivision1": "索菲亞市州",
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "官方確認開發計畫",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Nobu Hotel Varna",
+      "保加利亞",
+      "瓦爾納",
+      "Nobu",
+      "TBA",
+      "未定",
+      "https://www.nobuhotels.com/hotel-collection/",
+      ""
+    ],
+    "adminDivision1": "瓦爾納州",
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "官方確認開發計畫",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Corinthia Lake Como",
+      "義大利",
+      "Menaggio",
+      "Corinthia",
+      "2028",
+      "年底 · 58間",
+      "https://www.corinthia.com/en-gb/lake-como/",
+      ""
+    ],
+    "adminDivision1": "倫巴底大區",
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "官方確認開發計畫",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Corinthia Oasis",
+      "馬爾他",
+      "Mellieħa",
+      "Corinthia",
+      "2028",
+      "官方目標年",
+      "https://www.corinthia.com/en-gb/development/our-portfolio/",
+      "原址重建"
+    ],
+    "adminDivision1": "北部區",
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "官方確認開發計畫",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Mandarin Oriental Gellert, Budapest",
+      "匈牙利",
+      "布達佩斯",
+      "Mandarin Oriental",
+      "2028",
+      "最新媒體報導，原官方目標2027",
+      "https://press.mandarinoriental.com/mandarin-oriental-announces-a-new-project-in-budapest-hungary",
+      "品牌轉換"
+    ],
+    "adminDivision1": "布達佩斯",
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "Updated opening estimate",
+        "https://wincwire.com/mandarin-oriental-cortina-budapest-reopenings/"
+      ]
+    ],
+    "progress": "2026-11產業媒體報導更新至2028；原業主公告2027",
+    "risk": "",
+    "checked": "2026-12-13",
+    "formerName": "Gellért Hotel"
   }
 ]
