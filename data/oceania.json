@@ -65,15 +65,16 @@
       "2027",
       "未定",
       "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
-      ""
+      "品牌轉換"
     ],
     "official": true,
     "profile": "",
     "links": [],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
-    "adminDivision1": "新南威爾斯州"
+    "checked": "2026-12-13",
+    "adminDivision1": "新南威爾斯州",
+    "formerName": "Emirates One&Only Wolgan Valley"
   },
   {
     "row": [
@@ -164,5 +165,125 @@
     "risk": "",
     "checked": "2026-12-12",
     "adminDivision1": "奧塔哥大區"
+  },
+  {
+    "row": [
+      "JW Marriott Fiji Resort & Spa",
+      "斐濟",
+      "Denarau Island",
+      "JW Marriott",
+      "2027",
+      "2月",
+      "https://www.marriott.com/en-us/destinations/fiji.mi",
+      "品牌轉換"
+    ],
+    "adminDivision1": "西部大區",
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "官方確認開發計畫；開幕時間依來源標註",
+    "risk": "",
+    "checked": "2026-12-13",
+    "formerName": "The Westin Denarau Island Resort & Spa"
+  },
+  {
+    "row": [
+      "COMO The Carter",
+      "澳洲",
+      "墨爾本",
+      "COMO",
+      "2028",
+      "年初 · 102間",
+      "https://de87ve0y4m3tc.cloudfront.net/comohotels.com-2459770069/cms/pressroom/press_release_como_hotels_and_resorts_announced_as_the_hotel_operator_for_landmark_melbourne_development.pdf",
+      ""
+    ],
+    "adminDivision1": "維多利亞州",
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "官方確認開發計畫；開幕時間依來源標註",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "InterContinental Barossa Resort & Spa",
+      "澳洲",
+      "Barossa",
+      "InterContinental",
+      "2028",
+      "150間 · 原簽約目標",
+      "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-fills-the-luxury-gap-in-the-barossa",
+      ""
+    ],
+    "adminDivision1": "南澳州",
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "官方確認開發計畫；開幕時間依來源標註",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "InterContinental Parramatta",
+      "澳洲",
+      "Parramatta",
+      "InterContinental",
+      "2028",
+      "媒體目標年",
+      "https://www.newhotels.io/destinations/australia/upcoming",
+      ""
+    ],
+    "adminDivision1": "新南威爾斯州",
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "原官方簽約公告",
+        "https://www.ihgplc.com/en/news-and-media/news-releases/2021/intercontinental-parramatta-to-become-greater-western-sydneys-home-of-luxury-travel"
+      ]
+    ],
+    "progress": "官方確認開發計畫；開幕時間依來源標註",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Kimpton Hotel Teneriffe",
+      "澳洲",
+      "布里斯本",
+      "Kimpton",
+      "2028",
+      "155間 · 媒體目標",
+      "https://www.newhotels.io/destinations/australia/upcoming",
+      ""
+    ],
+    "adminDivision1": "昆士蘭州",
+    "official": false,
+    "profile": "",
+    "links": [],
+    "progress": "媒體情報，正式日期及開發進度待確認",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Four Seasons Hotel Melbourne",
+      "澳洲",
+      "墨爾本",
+      "Four Seasons",
+      "TBA",
+      "未定",
+      "https://saostay.com/hotel-openings/country/australia",
+      ""
+    ],
+    "adminDivision1": "維多利亞州",
+    "official": false,
+    "profile": "",
+    "links": [],
+    "progress": "媒體情報，正式日期及開發進度待確認",
+    "risk": "",
+    "checked": "2026-12-13"
   }
 ]
