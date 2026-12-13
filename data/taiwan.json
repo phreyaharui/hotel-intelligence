@@ -24,16 +24,25 @@
       "台南",
       "Signia Hilton",
       "2027",
-      "上半年 · 344間",
-      "https://hospitalityasiamedia.com/news/hilton-luxury-outlines-2027-hotel-openings-across-asia",
+      "344間；月份待確認",
+      "https://stories.hilton.com/apac/releases/hilton-luxury-sets-the-stage-for-2027",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "查證來源",
+        "https://stories.hilton.com/apac/releases/hilton-luxury-sets-the-stage-for-2027"
+      ],
+      [
+        "原來源",
+        "https://hospitalityasiamedia.com/news/hilton-luxury-outlines-2027-hotel-openings-across-asia"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12"
+    "checked": "2026-12-13"
   },
   {
     "row": [
@@ -42,16 +51,25 @@
       "台北信義區",
       "Park Hyatt",
       "2027",
-      "目標年，178間客房",
-      "https://www.tatlerasia.com/lifestyle/travel/taipei-xinyi-4-new-hotels-zh-hant",
+      "媒體目標；舊官方公告2026",
+      "https://newsroom.hyatt.com/news-releases?item=124568",
       ""
     ],
     "official": false,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "查證來源",
+        "https://newsroom.hyatt.com/news-releases?item=124568"
+      ],
+      [
+        "原來源",
+        "https://www.tatlerasia.com/lifestyle/travel/taipei-xinyi-4-new-hotels-zh-hant"
+      ]
+    ],
     "progress": "",
-    "risk": "",
-    "checked": "2026-12-12"
+    "risk": "開幕時程仍待確認",
+    "checked": "2026-12-13"
   },
   {
     "row": [
@@ -60,16 +78,21 @@
       "台北信義區",
       "Andaz",
       "2027",
-      "目標年，243間客房",
+      "媒體目標；品牌新日期待確認",
       "https://www.tatlerasia.com/lifestyle/travel/taipei-xinyi-4-new-hotels-zh-hant",
       ""
     ],
     "official": false,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "查證來源",
+        "https://www.tatlerasia.com/lifestyle/travel/taipei-xinyi-4-new-hotels-zh-hant"
+      ]
+    ],
     "progress": "",
-    "risk": "",
-    "checked": "2026-12-12"
+    "risk": "開幕時程仍待確認",
+    "checked": "2026-12-13"
   },
   {
     "row": [
@@ -149,17 +172,22 @@
       "台灣",
       "屏東墾丁",
       "Capella",
-      "TBA",
-      "2027或之後",
+      "2027",
+      "173間；媒體預估",
       "https://saostay.com/hotel-openings/country/taiwan",
       ""
     ],
     "official": false,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "查證來源",
+        "https://saostay.com/hotel-openings/country/taiwan"
+      ]
+    ],
     "progress": "",
-    "risk": "",
-    "checked": "2026-12-12"
+    "risk": "開幕時程仍待確認",
+    "checked": "2026-12-13"
   },
   {
     "row": [
@@ -174,10 +202,15 @@
     ],
     "official": false,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "查證來源",
+        "https://twtv.jp/taipei/new-hotels-taipei-2027/"
+      ]
+    ],
     "progress": "",
-    "risk": "",
-    "checked": "2026-12-12"
+    "risk": "開幕時程仍待確認",
+    "checked": "2026-12-13"
   },
   {
     "row": [
