@@ -166,7 +166,7 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": null,
-    "timing": "品牌確認韓國為未來目的地；城市、日期未公布。濟州報導可能屬同一計畫，暫不獨立計數。",
+    "timing": "韓國目的地仍待具體城市、地址及日期的品牌直接確認；第三方曾列釜山，不另建重複紀錄。",
     "sources": [
       {
         "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
@@ -184,6 +184,14 @@
         "classification": "OFFICIAL",
         "verified": true,
         "checked": "2026-12-12"
+      },
+      {
+        "url": "https://www.sophibee.com/travel/turks-caicos-and-beyond-exploring-janu-amans-soulful-sister-brand-and-its-new-destinations/",
+        "classification": "MEDIA_REPORTED",
+        "inspection": "SEARCH_EXCERPT_ONLY",
+        "observation": "列Busan，尚待官方確認",
+        "verified": false,
+        "checked": "2026-12-13"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -195,7 +203,7 @@
       "lastVerified": null,
       "lastMaterialProgress": null,
       "archived": null,
-      "lastSourceReview": "2026-12-12"
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
@@ -213,6 +221,13 @@
         "event": "SOURCE_REVIEW",
         "reason": "品牌確認韓國為未來目的地；城市、日期未公布。濟州報導可能屬同一計畫，暫不獨立計數。",
         "previousYear": null
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": null,
+        "previousVerificationStatus": "PENDING",
+        "reason": "韓國目的地仍待具體城市、地址及日期的品牌直接確認；第三方曾列釜山，不另建重複紀錄。"
       }
     ],
     "legacy": {
@@ -329,7 +344,7 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2029,
-    "timing": "媒體報導2024年委託經營簽約，預計2029年；五星級定位待確認",
+    "timing": "2024年委託經營簽約報導列2029年；未取得近期開幕公告，五星級資格尚待確認。",
     "sources": [
       {
         "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654455#page=3",
@@ -339,8 +354,10 @@
       {
         "url": "https://www.news1.kr/industry/hotel-tourism/5626479",
         "classification": "MEDIA_REPORTED",
-        "verified": true,
-        "checked": "2026-12-12"
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_ONLY",
+        "observation": "2024簽約及2029目標"
       },
       {
         "url": "https://www.etnews.com/20241210000239",
@@ -358,7 +375,7 @@
       "lastVerified": null,
       "lastMaterialProgress": null,
       "archived": null,
-      "lastSourceReview": "2026-12-12"
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
@@ -370,6 +387,13 @@
         "event": "SOURCE_REVIEW",
         "reason": "媒體報導2024年委託經營簽約，預計2029年；五星級定位待確認",
         "previousYear": 2029
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2029,
+        "previousVerificationStatus": "PENDING",
+        "reason": "2024年委託經營簽約報導列2029年；未取得近期開幕公告，五星級資格尚待確認。"
       }
     ],
     "legacy": {
@@ -401,9 +425,9 @@
     "group": "Aman Group",
     "groupVerification": "VERIFIED",
     "propertyType": "飯店",
-    "openingKind": null,
+    "openingKind": "NEW_BUILD",
     "openingYear": null,
-    "timing": "Aman集團官網確認Aman Seoul為未來飯店，2030年僅媒體預估",
+    "timing": "Aman及新世界地產官方專頁確認清潭洞複合開發案，包括飯店、住宅及會員俱樂部；未公布開幕日期。",
     "sources": [
       {
         "url": "https://www.sentv.co.kr/article/view/sentv202609280109?d=pc",
@@ -427,6 +451,22 @@
         "classification": "OFFICIAL",
         "verified": true,
         "checked": "2026-12-12"
+      },
+      {
+        "url": "https://www.aman.com/aman-seoul",
+        "classification": "OFFICIAL",
+        "inspection": "PAGE_TEXT",
+        "observation": "正式飯店專頁",
+        "verified": true,
+        "checked": "2026-12-13"
+      },
+      {
+        "url": "https://www.shinsegaeproperty.com/en/propertysad/business/aman.do",
+        "classification": "DEVELOPER_REPORTED",
+        "inspection": "PAGE_TEXT",
+        "observation": "清潭洞複合開發",
+        "verified": true,
+        "checked": "2026-12-13"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -438,7 +478,7 @@
       "lastVerified": null,
       "lastMaterialProgress": null,
       "archived": null,
-      "lastSourceReview": "2026-12-12"
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
@@ -456,6 +496,13 @@
         "event": "SOURCE_REVIEW",
         "reason": "Aman集團官網確認Aman Seoul為未來飯店，2030年僅媒體預估",
         "previousYear": 2030
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": null,
+        "previousVerificationStatus": "PENDING",
+        "reason": "Aman及新世界地產官方專頁確認清潭洞複合開發案，包括飯店、住宅及會員俱樂部；未公布開幕日期。"
       }
     ],
     "legacy": {
@@ -563,7 +610,7 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2031,
-    "timing": "開發方宣布優先協商品牌，目標2031年；非正式品牌簽約確認且超出年度範圍",
+    "timing": "2025年4月開發方宣布麗思卡爾頓為優先協商對象，2026年8月媒體仍描述為優先協商；2031目標，超出年度範圍。",
     "sources": [
       {
         "url": "https://www.standardabroad.com/city/seoul/articles/where-to-stay-in-seoul",
@@ -573,8 +620,18 @@
       {
         "url": "https://www.yna.co.kr/view/AKR20250421044000008",
         "classification": "DEVELOPER_REPORTED",
-        "verified": true,
-        "checked": "2026-12-12"
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_ONLY",
+        "observation": "優先協商與2031目標"
+      },
+      {
+        "url": "https://en.fnnews.com/news/202608201430469136",
+        "classification": "MEDIA_REPORTED",
+        "inspection": "SEARCH_EXCERPT_ONLY",
+        "observation": "仍為優先協商",
+        "verified": false,
+        "checked": "2026-12-13"
       }
     ],
     "sourceStatus": "DEVELOPER_REPORTED",
@@ -586,7 +643,7 @@
       "lastVerified": null,
       "lastMaterialProgress": null,
       "archived": null,
-      "lastSourceReview": "2026-12-12"
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
@@ -598,6 +655,13 @@
         "event": "SOURCE_REVIEW",
         "reason": "開發方宣布優先協商品牌，目標2031年；非正式品牌簽約確認且超出年度範圍",
         "previousYear": null
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2031,
+        "previousVerificationStatus": "PENDING",
+        "reason": "2025年4月開發方宣布麗思卡爾頓為優先協商對象，2026年8月媒體仍描述為優先協商；2031目標，超出年度範圍。"
       }
     ],
     "legacy": {
@@ -630,9 +694,9 @@
     "group": "IHG Hotels & Resorts",
     "groupVerification": "PENDING",
     "propertyType": null,
-    "openingKind": null,
+    "openingKind": "NEW_BUILD",
     "openingYear": null,
-    "timing": "IHG早期公告原訂2025年；未確認現行開幕時間及營運狀態",
+    "timing": "2026-09-17地方媒體報導CJ大韓通運獲選為施工優先協商對象；開幕日期未確認，不沿用2025舊目標。",
     "sources": [
       {
         "url": "https://file.alphasquare.co.kr/media/pdfs/market-report/%EA%B8%B0%ED%83%80%EC%9D%B4%EB%AF%B820260115%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.#page=10",
@@ -644,9 +708,17 @@
         "classification": "OFFICIAL",
         "verified": true,
         "checked": "2026-12-12"
+      },
+      {
+        "url": "https://m.newspic.kr/view.html?cp=l1NnR32T&nid=2026091716531261906&pn=695",
+        "classification": "MEDIA_REPORTED",
+        "inspection": "SEARCH_EXCERPT_ONLY",
+        "observation": "2026-09施工協商",
+        "verified": false,
+        "checked": "2026-12-13"
       }
     ],
-    "sourceStatus": "OFFICIAL",
+    "sourceStatus": "MEDIA_REPORTED",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -655,7 +727,7 @@
       "lastVerified": null,
       "lastMaterialProgress": null,
       "archived": null,
-      "lastSourceReview": "2026-12-12"
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
@@ -667,6 +739,13 @@
         "event": "SOURCE_REVIEW",
         "reason": "IHG早期公告原訂2025年；未確認現行開幕時間及營運狀態",
         "previousYear": 2027
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": null,
+        "previousVerificationStatus": "PENDING",
+        "reason": "2026-09-17地方媒體報導CJ大韓通運獲選為施工優先協商對象；開幕日期未確認，不沿用2025舊目標。"
       }
     ],
     "legacy": {
@@ -698,9 +777,9 @@
     "group": "Marriott International",
     "groupVerification": "PENDING",
     "propertyType": null,
-    "openingKind": null,
+    "openingKind": "NEW_BUILD",
     "openingYear": null,
-    "timing": "開發案目標2029年完工；2026年11月報導仍待許可後動工，飯店開幕年度待確認",
+    "timing": "2026-12-10 Herald Business報導預計2027年3月動工，2029為觀光開發案完工目標而非飯店開幕日。",
     "sources": [
       {
         "url": "https://chanveler.github.io/industry-notes/%EC%97%AC%ED%96%89/05_%EC%97%AC%ED%96%89_%ED%98%B8%ED%85%94%EA%B3%BC%EB%A0%8C%ED%84%B0%EC%B9%B4",
@@ -718,6 +797,22 @@
         "classification": "DEVELOPER_REPORTED",
         "verified": true,
         "checked": "2026-12-12"
+      },
+      {
+        "url": "https://biz.heraldcorp.com/article/10965879",
+        "classification": "DEVELOPER_REPORTED",
+        "inspection": "PAGE_TEXT",
+        "observation": "2026-12-10工程進度報導",
+        "verified": true,
+        "checked": "2026-12-13"
+      },
+      {
+        "url": "https://www.yna.co.kr/view/AKR20260320043100008",
+        "classification": "DEVELOPER_REPORTED",
+        "inspection": "SEARCH_EXCERPT_ONLY",
+        "observation": "2026年3月飯店營運合作",
+        "verified": false,
+        "checked": "2026-12-13"
       }
     ],
     "sourceStatus": "DEVELOPER_REPORTED",
@@ -729,7 +824,7 @@
       "lastVerified": null,
       "lastMaterialProgress": null,
       "archived": null,
-      "lastSourceReview": "2026-12-12"
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
@@ -741,6 +836,13 @@
         "event": "SOURCE_REVIEW",
         "reason": "開發案目標2029年完工；2026年11月報導仍待許可後動工，飯店開幕年度待確認",
         "previousYear": 2029
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": null,
+        "previousVerificationStatus": "PENDING",
+        "reason": "2026-12-10 Herald Business報導預計2027年3月動工，2029為觀光開發案完工目標而非飯店開幕日。"
       }
     ],
     "legacy": {
