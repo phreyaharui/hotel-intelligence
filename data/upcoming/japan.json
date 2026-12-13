@@ -69,6 +69,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Okinawa",
+    "adminArea1Zh": "沖繩縣",
+    "adminArea1Type": "Prefecture",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "沖繩"
     }
   },
   {
@@ -151,6 +160,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Tokyo",
+    "adminArea1Zh": "東京都",
+    "adminArea1Type": "Metropolis",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "東京"
     }
   },
   {
@@ -225,6 +243,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Nara",
+    "adminArea1Zh": "奈良縣",
+    "adminArea1Type": "Prefecture",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "明日香"
     }
   },
   {
@@ -299,6 +326,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Hiroshima",
+    "adminArea1Zh": "廣島縣",
+    "adminArea1Type": "Prefecture",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "廣島"
     }
   },
   {
@@ -375,6 +411,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Kanagawa",
+    "adminArea1Zh": "神奈川縣",
+    "adminArea1Type": "Prefecture",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "箱根"
     }
   },
   {
@@ -443,6 +488,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Hokkaido",
+    "adminArea1Zh": "北海道",
+    "adminArea1Type": "Prefecture",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "二世谷"
     }
   },
   {
@@ -548,6 +602,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Tokyo",
+    "adminArea1Zh": "東京都",
+    "adminArea1Type": "Metropolis",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "東京"
     }
   },
   {
@@ -630,6 +693,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Kyoto",
+    "adminArea1Zh": "京都府",
+    "adminArea1Type": "Prefecture",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "京都"
     }
   },
   {
@@ -707,6 +779,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Tokyo",
+    "adminArea1Zh": "東京都",
+    "adminArea1Type": "Metropolis",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "東京"
     }
   },
   {
@@ -775,6 +856,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Tokyo",
+    "adminArea1Zh": "東京都",
+    "adminArea1Type": "Metropolis",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "東京"
     }
   },
   {
@@ -866,6 +956,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Kagawa",
+    "adminArea1Zh": "香川縣",
+    "adminArea1Type": "Prefecture",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "直島"
     }
   },
   {
@@ -942,6 +1041,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Hokkaido",
+    "adminArea1Zh": "北海道",
+    "adminArea1Type": "Prefecture",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "二世谷"
     }
   },
   {
@@ -1016,6 +1124,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Hokkaido",
+    "adminArea1Zh": "北海道",
+    "adminArea1Type": "Prefecture",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "札幌"
     }
   },
   {
@@ -1070,7 +1187,16 @@
         "reason": "IHG 2025-09-18公告列2028，新建58間住宿單位，隈研吾設計"
       }
     ],
-    "legacy": null
+    "legacy": null,
+    "adminArea1": "Nagano",
+    "adminArea1Zh": "長野縣",
+    "adminArea1Type": "Prefecture",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "輕井澤"
+    }
   },
   {
     "id": "LHI-JAPAN-00015",
@@ -1131,7 +1257,16 @@
         "reason": "Hilton 2026年神戶簽約公告再次列橫濱2027"
       }
     ],
-    "legacy": null
+    "legacy": null,
+    "adminArea1": "Kanagawa",
+    "adminArea1Zh": "神奈川縣",
+    "adminArea1Type": "Prefecture",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "橫濱"
+    }
   },
   {
     "id": "LHI-JAPAN-00016",
@@ -1185,7 +1320,16 @@
         "reason": "Accor 2024-07-22公告列2028，130間客房；現行工期另待追蹤"
       }
     ],
-    "legacy": null
+    "legacy": null,
+    "adminArea1": "Tokyo",
+    "adminArea1Zh": "東京都",
+    "adminArea1Type": "Metropolis",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "東京"
+    }
   },
   {
     "id": "LHI-JAPAN-00017",
@@ -1238,7 +1382,16 @@
         "reason": "重新讀取品牌簽約公告全文，預計年度2029"
       }
     ],
-    "legacy": null
+    "legacy": null,
+    "adminArea1": "Hokkaido",
+    "adminArea1Zh": "北海道",
+    "adminArea1Type": "Prefecture",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "札幌"
+    }
   },
   {
     "id": "LHI-JAPAN-00018",
@@ -1292,6 +1445,15 @@
         "reason": "Hilton簽約公告列2030，136間客房，神戶市役所二號館重建計畫"
       }
     ],
-    "legacy": null
+    "legacy": null,
+    "adminArea1": "Hyogo",
+    "adminArea1Zh": "兵庫縣",
+    "adminArea1Type": "Prefecture",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "神戶"
+    }
   }
 ]
