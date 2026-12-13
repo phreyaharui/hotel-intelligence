@@ -556,15 +556,22 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": null,
-    "timing": "2027或之後",
+    "timing": "Langham官方目的地名單確認東京計畫；年份尚未確認",
     "sources": [
       {
         "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.langhamhotels.com/en/hotels/destination-listing/",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -572,12 +579,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": null,
+        "reason": "Langham官方目的地名單確認東京計畫；年份尚未確認"
       }
     ],
     "legacy": {
