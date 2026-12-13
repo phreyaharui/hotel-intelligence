@@ -711,23 +711,31 @@
       "id": "LHI-GRP-00021",
       "name": "Okura Nikko Hotels",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": "日本的國際飯店營運體系，透過不同住宿品牌發展奢華、高端及商務旅行市場，承襲日本待客文化及餐飲服務傳統。旗下品牌在不同城市提供具個別定位的住宿選擇，實際營運與品牌關係須依官方資料確認。",
+      "verificationStatus": "VERIFIED",
+      "profile": "大倉日航的官方住宿網絡包含大倉、日航及日航城市酒店等系列，並列有高端日航及生活風格日航住宿據點。各系列在日本及海外發展不同旅宿，另有合作飯店，合作名單不能直接解讀為自有品牌或資產。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": "https://www.okura-nikko.com/",
-      "sources": [],
-      "lastVerified": null,
-      "profileVerificationStatus": "PENDING",
+      "sources": [
+        {
+          "url": "https://okura.com/our-brands/",
+          "title": "Okura Nikko official property directory",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "VERIFIED",
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "JP",
       "researchTargets": [
         "https://www.okura-nikko.com/"
       ],
-      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims."
+      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
+      "directoryEligible": true
     },
     {
       "id": "LHI-GRP-00022",
@@ -1232,10 +1240,10 @@
       "id": "LHI-GRP-00037",
       "name": "LVMH Hospitality",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": "奢侈品企業旗下的高端旅宿事業，透過設計、精緻服務及地方文化延伸奢華生活體驗。其企業投資與各酒店營運公司的關係應分別查證，避免將不同管理體系或個別飯店直接視為同一品牌。",
-      "profileVerificationStatus": "PENDING",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "法國奢侈品集團的旅宿事業以貝夢德及白馬酒店呈現不同奢華住宿理念，兩者皆保有獨立識別。白馬著重法式工藝及個人化接待，貝夢德則包含具歷史特色的酒店與其他旅行產品，本站分開管理住宿及非住宿業務。",
+      "profileVerificationStatus": "VERIFIED",
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
@@ -1243,8 +1251,23 @@
       "researchTargets": [
         "https://www.lvmh.com/"
       ],
-      "sources": [],
-      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims."
+      "sources": [
+        {
+          "url": "https://www.lvmh.com/en/news-lvmh/six-destinations-iconiques-du-groupe-lvmh",
+          "title": "LVMH hospitality portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.lvmh.com/en/our-maisons/other-activities/cheval-blanc",
+          "title": "Cheval Blanc positioning",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
+      "foundingYear": null,
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-GRP-00038",
@@ -1387,37 +1410,93 @@
       "id": "LHI-GRP-00042",
       "name": "Indian Hotels Company",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": "印度具代表性的旅宿營運企業，透過不同住宿品牌發展歷史宮殿飯店、都市高端住宿及較實惠的旅行選擇。集團品牌體系的完整名單須依官方資料確認，並將奢華旅宿開幕追蹤與品牌百科分開管理。",
-      "profileVerificationStatus": "PENDING",
-      "originCountry": null,
-      "originSources": [],
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "印度酒店公司由塔塔集團創辦人建立，首間泰姬飯店於一九〇三年在孟買開幕。企業現有多種住宿系列，涵蓋奢華飯店、獨立旅宿集合、全服務酒店、精選住宿及健康度假，另有非住宿餐飲事業。",
+      "profileVerificationStatus": "VERIFIED",
+      "originCountry": "IN",
+      "originSources": [
+        {
+          "url": "https://www.tata.com/business/the-indian-hotels-company-taj-group",
+          "title": "Tata IHCL official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ihcltata.com/press-room/ihcl-unveils-organisation-redesign-to-drive-future-growth",
+          "title": "IHCL organization redesign",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.tata.com/newsroom/business/ihcl-expansion-transformation",
+          "title": "Tata expansion and homestays",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "proposedOriginCountry": "IN",
       "officialWebsite": "https://www.ihcltata.com/",
       "researchTargets": [
         "https://www.ihcltata.com/"
       ],
-      "sources": [],
-      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims."
+      "sources": [
+        {
+          "url": "https://www.tata.com/business/the-indian-hotels-company-taj-group",
+          "title": "Tata IHCL official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ihcltata.com/press-room/ihcl-unveils-organisation-redesign-to-drive-future-growth",
+          "title": "IHCL organization redesign",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.tata.com/newsroom/business/ihcl-expansion-transformation",
+          "title": "Tata expansion and homestays",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
+      "foundingYear": null,
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-GRP-00043",
       "name": "The Leela",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": "以印度文化、宮殿式建築及個人化待客為重要特色的奢華旅宿營運體系，旗下住宿涵蓋都市商務及休閒目的地。各館透過地方藝術、餐飲及室內設計呈現不同文化背景，保留個別飯店住宿特色。",
-      "profileVerificationStatus": "PENDING",
-      "originCountry": null,
-      "originSources": [],
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "麗拉酒店由克里希南奈爾於一九八六年開設孟買首間飯店起步，以印度奢華待客文化為核心，發展宮殿式酒店、城市住宿及度假旅宿。集團參與全球酒店聯盟及其他行銷合作，但合作關係不代表飯店由聯盟持有。",
+      "profileVerificationStatus": "VERIFIED",
+      "originCountry": "IN",
+      "originSources": [
+        {
+          "url": "https://www.theleela.com/about-us",
+          "title": "Leela history and alliances",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "proposedOriginCountry": "IN",
       "officialWebsite": "https://www.theleela.com/",
       "researchTargets": [
         "https://www.theleela.com/"
       ],
-      "sources": [],
-      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims."
+      "sources": [
+        {
+          "url": "https://www.theleela.com/about-us",
+          "title": "Leela history and alliances",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
+      "foundingYear": 1986,
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-GRP-00044",
@@ -1455,19 +1534,59 @@
       "id": "LHI-GRP-00045",
       "name": "Lotte Hotels & Resorts",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": "韓國國際飯店營運集團，旗下品牌涵蓋奢華城市住宿、高端飯店及生活風格旅宿，並透過不同服務配置面向商務與休閒市場。各品牌具不同價格帶與住宿定位，完整品牌及合作關係須依官方目錄確認。",
-      "profileVerificationStatus": "PENDING",
-      "originCountry": null,
-      "originSources": [],
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "樂天酒店企業於一九七三年成立，一九七九年開設首爾樂天酒店，之後從韓國擴展至海外。旗下住宿涵蓋奢華、都市生活風格、商務及度假系列，二〇二六年另推出經典奢華與都市生活風格新品牌。",
+      "profileVerificationStatus": "VERIFIED",
+      "originCountry": "KR",
+      "originSources": [
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/history",
+          "title": "LOTTE official history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/gallery",
+          "title": "LOTTE official portfolio and positioning",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://lotte.d2.co.kr/global/en/business/compDetail.do?compCd=L423",
+          "title": "LOTTE corporate business and launch dates",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "proposedOriginCountry": "KR",
       "officialWebsite": "https://www.lottehotel.com/",
       "researchTargets": [
         "https://www.lottehotel.com/"
       ],
-      "sources": [],
-      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims."
+      "sources": [
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/history",
+          "title": "LOTTE official history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/gallery",
+          "title": "LOTTE official portfolio and positioning",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://lotte.d2.co.kr/global/en/business/compDetail.do?compCd=L423",
+          "title": "LOTTE corporate business and launch dates",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
+      "foundingYear": 1973,
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-GRP-00046",
@@ -3470,15 +3589,28 @@
       "id": "LHI-BRD-00055",
       "name": "Okura",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "大倉系列以日本及海外的城市住宿為主要發展據點，官方目錄列有東京大倉、京都大倉及台北大倉等旅宿。旗下飯店各有個別名稱與服務定位，百科以住宿系列及其營運關係為主，不將合作飯店直接視為大倉所有。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://okura.com/our-brands/",
+          "title": "Okura Nikko official property directory",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "segment": "Hotel portfolio",
+      "originCountry": null,
+      "originSources": [],
+      "openingCoverage": "PENDING"
     },
     {
       "id": "LHI-BRD-00056",
@@ -11104,16 +11236,33 @@
       "id": "LHI-BRD-00271",
       "name": "Cheval Blanc",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "白馬酒店為路威酩軒旗下奢華住宿品牌，著重法式工藝、創意設計及具私密感的住宿環境。旗下旅宿涵蓋巴黎、山岳及海島目的地，透過餐飲、水療與細緻的個人化接待呈現各地文化與品牌服務理念。",
       "originCountry": null,
       "originSources": [],
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://www.lvmh.com/en/news-lvmh/six-destinations-iconiques-du-groupe-lvmh",
+          "title": "LVMH hospitality portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.lvmh.com/en/our-maisons/other-activities/cheval-blanc",
+          "title": "Cheval Blanc positioning",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://www.lvmh.com/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "segment": "Luxury",
+      "foundingYear": null,
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00272",
@@ -11355,106 +11504,257 @@
       "id": "LHI-BRD-00279",
       "name": "Taj",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
-      "originCountry": null,
-      "originSources": [],
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "泰姬酒店為印度酒店公司具代表性的奢華住宿品牌，歷史可追溯至一九〇三年開幕的孟買泰姬瑪哈宮酒店。其住宿體系延續印度待客文化，與集團旗下不同價格及服務定位的住宿系列共同服務多元旅客。",
+      "originCountry": "IN",
+      "originSources": [
+        {
+          "url": "https://www.tata.com/business/the-indian-hotels-company-taj-group",
+          "title": "Tata IHCL official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ihcltata.com/press-room/ihcl-unveils-organisation-redesign-to-drive-future-growth",
+          "title": "IHCL organization redesign",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.tata.com/newsroom/business/ihcl-expansion-transformation",
+          "title": "Tata expansion and homestays",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.tata.com/business/the-indian-hotels-company-taj-group",
+          "title": "Tata IHCL official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ihcltata.com/press-room/ihcl-unveils-organisation-redesign-to-drive-future-growth",
+          "title": "IHCL organization redesign",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.tata.com/newsroom/business/ihcl-expansion-transformation",
+          "title": "Tata expansion and homestays",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://www.ihcltata.com/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "segment": "Luxury",
+      "foundingYear": 1903,
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00280",
       "name": "SeleQtions",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "印度酒店公司旗下保留個別飯店名稱的住宿集合，透過共同品牌網絡呈現不同旅宿的獨立識別。此系列與泰姬及其他標準品牌分別定位，個別成員的建築歷史、文化背景與服務設施仍依各館官方資料介紹。",
       "originCountry": null,
       "originSources": [],
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://www.tata.com/business/the-indian-hotels-company-taj-group",
+          "title": "Tata IHCL official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ihcltata.com/press-room/ihcl-unveils-organisation-redesign-to-drive-future-growth",
+          "title": "IHCL organization redesign",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.tata.com/newsroom/business/ihcl-expansion-transformation",
+          "title": "Tata expansion and homestays",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://www.ihcltata.com/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "segment": "Named collection",
+      "foundingYear": null,
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00281",
       "name": "Vivanta",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "印度酒店公司旗下高端住宿品牌，與泰姬奢華酒店及較精簡的住宿系列共同構成多層次品牌體系。此品牌服務需要高品質住宿的商務及休閒旅客，個別據點的建築設計、餐飲及其他服務內容依飯店資料介紹。",
       "originCountry": null,
       "originSources": [],
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://www.tata.com/business/the-indian-hotels-company-taj-group",
+          "title": "Tata IHCL official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ihcltata.com/press-room/ihcl-unveils-organisation-redesign-to-drive-future-growth",
+          "title": "IHCL organization redesign",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.tata.com/newsroom/business/ihcl-expansion-transformation",
+          "title": "Tata expansion and homestays",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://www.ihcltata.com/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "segment": "Upscale",
+      "foundingYear": null,
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00282",
       "name": "Ginger",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "印度酒店公司旗下以精簡住宿及價值導向為特色的品牌，現為企業精選服務成長事業的重要組成。住宿定位與集團旗艦奢華酒店不同，著重以較有效率的服務形式回應日常旅行需求，不主動追蹤非奢華開幕案。",
       "originCountry": null,
       "originSources": [],
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://www.tata.com/business/the-indian-hotels-company-taj-group",
+          "title": "Tata IHCL official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ihcltata.com/press-room/ihcl-unveils-organisation-redesign-to-drive-future-growth",
+          "title": "IHCL organization redesign",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.tata.com/newsroom/business/ihcl-expansion-transformation",
+          "title": "Tata expansion and homestays",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://www.ihcltata.com/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "segment": "Select service",
+      "foundingYear": null,
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00283",
       "name": "The Leela",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
-      "originCountry": null,
-      "originSources": [],
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "麗拉酒店始於一九八六年孟買的住宿事業，將印度藝術、文化及飲食融入個別飯店的服務體驗。旗下旅宿涵蓋宮殿式建築、城市酒店與度假住宿，透過各地特色與個人化待客理念呈現印度奢華旅宿風格。",
+      "originCountry": "IN",
+      "originSources": [
+        {
+          "url": "https://www.theleela.com/about-us",
+          "title": "Leela history and alliances",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.theleela.com/about-us",
+          "title": "Leela history and alliances",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://www.theleela.com/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "segment": "Luxury",
+      "foundingYear": 1986,
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00284",
       "name": "Nikko Hotels International",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "日航酒店系列在日本及海外擁有多個住宿據點，官方目錄列有大阪、台北、高雄及曼谷等地的日航飯店。品牌涵蓋不同城市及旅客住宿需求，個別飯店的星級與營運方式仍須依實際旅宿資料確認。",
       "originCountry": null,
       "originSources": [],
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://okura.com/our-brands/",
+          "title": "Okura Nikko official property directory",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://www.okura-nikko.com/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "segment": "Hotel portfolio",
+      "foundingYear": null,
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00285",
       "name": "Hotel JAL City",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "日航城市酒店是大倉日航住宿網絡中的獨立命名系列，據點包括札幌、仙台、東京及其他日本城市，也延伸至曼谷。其旅宿與大倉及其他日航系列分開記錄，個別飯店的市場定位與服務設施依官方資料確認。",
       "originCountry": null,
       "originSources": [],
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://okura.com/our-brands/",
+          "title": "Okura Nikko official property directory",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://www.okura-nikko.com/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "segment": "Hotel portfolio",
+      "foundingYear": null,
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00286",
@@ -11556,61 +11856,210 @@
       "id": "LHI-BRD-00289",
       "name": "SIGNIEL",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
-      "originCountry": null,
-      "originSources": [],
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "二〇一七年推出的樂天奢華住宿品牌，以首爾及釜山的地標酒店為代表，重視個人化服務及高端住宿體驗。與樂天一般全服務酒店及都市生活風格系列形成不同市場定位，提供重視精緻服務的旅客住宿選擇。",
+      "originCountry": "KR",
+      "originSources": [
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/history",
+          "title": "LOTTE official history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/gallery",
+          "title": "LOTTE official portfolio and positioning",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://lotte.d2.co.kr/global/en/business/compDetail.do?compCd=L423",
+          "title": "LOTTE corporate business and launch dates",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/history",
+          "title": "LOTTE official history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/gallery",
+          "title": "LOTTE official portfolio and positioning",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://lotte.d2.co.kr/global/en/business/compDetail.do?compCd=L423",
+          "title": "LOTTE corporate business and launch dates",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://www.lottehotel.com/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "segment": "Luxury",
+      "foundingYear": 2017,
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00290",
       "name": "LOTTE HOTEL",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
-      "originCountry": null,
-      "originSources": [],
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "樂天酒店的核心全服務住宿系列，歷史與一九七九年開幕的首爾樂天酒店相連，後續拓展至亞洲、歐洲及北美。品牌結合餐飲、宴會與住宿設施，兼顧國際商務及休閒旅客的旅行需求。",
+      "originCountry": "KR",
+      "originSources": [
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/history",
+          "title": "LOTTE official history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/gallery",
+          "title": "LOTTE official portfolio and positioning",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://lotte.d2.co.kr/global/en/business/compDetail.do?compCd=L423",
+          "title": "LOTTE corporate business and launch dates",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/history",
+          "title": "LOTTE official history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/gallery",
+          "title": "LOTTE official portfolio and positioning",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://lotte.d2.co.kr/global/en/business/compDetail.do?compCd=L423",
+          "title": "LOTTE corporate business and launch dates",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://www.lottehotel.com/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "segment": "Five-star",
+      "foundingYear": 1979,
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00291",
       "name": "L7",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
-      "originCountry": null,
-      "originSources": [],
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "樂天於二〇一六年推出的生活風格住宿品牌，透過具設計感的空間及交流場所回應現代城市旅行需求。據點由韓國延伸至越南與美國等市場，與集團的傳統全服務及商務住宿系列形成不同的旅行選擇。",
+      "originCountry": "KR",
+      "originSources": [
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/history",
+          "title": "LOTTE official history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/gallery",
+          "title": "LOTTE official portfolio and positioning",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://lotte.d2.co.kr/global/en/business/compDetail.do?compCd=L423",
+          "title": "LOTTE corporate business and launch dates",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/history",
+          "title": "LOTTE official history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/gallery",
+          "title": "LOTTE official portfolio and positioning",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://lotte.d2.co.kr/global/en/business/compDetail.do?compCd=L423",
+          "title": "LOTTE corporate business and launch dates",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://www.lottehotel.com/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "segment": "Lifestyle",
+      "foundingYear": 2016,
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00292",
       "name": "LOTTE City Hotel",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "樂天旗下著重城市商務住宿的酒店系列，於二十一世紀初開始發展，設有韓國及海外據點。品牌以便利住宿及現代客房服務回應商務旅行需求，與奢華及度假系列採取不同設施配置和市場定位。",
       "originCountry": null,
       "originSources": [],
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/history",
+          "title": "LOTTE official history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/gallery",
+          "title": "LOTTE official portfolio and positioning",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://lotte.d2.co.kr/global/en/business/compDetail.do?compCd=L423",
+          "title": "LOTTE corporate business and launch dates",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://www.lottehotel.com/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "segment": "Business",
+      "foundingYear": null,
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00293",
@@ -11837,6 +12286,356 @@
         {
           "url": "https://www.shangri-la.com/group/cn/our-story/about-shangri-la",
           "title": "Shangri-La five brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "openingCoverage": "PENDING"
+    },
+    {
+      "id": "LHI-BRD-00308",
+      "name": "THE GRAND LOTTE",
+      "aliases": [],
+      "profile": "樂天於二〇二六年公布的經典奢華住宿品牌，官方目錄已列出首爾據點。此系列與既有高端住宿及生活風格品牌分別定位，百科記錄品牌成立與個別旅宿開幕的不同事件，不將品牌推出直接視為全新建造飯店。",
+      "profileVerificationStatus": "VERIFIED",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "segment": "Classic luxury",
+      "originCountry": null,
+      "originSources": [],
+      "foundingYear": 2026,
+      "sources": [
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/history",
+          "title": "LOTTE official history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/gallery",
+          "title": "LOTTE official portfolio and positioning",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://lotte.d2.co.kr/global/en/business/compDetail.do?compCd=L423",
+          "title": "LOTTE corporate business and launch dates",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "openingCoverage": "PENDING"
+    },
+    {
+      "id": "LHI-BRD-00309",
+      "name": "BREEV by LOTTE HOTELS",
+      "aliases": [],
+      "profile": "樂天於二〇二六年推出的都市生活風格住宿品牌，官方企業歷史列有光州首間據點的開幕紀錄。此系列與集團既有生活風格及商務住宿品牌分開記錄，其個別飯店的設施及服務內容仍依各館官方資料確認。",
+      "profileVerificationStatus": "VERIFIED",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "segment": "Urban lifestyle",
+      "originCountry": null,
+      "originSources": [],
+      "foundingYear": 2026,
+      "sources": [
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/history",
+          "title": "LOTTE official history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/gallery",
+          "title": "LOTTE official portfolio and positioning",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://lotte.d2.co.kr/global/en/business/compDetail.do?compCd=L423",
+          "title": "LOTTE corporate business and launch dates",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "openingCoverage": "PENDING"
+    },
+    {
+      "id": "LHI-BRD-00310",
+      "name": "LOTTE RESORT",
+      "aliases": [],
+      "profile": "樂天旗下以休閒度假為重點的住宿系列，官方目錄列有濟州、扶餘及束草等度假據點。住宿體驗結合自然環境與不同休閒活動，主要回應家庭及一般度假旅行需求，與集團的城市商務酒店形成定位區隔。",
+      "profileVerificationStatus": "VERIFIED",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "segment": "Resort",
+      "originCountry": null,
+      "originSources": [],
+      "foundingYear": null,
+      "sources": [
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/history",
+          "title": "LOTTE official history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/gallery",
+          "title": "LOTTE official portfolio and positioning",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://lotte.d2.co.kr/global/en/business/compDetail.do?compCd=L423",
+          "title": "LOTTE corporate business and launch dates",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "openingCoverage": "PENDING"
+    },
+    {
+      "id": "LHI-BRD-00311",
+      "name": "Claridges Collection",
+      "aliases": [],
+      "profile": "印度酒店公司旗下精品奢華住宿集合，以具歷史特色的旅宿及精緻住宿環境為重要定位。此系列與旗艦泰姬品牌及其他獨立飯店集合分開管理，成員各具不同背景，個別飯店的歷史及營運關係須逐館確認。",
+      "profileVerificationStatus": "VERIFIED",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "segment": "Boutique luxury",
+      "originCountry": null,
+      "originSources": [],
+      "foundingYear": null,
+      "sources": [
+        {
+          "url": "https://www.tata.com/business/the-indian-hotels-company-taj-group",
+          "title": "Tata IHCL official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ihcltata.com/press-room/ihcl-unveils-organisation-redesign-to-drive-future-growth",
+          "title": "IHCL organization redesign",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.tata.com/newsroom/business/ihcl-expansion-transformation",
+          "title": "Tata expansion and homestays",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "openingCoverage": "PENDING"
+    },
+    {
+      "id": "LHI-BRD-00312",
+      "name": "Brij",
+      "aliases": [],
+      "profile": "印度酒店公司品牌體系中的體驗導向休閒住宿系列，以旅行體驗作為區別於一般商務酒店的市場定位。集團將此系列列入傳統住宿事業，旗下各館的目的地活動及實際服務仍須依個別旅宿官方資料確認。",
+      "profileVerificationStatus": "VERIFIED",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "segment": "Experiential leisure",
+      "originCountry": null,
+      "originSources": [],
+      "foundingYear": null,
+      "sources": [
+        {
+          "url": "https://www.tata.com/business/the-indian-hotels-company-taj-group",
+          "title": "Tata IHCL official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ihcltata.com/press-room/ihcl-unveils-organisation-redesign-to-drive-future-growth",
+          "title": "IHCL organization redesign",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.tata.com/newsroom/business/ihcl-expansion-transformation",
+          "title": "Tata expansion and homestays",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "openingCoverage": "PENDING"
+    },
+    {
+      "id": "LHI-BRD-00313",
+      "name": "Atmantan",
+      "aliases": [],
+      "profile": "印度酒店公司列入品牌組合的整合式健康度假事業，重點在於住宿與健康休養體驗相結合。其定位不同於一般都市商務酒店，本站將具住宿功能的度假設施與純健康服務區分，具體開幕資格須依個別資料確認。",
+      "profileVerificationStatus": "VERIFIED",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "segment": "Wellness",
+      "originCountry": null,
+      "originSources": [],
+      "foundingYear": null,
+      "sources": [
+        {
+          "url": "https://www.tata.com/business/the-indian-hotels-company-taj-group",
+          "title": "Tata IHCL official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ihcltata.com/press-room/ihcl-unveils-organisation-redesign-to-drive-future-growth",
+          "title": "IHCL organization redesign",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.tata.com/newsroom/business/ihcl-expansion-transformation",
+          "title": "Tata expansion and homestays",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "openingCoverage": "PENDING"
+    },
+    {
+      "id": "LHI-BRD-00314",
+      "name": "Gateway",
+      "aliases": [],
+      "profile": "印度酒店公司旗下全服務住宿系列，著重旅客前往各地目的地的住宿需求，並已列入企業重新發展的品牌組合。與集團精選服務及旗艦奢華系列有所區別，個別飯店的具體設施與價格定位依各據點確認。",
+      "profileVerificationStatus": "VERIFIED",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "segment": "Full service",
+      "originCountry": null,
+      "originSources": [],
+      "foundingYear": null,
+      "sources": [
+        {
+          "url": "https://www.tata.com/business/the-indian-hotels-company-taj-group",
+          "title": "Tata IHCL official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ihcltata.com/press-room/ihcl-unveils-organisation-redesign-to-drive-future-growth",
+          "title": "IHCL organization redesign",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.tata.com/newsroom/business/ihcl-expansion-transformation",
+          "title": "Tata expansion and homestays",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "openingCoverage": "PENDING"
+    },
+    {
+      "id": "LHI-BRD-00315",
+      "name": "Tree of Life",
+      "aliases": [],
+      "profile": "印度酒店公司旗下著重寧靜環境及私密休閒體驗的住宿系列，現列入企業的精選服務成長事業。此品牌與大型全服務酒店具有不同定位，各地旅宿的自然環境、住宿設施及休閒安排仍依實際據點分別確認。",
+      "profileVerificationStatus": "VERIFIED",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "segment": "Select service",
+      "originCountry": null,
+      "originSources": [],
+      "foundingYear": null,
+      "sources": [
+        {
+          "url": "https://www.tata.com/business/the-indian-hotels-company-taj-group",
+          "title": "Tata IHCL official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ihcltata.com/press-room/ihcl-unveils-organisation-redesign-to-drive-future-growth",
+          "title": "IHCL organization redesign",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.tata.com/newsroom/business/ihcl-expansion-transformation",
+          "title": "Tata expansion and homestays",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "openingCoverage": "PENDING"
+    },
+    {
+      "id": "LHI-BRD-00316",
+      "name": "amã Stays & Trails",
+      "aliases": [],
+      "profile": "印度酒店公司旗下高端民宿及獨立度假住宅住宿概念，透過不同地區的獨棟旅宿提供有別於傳統酒店的休閒選擇。此系列屬企業成長事業，個別據點是否符合本站奢華旅宿開幕條件仍須另行判定。",
+      "profileVerificationStatus": "VERIFIED",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "segment": "Homestay",
+      "originCountry": null,
+      "originSources": [],
+      "foundingYear": null,
+      "sources": [
+        {
+          "url": "https://www.tata.com/business/the-indian-hotels-company-taj-group",
+          "title": "Tata IHCL official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ihcltata.com/press-room/ihcl-unveils-organisation-redesign-to-drive-future-growth",
+          "title": "IHCL organization redesign",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.tata.com/newsroom/business/ihcl-expansion-transformation",
+          "title": "Tata expansion and homestays",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "openingCoverage": "PENDING"
+    },
+    {
+      "id": "LHI-BRD-00317",
+      "name": "Clarks",
+      "aliases": [],
+      "profile": null,
+      "profileVerificationStatus": "PENDING",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "segment": null,
+      "originCountry": null,
+      "originSources": [],
+      "foundingYear": null,
+      "sources": [
+        {
+          "url": "https://www.tata.com/business/the-indian-hotels-company-taj-group",
+          "title": "Tata IHCL official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ihcltata.com/press-room/ihcl-unveils-organisation-redesign-to-drive-future-growth",
+          "title": "IHCL organization redesign",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.tata.com/newsroom/business/ihcl-expansion-transformation",
+          "title": "Tata expansion and homestays",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
@@ -16003,8 +16802,21 @@
       "fromId": "LHI-GRP-00037",
       "toId": "LHI-BRD-00271",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.lvmh.com/en/news-lvmh/six-destinations-iconiques-du-groupe-lvmh",
+          "title": "LVMH hospitality portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.lvmh.com/en/our-maisons/other-activities/cheval-blanc",
+          "title": "Cheval Blanc positioning",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.lvmh.com/"
       ],
@@ -16203,8 +17015,27 @@
       "fromId": "LHI-GRP-00042",
       "toId": "LHI-BRD-00279",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.tata.com/business/the-indian-hotels-company-taj-group",
+          "title": "Tata IHCL official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ihcltata.com/press-room/ihcl-unveils-organisation-redesign-to-drive-future-growth",
+          "title": "IHCL organization redesign",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.tata.com/newsroom/business/ihcl-expansion-transformation",
+          "title": "Tata expansion and homestays",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.ihcltata.com/"
       ],
@@ -16215,8 +17046,27 @@
       "fromId": "LHI-GRP-00042",
       "toId": "LHI-BRD-00280",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.tata.com/business/the-indian-hotels-company-taj-group",
+          "title": "Tata IHCL official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ihcltata.com/press-room/ihcl-unveils-organisation-redesign-to-drive-future-growth",
+          "title": "IHCL organization redesign",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.tata.com/newsroom/business/ihcl-expansion-transformation",
+          "title": "Tata expansion and homestays",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.ihcltata.com/"
       ],
@@ -16227,8 +17077,27 @@
       "fromId": "LHI-GRP-00042",
       "toId": "LHI-BRD-00281",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.tata.com/business/the-indian-hotels-company-taj-group",
+          "title": "Tata IHCL official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ihcltata.com/press-room/ihcl-unveils-organisation-redesign-to-drive-future-growth",
+          "title": "IHCL organization redesign",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.tata.com/newsroom/business/ihcl-expansion-transformation",
+          "title": "Tata expansion and homestays",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.ihcltata.com/"
       ],
@@ -16239,8 +17108,27 @@
       "fromId": "LHI-GRP-00042",
       "toId": "LHI-BRD-00282",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.tata.com/business/the-indian-hotels-company-taj-group",
+          "title": "Tata IHCL official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ihcltata.com/press-room/ihcl-unveils-organisation-redesign-to-drive-future-growth",
+          "title": "IHCL organization redesign",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.tata.com/newsroom/business/ihcl-expansion-transformation",
+          "title": "Tata expansion and homestays",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.ihcltata.com/"
       ],
@@ -16251,8 +17139,15 @@
       "fromId": "LHI-GRP-00043",
       "toId": "LHI-BRD-00283",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.theleela.com/about-us",
+          "title": "Leela history and alliances",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.theleela.com/"
       ],
@@ -16263,8 +17158,15 @@
       "fromId": "LHI-GRP-00021",
       "toId": "LHI-BRD-00055",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://okura.com/our-brands/",
+          "title": "Okura Nikko official property directory",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.okura-nikko.com/"
       ],
@@ -16275,8 +17177,15 @@
       "fromId": "LHI-GRP-00021",
       "toId": "LHI-BRD-00284",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://okura.com/our-brands/",
+          "title": "Okura Nikko official property directory",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.okura-nikko.com/"
       ],
@@ -16287,8 +17196,15 @@
       "fromId": "LHI-GRP-00021",
       "toId": "LHI-BRD-00285",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://okura.com/our-brands/",
+          "title": "Okura Nikko official property directory",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.okura-nikko.com/"
       ],
@@ -16374,8 +17290,27 @@
       "fromId": "LHI-GRP-00045",
       "toId": "LHI-BRD-00289",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/history",
+          "title": "LOTTE official history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/gallery",
+          "title": "LOTTE official portfolio and positioning",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://lotte.d2.co.kr/global/en/business/compDetail.do?compCd=L423",
+          "title": "LOTTE corporate business and launch dates",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.lottehotel.com/"
       ],
@@ -16386,8 +17321,27 @@
       "fromId": "LHI-GRP-00045",
       "toId": "LHI-BRD-00290",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/history",
+          "title": "LOTTE official history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/gallery",
+          "title": "LOTTE official portfolio and positioning",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://lotte.d2.co.kr/global/en/business/compDetail.do?compCd=L423",
+          "title": "LOTTE corporate business and launch dates",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.lottehotel.com/"
       ],
@@ -16398,8 +17352,27 @@
       "fromId": "LHI-GRP-00045",
       "toId": "LHI-BRD-00291",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/history",
+          "title": "LOTTE official history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/gallery",
+          "title": "LOTTE official portfolio and positioning",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://lotte.d2.co.kr/global/en/business/compDetail.do?compCd=L423",
+          "title": "LOTTE corporate business and launch dates",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.lottehotel.com/"
       ],
@@ -16410,8 +17383,27 @@
       "fromId": "LHI-GRP-00045",
       "toId": "LHI-BRD-00292",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/history",
+          "title": "LOTTE official history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/gallery",
+          "title": "LOTTE official portfolio and positioning",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://lotte.d2.co.kr/global/en/business/compDetail.do?compCd=L423",
+          "title": "LOTTE corporate business and launch dates",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.lottehotel.com/"
       ],
@@ -16685,6 +17677,302 @@
           "checkedAt": "2026-12-13"
         }
       ]
+    },
+    {
+      "fromId": "LHI-GRP-00045",
+      "toId": "LHI-BRD-00308",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/history",
+          "title": "LOTTE official history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/gallery",
+          "title": "LOTTE official portfolio and positioning",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://lotte.d2.co.kr/global/en/business/compDetail.do?compCd=L423",
+          "title": "LOTTE corporate business and launch dates",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "fromId": "LHI-GRP-00045",
+      "toId": "LHI-BRD-00309",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/history",
+          "title": "LOTTE official history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/gallery",
+          "title": "LOTTE official portfolio and positioning",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://lotte.d2.co.kr/global/en/business/compDetail.do?compCd=L423",
+          "title": "LOTTE corporate business and launch dates",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "fromId": "LHI-GRP-00045",
+      "toId": "LHI-BRD-00310",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/history",
+          "title": "LOTTE official history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://app.lottehotel.com/global/en/about-lottehotel/gallery",
+          "title": "LOTTE official portfolio and positioning",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://lotte.d2.co.kr/global/en/business/compDetail.do?compCd=L423",
+          "title": "LOTTE corporate business and launch dates",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "fromId": "LHI-GRP-00042",
+      "toId": "LHI-BRD-00311",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.tata.com/business/the-indian-hotels-company-taj-group",
+          "title": "Tata IHCL official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ihcltata.com/press-room/ihcl-unveils-organisation-redesign-to-drive-future-growth",
+          "title": "IHCL organization redesign",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.tata.com/newsroom/business/ihcl-expansion-transformation",
+          "title": "Tata expansion and homestays",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "fromId": "LHI-GRP-00042",
+      "toId": "LHI-BRD-00312",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.tata.com/business/the-indian-hotels-company-taj-group",
+          "title": "Tata IHCL official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ihcltata.com/press-room/ihcl-unveils-organisation-redesign-to-drive-future-growth",
+          "title": "IHCL organization redesign",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.tata.com/newsroom/business/ihcl-expansion-transformation",
+          "title": "Tata expansion and homestays",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "fromId": "LHI-GRP-00042",
+      "toId": "LHI-BRD-00313",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.tata.com/business/the-indian-hotels-company-taj-group",
+          "title": "Tata IHCL official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ihcltata.com/press-room/ihcl-unveils-organisation-redesign-to-drive-future-growth",
+          "title": "IHCL organization redesign",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.tata.com/newsroom/business/ihcl-expansion-transformation",
+          "title": "Tata expansion and homestays",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "fromId": "LHI-GRP-00042",
+      "toId": "LHI-BRD-00314",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.tata.com/business/the-indian-hotels-company-taj-group",
+          "title": "Tata IHCL official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ihcltata.com/press-room/ihcl-unveils-organisation-redesign-to-drive-future-growth",
+          "title": "IHCL organization redesign",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.tata.com/newsroom/business/ihcl-expansion-transformation",
+          "title": "Tata expansion and homestays",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "fromId": "LHI-GRP-00042",
+      "toId": "LHI-BRD-00315",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.tata.com/business/the-indian-hotels-company-taj-group",
+          "title": "Tata IHCL official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ihcltata.com/press-room/ihcl-unveils-organisation-redesign-to-drive-future-growth",
+          "title": "IHCL organization redesign",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.tata.com/newsroom/business/ihcl-expansion-transformation",
+          "title": "Tata expansion and homestays",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "fromId": "LHI-GRP-00042",
+      "toId": "LHI-BRD-00316",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.tata.com/business/the-indian-hotels-company-taj-group",
+          "title": "Tata IHCL official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ihcltata.com/press-room/ihcl-unveils-organisation-redesign-to-drive-future-growth",
+          "title": "IHCL organization redesign",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.tata.com/newsroom/business/ihcl-expansion-transformation",
+          "title": "Tata expansion and homestays",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "fromId": "LHI-GRP-00042",
+      "toId": "LHI-BRD-00317",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.tata.com/business/the-indian-hotels-company-taj-group",
+          "title": "Tata IHCL official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ihcltata.com/press-room/ihcl-unveils-organisation-redesign-to-drive-future-growth",
+          "title": "IHCL organization redesign",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.tata.com/newsroom/business/ihcl-expansion-transformation",
+          "title": "Tata expansion and homestays",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "fromId": "LHI-GRP-00037",
+      "toId": "LHI-BRD-00013",
+      "type": "BRAND_PORTFOLIO",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.lvmh.com/en/news-lvmh/six-destinations-iconiques-du-groupe-lvmh",
+          "title": "LVMH hospitality portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null
     }
   ],
   "propertyLinks": [
