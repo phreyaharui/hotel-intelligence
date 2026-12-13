@@ -2019,7 +2019,16 @@
       "risk": "",
       "checked": "2026-12-12"
     },
-    "locationVerification": "NOT_APPLICABLE"
+    "locationVerification": "LOCALITY_MAPPING",
+    "adminArea1": "Providenciales",
+    "adminArea1Zh": "普羅維登西亞萊斯區",
+    "adminArea1Type": "District",
+    "adminArea1Aliases": [],
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Providenciales",
+      "url": "https://assets.publishing.service.gov.uk/media/69b1718558d4ef5adaf0e46a/UK_Overseas_Territories_Information_paper.pdf"
+    }
   },
   {
     "id": "LHI-AMERICAS-00027",
