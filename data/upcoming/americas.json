@@ -11,28 +11,37 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "未定",
+    "timing": "四季官方開幕名單列2027",
     "sources": [
       {
         "url": "https://www.fourseasons.com/newopenings/",
-        "classification": null,
-        "verified": false
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "四季官方開幕名單列2027"
       }
     ],
     "legacy": {
@@ -66,15 +75,17 @@
     "propertyType": null,
     "openingKind": "REOPEN",
     "openingYear": 2027,
-    "timing": "未定",
+    "timing": "較新官方搜尋摘要列2027重開；較舊網頁快照列2026，待複查",
     "sources": [
       {
         "url": "https://www.fourseasons.com/newopenings/",
         "classification": null,
-        "verified": false
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -82,12 +93,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "較新官方搜尋摘要列2027重開；較舊網頁快照列2026，待複查"
       }
     ],
     "legacy": {
@@ -121,28 +139,37 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2028,
-    "timing": "未定",
+    "timing": "四季官方開幕名單列2028",
     "sources": [
       {
         "url": "https://www.fourseasons.com/newopenings/",
-        "classification": null,
-        "verified": false
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2028,
+        "reason": "四季官方開幕名單列2028"
       }
     ],
     "legacy": {
@@ -176,28 +203,37 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2028,
-    "timing": "未定",
+    "timing": "四季官方開幕名單列2028",
     "sources": [
       {
         "url": "https://www.fourseasons.com/newopenings/",
-        "classification": null,
-        "verified": false
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2028,
+        "reason": "四季官方開幕名單列2028"
       }
     ],
     "legacy": {
@@ -231,15 +267,24 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2030,
-    "timing": "未定",
+    "timing": "官方搜尋摘要及近期地方媒體列2030",
     "sources": [
       {
         "url": "https://www.fourseasons.com/newopenings/",
         "classification": null,
-        "verified": false
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+      },
+      {
+        "url": "https://chsbusinessreport.com/stories/four-seasons-charleston-groundbreaking",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -247,12 +292,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2030,
+        "reason": "官方搜尋摘要及近期地方媒體列2030"
       }
     ],
     "legacy": {
@@ -286,28 +338,37 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2029,
-    "timing": "未定",
+    "timing": "四季官方開幕名單列2029",
     "sources": [
       {
         "url": "https://www.fourseasons.com/newopenings/",
-        "classification": null,
-        "verified": false
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2029,
+        "reason": "四季官方開幕名單列2029"
       }
     ],
     "legacy": {
@@ -341,15 +402,17 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "未定",
+    "timing": "Hilton近期開幕展望確認NoMad Detroit 2027",
     "sources": [
       {
         "url": "https://stories.hilton.com/releases/hilton-luxury-sets-the-stage-for-2027",
         "classification": null,
-        "verified": false
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -357,12 +420,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "Hilton近期開幕展望確認NoMad Detroit 2027"
       }
     ],
     "legacy": {
@@ -394,17 +464,24 @@
     "group": "Hyatt",
     "groupVerification": "PENDING",
     "propertyType": null,
-    "openingKind": null,
+    "openingKind": "REBRAND",
     "openingYear": 2027,
-    "timing": "未定",
+    "timing": "Hyatt近期公告列2027完成翻修，由既有Hyatt Vancouver Downtown Alberni轉換",
     "sources": [
       {
         "url": "https://thenewgrand.com/most-anticipated/2027/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://newsroom.hyatt.com/parkhyattlisbon",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -412,12 +489,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "Hyatt近期公告列2027完成翻修，由既有Hyatt Vancouver Downtown Alberni轉換"
       }
     ],
     "legacy": {
@@ -451,15 +535,22 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "未定",
+    "timing": "Hyatt近期新聞稿列2027 Q1",
     "sources": [
       {
         "url": "https://thenewgrand.com/most-anticipated/2027/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://newsroom.hyatt.com/MexicoOpenings2026",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -467,12 +558,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "Hyatt近期新聞稿列2027 Q1"
       }
     ],
     "legacy": {
@@ -506,15 +604,22 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "04/15",
+    "timing": "Rosewood近期公告列2027年初",
     "sources": [
       {
         "url": "https://thenewgrand.com/most-anticipated/2027/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/a-new-chapter-unfolds-on-calistoga-s-ridgeline/",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -522,12 +627,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "Rosewood近期公告列2027年初"
       }
     ],
     "legacy": {
@@ -561,15 +673,22 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "未定",
+    "timing": "Auberge官方開幕名單搜尋摘要列2027",
     "sources": [
       {
         "url": "https://thenewgrand.com/most-anticipated/2027/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://auberge.com/",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -577,12 +696,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "Auberge官方開幕名單搜尋摘要列2027"
       }
     ],
     "legacy": {
@@ -616,15 +742,22 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "未定",
+    "timing": "Auberge近期開幕名單列2027，較早住宅頁列2026",
     "sources": [
       {
         "url": "https://thenewgrand.com/most-anticipated/2027/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://auberge.com/",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -632,12 +765,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "Auberge近期開幕名單列2027，較早住宅頁列2026"
       }
     ],
     "legacy": {
@@ -669,17 +809,31 @@
     "group": "Hilton",
     "groupVerification": "PENDING",
     "propertyType": null,
-    "openingKind": null,
+    "openingKind": "REBRAND",
     "openingYear": 2028,
-    "timing": "Q1",
+    "timing": "Hilton官方確認既有河濱地標改造；2028第三方預估",
     "sources": [
       {
         "url": "https://thenewgrand.com/most-anticipated/2028/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://stories.hilton.com/releases/waldorf-astoria-hotels-resorts-to-debut-in-miami-beach",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+      },
+      {
+        "url": "https://thenewgrand.com/city/miami-beach/",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -687,12 +841,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2028,
+        "reason": "Hilton官方確認既有河濱地標改造；2028第三方預估"
       }
     ],
     "legacy": {
@@ -726,15 +887,22 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2028,
-    "timing": "未定",
+    "timing": "Aman官方目的地名單搜尋摘要列2028",
     "sources": [
       {
         "url": "https://thenewgrand.com/most-anticipated/2028/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.aman.com/destinations/country/usa-caribbean",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -742,12 +910,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2028,
+        "reason": "Aman官方目的地名單搜尋摘要列2028"
       }
     ],
     "legacy": {
@@ -781,15 +956,22 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2028,
-    "timing": "未定",
+    "timing": "Aman官方飯店專頁搜尋摘要列2028",
     "sources": [
       {
         "url": "https://thenewgrand.com/most-anticipated/2028/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.aman.com/hotels/aman-miami-beach",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -797,12 +979,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2028,
+        "reason": "Aman官方飯店專頁搜尋摘要列2028"
       }
     ],
     "legacy": {
@@ -836,28 +1025,42 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "未定",
+    "timing": "四季官方開幕名單列2027",
     "sources": [
       {
         "url": "https://thenewgrand.com/hotels/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.fourseasons.com/newopenings/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "四季官方開幕名單列2027"
       }
     ],
     "legacy": {
@@ -891,28 +1094,42 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "未定",
+    "timing": "四季官方開幕名單列2027",
     "sources": [
       {
         "url": "https://thenewgrand.com/hotels/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.fourseasons.com/newopenings/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "四季官方開幕名單列2027"
       }
     ],
     "legacy": {
@@ -946,15 +1163,22 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "未定",
+    "timing": "Belmond品牌新聞稿搜尋摘要列2027",
     "sources": [
       {
         "url": "https://thenewgrand.com/hotels/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://mediahub.belmond.com/a-legend-in-the-makingmilaroca-a-belmond-hotel-rivieranayarit-opening-2025/?lang=en",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -962,12 +1186,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "Belmond品牌新聞稿搜尋摘要列2027"
       }
     ],
     "legacy": {
@@ -1001,15 +1232,22 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "未定",
+    "timing": "Auberge開幕名單列2027",
     "sources": [
       {
         "url": "https://thenewgrand.com/hotels/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://auberge.com/",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -1017,12 +1255,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "Auberge開幕名單列2027"
       }
     ],
     "legacy": {
@@ -1056,15 +1301,17 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "Q2 · 77間",
+    "timing": "Minor Hotels開幕展望列2027 Q2",
     "sources": [
       {
         "url": "https://media.minorhotels.com/en-GLO/274283-new-minor-hotels-openings-in-2027/",
         "classification": null,
-        "verified": false
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -1072,12 +1319,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "Minor Hotels開幕展望列2027 Q2"
       }
     ],
     "legacy": {
@@ -1111,15 +1365,22 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "秋季 · 134間",
+    "timing": "品牌官網搜尋摘要列2027秋季",
     "sources": [
       {
         "url": "https://uncompromised.travel/travel-intelligence/most-anticipated-luxury-hotel-openings-2027",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.nellhotels.com/new-york",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -1127,12 +1388,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "品牌官網搜尋摘要列2027秋季"
       }
     ],
     "legacy": {
@@ -1166,12 +1434,19 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "春季 · 20棟別墅式住宿",
+    "timing": "Preferred聯盟飯店頁接受2027春季起預訂；非飯店自身公告",
     "sources": [
       {
         "url": "https://www.globenewswire.com/news-release/2026/11/17/3404707/0/en/preferred-hotels-resorts-reveals-its-new-independent-hotel-openings-for-2027.html",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://preferredhotels.com/hotels/us-virgin-islands/the-botany",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
     "sourceStatus": null,
@@ -1182,12 +1457,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "Preferred聯盟飯店頁接受2027春季起預訂；非飯店自身公告"
       }
     ],
     "legacy": {
@@ -1212,7 +1494,8 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
-    }
+    },
+    "affiliation": "Preferred Hotels & Resorts"
   },
   {
     "id": "LHI-AMERICAS-00023",
@@ -1223,18 +1506,25 @@
     "brand": "ÀNI Private Resorts",
     "group": null,
     "groupVerification": null,
-    "propertyType": null,
+    "propertyType": "私人別墅度假村",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "1月 · 15間套房",
+    "timing": "ÀNI官方飯店頁搜尋摘要列2027年1月",
     "sources": [
       {
         "url": "https://jameshenri.com/hotels/openings/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://aniprivateresorts.com/ani-shoal-bay/",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -1242,12 +1532,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "ÀNI官方飯店頁搜尋摘要列2027年1月"
       }
     ],
     "legacy": {
@@ -1275,66 +1572,6 @@
     }
   },
   {
-    "id": "LHI-AMERICAS-00024",
-    "region": "americas",
-    "name": "Anamara by Anakata",
-    "country": "厄瓜多",
-    "city": "加拉巴哥群島",
-    "brand": "Anakata",
-    "group": null,
-    "groupVerification": null,
-    "propertyType": null,
-    "openingKind": null,
-    "openingYear": 2027,
-    "timing": "11月 · 9間套房",
-    "sources": [
-      {
-        "url": "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen",
-        "classification": null,
-        "verified": false
-      }
-    ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
-    "dates": {
-      "migrated": "2026-12-12",
-      "firstRecorded": null,
-      "lastVerified": null,
-      "lastMaterialProgress": null,
-      "archived": null
-    },
-    "history": [
-      {
-        "date": "2026-12-12",
-        "event": "MIGRATED_FROM_V19"
-      }
-    ],
-    "legacy": {
-      "row": [
-        "Anamara by Anakata",
-        "厄瓜多",
-        "加拉巴哥群島",
-        "Anakata",
-        "2027",
-        "11月 · 9間套房",
-        "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen",
-        "獨立旅宿"
-      ],
-      "official": false,
-      "profile": "Relais & Châteaux 2026年12月新成員名單所列的獨立旅宿；規模與開幕日期見報導。業主、經營歷史及正式星級尚待查證。",
-      "links": [
-        [
-          "情報來源",
-          "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen"
-        ]
-      ],
-      "progress": "",
-      "risk": "",
-      "checked": "2026-12-12"
-    }
-  },
-  {
     "id": "LHI-AMERICAS-00025",
     "region": "americas",
     "name": "Mandarin Oriental Kanai, Riviera Maya",
@@ -1346,15 +1583,17 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2028,
-    "timing": "",
+    "timing": "品牌2026-11-24公告確認動土；原2028日期尚未在本輪取得全文確認",
     "sources": [
       {
         "url": "https://press.mandarinoriental.com/riviera-maya-groundbreaking/?lang=eng",
         "classification": null,
-        "verified": false
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -1362,12 +1601,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2028,
+        "reason": "品牌2026-11-24公告確認動土；原2028日期尚未在本輪取得全文確認"
       }
     ],
     "legacy": {
@@ -1401,15 +1647,36 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "4月",
+    "timing": "Hyatt官網有飯店專頁；開發商列2027春季，媒體列4月",
     "sources": [
       {
         "url": "https://expertoenhoteles.com/en/new-hotels-latin-america-caribbean-2027/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.hyatt.com/andaz/en-US/plsaz-andaz-turks-and-caicos-at-grace-bay",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+      },
+      {
+        "url": "https://www.turksandcaicosresidences.com/",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+      },
+      {
+        "url": "https://onemileatatime.com/news/andaz-turks-caicos-grace-bay/",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -1417,12 +1684,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "Hyatt官網有飯店專頁；開發商列2027春季，媒體列4月"
       }
     ],
     "legacy": {
@@ -1456,15 +1730,22 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "",
+    "timing": "Pendry 2026-04-23新聞稿確認封頂及2027目標",
     "sources": [
       {
         "url": "https://expertoenhoteles.com/en/new-hotels-latin-america-caribbean-2027/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.pendry.com/media/pendry-barbados-tops-off-resort-and-residences-ahead-of-2027-opening/",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -1472,12 +1753,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "Pendry 2026-04-23新聞稿確認封頂及2027目標"
       }
     ],
     "legacy": {
@@ -1511,15 +1799,22 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "10月",
+    "timing": "地方媒體引述Cipriani主管預計2027年10月",
     "sources": [
       {
         "url": "https://expertoenhoteles.com/en/new-hotels-latin-america-caribbean-2027/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.portada.com.uy/locanda-abrio-oficialmente-la-temporada-y-cipriani-confirmo-casino-nuevas-propuestas-y-fecha-para-el-gran-resort-punta-del-este-101694",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "MEDIA_REPORTED",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -1527,12 +1822,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "地方媒體引述Cipriani主管預計2027年10月"
       }
     ],
     "legacy": {
@@ -1564,17 +1866,24 @@
     "group": null,
     "groupVerification": null,
     "propertyType": null,
-    "openingKind": null,
+    "openingKind": "REBRAND",
     "openingYear": 2027,
-    "timing": "年底分階段",
+    "timing": "烏拉圭媒體報導原Enjoy飯店分階段轉型，2026年底第一階段、2027年底第二階段",
     "sources": [
       {
         "url": "https://expertoenhoteles.com/en/new-hotels-latin-america-caribbean-2027/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.elpais.com.uy/negocios/empresas/nuevo-hotel-fasano-punta-del-este-por-dentro-reformas-shopping-ex-conrad",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "MEDIA_REPORTED",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -1582,12 +1891,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "烏拉圭媒體報導原Enjoy飯店分階段轉型，2026年底第一階段、2027年底第二階段"
       }
     ],
     "legacy": {
@@ -1621,28 +1937,42 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "",
+    "timing": "Hyatt正式簽約公告原訂2027年底；現行工期仍須複查",
     "sources": [
       {
         "url": "https://expertoenhoteles.com/en/new-hotels-latin-america-caribbean-2027/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://newsroom.hyatt.com/CasaDuhauDevelopment",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "Hyatt正式簽約公告原訂2027年底；現行工期仍須複查"
       }
     ],
     "legacy": {
