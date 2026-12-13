@@ -523,9 +523,9 @@
       "name": "Marriott International",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": "國際飯店營運與品牌管理集團，旗下涵蓋奢華、優質及其他住宿品牌。",
-      "foundingYear": null,
-      "origin": null,
+      "profile": "萬豪家族於一九二七年在美國華盛頓特區開設飲品店，逐步拓展餐飲及住宿事業，一九五七年開設首間飯店。一九九三年企業分拆成立萬豪國際，後透過品牌開發與收購建立橫跨奢華、高端、精選服務及長住市場的國際飯店管理體系。",
+      "foundingYear": 1993,
+      "origin": "美國華盛頓特區",
       "headquarters": null,
       "founders": [],
       "officialWebsite": "https://www.marriott.com/brands.mi",
@@ -536,10 +536,49 @@
           "checkedAt": "2026-12-13",
           "inspection": "PAGE_TEXT",
           "snapshotNote": "網頁索引約四個月前擷取"
+        },
+        {
+          "url": "https://www.marriott.com/about/culture-and-values/history.mi",
+          "title": "Marriott corporate history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.marriott.com/en-gb/culture-and-values/marriott-family-history.mi",
+          "title": "Marriott family history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://help.marriott.com/s/article/Article-24483",
+          "title": "Marriott brand positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
-      "directoryEligible": true
+      "directoryEligible": true,
+      "originCountry": "US",
+      "originSources": [
+        {
+          "url": "https://www.marriott.com/about/culture-and-values/history.mi",
+          "title": "Marriott corporate history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.marriott.com/en-gb/culture-and-values/marriott-family-history.mi",
+          "title": "Marriott family history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://help.marriott.com/s/article/Article-24483",
+          "title": "Marriott brand positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-GRP-00018",
@@ -1175,16 +1214,62 @@
     {
       "id": "LHI-BRD-00014",
       "name": "Bulgari",
-      "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
-      "foundingYear": null,
-      "origin": null,
+      "aliases": [
+        "Bvlgari Hotels & Resorts",
+        "Bulgari Hotels & Resorts"
+      ],
+      "verificationStatus": "VERIFIED",
+      "profile": "寶格麗飯店及度假村將義大利珠寶品牌的設計傳統延伸至奢華旅宿，首間飯店位於米蘭。由寶格麗與萬豪合作發展，旗下住宿結合義式美學、餐飲、工藝及精緻服務，主要選擇國際都市與高端度假目的地。",
+      "foundingYear": 2004,
+      "origin": "義大利米蘭（首間飯店）",
       "headquarters": null,
       "founders": [],
-      "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "officialWebsite": "https://www.bulgarihotels.com/",
+      "sources": [
+        {
+          "url": "https://www.bulgarihotels.com/en-US/milan?articleTopic=Bulgari",
+          "title": "Bulgari inaugural hotel in Milan",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://careers.marriott.com/brands/bulgari/",
+          "title": "Marriott Bulgari brand profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.hotel-development.marriott.com/brands/luxury-brands",
+          "title": "Marriott luxury development portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "originCountry": "IT",
+      "originSources": [
+        {
+          "url": "https://www.bulgarihotels.com/en-US/milan?articleTopic=Bulgari",
+          "title": "Bulgari inaugural hotel in Milan",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://careers.marriott.com/brands/bulgari/",
+          "title": "Marriott Bulgari brand profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.hotel-development.marriott.com/brands/luxury-brands",
+          "title": "Marriott luxury development portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "directoryEligible": true,
+      "segment": "Luxury",
+      "openingCoverage": "TRACKED"
     },
     {
       "id": "LHI-BRD-00015",
@@ -1408,9 +1493,9 @@
       "name": "EDITION",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": "結合當代設計、餐飲及生活風格。",
+      "profile": "由萬豪國際與精品飯店發展先驅伊恩施拉格共同構思，以當代設計及個別飯店的空間識別重新詮釋奢華住宿。品牌結合地方文化、餐飲及娛樂空間，讓各間飯店呈現不同的城市氣質，而非採用完全一致的裝潢模式。",
       "foundingYear": null,
-      "origin": null,
+      "origin": "美國；由萬豪與美國飯店設計先驅合作發展",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
@@ -1421,12 +1506,39 @@
           "checkedAt": "2026-12-13",
           "inspection": "PAGE_TEXT",
           "snapshotNote": "網頁索引約四個月前擷取"
+        },
+        {
+          "url": "https://www.editionhotels.com/the-idea/",
+          "title": "EDITION concept and collaboration",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.hotel-development.marriott.com/brands/luxury-brands",
+          "title": "Marriott luxury development portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "directoryEligible": true,
       "segment": "Distinctive Luxury",
-      "openingCoverage": "TRACKED"
+      "openingCoverage": "TRACKED",
+      "originCountry": "US",
+      "originSources": [
+        {
+          "url": "https://www.editionhotels.com/the-idea/",
+          "title": "EDITION concept and collaboration",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.hotel-development.marriott.com/brands/luxury-brands",
+          "title": "Marriott luxury development portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00026",
@@ -1826,9 +1938,9 @@
       "name": "JW Marriott",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": "重視身心平衡及舒適的奢華住宿。",
-      "foundingYear": null,
-      "origin": null,
+      "profile": "以萬豪創辦人命名的奢華飯店品牌，首間飯店於一九八四年在華盛頓特區開幕。品牌著重舒適且親切的高端住宿，將身心平衡的理念融入服務與空間，旗下城市飯店及度假村為商務和休閒旅客提供不同的住宿體驗。",
+      "foundingYear": 1984,
+      "origin": "美國華盛頓特區",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
@@ -1839,12 +1951,51 @@
           "checkedAt": "2026-12-13",
           "inspection": "PAGE_TEXT",
           "snapshotNote": "網頁索引約四個月前擷取"
+        },
+        {
+          "url": "https://www.marriott.com/about/culture-and-values/history.mi",
+          "title": "Marriott corporate history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://help.marriott.com/s/article/Article-24483",
+          "title": "Marriott brand positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.hotel-development.marriott.com/brands/luxury-brands",
+          "title": "Marriott luxury development portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "directoryEligible": true,
       "segment": "Luxury",
-      "openingCoverage": "TRACKED"
+      "openingCoverage": "TRACKED",
+      "originCountry": "US",
+      "originSources": [
+        {
+          "url": "https://www.marriott.com/about/culture-and-values/history.mi",
+          "title": "Marriott corporate history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://help.marriott.com/s/article/Article-24483",
+          "title": "Marriott brand positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.hotel-development.marriott.com/brands/luxury-brands",
+          "title": "Marriott luxury development portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00039",
@@ -2032,9 +2183,9 @@
       "name": "Luxury Collection",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": "匯集具有地方歷史及文化特色的飯店。",
-      "foundingYear": null,
-      "origin": null,
+      "profile": "豪華精選的歷史可追溯至一九〇六年於義大利威尼斯創立的飯店體系，一九九四年發展為現代品牌。旗下集合具有獨特歷史、地方文化及建築特色的奢華飯店，各館保留個別識別，藉住宿體驗呈現不同目的地的文化傳承。",
+      "foundingYear": 1994,
+      "origin": "義大利威尼斯（歷史源於CIGA）",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
@@ -2045,12 +2196,39 @@
           "checkedAt": "2026-12-13",
           "inspection": "PAGE_TEXT",
           "snapshotNote": "網頁索引約四個月前擷取"
+        },
+        {
+          "url": "https://the-luxury-collection.marriott.com/about/",
+          "title": "The Luxury Collection history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.hotel-development.marriott.com/brands/luxury-brands",
+          "title": "Marriott luxury development portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "directoryEligible": true,
       "segment": "Distinctive Luxury",
-      "openingCoverage": "TRACKED"
+      "openingCoverage": "TRACKED",
+      "originCountry": "IT",
+      "originSources": [
+        {
+          "url": "https://the-luxury-collection.marriott.com/about/",
+          "title": "The Luxury Collection history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.hotel-development.marriott.com/brands/luxury-brands",
+          "title": "Marriott luxury development portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00047",
@@ -2480,9 +2658,9 @@
       "name": "Ritz-Carlton",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": "以精緻服務與經典奢華為定位。",
-      "foundingYear": null,
-      "origin": null,
+      "profile": "現代麗思卡爾頓飯店公司於一九八三年成立，承襲歐洲經典旅宿的歷史與待客傳統，後由萬豪逐步收購。品牌以細緻的個人化服務及奢華住宿為核心，旗下涵蓋都市飯店、海濱度假村與其他高端住宿形式。",
+      "foundingYear": 1983,
+      "origin": "美國現代飯店公司；承襲歐洲麗思旅宿傳統",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
@@ -2493,21 +2671,60 @@
           "checkedAt": "2026-12-13",
           "inspection": "PAGE_TEXT",
           "snapshotNote": "網頁索引約四個月前擷取"
+        },
+        {
+          "url": "https://www.ritzcarlton.com/en/about-the-ritz-carlton/our-legacy//",
+          "title": "Ritz-Carlton heritage",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.marriott.com/about/culture-and-values/history.mi",
+          "title": "Marriott corporate history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.hotel-development.marriott.com/brands/luxury-brands",
+          "title": "Marriott luxury development portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "directoryEligible": true,
       "segment": "Luxury",
-      "openingCoverage": "TRACKED"
+      "openingCoverage": "TRACKED",
+      "originCountry": "US",
+      "originSources": [
+        {
+          "url": "https://www.ritzcarlton.com/en/about-the-ritz-carlton/our-legacy//",
+          "title": "Ritz-Carlton heritage",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.marriott.com/about/culture-and-values/history.mi",
+          "title": "Marriott corporate history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.hotel-development.marriott.com/brands/luxury-brands",
+          "title": "Marriott luxury development portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00067",
       "name": "Ritz-Carlton Reserve",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": "著重目的地特色與較私密的度假體驗。",
-      "foundingYear": null,
-      "origin": null,
+      "profile": "麗思卡爾頓旗下著重私密度假體驗的奢華品牌，首間旅宿於二〇〇九年在泰國喀比開幕。各地度假村依據所在環境發展獨特的建築及住宿特色，重視自然景觀、地方文化與個人化服務，提供不同於大型都市飯店的住宿選擇。",
+      "foundingYear": 2009,
+      "origin": "泰國喀比（首間旅宿）；由美國麗思卡爾頓推出",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
@@ -2518,12 +2735,51 @@
           "checkedAt": "2026-12-13",
           "inspection": "PAGE_TEXT",
           "snapshotNote": "網頁索引約四個月前擷取"
+        },
+        {
+          "url": "https://www.ritzcarlton.com/en/about-the-ritz-carlton/our-legacy//",
+          "title": "Ritz-Carlton heritage",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ritzcarlton.com/en/hotels/kbvrz-phulay-bay-a-ritz-carlton-reserve/overview/",
+          "title": "First Reserve property",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.hotel-development.marriott.com/brands/luxury-brands",
+          "title": "Marriott luxury development portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "directoryEligible": true,
       "segment": "Distinctive Luxury",
-      "openingCoverage": "TRACKED"
+      "openingCoverage": "TRACKED",
+      "originCountry": "TH",
+      "originSources": [
+        {
+          "url": "https://www.ritzcarlton.com/en/about-the-ritz-carlton/our-legacy//",
+          "title": "Ritz-Carlton heritage",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ritzcarlton.com/en/hotels/kbvrz-phulay-bay-a-ritz-carlton-reserve/overview/",
+          "title": "First Reserve property",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.hotel-development.marriott.com/brands/luxury-brands",
+          "title": "Marriott luxury development portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00068",
@@ -2698,9 +2954,9 @@
       "name": "St. Regis",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": "以傳統儀式及個人化服務為特色。",
-      "foundingYear": null,
-      "origin": null,
+      "profile": "瑞吉的歷史始於一九〇四年紐約瑞吉飯店，由約翰雅各阿斯特創辦。品牌延續早期紐約社交文化及精緻待客傳統，以管家服務、個人化接待與具歷史傳承的住宿儀式建立特色，後拓展至全球城市與度假目的地。",
+      "foundingYear": 1904,
+      "origin": "美國紐約",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
@@ -2711,12 +2967,39 @@
           "checkedAt": "2026-12-13",
           "inspection": "PAGE_TEXT",
           "snapshotNote": "網頁索引約四個月前擷取"
+        },
+        {
+          "url": "https://st-regis.marriott.com/culture/history-heritage/",
+          "title": "St. Regis history and heritage",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.hotel-development.marriott.com/brands/luxury-brands",
+          "title": "Marriott luxury development portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "directoryEligible": true,
       "segment": "Luxury",
-      "openingCoverage": "TRACKED"
+      "openingCoverage": "TRACKED",
+      "originCountry": "US",
+      "originSources": [
+        {
+          "url": "https://st-regis.marriott.com/culture/history-heritage/",
+          "title": "St. Regis history and heritage",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.hotel-development.marriott.com/brands/luxury-brands",
+          "title": "Marriott luxury development portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00076",
@@ -2986,9 +3269,9 @@
         "W"
       ],
       "verificationStatus": "VERIFIED",
-      "profile": "以鮮明設計及社交生活風格為特色。",
+      "profile": "源於紐約都市社交文化的奢華生活風格品牌，以鮮明的設計語言及富有活力的公共空間區別於傳統奢華飯店。旗下飯店透過餐飲、音樂、社交活動與地方文化建立特色，讓住宿成為探索當代城市生活的一部分。",
       "foundingYear": null,
-      "origin": null,
+      "origin": "美國紐約",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
@@ -2999,12 +3282,51 @@
           "checkedAt": "2026-12-13",
           "inspection": "PAGE_TEXT",
           "snapshotNote": "網頁索引約四個月前擷取"
+        },
+        {
+          "url": "https://w-hotels.marriott.com/about-w/",
+          "title": "W Hotels brand origin and positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://help.marriott.com/s/article/Article-24483",
+          "title": "Marriott brand positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.hotel-development.marriott.com/brands/luxury-brands",
+          "title": "Marriott luxury development portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "directoryEligible": true,
       "segment": "Distinctive Luxury",
-      "openingCoverage": "TRACKED"
+      "openingCoverage": "TRACKED",
+      "originCountry": "US",
+      "originSources": [
+        {
+          "url": "https://w-hotels.marriott.com/about-w/",
+          "title": "W Hotels brand origin and positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://help.marriott.com/s/article/Article-24483",
+          "title": "Marriott brand positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.hotel-development.marriott.com/brands/luxury-brands",
+          "title": "Marriott luxury development portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00090",
@@ -12316,6 +12638,28 @@
         }
       ],
       "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00017",
+      "toId": "LHI-BRD-00014",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.hotel-development.marriott.com/brands/luxury-brands",
+          "title": "Marriott luxury development portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://careers.marriott.com/brands/bulgari/",
+          "title": "Marriott Bulgari brand profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     }
   ],
   "propertyLinks": [
