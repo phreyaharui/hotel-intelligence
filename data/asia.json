@@ -570,16 +570,21 @@
       "未定",
       "Janu",
       "TBA",
-      "2027或之後",
-      "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+      "具體環礁及日期未公布",
+      "https://www.janu.com/destinations/",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": ""
   },
   {
@@ -612,17 +617,22 @@
       "馬爾地夫",
       "Kaafu Atoll",
       "Maxx Royal",
-      "TBA",
-      "2027或之後",
-      "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+      "2027",
+      "Q4 · 產業媒體預估",
+      "https://embed-rech-01.dialog.cm/orcamediagroup/docs/travel_trade_maldives",
       ""
     ],
     "official": false,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "Kaafu Atoll"
   },
   {
@@ -1204,15 +1214,24 @@
       "Oberoi",
       "2028",
       "9月 · 翻新重開",
-      "https://saostay.com/hotel-openings/region/asia",
-      ""
+      "https://www.bazaarwatch.com/announcement/49826/eih-limited-closure-of-operations",
+      "翻修重開"
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
-    "risk": "",
-    "checked": "2026-12-12",
+    "links": [
+      [
+        "Previous source",
+        "https://saostay.com/hotel-openings/region/asia"
+      ],
+      [
+        "Hotel restoration notice",
+        "https://www.oberoihotels.com/hotels-in-kolkata/policies/"
+      ]
+    ],
+    "progress": "2026-08-06 企業法定公告：工程範圍擴大，重開延至2028年9月",
+    "risk": "DELAYED",
+    "checked": "2026-12-13",
     "adminDivision1": "西孟加拉邦"
   },
   {
@@ -1464,9 +1483,9 @@
         "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen"
       ]
     ],
-    "progress": "",
+    "progress": "2026-12 產業媒體引述 Relais & Châteaux 公布之開幕月份",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "峇里省"
   },
   {
@@ -1488,9 +1507,9 @@
         "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen"
       ]
     ],
-    "progress": "",
+    "progress": "2026-12 產業媒體引述 Relais & Châteaux 公布之開幕月份",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "拉達克聯邦直轄區"
   },
   {
