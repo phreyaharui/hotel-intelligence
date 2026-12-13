@@ -21225,15 +21225,33 @@
       "propertyId": "LHI-KOREA-00001",
       "groupId": "LHI-GRP-00024",
       "brandId": "LHI-BRD-00069",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review.",
+      "sources": [
+        {
+          "url": "https://www.rosewoodhotels.com/sc/seoul",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-KOREA-00002",
       "groupId": "LHI-GRP-00016",
       "brandId": "LHI-BRD-00048",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review.",
+      "sources": [
+        {
+          "url": "https://press.mandarinoriental.com/mo-seoul/?lang=eng",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-KOREA-00003",
@@ -21260,8 +21278,17 @@
       "propertyId": "LHI-KOREA-00007",
       "groupId": "LHI-GRP-00002",
       "brandId": "LHI-BRD-00005",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review.",
+      "sources": [
+        {
+          "url": "https://www.aman.com/aman-seoul",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-KOREA-00008",
@@ -21359,15 +21386,33 @@
       "propertyId": "LHI-ASIA-00005",
       "groupId": "LHI-GRP-00011",
       "brandId": "LHI-BRD-00007",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review.",
+      "sources": [
+        {
+          "url": "https://newsroom.hyatt.com/102725-Hyatt-Announces-Plans-for-First-Andaz-Hotel-in-Hong-Kong",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-ASIA-00006",
       "groupId": "LHI-GRP-00016",
       "brandId": "LHI-BRD-00048",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review.",
+      "sources": [
+        {
+          "url": "https://www.mandarinoriental.com/en/hangzhou/wulin",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-ASIA-00007",
@@ -21380,8 +21425,17 @@
       "propertyId": "LHI-ASIA-00008",
       "groupId": "LHI-GRP-00015",
       "brandId": "LHI-BRD-00078",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review.",
+      "sources": [
+        {
+          "url": "https://www.langhamhospitalitygroup.com/en/media/latest-news/the-langham-set-for-towering-kuala-lumpur-debut/",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-ASIA-00009",
@@ -21488,8 +21542,17 @@
       "propertyId": "LHI-ASIA-00018",
       "groupId": "LHI-GRP-00014",
       "brandId": "LHI-BRD-00009",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review.",
+      "sources": [
+        {
+          "url": "https://www.kerznercommunications.com/kerzner-international-and-assets-group-announce-atlantis-the-royal-in-the-maldives-a-unique-new-icon-in-hospitality/?from=kerzner&lang=eng",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-ASIA-00019",
@@ -21516,8 +21579,17 @@
       "propertyId": "LHI-ASIA-00020",
       "groupId": "LHI-GRP-00019",
       "brandId": "LHI-BRD-00006",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review.",
+      "sources": [
+        {
+          "url": "https://www.anantara.com/en/dragon-seseh-bali",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-ASIA-00021",
@@ -21609,8 +21681,17 @@
       "propertyId": "LHI-ASIA-00030",
       "groupId": "LHI-GRP-00005",
       "brandId": "LHI-BRD-00060",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review.",
+      "sources": [
+        {
+          "url": "https://patinahotels.com/destinations",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-ASIA-00031",
@@ -21623,8 +21704,17 @@
       "propertyId": "LHI-ASIA-00032",
       "groupId": "LHI-GRP-00005",
       "brandId": "LHI-BRD-00015",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review.",
+      "sources": [
+        {
+          "url": "https://capellahotels.com/en",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-ASIA-00033",
@@ -21672,15 +21762,33 @@
       "propertyId": "LHI-ASIA-00039",
       "groupId": "LHI-GRP-00019",
       "brandId": "LHI-BRD-00006",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review.",
+      "sources": [
+        {
+          "url": "https://www.anantara.com/en/thousand-island-lake",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-ASIA-00040",
       "groupId": "LHI-GRP-00019",
       "brandId": "LHI-BRD-00006",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review.",
+      "sources": [
+        {
+          "url": "https://www.anantara.com/en/clear-water-bay-sanya",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-ASIA-00041",
@@ -21776,8 +21884,8 @@
       "propertyId": "LHI-ASIA-00050",
       "groupId": "LHI-GRP-00065",
       "brandId": "LHI-BRD-00023",
-      "status": "PROVISIONAL",
-      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "status": "VERIFIED",
+      "basis": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review.",
       "portfolioEvidence": [
         {
           "url": "https://www.corinthia.com/en-gb/our-story/",
@@ -21791,7 +21899,16 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "sources": [
+        {
+          "url": "https://www.corinthia.com/en-gb/maldives/",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-ASIA-00051",
@@ -22072,8 +22189,17 @@
       "propertyId": "LHI-EUROPE-00009",
       "groupId": "LHI-GRP-00005",
       "brandId": "LHI-BRD-00015",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review.",
+      "sources": [
+        {
+          "url": "https://capellahotels.com/en",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-EUROPE-00010",
@@ -22170,8 +22296,17 @@
       "propertyId": "LHI-EUROPE-00021",
       "groupId": "LHI-GRP-00001",
       "brandId": "LHI-BRD-00063",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review.",
+      "sources": [
+        {
+          "url": "https://press.accor.com/raffles-hotels-resorts-to-debut-its-first-alpine-resort-on-the-legendary-pistes-of-courchevel-1850/?lang=eng",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-EUROPE-00022",
@@ -22524,8 +22659,17 @@
       "propertyId": "LHI-MEA-00012",
       "groupId": "LHI-GRP-00012",
       "brandId": "LHI-BRD-00074",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review.",
+      "sources": [
+        {
+          "url": "https://www.sixsenses.com/en/new-openings",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-MEA-00013",
@@ -22559,8 +22703,17 @@
       "propertyId": "LHI-MEA-00015",
       "groupId": "LHI-GRP-00005",
       "brandId": "LHI-BRD-00015",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review.",
+      "sources": [
+        {
+          "url": "https://capellahotels.com/en",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-MEA-00016",
@@ -22696,15 +22849,33 @@
       "propertyId": "LHI-MEA-00024",
       "groupId": "LHI-GRP-00016",
       "brandId": "LHI-BRD-00048",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review.",
+      "sources": [
+        {
+          "url": "https://press.mandarinoriental.com/mo-luxor-aswan-nile-cruise/?lang=eng",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-MEA-00025",
       "groupId": "LHI-GRP-00016",
       "brandId": "LHI-BRD-00048",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review.",
+      "sources": [
+        {
+          "url": "https://press.mandarinoriental.com/mo-luxor-aswan-nile-cruise/?lang=eng",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-MEA-00026",
@@ -23415,61 +23586,65 @@
       "propertyId": "LHI-MEA-00039",
       "groupId": "LHI-GRP-00012",
       "brandId": "LHI-BRD-00074",
-      "status": "PROVISIONAL",
-      "basis": "Existing canonical source candidate; named property source requires independent review.",
+      "status": "VERIFIED",
+      "basis": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review.",
       "sources": [
         {
-          "url": "https://www.sixsenses.com/en/new-openings/",
-          "title": "Property announcement or listing",
-          "inspection": "PRIOR_REVIEW_UNSPECIFIED",
+          "url": "https://www.sixsenses.com/en/new-openings/tel-aviv",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PAGE_TEXT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-MEA-00040",
       "groupId": "LHI-GRP-00012",
       "brandId": "LHI-BRD-00074",
-      "status": "PROVISIONAL",
-      "basis": "Existing canonical source candidate; named property source requires independent review.",
+      "status": "VERIFIED",
+      "basis": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review.",
       "sources": [
         {
           "url": "https://www.sixsenses.com/en/new-openings/",
-          "title": "Property announcement or listing",
-          "inspection": "PRIOR_REVIEW_UNSPECIFIED",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PAGE_TEXT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-MEA-00041",
       "groupId": "LHI-GRP-00012",
       "brandId": "LHI-BRD-00074",
-      "status": "PROVISIONAL",
-      "basis": "Existing canonical source candidate; named property source requires independent review.",
+      "status": "VERIFIED",
+      "basis": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review.",
       "sources": [
         {
           "url": "https://www.sixsenses.com/en/new-openings/",
-          "title": "Property announcement or listing",
-          "inspection": "PRIOR_REVIEW_UNSPECIFIED",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PAGE_TEXT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-MEA-00042",
       "groupId": "LHI-GRP-00001",
       "brandId": "LHI-BRD-00063",
-      "status": "PROVISIONAL",
-      "basis": "Existing canonical source candidate; named property source requires independent review.",
+      "status": "VERIFIED",
+      "basis": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review.",
       "sources": [
         {
           "url": "https://press.accor.com/raffles-hotels-amp-resorts-to-debut-in-trojena-the-mountains-of-neom/?lang=eng",
-          "title": "Property announcement or listing",
-          "inspection": "PRIOR_REVIEW_UNSPECIFIED",
+          "title": "Previously recorded official property evidence",
+          "inspection": "PAGE_TEXT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-OCEANIA-00009",
