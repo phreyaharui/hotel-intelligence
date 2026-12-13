@@ -177,17 +177,23 @@
       "Calistoga",
       "Rosewood",
       "2027",
-      "04/15",
-      "https://thenewgrand.com/most-anticipated/2027/",
+      "4月15日（可入住起日）",
+      "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/a-new-chapter-unfolds-on-calistoga-s-ridgeline/",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "Previous source",
+        "https://thenewgrand.com/most-anticipated/2027/"
+      ]
+    ],
+    "progress": "2026-11-05 官方公布接受預訂",
     "risk": "",
-    "checked": "2026-12-11",
-    "adminDivision1": "加利福尼亞州"
+    "checked": "2026-12-13",
+    "adminDivision1": "加利福尼亞州",
+    "bookingStatus": "已開放2027年4月15日起住宿預訂"
   },
   {
     "row": [
@@ -197,15 +203,20 @@
       "Auberge",
       "2027",
       "未定",
-      "https://thenewgrand.com/most-anticipated/2027/",
+      "https://auberge.com/about-us/",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "Previous source",
+        "https://thenewgrand.com/most-anticipated/2027/"
+      ]
+    ],
+    "progress": "品牌現行開幕名單列2027年",
     "risk": "",
-    "checked": "2026-12-11",
+    "checked": "2026-12-13",
     "adminDivision1": "德克薩斯州"
   },
   {
@@ -216,15 +227,20 @@
       "Auberge",
       "2027",
       "未定",
-      "https://thenewgrand.com/most-anticipated/2027/",
+      "https://auberge.com/about-us/",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "Previous source",
+        "https://thenewgrand.com/most-anticipated/2027/"
+      ]
+    ],
+    "progress": "品牌現行開幕名單列2027年",
     "risk": "",
-    "checked": "2026-12-11",
+    "checked": "2026-12-13",
     "adminDivision1": "德克薩斯州"
   },
   {
@@ -233,17 +249,22 @@
       "美國",
       "Miami Beach",
       "Waldorf Astoria",
-      "2028",
-      "Q1",
-      "https://thenewgrand.com/most-anticipated/2028/",
+      "2027",
+      "冬季 · 官方目標",
+      "https://stories.hilton.com/releases/new-hilton-openings-in-2027",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://thenewgrand.com/most-anticipated/2028/"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-11",
+    "checked": "2026-12-13",
     "adminDivision1": "佛羅里達州"
   },
   {
@@ -254,15 +275,20 @@
       "Aman",
       "2028",
       "未定",
-      "https://thenewgrand.com/most-anticipated/2028/",
+      "https://www.aman.com/destinations/country/usa-caribbean",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://thenewgrand.com/most-anticipated/2028/"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-11",
+    "checked": "2026-12-13",
     "adminDivision1": "加利福尼亞州"
   },
   {
@@ -273,15 +299,20 @@
       "Aman",
       "2028",
       "未定",
-      "https://thenewgrand.com/most-anticipated/2028/",
+      "https://www.aman.com/destinations/country/usa-caribbean",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://thenewgrand.com/most-anticipated/2028/"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-11",
+    "checked": "2026-12-13",
     "adminDivision1": "佛羅里達州"
   },
   {
@@ -349,15 +380,20 @@
       "Auberge",
       "2027",
       "未定",
-      "https://thenewgrand.com/hotels/",
+      "https://auberge.com/about-us/",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "Previous source",
+        "https://thenewgrand.com/hotels/"
+      ]
+    ],
+    "progress": "品牌現行開幕名單列2027年",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "佛羅里達州"
   },
   {
@@ -621,5 +657,463 @@
     "risk": "",
     "checked": "2026-12-13",
     "adminDivision1": "華盛頓州"
+  },
+  {
+    "row": [
+      "Montage Punta Mita",
+      "墨西哥",
+      "Punta Mita",
+      "Montage",
+      "2027",
+      "原官方目標年 · 145間",
+      "https://www.pendry.com/media/montage-and-pendry-punta-mita-officially-break-ground-in-nayarit/",
+      ""
+    ],
+    "adminDivision1": "納亞里特州",
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "官方確認開發計畫；開幕時間依來源標註",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Pendry Punta Mita",
+      "墨西哥",
+      "Punta Mita",
+      "Pendry",
+      "2027",
+      "原官方目標年 · 125間",
+      "https://www.pendry.com/media/montage-and-pendry-punta-mita-officially-break-ground-in-nayarit/",
+      ""
+    ],
+    "adminDivision1": "納亞里特州",
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "官方確認開發計畫；開幕時間依來源標註",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Rosewood Mexico City",
+      "墨西哥",
+      "墨西哥城",
+      "Rosewood",
+      "2028",
+      "未定",
+      "https://www.rosewoodhotels.com/en/mexico-city",
+      ""
+    ],
+    "adminDivision1": "墨西哥城",
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "官方確認開發計畫；開幕時間依來源標註",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Six Senses Xala",
+      "墨西哥",
+      "Costalegre",
+      "Six Senses",
+      "2028",
+      "51間住宿",
+      "https://www.sixsenses.com/en/new-openings/xala/",
+      ""
+    ],
+    "adminDivision1": "哈利斯科州",
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "官方確認開發計畫；開幕時間依來源標註",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Six Senses Napa",
+      "美國",
+      "Napa Valley",
+      "Six Senses",
+      "TBA",
+      "未定",
+      "https://www.sixsenses.com/en/new-openings",
+      ""
+    ],
+    "adminDivision1": "加利福尼亞州",
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "官方確認開發計畫；開幕時間依來源標註",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Six Senses Telluride",
+      "美國",
+      "Telluride",
+      "Six Senses",
+      "TBA",
+      "未定",
+      "https://www.sixsenses.com/en/new-openings",
+      ""
+    ],
+    "adminDivision1": "科羅拉多州",
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "官方確認開發計畫；開幕時間依來源標註",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "One&Only Hudson Valley",
+      "美國",
+      "Hudson Valley",
+      "One&Only",
+      "2029",
+      "未定",
+      "https://www.oneandonlyresorts.com/destinations/the-americas/united-states",
+      ""
+    ],
+    "adminDivision1": "紐約州",
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "官方確認開發計畫；開幕時間依來源標註",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "The Shore Club Resort and Residences, Auberge Collection",
+      "美國",
+      "Miami Beach",
+      "Auberge",
+      "2028",
+      "未定",
+      "https://auberge.com/about-us/",
+      "品牌轉換"
+    ],
+    "adminDivision1": "佛羅里達州",
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "官方確認開發計畫；開幕時間依來源標註",
+    "risk": "",
+    "checked": "2026-12-13",
+    "formerName": "Shore Club"
+  },
+  {
+    "row": [
+      "Rosewood The Raleigh Miami Beach",
+      "美國",
+      "Miami Beach",
+      "Rosewood",
+      "2027",
+      "媒體預估",
+      "https://www.leading-hoteliers.com/post/notable-luxury-hotel-openings-set-to-define-2027",
+      "品牌轉換"
+    ],
+    "adminDivision1": "佛羅里達州",
+    "official": false,
+    "profile": "",
+    "links": [],
+    "progress": "媒體情報，正式日期及開發進度待確認",
+    "risk": "",
+    "checked": "2026-12-13",
+    "formerName": "The Raleigh"
+  },
+  {
+    "row": [
+      "Bvlgari Hotel Miami Beach",
+      "美國",
+      "Miami Beach",
+      "Bulgari",
+      "TBA",
+      "未定",
+      "https://saostay.com/hotel-openings/region/north-america",
+      ""
+    ],
+    "adminDivision1": "佛羅里達州",
+    "official": false,
+    "profile": "",
+    "links": [],
+    "progress": "媒體情報，正式日期及開發進度待確認",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Amangani",
+      "美國",
+      "Jackson Hole",
+      "Aman",
+      "2027",
+      "媒體重開目標",
+      "https://saostay.com/hotel-openings/region/north-america",
+      "翻修重開"
+    ],
+    "adminDivision1": "懷俄明州",
+    "official": false,
+    "profile": "",
+    "links": [],
+    "progress": "媒體情報，正式日期及開發進度待確認",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Park Hyatt Riviera Maya",
+      "墨西哥",
+      "Riviera Maya",
+      "Park Hyatt",
+      "2027",
+      "媒體預估",
+      "https://www.leading-hoteliers.com/post/notable-luxury-hotel-openings-set-to-define-2027",
+      ""
+    ],
+    "adminDivision1": "金塔納羅奧州",
+    "official": false,
+    "profile": "",
+    "links": [],
+    "progress": "媒體情報，正式日期及開發進度待確認",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Katanchel, A Belmond Hotel",
+      "墨西哥",
+      "Mérida",
+      "Belmond",
+      "2027",
+      "媒體預估",
+      "https://www.leading-hoteliers.com/post/notable-luxury-hotel-openings-set-to-define-2027",
+      ""
+    ],
+    "adminDivision1": "尤卡坦州",
+    "official": false,
+    "profile": "",
+    "links": [],
+    "progress": "媒體情報，正式日期及開發進度待確認",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "The Hearst Hotel, Auberge Collection",
+      "美國",
+      "San Francisco",
+      "Auberge",
+      "TBA",
+      "未定",
+      "https://saostay.com/hotel-openings/region/north-america",
+      ""
+    ],
+    "adminDivision1": "加利福尼亞州",
+    "official": false,
+    "profile": "",
+    "links": [],
+    "progress": "媒體情報，正式日期及開發進度待確認",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Pendry Nashville",
+      "美國",
+      "Nashville",
+      "Pendry",
+      "TBA",
+      "未定",
+      "https://saostay.com/hotel-openings/region/north-america",
+      ""
+    ],
+    "adminDivision1": "田納西州",
+    "official": false,
+    "profile": "",
+    "links": [],
+    "progress": "媒體情報，正式日期及開發進度待確認",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "The Nashville EDITION",
+      "美國",
+      "Nashville",
+      "EDITION",
+      "TBA",
+      "未定",
+      "https://saostay.com/hotel-openings/region/north-america",
+      ""
+    ],
+    "adminDivision1": "田納西州",
+    "official": false,
+    "profile": "",
+    "links": [],
+    "progress": "媒體情報，正式日期及開發進度待確認",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "The Detroit EDITION",
+      "美國",
+      "Detroit",
+      "EDITION",
+      "TBA",
+      "未定",
+      "https://saostay.com/hotel-openings/region/north-america",
+      ""
+    ],
+    "adminDivision1": "密西根州",
+    "official": false,
+    "profile": "",
+    "links": [],
+    "progress": "媒體情報，正式日期及開發進度待確認",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "The Nayarit EDITION",
+      "墨西哥",
+      "Riviera Nayarit",
+      "EDITION",
+      "TBA",
+      "未定",
+      "https://saostay.com/hotel-openings/region/north-america",
+      ""
+    ],
+    "adminDivision1": "納亞里特州",
+    "official": false,
+    "profile": "",
+    "links": [],
+    "progress": "媒體情報，正式日期及開發進度待確認",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "The Scottsdale EDITION",
+      "美國",
+      "Scottsdale",
+      "EDITION",
+      "TBA",
+      "未定",
+      "https://saostay.com/hotel-openings/region/north-america",
+      ""
+    ],
+    "adminDivision1": "亞利桑那州",
+    "official": false,
+    "profile": "",
+    "links": [],
+    "progress": "媒體情報，正式日期及開發進度待確認",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Banyan Tree Bimini",
+      "巴哈馬",
+      "North Bimini",
+      "Banyan Tree",
+      "TBA",
+      "未定",
+      "https://saostay.com/hotel-openings/region/north-america",
+      ""
+    ],
+    "adminDivision1": "比米尼區",
+    "official": false,
+    "profile": "",
+    "links": [],
+    "progress": "媒體情報，正式日期及開發進度待確認",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Nobu Hotel Tulum",
+      "墨西哥",
+      "Tulum",
+      "Nobu",
+      "TBA",
+      "未定",
+      "https://saostay.com/hotel-openings/region/north-america",
+      ""
+    ],
+    "adminDivision1": "金塔納羅奧州",
+    "official": false,
+    "profile": "",
+    "links": [],
+    "progress": "媒體情報，正式日期及開發進度待確認",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "The Ritz-Carlton Paradise Valley",
+      "美國",
+      "Paradise Valley",
+      "Ritz-Carlton",
+      "TBA",
+      "未定",
+      "https://saostay.com/hotel-openings/region/north-america",
+      ""
+    ],
+    "adminDivision1": "亞利桑那州",
+    "official": false,
+    "profile": "",
+    "links": [],
+    "progress": "媒體情報，正式日期及開發進度待確認",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Pendry Mexico City",
+      "墨西哥",
+      "墨西哥城",
+      "Pendry",
+      "TBA",
+      "未定",
+      "https://saostay.com/hotel-openings/region/north-america",
+      ""
+    ],
+    "adminDivision1": "墨西哥城",
+    "official": false,
+    "profile": "",
+    "links": [],
+    "progress": "媒體情報，正式日期及開發進度待確認",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Waldorf Astoria San Miguel de Allende",
+      "墨西哥",
+      "San Miguel de Allende",
+      "Waldorf Astoria",
+      "TBA",
+      "未定",
+      "https://saostay.com/hotel-openings/region/north-america",
+      ""
+    ],
+    "adminDivision1": "瓜納華托州",
+    "official": false,
+    "profile": "",
+    "links": [],
+    "progress": "媒體情報，正式日期及開發進度待確認",
+    "risk": "",
+    "checked": "2026-12-13"
   }
 ]
