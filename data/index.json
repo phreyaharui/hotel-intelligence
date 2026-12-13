@@ -1485,7 +1485,8 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": "REBRAND",
-    "path": "data/upcoming/asia.json"
+    "path": "data/upcoming/asia.json",
+    "formerName": "The Westin Siray Bay Resort & Spa, Phuket"
   },
   {
     "id": "LHI-ASIA-00055",
@@ -1742,7 +1743,8 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": "REBRAND",
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "formerName": "Hotel de Rome"
   },
   {
     "id": "LHI-EUROPE-00002",
@@ -3074,7 +3076,8 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": "REBRAND",
-    "path": "data/upcoming/americas.json"
+    "path": "data/upcoming/americas.json",
+    "formerName": "Hyatt Vancouver Downtown Alberni (originally Shangri-La Vancouver)"
   },
   {
     "id": "LHI-AMERICAS-00009",
@@ -3522,7 +3525,8 @@
     "lifecycle": "REVIEW",
     "openingYear": 2027,
     "openingKind": "REBRAND",
-    "path": "data/upcoming/oceania.json"
+    "path": "data/upcoming/oceania.json",
+    "formerName": "InterContinental Bora Bora Resort & Thalasso Spa"
   },
   {
     "id": "LHI-OCEANIA-00008",
