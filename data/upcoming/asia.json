@@ -2199,8 +2199,8 @@
     "groupVerification": "PENDING",
     "propertyType": "飯店",
     "openingKind": null,
-    "openingYear": null,
-    "timing": "集團開發名單確認計畫，年度未確認",
+    "openingYear": 2029,
+    "timing": "嘉佩樂官網目的地名單列Shenzhen (2029)；原為TBA",
     "sources": [
       {
         "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
@@ -2212,18 +2212,26 @@
         "classification": "OFFICIAL",
         "verified": true,
         "checked": "2026-12-12"
+      },
+      {
+        "url": "https://capellahotels.com/en",
+        "classification": "OFFICIAL",
+        "inspection": "PAGE_TEXT",
+        "verified": true,
+        "checked": "2026-12-13",
+        "observation": "Shenzhen (2029)"
       }
     ],
     "sourceStatus": "OFFICIAL",
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
       "archived": null,
-      "lastSourceReview": "2026-12-12"
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
@@ -2235,6 +2243,13 @@
         "event": "SOURCE_REVIEW",
         "reason": "集團開發名單確認計畫，年度未確認",
         "previousYear": null
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": null,
+        "previousVerificationStatus": "PENDING",
+        "reason": "嘉佩樂官網目的地名單列Shenzhen (2029)；原為TBA"
       }
     ],
     "legacy": {
