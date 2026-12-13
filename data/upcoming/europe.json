@@ -74,7 +74,16 @@
     },
     "formerName": "Hotel de Rome",
     "formerSource": "https://press.fourseasons.com/news-releases/2025/new-four-seasons-in-berlin/?c=t",
-    "formerNameVerified": true
+    "formerNameVerified": true,
+    "adminArea1": "Berlin",
+    "adminArea1Zh": "柏林邦",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "柏林"
+    }
   },
   {
     "id": "LHI-EUROPE-00002",
@@ -151,7 +160,16 @@
     },
     "formerName": "The Park Gstaad",
     "formerSource": "https://press.fourseasons.com/news-releases/2025/new-four-seasons-in-gstaad/",
-    "formerNameVerified": true
+    "formerNameVerified": true,
+    "adminArea1": "Bern",
+    "adminArea1Zh": "伯恩邦",
+    "adminArea1Type": "Canton",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Gstaad"
+    }
   },
   {
     "id": "LHI-EUROPE-00003",
@@ -220,6 +238,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Andalusia",
+    "adminArea1Zh": "安達魯西亞自治區",
+    "adminArea1Type": "Autonomous community",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "塞維亞"
     }
   },
   {
@@ -284,6 +311,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Peloponnese",
+    "adminArea1Zh": "伯羅奔尼撒大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Porto Heli"
     }
   },
   {
@@ -348,6 +384,17 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Apulia",
+    "adminArea1Zh": "普利亞大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [
+      "Puglia"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Puglia"
     }
   },
   {
@@ -412,6 +459,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "England",
+    "adminArea1Zh": "英格蘭",
+    "adminArea1Type": "Constituent country",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "倫敦"
     }
   },
   {
@@ -476,6 +532,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Ionian Islands",
+    "adminArea1Zh": "愛奧尼亞群島大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "科孚島"
     }
   },
   {
@@ -551,6 +616,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "England",
+    "adminArea1Zh": "英格蘭",
+    "adminArea1Type": "Constituent country",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "倫敦"
     }
   },
   {
@@ -635,6 +709,17 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Tuscany",
+    "adminArea1Zh": "托斯卡尼大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [
+      "Toscana"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "佛羅倫斯"
     }
   },
   {
@@ -718,6 +803,17 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Lombardy",
+    "adminArea1Zh": "倫巴底大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [
+      "Lombardia"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "米蘭"
     }
   },
   {
@@ -793,6 +889,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Lazio",
+    "adminArea1Zh": "拉齊奧大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "羅馬"
     }
   },
   {
@@ -868,6 +973,17 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Lombardy",
+    "adminArea1Zh": "倫巴底大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [
+      "Lombardia"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Moltrasio"
     }
   },
   {
@@ -951,6 +1067,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Lazio",
+    "adminArea1Zh": "拉齊奧大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "羅馬"
     }
   },
   {
@@ -1028,7 +1153,16 @@
     },
     "formerName": "Blue Palace (former resort)",
     "formerSource": "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/rosewood-hotels-and-resorts-embraces-mediterranean-living-with-the/",
-    "formerNameVerified": true
+    "formerNameVerified": true,
+    "adminArea1": "Crete",
+    "adminArea1Zh": "克里特大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Elounda"
+    }
   },
   {
     "id": "LHI-EUROPE-00015",
@@ -1103,6 +1237,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Veneto",
+    "adminArea1Zh": "威尼托大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "威尼斯"
     }
   },
   {
@@ -1172,6 +1315,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Brittany",
+    "adminArea1Zh": "布列塔尼大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Belle-Île-en-Mer"
     }
   },
   {
@@ -1249,6 +1401,17 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Apulia",
+    "adminArea1Zh": "普利亞大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [
+      "Puglia"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Lecce"
     }
   },
   {
@@ -1326,6 +1489,17 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Tuscany",
+    "adminArea1Zh": "托斯卡尼大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [
+      "Toscana"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Siena"
     }
   },
   {
@@ -1403,6 +1577,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Umbria",
+    "adminArea1Zh": "翁布里亞大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Perugia"
     }
   },
   {
@@ -1485,6 +1668,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Grand Est",
+    "adminArea1Zh": "大東部大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Rouffach"
     }
   },
   {
@@ -1554,6 +1746,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Auvergne-Rhône-Alpes",
+    "adminArea1Zh": "奧弗涅－隆河－阿爾卑斯大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Courchevel"
     }
   },
   {
@@ -1637,6 +1838,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Centre-Val de Loire",
+    "adminArea1Zh": "中央－羅亞爾河谷大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Saint-Laurent-Nouan"
     }
   },
   {
@@ -1712,6 +1922,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Auvergne-Rhône-Alpes",
+    "adminArea1Zh": "奧弗涅－隆河－阿爾卑斯大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Val d’Isère"
     }
   },
   {
@@ -1781,6 +2000,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Occitanie",
+    "adminArea1Zh": "奧克西塔尼大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Marseillan"
     }
   },
   {
@@ -1857,6 +2085,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Auvergne-Rhône-Alpes",
+    "adminArea1Zh": "奧弗涅－隆河－阿爾卑斯大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Courchevel"
     }
   },
   {
@@ -1932,6 +2169,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "England",
+    "adminArea1Zh": "英格蘭",
+    "adminArea1Type": "Constituent country",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Oxfordshire"
     }
   },
   {
@@ -2016,7 +2262,16 @@
     },
     "formerName": "Hotel Cristallo",
     "formerSource": "https://press.mandarinoriental.com/mandarin-oriental-announces-its-first-mountain-resort-in-cortina-italy",
-    "formerNameVerified": true
+    "formerNameVerified": true,
+    "adminArea1": "Veneto",
+    "adminArea1Zh": "威尼托大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Cortina"
+    }
   },
   {
     "id": "LHI-EUROPE-00028",
@@ -2091,6 +2346,18 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Castile and León",
+    "adminArea1Zh": "卡斯提亞－雷昂自治區",
+    "adminArea1Type": "Autonomous community",
+    "adminArea1Aliases": [
+      "Castilla y León"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "馬德里近郊",
+      "url": "https://avilared.com/art/95519/hotel-six-senses-quexigal-palace-cebreros-busca-personal-40-puestos"
     }
   },
   {
@@ -2168,7 +2435,16 @@
     },
     "formerName": "Dukes London",
     "formerSource": "https://media.minorhotels.com/en-GLO/272679-minor-hotels-to-bring-minor-reserve-collection-to-the-uk-with-reimagining-of-london-s-iconic-dukes/",
-    "formerNameVerified": true
+    "formerNameVerified": true,
+    "adminArea1": "England",
+    "adminArea1Zh": "英格蘭",
+    "adminArea1Type": "Constituent country",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "倫敦"
+    }
   },
   {
     "id": "LHI-EUROPE-00030",
@@ -2243,7 +2519,16 @@
       "risk": "",
       "checked": "2026-12-12"
     },
-    "affiliation": "Relais & Châteaux"
+    "affiliation": "Relais & Châteaux",
+    "adminArea1": "Veneto",
+    "adminArea1Zh": "威尼托大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Fanzolo"
+    }
   },
   {
     "id": "LHI-EUROPE-00031",
@@ -2318,7 +2603,16 @@
       "risk": "",
       "checked": "2026-12-12"
     },
-    "affiliation": "Relais & Châteaux"
+    "affiliation": "Relais & Châteaux",
+    "adminArea1": "Grand Est",
+    "adminArea1Zh": "大東部大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Colmar"
+    }
   },
   {
     "id": "LHI-EUROPE-00032",
@@ -2393,7 +2687,16 @@
       "risk": "",
       "checked": "2026-12-12"
     },
-    "affiliation": "Relais & Châteaux"
+    "affiliation": "Relais & Châteaux",
+    "adminArea1": "Nouvelle-Aquitaine",
+    "adminArea1Zh": "新阿基坦大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Prignac-et-Marcamps"
+    }
   },
   {
     "id": "LHI-EUROPE-00033",
@@ -2468,7 +2771,16 @@
       "risk": "",
       "checked": "2026-12-12"
     },
-    "affiliation": "Relais & Châteaux"
+    "affiliation": "Relais & Châteaux",
+    "adminArea1": "North Brabant",
+    "adminArea1Zh": "北布拉班特省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Eindhoven"
+    }
   },
   {
     "id": "LHI-EUROPE-00034",
@@ -2533,7 +2845,18 @@
       "risk": "",
       "checked": "2026-12-12"
     },
-    "affiliation": "Preferred Hotels & Resorts"
+    "affiliation": "Preferred Hotels & Resorts",
+    "adminArea1": "Lisbon",
+    "adminArea1Zh": "里斯本區",
+    "adminArea1Type": "District",
+    "adminArea1Aliases": [
+      "Lisboa"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "里斯本"
+    }
   },
   {
     "id": "LHI-EUROPE-00035",
@@ -2605,7 +2928,8 @@
     },
     "formerName": "Kempinski Palace Portorož",
     "formerSource": "https://www.slovenia.info/en/press-centre/news-of-the-tourism-press-agency/41313-hotel-palace-portoroz-to-become-the-world-s-first-minor-reserve-collection-property",
-    "formerNameVerified": true
+    "formerNameVerified": true,
+    "locationVerification": "NOT_APPLICABLE"
   },
   {
     "id": "LHI-EUROPE-00036",
@@ -2677,7 +3001,16 @@
     },
     "formerName": "Adriatic Istria Resort",
     "formerSource": "https://media.minorhotels.com/en-GLO/261119-minor-hotels-announces-expansion-in-the-adriatic-with-debuts-in-croatia-and-slovenia/",
-    "formerNameVerified": true
+    "formerNameVerified": true,
+    "adminArea1": "Istria",
+    "adminArea1Zh": "伊斯特拉縣",
+    "adminArea1Type": "County",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Savudrija"
+    }
   },
   {
     "id": "LHI-EUROPE-00037",
@@ -2747,7 +3080,16 @@
       "risk": "",
       "checked": "2026-12-12"
     },
-    "affiliation": "Relais & Châteaux"
+    "affiliation": "Relais & Châteaux",
+    "adminArea1": "Centre-Val de Loire",
+    "adminArea1Zh": "中央－羅亞爾河谷大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Rochecorbon"
+    }
   },
   {
     "id": "LHI-EUROPE-00038",
@@ -2822,6 +3164,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Campania",
+    "adminArea1Zh": "坎帕尼亞大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Massa Lubrense"
     }
   },
   {
@@ -2897,6 +3248,17 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Lisbon",
+    "adminArea1Zh": "里斯本區",
+    "adminArea1Type": "District",
+    "adminArea1Aliases": [
+      "Lisboa"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "里斯本"
     }
   },
   {
@@ -2941,7 +3303,16 @@
     ],
     "formerName": "Hotel Bauer",
     "formerSource": "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/rosewood-hotels-and-resorts-to-manage-the-legendary-hotel-bauer-in/",
-    "formerNameVerified": true
+    "formerNameVerified": true,
+    "adminArea1": "Veneto",
+    "adminArea1Zh": "威尼托大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "威尼斯"
+    }
   },
   {
     "id": "LHI-EUROPE-00041",
@@ -2982,7 +3353,16 @@
         "event": "ADDED_FROM_RECONCILIATION",
         "reason": "Q1 · 58間客房及套房；原校舍改建"
       }
-    ]
+    ],
+    "adminArea1": "Lazio",
+    "adminArea1Zh": "拉齊奧大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "羅馬"
+    }
   },
   {
     "id": "LHI-EUROPE-00042",
@@ -3023,7 +3403,18 @@
         "event": "ADDED_FROM_RECONCILIATION",
         "reason": "官方目標；月份未確認"
       }
-    ]
+    ],
+    "adminArea1": "Provence-Alpes-Côte d’Azur",
+    "adminArea1Zh": "普羅旺斯－阿爾卑斯－蔚藍海岸大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [
+      "PACA"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Gassin"
+    }
   },
   {
     "id": "LHI-EUROPE-00043",
@@ -3067,7 +3458,17 @@
     ],
     "formerName": "Elatos Resort",
     "formerSource": "https://press.accor.com/accor-is-thrilled-to-announce-that-elatos-resort-a-luxurious-chalet-set-in-the-heart-of-greeces-alpine-wilderness-will-join-the-emblems-collection-the-transformation-of-elatos-resort-will-set-new-sta/?lang=eng",
-    "formerNameVerified": true
+    "formerNameVerified": true,
+    "adminArea1": "Central Greece",
+    "adminArea1Zh": "中希臘大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Parnassus",
+      "url": "https://elatosresort.gr/location/"
+    }
   },
   {
     "id": "LHI-EUROPE-00044",
@@ -3111,6 +3512,15 @@
     ],
     "formerName": "Hotel Bellevue Cortina d’Ampezzo",
     "formerSource": "https://press.accor.com/accor-invel-real-estate-and-prodea-investments-announce-the-signing-of-hotel-bellevue-cortina-dampezzo-emblems-collection/?lang=eng",
-    "formerNameVerified": true
+    "formerNameVerified": true,
+    "adminArea1": "Veneto",
+    "adminArea1Zh": "威尼托大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Cortina"
+    }
   }
 ]
