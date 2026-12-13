@@ -389,12 +389,27 @@
           "checkedAt": "2026-12-13",
           "inspection": "PAGE_TEXT",
           "snapshotNote": "網頁索引約四個月前擷取"
+        },
+        {
+          "url": "https://stories.hilton.com/history",
+          "title": "Official Hilton history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "directoryEligible": true,
       "profileVerificationStatus": "PENDING",
-      "profileReviewNote": "Expanded editorial draft; independent source review required."
+      "profileReviewNote": "Expanded editorial draft; independent source review required.",
+      "originCountry": "US",
+      "originSources": [
+        {
+          "url": "https://stories.hilton.com/history",
+          "title": "Official Hilton history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-GRP-00011",
@@ -414,12 +429,27 @@
           "checkedAt": "2026-12-13",
           "inspection": "SEARCH_EXCERPT",
           "note": "Official search excerpt; full page retrieval failed"
+        },
+        {
+          "url": "https://world.hyatt.com/content/hyatt-about/en/hyatthistory.html",
+          "title": "Official Hyatt history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "directoryEligible": true,
       "profileVerificationStatus": "PENDING",
-      "profileReviewNote": "Expanded editorial draft; independent source review required."
+      "profileReviewNote": "Expanded editorial draft; independent source review required.",
+      "originCountry": "US",
+      "originSources": [
+        {
+          "url": "https://world.hyatt.com/content/hyatt-about/en/hyatthistory.html",
+          "title": "Official Hyatt history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-GRP-00012",
@@ -439,12 +469,27 @@
           "checkedAt": "2026-12-13",
           "inspection": "PAGE_TEXT",
           "snapshotNote": "網頁索引約四個月前擷取"
+        },
+        {
+          "url": "https://www.ihgplc.com/news-and-media/news-releases/2018/ihg-makes-major-reinvestment-in-burton-upon-trent",
+          "title": "Official British corporate origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "directoryEligible": true,
       "profileVerificationStatus": "PENDING",
-      "profileReviewNote": "Expanded editorial draft; independent source review required."
+      "profileReviewNote": "Expanded editorial draft; independent source review required.",
+      "originCountry": "GB",
+      "originSources": [
+        {
+          "url": "https://www.ihgplc.com/news-and-media/news-releases/2018/ihg-makes-major-reinvestment-in-burton-upon-trent",
+          "title": "Official British corporate origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-GRP-00013",
@@ -13723,23 +13768,38 @@
       "id": "LHI-BRD-00307",
       "name": "Shangri-La Signatures",
       "aliases": [],
-      "profile": null,
-      "profileVerificationStatus": "PENDING",
+      "profile": "香格里拉於二〇二五年推出的頂級奢華住宿品牌，首間酒店為杭州西湖畔的水知心居。品牌著重亞洲待客文化與地方傳統，透過個人專屬管家安排文化體驗，並以細緻且個人化的服務呈現目的地特色。",
+      "profileVerificationStatus": "VERIFIED",
       "verificationStatus": "VERIFIED",
       "directoryEligible": true,
       "segment": "奢華",
-      "originCountry": null,
-      "originSources": [],
+      "originCountry": "CN",
+      "originSources": [
+        {
+          "url": "https://www.shangri-la.com/group/media/media_post?post=A+New+Chapter+in+Asian+Hospitality",
+          "title": "Official brand launch May 26 2025",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "sources": [
         {
           "url": "https://www.shangri-la.com/group/cn/our-story/about-shangri-la",
           "title": "Shangri-La five brands",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.shangri-la.com/group/media/media_post?post=A+New+Chapter+in+Asian+Hospitality",
+          "title": "Official brand launch May 26 2025",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "foundingYear": 2025,
+      "origin": "首個品牌據點及正式推出地：杭州"
     },
     {
       "id": "LHI-BRD-00308",
@@ -14060,8 +14120,8 @@
       "id": "LHI-BRD-00317",
       "name": "Clarks",
       "aliases": [],
-      "profile": null,
-      "profileVerificationStatus": "PENDING",
+      "profile": "印度酒店公司與克拉克斯集團建立策略合作，將合作酒店逐步接入其銷售及分銷網絡。印度酒店公司的開發資料亦列出克拉克斯名稱；此項合作涉及品牌及通路整合，但不應據此推定所有酒店均由印度酒店公司持有。",
+      "profileVerificationStatus": "VERIFIED",
       "verificationStatus": "VERIFIED",
       "directoryEligible": true,
       "segment": null,
@@ -14084,6 +14144,18 @@
         {
           "url": "https://www.tata.com/newsroom/business/ihcl-expansion-transformation",
           "title": "Tata expansion and homestays",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ihcltata.com/press-room/ihcl-announces-financial-results-for-q2-h1-fy-2025-26",
+          "title": "Official strategic partnership and distribution integration",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ihcltata.com/development",
+          "title": "Official development portfolio",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
