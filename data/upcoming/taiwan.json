@@ -825,7 +825,7 @@
     "propertyType": "飯店",
     "openingKind": null,
     "openingYear": null,
-    "timing": "媒體報導萬豪集團進駐，實際品牌、奢華定位及飯店開幕年度待確認",
+    "timing": "媒體確認萬豪體系進駐，個別品牌未公布；2027為大樓完工預估，另有產業媒體列2029飯店開幕，仍待直接公告。",
     "sources": [
       {
         "url": "https://twtv.jp/taipei/new-hotels-taipei-2027/",
@@ -835,8 +835,18 @@
       {
         "url": "https://www.bella.tw/articles/travel%26foodies/55822/marriott-taipeitwins-hotel",
         "classification": "MEDIA_REPORTED",
-        "verified": true,
-        "checked": "2026-12-12"
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_ONLY",
+        "observation": "品牌未揭曉"
+      },
+      {
+        "url": "https://tophotel.news/taiwanese-hotel-groups-branch-out/",
+        "classification": "MEDIA_REPORTED",
+        "inspection": "SEARCH_EXCERPT_ONLY",
+        "observation": "2029飯店開幕預估",
+        "verified": false,
+        "checked": "2026-12-13"
       }
     ],
     "sourceStatus": "MEDIA_REPORTED",
@@ -848,7 +858,7 @@
       "lastVerified": null,
       "lastMaterialProgress": null,
       "archived": null,
-      "lastSourceReview": "2026-12-12"
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
@@ -860,6 +870,13 @@
         "event": "SOURCE_REVIEW",
         "reason": "媒體報導萬豪集團進駐，實際品牌、奢華定位及飯店開幕年度待確認",
         "previousYear": "2028"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": null,
+        "previousVerificationStatus": "PENDING",
+        "reason": "媒體確認萬豪體系進駐，個別品牌未公布；2027為大樓完工預估，另有產業媒體列2029飯店開幕，仍待直接公告。"
       }
     ],
     "legacy": {
