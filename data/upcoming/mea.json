@@ -61,6 +61,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Al Madinah",
+    "adminArea1Zh": "麥地那省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "麥地那"
     }
   },
   {
@@ -125,6 +134,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Makkah",
+    "adminArea1Zh": "麥加省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "吉達"
     }
   },
   {
@@ -189,6 +207,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Riyadh",
+    "adminArea1Zh": "利雅德省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Diriyah"
     }
   },
   {
@@ -253,6 +280,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Tabuk",
+    "adminArea1Zh": "塔布克省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Sindalah"
     }
   },
   {
@@ -324,6 +360,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Ajman",
+    "adminArea1Zh": "阿治曼",
+    "adminArea1Type": "Emirate",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Ajman"
     }
   },
   {
@@ -393,6 +438,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Ras Al Khaimah",
+    "adminArea1Zh": "哈伊馬角",
+    "adminArea1Type": "Emirate",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Ras Al Khaimah"
     }
   },
   {
@@ -475,6 +529,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Makkah",
+    "adminArea1Zh": "麥加省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "吉達"
     }
   },
   {
@@ -557,6 +620,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Riyadh",
+    "adminArea1Zh": "利雅德省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Diriyah"
     }
   },
   {
@@ -632,6 +704,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Riyadh",
+    "adminArea1Zh": "利雅德省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Diriyah"
     }
   },
   {
@@ -701,6 +782,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Dubai",
+    "adminArea1Zh": "杜拜",
+    "adminArea1Type": "Emirate",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "杜拜"
     }
   },
   {
@@ -770,6 +860,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Riyadh",
+    "adminArea1Zh": "利雅德省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Diriyah"
     }
   },
   {
@@ -852,6 +951,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Riyadh",
+    "adminArea1Zh": "利雅德省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Diriyah"
     }
   },
   {
@@ -921,6 +1029,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Riyadh",
+    "adminArea1Zh": "利雅德省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Wadi Safar"
     }
   },
   {
@@ -996,6 +1113,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Riyadh",
+    "adminArea1Zh": "利雅德省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Diriyah"
     }
   },
   {
@@ -1087,6 +1213,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Riyadh",
+    "adminArea1Zh": "利雅德省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Diriyah"
     }
   },
   {
@@ -1162,6 +1297,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Riyadh",
+    "adminArea1Zh": "利雅德省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Riyadh"
     }
   },
   {
@@ -1237,6 +1381,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Tabuk",
+    "adminArea1Zh": "塔布克省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Trojena"
     }
   },
   {
@@ -1306,6 +1459,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Asir",
+    "adminArea1Zh": "阿西爾省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Soudah"
     }
   },
   {
@@ -1387,6 +1549,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Riyadh",
+    "adminArea1Zh": "利雅德省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Wadi Safar"
     }
   },
   {
@@ -1456,6 +1627,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Tabuk",
+    "adminArea1Zh": "塔布克省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Jaumur"
     }
   },
   {
@@ -1538,6 +1718,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Tabuk",
+    "adminArea1Zh": "塔布克省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "AMAALA"
     }
   },
   {
@@ -1607,6 +1796,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Cairo",
+    "adminArea1Zh": "開羅省",
+    "adminArea1Type": "Governorate",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Madinaty"
     }
   },
   {
@@ -1676,6 +1874,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Luxor",
+    "adminArea1Zh": "路克索省",
+    "adminArea1Type": "Governorate",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Luxor"
     }
   },
   {
@@ -1748,7 +1955,16 @@
     },
     "formerName": "Winter Palace, Luxor",
     "formerSource": "https://press.mandarinoriental.com/?p=18656",
-    "formerNameVerified": true
+    "formerNameVerified": true,
+    "adminArea1": "Luxor",
+    "adminArea1Zh": "路克索省",
+    "adminArea1Type": "Governorate",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Luxor"
+    }
   },
   {
     "id": "LHI-MEA-00025",
@@ -1820,7 +2036,16 @@
     },
     "formerName": "Old Cataract, Aswan",
     "formerSource": "https://press.mandarinoriental.com/?p=18656",
-    "formerNameVerified": true
+    "formerNameVerified": true,
+    "adminArea1": "Aswan",
+    "adminArea1Zh": "亞斯文省",
+    "adminArea1Type": "Governorate",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Aswan"
+    }
   },
   {
     "id": "LHI-MEA-00026",
@@ -1889,6 +2114,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Tabuk",
+    "adminArea1Zh": "塔布克省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Jaumur"
     }
   },
   {
@@ -1970,6 +2204,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Muscat",
+    "adminArea1Zh": "馬斯喀特省",
+    "adminArea1Type": "Governorate",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Muscat"
     }
   },
   {
@@ -2050,7 +2293,8 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
-    }
+    },
+    "locationVerification": "PENDING"
   },
   {
     "id": "LHI-MEA-00029",
@@ -2114,7 +2358,8 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
-    }
+    },
+    "locationVerification": "PENDING"
   },
   {
     "id": "LHI-MEA-00030",
@@ -2178,6 +2423,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Riyadh",
+    "adminArea1Zh": "利雅德省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Diriyah"
     }
   },
   {
@@ -2253,6 +2507,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Casablanca-Settat",
+    "adminArea1Zh": "卡薩布蘭卡－塞塔特大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "卡薩布蘭卡"
     }
   },
   {
@@ -2336,7 +2599,16 @@
       "risk": "",
       "checked": "2026-12-12"
     },
-    "trackingScope": "RECENT_OPENING_REVIEW"
+    "trackingScope": "RECENT_OPENING_REVIEW",
+    "adminArea1": "North-West",
+    "adminArea1Zh": "西北區",
+    "adminArea1Type": "District",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Okavango Delta"
+    }
   },
   {
     "id": "LHI-MEA-00033",
@@ -2412,7 +2684,16 @@
       "risk": "",
       "checked": "2026-12-12"
     },
-    "trackingScope": "RECENT_OPENING_REVIEW"
+    "trackingScope": "RECENT_OPENING_REVIEW",
+    "adminArea1": "Mpumalanga",
+    "adminArea1Zh": "普馬蘭加省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Mala Mala"
+    }
   },
   {
     "id": "LHI-MEA-00034",
@@ -2489,7 +2770,8 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
-    }
+    },
+    "locationVerification": "PENDING"
   },
   {
     "id": "LHI-MEA-00035",
@@ -2565,7 +2847,16 @@
       "risk": "",
       "checked": "2026-12-12"
     },
-    "trackingScope": "EXISTING_PROPERTY_REVIEW"
+    "trackingScope": "EXISTING_PROPERTY_REVIEW",
+    "adminArea1": "Sofala",
+    "adminArea1Zh": "索法拉省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Gorongosa"
+    }
   },
   {
     "id": "LHI-MEA-00036",
@@ -2641,6 +2932,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Kajiado",
+    "adminArea1Zh": "卡賈多郡",
+    "adminArea1Type": "County",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Shompole"
     }
   },
   {
@@ -2710,7 +3010,16 @@
       "risk": "",
       "checked": "2026-12-12"
     },
-    "trackingScope": "UNSUBSTANTIATED"
+    "trackingScope": "UNSUBSTANTIATED",
+    "adminArea1": "Arusha",
+    "adminArea1Zh": "阿魯沙區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Ngorongoro"
+    }
   },
   {
     "id": "LHI-MEA-00038",
@@ -2754,7 +3063,16 @@
     ],
     "formerName": "Shepheard Hotel",
     "formerSource": "https://press.mandarinoriental.com/mandarin-oriental-to-open-luxury-hotel-in-cairo-egypt/?lang=eng",
-    "formerNameVerified": true
+    "formerNameVerified": true,
+    "adminArea1": "Cairo",
+    "adminArea1Zh": "開羅省",
+    "adminArea1Type": "Governorate",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "開羅"
+    }
   },
   {
     "id": "LHI-MEA-00039",
@@ -2795,7 +3113,16 @@
         "event": "ADDED_FROM_RECONCILIATION",
         "reason": "140間旅宿單位；歷史建築融入新塔樓"
       }
-    ]
+    ],
+    "adminArea1": "Tel Aviv",
+    "adminArea1Zh": "特拉維夫區",
+    "adminArea1Type": "District",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "特拉維夫"
+    }
   },
   {
     "id": "LHI-MEA-00040",
@@ -2836,7 +3163,16 @@
         "event": "ADDED_FROM_RECONCILIATION",
         "reason": "官方列未來開幕，無年度"
       }
-    ]
+    ],
+    "adminArea1": "Al Madinah",
+    "adminArea1Zh": "麥地那省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "AlUla"
+    }
   },
   {
     "id": "LHI-MEA-00041",
@@ -2877,7 +3213,16 @@
         "event": "ADDED_FROM_RECONCILIATION",
         "reason": "官方列未來開幕，無年度"
       }
-    ]
+    ],
+    "adminArea1": "Matabeleland North",
+    "adminArea1Zh": "北馬塔貝萊蘭省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Victoria Falls"
+    }
   },
   {
     "id": "LHI-MEA-00042",
@@ -2918,6 +3263,15 @@
         "event": "ADDED_FROM_RECONCILIATION",
         "reason": "2024簽約公告原訂2027；現行工期待確認"
       }
-    ]
+    ],
+    "adminArea1": "Tabuk",
+    "adminArea1Zh": "塔布克省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Trojena"
+    }
   }
 ]
