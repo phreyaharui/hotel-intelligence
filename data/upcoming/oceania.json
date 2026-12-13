@@ -24,6 +24,12 @@
         "verified": false,
         "checked": "2026-12-13",
         "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+      },
+      {
+        "url": "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -93,6 +99,12 @@
         "verified": false,
         "checked": "2026-12-13",
         "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+      },
+      {
+        "url": "https://stories.hilton.com/releases/lxr-hotels-resorts-debuts-in-australia-new-signing-in-south-east-queensland",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -165,6 +177,12 @@
         "verified": false,
         "checked": "2026-12-13",
         "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+      },
+      {
+        "url": "https://www.1news.co.nz/2025/08/12/long-shuttered-christchurch-hotel-to-reopen-as-a-five-star-sheraton/",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -236,6 +254,18 @@
         "verified": false,
         "checked": "2026-12-13",
         "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+      },
+      {
+        "url": "https://abr.business.gov.au/ABN/View?id=26113608414",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+      },
+      {
+        "url": "https://www.emirates.com/media-centre/emirates-and-marriott-international-to-bring-first-ever-ritz-carlton-lodge-globally-to-australias-wolgan-valley/",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -278,7 +308,10 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
-    }
+    },
+    "formerName": "Emirates One&Only Wolgan Valley",
+    "formerSource": "https://abr.business.gov.au/ABN/View?id=26113608414",
+    "formerNameVerified": true
   },
   {
     "id": "LHI-OCEANIA-00005",
@@ -305,6 +338,24 @@
         "verified": false,
         "checked": "2026-12-13",
         "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+      },
+      {
+        "url": "https://www.marriott.com/marriott-brands/portfolio/openings",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+      },
+      {
+        "url": "https://laviehotels.com/a-queensland-icon-reimagined-lindeman-island-returns/",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+      },
+      {
+        "url": "https://laviehotels.com/la-vie-hotels-resorts-to-manage-le-meridien-lindeman-island-resort-spa-in-queenslands-whitsundays/",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "OFFICIAL",
