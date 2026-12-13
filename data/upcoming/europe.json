@@ -543,7 +543,7 @@
     "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2028,
-    "timing": "官方目的地選單列2028；較早新聞稿列2027，保留差異",
+    "timing": "嘉佩樂官方目的地名單全文列Florence (2028)；舊公告2027，保留變更紀錄",
     "sources": [
       {
         "url": "https://thenewgrand.com/most-anticipated/2027/",
@@ -551,27 +551,28 @@
         "verified": false
       },
       {
-        "url": "https://capellahotels.com/en",
-        "classification": "OFFICIAL",
-        "verified": true,
-        "checked": "2026-12-13",
-        "inspection": "PAGE_TEXT"
-      },
-      {
         "url": "https://capellahotels.com/en/press",
         "classification": "OFFICIAL",
         "verified": true,
         "checked": "2026-12-13",
         "inspection": "SEARCH_EXCERPT"
+      },
+      {
+        "url": "https://capellahotels.com/en",
+        "classification": "OFFICIAL",
+        "inspection": "PAGE_TEXT",
+        "verified": true,
+        "checked": "2026-12-13",
+        "observation": "Florence (2028)"
       }
     ],
     "sourceStatus": "OFFICIAL",
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
       "archived": null,
       "lastSourceReview": "2026-12-13"
@@ -586,6 +587,13 @@
         "event": "SOURCE_REVIEW",
         "previousYear": 2027,
         "reason": "官方目的地選單列2028；較早新聞稿列2027，保留差異"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2028,
+        "previousVerificationStatus": "PENDING",
+        "reason": "嘉佩樂官方目的地名單全文列Florence (2028)；舊公告2027，保留變更紀錄"
       }
     ],
     "legacy": {
