@@ -8,31 +8,40 @@
     "brand": "Four Seasons",
     "group": "Four Seasons",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "年中",
+    "timing": "官方名單2027年中",
     "sources": [
       {
         "url": "https://www.fourseasons.com/newopenings/",
-        "classification": null,
-        "verified": false
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "官方名單2027年中"
       }
     ],
     "legacy": {
@@ -63,31 +72,40 @@
     "brand": "Four Seasons",
     "group": "Four Seasons",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "年底",
+    "timing": "官方名單2027年中",
     "sources": [
       {
         "url": "https://www.fourseasons.com/newopenings/",
-        "classification": null,
-        "verified": false
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "官方名單2027年中"
       }
     ],
     "legacy": {
@@ -118,31 +136,40 @@
     "brand": "Four Seasons",
     "group": "Four Seasons",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2028,
-    "timing": "未定",
+    "timing": "官方名單2028年",
     "sources": [
       {
         "url": "https://www.fourseasons.com/newopenings/",
-        "classification": null,
-        "verified": false
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2028,
+        "reason": "官方名單2028年"
       }
     ],
     "legacy": {
@@ -173,31 +200,40 @@
     "brand": "Four Seasons",
     "group": "Four Seasons",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
     "openingYear": 2028,
-    "timing": "未定",
+    "timing": "官方名單2028年；實際施工進度另待查",
     "sources": [
       {
         "url": "https://www.fourseasons.com/newopenings/",
-        "classification": null,
-        "verified": false
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2028,
+        "reason": "官方名單2028年；實際施工進度另待查"
       }
     ],
     "legacy": {
@@ -338,18 +374,32 @@
     "brand": "Regent",
     "group": "IHG Hotels & Resorts",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "未定",
+    "timing": "IHG 2026公告列2027；2023公告原訂2024",
     "sources": [
       {
         "url": "https://thenewgrand.com/most-anticipated/2027/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-to-introduce-all-its-luxury-and-lifestyle-brands-to-saudi-arabia-by-2028",
+        "classification": "OFFICIAL",
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_ONLY"
+      },
+      {
+        "url": "https://www.ihgplc.com/news-and-media/news-releases/2023/ihg-to-redefine-luxury-hospitality-in-saudi-arabia-with-debut-of-ultra-luxury-brand",
+        "classification": "OFFICIAL",
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_ONLY"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -357,12 +407,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "IHG 2026公告列2027；2023公告原訂2024"
       }
     ],
     "legacy": {
@@ -613,18 +670,32 @@
     "brand": "Six Senses",
     "group": "IHG Hotels & Resorts",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "年底",
+    "timing": "英文開幕名單2027；中文開幕名單搜尋摘要2028，日期待確認",
     "sources": [
       {
         "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.sixsenses.com/en/new-openings",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
+      },
+      {
+        "url": "https://www.sixsenses.com/zh/new-openings",
+        "classification": "OFFICIAL",
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_ONLY"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -632,12 +703,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "英文開幕名單2027；中文開幕名單搜尋摘要2028，日期待確認"
       }
     ],
     "legacy": {
@@ -670,16 +748,23 @@
     "groupVerification": "PENDING",
     "propertyType": null,
     "openingKind": null,
-    "openingYear": 2027,
-    "timing": "未定",
+    "openingYear": null,
+    "timing": "官方頁面主要介紹品牌住宅；度假村住宿與日期另待查",
     "sources": [
       {
         "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.aman.com/resorts/amansamar",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -687,12 +772,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "官方頁面主要介紹品牌住宅；度假村住宿與日期另待查"
       }
     ],
     "legacy": {
@@ -778,18 +870,32 @@
     "brand": "Capella",
     "group": "Capella Hotel Group",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "未定",
+    "timing": "官方首頁搜尋摘要列2027，飯店專頁無法完整讀取",
     "sources": [
       {
         "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://capellahotels.com/en?mod=article_inline",
+        "classification": "OFFICIAL",
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_ONLY"
+      },
+      {
+        "url": "https://capellahotels.com/en/capella-diriyah",
+        "classification": "OFFICIAL",
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_ONLY"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -797,12 +903,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "官方首頁搜尋摘要列2027，飯店專頁無法完整讀取"
       }
     ],
     "legacy": {
@@ -1157,37 +1270,51 @@
   {
     "id": "LHI-MEA-00022",
     "region": "mea",
-    "name": "Four Seasons Cairo Capital",
+    "name": "Four Seasons Hotel and Private Residences New Cairo Capital at Madinaty",
     "country": "埃及",
     "city": "Madinaty",
     "brand": "Four Seasons",
     "group": "Four Seasons",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "未定",
+    "timing": "官方名單2027年",
     "sources": [
       {
         "url": "https://thenewgrand.com/hotels/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.fourseasons.com/newopenings/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "官方名單2027年"
       }
     ],
     "legacy": {
@@ -1218,31 +1345,45 @@
     "brand": "Four Seasons",
     "group": "Four Seasons",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "未定",
+    "timing": "官方名單2027年",
     "sources": [
       {
         "url": "https://thenewgrand.com/hotels/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.fourseasons.com/newopenings/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "官方名單2027年"
       }
     ],
     "legacy": {
@@ -1553,31 +1694,40 @@
     "brand": "Four Seasons",
     "group": "Four Seasons",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "年底",
+    "timing": "官方名單2027年底",
     "sources": [
       {
         "url": "https://www.fourseasons.com/newopenings/",
-        "classification": null,
-        "verified": false
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "官方名單2027年底"
       }
     ],
     "legacy": {
