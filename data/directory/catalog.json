@@ -4818,12 +4818,12 @@
       "id": "LHI-BRD-00159",
       "name": "Faena",
       "aliases": [],
-      "foundingYear": null,
-      "origin": null,
+      "foundingYear": 2004,
+      "origin": "阿根廷布宜諾斯艾利斯",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "由阿根廷創業者艾倫創立的旅宿概念，首間飯店於二〇〇四年在布宜諾斯艾利斯開幕，將舊港區建築改造成融合藝術、表演、餐飲與住宿的空間。品牌其後拓展至邁阿密等地，並與雅高建立策略合作。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Luxury & Lifestyle",
@@ -4835,20 +4835,47 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://www.faena.com/journal/the-original-faena",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/faena",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": "AR",
+      "originSources": [
+        {
+          "url": "https://www.faena.com/journal/the-original-faena",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/faena",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00160",
       "name": "21c Museum Hotels",
       "aliases": [],
-      "foundingYear": null,
-      "origin": null,
+      "foundingYear": 2006,
+      "origin": "美國肯塔基州路易維爾",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "由當代藝術收藏家於二〇〇六年在路易維爾創辦，將歷史倉庫改造為兼具美術館與精品飯店功能的旅宿。透過公開展覽、藝術策展及餐飲空間，讓住客與地方居民都能接觸當代藝術，並促進城市文化交流。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Luxury & Lifestyle",
@@ -4860,20 +4887,47 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://21cmuseumhotels.com/our-story/",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://press.accor.com/accorhotels-signs-agreement-to-acquire-21c-museum-hotels/?lang=eng",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": "US",
+      "originSources": [
+        {
+          "url": "https://21cmuseumhotels.com/our-story/",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://press.accor.com/accorhotels-signs-agreement-to-acquire-21c-museum-hotels/?lang=eng",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00161",
       "name": "25hours",
       "aliases": [],
-      "foundingYear": null,
-      "origin": null,
+      "foundingYear": 2003,
+      "origin": "德國漢堡",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "品牌構想於二〇〇三年萌芽於德國漢堡，主張每間飯店應擁有不同的故事。設計團隊從地方建築、歷史與社區文化發展空間主題，餐廳及酒吧亦成為住客與居民相遇的場所，形成富有趣味的都市住宿體驗。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Luxury & Lifestyle",
@@ -4885,20 +4939,47 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://ennismore.com/stories/25hours-hotels-celebrates-its-anniversary/",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://25hours-hotels.com/about-us/",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": "DE",
+      "originSources": [
+        {
+          "url": "https://ennismore.com/stories/25hours-hotels-celebrates-its-anniversary/",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://25hours-hotels.com/about-us/",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00162",
       "name": "Delano",
       "aliases": [],
-      "foundingYear": null,
-      "origin": null,
+      "foundingYear": 1995,
+      "origin": "美國佛羅里達州邁阿密海灘",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "品牌承襲邁阿密海灘一九四七年開幕的歷史飯店，於一九九五年透過重新設計建立現代生活風格旅宿定位。其特色結合精緻的空間美學、休閒社交與餐飲服務，並將原有海濱飯店的文化意象延伸至其他國際城市。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Luxury & Lifestyle",
@@ -4910,20 +4991,47 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://delanohotels.com/our-story/",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://ennismore.com/brands/delano/",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": "US",
+      "originSources": [
+        {
+          "url": "https://delanohotels.com/our-story/",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://ennismore.com/brands/delano/",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00163",
       "name": "Hyde",
       "aliases": [],
       "foundingYear": null,
-      "origin": null,
+      "origin": "美國洛杉磯",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "源自洛杉磯日落大道的夜生活與音樂文化，早期以二〇〇五年開幕的酒廊建立識別，其後拓展至飯店、住宅及海灘俱樂部。住宿空間延續音樂與社交活動的特色，讓旅客能透過餐飲及娛樂體驗接觸當地生活風格。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Luxury & Lifestyle",
@@ -4935,20 +5043,47 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://ennismore.com/brands/hyde/",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/hyde-hotels",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": "US",
+      "originSources": [
+        {
+          "url": "https://ennismore.com/brands/hyde/",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/hyde-hotels",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00164",
       "name": "Mama Shelter",
       "aliases": [],
-      "foundingYear": null,
-      "origin": null,
+      "foundingYear": 2008,
+      "origin": "法國巴黎",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "由法國企業家特里加諾家族創辦，首間飯店於二〇〇八年在巴黎第二十區開幕。品牌以活潑室內設計、親切價格定位與共享餐飲空間為特色，打造適合居民與旅客交流的都市住宿，並在不同城市融入地方文化。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Luxury & Lifestyle",
@@ -4960,20 +5095,47 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://mamashelter.com/about-us/",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://ennismore.com/brands/mama-shelter/",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": "FR",
+      "originSources": [
+        {
+          "url": "https://mamashelter.com/about-us/",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://ennismore.com/brands/mama-shelter/",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00165",
       "name": "Mondrian",
       "aliases": [],
       "foundingYear": null,
-      "origin": null,
+      "origin": "美國洛杉磯西好萊塢",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "品牌承襲美國洛杉磯精品飯店的發展歷史，以藝術及前衛設計作為住宿體驗的重要部分。各地飯店透過建築、餐飲與公共空間反映城市文化，並將具辨識度的生活風格延伸至度假村及品牌住宅等不同旅宿形式。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Luxury & Lifestyle",
@@ -4985,20 +5147,47 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1342126/000104746906000524/a2166502zs-1a.htm",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://ennismore.com/brands/mondrian/",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": "US",
+      "originSources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1342126/000104746906000524/a2166502zs-1a.htm",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://ennismore.com/brands/mondrian/",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00166",
       "name": "Morgans Originals",
       "aliases": [],
       "foundingYear": null,
-      "origin": null,
+      "origin": "歷史源於美國紐約 Morgans Hotel；現代集合品牌發源國待確認",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "品牌承襲紐約早期生活風格飯店的歷史，現以獨立飯店集合的方式呈現具有個別文化故事的旅宿。各間飯店保有自己的設計與地方識別，透過餐飲、社交活動及創意合作，將住宿空間與所在城市的生活連結。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Luxury & Lifestyle",
@@ -5010,20 +5199,34 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://ennismore.com/history/",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://ennismore.com/brands/morgans-originals/",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": null,
+      "originSources": []
     },
     {
       "id": "LHI-BRD-00167",
       "name": "Our Habitas",
       "aliases": [],
       "foundingYear": null,
-      "origin": null,
+      "origin": "墨西哥圖盧姆（首個住宿據點）",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "品牌以墨西哥圖盧姆的原始住宿據點為起點，強調自然環境與人際交流。度假村透過地方文化、身心休養及共享活動發展住宿體驗，並拓展至沙漠與其他自然目的地，二〇二四年與生活風格營運平台建立策略合作。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Luxury & Lifestyle",
@@ -5035,20 +5238,47 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://www.ourhabitas.com/mexico/",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://ennismore.com/stories/ennismore-welcomes-our-habitas-to-its-global-collective-of-lifestyle-brands/",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": "MX",
+      "originSources": [
+        {
+          "url": "https://www.ourhabitas.com/mexico/",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://ennismore.com/stories/ennismore-welcomes-our-habitas-to-its-global-collective-of-lifestyle-brands/",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00168",
       "name": "Rixos",
       "aliases": [],
-      "foundingYear": null,
-      "origin": null,
+      "foundingYear": 2000,
+      "origin": "土耳其安塔利亞",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "於二〇〇〇年在土耳其安塔利亞創立的奢華全包式度假品牌，將住宿、餐飲、運動、娛樂及家庭活動整合於度假體驗。各地度假村保留土耳其待客文化並融合地方特色，面向希望在單一目的地享受完整休閒服務的旅客。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Luxury & Lifestyle",
@@ -5060,20 +5290,47 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://ennismore.com/brands/rixos/",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://ennismore.com/discover/",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": "TR",
+      "originSources": [
+        {
+          "url": "https://ennismore.com/brands/rixos/",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://ennismore.com/discover/",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00169",
       "name": "SLS",
       "aliases": [],
-      "foundingYear": null,
-      "origin": null,
+      "foundingYear": 2008,
+      "origin": "美國加州比佛利山莊地區",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "由美國餐旅娛樂企業發展的奢華生活風格品牌，首間飯店於二〇〇八年在比佛利山莊地區開幕。品牌結合設計師主導的空間、特色餐飲及社交娛樂，後續拓展至城市飯店、海濱度假村和品牌住宅等住宿形式。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Luxury & Lifestyle",
@@ -5085,20 +5342,47 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://www.travelweekly.com/Travel-News/Hotel-News/SLS-Hotels-makes-debut-in-Beverly-Hills",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://ennismore.com/brands/sls/",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": "US",
+      "originSources": [
+        {
+          "url": "https://www.travelweekly.com/Travel-News/Hotel-News/SLS-Hotels-makes-debut-in-Beverly-Hills",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://ennismore.com/brands/sls/",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00170",
       "name": "SO/",
       "aliases": [],
-      "foundingYear": null,
-      "origin": null,
+      "foundingYear": 2010,
+      "origin": "模里西斯首間 Sofitel So；源於法國索菲特品牌體系",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "前身為索菲特的生活風格住宿概念，首間飯店於二〇一〇年在模里西斯開幕，透過時尚設計及跨界創作建立不同於傳統奢華飯店的風格。現代品牌延續設計與地方文化的結合，並拓展城市住宿、度假及住宅市場。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Luxury & Lifestyle",
@@ -5110,20 +5394,47 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://www.businesstravelnews.com/Hotel-News/Interview-Sofitel-CEO-Robert-Gaymer-Jones",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://ennismore.com/brands/hotels-and-residences/",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": "MU",
+      "originSources": [
+        {
+          "url": "https://www.businesstravelnews.com/Hotel-News/Interview-Sofitel-CEO-Robert-Gaymer-Jones",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://ennismore.com/brands/hotels-and-residences/",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00171",
       "name": "The Hoxton",
       "aliases": [],
-      "foundingYear": null,
-      "origin": null,
+      "foundingYear": 2006,
+      "origin": "英國倫敦肖迪奇",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "首間飯店於二〇〇六年在倫敦東區開幕，品牌以開放式大廳及街區文化作為住宿理念。各地飯店透過室內設計、藝術合作、餐飲與活動呈現鄰里特色，讓公共空間同時服務住客及居民，形成兼具住宿與社交功能的都市旅宿。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Luxury & Lifestyle",
@@ -5135,9 +5446,36 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://thehoxton.com/about-us/",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://ennismore.com/brands/the-hoxton/",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": "GB",
+      "originSources": [
+        {
+          "url": "https://thehoxton.com/about-us/",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://ennismore.com/brands/the-hoxton/",
+          "title": "Brand history or portfolio positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00172",
