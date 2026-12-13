@@ -83,7 +83,7 @@
     "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "2027年秋季",
+    "timing": "Hilton神戶簽約公告再次確認2027；2027開幕展望摘要列秋季",
     "sources": [
       {
         "url": "https://stories.hilton.com/apac/releases/hilton-luxury-sets-the-stage-for-2027",
@@ -95,6 +95,14 @@
         "classification": "OFFICIAL",
         "verified": true,
         "checked": "2026-12-12"
+      },
+      {
+        "url": "https://stories.hilton.com/releases/hilton-luxury-growth-in-japan-signing-of-conrad-kobe",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT",
+        "observation": "Hilton神戶簽約公告再次確認2027；2027開幕展望摘要列秋季"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -103,10 +111,10 @@
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
       "archived": null,
-      "lastSourceReview": "2026-12-12"
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
@@ -118,6 +126,12 @@
         "event": "SOURCE_REVIEW",
         "reason": "2027年秋季",
         "previousYear": 2027
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "Hilton神戶簽約公告再次確認2027；2027開幕展望摘要列秋季"
       }
     ],
     "legacy": {
@@ -287,7 +301,7 @@
     "propertyType": "度假村",
     "openingKind": null,
     "openingYear": 2028,
-    "timing": "官方預計2028年；日本首間Alila",
+    "timing": "Hyatt官方簽約公告列2028，日本首間Alila",
     "sources": [
       {
         "url": "https://thenewgrand.com/most-anticipated/2028/",
@@ -298,7 +312,9 @@
         "url": "https://newsroom.hyatt.com/Introducing_Alila_Sengokuhara_Hakone_A_Mindful_Mountain_Retreat_for_Japans_Onsen_Country",
         "classification": "OFFICIAL",
         "verified": true,
-        "checked": "2026-12-12"
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT",
+        "observation": "Hyatt官方簽約公告列2028，日本首間Alila"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -307,10 +323,10 @@
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
       "archived": null,
-      "lastSourceReview": "2026-12-12"
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
@@ -322,6 +338,12 @@
         "event": "SOURCE_REVIEW",
         "reason": "官方預計2028年；日本首間Alila",
         "previousYear": 2028
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2028,
+        "reason": "Hyatt官方簽約公告列2028，日本首間Alila"
       }
     ],
     "legacy": {
@@ -497,7 +519,7 @@
     "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2028,
-    "timing": "官方預計2028年",
+    "timing": "IHG 2025-05-29動工公告列2028，83間客房",
     "sources": [
       {
         "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
@@ -508,7 +530,9 @@
         "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-and-gi-capital-management-break-ground-on-the-much-anticipated-regent-kyoto",
         "classification": "OFFICIAL",
         "verified": true,
-        "checked": "2026-12-12"
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT",
+        "observation": "IHG 2025-05-29動工公告列2028，83間客房"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -517,10 +541,10 @@
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
       "archived": null,
-      "lastSourceReview": "2026-12-12"
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
@@ -532,6 +556,12 @@
         "event": "SOURCE_REVIEW",
         "reason": "官方預計2028年",
         "previousYear": null
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2028,
+        "reason": "IHG 2025-05-29動工公告列2028，83間客房"
       }
     ],
     "legacy": {
@@ -768,9 +798,9 @@
     "group": "Accor",
     "groupVerification": "PENDING",
     "propertyType": "度假村",
-    "openingKind": null,
+    "openingKind": "NEW_BUILD",
     "openingYear": 2028,
-    "timing": "官方預計2028年初；165間客房",
+    "timing": "Accor 2026-07-22簽約公告列2028年初，165間客房",
     "sources": [
       {
         "url": "https://www.ttgasia.com/page/34/?m=wp",
@@ -781,7 +811,9 @@
         "url": "https://press.accor.com/fairmont-hotels-resorts-announces-signing-of-fairmont-niseko/?lang=eng",
         "classification": "OFFICIAL",
         "verified": true,
-        "checked": "2026-12-12"
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT",
+        "observation": "Accor 2026-07-22簽約公告列2028年初，165間客房"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -790,10 +822,10 @@
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
       "archived": null,
-      "lastSourceReview": "2026-12-12"
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
@@ -805,6 +837,12 @@
         "event": "SOURCE_REVIEW",
         "reason": "官方預計2028年初；165間客房",
         "previousYear": 2028
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2028,
+        "reason": "Accor 2026-07-22簽約公告列2028年初，165間客房"
       }
     ],
     "legacy": {
@@ -906,14 +944,15 @@
     "propertyType": "度假村",
     "openingKind": "NEW_BUILD",
     "openingYear": 2028,
-    "timing": "官方預計2028年；58間客房及別墅",
+    "timing": "IHG 2025-09-18公告列2028，新建58間住宿單位，隈研吾設計",
     "sources": [
       {
         "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2025/setting-the-standard-ihg-announces-first-regent-in-a-japan-resort-location",
         "classification": "OFFICIAL",
         "verified": true,
         "checked": "2026-12-13",
-        "inspection": "PAGE_TEXT"
+        "inspection": "PAGE_TEXT",
+        "observation": "IHG 2025-09-18公告列2028，新建58間住宿單位，隈研吾設計"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -937,6 +976,12 @@
         "date": "2026-12-13",
         "event": "SOURCE_REVIEW",
         "reason": "重新讀取品牌簽約公告全文，預計年度2028"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2028,
+        "reason": "IHG 2025-09-18公告列2028，新建58間住宿單位，隈研吾設計"
       }
     ],
     "legacy": null
@@ -953,7 +998,7 @@
     "propertyType": "飯店",
     "openingKind": "NEW_BUILD",
     "openingYear": 2027,
-    "timing": "品牌公告預計2027年；實際開幕待確認",
+    "timing": "Hilton 2026年神戶簽約公告再次列橫濱2027",
     "sources": [
       {
         "url": "https://stories.hilton.com/releases/hilton-to-expand-luxury-portfolio-in-japan-with-conrad-yokohama",
@@ -961,6 +1006,14 @@
         "verified": true,
         "checked": "2026-12-13",
         "inspection": "PAGE_TEXT"
+      },
+      {
+        "url": "https://stories.hilton.com/releases/hilton-luxury-growth-in-japan-signing-of-conrad-kobe",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT",
+        "observation": "Hilton 2026年神戶簽約公告再次列橫濱2027"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -984,6 +1037,12 @@
         "date": "2026-12-13",
         "event": "SOURCE_REVIEW",
         "reason": "重新讀取品牌簽約公告全文，預計年度2027"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "Hilton 2026年神戶簽約公告再次列橫濱2027"
       }
     ],
     "legacy": null
@@ -1000,14 +1059,15 @@
     "propertyType": "飯店",
     "openingKind": "NEW_BUILD",
     "openingYear": 2028,
-    "timing": "品牌公告預計2028年；實際開幕待確認",
+    "timing": "Accor 2024-07-22公告列2028，130間客房；現行工期另待追蹤",
     "sources": [
       {
         "url": "https://press.accor.com/raffles-hotels-amp-resorts-to-bring-its-legendary-service-and-enchanted-glamour-to-tokyo/?lang=eng",
         "classification": "OFFICIAL",
         "verified": true,
         "checked": "2026-12-13",
-        "inspection": "PAGE_TEXT"
+        "inspection": "PAGE_TEXT",
+        "observation": "Accor 2024-07-22公告列2028，130間客房；現行工期另待追蹤"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -1031,6 +1091,12 @@
         "date": "2026-12-13",
         "event": "SOURCE_REVIEW",
         "reason": "重新讀取品牌簽約公告全文，預計年度2028"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2028,
+        "reason": "Accor 2024-07-22公告列2028，130間客房；現行工期另待追蹤"
       }
     ],
     "legacy": null
@@ -1100,14 +1166,15 @@
     "propertyType": "飯店",
     "openingKind": "NEW_BUILD",
     "openingYear": 2030,
-    "timing": "品牌公告預計2030年；實際開幕待確認",
+    "timing": "Hilton簽約公告列2030，136間客房，神戶市役所二號館重建計畫",
     "sources": [
       {
         "url": "https://stories.hilton.com/releases/hilton-luxury-growth-in-japan-signing-of-conrad-kobe",
         "classification": "OFFICIAL",
         "verified": true,
         "checked": "2026-12-13",
-        "inspection": "PAGE_TEXT"
+        "inspection": "PAGE_TEXT",
+        "observation": "Hilton簽約公告列2030，136間客房，神戶市役所二號館重建計畫"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -1131,6 +1198,12 @@
         "date": "2026-12-13",
         "event": "SOURCE_REVIEW",
         "reason": "重新讀取品牌簽約公告全文，預計年度2030"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2030,
+        "reason": "Hilton簽約公告列2030，136間客房，神戶市役所二號館重建計畫"
       }
     ],
     "legacy": null
