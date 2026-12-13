@@ -265,17 +265,26 @@
     "group": "Four Seasons",
     "groupVerification": "PENDING",
     "propertyType": null,
-    "openingKind": null,
+    "openingKind": "REBRAND",
     "openingYear": 2028,
-    "timing": "未定",
+    "timing": "品牌開幕名單搜尋摘要列2028年中；2025簽約原訂2026，版本差異待複查",
     "sources": [
       {
         "url": "https://www.fourseasons.com/newopenings/",
         "classification": null,
-        "verified": false
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+      },
+      {
+        "url": "https://press.fourseasons.com/news-releases/2025/new-four-seasons-in-ajman-uae/",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -283,12 +292,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2028,
+        "reason": "品牌開幕名單搜尋摘要列2028年中；2025簽約原訂2026，版本差異待複查"
       }
     ],
     "legacy": {
@@ -321,16 +337,23 @@
     "groupVerification": "PENDING",
     "propertyType": null,
     "openingKind": null,
-    "openingYear": 2030,
-    "timing": "未定",
+    "openingYear": null,
+    "timing": "四季官方確認Mina度假村；2030開幕年度本輪未取得確認",
     "sources": [
       {
         "url": "https://www.fourseasons.com/newopenings/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://press.fourseasons.com/news-releases/2025/new-four-seasons-in-ras-al-khaimah/",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -338,12 +361,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2030,
+        "reason": "四季官方確認Mina度假村；2030開幕年度本輪未取得確認"
       }
     ],
     "legacy": {
@@ -453,15 +483,29 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "未定",
+    "timing": "品牌未來開幕名單支持計畫；2027為第三方預估，另有2028報導",
     "sources": [
       {
         "url": "https://thenewgrand.com/most-anticipated/2027/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.1hotels.com/sprouting-soon",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+      },
+      {
+        "url": "https://thenewgrand.com/hotels/1-hotel-diriyah/",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -469,12 +513,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "品牌未來開幕名單支持計畫；2027為第三方預估，另有2028報導"
       }
     ],
     "legacy": {
@@ -507,16 +558,23 @@
     "groupVerification": null,
     "propertyType": null,
     "openingKind": null,
-    "openingYear": 2028,
-    "timing": "未定",
+    "openingYear": null,
+    "timing": "Diriyah開發商官方確認Address；未確認2028日期",
     "sources": [
       {
         "url": "https://thenewgrand.com/most-anticipated/2028/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.diriyahcompany.sa/en/hotels/the-address-diriyah",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "DEVELOPER_REPORTED",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -524,12 +582,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2028,
+        "reason": "Diriyah開發商官方確認Address；未確認2028日期"
       }
     ],
     "legacy": {
@@ -563,15 +628,22 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": null,
-    "timing": "未定",
+    "timing": "Baccarat官方目的地名單列Dubai；未公布年度",
     "sources": [
       {
         "url": "https://www.privata.travel/privatalist/the-openings-list-2026-2028",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.baccarathotels.com/hotels-residences",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -579,12 +651,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": null,
+        "reason": "Baccarat官方目的地名單列Dubai；未公布年度"
       }
     ],
     "legacy": {
@@ -618,15 +697,22 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": null,
-    "timing": "未定",
+    "timing": "Diriyah開發商名單確認Rosewood；未確認現行日期",
     "sources": [
       {
         "url": "https://www.privata.travel/privatalist/the-openings-list-2026-2028",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.diriyah.sa/en/news/plethora-of-world-renowned-hotels-come-to-diriyah",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "DEVELOPER_REPORTED",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -634,12 +720,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": null,
+        "reason": "Diriyah開發商名單確認Rosewood；未確認現行日期"
       }
     ],
     "legacy": {
@@ -817,16 +910,23 @@
     "groupVerification": null,
     "propertyType": null,
     "openingKind": null,
-    "openingYear": 2027,
-    "timing": "未定",
+    "openingYear": null,
+    "timing": "Baccarat官方列Diriyah；2027未取得品牌確認",
     "sources": [
       {
         "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.baccarathotels.com/hotels-residences",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -834,12 +934,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "Baccarat官方列Diriyah；2027未取得品牌確認"
       }
     ],
     "legacy": {
@@ -948,16 +1055,23 @@
     "groupVerification": null,
     "propertyType": null,
     "openingKind": null,
-    "openingYear": 2027,
-    "timing": "未定",
+    "openingYear": null,
+    "timing": "Corinthia官網確認Diriyah、86間客房及10間住宅，2027待確認",
     "sources": [
       {
         "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.corinthia.com/en-gb/riyadh/",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -965,12 +1079,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "Corinthia官網確認Diriyah、86間客房及10間住宅，2027待確認"
       }
     ],
     "legacy": {
@@ -1003,16 +1124,23 @@
     "groupVerification": null,
     "propertyType": null,
     "openingKind": null,
-    "openingYear": 2028,
-    "timing": "未定",
+    "openingYear": null,
+    "timing": "Chedi官方目的地名單確認Trojena；2028未確認",
     "sources": [
       {
         "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.chedihotels.com/destinations/",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -1020,12 +1148,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2028,
+        "reason": "Chedi官方目的地名單確認Trojena；2028未確認"
       }
     ],
     "legacy": {
@@ -1058,16 +1193,23 @@
     "groupVerification": null,
     "propertyType": null,
     "openingKind": null,
-    "openingYear": 2030,
-    "timing": "未定",
+    "openingYear": null,
+    "timing": "Chedi近期文章確認Soudah Peaks仍在規劃；2030未確認",
     "sources": [
       {
         "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://chedihospitality.com/a-new-era-unfolds/",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -1075,12 +1217,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2030,
+        "reason": "Chedi近期文章確認Soudah Peaks仍在規劃；2030未確認"
       }
     ],
     "legacy": {
@@ -1113,16 +1262,23 @@
     "groupVerification": null,
     "propertyType": null,
     "openingKind": null,
-    "openingYear": 2027,
-    "timing": "Q1",
+    "openingYear": null,
+    "timing": "Diriyah開發商名單確認Oberoi Sukoonvilas；未取得開幕年度",
     "sources": [
       {
         "url": "https://thenewgrand.com/hotels/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.diriyahcompany.sa/en/hotels",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "DEVELOPER_REPORTED",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -1130,12 +1286,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "Diriyah開發商名單確認Oberoi Sukoonvilas；未取得開幕年度"
       }
     ],
     "legacy": {
@@ -1169,15 +1332,22 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "未定",
+    "timing": "Hyatt 2024簽約確認Jaumur；原2027預估待確認最新施工時程",
     "sources": [
       {
         "url": "https://thenewgrand.com/hotels/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://newsroom.hyatt.com/2024-09-30-Hyatt-Announces-Plans-for-Two-Hotels-in-Magna%2C-NEOMs-Luxury-Coastal-Destination",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -1185,12 +1355,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "Hyatt 2024簽約確認Jaumur；原2027預估待確認最新施工時程"
       }
     ],
     "legacy": {
@@ -1224,15 +1401,29 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "未定",
+    "timing": "品牌歷史頁列2027；開發商頁仍列較舊2025，開幕日待確認",
     "sources": [
       {
         "url": "https://thenewgrand.com/hotels/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://cliniquelaprairie.com/about-clp/history/",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+      },
+      {
+        "url": "https://www.amaala.com/en/resorts/clinique-la-prairie-health-resort-amaala",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -1240,12 +1431,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "品牌歷史頁列2027；開發商頁仍列較舊2025，開幕日待確認"
       }
     ],
     "legacy": {
@@ -1414,31 +1612,45 @@
     "brand": "Mandarin Oriental",
     "group": "Mandarin Oriental",
     "groupVerification": "PENDING",
-    "propertyType": null,
-    "openingKind": null,
+    "propertyType": "飯店",
+    "openingKind": "REBRAND",
     "openingYear": 2027,
-    "timing": "未定",
+    "timing": "品牌公告2027年7月翻修重開",
     "sources": [
       {
         "url": "https://thenewgrand.com/hotels/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://press.mandarinoriental.com/mo-luxor-aswan-nile-cruise/?lang=eng",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "品牌公告2027年7月翻修重開"
       }
     ],
     "legacy": {
@@ -1469,31 +1681,45 @@
     "brand": "Mandarin Oriental",
     "group": "Mandarin Oriental",
     "groupVerification": "PENDING",
-    "propertyType": null,
-    "openingKind": null,
+    "propertyType": "飯店",
+    "openingKind": "REBRAND",
     "openingYear": 2027,
-    "timing": "07",
+    "timing": "2026年5月接管；2027年7月完成全館整修及品牌導入，非新建",
     "sources": [
       {
         "url": "https://thenewgrand.com/hotels/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://press.mandarinoriental.com/mo-luxor-aswan-nile-cruise/?lang=eng",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "2026年5月接管；2027年7月完成全館整修及品牌導入，非新建"
       }
     ],
     "legacy": {
@@ -1527,15 +1753,22 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "未定",
+    "timing": "Hyatt 2024簽約確認Jaumur；原2027預估待確認最新施工時程",
     "sources": [
       {
         "url": "https://thenewgrand.com/hotels/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://newsroom.hyatt.com/2024-09-30-Hyatt-Announces-Plans-for-Two-Hotels-in-Magna%2C-NEOMs-Luxury-Coastal-Destination",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -1543,12 +1776,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "Hyatt 2024簽約確認Jaumur；原2027預估待確認最新施工時程"
       }
     ],
     "legacy": {
@@ -1582,15 +1822,22 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "未定",
+    "timing": "大倉官方新聞索引列2027，公告全文待複查",
     "sources": [
       {
         "url": "https://thenewgrand.com/hotels/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://okura.com/press-room/press-release/",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -1598,12 +1845,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "大倉官方新聞索引列2027，公告全文待複查"
       }
     ],
     "legacy": {
@@ -1634,18 +1888,25 @@
     "brand": "Vestige Collection",
     "group": null,
     "groupVerification": null,
-    "propertyType": null,
+    "propertyType": "野生動物旅宿",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "3月15日 · 6間套房",
+    "timing": "Vestige品牌名單搜尋摘要列2027年3月",
     "sources": [
       {
         "url": "https://jameshenri.com/hotels/openings/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://vestigecollection.com/namibia/",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -1653,12 +1914,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "Vestige品牌名單搜尋摘要列2027年3月"
       }
     ],
     "legacy": {
@@ -1760,16 +2028,18 @@
     "groupVerification": "PENDING",
     "propertyType": null,
     "openingKind": null,
-    "openingYear": 2027,
-    "timing": "未定",
+    "openingYear": null,
+    "timing": "Raffles官方開幕名單確認Diriyah；未取得確切年度",
     "sources": [
       {
         "url": "https://www.raffles.com/opening-soon/",
         "classification": null,
-        "verified": false
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -1777,12 +2047,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "Raffles官方開幕名單確認Diriyah；未取得確切年度"
       }
     ],
     "legacy": {
@@ -1816,15 +2093,22 @@
     "propertyType": null,
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "未定",
+    "timing": "Hilton近期品牌開幕展望列2027",
     "sources": [
       {
         "url": "https://stories.hilton.com/emea/releases/hilton-luxury-sets-the-stage-for-2027",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://stories.hilton.com/releases/hilton-luxury-sets-the-stage-for-2027",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -1832,12 +2116,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "Hilton近期品牌開幕展望列2027"
       }
     ],
     "legacy": {
@@ -1868,18 +2159,32 @@
     "brand": "Singita",
     "group": null,
     "groupVerification": null,
-    "propertyType": null,
+    "propertyType": "野生動物旅宿",
     "openingKind": null,
-    "openingYear": 2027,
-    "timing": "",
+    "openingYear": 2026,
+    "timing": "媒體報導2026-12-11已開幕；品牌旅宿頁存在，正式開幕日待交叉確認；排除未來開幕預測",
     "sources": [
       {
         "url": "https://www.cntraveler.com/story/safari-openings-of-2027",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://singita.com/lodge/singita-elela/",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+      },
+      {
+        "url": "https://news.jobsbotswana.info/2026/12/12/singita-opens-first-botswana-camp-on-lease-shared-with-public-officers-pension-fund/",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "MEDIA_REPORTED",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -1887,12 +2192,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "媒體報導2026-12-11已開幕；品牌旅宿頁存在，正式開幕日待交叉確認；排除未來開幕預測"
       }
     ],
     "legacy": {
@@ -1912,7 +2224,8 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
-    }
+    },
+    "trackingScope": "RECENT_OPENING_REVIEW"
   },
   {
     "id": "LHI-MEA-00033",
@@ -1923,18 +2236,25 @@
     "brand": "Khensani River Lodge",
     "group": null,
     "groupVerification": null,
-    "propertyType": null,
+    "propertyType": "野生動物旅宿",
     "openingKind": null,
-    "openingYear": 2027,
-    "timing": "",
+    "openingYear": 2026,
+    "timing": "品牌營運方電子報搜尋摘要列2026-12-20開幕；尚未到期，待確認實際營業",
     "sources": [
       {
         "url": "https://www.cntraveler.com/story/safari-openings-of-2027",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://tengile-malamala.beehiiv.com/p/khensani-river-lodge",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -1942,12 +2262,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "品牌營運方電子報搜尋摘要列2026-12-20開幕；尚未到期，待確認實際營業"
       }
     ],
     "legacy": {
@@ -1967,7 +2294,8 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
-    }
+    },
+    "trackingScope": "RECENT_OPENING_REVIEW"
   },
   {
     "id": "LHI-MEA-00034",
@@ -1978,18 +2306,27 @@
     "brand": "Musesenji River Camp",
     "group": null,
     "groupVerification": null,
-    "propertyType": null,
+    "propertyType": "奢華營地",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "",
+    "timing": "CN Traveler及Vogue報導Musesenji River Camp；未取得營運品牌官方日期",
     "sources": [
       {
         "url": "https://www.cntraveler.com/story/safari-openings-of-2027",
         "classification": null,
-        "verified": false
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+      },
+      {
+        "url": "https://www.vogue.com.tw/article/africa-safari",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "MEDIA_REPORTED",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -1997,12 +2334,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "CN Traveler及Vogue報導Musesenji River Camp；未取得營運品牌官方日期"
       }
     ],
     "legacy": {
@@ -2033,18 +2377,25 @@
     "brand": "Gorongosa Expedition Camp",
     "group": null,
     "groupVerification": null,
-    "propertyType": null,
+    "propertyType": "奢華營地",
     "openingKind": null,
-    "openingYear": 2027,
-    "timing": "",
+    "openingYear": null,
+    "timing": "營運方官網搜尋摘要列2026季節性營業，未確認2027屬全新營地；移出開幕預測待複查",
     "sources": [
       {
         "url": "https://www.cntraveler.com/story/safari-openings-of-2027",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://gorongosasafaris.com/expedition-camp/",
+        "classification": null,
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -2052,12 +2403,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "營運方官網搜尋摘要列2026季節性營業，未確認2027屬全新營地；移出開幕預測待複查"
       }
     ],
     "legacy": {
@@ -2077,7 +2435,8 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
-    }
+    },
+    "trackingScope": "EXISTING_PROPERTY_REVIEW"
   },
   {
     "id": "LHI-MEA-00036",
@@ -2088,18 +2447,20 @@
     "brand": "Shompole",
     "group": null,
     "groupVerification": null,
-    "propertyType": null,
+    "propertyType": "野生動物旅宿",
     "openingKind": "REOPEN",
     "openingYear": 2027,
-    "timing": "",
+    "timing": "CN Traveler報導Shompole重新推出；非確認新建，品牌日期待查",
     "sources": [
       {
         "url": "https://www.cntraveler.com/story/safari-openings-of-2027",
         "classification": null,
-        "verified": false
+        "verified": false,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "MEDIA_REPORTED",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -2107,12 +2468,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "CN Traveler報導Shompole重新推出；非確認新建，品牌日期待查"
       }
     ],
     "legacy": {
@@ -2145,8 +2513,8 @@
     "groupVerification": null,
     "propertyType": null,
     "openingKind": null,
-    "openingYear": 2027,
-    "timing": "6月",
+    "openingYear": null,
+    "timing": "本輪名稱搜尋未取得可辨識的具體旅宿證據；原2027不採信",
     "sources": [
       {
         "url": "https://www.hospitalitynet.org/africa/announcements/pipeline",
@@ -2162,12 +2530,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "本輪名稱搜尋未取得可辨識的具體旅宿證據；原2027不採信"
       }
     ],
     "legacy": {
@@ -2187,6 +2562,7 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
-    }
+    },
+    "trackingScope": "UNSUBSTANTIATED"
   }
 ]
