@@ -1,0 +1,4509 @@
+{
+  "date": "2026-12-13",
+  "policy": "Canonical IDs and evidence take precedence. Legacy claims are candidates, not verified facts. Existing exclusions remain excluded.",
+  "records": [
+    {
+      "region": "taiwan",
+      "id": "LHI-TAIWAN-00002",
+      "name": "Signia Hilton Tainan",
+      "canonicalName": "Signia Hilton Tainan",
+      "canonicalYear": 2027,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Signia Hilton Tainan",
+          "台灣",
+          "台南",
+          "Signia Hilton",
+          "2027",
+          "344間；月份待確認",
+          "https://stories.hilton.com/apac/releases/hilton-luxury-sets-the-stage-for-2027",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "查證來源",
+            "https://stories.hilton.com/apac/releases/hilton-luxury-sets-the-stage-for-2027"
+          ],
+          [
+            "原來源",
+            "https://hospitalityasiamedia.com/news/hilton-luxury-outlines-2027-hotel-openings-across-asia"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "taiwan",
+      "id": "LHI-TAIWAN-00003",
+      "name": "Park Hyatt Taipei",
+      "canonicalName": "Park Hyatt Taipei",
+      "canonicalYear": 2027,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Park Hyatt Taipei",
+          "台灣",
+          "台北信義區",
+          "Park Hyatt",
+          "2027",
+          "媒體目標；舊官方公告2026",
+          "https://newsroom.hyatt.com/news-releases?item=124568",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "查證來源",
+            "https://newsroom.hyatt.com/news-releases?item=124568"
+          ],
+          [
+            "原來源",
+            "https://www.tatlerasia.com/lifestyle/travel/taipei-xinyi-4-new-hotels-zh-hant"
+          ]
+        ],
+        "progress": "",
+        "risk": "開幕時程仍待確認",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "taiwan",
+      "id": "LHI-TAIWAN-00005",
+      "name": "Andaz Taichung",
+      "canonicalName": "Andaz Taichung",
+      "canonicalYear": null,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Andaz Taichung",
+          "台灣",
+          "台中",
+          "Andaz",
+          "2027",
+          "未定",
+          "https://www.harpersbazaar.com/tw/life/trips/g74459792/2027-new-hotels-opening-in-taiwan/",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-12"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "taiwan",
+      "id": "LHI-TAIWAN-00009",
+      "name": "Capella Kenting",
+      "canonicalName": "Capella Kenting",
+      "canonicalYear": 2029,
+      "canonicalStatus": "VERIFIED",
+      "candidate": {
+        "row": [
+          "Capella Kenting",
+          "台灣",
+          "屏東墾丁",
+          "Capella",
+          "2027",
+          "173間；媒體預估",
+          "https://saostay.com/hotel-openings/country/taiwan",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "查證來源",
+            "https://saostay.com/hotel-openings/country/taiwan"
+          ]
+        ],
+        "progress": "",
+        "risk": "開幕時程仍待確認",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "taiwan",
+      "id": "LHI-TAIWAN-00010",
+      "name": "Marriott Taipei Twin Towers",
+      "canonicalName": "Taipei Twins hotel (brand TBA)",
+      "canonicalYear": null,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Marriott Taipei Twin Towers",
+          "台灣",
+          "台北",
+          "Marriott",
+          "2028",
+          "另有2029報導",
+          "https://twtv.jp/taipei/new-hotels-taipei-2027/",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "查證來源",
+            "https://twtv.jp/taipei/new-hotels-taipei-2027/"
+          ]
+        ],
+        "progress": "",
+        "risk": "開幕時程仍待確認",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "taiwan",
+      "id": "LHI-TAIWAN-00011",
+      "name": "Hualien Farglory Hotel, Vignette Collection",
+      "canonicalName": "Hualien Farglory Hotel, Vignette Collection",
+      "canonicalYear": 2027,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Hualien Farglory Hotel, Vignette Collection",
+          "台灣",
+          "花蓮",
+          "Vignette Collection",
+          "TBA",
+          "品牌轉換，日期未定",
+          "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-opens-intercontinental-taipei-expanding-luxury-portfolio-in-greater-china",
+          "品牌轉換"
+        ],
+        "official": false,
+        "profile": "",
+        "links": [],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-12",
+        "formerName": "Farglory Hotel Hualien",
+        "formerSource": "https://www.farglory-hotel.com.tw/news-detail/001/"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "japan",
+      "id": "LHI-JAPAN-00003",
+      "name": "HOSHINOYA Asuka",
+      "canonicalName": "HOSHINOYA Asuka",
+      "canonicalYear": 2027,
+      "canonicalStatus": "VERIFIED",
+      "candidate": {
+        "row": [
+          "HOSHINOYA Asuka",
+          "日本",
+          "明日香",
+          "HOSHINOYA",
+          "2027",
+          "7月22日；已開放預約",
+          "https://hoshinoresorts.com/en/news/09/2026/220408/",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "查證來源",
+            "https://hoshinoresorts.com/en/news/09/2026/220408/"
+          ],
+          [
+            "原來源",
+            "https://thenewgrand.com/most-anticipated/2027/"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "japan",
+      "id": "LHI-JAPAN-00004",
+      "name": "Andaz Hiroshima",
+      "canonicalName": "Andaz Hiroshima",
+      "canonicalYear": 2027,
+      "canonicalStatus": "VERIFIED",
+      "candidate": {
+        "row": [
+          "Andaz Hiroshima",
+          "日本",
+          "廣島",
+          "Andaz",
+          "2027",
+          "原目標；官方簽約公告",
+          "https://newsroom.hyatt.com/102725-Hyatt-Announces-Plans-for-Andaz-Hiroshima",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "查證來源",
+            "https://newsroom.hyatt.com/102725-Hyatt-Announces-Plans-for-Andaz-Hiroshima"
+          ],
+          [
+            "原來源",
+            "https://thenewgrand.com/most-anticipated/2027/"
+          ]
+        ],
+        "progress": "",
+        "risk": "開幕時程仍待確認",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "japan",
+      "id": "LHI-JAPAN-00006",
+      "name": "Aman Niseko",
+      "canonicalName": "Aman Niseko",
+      "canonicalYear": 2030,
+      "canonicalStatus": "VERIFIED",
+      "candidate": {
+        "row": [
+          "Aman Niseko",
+          "日本",
+          "二世谷",
+          "Aman",
+          "TBA",
+          "官方確認開發案",
+          "https://www.aman.com/resorts/aman-niseko",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "查證來源",
+            "https://www.aman.com/resorts/aman-niseko"
+          ],
+          [
+            "原來源",
+            "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "japan",
+      "id": "LHI-JAPAN-00008",
+      "name": "Regent Kyoto",
+      "canonicalName": "Regent Kyoto",
+      "canonicalYear": 2028,
+      "canonicalStatus": "VERIFIED",
+      "candidate": {
+        "row": [
+          "Regent Kyoto",
+          "日本",
+          "京都",
+          "Regent",
+          "2028",
+          "官方目標",
+          "https://www.ihgplc.com/en/news-and-media/news-releases/2026/the-revelation-of-regent-spa-and-wellness-an-all-new-well-being-concept-designed-to-elevate-above-the-noise",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "查證來源",
+            "https://www.ihgplc.com/en/news-and-media/news-releases/2026/the-revelation-of-regent-spa-and-wellness-an-all-new-well-being-concept-designed-to-elevate-above-the-noise"
+          ],
+          [
+            "原來源",
+            "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "japan",
+      "id": "LHI-JAPAN-00011",
+      "name": "Mandarin Oriental Setouchi at Naoshima",
+      "canonicalName": "Mandarin Oriental Setouchi at Naoshima",
+      "canonicalYear": 2028,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Mandarin Oriental Setouchi at Naoshima",
+          "日本",
+          "直島",
+          "Mandarin Oriental",
+          "2027",
+          "預計",
+          "https://www.thenewstays.com/journal/new-hotels-asia-2027/",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-12"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "japan",
+      "id": "LHI-JAPAN-00013",
+      "name": "TRUNK(HOTEL) SAPPORO",
+      "canonicalName": "TRUNK(HOTEL) SAPPORO",
+      "canonicalYear": 2027,
+      "canonicalStatus": "VERIFIED",
+      "candidate": {
+        "row": [
+          "TRUNK(HOTEL) SAPPORO",
+          "日本",
+          "札幌",
+          "TRUNK",
+          "2027",
+          "9月17日 · 107間",
+          "https://www.tgn.co.jp/news/post/577/",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "查證來源",
+            "https://www.tgn.co.jp/news/post/577/"
+          ],
+          [
+            "原來源",
+            "https://www.ttgasia.com/page/44/?p=docs_sitemap"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "korea",
+      "id": "LHI-KOREA-00007",
+      "name": "Aman Seoul",
+      "canonicalName": "Aman Seoul",
+      "canonicalYear": null,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Aman Seoul",
+          "韓國",
+          "首爾清潭洞",
+          "Aman",
+          "2030",
+          "預計",
+          "https://www.sentv.co.kr/article/view/sentv202609280109?d=pc",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-12"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "korea",
+      "id": "LHI-KOREA-00010",
+      "name": "Ritz-Carlton Seoul (former Millennium Hilton site)",
+      "canonicalName": "Ritz-Carlton Seoul (former Millennium Hilton site)",
+      "canonicalYear": 2031,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Ritz-Carlton Seoul (former Millennium Hilton site)",
+          "韓國",
+          "首爾",
+          "Ritz-Carlton",
+          "TBA",
+          "品牌及日期待官方查證",
+          "https://www.standardabroad.com/city/seoul/articles/where-to-stay-in-seoul",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-12"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "korea",
+      "id": "LHI-KOREA-00011",
+      "name": "InterContinental Pyeongtaek",
+      "canonicalName": "InterContinental Pyeongtaek",
+      "canonicalYear": null,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "InterContinental Pyeongtaek",
+          "韓國",
+          "平澤",
+          "InterContinental",
+          "2027",
+          "244間",
+          "https://file.alphasquare.co.kr/media/pdfs/market-report/%EA%B8%B0%ED%83%80%EC%9D%B4%EB%AF%B820260115%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.#page=10",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-12"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "korea",
+      "id": "LHI-KOREA-00012",
+      "name": "JW Marriott Yeosu",
+      "canonicalName": "JW Marriott Yeosu",
+      "canonicalYear": null,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "JW Marriott Yeosu",
+          "韓國",
+          "麗水",
+          "JW Marriott",
+          "2029",
+          "261間",
+          "https://chanveler.github.io/industry-notes/%EC%97%AC%ED%96%89/05_%EC%97%AC%ED%96%89_%ED%98%B8%ED%85%94%EA%B3%BC%EB%A0%8C%ED%84%B0%EC%B9%B4",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-12"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00001",
+      "name": "Four Seasons Hotel Shanghai",
+      "canonicalName": "Four Seasons Hotel Shanghai",
+      "canonicalYear": 2027,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Four Seasons Hotel Shanghai",
+          "中國大陸",
+          "上海",
+          "Four Seasons",
+          "2028",
+          "未定",
+          "https://www.fourseasons.com/newopenings/",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-12"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00002",
+      "name": "Conrad Kuala Lumpur",
+      "canonicalName": "Conrad Kuala Lumpur",
+      "canonicalYear": 2026,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Conrad Kuala Lumpur",
+          "馬來西亞",
+          "吉隆坡",
+          "Conrad",
+          "2027",
+          "Q1 或 2026年12月底 · 481間",
+          "https://stories.hilton.com/apac/releases/hilton-luxury-sets-the-stage-for-2027",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://stories.hilton.com/apac/releases/hilton-luxury-sets-the-stage-for-2027"
+          ],
+          [
+            "官方補充來源",
+            "https://stories.hilton.com/apac/releases/conrad-kuala-lumpur-dining-and-social-experiences"
+          ]
+        ],
+        "progress": "",
+        "risk": "Hilton 官方兩份公告日期矛盾；待實際開幕確認",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00003",
+      "name": "Conrad Phu Quoc",
+      "canonicalName": "Conrad Phu Quoc",
+      "canonicalYear": 2027,
+      "canonicalStatus": "VERIFIED",
+      "candidate": {
+        "row": [
+          "Conrad Phu Quoc",
+          "越南",
+          "富國島",
+          "Conrad",
+          "2027",
+          "年底 · 208間",
+          "https://stories.hilton.com/apac/releases/hilton-luxury-sets-the-stage-for-2027",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://stories.hilton.com/apac/releases/hilton-luxury-sets-the-stage-for-2027"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00007",
+      "name": "Mandarin Oriental Suzhou",
+      "canonicalName": "Mandarin Oriental Suzhou",
+      "canonicalYear": 2027,
+      "canonicalStatus": "VERIFIED",
+      "candidate": {
+        "row": [
+          "Mandarin Oriental Suzhou",
+          "中國大陸",
+          "蘇州",
+          "Mandarin Oriental",
+          "2027",
+          "未定 · 146間",
+          "https://www.mandarinoriental.com/en/suzhou/jinji-lake",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.mandarinoriental.com/en/suzhou/jinji-lake"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00010",
+      "name": "The Apurva Kempinski Ubud",
+      "canonicalName": "The Apurva Kempinski Ubud",
+      "canonicalYear": null,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "The Apurva Kempinski Ubud",
+          "印尼",
+          "烏布",
+          "Kempinski",
+          "2027",
+          "原公告目標；待更新",
+          "https://www.kempinski.com/en/press-room/kempinski-signs-management-agreement-for-luxurious-hilltop-hideaway-on-the-emerald-slopes-of-ubud",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.kempinski.com/en/press-room/kempinski-signs-management-agreement-for-luxurious-hilltop-hideaway-on-the-emerald-slopes-of-ubud"
+          ],
+          [
+            "原追蹤來源",
+            "https://thenewgrand.com/most-anticipated/2027/"
+          ]
+        ],
+        "progress": "",
+        "risk": "開發案有官方來源，開幕日期仍待確認",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00013",
+      "name": "LUXNAM Phu Quoc",
+      "canonicalName": "LUXNAM Phu Quoc",
+      "canonicalYear": 2028,
+      "canonicalStatus": "VERIFIED",
+      "candidate": {
+        "row": [
+          "LUXNAM Phu Quoc",
+          "越南",
+          "富國島",
+          "LUX*",
+          "2028",
+          "年初（媒體預估）",
+          "https://press.theluxcollective.com/press-releases/theluxcollective-globalexpansion-newsignings-worldwidepipeline",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://press.theluxcollective.com/press-releases/theluxcollective-globalexpansion-newsignings-worldwidepipeline"
+          ],
+          [
+            "原追蹤來源",
+            "https://theluxuryofattention.com/luxury-hotel-openings/"
+          ]
+        ],
+        "progress": "",
+        "risk": "官方確認開發案，尚未核實2028年初",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00016",
+      "name": "Bulgari Resort Ranfushi",
+      "canonicalName": "Bulgari Resort Ranfushi",
+      "canonicalYear": 2027,
+      "canonicalStatus": "VERIFIED",
+      "candidate": {
+        "row": [
+          "Bulgari Resort Ranfushi",
+          "馬爾地夫",
+          "Raa Atoll",
+          "Bulgari",
+          "2027",
+          "原公告目標；月份未確認",
+          "https://www.bulgarihotels.com/en_US/bali/whats-on/article?articleTopic=Art&id=29224228-2a19-4d54-ba80-ba52a531b8e7",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.bulgarihotels.com/en_US/bali/whats-on/article?articleTopic=Art&id=29224228-2a19-4d54-ba80-ba52a531b8e7"
+          ],
+          [
+            "原追蹤來源",
+            "https://theluxuryofattention.com/luxury-hotel-openings/"
+          ]
+        ],
+        "progress": "",
+        "risk": "開發案有官方來源，開幕日期仍待確認",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00017",
+      "name": "Amanolu",
+      "canonicalName": "Amanolu",
+      "canonicalYear": null,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Amanolu",
+          "馬爾地夫",
+          "Vaavu Atoll",
+          "Aman",
+          "2028",
+          "住宅開發官方目標；飯店日期待確認",
+          "https://www.aman.com/residences/amanolu",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.aman.com/residences/amanolu"
+          ],
+          [
+            "原追蹤來源",
+            "https://theluxuryofattention.com/luxury-hotel-openings/"
+          ]
+        ],
+        "progress": "",
+        "risk": "開發案有官方來源，開幕日期仍待確認",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00019",
+      "name": "Kempinski Saigon River",
+      "canonicalName": "Kempinski Saigon River",
+      "canonicalYear": null,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Kempinski Saigon River",
+          "越南",
+          "同奈省（胡志明市郊）",
+          "Kempinski",
+          "2027",
+          "官方目標",
+          "https://www.kempinski.com/en/development/upcoming-openings/kempinski-saigon-river",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.kempinski.com/en/development/upcoming-openings/kempinski-saigon-river"
+          ],
+          [
+            "原追蹤來源",
+            "https://thenewgrand.com/hotels/"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00020",
+      "name": "Anantara Dragon Seseh Bali",
+      "canonicalName": "Anantara Dragon Seseh Bali",
+      "canonicalYear": 2028,
+      "canonicalStatus": "VERIFIED",
+      "candidate": {
+        "row": [
+          "Anantara Dragon Seseh Bali",
+          "印尼",
+          "峇里島",
+          "Anantara",
+          "2028",
+          "官方目標",
+          "https://www.minorhotels.com/en/upcoming-openings",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.minorhotels.com/en/upcoming-openings"
+          ],
+          [
+            "原追蹤來源",
+            "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00021",
+      "name": "Nobu Hotel Bangkok",
+      "canonicalName": "Nobu Hotel Bangkok",
+      "canonicalYear": 2028,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Nobu Hotel Bangkok",
+          "泰國",
+          "曼谷",
+          "Nobu",
+          "2028",
+          "研究報告預估",
+          "https://www.nobuhotels.com/hotel-collection/",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.nobuhotels.com/hotel-collection/"
+          ],
+          [
+            "原追蹤來源",
+            "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf"
+          ]
+        ],
+        "progress": "",
+        "risk": "開發案有官方來源，開幕日期仍待確認",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00023",
+      "name": "Baccarat Hotel & Residences Maldives",
+      "canonicalName": "Baccarat Hotel & Residences Maldives",
+      "canonicalYear": null,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Baccarat Hotel & Residences Maldives",
+          "馬爾地夫",
+          "South Malé Atoll",
+          "Baccarat",
+          "2027",
+          "2024年官方公告目標；待更新",
+          "https://www.starwoodhotels.com/node/211?from=shhotelsandresorts.com",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.starwoodhotels.com/node/211?from=shhotelsandresorts.com"
+          ],
+          [
+            "原追蹤來源",
+            "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+          ]
+        ],
+        "progress": "",
+        "risk": "開發案有官方來源，開幕日期仍待確認",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00024",
+      "name": "Rosewood Ranfaru",
+      "canonicalName": "Rosewood Ranfaru",
+      "canonicalYear": 2027,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Rosewood Ranfaru",
+          "馬爾地夫",
+          "Ranfaru",
+          "Rosewood",
+          "TBA",
+          "官方列未來開幕",
+          "https://www.rosewoodhotels.com/en/default?gclsrc=aw.ds",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.rosewoodhotels.com/en/default?gclsrc=aw.ds"
+          ],
+          [
+            "原追蹤來源",
+            "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00025",
+      "name": "Janu Maldives",
+      "canonicalName": "Janu Maldives",
+      "canonicalYear": null,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Janu Maldives",
+          "馬爾地夫",
+          "未定",
+          "Janu",
+          "TBA",
+          "官方列未來目的地",
+          "https://www.janu.com/development/",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "開發案來源",
+            "https://www.janu.com/development/"
+          ],
+          [
+            "原追蹤來源",
+            "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00027",
+      "name": "Maxx Royal Maldives",
+      "canonicalName": "Maxx Royal Maldives",
+      "canonicalYear": 2027,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Maxx Royal Maldives",
+          "馬爾地夫",
+          "Kaafu Atoll",
+          "Maxx Royal",
+          "TBA",
+          "官方列即將開幕",
+          "https://www.maxxroyal.com/turkiye",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.maxxroyal.com/turkiye"
+          ],
+          [
+            "原追蹤來源",
+            "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00028",
+      "name": "Four Seasons Hotel Xi’an",
+      "canonicalName": "Four Seasons Hotel Xi’an",
+      "canonicalYear": 2028,
+      "canonicalStatus": "VERIFIED",
+      "candidate": {
+        "row": [
+          "Four Seasons Hotel Xi’an",
+          "中國大陸",
+          "西安",
+          "Four Seasons",
+          "TBA",
+          "官方確認開發案；舊日期2026待更新",
+          "https://press.fourseasons.com/news-releases/2025/strategic-growth-and-expansion/",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://press.fourseasons.com/news-releases/2025/strategic-growth-and-expansion/"
+          ],
+          [
+            "原追蹤來源",
+            "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00031",
+      "name": "Rosewood Shanghai",
+      "canonicalName": "Rosewood Shanghai",
+      "canonicalYear": null,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Rosewood Shanghai",
+          "中國大陸",
+          "上海",
+          "Rosewood",
+          "TBA",
+          "官方列未來開幕",
+          "https://www.rosewoodhotels.com/en/default?gclsrc=aw.ds",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.rosewoodhotels.com/en/default?gclsrc=aw.ds"
+          ],
+          [
+            "原追蹤來源",
+            "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00032",
+      "name": "Capella Shenzhen",
+      "canonicalName": "Capella Shenzhen",
+      "canonicalYear": 2029,
+      "canonicalStatus": "VERIFIED",
+      "candidate": {
+        "row": [
+          "Capella Shenzhen",
+          "中國大陸",
+          "深圳",
+          "Capella",
+          "2029",
+          "官方目標",
+          "https://capellahotels.com/en?campaign=msn",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "開發案來源",
+            "https://capellahotels.com/en?campaign=msn"
+          ],
+          [
+            "原追蹤來源",
+            "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00033",
+      "name": "Regent Sanya Haitang Bay",
+      "canonicalName": "Regent Sanya",
+      "canonicalYear": null,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Regent Sanya Haitang Bay",
+          "中國大陸",
+          "三亞",
+          "Regent",
+          "2027",
+          "春季 · 317間",
+          "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-prepares-for-a-landmark-year-of-regent-and-six-senses-openings",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-prepares-for-a-landmark-year-of-regent-and-six-senses-openings"
+          ],
+          [
+            "原追蹤來源",
+            "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00034",
+      "name": "The Shanghai EDITION Chang Feng Park",
+      "canonicalName": "The Shanghai EDITION Chang Feng Park",
+      "canonicalYear": null,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "The Shanghai EDITION Chang Feng Park",
+          "中國大陸",
+          "上海",
+          "EDITION",
+          "TBA",
+          "官方目的地名單",
+          "https://www.editionhotels.com/destinations/",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.editionhotels.com/destinations/"
+          ],
+          [
+            "原追蹤來源",
+            "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00036",
+      "name": "The Langham Chengdu",
+      "canonicalName": "The Langham Chengdu",
+      "canonicalYear": null,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "The Langham Chengdu",
+          "中國大陸",
+          "成都",
+          "Langham",
+          "TBA",
+          "2021年合約；2024設計案",
+          "https://www.greateagle.com.hk/storage/photos/shares/finance-reports/e-2021%20Interim%20Results%20presentation%20%28R%29.pdf#page=18",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "開發案來源",
+            "https://www.greateagle.com.hk/storage/photos/shares/finance-reports/e-2021%20Interim%20Results%20presentation%20%28R%29.pdf#page=18"
+          ],
+          [
+            "補充來源",
+            "https://en.yanghd.com/projects/detail/61/3"
+          ],
+          [
+            "原追蹤來源",
+            "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+          ]
+        ],
+        "progress": "",
+        "risk": "舊合約，未找到近期品牌進度",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00038",
+      "name": "The Langham Foshan",
+      "canonicalName": "The Langham Foshan",
+      "canonicalYear": null,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "The Langham Foshan",
+          "中國大陸",
+          "佛山",
+          "Langham",
+          "TBA",
+          "官方管理合約；待更新",
+          "https://www.langhamhospitalitygroup.com/en/media/latest-news/agreement-for-the-langham-foshan/",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.langhamhospitalitygroup.com/en/media/latest-news/agreement-for-the-langham-foshan/"
+          ],
+          [
+            "原追蹤來源",
+            "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00039",
+      "name": "Anantara Thousand Island Lake Resort",
+      "canonicalName": "Anantara Thousand Island Lake Resort",
+      "canonicalYear": 2027,
+      "canonicalStatus": "VERIFIED",
+      "candidate": {
+        "row": [
+          "Anantara Thousand Island Lake Resort",
+          "中國大陸",
+          "千島湖",
+          "Anantara",
+          "2028",
+          "官方2027／2028不一致",
+          "https://www.minorhotels.com/en/upcoming-openings",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.minorhotels.com/en/upcoming-openings"
+          ],
+          [
+            "補充來源",
+            "https://media.minorhotels.com/en-GLO/assets/categories/5491/"
+          ],
+          [
+            "原追蹤來源",
+            "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+          ]
+        ],
+        "progress": "",
+        "risk": "集團開幕專頁2027，新聞素材庫2028",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00040",
+      "name": "Anantara Clear Water Bay Sanya",
+      "canonicalName": "Anantara Clear Water Bay Sanya",
+      "canonicalYear": 2027,
+      "canonicalStatus": "VERIFIED",
+      "candidate": {
+        "row": [
+          "Anantara Clear Water Bay Sanya",
+          "中國大陸",
+          "三亞",
+          "Anantara",
+          "2028",
+          "官方2027／2028不一致",
+          "https://www.minorhotels.com/en/upcoming-openings",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.minorhotels.com/en/upcoming-openings"
+          ],
+          [
+            "補充來源",
+            "https://media.minorhotels.com/en-GLO/assets/categories/5491/"
+          ],
+          [
+            "原追蹤來源",
+            "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+          ]
+        ],
+        "progress": "",
+        "risk": "集團開幕專頁2027，新聞素材庫2028",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00041",
+      "name": "Upper House Shenzhen",
+      "canonicalName": "Upper House Shenzhen",
+      "canonicalYear": 2027,
+      "canonicalStatus": "VERIFIED",
+      "candidate": {
+        "row": [
+          "Upper House Shenzhen",
+          "中國大陸",
+          "深圳",
+          "Upper House",
+          "2027",
+          "預計；開發案確認",
+          "https://www.swirehotels.com/en/our-story/media/press-release/sh/2025/uh-rebrand/",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.swirehotels.com/en/our-story/media/press-release/sh/2025/uh-rebrand/"
+          ],
+          [
+            "原追蹤來源",
+            "https://www.thenewstays.com/journal/new-hotels-asia-2027/"
+          ]
+        ],
+        "progress": "",
+        "risk": "開發案有官方來源，開幕日期仍待確認",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00042",
+      "name": "Four Seasons Hotel Hanoi at Hoan Kiem Lake",
+      "canonicalName": "Four Seasons Hotel Hanoi at Hoan Kiem Lake",
+      "canonicalYear": null,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Four Seasons Hotel Hanoi at Hoan Kiem Lake",
+          "越南",
+          "河內",
+          "Four Seasons",
+          "2027",
+          "媒體預估；開發案確認",
+          "https://press.fourseasons.com/news-releases/2025/strategic-growth-and-expansion/",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://press.fourseasons.com/news-releases/2025/strategic-growth-and-expansion/"
+          ],
+          [
+            "原追蹤來源",
+            "https://www.thenewstays.com/journal/new-hotels-asia-2027/"
+          ]
+        ],
+        "progress": "",
+        "risk": "開發案有官方來源，開幕日期仍待確認",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00044",
+      "name": "Mandarin Oriental Bali",
+      "canonicalName": "Mandarin Oriental Bali",
+      "canonicalYear": 2027,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Mandarin Oriental Bali",
+          "印尼",
+          "峇里島",
+          "Mandarin Oriental",
+          "2027",
+          "預計；開發案確認",
+          "https://press.mandarinoriental.com/mandarin-oriental-to-open-a-luxury-resort-and-branded-residences-in-bali",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://press.mandarinoriental.com/mandarin-oriental-to-open-a-luxury-resort-and-branded-residences-in-bali"
+          ],
+          [
+            "原追蹤來源",
+            "https://www.thenewstays.com/journal/new-hotels-asia-2027/"
+          ]
+        ],
+        "progress": "",
+        "risk": "開發案有官方來源，開幕日期仍待確認",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00046",
+      "name": "Raffles Ranthambore",
+      "canonicalName": "Raffles Ranthambore",
+      "canonicalYear": 2027,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Raffles Ranthambore",
+          "印度",
+          "Ranthambore",
+          "Raffles",
+          "2027",
+          "預計；開發案確認",
+          "https://press.accor.com/accor-will-bring-luxury-hospitality-to-both-city-and-country-in-the-culturally-rich-region-of-rajasthan/?lang=eng",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://press.accor.com/accor-will-bring-luxury-hospitality-to-both-city-and-country-in-the-culturally-rich-region-of-rajasthan/?lang=eng"
+          ],
+          [
+            "原追蹤來源",
+            "https://www.thenewstays.com/journal/new-hotels-asia-2027/"
+          ]
+        ],
+        "progress": "",
+        "risk": "開發案有官方來源，開幕日期仍待確認",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00047",
+      "name": "Waldorf Astoria Hanoi",
+      "canonicalName": "Waldorf Astoria Hanoi",
+      "canonicalYear": null,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Waldorf Astoria Hanoi",
+          "越南",
+          "河內",
+          "Waldorf Astoria",
+          "2027",
+          "媒體預估；開發案確認",
+          "https://stories.hilton.com/releases/hilton-accelerates-growth-in-south-east-asia-with-multiple-new-signings",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://stories.hilton.com/releases/hilton-accelerates-growth-in-south-east-asia-with-multiple-new-signings"
+          ],
+          [
+            "原追蹤來源",
+            "https://theluxuryofattention.com/luxury-hotel-openings/"
+          ]
+        ],
+        "progress": "",
+        "risk": "開發案有官方來源，開幕日期仍待確認",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00048",
+      "name": "JW Marriott Phuket Chalong Bay Resort & Spa",
+      "canonicalName": "JW Marriott Phuket Chalong Bay",
+      "canonicalYear": null,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "JW Marriott Phuket Chalong Bay Resort & Spa",
+          "泰國",
+          "普吉島",
+          "JW Marriott",
+          "2028",
+          "Q1 · 165間",
+          "https://www.marriott.com/marriott-brands/portfolio/openings",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "開發案來源",
+            "https://www.marriott.com/marriott-brands/portfolio/openings"
+          ],
+          [
+            "原追蹤來源",
+            "https://www.marriott.com/en-us/marriott-brands/portfolio/openings"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00049",
+      "name": "W Phu Quoc",
+      "canonicalName": "W Phu Quoc",
+      "canonicalYear": 2027,
+      "canonicalStatus": "VERIFIED",
+      "candidate": {
+        "row": [
+          "W Phu Quoc",
+          "越南",
+          "富國島",
+          "W",
+          "2027",
+          "Q3 · 526間",
+          "https://www.marriott.com/marriott-brands/portfolio/openings",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "開發案來源",
+            "https://www.marriott.com/marriott-brands/portfolio/openings"
+          ],
+          [
+            "原追蹤來源",
+            "https://www.marriott.com/en-us/marriott-brands/portfolio/openings"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00051",
+      "name": "Rosewood Ningbo",
+      "canonicalName": "Rosewood Ningbo",
+      "canonicalYear": null,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Rosewood Ningbo",
+          "中國大陸",
+          "寧波",
+          "Rosewood",
+          "TBA",
+          "官方列未來開幕",
+          "https://m.rosewoodhotels.com/en/ningbo",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://m.rosewoodhotels.com/en/ningbo"
+          ],
+          [
+            "原追蹤來源",
+            "https://saostay.com/hotel-openings/region/asia"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00052",
+      "name": "The Oberoi Grand Kolkata",
+      "canonicalName": "The Oberoi Grand Kolkata",
+      "canonicalYear": null,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "The Oberoi Grand Kolkata",
+          "印度",
+          "加爾各答",
+          "Oberoi",
+          "2028",
+          "9月 · 翻新重開（交易所公告轉載）",
+          "https://www.oberoihotels.com/hotels-in-kolkata/dining/",
+          "翻新重開"
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.oberoihotels.com/hotels-in-kolkata/dining/"
+          ],
+          [
+            "補充來源",
+            "https://www.bazaarwatch.com/announcement/49826/eih-limited-closure-of-operations"
+          ],
+          [
+            "原追蹤來源",
+            "https://saostay.com/hotel-openings/region/asia"
+          ]
+        ],
+        "progress": "",
+        "risk": "官方確認整修；日期來自交易所公告轉載",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00055",
+      "name": "The Hotel Plaza Athénée Bangkok",
+      "canonicalName": "Plaza Athénée Nobu Hotel & Spa Bangkok",
+      "canonicalYear": 2028,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "The Hotel Plaza Athénée Bangkok",
+          "泰國",
+          "曼谷",
+          "Plaza Athénée",
+          "2028",
+          "研究報告預估",
+          "https://www.assetworldcorp-th.com/en/newsroom/news-activities/1119/awc-expands-awc-riverside-journey-with-thb-29-billion-new-luxury-destination-in-one-of-the-most-prime-locations-along-the-chao-phraya-river",
+          "歷史建築活化"
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "開發案來源",
+            "https://www.assetworldcorp-th.com/en/newsroom/news-activities/1119/awc-expands-awc-riverside-journey-with-thb-29-billion-new-luxury-destination-in-one-of-the-most-prime-locations-along-the-chao-phraya-river"
+          ],
+          [
+            "原追蹤來源",
+            "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf"
+          ]
+        ],
+        "progress": "",
+        "risk": "開幕日期待官方確認",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00056",
+      "name": "The Okura Prestige Sukhumvit Bangkok Hotel and Spa",
+      "canonicalName": "The Okura Prestige Sukhumvit Bangkok Hotel and Spa",
+      "canonicalYear": 2028,
+      "canonicalStatus": "VERIFIED",
+      "candidate": {
+        "row": [
+          "The Okura Prestige Sukhumvit Bangkok Hotel and Spa",
+          "泰國",
+          "曼谷",
+          "Okura",
+          "2028",
+          "研究報告預估",
+          "https://www.assetworldcorp-th.com/en/newsroom/news-activities/874/awc-and-hotel-okura-announce-two-unique-projects-in-chiang-mai-and-bangkok-bridging-japanese-elegance-and-thai-heritage-strengthening-thailand-s-position-as-a-global-sustainable-tourism-destination",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "開發案來源",
+            "https://www.assetworldcorp-th.com/en/newsroom/news-activities/874/awc-and-hotel-okura-announce-two-unique-projects-in-chiang-mai-and-bangkok-bridging-japanese-elegance-and-thai-heritage-strengthening-thailand-s-position-as-a-global-sustainable-tourism-destination"
+          ],
+          [
+            "原追蹤來源",
+            "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf"
+          ]
+        ],
+        "progress": "",
+        "risk": "開幕日期待官方確認",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00057",
+      "name": "Okura Resort Chiang Mai",
+      "canonicalName": "Okura Resort Chiang Mai",
+      "canonicalYear": null,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Okura Resort Chiang Mai",
+          "泰國",
+          "清邁",
+          "Okura",
+          "2029",
+          "研究報告預估",
+          "https://www.assetworldcorp-th.com/en/newsroom/news-activities/874/awc-and-hotel-okura-announce-two-unique-projects-in-chiang-mai-and-bangkok-bridging-japanese-elegance-and-thai-heritage-strengthening-thailand-s-position-as-a-global-sustainable-tourism-destination",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "開發案來源",
+            "https://www.assetworldcorp-th.com/en/newsroom/news-activities/874/awc-and-hotel-okura-announce-two-unique-projects-in-chiang-mai-and-bangkok-bridging-japanese-elegance-and-thai-heritage-strengthening-thailand-s-position-as-a-global-sustainable-tourism-destination"
+          ],
+          [
+            "原追蹤來源",
+            "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf"
+          ]
+        ],
+        "progress": "",
+        "risk": "開幕日期待官方確認",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00058",
+      "name": "Banyan Tree Jomtien Pattaya",
+      "canonicalName": "Banyan Tree Jomtien Pattaya",
+      "canonicalYear": 2030,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Banyan Tree Jomtien Pattaya",
+          "泰國",
+          "芭達雅",
+          "Banyan Tree",
+          "2030",
+          "研究報告預估；2023年報原目標2027",
+          "https://hub.optiwise.io/storage/8/annual-report/2023/awc-one-report2023-en.pdf#page=79",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "開發案來源",
+            "https://hub.optiwise.io/storage/8/annual-report/2023/awc-one-report2023-en.pdf#page=79"
+          ],
+          [
+            "原追蹤來源",
+            "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf"
+          ]
+        ],
+        "progress": "",
+        "risk": "年報文字確認合約，頁面截圖未能取得；最新年份待官方確認",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00059",
+      "name": "InterContinental Bangkok Chinatown",
+      "canonicalName": "InterContinental Bangkok Chinatown",
+      "canonicalYear": 2030,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "InterContinental Bangkok Chinatown",
+          "泰國",
+          "曼谷",
+          "InterContinental",
+          "2030",
+          "研究報告預估；官方確認管理合約",
+          "https://www.assetworldcorp-th.com/en/newsroom/news-activities/1145/awc-and-ihg-hotels-and-resorts-sign-management-agreement-for-ruby-in-bangkok-bringing-the-first-ruby-hotel-in-thailand-and-asia-pacific",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "開發案來源",
+            "https://www.assetworldcorp-th.com/en/newsroom/news-activities/1145/awc-and-ihg-hotels-and-resorts-sign-management-agreement-for-ruby-in-bangkok-bringing-the-first-ruby-hotel-in-thailand-and-asia-pacific"
+          ],
+          [
+            "原追蹤來源",
+            "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf"
+          ]
+        ],
+        "progress": "",
+        "risk": "開幕日期待官方確認",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00063",
+      "name": "The Hari Singapore",
+      "canonicalName": "The Hari Singapore",
+      "canonicalYear": 2027,
+      "canonicalStatus": "VERIFIED",
+      "candidate": {
+        "row": [
+          "The Hari Singapore",
+          "新加坡",
+          "新加坡",
+          "The Hari",
+          "2027",
+          "春季 · 326間",
+          "https://www.thehari.com/singapore/",
+          "品牌轉換"
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.thehari.com/singapore/"
+          ],
+          [
+            "補充來源",
+            "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-and-harilela-group-announce-the-haris-three-hotels-will-join-luxury-collection-brand-vignette-collection"
+          ],
+          [
+            "原追蹤來源",
+            "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13",
+        "formerName": "Holiday Inn Singapore Orchard City Centre",
+        "formerSource": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-and-harilela-group-announce-the-haris-three-hotels-will-join-luxury-collection-brand-vignette-collection"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "asia",
+      "id": "LHI-ASIA-00064",
+      "name": "Casa Tuya",
+      "canonicalName": "Casa Tuya",
+      "canonicalYear": 2027,
+      "canonicalStatus": "VERIFIED",
+      "candidate": {
+        "row": [
+          "Casa Tuya",
+          "印尼",
+          "峇里島 Taro",
+          "Casa Tuya",
+          "2027",
+          "7月 · 12棟別墅",
+          "https://www.relaischateaux.com/gb/about/press-room/relais-and-chateaux-welcomes-sixteen-new-members/",
+          "獨立度假村"
+        ],
+        "official": true,
+        "profile": "Relais & Châteaux 2026年12月新成員名單所列的獨立旅宿；規模與開幕日期見報導。業主、經營歷史及正式星級尚待查證。",
+        "links": [
+          [
+            "官方來源",
+            "https://www.relaischateaux.com/gb/about/press-room/relais-and-chateaux-welcomes-sixteen-new-members/"
+          ],
+          [
+            "原追蹤來源",
+            "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "europe",
+      "id": "LHI-EUROPE-00005",
+      "name": "Four Seasons Resort Puglia",
+      "canonicalName": "Four Seasons Resort Puglia",
+      "canonicalYear": 2028,
+      "canonicalStatus": "VERIFIED",
+      "candidate": {
+        "row": [
+          "Four Seasons Resort Puglia",
+          "義大利",
+          "Puglia",
+          "Four Seasons",
+          "TBA",
+          "未定",
+          "https://www.fourseasons.com/newopenings/",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-11"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "europe",
+      "id": "LHI-EUROPE-00008",
+      "name": "Cambridge House",
+      "canonicalName": "Cambridge House",
+      "canonicalYear": 2027,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Cambridge House",
+          "英國",
+          "倫敦",
+          "Auberge",
+          "2027",
+          "年份官方確認；2月1日媒體預估",
+          "https://aubergeresorts.com/vacation-home-rentals/",
+          "歷史建築活化"
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://aubergeresorts.com/vacation-home-rentals/"
+          ]
+        ],
+        "progress": "",
+        "risk": "官方確認開幕年份或季節；更細日期待核實",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "europe",
+      "id": "LHI-EUROPE-00009",
+      "name": "Capella Florence",
+      "canonicalName": "Capella Florence",
+      "canonicalYear": 2028,
+      "canonicalStatus": "VERIFIED",
+      "candidate": {
+        "row": [
+          "Capella Florence",
+          "義大利",
+          "佛羅倫斯",
+          "Capella",
+          "2027",
+          "官方目標",
+          "https://capellahotels.com/en/press",
+          "歷史建築活化"
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://capellahotels.com/en/press"
+          ],
+          [
+            "原追蹤來源",
+            "https://thenewgrand.com/most-anticipated/2027/"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "europe",
+      "id": "LHI-EUROPE-00010",
+      "name": "Rosewood Milan",
+      "canonicalName": "Rosewood Milan",
+      "canonicalYear": null,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Rosewood Milan",
+          "義大利",
+          "米蘭",
+          "Rosewood",
+          "2027",
+          "媒體預估；官方列未來開幕",
+          "https://www.rosewoodhotels.com/en/milan",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.rosewoodhotels.com/en/milan"
+          ],
+          [
+            "原追蹤來源",
+            "https://thenewgrand.com/most-anticipated/2027/"
+          ]
+        ],
+        "progress": "",
+        "risk": "官方確認開發案；日期待核實",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "europe",
+      "id": "LHI-EUROPE-00011",
+      "name": "Rosewood Rome",
+      "canonicalName": "Rosewood Rome",
+      "canonicalYear": 2027,
+      "canonicalStatus": "VERIFIED",
+      "candidate": {
+        "row": [
+          "Rosewood Rome",
+          "義大利",
+          "羅馬",
+          "Rosewood",
+          "2027",
+          "147間",
+          "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/rosewood-celebrates-michelin-key-recognition-across-its-global-portfolio/",
+          "歷史建築活化"
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/rosewood-celebrates-michelin-key-recognition-across-its-global-portfolio/"
+          ],
+          [
+            "原追蹤來源",
+            "https://thenewgrand.com/most-anticipated/2027/"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "europe",
+      "id": "LHI-EUROPE-00012",
+      "name": "Raffles Lake Como",
+      "canonicalName": "Raffles Lake Como",
+      "canonicalYear": 2027,
+      "canonicalStatus": "VERIFIED",
+      "candidate": {
+        "row": [
+          "Raffles Lake Como",
+          "義大利",
+          "Moltrasio",
+          "Raffles",
+          "2027",
+          "官方目標",
+          "https://www.raffles.com/opening-soon/",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.raffles.com/opening-soon/"
+          ],
+          [
+            "原追蹤來源",
+            "https://thenewgrand.com/most-anticipated/2027/"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "europe",
+      "id": "LHI-EUROPE-00014",
+      "name": "Rosewood Blue Palace",
+      "canonicalName": "Rosewood Blue Palace",
+      "canonicalYear": 2027,
+      "canonicalStatus": "VERIFIED",
+      "candidate": {
+        "row": [
+          "Rosewood Blue Palace",
+          "希臘",
+          "Elounda",
+          "Rosewood",
+          "2027",
+          "夏季 · 已開放預訂",
+          "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/rosewood-blue-palace-to-mark-brand-s-debut-in-greece-with-first-european-coastal/",
+          "品牌轉換"
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/rosewood-blue-palace-to-mark-brand-s-debut-in-greece-with-first-european-coastal/"
+          ],
+          [
+            "原追蹤來源",
+            "https://thenewgrand.com/most-anticipated/2027/"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13",
+        "formerName": "Blue Palace (part of the former resort)",
+        "formerSource": "https://myemail.constantcontact.com/Exciting-Updates-from-Phaea-Blue-Palace--Crete-.html?aid=v7Qv36y1leM&soid=1131402916886"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "europe",
+      "id": "LHI-EUROPE-00015",
+      "name": "The Langham Venice",
+      "canonicalName": "The Langham Venice",
+      "canonicalYear": 2027,
+      "canonicalStatus": "VERIFIED",
+      "candidate": {
+        "row": [
+          "The Langham Venice",
+          "義大利",
+          "威尼斯",
+          "Langham",
+          "2027",
+          "官方目標",
+          "https://www.langhamhotels.com/en/the-langham/london/discover/itv-inside-the-langham//",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.langhamhotels.com/en/the-langham/london/discover/itv-inside-the-langham//"
+          ],
+          [
+            "原追蹤來源",
+            "https://thenewgrand.com/most-anticipated/2027/"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "europe",
+      "id": "LHI-EUROPE-00017",
+      "name": "Masseria Furnirussi",
+      "canonicalName": "Masseria Furnirussi",
+      "canonicalYear": 2027,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Masseria Furnirussi",
+          "義大利",
+          "Lecce",
+          "Emblems",
+          "2027",
+          "4月（媒體預估）；官方確認年份",
+          "https://www.emblemscollection.com/fr/hotel/masseria-furnirussi/",
+          "品牌轉換"
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.emblemscollection.com/fr/hotel/masseria-furnirussi/"
+          ],
+          [
+            "原追蹤來源",
+            "https://thenewgrand.com/most-anticipated/2027/"
+          ]
+        ],
+        "progress": "",
+        "risk": "官方確認開幕年份或季節；更細日期待核實",
+        "checked": "2026-12-13",
+        "formerName": "Masseria Furnirussi",
+        "formerSource": "https://www.aggroupitaly.it/en/news-press/emblems-collection-by-accor-announces-three-new-luxury-openings-in-italy"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "europe",
+      "id": "LHI-EUROPE-00018",
+      "name": "Palazzo Sozzini Malavolti",
+      "canonicalName": "Palazzo Sozzini Malavolti",
+      "canonicalYear": 2027,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Palazzo Sozzini Malavolti",
+          "義大利",
+          "Siena",
+          "Emblems",
+          "2027",
+          "4月（媒體預估）；官方確認年份",
+          "https://www.emblemscollection.com/it/hotel/palazzo-sozzini-malavolti/",
+          "歷史建築活化"
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.emblemscollection.com/it/hotel/palazzo-sozzini-malavolti/"
+          ],
+          [
+            "原追蹤來源",
+            "https://thenewgrand.com/most-anticipated/2027/"
+          ]
+        ],
+        "progress": "",
+        "risk": "官方確認開幕年份或季節；更細日期待核實",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "europe",
+      "id": "LHI-EUROPE-00019",
+      "name": "Relais San Clemente",
+      "canonicalName": "Relais San Clemente",
+      "canonicalYear": 2027,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Relais San Clemente",
+          "義大利",
+          "Perugia",
+          "Emblems",
+          "2027",
+          "春季；3月媒體預估",
+          "https://www.emblemscollection.com/private-escapes/",
+          "品牌轉換"
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.emblemscollection.com/private-escapes/"
+          ],
+          [
+            "原追蹤來源",
+            "https://thenewgrand.com/most-anticipated/2027/"
+          ]
+        ],
+        "progress": "",
+        "risk": "官方確認開幕年份或季節；更細日期待核實",
+        "checked": "2026-12-13",
+        "formerName": "Relais San Clemente",
+        "formerSource": "https://www.aggroupitaly.it/en/news-press/emblems-collection-by-accor-announces-three-new-luxury-openings-in-italy"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "europe",
+      "id": "LHI-EUROPE-00020",
+      "name": "Les Sources d’Isenbourg",
+      "canonicalName": "Les Sources d’Isenbourg",
+      "canonicalYear": 2028,
+      "canonicalStatus": "VERIFIED",
+      "candidate": {
+        "row": [
+          "Les Sources d’Isenbourg",
+          "法國",
+          "Rouffach",
+          "Les Sources",
+          "2028",
+          "年初",
+          "https://www.sources-hotels.com/histoire/",
+          "翻新重開"
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.sources-hotels.com/histoire/"
+          ],
+          [
+            "原追蹤來源",
+            "https://theluxuryofattention.com/luxury-hotel-openings/"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "europe",
+      "id": "LHI-EUROPE-00023",
+      "name": "Nolinski Val d’Isère",
+      "canonicalName": "Nolinski Val d’Isère",
+      "canonicalYear": null,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Nolinski Val d’Isère",
+          "法國",
+          "Val d’Isère",
+          "Evok",
+          "2029",
+          "官方確認年份；冬季月份待定",
+          "https://www.evokcollection.com/press/benjamin-piat-appointed-general-manager-of-nolinski-paris/",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.evokcollection.com/press/benjamin-piat-appointed-general-manager-of-nolinski-paris/"
+          ],
+          [
+            "原追蹤來源",
+            "https://theluxuryofattention.com/luxury-hotel-openings/"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "europe",
+      "id": "LHI-EUROPE-00026",
+      "name": "Le Manoir aux Quat’Saisons",
+      "canonicalName": "Le Manoir aux Quat’Saisons",
+      "canonicalYear": 2027,
+      "canonicalStatus": "VERIFIED",
+      "candidate": {
+        "row": [
+          "Le Manoir aux Quat’Saisons",
+          "英國",
+          "Oxfordshire",
+          "Belmond",
+          "2027",
+          "夏末",
+          "https://mediahub.belmond.com/2027visionunveiled/",
+          "翻新重開"
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://mediahub.belmond.com/2027visionunveiled/"
+          ],
+          [
+            "原追蹤來源",
+            "https://thenewgrand.com/hotels/"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "europe",
+      "id": "LHI-EUROPE-00027",
+      "name": "Mandarin Oriental Cristallo",
+      "canonicalName": "Mandarin Oriental Cristallo",
+      "canonicalYear": 2027,
+      "canonicalStatus": "VERIFIED",
+      "candidate": {
+        "row": [
+          "Mandarin Oriental Cristallo",
+          "義大利",
+          "Cortina",
+          "Mandarin Oriental",
+          "2027",
+          "官方公告2027；招聘資訊不一致",
+          "https://press.mandarinoriental.com/rome-cortina-gm-appointment/?lang=eng",
+          "品牌轉換"
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://press.mandarinoriental.com/rome-cortina-gm-appointment/?lang=eng"
+          ],
+          [
+            "補充官方來源",
+            "https://careers.mandarinoriental.com/jobs/pizzaiolo-new-opening-winter-2026-cortina-d-ampezzo-italy"
+          ],
+          [
+            "原追蹤來源",
+            "https://thenewgrand.com/hotels/"
+          ]
+        ],
+        "progress": "",
+        "risk": "部分官方招聘公告仍列2026冬季",
+        "checked": "2026-12-13",
+        "formerName": "Hotel Cristallo",
+        "formerSource": "https://press.mandarinoriental.com/mandarin-oriental-announces-its-first-mountain-resort-in-cortina-italy"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "europe",
+      "id": "LHI-EUROPE-00028",
+      "name": "Six Senses Quexigal Palace",
+      "canonicalName": "Six Senses Quexigal Palace",
+      "canonicalYear": 2027,
+      "canonicalStatus": "VERIFIED",
+      "candidate": {
+        "row": [
+          "Six Senses Quexigal Palace",
+          "西班牙",
+          "馬德里近郊",
+          "Six Senses",
+          "2027",
+          "春季 · 61間（房數沿用原來源）",
+          "https://www.sixsenses.com/en/corporate/media-center/press-releases/2026/new-openings-in-2027/",
+          "歷史建築活化"
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.sixsenses.com/en/corporate/media-center/press-releases/2026/new-openings-in-2027/"
+          ],
+          [
+            "原追蹤來源",
+            "https://jameshenri.com/hotels/openings/"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "europe",
+      "id": "LHI-EUROPE-00029",
+      "name": "Dukes London, Minor Reserve Collection",
+      "canonicalName": "Dukes London, Minor Reserve Collection",
+      "canonicalYear": 2027,
+      "canonicalStatus": "VERIFIED",
+      "candidate": {
+        "row": [
+          "Dukes London, Minor Reserve Collection",
+          "英國",
+          "倫敦",
+          "Minor Reserve Collection",
+          "2027",
+          "Q2 · 85間",
+          "https://media.minorhotels.com/en-GLO/272679-minor-hotels-to-bring-minor-reserve-collection-to-the-uk-with-reimagining-of-london-s-iconic-dukes/",
+          "品牌轉換"
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://media.minorhotels.com/en-GLO/272679-minor-hotels-to-bring-minor-reserve-collection-to-the-uk-with-reimagining-of-london-s-iconic-dukes/"
+          ],
+          [
+            "原追蹤來源",
+            "https://jameshenri.com/hotels/openings/"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13",
+        "formerName": "Dukes London",
+        "formerSource": "https://media.minorhotels.com/en-GLO/272679-minor-hotels-to-bring-minor-reserve-collection-to-the-uk-with-reimagining-of-london-s-iconic-dukes/"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "europe",
+      "id": "LHI-EUROPE-00038",
+      "name": "ROMEO Massa Lubrense",
+      "canonicalName": "ROMEO Massa Lubrense",
+      "canonicalYear": 2027,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "ROMEO Massa Lubrense",
+          "義大利",
+          "Massa Lubrense",
+          "ROMEO",
+          "2027",
+          "官方招聘確認年份；5月1日待確認",
+          "https://inrecruiting.intervieweb.it/romeoalberghi/it/career",
+          "奢華度假村"
+        ],
+        "official": false,
+        "profile": "ROMEO 為義大利奢華飯店品牌。",
+        "links": [
+          [
+            "官方來源",
+            "https://inrecruiting.intervieweb.it/romeoalberghi/it/career"
+          ],
+          [
+            "原追蹤來源",
+            "https://www.euronews.com/2026/11/20/new-hotels-in-europe-in-2027-the-most-anticipated-openings-and-reopenings"
+          ]
+        ],
+        "progress": "",
+        "risk": "官方確認開幕年份或季節；更細日期待核實",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "europe",
+      "id": "LHI-EUROPE-00039",
+      "name": "Aethos Lisbon",
+      "canonicalName": "Aethos Lisbon",
+      "canonicalYear": 2027,
+      "canonicalStatus": "VERIFIED",
+      "candidate": {
+        "row": [
+          "Aethos Lisbon",
+          "葡萄牙",
+          "里斯本",
+          "Aethos",
+          "2027",
+          "6月 · 官方招聘",
+          "https://jobs.lever.co/aethoshotels/bed57b30-c5d0-4a79-b6a1-ab72e06836ac",
+          "精品飯店"
+        ],
+        "official": true,
+        "profile": "Aethos 為生活風格精品旅宿品牌。",
+        "links": [
+          [
+            "官方來源",
+            "https://jobs.lever.co/aethoshotels/bed57b30-c5d0-4a79-b6a1-ab72e06836ac"
+          ],
+          [
+            "原追蹤來源",
+            "https://www.euronews.com/2026/11/20/new-hotels-in-europe-in-2027-the-most-anticipated-openings-and-reopenings"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "europe",
+      "id": null,
+      "name": "Rosewood Hotel Bauer",
+      "canonicalName": null,
+      "canonicalYear": null,
+      "canonicalStatus": null,
+      "candidate": {
+        "row": [
+          "Rosewood Hotel Bauer",
+          "義大利",
+          "威尼斯",
+          "Rosewood",
+          "TBA",
+          "官方確認翻新後開幕；2027為媒體預估",
+          "https://www.rosewoodhotels.com/en/hotel-bauer-venice",
+          "品牌轉換"
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.rosewoodhotels.com/en/hotel-bauer-venice"
+          ]
+        ],
+        "progress": "",
+        "risk": "開幕年份尚未確認",
+        "checked": "2026-12-13",
+        "formerName": "Hotel Bauer",
+        "formerSource": "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/rosewood-hotels-and-resorts-to-manage-the-legendary-hotel-bauer-in/"
+      },
+      "status": "NEW_CANDIDATE"
+    },
+    {
+      "region": "europe",
+      "id": null,
+      "name": "Brach Roma",
+      "canonicalName": null,
+      "canonicalYear": null,
+      "canonicalStatus": null,
+      "candidate": {
+        "row": [
+          "Brach Roma",
+          "義大利",
+          "羅馬",
+          "Brach",
+          "2027",
+          "官方目標",
+          "https://www.evokcollection.com/",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.evokcollection.com/"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "NEW_CANDIDATE"
+    },
+    {
+      "region": "europe",
+      "id": null,
+      "name": "Nolinski Golfe de Saint-Tropez",
+      "canonicalName": null,
+      "canonicalYear": null,
+      "canonicalStatus": null,
+      "candidate": {
+        "row": [
+          "Nolinski Golfe de Saint-Tropez",
+          "法國",
+          "Gassin",
+          "Nolinski",
+          "2027",
+          "4月",
+          "https://www.evokcollection.com/press/",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.evokcollection.com/press/"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "NEW_CANDIDATE"
+    },
+    {
+      "region": "europe",
+      "id": null,
+      "name": "Elatos Mountain Escape, Emblems Collection",
+      "canonicalName": null,
+      "canonicalYear": null,
+      "canonicalStatus": null,
+      "candidate": {
+        "row": [
+          "Elatos Mountain Escape, Emblems Collection",
+          "希臘",
+          "Parnassus",
+          "Emblems",
+          "2027",
+          "官方目標",
+          "https://www.emblemscollection.com/hotel/elatos-resort/",
+          "品牌轉換"
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.emblemscollection.com/hotel/elatos-resort/"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13",
+        "formerName": "Elatos Resort",
+        "formerSource": "https://press.accor.com/accor-is-thrilled-to-announce-that-elatos-resort-a-luxurious-chalet-set-in-the-heart-of-greeces-alpine-wilderness-will-join-the-emblems-collection-the-transformation-of-elatos-resort-will-set-new-sta/?lang=eng"
+      },
+      "status": "NEW_CANDIDATE"
+    },
+    {
+      "region": "europe",
+      "id": null,
+      "name": "Bellevue Hotel Cortina d’Ampezzo, Emblems Collection",
+      "canonicalName": null,
+      "canonicalYear": null,
+      "canonicalStatus": null,
+      "candidate": {
+        "row": [
+          "Bellevue Hotel Cortina d’Ampezzo, Emblems Collection",
+          "義大利",
+          "Cortina",
+          "Emblems",
+          "2027",
+          "官方目標",
+          "https://www.emblemscollection.com/hotel/hotel-bellevue/",
+          "品牌轉換"
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.emblemscollection.com/hotel/hotel-bellevue/"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13",
+        "formerName": "Hotel Bellevue Cortina d’Ampezzo",
+        "formerSource": "https://press.accor.com/accor-invel-real-estate-and-prodea-investments-announce-the-signing-of-hotel-bellevue-cortina-dampezzo-emblems-collection/?lang=eng"
+      },
+      "status": "NEW_CANDIDATE"
+    },
+    {
+      "region": "mea",
+      "id": "LHI-MEA-00006",
+      "name": "Four Seasons Resort and Residences Ras Al Khaimah at Mina",
+      "canonicalName": "Four Seasons Resort and Residences Ras Al Khaimah at Mina",
+      "canonicalYear": null,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Four Seasons Resort and Residences Ras Al Khaimah at Mina",
+          "阿聯酋",
+          "Ras Al Khaimah",
+          "Four Seasons",
+          "2030",
+          "官方目標",
+          "https://www.fourseasons.com/newopenings/",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.fourseasons.com/newopenings/"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "mea",
+      "id": "LHI-MEA-00007",
+      "name": "Regent Jeddah Corniche",
+      "canonicalName": "Regent Jeddah Corniche",
+      "canonicalYear": 2027,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Regent Jeddah Corniche",
+          "沙烏地阿拉伯",
+          "吉達",
+          "Regent",
+          "2027",
+          "182間",
+          "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-prepares-for-a-landmark-year-of-regent-and-six-senses-openings",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-prepares-for-a-landmark-year-of-regent-and-six-senses-openings"
+          ],
+          [
+            "原追蹤來源",
+            "https://thenewgrand.com/most-anticipated/2027/"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "mea",
+      "id": "LHI-MEA-00008",
+      "name": "1 Hotel Diriyah",
+      "canonicalName": "1 Hotel Diriyah",
+      "canonicalYear": 2027,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "1 Hotel Diriyah",
+          "沙烏地阿拉伯",
+          "Diriyah",
+          "1 Hotels",
+          "2027",
+          "2024年官方目標；近期開幕日期未核實",
+          "https://www.starwoodhotels.com/press-release/sh-hotels-resorts-embarks-major-global-expansion",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.starwoodhotels.com/press-release/sh-hotels-resorts-embarks-major-global-expansion"
+          ],
+          [
+            "原追蹤來源",
+            "https://thenewgrand.com/most-anticipated/2027/"
+          ]
+        ],
+        "progress": "",
+        "risk": "舊公告仍需更新",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "mea",
+      "id": "LHI-MEA-00009",
+      "name": "Address Diriyah",
+      "canonicalName": "Address Diriyah",
+      "canonicalYear": null,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Address Diriyah",
+          "沙烏地阿拉伯",
+          "Diriyah",
+          "Address",
+          "2028",
+          "媒體預估；官方確認簽約",
+          "https://www.diriyah.sa/en/news/plethora-of-world-renowned-hotels-come-to-diriyah",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.diriyah.sa/en/news/plethora-of-world-renowned-hotels-come-to-diriyah"
+          ],
+          [
+            "原追蹤來源",
+            "https://thenewgrand.com/most-anticipated/2028/"
+          ]
+        ],
+        "progress": "",
+        "risk": "開幕日期仍待確認",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "mea",
+      "id": "LHI-MEA-00012",
+      "name": "Six Senses Wadi Safar",
+      "canonicalName": "Six Senses Wadi Safar",
+      "canonicalYear": 2027,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Six Senses Wadi Safar",
+          "沙烏地阿拉伯",
+          "Diriyah",
+          "Six Senses",
+          "2028",
+          "官方總表2028；專頁2027",
+          "https://www.sixsenses.com/en/new-openings",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.sixsenses.com/en/new-openings"
+          ],
+          [
+            "補充來源",
+            "https://www.sixsenses.com/en/new-openings/wadi-safar/"
+          ],
+          [
+            "原追蹤來源",
+            "https://theluxuryofattention.com/luxury-hotel-openings/"
+          ]
+        ],
+        "progress": "",
+        "risk": "官方年份矛盾",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "mea",
+      "id": "LHI-MEA-00013",
+      "name": "Amansamar",
+      "canonicalName": "Amansamar",
+      "canonicalYear": null,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Amansamar",
+          "沙烏地阿拉伯",
+          "Wadi Safar",
+          "Aman",
+          "2027",
+          "媒體預估；官方確認開發案",
+          "https://www.aman.com/resorts/amansamar",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.aman.com/resorts/amansamar"
+          ],
+          [
+            "原追蹤來源",
+            "https://theluxuryofattention.com/luxury-hotel-openings/"
+          ]
+        ],
+        "progress": "",
+        "risk": "開幕日期仍待確認",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "mea",
+      "id": "LHI-MEA-00014",
+      "name": "Baccarat Hotel & Residences Diriyah",
+      "canonicalName": "Baccarat Hotel & Residences Diriyah",
+      "canonicalYear": null,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Baccarat Hotel & Residences Diriyah",
+          "沙烏地阿拉伯",
+          "Diriyah",
+          "Baccarat",
+          "2027",
+          "2024年官方目標；近期日期待核實",
+          "https://www.starwoodhotels.com/press-release/sh-hotels-resorts-embarks-major-global-expansion",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.starwoodhotels.com/press-release/sh-hotels-resorts-embarks-major-global-expansion"
+          ],
+          [
+            "原追蹤來源",
+            "https://theluxuryofattention.com/luxury-hotel-openings/"
+          ]
+        ],
+        "progress": "",
+        "risk": "開幕日期仍待確認",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "mea",
+      "id": "LHI-MEA-00015",
+      "name": "Capella Diriyah",
+      "canonicalName": "Capella Diriyah",
+      "canonicalYear": 2027,
+      "canonicalStatus": "VERIFIED",
+      "candidate": {
+        "row": [
+          "Capella Diriyah",
+          "沙烏地阿拉伯",
+          "Diriyah",
+          "Capella",
+          "TBA",
+          "官方飯店專頁已上線；年份待確認",
+          "https://capellahotels.com/en/capella-diriyah",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://capellahotels.com/en/capella-diriyah"
+          ],
+          [
+            "原追蹤來源",
+            "https://theluxuryofattention.com/luxury-hotel-openings/"
+          ]
+        ],
+        "progress": "",
+        "risk": "開幕日期仍待確認",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "mea",
+      "id": "LHI-MEA-00016",
+      "name": "Corinthia Diriyah Gate",
+      "canonicalName": "Corinthia Riyadh",
+      "canonicalYear": null,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Corinthia Diriyah Gate",
+          "沙烏地阿拉伯",
+          "Riyadh",
+          "Corinthia",
+          "2027",
+          "原媒體目標；官方確認開發案",
+          "https://www.corinthia.com/",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.corinthia.com/"
+          ],
+          [
+            "原追蹤來源",
+            "https://theluxuryofattention.com/luxury-hotel-openings/"
+          ]
+        ],
+        "progress": "",
+        "risk": "開幕日期仍待確認",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "mea",
+      "id": "LHI-MEA-00017",
+      "name": "The Chedi Trojena",
+      "canonicalName": "The Chedi Trojena",
+      "canonicalYear": null,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "The Chedi Trojena",
+          "沙烏地阿拉伯",
+          "Trojena",
+          "Chedi",
+          "2028",
+          "媒體預估；2023年管理合約",
+          "https://www.ghmhotels.com/en/news/neom-hotel-development-selects-ghm-as-its-second-partner-with-the-signing-of-the-chedi-trojena/",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.ghmhotels.com/en/news/neom-hotel-development-selects-ghm-as-its-second-partner-with-the-signing-of-the-chedi-trojena/"
+          ],
+          [
+            "原追蹤來源",
+            "https://theluxuryofattention.com/luxury-hotel-openings/"
+          ]
+        ],
+        "progress": "",
+        "risk": "舊公告；NEOM工期未核實",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "mea",
+      "id": "LHI-MEA-00018",
+      "name": "Chedi Soudah Peaks",
+      "canonicalName": "Chedi Soudah Peaks",
+      "canonicalYear": null,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Chedi Soudah Peaks",
+          "沙烏地阿拉伯",
+          "Soudah",
+          "Chedi",
+          "2030",
+          "官方目標",
+          "https://chedihospitality.com/a-new-era-unfolds/",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://chedihospitality.com/a-new-era-unfolds/"
+          ],
+          [
+            "原追蹤來源",
+            "https://theluxuryofattention.com/luxury-hotel-openings/"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "mea",
+      "id": "LHI-MEA-00019",
+      "name": "Oberoi Sukoonvilas",
+      "canonicalName": "Oberoi Sukoonvilas",
+      "canonicalYear": null,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Oberoi Sukoonvilas",
+          "沙烏地阿拉伯",
+          "Wadi Safar",
+          "Oberoi",
+          "2027",
+          "年份；Q1待確認",
+          "https://www.oberoihotels.com/in-the-news/",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.oberoihotels.com/in-the-news/"
+          ],
+          [
+            "補充來源",
+            "https://www.oberoihotels.com/media-press-releases/oberoi-hotels-resorts-presents-a-first-glimpse-of-the-oberoi-sukoonvilas-wadi-safar/"
+          ],
+          [
+            "原追蹤來源",
+            "https://thenewgrand.com/hotels/"
+          ]
+        ],
+        "progress": "",
+        "risk": "官方網站轉載開幕年份；季度未證實",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "mea",
+      "id": "LHI-MEA-00021",
+      "name": "Clinique La Prairie AMAALA",
+      "canonicalName": "Clinique La Prairie AMAALA",
+      "canonicalYear": 2027,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Clinique La Prairie AMAALA",
+          "沙烏地阿拉伯",
+          "AMAALA",
+          "Clinique La Prairie",
+          "2027",
+          "3月 · 品牌手冊",
+          "https://embed-rech-01.dialog.cm/cliniquelaprairie/docs/_en_brochure_destination_-_amaala_",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://embed-rech-01.dialog.cm/cliniquelaprairie/docs/_en_brochure_destination_-_amaala_"
+          ],
+          [
+            "補充來源",
+            "https://www.amaala.com/en/resorts/clinique-la-prairie-health-resort-amaala"
+          ],
+          [
+            "原追蹤來源",
+            "https://thenewgrand.com/hotels/"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "mea",
+      "id": "LHI-MEA-00024",
+      "name": "Mandarin Oriental Winter Palace",
+      "canonicalName": "Mandarin Oriental Winter Palace",
+      "canonicalYear": 2027,
+      "canonicalStatus": "VERIFIED",
+      "candidate": {
+        "row": [
+          "Mandarin Oriental Winter Palace",
+          "埃及",
+          "Luxor",
+          "Mandarin Oriental",
+          "2027",
+          "7月 · 翻新重開",
+          "https://press.mandarinoriental.com/mo-luxor-aswan-nile-cruise/?lang=eng",
+          "品牌轉換／翻新重開"
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://press.mandarinoriental.com/mo-luxor-aswan-nile-cruise/?lang=eng"
+          ],
+          [
+            "原追蹤來源",
+            "https://thenewgrand.com/hotels/"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13",
+        "formerName": "Winter Palace, Luxor",
+        "formerSource": "https://press.mandarinoriental.com/?p=18656"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "mea",
+      "id": "LHI-MEA-00025",
+      "name": "Mandarin Oriental Old Cataract",
+      "canonicalName": "Mandarin Oriental Old Cataract",
+      "canonicalYear": 2027,
+      "canonicalStatus": "VERIFIED",
+      "candidate": {
+        "row": [
+          "Mandarin Oriental Old Cataract",
+          "埃及",
+          "Aswan",
+          "Mandarin Oriental",
+          "2027",
+          "7月 · 全館整修完成；2026年5月已接管",
+          "https://press.mandarinoriental.com/mo-luxor-aswan-nile-cruise/?lang=eng",
+          "品牌轉換／翻新"
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://press.mandarinoriental.com/mo-luxor-aswan-nile-cruise/?lang=eng"
+          ],
+          [
+            "原追蹤來源",
+            "https://thenewgrand.com/hotels/"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13",
+        "formerName": "Sofitel Legend Old Cataract",
+        "formerSource": "https://thisis-egypt.com/guides/old-cataract-hotel-aswan"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "mea",
+      "id": "LHI-MEA-00027",
+      "name": "The Okura Resort Muscat",
+      "canonicalName": "The Okura Resort Muscat",
+      "canonicalYear": 2027,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "The Okura Resort Muscat",
+          "阿曼",
+          "Muscat",
+          "Okura",
+          "2027",
+          "官方原訂目標；2026年媒體仍列2027",
+          "https://prtimes.jp/main/html/rd/p/000001737.000005118.html",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://prtimes.jp/main/html/rd/p/000001737.000005118.html"
+          ],
+          [
+            "補充來源",
+            "https://timesofoman.com//article/175126-al-mouj-muscat-attracts-omr880mn-in-fdi-contributes-omr878mn-to-omans-gdp"
+          ],
+          [
+            "原追蹤來源",
+            "https://thenewgrand.com/hotels/"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "mea",
+      "id": "LHI-MEA-00028",
+      "name": "Vestige Xaudum",
+      "canonicalName": "Vestige Xaudum",
+      "canonicalYear": 2027,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Vestige Xaudum",
+          "納米比亞",
+          "Khaudum National Park",
+          "Vestige Collection",
+          "2027",
+          "3月15日 · 6間套房",
+          "https://vestigecollection.com/xaudum/",
+          "Luxury Lodge"
+        ],
+        "official": true,
+        "profile": "Vestige Collection 旗下小型自然度假旅宿，位於卡拉哈里沙丘地區；正式星級及業主待查證。",
+        "links": [
+          [
+            "官方來源",
+            "https://vestigecollection.com/xaudum/"
+          ],
+          [
+            "原追蹤來源",
+            "https://jameshenri.com/hotels/openings/"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "mea",
+      "id": "LHI-MEA-00030",
+      "name": "Raffles Diriyah",
+      "canonicalName": "Raffles Diriyah",
+      "canonicalYear": null,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Raffles Diriyah",
+          "沙烏地阿拉伯",
+          "Diriyah",
+          "Raffles",
+          "2027",
+          "官方目標",
+          "https://www.raffles.com/opening-soon/",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.raffles.com/opening-soon/"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "mea",
+      "id": "LHI-MEA-00031",
+      "name": "Casa Alba Casablanca",
+      "canonicalName": "Casa Alba Casablanca",
+      "canonicalYear": 2027,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Casa Alba Casablanca",
+          "摩洛哥",
+          "卡薩布蘭卡",
+          "LXR Hotels & Resorts",
+          "2027",
+          "3月",
+          "https://www.hilton.com/es/brands/lxr-hotels/",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.hilton.com/es/brands/lxr-hotels/"
+          ],
+          [
+            "原追蹤來源",
+            "https://stories.hilton.com/emea/releases/hilton-luxury-sets-the-stage-for-2027"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "mea",
+      "id": "LHI-MEA-00032",
+      "name": "Singita Elela",
+      "canonicalName": "Singita Elela",
+      "canonicalYear": 2026,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Singita Elela",
+          "波札那",
+          "Okavango Delta",
+          "Singita",
+          "2026",
+          "12月 · 實際營運日期待確認",
+          "https://singita.com/2026/09/lightening-our-guests-stay-sustainability-at-singita/",
+          "奢華野生動物旅宿"
+        ],
+        "official": true,
+        "profile": "Singita 專營非洲高端自然保育旅宿。",
+        "links": [
+          [
+            "官方來源",
+            "https://singita.com/2026/09/lightening-our-guests-stay-sustainability-at-singita/"
+          ],
+          [
+            "原追蹤來源",
+            "https://www.cntraveler.com/story/safari-openings-of-2027"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "mea",
+      "id": "LHI-MEA-00033",
+      "name": "Khensani River Lodge",
+      "canonicalName": "Khensani River Lodge",
+      "canonicalYear": 2026,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Khensani River Lodge",
+          "南非",
+          "Mala Mala",
+          "Khensani River Lodge",
+          "2026",
+          "12月 · 實際營運日期待確認",
+          "https://tengilemalamala.com/accommodation/khensani-river-lodge",
+          "奢華野生動物旅宿"
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://tengilemalamala.com/accommodation/khensani-river-lodge"
+          ],
+          [
+            "原追蹤來源",
+            "https://www.cntraveler.com/story/safari-openings-of-2027"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "mea",
+      "id": "LHI-MEA-00034",
+      "name": "Musesenji River Camp",
+      "canonicalName": "Musesenji River Camp",
+      "canonicalYear": 2027,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Musesenji River Camp",
+          "尚比亞",
+          "Musesenji River",
+          "Musesenji River Camp",
+          "2027",
+          "4月",
+          "https://kerdowneyzambia.com/",
+          "精品野生動物營地"
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://kerdowneyzambia.com/"
+          ],
+          [
+            "原追蹤來源",
+            "https://www.cntraveler.com/story/safari-openings-of-2027"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "mea",
+      "id": "LHI-MEA-00035",
+      "name": "Gorongosa Expedition Camp",
+      "canonicalName": "Gorongosa Expedition Camp",
+      "canonicalYear": null,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Gorongosa Expedition Camp",
+          "莫三比克",
+          "Gorongosa",
+          "Gorongosa Expedition Camp",
+          "TBA",
+          "官方已有2026及2027營季資料；首次開幕年份不明",
+          "https://gorongosasafaris.com/accommodation/",
+          "野生動物營地"
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://gorongosasafaris.com/accommodation/"
+          ],
+          [
+            "原追蹤來源",
+            "https://www.cntraveler.com/story/safari-openings-of-2027"
+          ]
+        ],
+        "progress": "",
+        "risk": "需確認是否為新開幕而非既有季節性營地",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "mea",
+      "id": "LHI-MEA-00036",
+      "name": "Shompole",
+      "canonicalName": "Shompole",
+      "canonicalYear": 2027,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Shompole",
+          "肯亞",
+          "Shompole",
+          "Shompole",
+          "2027",
+          "6月；飯店專頁仍列2026聖誕節",
+          "https://greatplainsconservation.com/special-safari-offers/",
+          "重新開幕"
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://greatplainsconservation.com/special-safari-offers/"
+          ],
+          [
+            "補充來源",
+            "https://greatplainsconservation.com/shompole/"
+          ],
+          [
+            "原追蹤來源",
+            "https://www.cntraveler.com/story/safari-openings-of-2027"
+          ]
+        ],
+        "progress": "",
+        "risk": "官方日期矛盾",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "mea",
+      "id": "LHI-MEA-00037",
+      "name": "Ngorongoro Explorer Lodge",
+      "canonicalName": "Ngorongoro Explorer Lodge",
+      "canonicalYear": null,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Ngorongoro Explorer Lodge",
+          "坦尚尼亞",
+          "Ngorongoro",
+          "Elewana Collection",
+          "2027",
+          "6月",
+          "https://media.minorhotels.com/en-GLO/271005-elewana-to-open-second-explorer-property-overlooking-the-ngorongoro-crater-in-june-2027/",
+          "既有旅宿改建"
+        ],
+        "official": true,
+        "profile": "Elewana Collection 專營東非精品野生動物旅宿。",
+        "links": [
+          [
+            "官方來源",
+            "https://media.minorhotels.com/en-GLO/271005-elewana-to-open-second-explorer-property-overlooking-the-ngorongoro-crater-in-june-2027/"
+          ],
+          [
+            "原追蹤來源",
+            "https://www.hospitalitynet.org/africa/announcements/pipeline"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "mea",
+      "id": null,
+      "name": "Mandarin Oriental Shepheard, Cairo",
+      "canonicalName": null,
+      "canonicalYear": null,
+      "canonicalStatus": null,
+      "candidate": {
+        "row": [
+          "Mandarin Oriental Shepheard, Cairo",
+          "埃及",
+          "開羅",
+          "Mandarin Oriental",
+          "2027",
+          "官方目標",
+          "https://press.mandarinoriental.com/mo-luxor-aswan-nile-cruise/?lang=eng",
+          "品牌轉換／翻新重開"
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://press.mandarinoriental.com/mo-luxor-aswan-nile-cruise/?lang=eng"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13",
+        "formerName": "Shepheard Hotel",
+        "formerSource": "https://press.mandarinoriental.com/mandarin-oriental-to-open-luxury-hotel-in-cairo-egypt/?lang=eng"
+      },
+      "status": "NEW_CANDIDATE"
+    },
+    {
+      "region": "mea",
+      "id": null,
+      "name": "Six Senses Tel Aviv",
+      "canonicalName": null,
+      "canonicalYear": null,
+      "canonicalStatus": null,
+      "candidate": {
+        "row": [
+          "Six Senses Tel Aviv",
+          "以色列",
+          "特拉維夫",
+          "Six Senses",
+          "2027",
+          "官方目標",
+          "https://www.sixsenses.com/en/new-openings",
+          "歷史建築活化"
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.sixsenses.com/en/new-openings"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "NEW_CANDIDATE"
+    },
+    {
+      "region": "mea",
+      "id": null,
+      "name": "Six Senses AlUla",
+      "canonicalName": null,
+      "canonicalYear": null,
+      "canonicalStatus": null,
+      "candidate": {
+        "row": [
+          "Six Senses AlUla",
+          "沙烏地阿拉伯",
+          "AlUla",
+          "Six Senses",
+          "2027",
+          "IHG公告目標；品牌總表未列年份",
+          "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-to-introduce-all-its-luxury-and-lifestyle-brands-to-saudi-arabia-by-2028",
+          ""
+        ],
+        "official": false,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-to-introduce-all-its-luxury-and-lifestyle-brands-to-saudi-arabia-by-2028"
+          ]
+        ],
+        "progress": "",
+        "risk": "官方總表尚未列年份",
+        "checked": "2026-12-13"
+      },
+      "status": "NEW_CANDIDATE"
+    },
+    {
+      "region": "mea",
+      "id": null,
+      "name": "Six Senses Victoria Falls",
+      "canonicalName": null,
+      "canonicalYear": null,
+      "canonicalStatus": null,
+      "candidate": {
+        "row": [
+          "Six Senses Victoria Falls",
+          "辛巴威",
+          "Victoria Falls",
+          "Six Senses",
+          "TBA",
+          "官方列未來開幕",
+          "https://www.sixsenses.com/en/new-openings",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://www.sixsenses.com/en/new-openings"
+          ]
+        ],
+        "progress": "",
+        "risk": "開幕年份待確認",
+        "checked": "2026-12-13"
+      },
+      "status": "NEW_CANDIDATE"
+    },
+    {
+      "region": "mea",
+      "id": null,
+      "name": "Raffles Trojena",
+      "canonicalName": null,
+      "canonicalYear": null,
+      "canonicalStatus": null,
+      "candidate": {
+        "row": [
+          "Raffles Trojena",
+          "沙烏地阿拉伯",
+          "Trojena",
+          "Raffles",
+          "TBA",
+          "官方確認開發案",
+          "https://press.accor.com/raffles-hotels-amp-resorts-to-debut-in-trojena-the-mountains-of-neom/?lang=eng",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "官方來源",
+            "https://press.accor.com/raffles-hotels-amp-resorts-to-debut-in-trojena-the-mountains-of-neom/?lang=eng"
+          ]
+        ],
+        "progress": "",
+        "risk": "開幕年份待確認",
+        "checked": "2026-12-13"
+      },
+      "status": "NEW_CANDIDATE"
+    },
+    {
+      "region": "americas",
+      "id": "LHI-AMERICAS-00006",
+      "name": "Four Seasons Hotel Rio de Janeiro",
+      "canonicalName": "Four Seasons Hotel Rio de Janeiro",
+      "canonicalYear": 2029,
+      "canonicalStatus": "VERIFIED",
+      "candidate": {
+        "row": [
+          "Four Seasons Hotel Rio de Janeiro",
+          "巴西",
+          "里約",
+          "Four Seasons",
+          "2029",
+          "120間",
+          "https://en.prefeitura.rio/cidade/rede-four-seasons-anuncia-sua-primeira-unidade-no-rio-no-leblon-onde-funcionava-o-hotel-marina-palace/",
+          "品牌轉換"
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "查證來源",
+            "https://en.prefeitura.rio/cidade/rede-four-seasons-anuncia-sua-primeira-unidade-no-rio-no-leblon-onde-funcionava-o-hotel-marina-palace/"
+          ],
+          [
+            "原追蹤來源",
+            "https://www.fourseasons.com/newopenings/"
+          ],
+          [
+            "四季官方新聞稿",
+            "https://press.fourseasons.com/content/fourseasons_pressroom/printView.html?pageToPrint=%2Fcontent%2Ffourseasons_pressroom%2Fen%2Fnews%2Fcorporate%2F2025%2Fnew_four_seasons_in__958227572"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13",
+        "formerName": "Hotel Marina Palace",
+        "formerSource": "https://press.fourseasons.com/content/fourseasons_pressroom/printView.html?pageToPrint=%2Fcontent%2Ffourseasons_pressroom%2Fen%2Fnews%2Fcorporate%2F2025%2Fnew_four_seasons_in__958227572"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "americas",
+      "id": "LHI-AMERICAS-00011",
+      "name": "The Birdsall",
+      "canonicalName": "The Birdsall",
+      "canonicalYear": 2027,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "The Birdsall",
+          "美國",
+          "Houston",
+          "Auberge",
+          "2027",
+          "官方目標",
+          "https://aubergeresorts.com/vacation-home-rentals/",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "查證來源",
+            "https://aubergeresorts.com/vacation-home-rentals/"
+          ],
+          [
+            "原追蹤來源",
+            "https://thenewgrand.com/most-anticipated/2027/"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "americas",
+      "id": "LHI-AMERICAS-00012",
+      "name": "The Knox Hotel & Residences",
+      "canonicalName": "The Knox Hotel & Residences",
+      "canonicalYear": 2027,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "The Knox Hotel & Residences",
+          "美國",
+          "Dallas",
+          "Auberge",
+          "2027",
+          "1月29日起可預訂",
+          "https://auberge.com/press/the-knox-accepting-reservations/",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "查證來源",
+            "https://auberge.com/press/the-knox-accepting-reservations/"
+          ],
+          [
+            "原追蹤來源",
+            "https://thenewgrand.com/most-anticipated/2027/"
+          ]
+        ],
+        "progress": "",
+        "risk": "集團舊頁仍列2026；較新預訂公告確認2027",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "americas",
+      "id": "LHI-AMERICAS-00013",
+      "name": "Waldorf Astoria Miami Beach",
+      "canonicalName": "Waldorf Astoria Miami Beach",
+      "canonicalYear": 2028,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Waldorf Astoria Miami Beach",
+          "美國",
+          "Miami Beach",
+          "Waldorf Astoria",
+          "2027",
+          "冬季 · 348間套房",
+          "https://stories.hilton.com/releases/new-hilton-openings-in-2027",
+          "品牌轉換"
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "查證來源",
+            "https://stories.hilton.com/releases/new-hilton-openings-in-2027"
+          ],
+          [
+            "前身來源",
+            "https://www.hoteldive.com/news/w-south-beach-hotel-rebranding-waldorf-astoria/824575/"
+          ],
+          [
+            "原追蹤來源",
+            "https://thenewgrand.com/most-anticipated/2028/"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13",
+        "formerName": "W South Beach",
+        "formerSource": "https://www.hoteldive.com/news/w-south-beach-hotel-rebranding-waldorf-astoria/824575/"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "americas",
+      "id": "LHI-AMERICAS-00014",
+      "name": "Aman Beverly Hills",
+      "canonicalName": "Aman Beverly Hills",
+      "canonicalYear": 2028,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Aman Beverly Hills",
+          "美國",
+          "Beverly Hills",
+          "Aman",
+          "2028",
+          "官方目標",
+          "https://www.aman.com/hotels/aman-beverly-hills",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "查證來源",
+            "https://www.aman.com/hotels/aman-beverly-hills"
+          ],
+          [
+            "原追蹤來源",
+            "https://thenewgrand.com/most-anticipated/2028/"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "americas",
+      "id": "LHI-AMERICAS-00015",
+      "name": "Aman Miami Beach",
+      "canonicalName": "Aman Miami Beach",
+      "canonicalYear": 2028,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Aman Miami Beach",
+          "美國",
+          "Miami Beach",
+          "Aman",
+          "2028",
+          "官方目標",
+          "https://www.aman.com/hotels/aman-miami-beach",
+          "歷史飯店活化"
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "查證來源",
+            "https://www.aman.com/hotels/aman-miami-beach"
+          ],
+          [
+            "原追蹤來源",
+            "https://thenewgrand.com/most-anticipated/2028/"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13",
+        "formerName": "Versailles Hotel",
+        "formerSource": "https://www.aman.com/hotels/aman-miami-beach"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "americas",
+      "id": "LHI-AMERICAS-00019",
+      "name": "Shell Bay Club and Resort",
+      "canonicalName": "Shell Bay Club and Resort",
+      "canonicalYear": 2027,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Shell Bay Club and Resort",
+          "美國",
+          "Florida",
+          "Auberge",
+          "2027",
+          "官方目標",
+          "https://aubergeresorts.com/vacation-home-rentals/",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "查證來源",
+            "https://aubergeresorts.com/vacation-home-rentals/"
+          ],
+          [
+            "原追蹤來源",
+            "https://thenewgrand.com/hotels/"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "americas",
+      "id": "LHI-AMERICAS-00028",
+      "name": "Cipriani Punta del Este",
+      "canonicalName": "Cipriani Punta del Este",
+      "canonicalYear": 2027,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Cipriani Punta del Este",
+          "烏拉圭",
+          "Punta del Este",
+          "Cipriani",
+          "2027",
+          "10月（業主受訪目標）；2027–2028旅遊季",
+          "https://mediospublicos.uy/cipriani-postergo-la-apertura-del-hotel-casino-san-rafael/",
+          "原址重建"
+        ],
+        "official": false,
+        "profile": "於原 Hotel San Rafael 基地重建，非單純改牌。",
+        "links": [
+          [
+            "查證來源",
+            "https://mediospublicos.uy/cipriani-postergo-la-apertura-del-hotel-casino-san-rafael/"
+          ],
+          [
+            "原追蹤來源",
+            "https://expertoenhoteles.com/en/new-hotels-latin-america-caribbean-2027/"
+          ],
+          [
+            "業主受訪",
+            "https://www.puntanews.com.uy/cipriani-dijo-obra-terminara"
+          ],
+          [
+            "工程續行報導",
+            "https://www.montevideo.com.uy/Noticias/-El-proyecto-sigue--Cipriani-preve-retomar-obras-en-San-Rafael-la-proxima-semana-uc972152?plantilla=1685&proceso=amp"
+          ]
+        ],
+        "progress": "",
+        "risk": "曾延期；精確開幕日待正式訂房公告",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "americas",
+      "id": "LHI-AMERICAS-00029",
+      "name": "Fasano Península Punta del Este",
+      "canonicalName": "Fasano Península Punta del Este",
+      "canonicalYear": 2027,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Fasano Península Punta del Este",
+          "烏拉圭",
+          "Punta del Este",
+          "Fasano",
+          "2027",
+          "9–10月目標完成整修；2026年底分階段轉換",
+          "https://fasano.com.br/en/hotel/fasano-peninsula/",
+          "品牌轉換／翻新"
+        ],
+        "official": false,
+        "profile": "Fasano 為巴西高端餐飲及飯店品牌。",
+        "links": [
+          [
+            "品牌官網",
+            "https://fasano.com.br/en/hotel/fasano-peninsula/"
+          ],
+          [
+            "主管記者會報導",
+            "https://correopuntadeleste.com/jhsf-presenta-su-plan-de-transformacion-del-enjoy-punta-del-este/"
+          ],
+          [
+            "前身來源",
+            "https://www.fmgente.com.uy/noticias/enjoy-transforma-fasano-peninsula-como-83732.html"
+          ]
+        ],
+        "progress": "",
+        "risk": "飯店整修時程來自主管記者會報導；住宅時程未公布",
+        "checked": "2026-12-13",
+        "formerName": "Enjoy Punta del Este (originally Conrad Punta del Este)",
+        "formerSource": "https://www.fmgente.com.uy/noticias/enjoy-transforma-fasano-peninsula-como-83732.html"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "oceania",
+      "id": "LHI-OCEANIA-00001",
+      "name": "Waldorf Astoria Sydney",
+      "canonicalName": "Waldorf Astoria Sydney",
+      "canonicalYear": 2027,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Waldorf Astoria Sydney",
+          "澳洲",
+          "雪梨",
+          "Waldorf Astoria",
+          "2027",
+          "Q3",
+          "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027",
+          ""
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "查證來源",
+            "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027"
+          ],
+          [
+            "原來源",
+            "https://stories.hilton.com/releases/hilton-luxury-sets-the-stage-for-2027"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "oceania",
+      "id": "LHI-OCEANIA-00002",
+      "name": "LXR Hotels & Resorts Gold Coast",
+      "canonicalName": "LXR Hotels & Resorts Gold Coast",
+      "canonicalYear": 2027,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "LXR Hotels & Resorts Gold Coast",
+          "澳洲",
+          "黃金海岸",
+          "LXR",
+          "2027",
+          "Q3 · 200間",
+          "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027",
+          "品牌轉換"
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "查證來源",
+            "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027"
+          ],
+          [
+            "前身來源",
+            "https://stories.hilton.com/releases/lxr-hotels-resorts-debuts-in-australia-new-signing-in-south-east-queensland"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13",
+        "formerName": "The Imperial Hotel (originally Palazzo Versace)",
+        "formerSource": "https://stories.hilton.com/releases/lxr-hotels-resorts-debuts-in-australia-new-signing-in-south-east-queensland"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "oceania",
+      "id": "LHI-OCEANIA-00003",
+      "name": "Sheraton Christchurch",
+      "canonicalName": "Sheraton Christchurch",
+      "canonicalYear": 2027,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Sheraton Christchurch",
+          "紐西蘭",
+          "基督城",
+          "Sheraton",
+          "2027",
+          "Q3 · 240間",
+          "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
+          "品牌轉換／翻新重開"
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "查證來源",
+            "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html"
+          ],
+          [
+            "前身來源",
+            "https://www.1news.co.nz/2025/08/12/long-shuttered-christchurch-hotel-to-reopen-as-a-five-star-sheraton/"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13",
+        "formerName": "Rydges (originally Noah’s Hotel)",
+        "formerSource": "https://www.1news.co.nz/2025/08/12/long-shuttered-christchurch-hotel-to-reopen-as-a-five-star-sheraton/"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "oceania",
+      "id": "LHI-OCEANIA-00004",
+      "name": "Emirates Wolgan Valley, a Ritz-Carlton Lodge",
+      "canonicalName": "Emirates Wolgan Valley, a Ritz-Carlton Lodge",
+      "canonicalYear": 2027,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Emirates Wolgan Valley, a Ritz-Carlton Lodge",
+          "澳洲",
+          "Wolgan Valley",
+          "Ritz-Carlton",
+          "2027",
+          "月份未定",
+          "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
+          "品牌轉換／翻新重開"
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "查證來源",
+            "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html"
+          ],
+          [
+            "前身來源",
+            "https://abr.business.gov.au/ABN/View?id=26113608414"
+          ],
+          [
+            "業主公告",
+            "https://www.emirates.com/media-centre/emirates-and-marriott-international-to-bring-first-ever-ritz-carlton-lodge-globally-to-australias-wolgan-valley/"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-13",
+        "formerName": "Emirates One&Only Wolgan Valley",
+        "formerSource": "https://abr.business.gov.au/ABN/View?id=26113608414"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "oceania",
+      "id": "LHI-OCEANIA-00005",
+      "name": "Le Méridien Lindeman Island",
+      "canonicalName": "Le Méridien Lindeman Island",
+      "canonicalYear": 2028,
+      "canonicalStatus": "PENDING",
+      "candidate": {
+        "row": [
+          "Le Méridien Lindeman Island",
+          "澳洲",
+          "Lindeman Island",
+          "Le Méridien",
+          "2028",
+          "Q1 · 200間（Marriott開幕表）",
+          "https://www.marriott.com/marriott-brands/portfolio/openings",
+          "既有度假村改建"
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "查證來源",
+            "https://www.marriott.com/marriott-brands/portfolio/openings"
+          ],
+          [
+            "前身來源",
+            "https://laviehotels.com/a-queensland-icon-reimagined-lindeman-island-returns/"
+          ],
+          [
+            "原來源",
+            "https://www.marriott.com/meeting-event-hotels/group-reservations/anzp-meetings"
+          ],
+          [
+            "營運商公告",
+            "https://laviehotels.com/la-vie-hotels-resorts-to-manage-le-meridien-lindeman-island-resort-spa-in-queenslands-whitsundays/"
+          ]
+        ],
+        "progress": "",
+        "risk": "Marriott開幕表列200間；營運商公告另列9間套房，總數待確認",
+        "checked": "2026-12-13",
+        "formerName": "Club Med Lindeman Island",
+        "formerSource": "https://laviehotels.com/a-queensland-icon-reimagined-lindeman-island-returns/"
+      },
+      "status": "COMPARE_EVIDENCE"
+    },
+    {
+      "region": "oceania",
+      "id": null,
+      "name": "JW Marriott Fiji Resort & Spa",
+      "canonicalName": null,
+      "canonicalYear": null,
+      "canonicalStatus": null,
+      "candidate": {
+        "row": [
+          "JW Marriott Fiji Resort & Spa",
+          "斐濟",
+          "Denarau Island",
+          "JW Marriott",
+          "2027",
+          "Q1 · 282間",
+          "https://myfnpf.com.fj/2026/10/30/fnpf-strengthens-long-term-member-value-through-landmark-jw-marriott-fiji-resort-spa-development/",
+          "品牌轉換／翻新重開"
+        ],
+        "official": true,
+        "formerName": "The Westin Fiji Golf Resort & Spa (originally Regent Hotel)",
+        "formerSource": "https://myfnpf.com.fj/2026/10/30/fnpf-strengthens-long-term-member-value-through-landmark-jw-marriott-fiji-resort-spa-development/",
+        "profile": "",
+        "links": [
+          [
+            "業主公告",
+            "https://myfnpf.com.fj/2026/10/30/fnpf-strengthens-long-term-member-value-through-landmark-jw-marriott-fiji-resort-spa-development/"
+          ],
+          [
+            "Marriott公告",
+            "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html"
+          ]
+        ],
+        "progress": "",
+        "risk": "訂房預計2026年12月開放，實際可訂日期待確認",
+        "checked": "2026-12-13"
+      },
+      "status": "NEW_CANDIDATE"
+    },
+    {
+      "region": "oceania",
+      "id": null,
+      "name": "COMO Melbourne",
+      "canonicalName": null,
+      "canonicalYear": null,
+      "canonicalStatus": null,
+      "candidate": {
+        "row": [
+          "COMO Melbourne",
+          "澳洲",
+          "墨爾本",
+          "COMO",
+          "2028",
+          "未定",
+          "https://www.comohotels.com/media-centre?updatelang=yes",
+          "新建"
+        ],
+        "official": true,
+        "profile": "",
+        "links": [
+          [
+            "品牌官方來源",
+            "https://www.comohotels.com/media-centre?updatelang=yes"
+          ]
+        ],
+        "progress": "",
+        "risk": "非現有Accor旗下The Como Melbourne",
+        "checked": "2026-12-13"
+      },
+      "status": "NEW_CANDIDATE"
+    }
+  ]
+}
