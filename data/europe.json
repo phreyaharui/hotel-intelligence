@@ -108,11 +108,17 @@
     ],
     "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Hilton reservation announcement",
+        "https://stories.hilton.com/releases/waldorf-astoria-london-admiralty-arch-opens-for-reservations"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-11",
-    "adminDivision1": "英格蘭"
+    "checked": "2026-12-13",
+    "adminDivision1": "英格蘭",
+    "bookingStatus": "已開放2027年住宿預訂；官方頁面分別列2月1日及3月1日，實際入住日需確認"
   },
   {
     "row": [
@@ -1040,5 +1046,126 @@
     "risk": "",
     "checked": "2026-12-13",
     "adminDivision1": "法蘭西島大區"
+  },
+  {
+    "row": [
+      "The Oberoi Mayfair",
+      "英國",
+      "倫敦",
+      "Oberoi",
+      "2027",
+      "媒體預估",
+      "https://www.vogue.com/article/where-to-travel-in-2027",
+      ""
+    ],
+    "adminDivision1": "英格蘭",
+    "official": false,
+    "profile": "",
+    "links": [],
+    "progress": "",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Delano London",
+      "英國",
+      "倫敦",
+      "Delano",
+      "2027",
+      "媒體預估",
+      "https://www.vogue.com/article/where-to-travel-in-2027",
+      ""
+    ],
+    "adminDivision1": "英格蘭",
+    "official": false,
+    "profile": "",
+    "links": [],
+    "progress": "",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "The St. Regis London",
+      "英國",
+      "倫敦",
+      "St. Regis",
+      "2027",
+      "3月",
+      "https://www.marriott.com/en-gb/destinations/united-kingdom/london/new-hotels.mi",
+      "品牌轉換"
+    ],
+    "adminDivision1": "英格蘭",
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "",
+    "risk": "",
+    "checked": "2026-12-13",
+    "formerName": "The Westbury Mayfair"
+  },
+  {
+    "row": [
+      "Le Mas Bellevue Saint-Tropez",
+      "法國",
+      "Saint-Tropez",
+      "Oetker Hotels",
+      "2027",
+      "6月",
+      "https://www.oetkerhotels.com/hotels/le-mas-bellevue-saint-tropez/",
+      "原址重建"
+    ],
+    "adminDivision1": "普羅旺斯-阿爾卑斯-蔚藍海岸大區",
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Monte-Carlo One Courchevel",
+      "法國",
+      "Courchevel",
+      "Monte-Carlo SBM",
+      "2027",
+      "年底",
+      "https://www.montecarlosbm-corporate.com/brands/hotels/",
+      "品牌轉換"
+    ],
+    "adminDivision1": "奧弗涅-隆河-阿爾卑斯大區",
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "Corporate annual report",
+        "https://www.montecarlosbm-corporate.com/wp-content/uploads/ra-ri-documents/529900EOUMEP2AXWRT17-2026-03-31-1-fr_viewer.html"
+      ]
+    ],
+    "progress": "企業年報確認收購 Palace des Neiges 並整修；目前目標2027年底",
+    "risk": "",
+    "checked": "2026-12-13",
+    "formerName": "Palace des Neiges"
+  },
+  {
+    "row": [
+      "Kempinski The Augustine Prague",
+      "捷克",
+      "布拉格",
+      "Kempinski",
+      "2027",
+      "媒體預估",
+      "https://expertoenhoteles.com/en/new-hotels-europe-2027/",
+      ""
+    ],
+    "adminDivision1": "布拉格",
+    "official": false,
+    "profile": "",
+    "links": [],
+    "progress": "",
+    "risk": "",
+    "checked": "2026-12-13"
   }
 ]
