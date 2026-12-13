@@ -575,5 +575,90 @@
       "risk": "",
       "checked": "2026-12-12"
     }
+  },
+  {
+    "id": "LHI-OCEANIA-00009",
+    "region": "oceania",
+    "name": "JW Marriott Fiji Resort & Spa",
+    "country": "斐濟",
+    "city": "Denarau Island",
+    "brand": "JW Marriott",
+    "group": "Marriott International",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": "REBRAND",
+    "openingYear": 2027,
+    "timing": "Q1 · 282間；業主公告",
+    "sources": [
+      {
+        "url": "https://myfnpf.com.fj/2026/10/30/fnpf-strengthens-long-term-member-value-through-landmark-jw-marriott-fiji-resort-spa-development/",
+        "classification": "DEVELOPER_REPORTED",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
+      }
+    ],
+    "sourceStatus": "DEVELOPER_REPORTED",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
+    "dates": {
+      "migrated": null,
+      "firstRecorded": "2026-12-13",
+      "lastVerified": "2026-12-13",
+      "lastMaterialProgress": null,
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
+    },
+    "history": [
+      {
+        "date": "2026-12-13",
+        "event": "ADDED_FROM_RECONCILIATION",
+        "reason": "Q1 · 282間；業主公告"
+      }
+    ],
+    "formerName": "The Westin (originally Regent Hotel)",
+    "formerSource": "https://myfnpf.com.fj/2026/10/30/fnpf-strengthens-long-term-member-value-through-landmark-jw-marriott-fiji-resort-spa-development/",
+    "formerNameVerified": true
+  },
+  {
+    "id": "LHI-OCEANIA-00010",
+    "region": "oceania",
+    "name": "COMO Melbourne",
+    "country": "澳洲",
+    "city": "墨爾本",
+    "brand": "COMO",
+    "group": "COMO Hotels and Resorts",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": "NEW_BUILD",
+    "openingYear": 2028,
+    "timing": "品牌媒體中心列2028",
+    "sources": [
+      {
+        "url": "https://www.comohotels.com/media-centre?updatelang=yes",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
+      }
+    ],
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
+    "dates": {
+      "migrated": null,
+      "firstRecorded": "2026-12-13",
+      "lastVerified": "2026-12-13",
+      "lastMaterialProgress": null,
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
+    },
+    "history": [
+      {
+        "date": "2026-12-13",
+        "event": "ADDED_FROM_RECONCILIATION",
+        "reason": "品牌媒體中心列2028"
+      }
+    ]
   }
 ]
