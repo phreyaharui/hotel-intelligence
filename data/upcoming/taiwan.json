@@ -226,14 +226,17 @@
     "group": "Hyatt",
     "groupVerification": "PENDING",
     "propertyType": "飯店",
-    "openingKind": null,
+    "openingKind": "NEW_BUILD",
     "openingYear": 2027,
-    "timing": "品牌列入開發名單；2027為媒體預估",
+    "timing": "2027年為近期媒體報導目標；非品牌正式開幕日期。The Sky Taipei 新建雙品牌計畫。",
     "sources": [
       {
         "url": "https://www.tatlerasia.com/lifestyle/travel/taipei-xinyi-4-new-hotels-zh-hant",
-        "classification": null,
-        "verified": false
+        "classification": "MEDIA_REPORTED",
+        "verified": false,
+        "inspection": "SEARCH_EXCERPT_ONLY",
+        "checked": "2026-12-13",
+        "observation": "2027年目標"
       },
       {
         "url": "https://www.hyatt.com/development/explore-hotels/",
@@ -246,9 +249,17 @@
         "classification": "MEDIA_REPORTED",
         "verified": true,
         "checked": "2026-12-12"
+      },
+      {
+        "url": "https://www.marieclaire.com.tw/lifestyle/travel/96328",
+        "classification": "MEDIA_REPORTED",
+        "inspection": "PAGE_TEXT",
+        "verified": true,
+        "checked": "2026-12-13",
+        "observation": "2027年目標"
       }
     ],
-    "sourceStatus": "OFFICIAL",
+    "sourceStatus": "MEDIA_REPORTED",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -257,7 +268,7 @@
       "lastVerified": null,
       "lastMaterialProgress": null,
       "archived": null,
-      "lastSourceReview": "2026-12-12"
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
@@ -269,6 +280,13 @@
         "event": "SOURCE_REVIEW",
         "reason": "品牌列入開發名單；2027為媒體預估",
         "previousYear": "2027"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "previousVerificationStatus": "PENDING",
+        "reason": "2027年為近期媒體報導目標；非品牌正式開幕日期。The Sky Taipei 新建雙品牌計畫。"
       }
     ],
     "legacy": {
@@ -300,14 +318,17 @@
     "group": "Hyatt",
     "groupVerification": "PENDING",
     "propertyType": "飯店",
-    "openingKind": null,
+    "openingKind": "NEW_BUILD",
     "openingYear": 2027,
-    "timing": "品牌列入開發名單；2027為媒體預估",
+    "timing": "2027年為近期媒體報導目標；非品牌正式開幕日期。The Sky Taipei 新建雙品牌計畫。",
     "sources": [
       {
         "url": "https://www.tatlerasia.com/lifestyle/travel/taipei-xinyi-4-new-hotels-zh-hant",
-        "classification": null,
-        "verified": false
+        "classification": "MEDIA_REPORTED",
+        "verified": false,
+        "inspection": "SEARCH_EXCERPT_ONLY",
+        "checked": "2026-12-13",
+        "observation": "2027年目標"
       },
       {
         "url": "https://www.hyatt.com/development/explore-hotels/",
@@ -320,9 +341,17 @@
         "classification": "MEDIA_REPORTED",
         "verified": true,
         "checked": "2026-12-12"
+      },
+      {
+        "url": "https://www.marieclaire.com.tw/lifestyle/travel/96328",
+        "classification": "MEDIA_REPORTED",
+        "inspection": "PAGE_TEXT",
+        "verified": true,
+        "checked": "2026-12-13",
+        "observation": "2027年目標"
       }
     ],
-    "sourceStatus": "OFFICIAL",
+    "sourceStatus": "MEDIA_REPORTED",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -331,7 +360,7 @@
       "lastVerified": null,
       "lastMaterialProgress": null,
       "archived": null,
-      "lastSourceReview": "2026-12-12"
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
@@ -343,6 +372,13 @@
         "event": "SOURCE_REVIEW",
         "reason": "品牌列入開發名單；2027為媒體預估",
         "previousYear": "2027"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "previousVerificationStatus": "PENDING",
+        "reason": "2027年為近期媒體報導目標；非品牌正式開幕日期。The Sky Taipei 新建雙品牌計畫。"
       }
     ],
     "legacy": {
@@ -376,12 +412,15 @@
     "propertyType": "飯店",
     "openingKind": null,
     "openingYear": null,
-    "timing": "品牌確認開發中；開幕年度待確認",
+    "timing": "媒體對2026年開幕、年底完工等說法不一致；保留TBA，不以完工日期推定營運日期。",
     "sources": [
       {
         "url": "https://www.harpersbazaar.com/tw/life/trips/g74459792/2027-new-hotels-opening-in-taiwan/",
-        "classification": null,
-        "verified": false
+        "classification": "MEDIA_REPORTED",
+        "verified": false,
+        "inspection": "SEARCH_EXCERPT_ONLY",
+        "checked": "2026-12-13",
+        "observation": "媒體仍列2026年"
       },
       {
         "url": "https://www.hyatt.com/development/explore-hotels/",
@@ -394,6 +433,14 @@
         "classification": "OFFICIAL",
         "verified": true,
         "checked": "2026-12-12"
+      },
+      {
+        "url": "https://www.cava.tw/lifestyle/travel-food/267747",
+        "classification": "MEDIA_REPORTED",
+        "inspection": "SEARCH_EXCERPT_ONLY",
+        "verified": false,
+        "checked": "2026-12-13",
+        "observation": "2026年底完工目標"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -405,7 +452,7 @@
       "lastVerified": null,
       "lastMaterialProgress": null,
       "archived": null,
-      "lastSourceReview": "2026-12-12"
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
@@ -417,6 +464,13 @@
         "event": "SOURCE_REVIEW",
         "reason": "品牌確認開發中；開幕年度待確認",
         "previousYear": "2027"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": null,
+        "previousVerificationStatus": "PENDING",
+        "reason": "媒體對2026年開幕、年底完工等說法不一致；保留TBA，不以完工日期推定營運日期。"
       }
     ],
     "legacy": {
@@ -448,15 +502,25 @@
     "group": "Marriott International",
     "groupVerification": "PENDING",
     "propertyType": "飯店",
-    "openingKind": null,
+    "openingKind": "NEW_BUILD",
     "openingYear": 2027,
-    "timing": "媒體預估2027年",
+    "timing": "近期媒體列2027年；其他報導仍列2026年，未取得品牌正式日期。位於台中之鑽。",
     "sources": [
       {
         "url": "https://www.harpersbazaar.com/tw/life/trips/g74459792/2027-new-hotels-opening-in-taiwan/",
         "classification": "MEDIA_REPORTED",
         "verified": true,
-        "checked": "2026-12-12"
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT",
+        "observation": "2027年預估"
+      },
+      {
+        "url": "https://imreadygo.com/232782/",
+        "classification": "MEDIA_REPORTED",
+        "inspection": "SEARCH_EXCERPT_ONLY",
+        "verified": false,
+        "checked": "2026-12-13",
+        "observation": "2026年舊預估"
       }
     ],
     "sourceStatus": "MEDIA_REPORTED",
@@ -468,7 +532,7 @@
       "lastVerified": null,
       "lastMaterialProgress": null,
       "archived": null,
-      "lastSourceReview": "2026-12-12"
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
@@ -480,6 +544,13 @@
         "event": "SOURCE_REVIEW",
         "reason": "媒體預估2027年",
         "previousYear": "2027"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "previousVerificationStatus": "PENDING",
+        "reason": "近期媒體列2027年；其他報導仍列2026年，未取得品牌正式日期。位於台中之鑽。"
       }
     ],
     "legacy": {
@@ -511,15 +582,25 @@
     "group": null,
     "groupVerification": null,
     "propertyType": "飯店",
-    "openingKind": null,
+    "openingKind": "NEW_BUILD",
     "openingYear": 2027,
-    "timing": "媒體預估2027年底",
+    "timing": "多家媒體列2027年底；D-ONE新建複合開發案，尚未取得品牌正式開幕公告。",
     "sources": [
       {
         "url": "https://www.harpersbazaar.com/tw/life/trips/g74459792/2027-new-hotels-opening-in-taiwan/",
         "classification": "MEDIA_REPORTED",
         "verified": true,
-        "checked": "2026-12-12"
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT",
+        "observation": "2027年底"
+      },
+      {
+        "url": "https://travel.udn.com/travel/story/7934/9491055",
+        "classification": "MEDIA_REPORTED",
+        "inspection": "SEARCH_EXCERPT_ONLY",
+        "verified": false,
+        "checked": "2026-12-13",
+        "observation": "2027年底"
       }
     ],
     "sourceStatus": "MEDIA_REPORTED",
@@ -531,7 +612,7 @@
       "lastVerified": null,
       "lastMaterialProgress": null,
       "archived": null,
-      "lastSourceReview": "2026-12-12"
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
@@ -543,6 +624,13 @@
         "event": "SOURCE_REVIEW",
         "reason": "媒體預估2027年底",
         "previousYear": "2027"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "previousVerificationStatus": "PENDING",
+        "reason": "多家媒體列2027年底；D-ONE新建複合開發案，尚未取得品牌正式開幕公告。"
       }
     ],
     "legacy": {
@@ -574,9 +662,9 @@
     "group": "Hyatt",
     "groupVerification": "PENDING",
     "propertyType": "飯店",
-    "openingKind": null,
+    "openingKind": "NEW_BUILD",
     "openingYear": 2027,
-    "timing": "品牌列入開發名單；2027為媒體預估",
+    "timing": "2026-10-12自由時報引述地方社群，原訂2026年底延至2027年預估；非品牌直接確認。美術1號院新建飯店棟。",
     "sources": [
       {
         "url": "https://www.hyatt.com/development/explore-hotels/",
@@ -589,9 +677,17 @@
         "classification": "MEDIA_REPORTED",
         "verified": true,
         "checked": "2026-12-12"
+      },
+      {
+        "url": "https://playing.ltn.com.tw/article/32706",
+        "classification": "MEDIA_REPORTED",
+        "inspection": "PAGE_TEXT",
+        "verified": true,
+        "checked": "2026-12-13",
+        "observation": "2027年預估；173間規劃客房"
       }
     ],
-    "sourceStatus": "OFFICIAL",
+    "sourceStatus": "MEDIA_REPORTED",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -600,7 +696,7 @@
       "lastVerified": null,
       "lastMaterialProgress": null,
       "archived": null,
-      "lastSourceReview": "2026-12-12"
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
@@ -612,6 +708,13 @@
         "event": "SOURCE_REVIEW",
         "reason": "品牌列入開發名單；2027為媒體預估",
         "previousYear": "2027"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "previousVerificationStatus": "PENDING",
+        "reason": "2026-10-12自由時報引述地方社群，原訂2026年底延至2027年預估；非品牌直接確認。美術1號院新建飯店棟。"
       }
     ],
     "legacy": {
