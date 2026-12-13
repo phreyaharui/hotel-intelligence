@@ -514,18 +514,21 @@
         "verified": false
       },
       {
-        "url": "https://www.langhamhospitalitygroup.com/en/media/latest-news/the-langham-set-for-towering-kuala-lumpur-debut/",
+        "url": "https://www.langhamhospitalitygroup.com/en/media/latest-news/",
         "classification": "OFFICIAL",
         "verified": true,
         "checked": "2026-12-12",
         "inspection": "SEARCH_RESULT_OR_PAGE"
       },
       {
-        "url": "https://www.langhamhospitalitygroup.com/en/media/latest-news/",
+        "url": "https://www.langhamhospitalitygroup.com/en/media/latest-news/the-langham-set-for-towering-kuala-lumpur-debut/",
         "classification": "OFFICIAL",
         "verified": true,
-        "checked": "2026-12-12",
-        "inspection": "SEARCH_RESULT_OR_PAGE"
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT",
+        "observation": "2024-11-12品牌公告列2027，198間客房及套房；目前施工時程另待確認",
+        "publishedAt": "2024-11-12",
+        "cacheNote": "網頁索引約四個月前擷取，未獨立確認即時工程進展"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -537,7 +540,7 @@
       "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
       "archived": null,
-      "lastSourceReview": "2026-12-12"
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
@@ -549,6 +552,11 @@
         "event": "SOURCE_REVIEW",
         "previousYear": 2027,
         "reason": "集團簽約公告及現行新聞列表列2027；實際日期待確認"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "reason": "2024-11-12品牌公告列2027，198間客房及套房；目前施工時程另待確認；保留原查證日期及進度日期，未取得新工程事件"
       }
     ],
     "legacy": {
@@ -870,7 +878,11 @@
         "url": "https://www.luxresorts.com/en/vietnam/hotel/luxnamphuquoc",
         "classification": "OFFICIAL",
         "verified": true,
-        "checked": "2026-12-12"
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT",
+        "observation": "品牌目的地名單列2028，富國島水上度假村",
+        "publishedAt": null,
+        "cacheNote": "網頁索引約四個月前擷取，未獨立確認即時工程進展"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -882,7 +894,7 @@
       "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
       "archived": null,
-      "lastSourceReview": "2026-12-12"
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
@@ -894,6 +906,11 @@
         "event": "SOURCE_REVIEW",
         "reason": "品牌官網列2028年",
         "previousYear": 2028
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "reason": "品牌目的地名單列2028，富國島水上度假村；保留原查證日期及進度日期，未取得新工程事件"
       }
     ],
     "legacy": {
@@ -1221,18 +1238,21 @@
         "verified": false
       },
       {
-        "url": "https://www.kerznercommunications.com/kerzner-international-and-assets-group-announce-atlantis-the-royal-in-the-maldives-a-unique-new-icon-in-hospitality/?from=kerzner&lang=eng",
+        "url": "https://www.atlantis.com/",
         "classification": "OFFICIAL",
         "verified": true,
         "checked": "2026-12-12",
         "inspection": "SEARCH_RESULT_OR_PAGE"
       },
       {
-        "url": "https://www.atlantis.com/",
+        "url": "https://www.kerznercommunications.com/kerzner-international-and-assets-group-announce-atlantis-the-royal-in-the-maldives-a-unique-new-icon-in-hospitality/?from=kerzner&lang=eng",
         "classification": "OFFICIAL",
         "verified": true,
-        "checked": "2026-12-12",
-        "inspection": "SEARCH_RESULT_OR_PAGE"
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT",
+        "observation": "2025-11-11品牌簽約公告列2029，南馬列環礁雙島493間住宿單位",
+        "publishedAt": "2025-11-11",
+        "cacheNote": "網頁索引約四個月前擷取，未獨立確認即時工程進展"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -1244,7 +1264,7 @@
       "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
       "archived": null,
-      "lastSourceReview": "2026-12-12"
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
@@ -1256,6 +1276,11 @@
         "event": "SOURCE_REVIEW",
         "previousYear": 2029,
         "reason": "Kerzner 2025-11-11正式公告2029；雙島493間住宿單位"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "reason": "2025-11-11品牌簽約公告列2029，南馬列環礁雙島493間住宿單位；保留原查證日期及進度日期，未取得新工程事件"
       }
     ],
     "legacy": {
@@ -2093,16 +2118,20 @@
         "verified": false
       },
       {
-        "url": "https://patinahotels.com/destinations",
+        "url": "https://patinahotels.com/sanya",
         "classification": "OFFICIAL",
         "verified": true,
         "checked": "2026-12-12"
       },
       {
-        "url": "https://patinahotels.com/sanya",
+        "url": "https://patinahotels.com/destinations",
         "classification": "OFFICIAL",
         "verified": true,
-        "checked": "2026-12-12"
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT",
+        "observation": "品牌目的地名單列2029",
+        "publishedAt": null,
+        "cacheNote": "網頁索引約四個月前擷取，未獨立確認即時工程進展"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -2114,7 +2143,7 @@
       "lastVerified": "2026-12-12",
       "lastMaterialProgress": null,
       "archived": null,
-      "lastSourceReview": "2026-12-12"
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
@@ -2126,6 +2155,11 @@
         "event": "SOURCE_REVIEW",
         "reason": "Patina官方目的地名單列2029",
         "previousYear": null
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "reason": "品牌目的地名單列2029；保留原查證日期及進度日期，未取得新工程事件"
       }
     ],
     "legacy": {
