@@ -476,7 +476,7 @@
     "verificationStatus": "VERIFIED",
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
-    "openingKind": null,
+    "openingKind": "NEW_BUILD",
     "path": "data/upcoming/korea.json"
   },
   {
@@ -492,7 +492,7 @@
     "verificationStatus": "VERIFIED",
     "lifecycle": "ACTIVE",
     "openingYear": 2030,
-    "openingKind": null,
+    "openingKind": "NEW_BUILD",
     "path": "data/upcoming/korea.json"
   },
   {
@@ -700,7 +700,7 @@
     "verificationStatus": "VERIFIED",
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
-    "openingKind": null,
+    "openingKind": "NEW_BUILD",
     "path": "data/upcoming/asia.json"
   },
   {
