@@ -1037,7 +1037,7 @@
       "name": "Anantara",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": null,
+      "profile": "安納塔拉源自泰國度假旅宿文化，以地方歷史、自然環境及個人化服務作為住宿特色。旗下度假村及城市飯店透過建築、餐飲、水療與文化活動展現不同目的地風貌，並逐步將亞洲待客理念拓展至其他國際市場。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
@@ -1055,7 +1055,12 @@
       "lastVerified": "2026-12-13",
       "segment": "Luxury",
       "openingCoverage": "TRACKED",
-      "directoryEligible": true
+      "directoryEligible": true,
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "TH",
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
     },
     {
       "id": "LHI-BRD-00007",
@@ -1560,7 +1565,7 @@
       "name": "Elewana Collection",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": null,
+      "profile": "以東非自然旅遊及野生動物旅宿為特色的飯店集合，住宿形式包含營地、山林旅宿與其他度假設施。各據點依自然環境提供不同活動與服務，重視地方文化及保育議題，實際旅宿定位與開幕資格須逐案確認。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
@@ -1578,7 +1583,12 @@
       "lastVerified": "2026-12-13",
       "segment": "Luxury",
       "openingCoverage": "TRACKED",
-      "directoryEligible": true
+      "directoryEligible": true,
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": null,
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
     },
     {
       "id": "LHI-BRD-00027",
@@ -1895,7 +1905,7 @@
       "name": "InterContinental",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": "以國際高端飯店及度假村為主。",
+      "profile": "洲際酒店承襲航空旅行發展時期的國際住宿傳統，面向跨國商務與休閒旅客提供高端服務。旗下城市飯店及度假村結合地方文化、餐飲與會議設施，以目的地知識及國際待客經驗形成品牌特色。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
@@ -1913,7 +1923,12 @@
       "lastVerified": "2026-12-13",
       "directoryEligible": true,
       "segment": "Luxury & Lifestyle",
-      "openingCoverage": "TRACKED"
+      "openingCoverage": "TRACKED",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
     },
     {
       "id": "LHI-BRD-00037",
@@ -2359,7 +2374,7 @@
       "name": "Minor Reserve Collection",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": null,
+      "profile": "美諾酒店旗下的奢華獨立旅宿集合概念，著重具有個別設計與目的地故事的住宿設施。各館可能保留原有名稱及建築風格，透過共同營運或行銷體系提供旅宿服務，具體合作方式與品牌標準須以官方資料確認。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
@@ -2377,7 +2392,12 @@
       "lastVerified": "2026-12-13",
       "segment": "Luxury",
       "openingCoverage": "TRACKED",
-      "directoryEligible": true
+      "directoryEligible": true,
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": null,
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
     },
     {
       "id": "LHI-BRD-00051",
@@ -2661,7 +2681,7 @@
       "name": "Regent",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": "以奢華住宿與細緻服務為定位。",
+      "profile": "麗晶酒店以細緻服務、私密空間與當代設計為奢華住宿特色，旗下飯店涵蓋國際都市及自然度假目的地。品牌著重個人化接待、餐飲與住宿細節，在洲際集團體系中提供有別於大型全服務飯店的高端體驗。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
@@ -2679,7 +2699,12 @@
       "lastVerified": "2026-12-13",
       "directoryEligible": true,
       "segment": "Luxury & Lifestyle",
-      "openingCoverage": "TRACKED"
+      "openingCoverage": "TRACKED",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": null,
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
     },
     {
       "id": "LHI-BRD-00065",
@@ -2983,7 +3008,7 @@
       "name": "Six Senses",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": "著重身心健康、永續理念及目的地體驗。",
+      "profile": "六善以自然環境、身心健康及永續理念為住宿核心，透過度假村設計、水療與地方文化活動呈現各地特色。品牌由自然度假旅宿逐步拓展至城市飯店，著重住宿體驗與所在地環境及社區之間的關係。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
@@ -3001,7 +3026,12 @@
       "lastVerified": "2026-12-13",
       "directoryEligible": true,
       "segment": "Luxury & Lifestyle",
-      "openingCoverage": "TRACKED"
+      "openingCoverage": "TRACKED",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": null,
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
     },
     {
       "id": "LHI-BRD-00075",
@@ -3185,7 +3215,7 @@
         "The Wolseley"
       ],
       "verificationStatus": "VERIFIED",
-      "profile": null,
+      "profile": "承襲英國餐飲與經典都市生活文化的住宿品牌概念，將歷史風格、餐飲服務與高端旅宿設計結合。現有資料將其列入美諾酒店奢華品牌體系，個別飯店的正式開幕、服務配置及品牌沿革仍須官方公告支持。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
@@ -3203,7 +3233,12 @@
       "lastVerified": "2026-12-13",
       "segment": "Luxury",
       "openingCoverage": "TRACKED",
-      "directoryEligible": true
+      "directoryEligible": true,
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "GB",
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
     },
     {
       "id": "LHI-BRD-00083",
@@ -3268,7 +3303,7 @@
       "name": "Vignette Collection",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": "匯集保有自身特色的高端飯店。",
+      "profile": "洲際旗下的獨立奢華飯店集合，成員旅宿保留各自名稱、設計及經營故事，透過共同品牌網絡提供住宿服務。各館著重地方文化及具個別識別的體驗，加入集合不必然代表新建飯店或由洲際直接持有。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
@@ -3286,7 +3321,12 @@
       "lastVerified": "2026-12-13",
       "directoryEligible": true,
       "segment": "Luxury & Lifestyle",
-      "openingCoverage": "TRACKED"
+      "openingCoverage": "TRACKED",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "GB",
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
     },
     {
       "id": "LHI-BRD-00087",
@@ -3423,7 +3463,7 @@
       "officialWebsite": null,
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
-      "profile": "著重精品飯店及生活風格體驗。",
+      "profile": "源自美國精品飯店市場的生活風格品牌，強調個別飯店設計、親切服務及特色餐飲。公共區域著重社交與地方文化，旗下住宿涵蓋都市旅宿及度假飯店，提供有別於傳統標準化全服務連鎖的住宿選擇。",
       "sources": [
         {
           "url": "https://development.ihg.com/hotel-brands",
@@ -3435,7 +3475,12 @@
       ],
       "lastVerified": "2026-12-13",
       "segment": "Luxury & Lifestyle",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
     },
     {
       "id": "LHI-BRD-00092",
@@ -4924,7 +4969,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "英迪格以所在地街區的歷史與文化作為飯店設計主題，每間旅宿透過藝術、餐飲及室內空間呈現不同地方故事。品牌面向喜愛探索城市生活的商務及休閒旅客，鼓勵從住宿據點認識周邊社區特色。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Luxury & Lifestyle",
@@ -4938,7 +4983,12 @@
           "snapshotNote": "網頁索引約四個月前擷取"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": null,
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
     },
     {
       "id": "LHI-BRD-00141",
@@ -4949,7 +4999,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "洲際酒店集團旗下的高端住宿品牌，著重既有飯店轉換及較自在的服務風格。透過舒適客房、公共空間及一致的基本住宿標準，讓不同飯店保留部分自身特色，同時納入國際品牌及會員服務網絡。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Premium",
@@ -4963,7 +5013,12 @@
           "snapshotNote": "網頁索引約四個月前擷取"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": null,
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
     },
     {
       "id": "LHI-BRD-00142",
@@ -4974,7 +5029,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "現有集團目錄列為高端住宿集合品牌，主要以個別飯店加入共同品牌體系的模式建立住宿選擇。其完整品牌定位、正式發表歷史及成員飯店服務標準仍需官方資料確認，不能直接以其他精選系列的特色推定。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Premium",
@@ -4988,7 +5043,12 @@
           "snapshotNote": "網頁索引約四個月前擷取"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": null,
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
     },
     {
       "id": "LHI-BRD-00143",
@@ -4999,7 +5059,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "源自歐洲的生活風格住宿品牌，著重精簡服務與具設計感的城市飯店空間。透過實用客房、具社交功能的大廳及餐飲服務，面向重視地點、住宿效率與當代設計的旅客，並與傳統全服務住宿形成區隔。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Premium",
@@ -5013,7 +5073,12 @@
           "snapshotNote": "網頁索引約四個月前擷取"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "DE",
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
     },
     {
       "id": "LHI-BRD-00144",
@@ -5024,7 +5089,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "華邑是以中國旅客需求及地方待客文化為核心發展的高端飯店品牌，透過餐飲、茶文化及商務交流空間呈現住宿特色。主要服務城市商務與休閒客群，並依不同地點的文化及市場需求配置飯店設施。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Premium",
@@ -5038,7 +5103,12 @@
           "snapshotNote": "網頁索引約四個月前擷取"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "CN",
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
     },
     {
       "id": "LHI-BRD-00145",
@@ -5049,7 +5119,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "皇冠假日以全服務商務住宿及會議活動為重要定位，透過客房、工作區域及餐飲會議設施滿足不同旅程需求。旗下飯店涵蓋都市商務據點與休閒目的地，著重在工作效率、休息及社交活動之間取得平衡。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Premium",
@@ -5063,7 +5133,12 @@
           "snapshotNote": "網頁索引約四個月前擷取"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
     },
     {
       "id": "LHI-BRD-00146",
@@ -5074,7 +5149,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "以健康生活及身心平衡為主題的洲際高端住宿品牌，透過運動設施、客房配置與餐飲選擇回應旅客維持生活習慣的需求。住宿體驗兼顧商務行程與休閒旅行，讓旅客在離家期間仍可自主安排日常活動。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Premium",
@@ -5088,7 +5163,12 @@
           "snapshotNote": "網頁索引約四個月前擷取"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
     },
     {
       "id": "LHI-BRD-00147",
@@ -5099,7 +5179,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "假日酒店源自美國大眾旅遊市場，以可靠及親切的全服務住宿為核心，面向家庭、商務及一般休閒旅客。旗下飯店依目的地提供餐飲、會議或休閒設施，在國際品牌便利性與日常旅行需求之間取得平衡。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Essentials",
@@ -5113,7 +5193,12 @@
           "snapshotNote": "網頁索引約四個月前擷取"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
     },
     {
       "id": "LHI-BRD-00148",
@@ -5124,7 +5209,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "智選假日是以精選服務及住宿效率為重點的飯店品牌，透過實用客房、早餐及基本工作設施提供日常旅行所需。主要面向商務短住、自駕及休閒客群，與全服務假日酒店採取不同的服務配置及價格定位。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Essentials",
@@ -5138,7 +5223,12 @@
           "snapshotNote": "網頁索引約四個月前擷取"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": null,
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
     },
     {
       "id": "LHI-BRD-00149",
@@ -5149,7 +5239,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "洲際旗下經濟型住宿品牌，著重清潔、睡眠舒適度及基本旅行服務，透過簡潔客房及有效率的營運模式控制住宿成本。適合短期出差與一般休閒行程，面向重視可靠住宿品質而不需要大量附加設施的旅客。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Essentials",
@@ -5163,7 +5253,12 @@
           "snapshotNote": "網頁索引約四個月前擷取"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
     },
     {
       "id": "LHI-BRD-00150",
@@ -5174,7 +5269,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "以中價位住宿及既有飯店轉換為發展重點的洲際品牌，著重基本客房品質、親切服務與旅行便利性。透過相對彈性的營運配置，讓不同飯店加入共同品牌網絡，服務希望兼顧住宿預算及品牌可靠性的客群。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Essentials",
@@ -5188,7 +5283,12 @@
           "snapshotNote": "網頁索引約四個月前擷取"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
     },
     {
       "id": "LHI-BRD-00151",
@@ -5199,7 +5299,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "以度假會籍及家庭休閒住宿為核心的旅宿體系，提供公寓、套房或別墅式住宿以及相關度假設施。會員安排及住宿預訂方式與一般假日酒店可能不同，百科保留其經營特色，但不自動將會籍據點納入新飯店追蹤。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Suites",
@@ -5213,7 +5313,12 @@
           "snapshotNote": "網頁索引約四個月前擷取"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
     },
     {
       "id": "LHI-BRD-00152",
@@ -5224,7 +5329,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "以較長期停留為核心的套房住宿品牌，透過廚房機能、生活空間及共享設施提供接近居家的住宿環境。主要面向商務派駐、家庭搬遷及長期旅行客群，讓旅客在異地維持自主餐飲、工作與休息的日常安排。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Suites",
@@ -5238,7 +5343,12 @@
           "snapshotNote": "網頁索引約四個月前擷取"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
     },
     {
       "id": "LHI-BRD-00153",
@@ -5249,7 +5359,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "洲際旗下著重套房空間及彈性住宿體驗的品牌，透過客房生活區域與公共工作休憩場所提供不同使用方式。面向商務及休閒旅行需求，讓較短或較長的停留皆可兼顧工作、社交與日常生活便利性。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Suites",
@@ -5263,7 +5373,12 @@
           "snapshotNote": "網頁索引約四個月前擷取"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
     },
     {
       "id": "LHI-BRD-00154",
@@ -5274,7 +5389,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "以長住住宿為主要定位的洲際品牌，採用具廚房功能的客房及精簡服務模式，回應較長期停留的生活需求。服務對象包含工作派駐、搬遷過渡及其他需要自主安排日常生活的客群，著重實用性與住宿成本。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Suites",
@@ -5288,7 +5403,12 @@
           "snapshotNote": "網頁索引約四個月前擷取"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
     },
     {
       "id": "LHI-BRD-00155",
@@ -8263,7 +8383,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "源自葡萄牙旅宿事業的酒店品牌，以都市飯店及度假住宿延續當地餐旅文化。旗下旅宿透過不同建築、餐飲及休閒服務呈現目的地特色，後納入美諾酒店體系，並將原有歐洲旅宿識別拓展至其他市場。",
       "segment": "Luxury",
       "openingCoverage": "TRACKED",
       "sources": [
@@ -8277,7 +8397,12 @@
       ],
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "PT",
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
     },
     {
       "id": "LHI-BRD-00228",
@@ -8288,7 +8413,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "由西班牙酒店營運體系發展的高端住宿品牌，以城市飯店及商務休閒旅客為重要客群。各館著重客房舒適度、餐飲及具特色的建築環境，並依不同目的地融入地方文化，與基本商務住宿品牌形成定位區隔。",
       "segment": "Premium",
       "openingCoverage": "PENDING",
       "sources": [
@@ -8302,7 +8427,12 @@
       ],
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "ES",
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
     },
     {
       "id": "LHI-BRD-00229",
@@ -8313,7 +8443,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "以設計及創意文化為特色的生活風格住宿品牌，透過音樂、藝術、時尚或其他主題形成各館不同識別。旗下飯店主要服務都市商務及休閒市場，將公共空間與地方創意活動結合，提供有別於傳統商務飯店的體驗。",
       "segment": "Premium",
       "openingCoverage": "PENDING",
       "sources": [
@@ -8327,7 +8457,12 @@
       ],
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": null,
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
     },
     {
       "id": "LHI-BRD-00230",
@@ -8338,7 +8473,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "美諾酒店旗下以當代設計及輕鬆住宿體驗為重點的高端品牌，涵蓋城市飯店及度假村等形式。品牌著重實用客房、餐飲與休閒活動，透過相對自在的服務風格兼顧商務與休閒旅客對舒適度及便利性的需求。",
       "segment": "Premium",
       "openingCoverage": "PENDING",
       "sources": [
@@ -8352,7 +8487,12 @@
       ],
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "TH",
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
     },
     {
       "id": "LHI-BRD-00231",
@@ -8363,7 +8503,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "美諾酒店品牌體系中的高端飯店集合，著重具有個別文化背景與住宿識別的旅宿。各館可能保留既有建築、設計與地方故事，具體品牌歷史及服務標準仍須查閱正式公告，不單憑集合名稱推定飯店星級或營運權利。",
       "segment": "Premium",
       "openingCoverage": "PENDING",
       "sources": [
@@ -8377,7 +8517,12 @@
       ],
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": null,
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
     },
     {
       "id": "LHI-BRD-00232",
@@ -8388,7 +8533,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "源自西班牙的住宿品牌，在歐洲城市商務飯店市場建立營運基礎，後成為美諾酒店體系的一員。品牌以實用客房、工作及餐飲設施服務商務與休閒旅客，著重日常住宿便利性及不同城市據點的交通需求。",
       "segment": "Select",
       "openingCoverage": "DIRECTORY_ONLY",
       "sources": [
@@ -8402,7 +8547,12 @@
       ],
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "ES",
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
     },
     {
       "id": "LHI-BRD-00233",
@@ -8413,7 +8563,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "以公寓式飯店與服務式住宿為主要特色的品牌，主要在澳洲等市場發展城市及度假據點。住宿單位通常著重生活空間及自主安排需求，適合家庭、商務派駐及較長旅行，並透過旅宿管理服務提供居住便利性。",
       "segment": "Select",
       "openingCoverage": "DIRECTORY_ONLY",
       "sources": [
@@ -8427,7 +8577,12 @@
       ],
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "AU",
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
     },
     {
       "id": "LHI-BRD-00234",
@@ -8438,7 +8593,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "美諾酒店體系中的精選住宿品牌，著重實用住宿空間及旅客的自主生活安排。旗下住宿形式與各據點設施可能有所不同，主要服務重視便利性與住宿價值的客群，具體品牌沿革及服務標準仍須官方資料補充。",
       "segment": "Select",
       "openingCoverage": "DIRECTORY_ONLY",
       "sources": [
@@ -8452,7 +8607,12 @@
       ],
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": null,
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
     },
     {
       "id": "LHI-BRD-00235",
