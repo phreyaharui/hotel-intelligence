@@ -503,6 +503,12 @@
         "verified": true,
         "checked": "2026-12-13",
         "inspection": "SEARCH_EXCERPT"
+      },
+      {
+        "url": "https://aubergeresorts.com/vacation-home-rentals/",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -739,6 +745,12 @@
         "verified": true,
         "checked": "2026-12-13",
         "inspection": "SEARCH_EXCERPT"
+      },
+      {
+        "url": "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/rosewood-celebrates-michelin-key-recognition-across-its-global-portfolio/",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -808,6 +820,12 @@
         "verified": true,
         "checked": "2026-12-13",
         "inspection": "SEARCH_EXCERPT"
+      },
+      {
+        "url": "https://www.raffles.com/opening-soon/",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -1037,6 +1055,12 @@
         "verified": true,
         "checked": "2026-12-13",
         "inspection": "SEARCH_EXCERPT"
+      },
+      {
+        "url": "https://www.langhamhotels.com/en/the-langham/london/discover/itv-inside-the-langham//",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -1177,6 +1201,12 @@
         "verified": true,
         "checked": "2026-12-13",
         "inspection": "RETRIEVED_SOURCE"
+      },
+      {
+        "url": "https://www.emblemscollection.com/fr/hotel/masseria-furnirussi/",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -1248,6 +1278,12 @@
         "verified": true,
         "checked": "2026-12-13",
         "inspection": "RETRIEVED_SOURCE"
+      },
+      {
+        "url": "https://www.emblemscollection.com/it/hotel/palazzo-sozzini-malavolti/",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -1319,6 +1355,12 @@
         "verified": true,
         "checked": "2026-12-13",
         "inspection": "RETRIEVED_SOURCE"
+      },
+      {
+        "url": "https://www.emblemscollection.com/private-escapes/",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -1395,6 +1437,12 @@
         "verified": true,
         "checked": "2026-12-13",
         "inspection": "SEARCH_EXCERPT"
+      },
+      {
+        "url": "https://www.sources-hotels.com/histoire/",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -1616,6 +1664,12 @@
         "verified": true,
         "checked": "2026-12-13",
         "inspection": "SEARCH_EXCERPT"
+      },
+      {
+        "url": "https://www.evokcollection.com/press/benjamin-piat-appointed-general-manager-of-nolinski-paris/",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -1830,6 +1884,12 @@
         "verified": true,
         "checked": "2026-12-13",
         "inspection": "SEARCH_EXCERPT"
+      },
+      {
+        "url": "https://mediahub.belmond.com/2027visionunveiled/",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -1899,6 +1959,18 @@
         "verified": true,
         "checked": "2026-12-13",
         "inspection": "SEARCH_EXCERPT"
+      },
+      {
+        "url": "https://press.mandarinoriental.com/rome-cortina-gm-appointment/?lang=eng",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+      },
+      {
+        "url": "https://careers.mandarinoriental.com/jobs/pizzaiolo-new-opening-winter-2026-cortina-d-ampezzo-italy",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -1941,7 +2013,10 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
-    }
+    },
+    "formerName": "Hotel Cristallo",
+    "formerSource": "https://press.mandarinoriental.com/mandarin-oriental-announces-its-first-mountain-resort-in-cortina-italy",
+    "formerNameVerified": true
   },
   {
     "id": "LHI-EUROPE-00028",
@@ -1968,6 +2043,12 @@
         "verified": true,
         "checked": "2026-12-13",
         "inspection": "RETRIEVED_SOURCE"
+      },
+      {
+        "url": "https://www.sixsenses.com/en/corporate/media-center/press-releases/2026/new-openings-in-2027/",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -2521,7 +2602,10 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
-    }
+    },
+    "formerName": "Kempinski Palace Portorož",
+    "formerSource": "https://www.slovenia.info/en/press-centre/news-of-the-tourism-press-agency/41313-hotel-palace-portoroz-to-become-the-world-s-first-minor-reserve-collection-property",
+    "formerNameVerified": true
   },
   {
     "id": "LHI-EUROPE-00036",
@@ -2590,7 +2674,10 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
-    }
+    },
+    "formerName": "Adriatic Istria Resort",
+    "formerSource": "https://media.minorhotels.com/en-GLO/261119-minor-hotels-announces-expansion-in-the-adriatic-with-debuts-in-croatia-and-slovenia/",
+    "formerNameVerified": true
   },
   {
     "id": "LHI-EUROPE-00037",
@@ -2687,6 +2774,12 @@
         "verified": false,
         "checked": "2026-12-13",
         "inspection": "SEARCH_EXCERPT_ONLY"
+      },
+      {
+        "url": "https://inrecruiting.intervieweb.it/romeoalberghi/it/career",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": null,
@@ -2756,6 +2849,12 @@
         "verified": true,
         "checked": "2026-12-13",
         "inspection": "RETRIEVED_SOURCE"
+      },
+      {
+        "url": "https://jobs.lever.co/aethoshotels/bed57b30-c5d0-4a79-b6a1-ab72e06836ac",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "OFFICIAL",
