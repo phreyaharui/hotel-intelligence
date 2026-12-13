@@ -3867,6 +3867,11 @@
         "reason": "AWC確認與Marriott簽約；2026-12-01開發時程列2027品牌轉換",
         "previousYear": 2027,
         "previousName": "The Ritz-Carlton Phuket Resort and Spa"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "FORMER_NAME_VERIFIED",
+        "reason": "官方公告確認前身名稱；不變更開幕日期查證狀態"
       }
     ],
     "legacy": {
@@ -3886,7 +3891,10 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
-    }
+    },
+    "formerName": "The Westin Siray Bay Resort & Spa, Phuket",
+    "formerSource": "https://www.assetworldcorp-th.com/en/newsroom/news-activities/590/awc-signs-agreement-with-marriott-international-to-launch-the-ritz-carlton-phuket-creating-a-new-benchmark-in-luxury-hospitality-on-the-island",
+    "formerNameVerified": true
   },
   {
     "id": "LHI-ASIA-00055",
