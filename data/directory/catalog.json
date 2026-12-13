@@ -1211,8 +1211,21 @@
       "profileVerificationStatus": "VERIFIED",
       "verificationStatus": "VERIFIED",
       "directoryEligible": true,
-      "originCountry": null,
-      "originSources": [],
+      "originCountry": "DE",
+      "originSources": [
+        {
+          "url": "https://www.oetkerhotels.com/about/history/",
+          "title": "Group founding history and geographic origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.oetkerhotels.com/hotels/brenners-park-hotel-spa/the-hotel/history/",
+          "title": "Group founding history and geographic origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "foundingYear": 2008,
       "officialWebsite": "https://www.oetkerhotels.com/about/history/",
       "sources": [
@@ -1227,12 +1240,19 @@
           "title": "Oetker Hotels positioning",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.oetkerhotels.com/hotels/brenners-park-hotel-spa/the-hotel/history/",
+          "title": "Group founding history and geographic origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "directoryScope": "ENCYCLOPEDIA",
       "headquarters": null,
-      "founders": []
+      "founders": [],
+      "origin": "德國巴登巴登的家族飯店事業"
     },
     {
       "id": "LHI-GRP-00033",
@@ -1275,9 +1295,22 @@
       "profileVerificationStatus": "VERIFIED",
       "verificationStatus": "VERIFIED",
       "directoryEligible": true,
-      "originCountry": null,
-      "originSources": [],
-      "foundingYear": null,
+      "originCountry": "GB",
+      "originSources": [
+        {
+          "url": "https://www.roccofortehotels.com/forte-family/development/",
+          "title": "Group founding history and geographic origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://company-information.service.gov.uk/company/03277921",
+          "title": "Group founding history and geographic origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "foundingYear": 1996,
       "officialWebsite": "https://www.roccofortehotels.com/forte-family/the-rocco-forte-hotels-story/",
       "sources": [
         {
@@ -1291,12 +1324,25 @@
           "title": "Forte family history",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.roccofortehotels.com/forte-family/development/",
+          "title": "Group founding history and geographic origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://company-information.service.gov.uk/company/03277921",
+          "title": "Group founding history and geographic origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "directoryScope": "ENCYCLOPEDIA",
       "headquarters": null,
-      "founders": []
+      "founders": [],
+      "origin": "英國"
     },
     {
       "id": "LHI-GRP-00035",
@@ -1341,9 +1387,22 @@
       "profileVerificationStatus": "VERIFIED",
       "verificationStatus": "VERIFIED",
       "directoryEligible": true,
-      "originCountry": null,
-      "originSources": [],
-      "foundingYear": null,
+      "originCountry": "IN",
+      "originSources": [
+        {
+          "url": "https://www.oberoihotels.com/our-story/",
+          "title": "Group founding history and geographic origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.eihltd.com/about/",
+          "title": "Group founding history and geographic origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "foundingYear": 1934,
       "officialWebsite": "https://www.oberoihotels.com/en/about-us/",
       "sources": [
         {
@@ -1357,12 +1416,19 @@
           "title": "EIH brand portfolio",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.oberoihotels.com/our-story/",
+          "title": "Group founding history and geographic origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "directoryScope": "ENCYCLOPEDIA",
       "headquarters": null,
-      "founders": []
+      "founders": [],
+      "origin": "印度西姆拉"
     },
     {
       "id": "LHI-GRP-00037",
@@ -1405,8 +1471,21 @@
       "directoryEligible": true,
       "profile": "卓美亞於一九九七年成立，二〇〇四年加入杜拜控股企業，旗下住宿涵蓋海濱度假村、城市飯店及高端住宅相關業務。其發展由中東向其他國際目的地延伸，並以各地旅宿的建築與服務建立住宿特色。",
       "profileVerificationStatus": "VERIFIED",
-      "originCountry": null,
-      "originSources": [],
+      "originCountry": "AE",
+      "originSources": [
+        {
+          "url": "https://www.dubaiholding.com/en/our-story/our-journey",
+          "title": "Group founding history and geographic origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.jumeirah.com/pt/Jumeirah-Group/About-Jumeirah/Our-Brand-Story",
+          "title": "Group founding history and geographic origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "proposedOriginCountry": "AE",
       "officialWebsite": "https://www.jumeirah.com/",
       "researchTargets": [
@@ -1424,11 +1503,18 @@
           "title": "Official portfolio",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.dubaiholding.com/en/our-story/our-journey",
+          "title": "Group founding history and geographic origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
       "foundingYear": 1997,
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "origin": "阿聯杜拜"
     },
     {
       "id": "LHI-GRP-00039",
@@ -1516,8 +1602,21 @@
       "directoryEligible": true,
       "profile": "此美國旅宿企業旗下設有超奢華的蒙太奇酒店及度假村，以及當代奢華定位的彭德里酒店及度假村，兩者另有品牌住宅業務。集團透過不同品牌回應高端旅客需求，住宿與住宅業務在本站分開記錄。",
       "profileVerificationStatus": "VERIFIED",
-      "originCountry": null,
-      "originSources": [],
+      "originCountry": "US",
+      "originSources": [
+        {
+          "url": "https://www.montageinternational.com/our-company/",
+          "title": "Group founding history and geographic origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ocbj.com/oc-500/oc500-2024-alan-fuerstman/",
+          "title": "Group founding history and geographic origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "proposedOriginCountry": "US",
       "officialWebsite": "https://www.montage.com/",
       "researchTargets": [
@@ -1529,10 +1628,24 @@
           "title": "Montage official two-brand portfolio",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.montageinternational.com/our-company/",
+          "title": "Group founding history and geographic origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ocbj.com/oc-500/oc500-2024-alan-fuerstman/",
+          "title": "Group founding history and geographic origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "foundingYear": 2002,
+      "origin": "美國加州"
     },
     {
       "id": "LHI-GRP-00042",
