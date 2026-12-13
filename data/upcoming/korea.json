@@ -75,6 +75,17 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Seoul",
+    "adminArea1Zh": "首爾特別市",
+    "adminArea1Type": "Special city",
+    "adminArea1Aliases": [
+      "首爾"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "首爾龍山"
     }
   },
   {
@@ -152,6 +163,17 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Seoul",
+    "adminArea1Zh": "首爾特別市",
+    "adminArea1Type": "Special city",
+    "adminArea1Aliases": [
+      "首爾"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "首爾站"
     }
   },
   {
@@ -250,7 +272,8 @@
     },
     "relatedCandidateIds": [
       "LHI-KOREA-00004"
-    ]
+    ],
+    "locationVerification": "PENDING"
   },
   {
     "id": "LHI-KOREA-00005",
@@ -330,6 +353,17 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Seoul",
+    "adminArea1Zh": "首爾特別市",
+    "adminArea1Type": "Special city",
+    "adminArea1Aliases": [
+      "首爾"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "首爾中區"
     }
   },
   {
@@ -413,6 +447,17 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Seoul",
+    "adminArea1Zh": "首爾特別市",
+    "adminArea1Type": "Special city",
+    "adminArea1Aliases": [
+      "首爾"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "首爾龍山"
     }
   },
   {
@@ -522,6 +567,17 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Seoul",
+    "adminArea1Zh": "首爾特別市",
+    "adminArea1Type": "Special city",
+    "adminArea1Aliases": [
+      "首爾"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "首爾清潭洞"
     }
   },
   {
@@ -596,6 +652,17 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Seoul",
+    "adminArea1Zh": "首爾特別市",
+    "adminArea1Type": "Special city",
+    "adminArea1Aliases": [
+      "首爾"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "首爾小公洞"
     }
   },
   {
@@ -682,7 +749,18 @@
       "risk": "",
       "checked": "2026-12-12"
     },
-    "scopeNote": "2031年，超出2027–2030範圍"
+    "scopeNote": "2031年，超出2027–2030範圍",
+    "adminArea1": "Seoul",
+    "adminArea1Zh": "首爾特別市",
+    "adminArea1Type": "Special city",
+    "adminArea1Aliases": [
+      "首爾"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "首爾"
+    }
   },
   {
     "id": "LHI-KOREA-00011",
@@ -765,6 +843,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Gyeonggi",
+    "adminArea1Zh": "京畿道",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "平澤"
     }
   },
   {
@@ -862,6 +949,17 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "South Jeolla",
+    "adminArea1Zh": "全羅南道",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [
+      "Jeollanam-do"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "麗水"
     }
   }
 ]
