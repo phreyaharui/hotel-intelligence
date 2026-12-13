@@ -1,1 +1,321 @@
-[{"row":["Four Seasons Resort and Residences Okinawa","日本","沖繩","Four Seasons","2027","未定","https://www.fourseasons.com/newopenings/",""],"official":true,"profile":"","links":[],"progress":"","risk":"","checked":"2026-12-12"},{"row":["Waldorf Astoria Tokyo Nihonbashi","日本","東京","Waldorf Astoria","2027","秋季 · 197間","https://stories.hilton.com/apac/releases/hilton-luxury-sets-the-stage-for-2027",""],"official":true,"profile":"","links":[],"progress":"","risk":"","checked":"2026-12-12"},{"row":["HOSHINOYA Asuka","日本","明日香","HOSHINOYA","2027","07/22","https://thenewgrand.com/most-anticipated/2027/",""],"official":false,"profile":"","links":[],"progress":"","risk":"","checked":"2026-12-11"},{"row":["Andaz Hiroshima","日本","廣島","Andaz","2027","未定","https://thenewgrand.com/most-anticipated/2027/",""],"official":false,"profile":"","links":[],"progress":"","risk":"","checked":"2026-12-11"},{"row":["Alila Sengokuhara Hakone","日本","箱根","Alila","2028","未定","https://thenewgrand.com/most-anticipated/2028/",""],"official":false,"profile":"","links":[],"progress":"","risk":"","checked":"2026-12-11"},{"row":["Aman Niseko","日本","二世谷","Aman","TBA","2027或之後","https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",""],"official":false,"profile":"","links":[],"progress":"","risk":"","checked":"2026-12-12"},{"row":["Tokyo, Dorchester Collection","日本","東京","Dorchester Collection","TBA","2027或之後","https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",""],"official":false,"profile":"","links":[],"progress":"","risk":"","checked":"2026-12-12"},{"row":["Regent Kyoto","日本","京都","Regent","TBA","2027或之後","https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",""],"official":false,"profile":"","links":[],"progress":"","risk":"","checked":"2026-12-12"},{"row":["The Langham Tokyo","日本","東京","Langham","TBA","2027或之後","https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",""],"official":false,"profile":"","links":[],"progress":"","risk":"","checked":"2026-12-12"},{"row":["Rosewood Tokyo","日本","東京","Rosewood","TBA","2027或之後","https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",""],"official":false,"profile":"","links":[],"progress":"","risk":"","checked":"2026-12-12"},{"row":["Mandarin Oriental Setouchi at Naoshima","日本","直島","Mandarin Oriental","2027","預計","https://www.thenewstays.com/journal/new-hotels-asia-2027/",""],"official":false,"profile":"","links":[],"progress":"","risk":"","checked":"2026-12-12"},{"row":["Fairmont Niseko","日本","二世谷","Fairmont","2028","年初 · 165間","https://www.ttgasia.com/page/34/?m=wp",""],"official":false,"profile":"","links":[],"progress":"","risk":"","checked":"2026-12-12"},{"row":["TRUNK(HOTEL) SAPPORO","日本","札幌","TRUNK","2027","9月17日 · 107間","https://www.ttgasia.com/page/44/?p=docs_sitemap",""],"official":false,"profile":"","links":[],"progress":"","risk":"","checked":"2026-12-12"}]
+[
+  {
+    "row": [
+      "Four Seasons Resort and Residences Okinawa",
+      "日本",
+      "沖繩",
+      "Four Seasons",
+      "2027",
+      "未定",
+      "https://www.fourseasons.com/newopenings/",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "",
+    "risk": "",
+    "checked": "2026-12-12"
+  },
+  {
+    "row": [
+      "Waldorf Astoria Tokyo Nihonbashi",
+      "日本",
+      "東京",
+      "Waldorf Astoria",
+      "2027",
+      "秋季 · 197間",
+      "https://stories.hilton.com/apac/releases/hilton-luxury-sets-the-stage-for-2027",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "",
+    "risk": "",
+    "checked": "2026-12-12"
+  },
+  {
+    "row": [
+      "HOSHINOYA Asuka",
+      "日本",
+      "明日香",
+      "HOSHINOYA",
+      "2027",
+      "7月22日；已開放預約",
+      "https://hoshinoresorts.com/en/news/09/2026/220408/",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "查證來源",
+        "https://hoshinoresorts.com/en/news/09/2026/220408/"
+      ],
+      [
+        "原來源",
+        "https://thenewgrand.com/most-anticipated/2027/"
+      ]
+    ],
+    "progress": "",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Andaz Hiroshima",
+      "日本",
+      "廣島",
+      "Andaz",
+      "2027",
+      "原目標；官方簽約公告",
+      "https://newsroom.hyatt.com/102725-Hyatt-Announces-Plans-for-Andaz-Hiroshima",
+      ""
+    ],
+    "official": false,
+    "profile": "",
+    "links": [
+      [
+        "查證來源",
+        "https://newsroom.hyatt.com/102725-Hyatt-Announces-Plans-for-Andaz-Hiroshima"
+      ],
+      [
+        "原來源",
+        "https://thenewgrand.com/most-anticipated/2027/"
+      ]
+    ],
+    "progress": "",
+    "risk": "開幕時程仍待確認",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Alila Sengokuhara Hakone",
+      "日本",
+      "箱根",
+      "Alila",
+      "2028",
+      "官方開發公告；年份待核對",
+      "https://newsroom.hyatt.com/Introducing_Alila_Sengokuhara_Hakone_A_Mindful_Mountain_Retreat_for_Japans_Onsen_Country",
+      ""
+    ],
+    "official": false,
+    "profile": "",
+    "links": [
+      [
+        "查證來源",
+        "https://newsroom.hyatt.com/Introducing_Alila_Sengokuhara_Hakone_A_Mindful_Mountain_Retreat_for_Japans_Onsen_Country"
+      ],
+      [
+        "原來源",
+        "https://thenewgrand.com/most-anticipated/2028/"
+      ]
+    ],
+    "progress": "",
+    "risk": "開幕時程仍待確認",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Aman Niseko",
+      "日本",
+      "二世谷",
+      "Aman",
+      "TBA",
+      "官方確認開發案",
+      "https://www.aman.com/resorts/aman-niseko",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "查證來源",
+        "https://www.aman.com/resorts/aman-niseko"
+      ],
+      [
+        "原來源",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+      ]
+    ],
+    "progress": "",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Tokyo, Dorchester Collection",
+      "日本",
+      "東京",
+      "Dorchester Collection",
+      "2028",
+      "官方網站2028；媒體中心另列2029",
+      "https://www.dorchestercollection.com/tokyo/tokyo-future-opening",
+      ""
+    ],
+    "official": false,
+    "profile": "",
+    "links": [
+      [
+        "查證來源",
+        "https://www.dorchestercollection.com/tokyo/tokyo-future-opening"
+      ],
+      [
+        "補充來源",
+        "https://media.dorchestercollection.com/tokyo/?lang=eng"
+      ],
+      [
+        "原來源",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+      ]
+    ],
+    "progress": "",
+    "risk": "開幕時程仍待確認",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Regent Kyoto",
+      "日本",
+      "京都",
+      "Regent",
+      "2028",
+      "官方目標",
+      "https://www.ihgplc.com/en/news-and-media/news-releases/2026/the-revelation-of-regent-spa-and-wellness-an-all-new-well-being-concept-designed-to-elevate-above-the-noise",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "查證來源",
+        "https://www.ihgplc.com/en/news-and-media/news-releases/2026/the-revelation-of-regent-spa-and-wellness-an-all-new-well-being-concept-designed-to-elevate-above-the-noise"
+      ],
+      [
+        "原來源",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+      ]
+    ],
+    "progress": "",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "The Langham Tokyo",
+      "日本",
+      "東京",
+      "Langham",
+      "TBA",
+      "2027或之後",
+      "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+      ""
+    ],
+    "official": false,
+    "profile": "",
+    "links": [],
+    "progress": "",
+    "risk": "",
+    "checked": "2026-12-12"
+  },
+  {
+    "row": [
+      "Rosewood Tokyo",
+      "日本",
+      "東京",
+      "Rosewood",
+      "TBA",
+      "官方確認開發案",
+      "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/rosewood-makes-its-urban-debut-in-japan-with-landmark-tokyo-opening/",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "查證來源",
+        "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/rosewood-makes-its-urban-debut-in-japan-with-landmark-tokyo-opening/"
+      ],
+      [
+        "原來源",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+      ]
+    ],
+    "progress": "",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Mandarin Oriental Setouchi at Naoshima",
+      "日本",
+      "直島",
+      "Mandarin Oriental",
+      "2027",
+      "預計",
+      "https://www.thenewstays.com/journal/new-hotels-asia-2027/",
+      ""
+    ],
+    "official": false,
+    "profile": "",
+    "links": [],
+    "progress": "",
+    "risk": "",
+    "checked": "2026-12-12"
+  },
+  {
+    "row": [
+      "Fairmont Niseko",
+      "日本",
+      "二世谷",
+      "Fairmont",
+      "2028",
+      "年初 · 165間",
+      "https://press.accor.com/fairmont-hotels-resorts-announces-signing-of-fairmont-niseko/?lang=eng",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "查證來源",
+        "https://press.accor.com/fairmont-hotels-resorts-announces-signing-of-fairmont-niseko/?lang=eng"
+      ],
+      [
+        "原來源",
+        "https://www.ttgasia.com/page/34/?m=wp"
+      ]
+    ],
+    "progress": "",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "TRUNK(HOTEL) SAPPORO",
+      "日本",
+      "札幌",
+      "TRUNK",
+      "2027",
+      "9月17日 · 107間",
+      "https://www.tgn.co.jp/news/post/577/",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "查證來源",
+        "https://www.tgn.co.jp/news/post/577/"
+      ],
+      [
+        "原來源",
+        "https://www.ttgasia.com/page/44/?p=docs_sitemap"
+      ]
+    ],
+    "progress": "",
+    "risk": "",
+    "checked": "2026-12-13"
+  }
+]
