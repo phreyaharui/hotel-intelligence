@@ -16,7 +16,7 @@
     "progress": "",
     "risk": "",
     "checked": "2026-12-12",
-    "admin1": "臺北市"
+    "adminDivision1": "臺北市"
   },
   {
     "row": [
@@ -35,7 +35,7 @@
     "progress": "",
     "risk": "",
     "checked": "2026-12-12",
-    "admin1": "臺南市"
+    "adminDivision1": "臺南市"
   },
   {
     "row": [
@@ -54,7 +54,7 @@
     "progress": "",
     "risk": "",
     "checked": "2026-12-12",
-    "admin1": "臺北市"
+    "adminDivision1": "臺北市"
   },
   {
     "row": [
@@ -73,7 +73,7 @@
     "progress": "",
     "risk": "",
     "checked": "2026-12-12",
-    "admin1": "臺北市"
+    "adminDivision1": "臺北市"
   },
   {
     "row": [
@@ -92,7 +92,7 @@
     "progress": "",
     "risk": "",
     "checked": "2026-12-12",
-    "admin1": "臺中市"
+    "adminDivision1": "臺中市"
   },
   {
     "row": [
@@ -111,7 +111,7 @@
     "progress": "",
     "risk": "",
     "checked": "2026-12-12",
-    "admin1": "臺中市"
+    "adminDivision1": "臺中市"
   },
   {
     "row": [
@@ -130,7 +130,7 @@
     "progress": "",
     "risk": "",
     "checked": "2026-12-12",
-    "admin1": "臺中市"
+    "adminDivision1": "臺中市"
   },
   {
     "row": [
@@ -149,7 +149,7 @@
     "progress": "",
     "risk": "",
     "checked": "2026-12-12",
-    "admin1": "高雄市"
+    "adminDivision1": "高雄市"
   },
   {
     "row": [
@@ -168,7 +168,7 @@
     "progress": "",
     "risk": "",
     "checked": "2026-12-12",
-    "admin1": "屏東縣"
+    "adminDivision1": "屏東縣"
   },
   {
     "row": [
@@ -187,7 +187,7 @@
     "progress": "",
     "risk": "",
     "checked": "2026-12-12",
-    "admin1": "臺北市"
+    "adminDivision1": "臺北市"
   },
   {
     "row": [
@@ -206,6 +206,6 @@
     "progress": "",
     "risk": "",
     "checked": "2026-12-12",
-    "admin1": "花蓮縣"
+    "adminDivision1": "花蓮縣"
   }
 ]
