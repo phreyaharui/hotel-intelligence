@@ -11,13 +11,15 @@
     "propertyType": "度假村",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "官方預計2027年",
+    "timing": "四季官方開幕名單全文列2027；所取得網頁為較舊快照，未確認確切日期",
     "sources": [
       {
         "url": "https://www.fourseasons.com/newopenings/",
         "classification": "OFFICIAL",
+        "inspection": "PAGE_TEXT",
         "verified": true,
-        "checked": "2026-12-12"
+        "checked": "2026-12-13",
+        "observation": "Okinawa 2027"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -26,10 +28,10 @@
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
       "archived": null,
-      "lastSourceReview": "2026-12-12"
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
@@ -41,6 +43,13 @@
         "event": "SOURCE_REVIEW",
         "reason": "官方預計2027年",
         "previousYear": 2027
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "previousVerificationStatus": "VERIFIED",
+        "reason": "四季官方開幕名單全文列2027；所取得網頁為較舊快照，未確認確切日期"
       }
     ],
     "legacy": {
