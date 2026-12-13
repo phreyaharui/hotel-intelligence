@@ -9,21 +9,24 @@
     "group": "Rosewood Hotel Group",
     "groupVerification": "PENDING",
     "propertyType": "飯店",
-    "openingKind": null,
+    "openingKind": "NEW_BUILD",
     "openingYear": 2027,
-    "timing": "品牌官網及2026年媒體仍列2027年",
+    "timing": "品牌飯店正文列2027；新建，約250間客房，位於Parkside Seoul",
     "sources": [
-      {
-        "url": "https://www.rosewoodhotels.com/sc/seoul",
-        "classification": "OFFICIAL",
-        "verified": true,
-        "checked": "2026-12-12"
-      },
       {
         "url": "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/rosewood-seoul-to-bring-a-new-urban-landmark-to-the-dynamic-city/",
         "classification": "OFFICIAL",
         "verified": true,
         "checked": "2026-12-12"
+      },
+      {
+        "url": "https://www.rosewoodhotels.com/sc/seoul",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT",
+        "observation": "品牌飯店正文列2027；新建，約250間客房，位於Parkside Seoul",
+        "cacheNote": "retrieved snapshot crawled approximately four months earlier"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -32,10 +35,10 @@
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
       "archived": null,
-      "lastSourceReview": "2026-12-12"
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
@@ -47,6 +50,12 @@
         "event": "SOURCE_REVIEW",
         "reason": "品牌官網及2026年媒體仍列2027年",
         "previousYear": 2027
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "品牌飯店正文列2027；新建，約250間客房，位於Parkside Seoul；本次取得的網頁快照約四個月前擷取，非即時施工確認"
       }
     ],
     "legacy": {
@@ -78,9 +87,9 @@
     "group": "Mandarin Oriental",
     "groupVerification": "PENDING",
     "propertyType": "飯店",
-    "openingKind": null,
+    "openingKind": "NEW_BUILD",
     "openingYear": 2030,
-    "timing": "2025-09-04品牌公告預計2030年",
+    "timing": "2025-09-04品牌正式公告列2030；128間客房，André Fu設計",
     "sources": [
       {
         "url": "https://www.sentv.co.kr/article/view/sentv202609280109?d=pc",
@@ -91,7 +100,10 @@
         "url": "https://press.mandarinoriental.com/mo-seoul/?lang=eng",
         "classification": "OFFICIAL",
         "verified": true,
-        "checked": "2026-12-12"
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT",
+        "observation": "2025-09-04品牌正式公告列2030；128間客房，André Fu設計",
+        "cacheNote": "retrieved snapshot crawled approximately four months earlier"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -100,10 +112,10 @@
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
       "archived": null,
-      "lastSourceReview": "2026-12-12"
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
@@ -115,6 +127,12 @@
         "event": "SOURCE_REVIEW",
         "reason": "2025-09-04品牌公告預計2030年",
         "previousYear": 2030
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2030,
+        "reason": "2025-09-04品牌正式公告列2030；128間客房，André Fu設計；本次取得的網頁快照約四個月前擷取，非即時施工確認"
       }
     ],
     "legacy": {
