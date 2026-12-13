@@ -61,6 +61,17 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Florida",
+    "adminArea1Zh": "佛羅里達州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [
+      "佛州"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Jacksonville"
     }
   },
   {
@@ -125,6 +136,17 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "California",
+    "adminArea1Zh": "加利福尼亞州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [
+      "加州"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Santa Barbara"
     }
   },
   {
@@ -189,6 +211,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Utah",
+    "adminArea1Zh": "猶他州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Deer Valley"
     }
   },
   {
@@ -253,6 +284,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Colorado",
+    "adminArea1Zh": "科羅拉多州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Telluride"
     }
   },
   {
@@ -324,6 +364,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "South Carolina",
+    "adminArea1Zh": "南卡羅來納州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Charleston"
     }
   },
   {
@@ -400,6 +449,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Rio de Janeiro",
+    "adminArea1Zh": "里約熱內盧州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "里約"
     }
   },
   {
@@ -464,6 +522,17 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Michigan",
+    "adminArea1Zh": "密西根州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [
+      "密歇根州"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "底特律"
     }
   },
   {
@@ -541,7 +610,19 @@
     },
     "formerName": "Hyatt Vancouver Downtown Alberni (originally Shangri-La Vancouver)",
     "formerSource": "https://newsroom.hyatt.com/hyattvancouver",
-    "formerNameVerified": true
+    "formerNameVerified": true,
+    "adminArea1": "British Columbia",
+    "adminArea1Zh": "卑詩省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [
+      "不列顛哥倫比亞省",
+      "BC"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "溫哥華"
+    }
   },
   {
     "id": "LHI-AMERICAS-00009",
@@ -610,6 +691,18 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Mexico City",
+    "adminArea1Zh": "墨西哥城",
+    "adminArea1Type": "Federal entity",
+    "adminArea1Aliases": [
+      "Ciudad de México",
+      "CDMX"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "墨西哥城"
     }
   },
   {
@@ -679,6 +772,17 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "California",
+    "adminArea1Zh": "加利福尼亞州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [
+      "加州"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Calistoga"
     }
   },
   {
@@ -754,6 +858,18 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Texas",
+    "adminArea1Zh": "德克薩斯州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [
+      "德州",
+      "得克薩斯州"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Houston"
     }
   },
   {
@@ -829,6 +945,18 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Texas",
+    "adminArea1Zh": "德克薩斯州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [
+      "德州",
+      "得克薩斯州"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Dallas"
     }
   },
   {
@@ -927,7 +1055,18 @@
     },
     "formerName": "W South Beach",
     "formerSource": "https://miamibeachagenda.com/planning-board/october/6/2026/11",
-    "formerNameVerified": true
+    "formerNameVerified": true,
+    "adminArea1": "Florida",
+    "adminArea1Zh": "佛羅里達州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [
+      "佛州"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Miami Beach"
+    }
   },
   {
     "id": "LHI-AMERICAS-00014",
@@ -1002,6 +1141,17 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "California",
+    "adminArea1Zh": "加利福尼亞州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [
+      "加州"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Beverly Hills"
     }
   },
   {
@@ -1071,6 +1221,17 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Florida",
+    "adminArea1Zh": "佛羅里達州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [
+      "佛州"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Miami Beach"
     }
   },
   {
@@ -1140,7 +1301,8 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
-    }
+    },
+    "locationVerification": "PENDING"
   },
   {
     "id": "LHI-AMERICAS-00017",
@@ -1209,6 +1371,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "El Seibo",
+    "adminArea1Zh": "塞沃省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Playa Esmeralda"
     }
   },
   {
@@ -1278,6 +1449,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Nayarit",
+    "adminArea1Zh": "納亞里特州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Riviera Nayarit"
     }
   },
   {
@@ -1353,6 +1533,17 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Florida",
+    "adminArea1Zh": "佛羅里達州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [
+      "佛州"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Florida"
     }
   },
   {
@@ -1417,6 +1608,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "New York",
+    "adminArea1Zh": "紐約州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "紐約"
     }
   },
   {
@@ -1486,6 +1686,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "New York",
+    "adminArea1Zh": "紐約州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "紐約"
     }
   },
   {
@@ -1561,7 +1770,8 @@
       "risk": "",
       "checked": "2026-12-12"
     },
-    "affiliation": "Preferred Hotels & Resorts"
+    "affiliation": "Preferred Hotels & Resorts",
+    "locationVerification": "PENDING"
   },
   {
     "id": "LHI-AMERICAS-00023",
@@ -1635,7 +1845,8 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
-    }
+    },
+    "locationVerification": "PENDING"
   },
   {
     "id": "LHI-AMERICAS-00025",
@@ -1699,6 +1910,15 @@
       "progress": "2026-11-24 動土公告",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Quintana Roo",
+    "adminArea1Zh": "金塔納羅奧州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Riviera Maya"
     }
   },
   {
@@ -1782,7 +2002,8 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
-    }
+    },
+    "locationVerification": "PENDING"
   },
   {
     "id": "LHI-AMERICAS-00027",
@@ -1851,7 +2072,8 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
-    }
+    },
+    "locationVerification": "PENDING"
   },
   {
     "id": "LHI-AMERICAS-00028",
@@ -1938,6 +2160,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Maldonado",
+    "adminArea1Zh": "馬爾多納多省",
+    "adminArea1Type": "Department",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Punta del Este"
     }
   },
   {
@@ -2025,6 +2256,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Maldonado",
+    "adminArea1Zh": "馬爾多納多省",
+    "adminArea1Type": "Department",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Punta del Este"
     }
   },
   {
@@ -2094,6 +2334,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Mendoza",
+    "adminArea1Zh": "門多薩省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Mendoza"
     }
   }
 ]
