@@ -16,7 +16,7 @@
     "progress": "",
     "risk": "",
     "checked": "2026-12-12",
-    "admin1": "沖繩縣"
+    "adminDivision1": "沖繩縣"
   },
   {
     "row": [
@@ -35,7 +35,7 @@
     "progress": "",
     "risk": "",
     "checked": "2026-12-12",
-    "admin1": "東京都"
+    "adminDivision1": "東京都"
   },
   {
     "row": [
@@ -54,7 +54,7 @@
     "progress": "",
     "risk": "",
     "checked": "2026-12-11",
-    "admin1": "奈良縣"
+    "adminDivision1": "奈良縣"
   },
   {
     "row": [
@@ -73,7 +73,7 @@
     "progress": "",
     "risk": "",
     "checked": "2026-12-11",
-    "admin1": "廣島縣"
+    "adminDivision1": "廣島縣"
   },
   {
     "row": [
@@ -92,7 +92,7 @@
     "progress": "",
     "risk": "",
     "checked": "2026-12-11",
-    "admin1": "神奈川縣"
+    "adminDivision1": "神奈川縣"
   },
   {
     "row": [
@@ -111,7 +111,7 @@
     "progress": "",
     "risk": "",
     "checked": "2026-12-12",
-    "admin1": "北海道"
+    "adminDivision1": "北海道"
   },
   {
     "row": [
@@ -130,7 +130,7 @@
     "progress": "",
     "risk": "",
     "checked": "2026-12-12",
-    "admin1": "東京都"
+    "adminDivision1": "東京都"
   },
   {
     "row": [
@@ -149,7 +149,7 @@
     "progress": "",
     "risk": "",
     "checked": "2026-12-12",
-    "admin1": "京都府"
+    "adminDivision1": "京都府"
   },
   {
     "row": [
@@ -168,7 +168,7 @@
     "progress": "",
     "risk": "",
     "checked": "2026-12-12",
-    "admin1": "東京都"
+    "adminDivision1": "東京都"
   },
   {
     "row": [
@@ -187,7 +187,7 @@
     "progress": "",
     "risk": "",
     "checked": "2026-12-12",
-    "admin1": "東京都"
+    "adminDivision1": "東京都"
   },
   {
     "row": [
@@ -206,7 +206,7 @@
     "progress": "",
     "risk": "",
     "checked": "2026-12-12",
-    "admin1": "香川縣"
+    "adminDivision1": "香川縣"
   },
   {
     "row": [
@@ -225,7 +225,7 @@
     "progress": "",
     "risk": "",
     "checked": "2026-12-12",
-    "admin1": "北海道"
+    "adminDivision1": "北海道"
   },
   {
     "row": [
@@ -244,6 +244,6 @@
     "progress": "",
     "risk": "",
     "checked": "2026-12-12",
-    "admin1": "北海道"
+    "adminDivision1": "北海道"
   }
 ]
