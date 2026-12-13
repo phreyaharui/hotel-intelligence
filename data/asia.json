@@ -273,21 +273,26 @@
   },
   {
     "row": [
-      "LUXNAM Phu Quoc",
+      "LUXNAM* Phu Quoc",
       "越南",
       "富國島",
       "LUX*",
       "2028",
-      "年初",
-      "https://theluxuryofattention.com/luxury-hotel-openings/",
+      "未定",
+      "https://www.luxresorts.com/en/vietnam/hotel/luxnamphuquoc",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://theluxuryofattention.com/luxury-hotel-openings/"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-11",
+    "checked": "2026-12-13",
     "adminDivision1": "安江省"
   },
   {
@@ -412,16 +417,21 @@
       "胡志明市",
       "Kempinski",
       "2027",
-      "未定",
-      "https://thenewgrand.com/hotels/",
+      "媒體目標年，官方日期待確認",
+      "https://www.kempinski.com/en/development/upcoming-openings/kempinski-saigon-river",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://thenewgrand.com/hotels/"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "胡志明市"
   },
   {
@@ -929,16 +939,21 @@
       "河內",
       "Four Seasons",
       "2027",
-      "預計",
-      "https://www.thenewstays.com/journal/new-hotels-asia-2027/",
+      "媒體目標年，官方日期待確認",
+      "https://press.fourseasons.com/news-releases/2025/strategic-growth-and-expansion/",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://www.thenewstays.com/journal/new-hotels-asia-2027/"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "河內市"
   },
   {
@@ -948,16 +963,25 @@
       "峴港",
       "Mandarin Oriental",
       "2027",
-      "預計",
-      "https://www.thenewstays.com/journal/new-hotels-asia-2027/",
+      "媒體目標年，官方日期待確認",
+      "https://press.mandarinoriental.com/mandarin-oriental-announces-luxury-resort-and-residences-project-in-da-nang-vietnam/?lang=eng",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "Previous source",
+        "https://www.thenewstays.com/journal/new-hotels-asia-2027/"
+      ],
+      [
+        "2026 development update",
+        "https://press.mandarinoriental.com/riviera-maya-groundbreaking/?lang=eng"
+      ]
+    ],
+    "progress": "2026-11-24 集團新聞稿仍列峴港品牌住宅計畫，飯店開幕時間待確認",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "峴港市"
   },
   {
@@ -990,17 +1014,22 @@
       "印尼",
       "峇里島",
       "Waldorf Astoria",
-      "2027",
-      "預計",
-      "https://www.thenewstays.com/journal/new-hotels-asia-2027/",
+      "2029",
+      "官方估計",
+      "https://stories.hilton.com/releases/hilton-to-add-nearly-4000-new-luxury-and-lifestyle-keys-across-south-east-asia",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://www.thenewstays.com/journal/new-hotels-asia-2027/"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "峇里省"
   },
   {
@@ -1010,16 +1039,21 @@
       "Ranthambore",
       "Raffles",
       "2027",
-      "預計",
-      "https://www.thenewstays.com/journal/new-hotels-asia-2027/",
+      "63棟別墅 · 年份待確認",
+      "https://press.accor.com/accor-will-bring-luxury-hospitality-to-both-city-and-country-in-the-culturally-rich-region-of-rajasthan/?lang=eng",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://www.thenewstays.com/journal/new-hotels-asia-2027/"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "拉賈斯坦邦"
   },
   {
@@ -1029,17 +1063,23 @@
       "河內",
       "Waldorf Astoria",
       "2027",
-      "預計",
-      "https://theluxuryofattention.com/luxury-hotel-openings/",
-      ""
+      "187間 · 官方估計",
+      "https://stories.hilton.com/apac/releases/hilton-to-add-nearly-4000-new-luxury-and-lifestyle-keys-across-south-east-asia",
+      "品牌轉換"
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://theluxuryofattention.com/luxury-hotel-openings/"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-11",
-    "adminDivision1": "河內市"
+    "checked": "2026-12-13",
+    "adminDivision1": "河內市",
+    "formerName": "Hilton Hanoi Opera"
   },
   {
     "row": [
@@ -1086,16 +1126,21 @@
       "Kaafu Atoll",
       "Corinthia",
       "2028",
-      "預計",
-      "https://saostay.com/hotel-openings/region/asia",
+      "主島73間",
+      "https://www.corinthia.com/en-gb/maldives/",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://saostay.com/hotel-openings/region/asia"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "Kaafu Atoll"
   },
   {
