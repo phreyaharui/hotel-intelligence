@@ -21295,29 +21295,65 @@
       "propertyId": "LHI-ASIA-00001",
       "groupId": "LHI-GRP-00008",
       "brandId": "LHI-BRD-00031",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
+      "sources": [
+        {
+          "url": "https://press.fourseasons.com/news-releases/2025/strategic-growth-and-expansion/",
+          "inspection": "PAGE_TEXT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-ASIA-00002",
       "groupId": "LHI-GRP-00010",
       "brandId": "LHI-BRD-00022",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
+      "sources": [
+        {
+          "url": "https://stories.hilton.com/apac/releases/hilton-luxury-sets-the-stage-for-2027",
+          "inspection": "PAGE_TEXT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-ASIA-00003",
       "groupId": "LHI-GRP-00010",
       "brandId": "LHI-BRD-00022",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
+      "sources": [
+        {
+          "url": "https://stories.hilton.com/apac/releases/hilton-luxury-sets-the-stage-for-2027",
+          "inspection": "PAGE_TEXT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-ASIA-00004",
       "groupId": "LHI-GRP-00010",
       "brandId": "LHI-BRD-00072",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
+      "sources": [
+        {
+          "url": "https://stories.hilton.com/apac/releases/hilton-luxury-sets-the-stage-for-2027",
+          "inspection": "PAGE_TEXT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-ASIA-00005",
@@ -21351,8 +21387,17 @@
       "propertyId": "LHI-ASIA-00009",
       "groupId": "LHI-GRP-00010",
       "brandId": "LHI-BRD-00022",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
+      "sources": [
+        {
+          "url": "https://stories.hilton.com/apac/releases/hilton-luxury-sets-the-stage-for-2027",
+          "inspection": "PAGE_TEXT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-ASIA-00010",
@@ -21541,8 +21586,17 @@
       "propertyId": "LHI-ASIA-00028",
       "groupId": "LHI-GRP-00008",
       "brandId": "LHI-BRD-00031",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
+      "sources": [
+        {
+          "url": "https://press.fourseasons.com/news-releases/2025/strategic-growth-and-expansion/",
+          "inspection": "PAGE_TEXT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-ASIA-00029",
@@ -21639,8 +21693,17 @@
       "propertyId": "LHI-ASIA-00042",
       "groupId": "LHI-GRP-00008",
       "brandId": "LHI-BRD-00031",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
+      "sources": [
+        {
+          "url": "https://press.fourseasons.com/news-releases/2025/strategic-growth-and-expansion/",
+          "inspection": "PAGE_TEXT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-ASIA-00043",
@@ -21660,8 +21723,17 @@
       "propertyId": "LHI-ASIA-00045",
       "groupId": "LHI-GRP-00010",
       "brandId": "LHI-BRD-00090",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
+      "sources": [
+        {
+          "url": "https://stories.hilton.com/releases/waldorf-astoria-sets-the-stage-for-unforgettable-luxury-in-bali",
+          "inspection": "SEARCH_EXCERPT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-ASIA-00046",
@@ -21674,8 +21746,17 @@
       "propertyId": "LHI-ASIA-00047",
       "groupId": "LHI-GRP-00010",
       "brandId": "LHI-BRD-00090",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
+      "sources": [
+        {
+          "url": "https://stories.hilton.com/apac/releases/waldorf-astoria-hanoi-vietnam-signing",
+          "inspection": "SEARCH_EXCERPT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-ASIA-00048",
@@ -21872,50 +21953,113 @@
       "propertyId": "LHI-EUROPE-00001",
       "groupId": "LHI-GRP-00008",
       "brandId": "LHI-BRD-00031",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
+      "sources": [
+        {
+          "url": "https://www.fourseasons.com/newopenings/",
+          "inspection": "PAGE_TEXT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-EUROPE-00002",
       "groupId": "LHI-GRP-00008",
       "brandId": "LHI-BRD-00031",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
+      "sources": [
+        {
+          "url": "https://www.fourseasons.com/newopenings/",
+          "inspection": "PAGE_TEXT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-EUROPE-00003",
       "groupId": "LHI-GRP-00008",
       "brandId": "LHI-BRD-00031",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
+      "sources": [
+        {
+          "url": "https://www.fourseasons.com/newopenings/",
+          "inspection": "PAGE_TEXT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-EUROPE-00004",
       "groupId": "LHI-GRP-00008",
       "brandId": "LHI-BRD-00031",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
+      "sources": [
+        {
+          "url": "https://www.fourseasons.com/newopenings/",
+          "inspection": "PAGE_TEXT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-EUROPE-00005",
       "groupId": "LHI-GRP-00008",
       "brandId": "LHI-BRD-00031",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
+      "sources": [
+        {
+          "url": "https://www.fourseasons.com/newopenings/",
+          "inspection": "PAGE_TEXT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-EUROPE-00006",
       "groupId": "LHI-GRP-00010",
       "brandId": "LHI-BRD-00090",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
+      "sources": [
+        {
+          "url": "https://stories.hilton.com/apac/releases/hilton-luxury-sets-the-stage-for-2027",
+          "inspection": "PAGE_TEXT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-EUROPE-00007",
       "groupId": "LHI-GRP-00010",
       "brandId": "LHI-BRD-00022",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
+      "sources": [
+        {
+          "url": "https://stories.hilton.com/apac/releases/hilton-luxury-sets-the-stage-for-2027",
+          "inspection": "PAGE_TEXT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-EUROPE-00008",
@@ -22207,43 +22351,97 @@
       "propertyId": "LHI-MEA-00001",
       "groupId": "LHI-GRP-00008",
       "brandId": "LHI-BRD-00031",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
+      "sources": [
+        {
+          "url": "https://www.fourseasons.com/newopenings/",
+          "inspection": "PAGE_TEXT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-MEA-00002",
       "groupId": "LHI-GRP-00008",
       "brandId": "LHI-BRD-00031",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
+      "sources": [
+        {
+          "url": "https://www.fourseasons.com/newopenings/",
+          "inspection": "PAGE_TEXT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-MEA-00003",
       "groupId": "LHI-GRP-00008",
       "brandId": "LHI-BRD-00031",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
+      "sources": [
+        {
+          "url": "https://www.fourseasons.com/newopenings/",
+          "inspection": "PAGE_TEXT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-MEA-00004",
       "groupId": "LHI-GRP-00008",
       "brandId": "LHI-BRD-00031",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
+      "sources": [
+        {
+          "url": "https://www.fourseasons.com/newopenings/",
+          "inspection": "PAGE_TEXT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-MEA-00005",
       "groupId": "LHI-GRP-00008",
       "brandId": "LHI-BRD-00031",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
+      "sources": [
+        {
+          "url": "https://www.fourseasons.com/newopenings/",
+          "inspection": "PAGE_TEXT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-MEA-00006",
       "groupId": "LHI-GRP-00008",
       "brandId": "LHI-BRD-00031",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
+      "sources": [
+        {
+          "url": "https://www.fourseasons.com/newopenings/",
+          "inspection": "PAGE_TEXT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-MEA-00007",
@@ -22466,15 +22664,33 @@
       "propertyId": "LHI-MEA-00022",
       "groupId": "LHI-GRP-00008",
       "brandId": "LHI-BRD-00031",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
+      "sources": [
+        {
+          "url": "https://www.fourseasons.com/newopenings/",
+          "inspection": "PAGE_TEXT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-MEA-00023",
       "groupId": "LHI-GRP-00008",
       "brandId": "LHI-BRD-00031",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
+      "sources": [
+        {
+          "url": "https://www.fourseasons.com/newopenings/",
+          "inspection": "PAGE_TEXT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-MEA-00024",
@@ -22537,8 +22753,17 @@
       "propertyId": "LHI-MEA-00029",
       "groupId": "LHI-GRP-00008",
       "brandId": "LHI-BRD-00031",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
+      "sources": [
+        {
+          "url": "https://www.fourseasons.com/newopenings/",
+          "inspection": "PAGE_TEXT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-MEA-00030",
@@ -22551,8 +22776,17 @@
       "propertyId": "LHI-MEA-00031",
       "groupId": "LHI-GRP-00010",
       "brandId": "LHI-BRD-00047",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
+      "sources": [
+        {
+          "url": "https://stories.hilton.com/apac/releases/hilton-luxury-sets-the-stage-for-2027",
+          "inspection": "PAGE_TEXT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-MEA-00032",
@@ -22617,8 +22851,17 @@
       "propertyId": "LHI-AMERICAS-00001",
       "groupId": "LHI-GRP-00008",
       "brandId": "LHI-BRD-00031",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
+      "sources": [
+        {
+          "url": "https://www.fourseasons.com/newopenings/",
+          "inspection": "PAGE_TEXT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-AMERICAS-00002",
@@ -22631,36 +22874,72 @@
       "propertyId": "LHI-AMERICAS-00003",
       "groupId": "LHI-GRP-00008",
       "brandId": "LHI-BRD-00031",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
+      "sources": [
+        {
+          "url": "https://www.fourseasons.com/newopenings/",
+          "inspection": "PAGE_TEXT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-AMERICAS-00004",
       "groupId": "LHI-GRP-00008",
       "brandId": "LHI-BRD-00031",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
+      "sources": [
+        {
+          "url": "https://www.fourseasons.com/newopenings/",
+          "inspection": "PAGE_TEXT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-AMERICAS-00005",
       "groupId": "LHI-GRP-00008",
       "brandId": "LHI-BRD-00031",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
+      "sources": [
+        {
+          "url": "https://www.fourseasons.com/newopenings/",
+          "inspection": "PAGE_TEXT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-AMERICAS-00006",
       "groupId": "LHI-GRP-00008",
       "brandId": "LHI-BRD-00031",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
+      "sources": [
+        {
+          "url": "https://www.fourseasons.com/newopenings/",
+          "inspection": "PAGE_TEXT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-AMERICAS-00007",
       "groupId": "LHI-GRP-00010",
       "brandId": "LHI-BRD-00053",
-      "status": "PROVISIONAL",
-      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
       "portfolioEvidence": [
         {
           "url": "https://www.hilton.com/en/brands/",
@@ -22669,7 +22948,16 @@
           "inspection": "PAGE_TEXT",
           "snapshotNote": "網頁索引約四個月前擷取"
         }
-      ]
+      ],
+      "sources": [
+        {
+          "url": "https://stories.hilton.com/apac/releases/hilton-luxury-sets-the-stage-for-2027",
+          "inspection": "PAGE_TEXT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-AMERICAS-00008",
@@ -22738,8 +23026,17 @@
       "propertyId": "LHI-AMERICAS-00013",
       "groupId": "LHI-GRP-00010",
       "brandId": "LHI-BRD-00090",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
+      "sources": [
+        {
+          "url": "https://stories.hilton.com/releases/waldorf-astoria-hotels-resorts-to-debut-in-miami-beach",
+          "inspection": "PAGE_TEXT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-AMERICAS-00014",
@@ -22759,15 +23056,33 @@
       "propertyId": "LHI-AMERICAS-00016",
       "groupId": "LHI-GRP-00008",
       "brandId": "LHI-BRD-00031",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
+      "sources": [
+        {
+          "url": "https://www.fourseasons.com/newopenings/",
+          "inspection": "PAGE_TEXT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-AMERICAS-00017",
       "groupId": "LHI-GRP-00008",
       "brandId": "LHI-BRD-00031",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
+      "sources": [
+        {
+          "url": "https://www.fourseasons.com/newopenings/",
+          "inspection": "PAGE_TEXT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-AMERICAS-00018",
@@ -22930,15 +23245,33 @@
       "propertyId": "LHI-OCEANIA-00001",
       "groupId": "LHI-GRP-00010",
       "brandId": "LHI-BRD-00090",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
+      "sources": [
+        {
+          "url": "https://stories.hilton.com/apac/releases/hilton-luxury-sets-the-stage-for-2027",
+          "inspection": "PAGE_TEXT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-OCEANIA-00002",
       "groupId": "LHI-GRP-00010",
       "brandId": "LHI-BRD-00047",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference.",
+      "sources": [
+        {
+          "url": "https://stories.hilton.com/apac/releases/hilton-luxury-sets-the-stage-for-2027",
+          "inspection": "PAGE_TEXT",
+          "title": "Official named hotel announcement or opening list",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-OCEANIA-00003",
