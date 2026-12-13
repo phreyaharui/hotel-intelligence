@@ -950,7 +950,7 @@
       "name": "Alila",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": null,
+      "profile": "阿麗拉以自然環境及地方文化為住宿設計的重要基礎，旗下度假村與城市飯店結合建築特色、在地餐飲及體驗活動。品牌重視旅宿與周邊環境的關係，適合希望透過住宿深入認識目的地的旅客。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
@@ -968,7 +968,12 @@
       "lastVerified": "2026-12-13",
       "directoryEligible": true,
       "segment": "Luxury",
-      "openingCoverage": "TRACKED"
+      "openingCoverage": "TRACKED",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": null,
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
     },
     {
       "id": "LHI-BRD-00005",
@@ -1057,7 +1062,7 @@
       "name": "Andaz",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": null,
+      "profile": "安達仕以當代設計與目的地文化為核心，透過藝術、餐飲及公共空間呈現當地生活風格。品牌涵蓋城市飯店及度假村，著重較自然的服務方式與地方體驗，讓住客在住宿期間接觸不同城市或自然環境的特色。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
@@ -1075,7 +1080,12 @@
       "lastVerified": "2026-12-13",
       "directoryEligible": true,
       "segment": "Lifestyle",
-      "openingCoverage": "TRACKED"
+      "openingCoverage": "TRACKED",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": null,
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
     },
     {
       "id": "LHI-BRD-00008",
@@ -1855,7 +1865,7 @@
       "name": "Hyatt Regency",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": null,
+      "profile": "凱悅酒店是集團核心全服務住宿品牌之一，提供城市飯店、會議型住宿及度假村等不同形式。品牌著重商務與休閒客群的日常住宿需求，透過客房、餐飲及公共活動空間，讓旅客兼顧工作、交流及休息。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
@@ -1873,7 +1883,12 @@
       "lastVerified": "2026-12-13",
       "directoryEligible": true,
       "segment": "Classics",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
     },
     {
       "id": "LHI-BRD-00036",
@@ -2483,7 +2498,7 @@
       "name": "Park Hyatt",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": null,
+      "profile": "凱悅旗下奢華飯店品牌，以較私密的住宿環境、藝術收藏及細緻服務呈現目的地特色。旗下都市飯店及度假村重視建築設計、餐飲與個人化接待，與集團大型會議型飯店形成不同的住宿定位。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
@@ -2501,7 +2516,12 @@
       "lastVerified": "2026-12-13",
       "directoryEligible": true,
       "segment": "Luxury",
-      "openingCoverage": "TRACKED"
+      "openingCoverage": "TRACKED",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
     },
     {
       "id": "LHI-BRD-00059",
@@ -7283,7 +7303,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "以身心健康及休養為核心的度假旅宿品牌，透過運動、正念練習、飲食與水療等活動提供不同的休閒方式。住宿安排著重旅客自身的生活節奏與身心體驗，與一般以觀光行程為主的度假飯店有所區別。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Luxury",
@@ -7297,7 +7317,12 @@
           "note": "Official search excerpt; full page retrieval failed"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
     },
     {
       "id": "LHI-BRD-00196",
@@ -7308,7 +7333,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "以成人度假住宿為主要定位的高端全包式品牌，結合精緻餐飲、休閒設施及個人化接待，強調相對私密的住宿體驗。各館的全包服務內容及適用條件依實際飯店公告為準，不能單憑品牌名稱推定。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Luxury",
@@ -7322,7 +7347,12 @@
           "note": "Official search excerpt; full page retrieval failed"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": null,
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
     },
     {
       "id": "LHI-BRD-00197",
@@ -7333,7 +7363,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "凱悅旗下具獨立識別的奢華飯店集合，成員旅宿透過自身歷史、建築及地方文化建立住宿特色。各館保有不同設計與服務方式，藉共同品牌網絡提供國際住宿便利性，不代表所有成員均由凱悅直接持有。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Luxury",
@@ -7347,7 +7377,12 @@
           "note": "Official search excerpt; full page retrieval failed"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
     },
     {
       "id": "LHI-BRD-00198",
@@ -7358,7 +7393,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "源自美國精品飯店市場的生活風格品牌，透過當代室內設計、特色餐飲及社交空間呈現城市文化。旗下住宿兼顧商務及休閒需求，各館依所在地的建築及社區環境建立個別識別，並保有精品旅宿氛圍。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Lifestyle",
@@ -7372,7 +7407,12 @@
           "note": "Official search excerpt; full page retrieval failed"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
     },
     {
       "id": "LHI-BRD-00199",
@@ -7383,7 +7423,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "以鮮明設計、餐飲娛樂及創意文化為特色的生活風格旅宿品牌，從都市精品飯店拓展至不同休閒目的地。公共空間著重居民與旅客的交流，透過藝術活動、音樂及餐飲反映所在地的生活方式。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Lifestyle",
@@ -7397,7 +7437,12 @@
           "note": "Official search excerpt; full page retrieval failed"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
     },
     {
       "id": "LHI-BRD-00200",
@@ -7408,7 +7453,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "以設計及都市社交體驗為重點的生活風格飯店品牌，透過具特色的客房、餐飲場所及娛樂空間建立住宿識別。各館依所在城市的文化與建築環境發展不同主題，適合偏好城市探索及現代精品旅宿的客群。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Lifestyle",
@@ -7422,7 +7467,12 @@
           "note": "Official search excerpt; full page retrieval failed"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
     },
     {
       "id": "LHI-BRD-00201",
@@ -7433,7 +7483,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "延伸自標準酒店生活風格理念的住宿品牌，以較精簡的空間設計及街區文化建立不同於原有品牌的體驗。旅宿著重地方創意、藝術與日常社交，適合希望以飯店為據點深入探索城市生活的旅行客群。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Lifestyle",
@@ -7447,7 +7497,12 @@
           "note": "Official search excerpt; full page retrieval failed"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": null,
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
     },
     {
       "id": "LHI-BRD-00202",
@@ -7458,7 +7513,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "以成人旅客為主要對象的全包式生活風格度假品牌，結合住宿、餐飲、音樂、娛樂及社交活動。品牌偏重活力與交流氛圍，各地度假村依海濱環境及客群需求安排不同活動，與安靜休養型度假村形成區隔。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Lifestyle",
@@ -7472,7 +7527,12 @@
           "note": "Official search excerpt; full page retrieval failed"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": null,
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
     },
     {
       "id": "LHI-BRD-00203",
@@ -7483,7 +7543,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "源自美國精品飯店營運概念的生活風格住宿集合，以地方社區及個別飯店特色為重點。成員旅宿保留不同設計及經營故事，透過共同品牌網絡提供住宿服務，讓旅客接觸目的地的文化及街區生活。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Lifestyle",
@@ -7497,7 +7557,12 @@
           "note": "Official search excerpt; full page retrieval failed"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
     },
     {
       "id": "LHI-BRD-00204",
@@ -7508,7 +7573,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "源自美國精品旅宿市場的飯店品牌，著重建築設計、藝術、音樂及地方社區關係。旗下旅宿常以個別名稱與空間故事建立識別，透過公共區域及餐飲活動營造住客與居民交流的環境，保留不同據點的文化特色。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Lifestyle",
@@ -7522,7 +7587,12 @@
           "note": "Official search excerpt; full page retrieval failed"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
     },
     {
       "id": "LHI-BRD-00205",
@@ -7533,7 +7603,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "源自德國的都市生活風格住宿品牌，以地方社區及共享公共空間為特色。飯店結合工作、餐飲、休閒及文化活動，面向商務及休閒旅客，透過相對自在的住宿氛圍讓住客接觸所在地的城市生活與創意社群。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Lifestyle",
@@ -7547,7 +7617,12 @@
           "note": "Official search excerpt; full page retrieval failed"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "DE",
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
     },
     {
       "id": "LHI-BRD-00206",
@@ -7558,7 +7633,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "以身心休養及精品度假為主題的住宿品牌，透過水療、餐飲、自然環境及休閒服務提供相對寧靜的度假體驗。品牌列入凱悅全包式住宿體系，實際包含項目、活動安排與住宿條件依各度假村公布內容確認。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Inclusive Collection",
@@ -7572,7 +7647,12 @@
           "note": "Official search excerpt; full page retrieval failed"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": null,
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
     },
     {
       "id": "LHI-BRD-00207",
@@ -7583,7 +7663,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "凱悅旗下以家庭及不同年齡旅客為主要對象的全包式度假品牌，結合住宿、餐飲、泳池及多元休閒活動。各館依海濱或其他自然環境提供不同設施，適合希望將多數度假需求集中於同一旅宿的旅行客群。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Inclusive Collection",
@@ -7597,7 +7677,12 @@
           "note": "Official search excerpt; full page retrieval failed"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": null,
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
     },
     {
       "id": "LHI-BRD-00208",
@@ -7608,7 +7693,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "與凱悅吉瓦形成客群區隔的成人全包式度假住宿品牌，著重休閒、餐飲與相對安靜的度假環境。各度假村依目的地特色規劃水療、泳池及其他活動，住宿年齡限制與全包內容須以各館官方資訊為準。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Inclusive Collection",
@@ -7622,7 +7707,12 @@
           "note": "Official search excerpt; full page retrieval failed"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": null,
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
     },
     {
       "id": "LHI-BRD-00209",
@@ -7633,7 +7723,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "以成人旅客及伴侶度假需求為核心的全包式住宿品牌，透過海濱環境、餐飲、水療及休閒設施營造度假氛圍。旗下各館依所在地提供不同活動與住宿配置，適合希望在旅宿內完成主要餐飲及休閒安排的客群。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Inclusive Collection",
@@ -7647,7 +7737,12 @@
           "note": "Official search excerpt; full page retrieval failed"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": null,
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
     },
     {
       "id": "LHI-BRD-00210",
@@ -7658,7 +7753,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "面向家庭與不同年齡旅客的全包式度假品牌，將客房、餐飲及多種休閒活動結合於住宿體驗。度假村通常依所在環境規劃家庭娛樂、泳池與其他設施，實際包含服務及適用條件依個別飯店公告確認。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Inclusive Collection",
@@ -7672,7 +7767,12 @@
           "note": "Official search excerpt; full page retrieval failed"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": null,
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
     },
     {
       "id": "LHI-BRD-00211",
@@ -7683,7 +7783,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "凱悅全包式住宿體系中的成人度假品牌，著重較自在的休閒氛圍、社交活動及彈性度假體驗。品牌與傳統正式服務風格有所區隔，透過餐飲、公共空間及目的地文化安排適合現代休閒旅客的住宿選擇。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Inclusive Collection",
@@ -7697,7 +7797,12 @@
           "note": "Official search excerpt; full page retrieval failed"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": null,
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
     },
     {
       "id": "LHI-BRD-00212",
@@ -7708,7 +7813,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "起源於西班牙旅遊企業體系的度假住宿品牌，在加勒比海及其他休閒目的地發展全包式旅宿。旗下飯店依客群需求提供家庭、成人及不同度假體驗，將住宿、餐飲與休閒設施整合，實際分類依各館資訊確認。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Inclusive Collection",
@@ -7722,7 +7827,12 @@
           "note": "Official search excerpt; full page retrieval failed"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "ES",
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
     },
     {
       "id": "LHI-BRD-00213",
@@ -7733,7 +7843,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "源自西班牙度假住宿市場的飯店品牌，主要在海濱及休閒旅遊目的地提供住宿選擇。各館依家庭或成人客群需求配置餐飲、泳池及其他休閒設施，並納入凱悅全包式品牌體系，實際餐飲方案依飯店而異。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Inclusive Collection",
@@ -7747,7 +7857,12 @@
           "note": "Official search excerpt; full page retrieval failed"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "ES",
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
     },
     {
       "id": "LHI-BRD-00214",
@@ -7758,7 +7873,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "以家庭度假及住宿價值為重點的全包式度假品牌，提供結合餐飲、住宿及休閒活動的旅宿形式。各地度假村依自然環境與客群需求配置不同設施，主要服務希望以較簡單方式安排家庭休閒旅程的旅客。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Inclusive Collection",
@@ -7772,7 +7887,12 @@
           "note": "Official search excerpt; full page retrieval failed"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": null,
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
     },
     {
       "id": "LHI-BRD-00215",
@@ -7783,7 +7903,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "君悅是凱悅旗下全服務高端飯店品牌，重視具規模的公共空間、餐飲及會議活動設施。旗下旅宿涵蓋大型國際都市與度假目的地，透過地方建築及文化元素發展不同特色，兼顧商務團體和休閒住宿需求。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Classics",
@@ -7797,7 +7917,12 @@
           "note": "Official search excerpt; full page retrieval failed"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
     },
     {
       "id": "LHI-BRD-00216",
@@ -7808,7 +7933,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "以具地方特色的獨立飯店及度假旅宿為核心的凱悅住宿集合，成員保留自身歷史、名稱及目的地識別。旗下住宿可能包含都市精品飯店、自然度假村或其他旅宿形式，實際設施及營運關係須依各館資料判定。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Classics",
@@ -7822,7 +7947,12 @@
           "note": "Official search excerpt; full page retrieval failed"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
     },
     {
       "id": "LHI-BRD-00217",
@@ -7833,7 +7963,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "凱悅旗下以目的地探索為核心的住宿品牌，主要在便利的都市或旅遊據點發展飯店。透過在地餐飲、街區資訊及現代設計，讓住宿成為探索城市文化的出發點，面向重視位置與旅行自主性的商務及休閒客群。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Classics",
@@ -7847,7 +7977,12 @@
           "note": "Official search excerpt; full page retrieval failed"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
     },
     {
       "id": "LHI-BRD-00218",
@@ -7858,7 +7993,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "以度假會籍及休閒住宿為核心的旅宿體系，提供適合家庭及較長停留的套房、公寓或別墅式住宿。其會員安排與一般飯店訂房模式可能不同，百科著重介紹度假住宿形式，不將所有會員據點視為新建飯店。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Classics",
@@ -7872,7 +8007,12 @@
           "note": "Official search excerpt; full page retrieval failed"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
     },
     {
       "id": "LHI-BRD-00219",
@@ -7883,7 +8023,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "凱悅品牌以全服務住宿及基本旅宿品質為核心，旗下飯店依地點提供商務、休閒及餐飲設施。作為集團經典品牌體系的一員，其定位與君悅、凱悅酒店等品牌有所區別，個別飯店的服務及市場等級須逐館確認。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Classics",
@@ -7897,7 +8037,12 @@
           "note": "Official search excerpt; full page retrieval failed"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
     },
     {
       "id": "LHI-BRD-00220",
@@ -7908,7 +8053,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "以現代精選服務住宿及公共交流空間為特色的凱悅品牌，結合實用客房、餐飲及工作休憩場所。品牌著重地方社區與住宿便利性，讓旅客依自己的節奏安排旅行，適合偏好較自在服務模式的城市住宿客群。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Essentials",
@@ -7922,7 +8067,12 @@
           "note": "Official search excerpt; full page retrieval failed"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
     },
     {
       "id": "LHI-BRD-00221",
@@ -7933,7 +8083,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "以具地方識別的旅宿加入凱悅住宿網絡為核心的品牌概念，著重彈性經營及個別飯店特色。各館的實際定位、設計與服務配置可能有所不同，品牌百科保留其官方分類，個別住宿及開幕資格仍須逐案查證。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Essentials",
@@ -7947,7 +8097,12 @@
           "note": "Official search excerpt; full page retrieval failed"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": null,
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
     },
     {
       "id": "LHI-BRD-00222",
@@ -7958,7 +8113,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "以實用客房與精選服務模式回應商務及休閒旅行需求的住宿品牌，設計著重工作、休息與日常生活的便利性。透過相對簡化的服務配置及公共空間，提供適合短期出差、家庭及一般城市旅行的住宿選擇。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Essentials",
@@ -7972,7 +8127,12 @@
           "note": "Official search excerpt; full page retrieval failed"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
     },
     {
       "id": "LHI-BRD-00223",
@@ -7983,7 +8143,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "凱悅旗下以長住及公寓式生活機能為重點的住宿品牌，透過套房、廚房功能及共享設施回應較長期停留需求。主要服務商務派駐、家庭旅行及搬遷過渡客群，讓住客能在外地維持一定的日常生活自主性。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Essentials",
@@ -7997,7 +8157,12 @@
           "note": "Official search excerpt; full page retrieval failed"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
     },
     {
       "id": "LHI-BRD-00224",
@@ -8008,7 +8173,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "以較長期住宿需求為核心的精選服務品牌，著重實用的居住空間、基本廚房機能及相對精簡的營運模式。面向工作派駐與其他需要長時間停留的旅客，提供接近居家生活而有別於完整服務飯店的住宿選擇。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Essentials",
@@ -8022,7 +8187,12 @@
           "note": "Official search excerpt; full page retrieval failed"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
     },
     {
       "id": "LHI-BRD-00225",
@@ -8033,7 +8203,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "凱悅精選服務體系中的住宿品牌，著重基本住宿品質與有效率的營運配置，適合短期商務及休閒行程。品牌與大型全服務飯店的設施及服務模式有所區隔，具體客房、餐飲與公共設施仍依各地飯店公告確認。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Essentials",
@@ -8047,7 +8217,12 @@
           "note": "Official search excerpt; full page retrieval failed"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "US",
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
     },
     {
       "id": "LHI-BRD-00226",
@@ -8058,7 +8233,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "凱悅與中國旅宿企業合作發展的逸扉住宿品牌，主要回應當地城市商務及休閒市場需求。透過實用客房、現代設計與科技輔助服務，提供兼顧工作與休息的住宿選擇，並依地方旅客需求調整公共空間及餐飲配置。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Essentials",
@@ -8072,7 +8247,12 @@
           "note": "Official search excerpt; full page retrieval failed"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "PENDING",
+      "originCountry": null,
+      "originSources": [],
+      "proposedOriginCountry": "CN",
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
     },
     {
       "id": "LHI-BRD-00227",
