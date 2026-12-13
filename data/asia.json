@@ -260,16 +260,21 @@
       "新加坡",
       "W Hotels",
       "2028",
-      "年底 · 350間（投資人簡報估計）",
+      "年底 · 350間（CDLHT市場研究）",
       "https://investor.cdlht.com/newsroom/20261029_074215_J85_GEHKOONGEK6D29XE.2.pdf#page=19",
       ""
     ],
     "official": false,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "投資人簡報",
+        "https://investor.cdlht.com/newsroom/20261029_074215_J85_GEHKOONGEK6D29XE.2.pdf#page=19"
+      ]
+    ],
     "progress": "",
-    "risk": "",
-    "checked": "2026-12-12"
+    "risk": "投資人簡報非酒店品牌開幕承諾",
+    "checked": "2026-12-13"
   },
   {
     "row": [
@@ -602,16 +607,25 @@
       "未定",
       "Janu",
       "TBA",
-      "2027或之後",
-      "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+      "官方列未來目的地",
+      "https://www.janu.com/development/",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "開發案來源",
+        "https://www.janu.com/development/"
+      ],
+      [
+        "原追蹤來源",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12"
+    "checked": "2026-12-13"
   },
   {
     "row": [
@@ -781,17 +795,26 @@
       "中國大陸",
       "深圳",
       "Capella",
-      "TBA",
-      "2027或之後",
-      "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+      "2029",
+      "官方目標",
+      "https://capellahotels.com/en?campaign=msn",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "開發案來源",
+        "https://capellahotels.com/en?campaign=msn"
+      ],
+      [
+        "原追蹤來源",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12"
+    "checked": "2026-12-13"
   },
   {
     "row": [
@@ -881,16 +904,29 @@
       "成都",
       "Langham",
       "TBA",
-      "2027或之後",
-      "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+      "2021年合約；2024設計案",
+      "https://www.greateagle.com.hk/storage/photos/shares/finance-reports/e-2021%20Interim%20Results%20presentation%20%28R%29.pdf#page=18",
       ""
     ],
     "official": false,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "開發案來源",
+        "https://www.greateagle.com.hk/storage/photos/shares/finance-reports/e-2021%20Interim%20Results%20presentation%20%28R%29.pdf#page=18"
+      ],
+      [
+        "補充來源",
+        "https://en.yanghd.com/projects/detail/61/3"
+      ],
+      [
+        "原追蹤來源",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+      ]
+    ],
     "progress": "",
-    "risk": "",
-    "checked": "2026-12-12"
+    "risk": "舊合約，未找到近期品牌進度",
+    "checked": "2026-12-13"
   },
   {
     "row": [
@@ -1199,21 +1235,30 @@
   },
   {
     "row": [
-      "JW Marriott Phuket Chalong Bay",
+      "JW Marriott Phuket Chalong Bay Resort & Spa",
       "泰國",
       "普吉島",
       "JW Marriott",
       "2028",
       "Q1 · 165間",
-      "https://www.marriott.com/en-us/marriott-brands/portfolio/openings",
+      "https://www.marriott.com/marriott-brands/portfolio/openings",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "開發案來源",
+        "https://www.marriott.com/marriott-brands/portfolio/openings"
+      ],
+      [
+        "原追蹤來源",
+        "https://www.marriott.com/en-us/marriott-brands/portfolio/openings"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12"
+    "checked": "2026-12-13"
   },
   {
     "row": [
@@ -1223,15 +1268,24 @@
       "W",
       "2027",
       "Q3 · 526間",
-      "https://www.marriott.com/en-us/marriott-brands/portfolio/openings",
+      "https://www.marriott.com/marriott-brands/portfolio/openings",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "開發案來源",
+        "https://www.marriott.com/marriott-brands/portfolio/openings"
+      ],
+      [
+        "原追蹤來源",
+        "https://www.marriott.com/en-us/marriott-brands/portfolio/openings"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12"
+    "checked": "2026-12-13"
   },
   {
     "row": [
@@ -1343,16 +1397,25 @@
       "普吉島",
       "Ritz-Carlton",
       "2027",
-      "預計",
-      "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
+      "研究報告預估；原Westin改牌",
+      "https://www.assetworldcorp-th.com/en/newsroom/news-activities/590/awc-signs-agreement-with-marriott-international-to-launch-the-ritz-carlton-phuket-creating-a-new-benchmark-in-luxury-hospitality-on-the-island",
       "品牌轉換"
     ],
     "official": false,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "開發案來源",
+        "https://www.assetworldcorp-th.com/en/newsroom/news-activities/590/awc-signs-agreement-with-marriott-international-to-launch-the-ritz-carlton-phuket-creating-a-new-benchmark-in-luxury-hospitality-on-the-island"
+      ],
+      [
+        "原追蹤來源",
+        "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf"
+      ]
+    ],
     "progress": "",
-    "risk": "",
-    "checked": "2026-12-12"
+    "risk": "開幕日期待官方確認",
+    "checked": "2026-12-13"
   },
   {
     "row": [
@@ -1361,16 +1424,25 @@
       "曼谷",
       "Plaza Athénée",
       "2028",
-      "預計",
-      "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
-      ""
+      "研究報告預估",
+      "https://www.assetworldcorp-th.com/en/newsroom/news-activities/1119/awc-expands-awc-riverside-journey-with-thb-29-billion-new-luxury-destination-in-one-of-the-most-prime-locations-along-the-chao-phraya-river",
+      "歷史建築活化"
     ],
     "official": false,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "開發案來源",
+        "https://www.assetworldcorp-th.com/en/newsroom/news-activities/1119/awc-expands-awc-riverside-journey-with-thb-29-billion-new-luxury-destination-in-one-of-the-most-prime-locations-along-the-chao-phraya-river"
+      ],
+      [
+        "原追蹤來源",
+        "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf"
+      ]
+    ],
     "progress": "",
-    "risk": "",
-    "checked": "2026-12-12"
+    "risk": "開幕日期待官方確認",
+    "checked": "2026-12-13"
   },
   {
     "row": [
@@ -1379,16 +1451,25 @@
       "曼谷",
       "Okura",
       "2028",
-      "預計",
-      "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
+      "研究報告預估",
+      "https://www.assetworldcorp-th.com/en/newsroom/news-activities/874/awc-and-hotel-okura-announce-two-unique-projects-in-chiang-mai-and-bangkok-bridging-japanese-elegance-and-thai-heritage-strengthening-thailand-s-position-as-a-global-sustainable-tourism-destination",
       ""
     ],
     "official": false,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "開發案來源",
+        "https://www.assetworldcorp-th.com/en/newsroom/news-activities/874/awc-and-hotel-okura-announce-two-unique-projects-in-chiang-mai-and-bangkok-bridging-japanese-elegance-and-thai-heritage-strengthening-thailand-s-position-as-a-global-sustainable-tourism-destination"
+      ],
+      [
+        "原追蹤來源",
+        "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf"
+      ]
+    ],
     "progress": "",
-    "risk": "",
-    "checked": "2026-12-12"
+    "risk": "開幕日期待官方確認",
+    "checked": "2026-12-13"
   },
   {
     "row": [
@@ -1397,16 +1478,25 @@
       "清邁",
       "Okura",
       "2029",
-      "預計",
-      "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
+      "研究報告預估",
+      "https://www.assetworldcorp-th.com/en/newsroom/news-activities/874/awc-and-hotel-okura-announce-two-unique-projects-in-chiang-mai-and-bangkok-bridging-japanese-elegance-and-thai-heritage-strengthening-thailand-s-position-as-a-global-sustainable-tourism-destination",
       ""
     ],
     "official": false,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "開發案來源",
+        "https://www.assetworldcorp-th.com/en/newsroom/news-activities/874/awc-and-hotel-okura-announce-two-unique-projects-in-chiang-mai-and-bangkok-bridging-japanese-elegance-and-thai-heritage-strengthening-thailand-s-position-as-a-global-sustainable-tourism-destination"
+      ],
+      [
+        "原追蹤來源",
+        "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf"
+      ]
+    ],
     "progress": "",
-    "risk": "",
-    "checked": "2026-12-12"
+    "risk": "開幕日期待官方確認",
+    "checked": "2026-12-13"
   },
   {
     "row": [
@@ -1415,16 +1505,25 @@
       "芭達雅",
       "Banyan Tree",
       "2030",
-      "預計",
-      "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
+      "研究報告預估；2023年報原目標2027",
+      "https://hub.optiwise.io/storage/8/annual-report/2023/awc-one-report2023-en.pdf#page=79",
       ""
     ],
     "official": false,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "開發案來源",
+        "https://hub.optiwise.io/storage/8/annual-report/2023/awc-one-report2023-en.pdf#page=79"
+      ],
+      [
+        "原追蹤來源",
+        "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf"
+      ]
+    ],
     "progress": "",
-    "risk": "",
-    "checked": "2026-12-12"
+    "risk": "年報文字確認合約，頁面截圖未能取得；最新年份待官方確認",
+    "checked": "2026-12-13"
   },
   {
     "row": [
@@ -1433,16 +1532,25 @@
       "曼谷",
       "InterContinental",
       "2030",
-      "預計",
-      "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
+      "研究報告預估；官方確認管理合約",
+      "https://www.assetworldcorp-th.com/en/newsroom/news-activities/1145/awc-and-ihg-hotels-and-resorts-sign-management-agreement-for-ruby-in-bangkok-bringing-the-first-ruby-hotel-in-thailand-and-asia-pacific",
       ""
     ],
     "official": false,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "開發案來源",
+        "https://www.assetworldcorp-th.com/en/newsroom/news-activities/1145/awc-and-ihg-hotels-and-resorts-sign-management-agreement-for-ruby-in-bangkok-bringing-the-first-ruby-hotel-in-thailand-and-asia-pacific"
+      ],
+      [
+        "原追蹤來源",
+        "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf"
+      ]
+    ],
     "progress": "",
-    "risk": "",
-    "checked": "2026-12-12"
+    "risk": "開幕日期待官方確認",
+    "checked": "2026-12-13"
   },
   {
     "row": [
