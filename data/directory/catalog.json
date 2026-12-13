@@ -328,17 +328,36 @@
     },
     {
       "id": "LHI-GRP-00009",
-      "name": "Harilela Hotels",
-      "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "name": "Harilela Group",
+      "aliases": [
+        "Harilela Hotels"
+      ],
+      "verificationStatus": "VERIFIED",
+      "profile": "哈里萊拉家族於一九五九年建立香港旅宿投資與管理企業，業務涉及亞洲及其他國際市場。旗下哈里酒店於二〇二六年公布與洲際酒店集團的住宿集合合作協議，本站將企業持有、營運及品牌合作分別記錄。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://www.harilela.com/about-us/company-information/",
+          "title": "Harilela corporate history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-and-harilela-group-announce-the-haris-three-hotels-will-join-luxury-collection-brand-vignette-collection",
+          "title": "IHG agreement August 2026",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": []
     },
     {
       "id": "LHI-GRP-00010",
@@ -2033,12 +2052,14 @@
     },
     {
       "id": "LHI-GRP-00056",
-      "name": "SH Hotels & Resorts",
-      "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": "以不同設計理念及住宿定位發展高端旅宿的營運體系，旗下品牌涵蓋自然環境導向、精緻奢華與生活風格住宿。企業名稱及品牌關係可能隨發展策略調整，百科應保留歷史名稱並查證現行官方組合。",
-      "profileVerificationStatus": "PENDING",
+      "name": "Starwood Hotels",
+      "aliases": [
+        "SH Hotels & Resorts"
+      ],
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "原名艾斯艾尺酒店及度假村的營運企業於二〇二五年三月更名為星伍德酒店，旗下以自然永續、精緻奢華及生活風格等不同理念發展旅宿。此企業與先前由萬豪收購的喜達屋酒店集團並非同一住宿品牌體系。",
+      "profileVerificationStatus": "VERIFIED",
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
@@ -2046,35 +2067,76 @@
       "researchTargets": [
         "https://www.shhotelsandresorts.com/"
       ],
-      "sources": [],
-      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims."
+      "sources": [
+        {
+          "url": "https://www.starwoodhotels.com/our-company/our-brands",
+          "title": "Official current brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.starwoodhotels.com/press-release/sh-hotels-resorts-becomes-starwood-hotels-marking-decade-transformation-and-growth",
+          "title": "2025 company rename",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-GRP-00057",
       "name": "Imperial Hotel",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": "承襲日本近代國際旅宿歷史的飯店營運體系，以正式待客、餐飲及商務休閒住宿為主要特色。各館依不同城市與建築環境延續服務傳統，品牌百科介紹企業歷史與住宿理念，個別開發案仍須獨立查證。",
-      "profileVerificationStatus": "PENDING",
-      "originCountry": null,
-      "originSources": [],
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "日本帝國酒店於一八九〇年在東京開幕，肩負接待海外訪客的功能，由澀澤榮一及大倉喜八郎參與創建。其後發展多間住宿據點，延續日本近代國際旅宿的服務傳統，並將各館歷史與住宿背景分別保存。",
+      "profileVerificationStatus": "VERIFIED",
+      "originCountry": "JP",
+      "originSources": [
+        {
+          "url": "https://www.imperialhotel.co.jp/en/special/brand-story",
+          "title": "Imperial brand history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.imperialhotel.co.jp/en/company/overview",
+          "title": "Group hotel portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "proposedOriginCountry": "JP",
       "officialWebsite": "https://www.imperialhotel.co.jp/",
       "researchTargets": [
         "https://www.imperialhotel.co.jp/"
       ],
-      "sources": [],
-      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims."
+      "sources": [
+        {
+          "url": "https://www.imperialhotel.co.jp/en/special/brand-story",
+          "title": "Imperial brand history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.imperialhotel.co.jp/en/company/overview",
+          "title": "Group hotel portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-GRP-00058",
       "name": "Palace Hotel Group",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": "日本高端旅宿營運體系，以城市住宿、精緻餐飲及日本待客文化為重要發展背景。旗下飯店及相關住宿系列依所在地環境提供不同服務，品牌與個別飯店的實際營運關係及市場定位須依官方資料確認。",
-      "profileVerificationStatus": "PENDING",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "日本皇宮酒店公司官方列有皇宮酒店及禪提斯兩個住宿品牌，營運不同類型與風格的旅宿。其住宿體系包括東京及大阪等據點，透過不同品牌的服務及設計定位，讓商務與休閒旅客選擇適合的住宿體驗。",
+      "profileVerificationStatus": "VERIFIED",
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "JP",
@@ -2082,17 +2144,25 @@
       "researchTargets": [
         "https://www.palacehotel.co.jp/"
       ],
-      "sources": [],
-      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims."
+      "sources": [
+        {
+          "url": "https://www.palacehotel.co.jp/",
+          "title": "Official two-brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-GRP-00059",
       "name": "GHM",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": "以設計導向及目的地文化為特色的高端飯店管理體系，透過個別旅宿的建築、餐飲與自然環境呈現住宿特色。旗下品牌及管理合作可能涉及不同資產持有人，百科需區分飯店營運、品牌授權與法律所有權。",
-      "profileVerificationStatus": "PENDING",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "吉合睦酒店管理公司於一九九二年成立，以亞洲設計理念與個別目的地文化發展高端旅宿。旗下澈笛品牌自一九九五年普吉島飯店開幕起拓展至其他市場，集團著重各地歷史、傳統及自然環境的住宿表達。",
+      "profileVerificationStatus": "VERIFIED",
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
@@ -2100,8 +2170,22 @@
       "researchTargets": [
         "https://www.ghmhotels.com/"
       ],
-      "sources": [],
-      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims."
+      "sources": [
+        {
+          "url": "https://www.ghmhotels.com/en/about-ghm/company-profile/",
+          "title": "GHM history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ghmhotels.com/en/ghm30/",
+          "title": "Chedi history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-GRP-00060",
@@ -2143,10 +2227,10 @@
       "id": "LHI-GRP-00062",
       "name": "Singita",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": "以非洲自然環境與野生動物旅遊為核心的高端旅宿營運體系，透過不同自然保護區的住宿設施與導覽活動呈現目的地特色。品牌與自然保育及地方社區的實際關係須依官方資料確認，個別營地開幕另行查證。",
-      "profileVerificationStatus": "PENDING",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "辛吉塔自一九九三年開設首間非洲野生動物旅宿起發展自然保育及住宿事業，以地方社區與自然環境為重要理念。旗下旅宿與私人別墅分布於不同自然保護地區，各據點依環境特色提供休閒住宿與自然探索體驗。",
+      "profileVerificationStatus": "VERIFIED",
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
@@ -2154,17 +2238,25 @@
       "researchTargets": [
         "https://singita.com/"
       ],
-      "sources": [],
-      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims."
+      "sources": [
+        {
+          "url": "https://singita.com/about/",
+          "title": "Official conservation and hospitality history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-GRP-00063",
       "name": "&Beyond",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": "以自然旅遊及高端住宿體驗為重要業務的旅宿與旅行服務體系，旗下住宿涵蓋野生動物旅遊及自然環境中的特色旅宿。各據點依目的地安排不同活動及服務，百科僅將符合住宿資格的項目納入飯店追蹤。",
-      "profileVerificationStatus": "PENDING",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "此自然旅行企業於一九九一年成立，從野生動物旅宿事業發展至多地區的客製旅行服務，著重土地、野生動物及地方居民的照顧。本站將其直接營運或管理的住宿設施與旅行安排服務分開，避免將所有合作旅宿視為旗下飯店。",
+      "profileVerificationStatus": "VERIFIED",
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
@@ -2172,26 +2264,67 @@
       "researchTargets": [
         "https://www.andbeyond.com/"
       ],
-      "sources": [],
-      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims."
+      "sources": [
+        {
+          "url": "https://www.andbeyond.com/our-dream/",
+          "title": "Official 1991 foundation and hospitality mission",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.andbeyond.com/our-dream/history/",
+          "title": "Official history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-GRP-00064",
       "name": "Wilderness",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": "以非洲自然景觀及野生動物旅遊為重要特色的旅宿與旅行服務體系，旗下營地及山林住宿依不同自然環境發展個別體驗。其保育計畫、營運權利與實際旅宿開幕資料應分開查證，不以品牌名稱推定住宿等級。",
-      "profileVerificationStatus": "PENDING",
-      "originCountry": null,
-      "originSources": [],
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "荒野旅行企業源於一九八三年波札那的自然導覽事業，逐步發展保育及高端住宿網絡。旗下營地位於不同非洲自然環境，另有航空與旅行相關企業，本站將實際住宿事業與其他旅遊服務分開記錄。",
+      "profileVerificationStatus": "VERIFIED",
+      "originCountry": "BW",
+      "originSources": [
+        {
+          "url": "https://www.wildernessdestinations.com/about/our-story",
+          "title": "Official Botswana founding history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.wildernessdestinations.com/camps",
+          "title": "Official safari camp portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "proposedOriginCountry": null,
       "officialWebsite": "https://www.wildernessdestinations.com/",
       "researchTargets": [
         "https://www.wildernessdestinations.com/"
       ],
-      "sources": [],
-      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims."
+      "sources": [
+        {
+          "url": "https://www.wildernessdestinations.com/about/our-story",
+          "title": "Official Botswana founding history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.wildernessdestinations.com/camps",
+          "title": "Official safari camp portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
+      "lastVerified": "2026-12-13"
     }
   ],
   "brands": [
@@ -2199,15 +2332,33 @@
       "id": "LHI-BRD-00001",
       "name": "1 Hotels",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "以自然環境與永續理念為核心的住宿品牌，透過設計及旅宿營運呈現與自然的連結。其住宿系列為星伍德酒店旗下不同理念之一，與集團水晶工藝導向的奢華酒店及生活風格品牌形成不同的市場識別。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://www.starwoodhotels.com/our-company/our-brands",
+          "title": "Official current brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.starwoodhotels.com/press-release/sh-hotels-resorts-becomes-starwood-hotels-marking-decade-transformation-and-growth",
+          "title": "2025 company rename",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "openingCoverage": "PENDING"
     },
     {
       "id": "LHI-BRD-00002",
@@ -2471,15 +2622,33 @@
       "id": "LHI-BRD-00011",
       "name": "Baccarat",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "承襲法國巴卡拉水晶工藝的奢華住宿品牌，以精緻設計及細節服務呈現其住宿理念。旗下旅宿將水晶品牌的文化識別延伸至酒店體驗，與集團其他自然環境及生活風格住宿系列分別建立自身定位。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://www.starwoodhotels.com/our-company/our-brands",
+          "title": "Official current brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.starwoodhotels.com/press-release/sh-hotels-resorts-becomes-starwood-hotels-marking-decade-transformation-and-growth",
+          "title": "2025 company rename",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "openingCoverage": "PENDING"
     },
     {
       "id": "LHI-BRD-00012",
@@ -2742,15 +2911,33 @@
       "id": "LHI-BRD-00019",
       "name": "Chedi",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "澈笛品牌於一九九五年以普吉島首間飯店建立住宿識別，強調寧靜環境與亞洲設計理念，並依不同目的地的文化與自然條件呈現各館特色。品牌其後拓展至亞洲以外市場，延續相對私密的高端住宿體驗。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://www.ghmhotels.com/en/about-ghm/company-profile/",
+          "title": "GHM history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ghmhotels.com/en/ghm30/",
+          "title": "Chedi history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "openingCoverage": "PENDING"
     },
     {
       "id": "LHI-BRD-00020",
@@ -4442,15 +4629,27 @@
       "id": "LHI-BRD-00073",
       "name": "Singita",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "辛吉塔以非洲自然環境中的奢華旅宿為核心，自一九九三年首間旅宿開幕以來，將住宿服務與自然保育及社區發展理念結合。旗下山林旅宿與私人別墅依不同地點提供自然探索體驗，並保有各自住宿識別。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://singita.com/about/",
+          "title": "Official conservation and hospitality history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "openingCoverage": "PENDING"
     },
     {
       "id": "LHI-BRD-00074",
@@ -4552,15 +4751,33 @@
       "id": "LHI-BRD-00077",
       "name": "The Hari",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "哈里酒店是哈里萊拉集團的住宿系列，二〇二六年八月公布三間飯店加入洲際旗下雋選集合的合作協議。各館實際加入時間與品牌安排仍須依個別官方公告確認，不將簽約日期視為所有飯店已完成品牌轉換。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://www.harilela.com/about-us/company-information/",
+          "title": "Harilela corporate history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-and-harilela-group-announce-the-haris-three-hotels-will-join-luxury-collection-brand-vignette-collection",
+          "title": "IHG agreement August 2026",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "openingCoverage": "PENDING"
     },
     {
       "id": "LHI-BRD-00078",
@@ -12711,46 +12928,85 @@
       "id": "LHI-BRD-00301",
       "name": "Treehouse Hotels",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "星伍德酒店旗下以自在氛圍及生活風格為特色的住宿品牌，與集團其他奢華及自然環境導向的住宿系列共同構成多元旅宿體系。品牌著重不同於傳統正式酒店的住宿風格，各館設計與設施依官方資料確認。",
       "originCountry": null,
       "originSources": [],
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://www.starwoodhotels.com/our-company/our-brands",
+          "title": "Official current brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.starwoodhotels.com/press-release/sh-hotels-resorts-becomes-starwood-hotels-marking-decade-transformation-and-growth",
+          "title": "2025 company rename",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://www.shhotelsandresorts.com/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00302",
       "name": "Imperial Hotel",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "帝國酒店的品牌歷史可追溯至一八九〇年東京飯店的創立，當時以接待海外訪客為重要任務。住宿事業其後拓展至不同日本目的地，旗下各館延續待客傳統與自身地方歷史，呈現日本近代飯店文化的發展。",
       "originCountry": null,
       "originSources": [],
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://www.imperialhotel.co.jp/en/special/brand-story",
+          "title": "Imperial brand history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.imperialhotel.co.jp/en/company/overview",
+          "title": "Group hotel portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://www.imperialhotel.co.jp/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00303",
       "name": "Palace Hotel",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "皇宮酒店是日本皇宮酒店公司旗下的住宿系列，以東京皇宮酒店等據點呈現品牌的住宿識別。與同集團禪提斯品牌分開營運及定位，個別旅宿的餐飲、設計與服務內容依各館官方資料介紹，不以企業名稱推定所有成員星級。",
       "originCountry": null,
       "originSources": [],
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://www.palacehotel.co.jp/",
+          "title": "Official two-brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://www.palacehotel.co.jp/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00304",
@@ -12771,31 +13027,61 @@
       "id": "LHI-BRD-00305",
       "name": "&Beyond",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "以自然旅行及高端山林旅宿為核心的住宿系列，源自一九九一年成立的旅遊企業，將野生動物探索及地方保育理念融入旅程。其住宿設施與一般客製行程所使用的合作飯店須區分，個別營運關係依官方資料確認。",
       "originCountry": null,
       "originSources": [],
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://www.andbeyond.com/our-dream/",
+          "title": "Official 1991 foundation and hospitality mission",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.andbeyond.com/our-dream/history/",
+          "title": "Official history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://www.andbeyond.com/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00306",
       "name": "Wilderness",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "荒野住宿系列承襲一九八三年波札那自然旅行事業的歷史，透過不同自然保護區的營地及山林旅宿提供高端度假體驗。各營地依所在地景觀與野生動物環境發展個別特色，並結合企業自然保育理念。",
       "originCountry": null,
       "originSources": [],
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://www.wildernessdestinations.com/about/our-story",
+          "title": "Official Botswana founding history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.wildernessdestinations.com/camps",
+          "title": "Official safari camp portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://www.wildernessdestinations.com/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00307",
@@ -13232,6 +13518,54 @@
         {
           "url": "https://www.evokcollection.com/the-best-hotel-booking-service-for-luxury-stays/",
           "title": "Since 2014 and hotel list",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "openingCoverage": "PENDING"
+    },
+    {
+      "id": "LHI-BRD-00320",
+      "name": "SH Collection",
+      "aliases": [],
+      "profile": "星伍德酒店旗下保留個別旅宿特色的酒店集合，各館透過自身設計及文化背景建立住宿識別，並由共同酒店營運體系提供支持。此集合與集團其他具統一品牌理念的住宿系列分開介紹，不將成員名稱視為獨立連鎖品牌。",
+      "verificationStatus": "VERIFIED",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "sources": [
+        {
+          "url": "https://www.starwoodhotels.com/our-company/our-brands",
+          "title": "Official current brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.starwoodhotels.com/press-release/sh-hotels-resorts-becomes-starwood-hotels-marking-decade-transformation-and-growth",
+          "title": "2025 company rename",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "openingCoverage": "PENDING"
+    },
+    {
+      "id": "LHI-BRD-00321",
+      "name": "Zentis",
+      "aliases": [],
+      "profile": "禪提斯是日本皇宮酒店公司旗下的另一住宿品牌，官方目錄列有大阪堂島濱據點。品牌與集團皇宮酒店系列分別建立住宿風格，旅客可依目的地及需求選擇不同旅宿，個別飯店的服務設施與市場定位須依官方資料確認。",
+      "verificationStatus": "VERIFIED",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "sources": [
+        {
+          "url": "https://www.palacehotel.co.jp/",
+          "title": "Official two-brand portfolio",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
@@ -18271,8 +18605,21 @@
       "fromId": "LHI-GRP-00056",
       "toId": "LHI-BRD-00001",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.starwoodhotels.com/our-company/our-brands",
+          "title": "Official current brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.starwoodhotels.com/press-release/sh-hotels-resorts-becomes-starwood-hotels-marking-decade-transformation-and-growth",
+          "title": "2025 company rename",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.shhotelsandresorts.com/"
       ],
@@ -18283,8 +18630,21 @@
       "fromId": "LHI-GRP-00056",
       "toId": "LHI-BRD-00011",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.starwoodhotels.com/our-company/our-brands",
+          "title": "Official current brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.starwoodhotels.com/press-release/sh-hotels-resorts-becomes-starwood-hotels-marking-decade-transformation-and-growth",
+          "title": "2025 company rename",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.shhotelsandresorts.com/"
       ],
@@ -18295,8 +18655,21 @@
       "fromId": "LHI-GRP-00056",
       "toId": "LHI-BRD-00301",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.starwoodhotels.com/our-company/our-brands",
+          "title": "Official current brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.starwoodhotels.com/press-release/sh-hotels-resorts-becomes-starwood-hotels-marking-decade-transformation-and-growth",
+          "title": "2025 company rename",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.shhotelsandresorts.com/"
       ],
@@ -18307,8 +18680,21 @@
       "fromId": "LHI-GRP-00057",
       "toId": "LHI-BRD-00302",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.imperialhotel.co.jp/en/special/brand-story",
+          "title": "Imperial brand history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.imperialhotel.co.jp/en/company/overview",
+          "title": "Group hotel portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.imperialhotel.co.jp/"
       ],
@@ -18319,8 +18705,15 @@
       "fromId": "LHI-GRP-00058",
       "toId": "LHI-BRD-00303",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.palacehotel.co.jp/",
+          "title": "Official two-brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.palacehotel.co.jp/"
       ],
@@ -18331,8 +18724,21 @@
       "fromId": "LHI-GRP-00059",
       "toId": "LHI-BRD-00019",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.ghmhotels.com/en/about-ghm/company-profile/",
+          "title": "GHM history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ghmhotels.com/en/ghm30/",
+          "title": "Chedi history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.ghmhotels.com/"
       ],
@@ -18367,8 +18773,15 @@
       "fromId": "LHI-GRP-00062",
       "toId": "LHI-BRD-00073",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://singita.com/about/",
+          "title": "Official conservation and hospitality history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://singita.com/"
       ],
@@ -18379,8 +18792,21 @@
       "fromId": "LHI-GRP-00063",
       "toId": "LHI-BRD-00305",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.andbeyond.com/our-dream/",
+          "title": "Official 1991 foundation and hospitality mission",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.andbeyond.com/our-dream/history/",
+          "title": "Official history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.andbeyond.com/"
       ],
@@ -18391,8 +18817,21 @@
       "fromId": "LHI-GRP-00064",
       "toId": "LHI-BRD-00306",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.wildernessdestinations.com/about/our-story",
+          "title": "Official Botswana founding history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.wildernessdestinations.com/camps",
+          "title": "Official safari camp portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.wildernessdestinations.com/"
       ],
@@ -18762,6 +19201,66 @@
         {
           "url": "https://www.evokcollection.com/the-best-hotel-booking-service-for-luxury-stays/",
           "title": "Since 2014 and hotel list",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "fromId": "LHI-GRP-00056",
+      "toId": "LHI-BRD-00320",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.starwoodhotels.com/our-company/our-brands",
+          "title": "Official current brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.starwoodhotels.com/press-release/sh-hotels-resorts-becomes-starwood-hotels-marking-decade-transformation-and-growth",
+          "title": "2025 company rename",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "fromId": "LHI-GRP-00058",
+      "toId": "LHI-BRD-00321",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.palacehotel.co.jp/",
+          "title": "Official two-brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "fromId": "LHI-GRP-00009",
+      "toId": "LHI-BRD-00077",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.harilela.com/about-us/company-information/",
+          "title": "Harilela corporate history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-and-harilela-group-announce-the-haris-three-hotels-will-join-luxury-collection-brand-vignette-collection",
+          "title": "IHG agreement August 2026",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
