@@ -587,19 +587,24 @@
     "row": [
       "Six Senses Quexigal Palace",
       "西班牙",
-      "馬德里近郊",
+      "Cebreros",
       "Six Senses",
       "2027",
-      "春季 · 61間",
-      "https://jameshenri.com/hotels/openings/",
+      "春季 · 61間（原媒體資料）",
+      "https://www.sixsenses.com/en/corporate/media-center/press-releases/2026/new-openings-in-2027/",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://jameshenri.com/hotels/openings/"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "卡斯提亞-雷昂自治區"
   },
   {
@@ -1363,5 +1368,165 @@
     "risk": "",
     "checked": "2026-12-13",
     "formerName": "Gellért Hotel"
+  },
+  {
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "工程承包商公告",
+        "https://ekter.gr/en/signing-of-the-second-amending-agreement-for-the-project-infinity-six-senses-porto-heli/"
+      ]
+    ],
+    "progress": "工程承包商公布第二次修訂工程合約，將既有飯店改建為五星級度假村。",
+    "risk": "",
+    "checked": "2026-12-13",
+    "row": [
+      "Six Senses Porto Heli",
+      "希臘",
+      "Porto Heli",
+      "Six Senses",
+      "2028",
+      "工程預計2028年3月前分階段完成",
+      "https://www.sixsenses.com/en/new-openings/porto-heli/",
+      "品牌轉換"
+    ],
+    "adminDivision1": "伯羅奔尼撒大區",
+    "formerName": "Costa Perla Hotel"
+  },
+  {
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "2025-11-10 正式公布簽約及2029年目標，2026-11集團再度確認開發案；確切行政區待查。",
+    "risk": "",
+    "checked": "2026-12-13",
+    "row": [
+      "Waldorf Astoria Scarlet Bay",
+      "希臘",
+      "伯羅奔尼撒半島",
+      "Waldorf Astoria",
+      "2029",
+      "121間客房及套房，另有13棟品牌住宅別墅",
+      "https://stories.hilton.com/releases/waldorf-astoria-greece-peloponnese-scarlet-bay",
+      ""
+    ],
+    "adminDivision1": ""
+  },
+  {
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "品牌未來開幕名單",
+        "https://www.1hotels.com/index.php/sprouting-soon"
+      ]
+    ],
+    "progress": "開發商確認五星級飯店為2029年整體度假村開發計畫的一部分。",
+    "risk": "",
+    "checked": "2026-12-13",
+    "row": [
+      "1 Hotel & Homes Elounda Hills",
+      "希臘",
+      "Elounda",
+      "1 Hotels",
+      "2029",
+      "開發商公布目標年",
+      "https://eloundahills.gr/resort/",
+      ""
+    ],
+    "adminDivision1": "克里特大區"
+  },
+  {
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "原飯店翻修公告",
+        "https://waldhaus-flims.ch/"
+      ],
+      [
+        "瑞士產業媒體",
+        "https://www.htr.ch/edition-francaise/article/hotellerie/waldhaus-flims-eroeffnet-unter-dachmarke-hilton-47099"
+      ]
+    ],
+    "progress": "飯店停業整修，Hilton公布2027年5月重開；前身為五星級飯店，重開後正式評級待確認。",
+    "risk": "",
+    "checked": "2026-12-13",
+    "row": [
+      "Waldhaus Flims Grand Resort & Spa, Curio Collection by Hilton",
+      "瑞士",
+      "Flims",
+      "Curio Collection",
+      "2027",
+      "5月",
+      "https://www.hilton.com/en/hotels/zrhwfqq-waldhaus-flims-grand-resort-and-spa/hotel-location/",
+      "品牌轉換"
+    ],
+    "adminDivision1": "格勞賓登州",
+    "formerName": "Waldhaus Flims Wellness Resort & Spa",
+    "bookingStatus": "尚未接受訂房（品牌官網）"
+  },
+  {
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "品牌公布海岸度假村及品牌住宅計畫。",
+    "risk": "",
+    "checked": "2026-12-13",
+    "row": [
+      "Janu Montenegro",
+      "蒙特內哥羅",
+      "亞得里亞海沿岸",
+      "Janu",
+      "TBA",
+      "具體地點及日期待確認",
+      "https://www.janu.com/destinations/",
+      ""
+    ],
+    "adminDivision1": ""
+  },
+  {
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "品牌列入未來開發市場。",
+    "risk": "",
+    "checked": "2026-12-13",
+    "row": [
+      "Janu Portugal",
+      "葡萄牙",
+      "未定",
+      "Janu",
+      "TBA",
+      "具體地點及日期待確認",
+      "https://www.janu.com/development/",
+      ""
+    ],
+    "adminDivision1": ""
+  },
+  {
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "品牌開發計畫",
+        "https://www.anantara.com/en/new-projects"
+      ]
+    ],
+    "progress": "Minor Hotels列為2027年開幕，改建16世紀修道院。",
+    "risk": "",
+    "checked": "2026-12-13",
+    "row": [
+      "Anantara Royal Vila Viçosa Resort",
+      "葡萄牙",
+      "Vila Viçosa",
+      "Anantara",
+      "2027",
+      "未定",
+      "https://www.minorhotels.com/en/upcoming-openings",
+      "歷史建築改建"
+    ],
+    "adminDivision1": "埃武拉區"
   }
 ]
