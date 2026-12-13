@@ -78,7 +78,7 @@
     "group": "Hilton",
     "groupVerification": "PENDING",
     "propertyType": null,
-    "openingKind": null,
+    "openingKind": "REBRAND",
     "openingYear": 2027,
     "timing": "Hilton開幕展望列2027 Q3",
     "sources": [
@@ -116,6 +116,11 @@
         "event": "SOURCE_REVIEW",
         "previousYear": 2027,
         "reason": "Hilton開幕展望列2027 Q3"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "FORMER_NAME_VERIFIED",
+        "reason": "Brand announcement identifies predecessor; opening verification unchanged"
       }
     ],
     "legacy": {
@@ -135,7 +140,10 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
-    }
+    },
+    "formerName": "The Imperial Hotel (originally Palazzo Versace)",
+    "formerSource": "https://stories.hilton.com/apac/releases/lxr-hotels-resorts-debuts-in-australia-new-signing-in-south-east-queensland",
+    "formerNameVerified": true
   },
   {
     "id": "LHI-OCEANIA-00003",
