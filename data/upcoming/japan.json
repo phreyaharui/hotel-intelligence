@@ -903,7 +903,8 @@
         "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2025/setting-the-standard-ihg-announces-first-regent-in-a-japan-resort-location",
         "classification": "OFFICIAL",
         "verified": true,
-        "checked": "2026-12-12"
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -912,15 +913,21 @@
     "dates": {
       "migrated": null,
       "firstRecorded": "2026-12-12",
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "FIRST_RECORDED",
         "reason": "IHG官方公告"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "reason": "重新讀取品牌簽約公告全文，預計年度2028"
       }
     ],
     "legacy": null
@@ -943,7 +950,8 @@
         "url": "https://stories.hilton.com/releases/hilton-to-expand-luxury-portfolio-in-japan-with-conrad-yokohama",
         "classification": "OFFICIAL",
         "verified": true,
-        "checked": "2026-12-12"
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -952,15 +960,21 @@
     "dates": {
       "migrated": null,
       "firstRecorded": "2026-12-12",
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "FIRST_RECORDED",
         "reason": "品牌官方公告"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "reason": "重新讀取品牌簽約公告全文，預計年度2027"
       }
     ],
     "legacy": null
@@ -983,7 +997,8 @@
         "url": "https://press.accor.com/raffles-hotels-amp-resorts-to-bring-its-legendary-service-and-enchanted-glamour-to-tokyo/?lang=eng",
         "classification": "OFFICIAL",
         "verified": true,
-        "checked": "2026-12-12"
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -992,15 +1007,21 @@
     "dates": {
       "migrated": null,
       "firstRecorded": "2026-12-12",
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "FIRST_RECORDED",
         "reason": "品牌官方公告"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "reason": "重新讀取品牌簽約公告全文，預計年度2028"
       }
     ],
     "legacy": null
@@ -1020,16 +1041,17 @@
     "timing": "品牌公告預計2029年；實際開幕待確認",
     "sources": [
       {
-        "url": "https://newsroom.hyatt.com/2024-08-20-Hyatt-Announces-Plans-for-Park-Hyatt-Sapporo",
+        "url": "https://newsroom.hyatt.com/1-26-2026-RecordPipeline",
         "classification": "OFFICIAL",
         "verified": true,
         "checked": "2026-12-12"
       },
       {
-        "url": "https://newsroom.hyatt.com/1-26-2026-RecordPipeline",
+        "url": "https://newsroom.hyatt.com/2024-08-20-Hyatt-Announces-Plans-for-Park-Hyatt-Sapporo",
         "classification": "OFFICIAL",
         "verified": true,
-        "checked": "2026-12-12"
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -1038,15 +1060,21 @@
     "dates": {
       "migrated": null,
       "firstRecorded": "2026-12-12",
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "FIRST_RECORDED",
         "reason": "品牌官方公告"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "reason": "重新讀取品牌簽約公告全文，預計年度2029"
       }
     ],
     "legacy": null
@@ -1069,7 +1097,8 @@
         "url": "https://stories.hilton.com/releases/hilton-luxury-growth-in-japan-signing-of-conrad-kobe",
         "classification": "OFFICIAL",
         "verified": true,
-        "checked": "2026-12-12"
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -1078,15 +1107,21 @@
     "dates": {
       "migrated": null,
       "firstRecorded": "2026-12-12",
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "FIRST_RECORDED",
         "reason": "品牌官方公告"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "reason": "重新讀取品牌簽約公告全文，預計年度2030"
       }
     ],
     "legacy": null
