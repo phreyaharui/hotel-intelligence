@@ -1592,28 +1592,68 @@
       "id": "LHI-GRP-00046",
       "name": "Sacher Hotels",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": "以奧地利歷史旅宿及餐飲文化為重要特色的飯店營運體系，透過各館的建築、藝術與地方歷史呈現個別住宿體驗。品牌保留傳統待客理念與具辨識度的餐飲文化，服務重視歷史傳承的高端旅行客群。",
-      "profileVerificationStatus": "PENDING",
-      "originCountry": null,
-      "originSources": [],
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "薩赫酒店源於愛德華薩赫在維也納創立的奢華飯店，後續事業擴展至薩爾斯堡。兩地飯店延續家族經營傳統，透過各自的歷史建築、餐飲文化與待客服務，保留奧地利經典旅宿的文化識別。",
+      "profileVerificationStatus": "VERIFIED",
+      "originCountry": "AT",
+      "originSources": [
+        {
+          "url": "https://www.sacher.com/en/world-of-sacher/sacher-history/",
+          "title": "Official Sacher history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.sacher.com/en/world-of-sacher/sacher-family/",
+          "title": "Family-run Vienna and Salzburg hotels",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.sacher.com/en/sacher-vienna-150-years/",
+          "title": "150-year anniversary",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "proposedOriginCountry": "AT",
       "officialWebsite": "https://www.sacher.com/",
       "researchTargets": [
         "https://www.sacher.com/"
       ],
-      "sources": [],
-      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims."
+      "sources": [
+        {
+          "url": "https://www.sacher.com/en/world-of-sacher/sacher-history/",
+          "title": "Official Sacher history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.sacher.com/en/world-of-sacher/sacher-family/",
+          "title": "Family-run Vienna and Salzburg hotels",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.sacher.com/en/sacher-vienna-150-years/",
+          "title": "150-year anniversary",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
+      "foundingYear": 1876,
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-GRP-00047",
       "name": "Bürgenstock Collection",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": "以瑞士奢華旅宿及自然景觀為重要特色的飯店集合，住宿形式涵蓋山岳度假與都市高端飯店。各館保留不同歷史、設計及休閒服務，透過共同營運或行銷體系發展旅宿體驗，具體關係仍須獨立查證。",
-      "profileVerificationStatus": "PENDING",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "布爾根施托克酒店集合以瑞士山岳度假村及城市高端住宿為重要事業，官方目錄包含盧塞恩湖畔度假村、伯恩及洛桑酒店，亦列有倫敦據點。各館保留自己的名稱與旅宿識別，集合涵蓋飯店及住宅相關業務。",
+      "profileVerificationStatus": "VERIFIED",
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "CH",
@@ -1621,71 +1661,176 @@
       "researchTargets": [
         "https://burgenstockcollection.com/"
       ],
-      "sources": [],
-      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims."
+      "sources": [
+        {
+          "url": "https://burgenstockcollection.com/en/hotels-and-destinations",
+          "title": "Official hotels and destinations",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://burgenstockresort.com/en/about",
+          "title": "Swiss hotel group",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://burgenstockcollection.com/en",
+          "title": "Current portfolio including London",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
+      "foundingYear": null,
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-GRP-00048",
       "name": "Firmdale Hotels",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": "以具鮮明室內設計及個別識別的城市精品飯店為核心的旅宿集團，透過藝術、餐飲及公共交流空間呈現不同住宿風格。各館保留自身名稱及所在街區文化，提供有別於統一裝潢連鎖飯店的高端住宿。",
-      "profileVerificationStatus": "PENDING",
-      "originCountry": null,
-      "originSources": [],
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "由提姆與凱特肯普夫婦於一九八五年開設倫敦多塞特廣場酒店起步，逐步發展至倫敦與紐約。集團以個別旅宿的室內設計、餐飲與文化活動為特色，使不同飯店與各自所在地的街區生活產生連結。",
+      "profileVerificationStatus": "VERIFIED",
+      "originCountry": "GB",
+      "originSources": [
+        {
+          "url": "https://www.firmdalehotels.com/the-firmdale-journal/celebrating-40-years-of-firmdale",
+          "title": "First London hotel in 1985",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.firmdalehotels.com/about-firmdale-hotels",
+          "title": "Official group profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "proposedOriginCountry": "GB",
       "officialWebsite": "https://www.firmdalehotels.com/",
       "researchTargets": [
         "https://www.firmdalehotels.com/"
       ],
-      "sources": [],
-      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims."
+      "sources": [
+        {
+          "url": "https://www.firmdalehotels.com/the-firmdale-journal/celebrating-40-years-of-firmdale",
+          "title": "First London hotel in 1985",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.firmdalehotels.com/about-firmdale-hotels",
+          "title": "Official group profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
+      "foundingYear": 1985,
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-GRP-00049",
       "name": "Red Carnation Hotel Collection",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": "以個人化服務、歷史建築及具地方識別的旅宿為核心的飯店集合，各館依目的地文化及自身故事發展住宿特色。旗下飯店透過共同經營理念提供高端住宿服務，並保留個別飯店名稱及設計風格。",
-      "profileVerificationStatus": "PENDING",
-      "originCountry": null,
-      "originSources": [],
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "托爾曼家族具有南非餐旅事業背景，一九八四年於倫敦開設首間紅康乃馨酒店，逐步形成國際旅宿集合。集團延續家族式待客理念，各間飯店保留自身建築、地方歷史及設計特色，並發展具個別文化識別的住宿體驗。",
+      "profileVerificationStatus": "VERIFIED",
+      "originCountry": "GB",
+      "originSources": [
+        {
+          "url": "https://redcarnationhotels.com/our-hotels",
+          "title": "First branded hotel in London",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://redcarnationhotels.com/our-story",
+          "title": "Tollman family heritage",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://redcarnationhotels.com/our-story/our-differences",
+          "title": "Individual hotel design",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "proposedOriginCountry": null,
       "officialWebsite": "https://redcarnationhotels.com/",
       "researchTargets": [
         "https://redcarnationhotels.com/"
       ],
-      "sources": [],
-      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims."
+      "sources": [
+        {
+          "url": "https://redcarnationhotels.com/our-hotels",
+          "title": "First branded hotel in London",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://redcarnationhotels.com/our-story",
+          "title": "Tollman family heritage",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://redcarnationhotels.com/our-story/our-differences",
+          "title": "Individual hotel design",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
+      "foundingYear": 1984,
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-GRP-00050",
       "name": "Airelles",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": "以法國歷史建築、山岳及休閒目的地為重要住宿背景的高端旅宿體系，透過個別飯店的歷史文化、室內設計及餐飲呈現住宿特色。旗下旅宿保留獨立識別，重視個人化接待與具地方特色的度假安排。",
-      "profileVerificationStatus": "PENDING",
-      "originCountry": null,
-      "originSources": [],
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "艾瑞爾斯的旅宿歷史可追溯至一九八八年開幕的法國高雪維爾酒店，現以具有歷史特色的住宿地點為重要發展方向。其企業品牌以個別旅宿的歷史文化及場所特色為核心，保留不同飯店的獨立住宿識別。",
+      "profileVerificationStatus": "VERIFIED",
+      "originCountry": "FR",
+      "originSources": [
+        {
+          "url": "https://lovgroup.com/en/hotel/",
+          "title": "First Airelles hotel opened in Courchevel in 1988",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "proposedOriginCountry": "FR",
       "officialWebsite": "https://airelles.com/",
       "researchTargets": [
         "https://airelles.com/"
       ],
-      "sources": [],
-      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims."
+      "sources": [
+        {
+          "url": "https://lovgroup.com/en/hotel/",
+          "title": "First Airelles hotel opened in Courchevel in 1988",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
+      "foundingYear": null,
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-GRP-00051",
       "name": "Evok Collection",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": "以城市設計旅宿及高端餐飲為重要發展方向的飯店營運體系，透過個別住宿空間呈現不同文化與美學理念。旗下各館保有自身名稱及建築識別，品牌與實際旅宿關係須依官方營運資料逐一查證。",
-      "profileVerificationStatus": "PENDING",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "埃沃克自二〇一四年發展當代奢華住宿理念，透過飯店、餐飲及身心休閒空間連結地方生活。現行官方品牌架構以布拉克及諾林斯基兩個系列為核心，另有具個別識別的孚日廣場旅宿，各據點呈現不同文化與設計特色。",
+      "profileVerificationStatus": "VERIFIED",
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "FR",
@@ -1693,53 +1838,129 @@
       "researchTargets": [
         "https://evokcollection.com/"
       ],
-      "sources": [],
-      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims."
+      "sources": [
+        {
+          "url": "https://www.evokcollection.com/press/evok-collection-press-kit/",
+          "title": "Current two-brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.evokcollection.com/group/",
+          "title": "Group philosophy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.evokcollection.com/the-best-hotel-booking-service-for-luxury-stays/",
+          "title": "Since 2014 and hotel list",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-GRP-00052",
       "name": "Maisons Pariente",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": "以法國精品旅宿及個別飯店設計為核心的住宿集合，透過地方文化、自然環境及親切服務形成各館特色。旗下住宿可涵蓋都市及度假環境，共同經營理念不代表各館採用一致的建築與室內裝潢。",
-      "profileVerificationStatus": "PENDING",
-      "originCountry": null,
-      "originSources": [],
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "由法國時尚企業創辦人帕特里克帕里安特與兩位女兒共同發展的家族酒店集合，首批旅宿位於普羅旺斯及法國其他度假地區，後拓展至巴黎。各館以住宅般的氛圍、藝術工藝與地方文化呈現不同住宿特色。",
+      "profileVerificationStatus": "VERIFIED",
+      "originCountry": "FR",
+      "originSources": [
+        {
+          "url": "https://www.maisonspariente.com/pariente-family-luxury-hotels-maisons-pariente/",
+          "title": "Founding family and hotel chronology",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.maisonspariente.com/",
+          "title": "Official five-star collection",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "proposedOriginCountry": "FR",
       "officialWebsite": "https://www.maisonspariente.com/",
       "researchTargets": [
         "https://www.maisonspariente.com/"
       ],
-      "sources": [],
-      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims."
+      "sources": [
+        {
+          "url": "https://www.maisonspariente.com/pariente-family-luxury-hotels-maisons-pariente/",
+          "title": "Founding family and hotel chronology",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.maisonspariente.com/",
+          "title": "Official five-star collection",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
+      "foundingYear": null,
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-GRP-00053",
       "name": "Baglioni Hotels & Resorts",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": "以義大利待客文化及高端旅宿設計為特色的飯店營運體系，旗下住宿透過藝術、餐飲與地方建築呈現不同目的地風格。其企業所有權及營運合作關係可能隨時間改變，應依官方歷史及企業資料分別查證。",
-      "profileVerificationStatus": "PENDING",
-      "originCountry": null,
-      "originSources": [],
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "巴廖尼由羅伯托與麗莎波利托於一九七四年在義大利托斯卡尼開設度假村起步，將義大利文化與待客理念融入住宿事業。旗下酒店包括威尼斯、佛羅倫斯及羅馬等藝術城市的旅宿，延續地方文化與高端住宿傳統。",
+      "profileVerificationStatus": "VERIFIED",
+      "originCountry": "IT",
+      "originSources": [
+        {
+          "url": "https://www.baglionihotels.com/about-us/our-history",
+          "title": "Founding in Tuscany in 1974",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.baglionihotels.com/about-us",
+          "title": "Italian hospitality concept",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "proposedOriginCountry": "IT",
       "officialWebsite": "https://www.baglionihotels.com/",
       "researchTargets": [
         "https://www.baglionihotels.com/"
       ],
-      "sources": [],
-      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims."
+      "sources": [
+        {
+          "url": "https://www.baglionihotels.com/about-us/our-history",
+          "title": "Founding in Tuscany in 1974",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.baglionihotels.com/about-us",
+          "title": "Italian hospitality concept",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
+      "foundingYear": 1974,
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-GRP-00054",
       "name": "ROMEO Collection",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": "以義大利城市文化、建築及當代藝術為重要住宿特色的高端旅宿集合，各館依所在地環境發展不同設計及餐飲體驗。品牌與個別旅宿的實際營運及新開幕資訊應分別查證，不因集合名稱推定開幕資格。",
-      "profileVerificationStatus": "PENDING",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "羅密歐酒店集合以義大利那不勒斯、羅馬及馬薩盧布倫塞等目的地為發展重點，將藝術、建築與精緻餐飲結合於高端住宿。旗下五星級旅宿各有不同設計背景，透過地方文化及當代創作呈現個別住宿特色。",
+      "profileVerificationStatus": "VERIFIED",
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "IT",
@@ -1747,17 +1968,38 @@
       "researchTargets": [
         "https://www.theromeocollection.com/"
       ],
-      "sources": [],
-      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims."
+      "sources": [
+        {
+          "url": "https://theromeocollection.com/en/all-about-romeo",
+          "title": "Italian hospitality and destinations",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://theromeocollection.com/en/",
+          "title": "Five-star collection",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://theromeocollection.com/en/romeo-napoli/",
+          "title": "Naples hotel architecture",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
+      "foundingYear": null,
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-GRP-00055",
       "name": "Michel Reybier Hospitality",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": "以高端旅宿及個人化服務為重要業務的餐旅營運體系，旗下住宿依不同目的地結合歷史建築、設計、餐飲及健康休閒特色。完整品牌組合與企業投資關係須由官方資料確認，不直接將所有旅宿視為同一品牌。",
-      "profileVerificationStatus": "PENDING",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "米歇爾雷比耶餐旅事業涵蓋法國、瑞士及倫敦等地的住宿與相關服務，旗下包含酒店、私人住宅、餐飲及水療設施。其代表性住宿品牌拉瑞澤夫以私密待客理念為特色，但並非集團所有酒店都採用此品牌名稱。",
+      "profileVerificationStatus": "VERIFIED",
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
@@ -1765,8 +2007,29 @@
       "researchTargets": [
         "https://www.michelreybierhospitality.com/"
       ],
-      "sources": [],
-      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims."
+      "sources": [
+        {
+          "url": "https://www.michelreybierhospitality.com/",
+          "title": "Group accommodation portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.lareserve.com/",
+          "title": "Signature brand philosophy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.lareserve.com/hotels/",
+          "title": "La Réserve hotel portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
+      "foundingYear": null,
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-GRP-00056",
@@ -4013,15 +4276,40 @@
       "id": "LHI-BRD-00068",
       "name": "ROMEO",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "羅密歐以義大利文化及當代建築藝術為主要住宿特色，那不勒斯與羅馬的飯店呈現不同建築設計及歷史環境。品牌將藝術展示、餐飲與身心休閒融入高端旅宿，透過各館個別設計呈現不同目的地的文化識別。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://theromeocollection.com/en/all-about-romeo",
+          "title": "Italian hospitality and destinations",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://theromeocollection.com/en/",
+          "title": "Five-star collection",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://theromeocollection.com/en/romeo-napoli/",
+          "title": "Naples hotel architecture",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "segment": "Luxury collection",
+      "openingCoverage": "PENDING"
     },
     {
       "id": "LHI-BRD-00069",
@@ -12065,121 +12353,359 @@
       "id": "LHI-BRD-00293",
       "name": "Sacher",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
-      "originCountry": null,
-      "originSources": [],
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "薩赫的住宿系列承襲維也納歷史飯店的家族傳統，現有維也納及薩爾斯堡兩間五星級酒店。品牌重視個別飯店的歷史與待客文化，將奧地利餐飲傳承與高端住宿結合，並保留各館自身的城市特色。",
+      "originCountry": "AT",
+      "originSources": [
+        {
+          "url": "https://www.sacher.com/en/world-of-sacher/sacher-history/",
+          "title": "Official Sacher history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.sacher.com/en/world-of-sacher/sacher-family/",
+          "title": "Family-run Vienna and Salzburg hotels",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.sacher.com/en/sacher-vienna-150-years/",
+          "title": "150-year anniversary",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.sacher.com/en/world-of-sacher/sacher-history/",
+          "title": "Official Sacher history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.sacher.com/en/world-of-sacher/sacher-family/",
+          "title": "Family-run Vienna and Salzburg hotels",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.sacher.com/en/sacher-vienna-150-years/",
+          "title": "150-year anniversary",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://www.sacher.com/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "foundingYear": 1876,
+      "segment": "Luxury collection",
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00294",
       "name": "Bürgenstock Collection",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "布爾根施托克酒店集合以山岳休閒、都市高端住宿及身心休養等不同旅宿體驗為特色，成員飯店保留個別名稱與地理環境。旅客可依不同目的地選擇住宿，純住宅與實際提供住宿服務的飯店仍須分別記錄。",
       "originCountry": null,
       "originSources": [],
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://burgenstockcollection.com/en/hotels-and-destinations",
+          "title": "Official hotels and destinations",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://burgenstockresort.com/en/about",
+          "title": "Swiss hotel group",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://burgenstockcollection.com/en",
+          "title": "Current portfolio including London",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://burgenstockcollection.com/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "foundingYear": null,
+      "segment": "Luxury collection",
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00295",
       "name": "Firmdale Hotels",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
-      "originCountry": null,
-      "originSources": [],
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "費姆戴爾的精品酒店集合以凱特肯普主導的室內設計為特色，旗下旅宿遍及倫敦及紐約。各館維持不同的空間風格，透過餐飲、藝術及文化活動呈現城市生活，讓住客在具有住宅感的環境中體驗地方創意。",
+      "originCountry": "GB",
+      "originSources": [
+        {
+          "url": "https://www.firmdalehotels.com/the-firmdale-journal/celebrating-40-years-of-firmdale",
+          "title": "First London hotel in 1985",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.firmdalehotels.com/about-firmdale-hotels",
+          "title": "Official group profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.firmdalehotels.com/the-firmdale-journal/celebrating-40-years-of-firmdale",
+          "title": "First London hotel in 1985",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.firmdalehotels.com/about-firmdale-hotels",
+          "title": "Official group profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://www.firmdalehotels.com/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "foundingYear": 1985,
+      "segment": "Luxury collection",
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00296",
       "name": "Red Carnation Hotel Collection",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
-      "originCountry": null,
-      "originSources": [],
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "紅康乃馨酒店集合由倫敦首間旅宿發展而來，名稱與創辦家族的故事相關。旗下酒店保留不同建築及室內設計，將所在地歷史與家族待客理念結合，並透過餐飲和個別服務呈現各間旅宿的文化特色。",
+      "originCountry": "GB",
+      "originSources": [
+        {
+          "url": "https://redcarnationhotels.com/our-hotels",
+          "title": "First branded hotel in London",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://redcarnationhotels.com/our-story",
+          "title": "Tollman family heritage",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://redcarnationhotels.com/our-story/our-differences",
+          "title": "Individual hotel design",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://redcarnationhotels.com/our-hotels",
+          "title": "First branded hotel in London",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://redcarnationhotels.com/our-story",
+          "title": "Tollman family heritage",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://redcarnationhotels.com/our-story/our-differences",
+          "title": "Individual hotel design",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://redcarnationhotels.com/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "foundingYear": 1984,
+      "segment": "Luxury collection",
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00297",
       "name": "Airelles",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
-      "originCountry": null,
-      "originSources": [],
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "艾瑞爾斯以法國高雪維爾的住宿事業為歷史起點，從山岳休閒旅宿逐步發展具歷史背景的奢華飯店集合。品牌著重各間旅宿自身的場所文化及歷史傳承，讓不同目的地的住宿體驗保有獨特識別。",
+      "originCountry": "FR",
+      "originSources": [
+        {
+          "url": "https://lovgroup.com/en/hotel/",
+          "title": "First Airelles hotel opened in Courchevel in 1988",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://lovgroup.com/en/hotel/",
+          "title": "First Airelles hotel opened in Courchevel in 1988",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://airelles.com/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "foundingYear": null,
+      "segment": "Luxury collection",
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00298",
       "name": "Maisons Pariente",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
-      "originCountry": null,
-      "originSources": [],
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "帕里安特家族的五星級酒店集合以個別住宅般的設計與親切待客為特色，旗下旅宿涵蓋法國鄉村、山岳及都市環境。各館尊重所在地文化與建築特色，透過藝術、工藝與空間設計呈現不同的住宿體驗。",
+      "originCountry": "FR",
+      "originSources": [
+        {
+          "url": "https://www.maisonspariente.com/pariente-family-luxury-hotels-maisons-pariente/",
+          "title": "Founding family and hotel chronology",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.maisonspariente.com/",
+          "title": "Official five-star collection",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maisonspariente.com/pariente-family-luxury-hotels-maisons-pariente/",
+          "title": "Founding family and hotel chronology",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.maisonspariente.com/",
+          "title": "Official five-star collection",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://www.maisonspariente.com/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "foundingYear": null,
+      "segment": "Luxury collection",
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00299",
       "name": "Baglioni",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
-      "originCountry": null,
-      "originSources": [],
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "巴廖尼酒店的歷史始於一九七四年托斯卡尼海岸的度假住宿，品牌以義大利生活文化及待客理念為核心。其城市酒店集合透過各地藝術、歷史環境與住宿服務呈現不同特色，讓旅客接觸義大利城市的文化傳承。",
+      "originCountry": "IT",
+      "originSources": [
+        {
+          "url": "https://www.baglionihotels.com/about-us/our-history",
+          "title": "Founding in Tuscany in 1974",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.baglionihotels.com/about-us",
+          "title": "Italian hospitality concept",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.baglionihotels.com/about-us/our-history",
+          "title": "Founding in Tuscany in 1974",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.baglionihotels.com/about-us",
+          "title": "Italian hospitality concept",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://www.baglionihotels.com/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "foundingYear": 1974,
+      "segment": "Luxury collection",
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00300",
       "name": "La Réserve",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "拉瑞澤夫是米歇爾雷比耶餐旅體系的代表性住宿品牌，以較私密的待客環境及個別旅宿特色為核心。旗下酒店分布於巴黎、日內瓦、蘇黎世及法國地中海地區，將餐飲與高端住宿結合，並保留不同地點的文化識別。",
       "originCountry": null,
       "originSources": [],
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://www.michelreybierhospitality.com/",
+          "title": "Group accommodation portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.lareserve.com/",
+          "title": "Signature brand philosophy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.lareserve.com/hotels/",
+          "title": "La Réserve hotel portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://www.michelreybierhospitality.com/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "foundingYear": null,
+      "segment": "Luxury collection",
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00301",
@@ -12636,6 +13162,76 @@
         {
           "url": "https://www.tata.com/newsroom/business/ihcl-expansion-transformation",
           "title": "Tata expansion and homestays",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "openingCoverage": "PENDING"
+    },
+    {
+      "id": "LHI-BRD-00318",
+      "name": "Brach",
+      "aliases": [],
+      "profile": "布拉克為埃沃克酒店集合旗下的住宿品牌，在巴黎及馬德里設有旅宿據點，結合餐飲、身心休閒及城市社交空間。其旅宿設計依不同城市環境呈現地方特色，與集團另一住宿品牌分別建立文化及空間識別。",
+      "verificationStatus": "VERIFIED",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "foundingYear": null,
+      "segment": "Luxury collection",
+      "sources": [
+        {
+          "url": "https://www.evokcollection.com/press/evok-collection-press-kit/",
+          "title": "Current two-brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.evokcollection.com/group/",
+          "title": "Group philosophy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.evokcollection.com/the-best-hotel-booking-service-for-luxury-stays/",
+          "title": "Since 2014 and hotel list",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "openingCoverage": "PENDING"
+    },
+    {
+      "id": "LHI-BRD-00319",
+      "name": "Nolinski",
+      "aliases": [],
+      "profile": "諾林斯基是埃沃克酒店集合旗下的奢華住宿品牌，於巴黎及威尼斯等地發展旅宿。各館透過所在城市的歷史環境、設計及餐飲呈現個別文化特色，與集團布拉克品牌共同構成官方住宿體系，並保留各自品牌識別。",
+      "verificationStatus": "VERIFIED",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "foundingYear": null,
+      "segment": "Luxury collection",
+      "sources": [
+        {
+          "url": "https://www.evokcollection.com/press/evok-collection-press-kit/",
+          "title": "Current two-brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.evokcollection.com/group/",
+          "title": "Group philosophy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.evokcollection.com/the-best-hotel-booking-service-for-luxury-stays/",
+          "title": "Since 2014 and hotel list",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
@@ -17414,8 +18010,27 @@
       "fromId": "LHI-GRP-00046",
       "toId": "LHI-BRD-00293",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.sacher.com/en/world-of-sacher/sacher-history/",
+          "title": "Official Sacher history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.sacher.com/en/world-of-sacher/sacher-family/",
+          "title": "Family-run Vienna and Salzburg hotels",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.sacher.com/en/sacher-vienna-150-years/",
+          "title": "150-year anniversary",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.sacher.com/"
       ],
@@ -17426,8 +18041,27 @@
       "fromId": "LHI-GRP-00047",
       "toId": "LHI-BRD-00294",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://burgenstockcollection.com/en/hotels-and-destinations",
+          "title": "Official hotels and destinations",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://burgenstockresort.com/en/about",
+          "title": "Swiss hotel group",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://burgenstockcollection.com/en",
+          "title": "Current portfolio including London",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://burgenstockcollection.com/"
       ],
@@ -17438,8 +18072,21 @@
       "fromId": "LHI-GRP-00048",
       "toId": "LHI-BRD-00295",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.firmdalehotels.com/the-firmdale-journal/celebrating-40-years-of-firmdale",
+          "title": "First London hotel in 1985",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.firmdalehotels.com/about-firmdale-hotels",
+          "title": "Official group profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.firmdalehotels.com/"
       ],
@@ -17450,8 +18097,27 @@
       "fromId": "LHI-GRP-00049",
       "toId": "LHI-BRD-00296",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://redcarnationhotels.com/our-hotels",
+          "title": "First branded hotel in London",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://redcarnationhotels.com/our-story",
+          "title": "Tollman family heritage",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://redcarnationhotels.com/our-story/our-differences",
+          "title": "Individual hotel design",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://redcarnationhotels.com/"
       ],
@@ -17462,8 +18128,15 @@
       "fromId": "LHI-GRP-00050",
       "toId": "LHI-BRD-00297",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://lovgroup.com/en/hotel/",
+          "title": "First Airelles hotel opened in Courchevel in 1988",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://airelles.com/"
       ],
@@ -17486,8 +18159,21 @@
       "fromId": "LHI-GRP-00052",
       "toId": "LHI-BRD-00298",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.maisonspariente.com/pariente-family-luxury-hotels-maisons-pariente/",
+          "title": "Founding family and hotel chronology",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.maisonspariente.com/",
+          "title": "Official five-star collection",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.maisonspariente.com/"
       ],
@@ -17498,8 +18184,21 @@
       "fromId": "LHI-GRP-00053",
       "toId": "LHI-BRD-00299",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.baglionihotels.com/about-us/our-history",
+          "title": "Founding in Tuscany in 1974",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.baglionihotels.com/about-us",
+          "title": "Italian hospitality concept",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.baglionihotels.com/"
       ],
@@ -17510,8 +18209,27 @@
       "fromId": "LHI-GRP-00054",
       "toId": "LHI-BRD-00068",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://theromeocollection.com/en/all-about-romeo",
+          "title": "Italian hospitality and destinations",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://theromeocollection.com/en/",
+          "title": "Five-star collection",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://theromeocollection.com/en/romeo-napoli/",
+          "title": "Naples hotel architecture",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.theromeocollection.com/"
       ],
@@ -17522,8 +18240,27 @@
       "fromId": "LHI-GRP-00055",
       "toId": "LHI-BRD-00300",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.michelreybierhospitality.com/",
+          "title": "Group accommodation portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.lareserve.com/",
+          "title": "Signature brand philosophy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.lareserve.com/hotels/",
+          "title": "La Réserve hotel portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.michelreybierhospitality.com/"
       ],
@@ -17973,6 +18710,62 @@
       ],
       "effectiveFrom": null,
       "effectiveTo": null
+    },
+    {
+      "fromId": "LHI-GRP-00051",
+      "toId": "LHI-BRD-00318",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.evokcollection.com/press/evok-collection-press-kit/",
+          "title": "Current two-brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.evokcollection.com/group/",
+          "title": "Group philosophy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.evokcollection.com/the-best-hotel-booking-service-for-luxury-stays/",
+          "title": "Since 2014 and hotel list",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "fromId": "LHI-GRP-00051",
+      "toId": "LHI-BRD-00319",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.evokcollection.com/press/evok-collection-press-kit/",
+          "title": "Current two-brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.evokcollection.com/group/",
+          "title": "Group philosophy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.evokcollection.com/the-best-hotel-booking-service-for-luxury-stays/",
+          "title": "Since 2014 and hotel list",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     }
   ],
   "propertyLinks": [
