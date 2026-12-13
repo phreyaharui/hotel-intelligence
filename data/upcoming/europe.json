@@ -47,6 +47,11 @@
         "event": "SOURCE_REVIEW",
         "previousYear": 2027,
         "reason": "2027年底；原Hotel de Rome轉換"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "FORMER_NAME_VERIFIED",
+        "reason": "官方公告確認前身名稱；不變更開幕日期查證狀態"
       }
     ],
     "legacy": {
@@ -66,7 +71,10 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
-    }
+    },
+    "formerName": "Hotel de Rome",
+    "formerSource": "https://press.fourseasons.com/news-releases/2025/new-four-seasons-in-berlin/?c=t",
+    "formerNameVerified": true
   },
   {
     "id": "LHI-EUROPE-00002",
