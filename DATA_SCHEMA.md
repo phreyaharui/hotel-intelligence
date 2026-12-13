@@ -14,4 +14,4 @@ dates.lastSourceReview 為查閱日期；lastVerified 為支持目前紀錄的�
 ## 集團與品牌百科
 詳見 docs/brand-directory.md。data/directory/catalog.json 獨立管理 groups、brands、relationships、propertyLinks；候選名稱與關係必須標記 PENDING 或 PROVISIONAL，不能當作已確認所有權。
 
-集團品牌百科僅公開已確認符合多旅宿品牌／營運體系的集團及其品牌。單體獨立飯店保留原有識別碼與飯店介紹，可另設 propertyProfile 與 reviews 陣列（title、publisher、url、publishedAt、reviewType、summary、checkedAt；未知日期為 null）。reviewType 可為 STAY_REVIEW、PROFESSIONAL_REVIEW、PREVIEW、GUIDE；不得將未開幕預覽冒充入住評價。評論連結與開幕證據分開管理。候選品牌 ID 不刪除，待查資格者不公開。
+集團品牌百科僅公開已確認符合多旅宿品牌／營運體系的集團及其品牌。單體獨立飯店保留原有識別碼，背景直接整合至 propertyProfile（summary、history、design、positioning、features、officialWebsite、sources、lastVerified；未知可省略或為 null）。sources 僅為支持客觀介紹的來源（title、url、checkedAt），與開幕證據分開管理；不收錄住宿評論、評分、排名或另設 reviews 陣列。候選品牌 ID 不刪除，待查資格者不公開。
