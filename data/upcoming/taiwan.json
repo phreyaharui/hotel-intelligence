@@ -11,7 +11,7 @@
     "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2028,
-    "timing": "較舊四季官網全文列2027；2026年12月近期第三方資料列2028，現行官方年度未直接確認，保留2028暫估",
+    "timing": "近期四季官方開幕名單搜尋摘要列2028年；待原文複核",
     "sources": [
       {
         "url": "https://www.fourseasons.com/newopenings/",
@@ -28,6 +28,14 @@
         "verified": false,
         "checked": "2026-12-13",
         "observation": "近期報導列2028"
+      },
+      {
+        "url": "https://www.fourseasons.com/newopenings/",
+        "classification": "OFFICIAL",
+        "inspection": "SEARCH_EXCERPT_ONLY",
+        "verified": false,
+        "checked": "2026-12-13",
+        "observation": "近期索引列2028"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -58,6 +66,13 @@
         "previousYear": 2028,
         "previousVerificationStatus": "VERIFIED",
         "reason": "較舊四季官網全文列2027；2026年12月近期第三方資料列2028，現行官方年度未直接確認，保留2028暫估"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2028,
+        "previousVerificationStatus": "PENDING",
+        "reason": "近期四季官方開幕名單搜尋摘要列2028年；待原文複核"
       }
     ],
     "legacy": {
@@ -91,7 +106,7 @@
     "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "最新美國英文官網搜尋摘要列2027年5月；英國英文摘要列3月；較舊全文列2026年12月，保留2027但月份待確認",
+    "timing": "官方美國英文頁面近期摘要列2027年5月，英國英文頁面列3月；年度一致，月份未定",
     "sources": [
       {
         "url": "https://hospitalityasiamedia.com/news/hilton-luxury-outlines-2027-hotel-openings-across-asia",
@@ -127,6 +142,22 @@
         "verified": false,
         "checked": "2026-12-13",
         "observation": "近期摘要列2027年3月"
+      },
+      {
+        "url": "https://www.hilton.com/en/hotels/tnnsasa-signia-tainan/hotel-location/",
+        "classification": "OFFICIAL",
+        "inspection": "SEARCH_EXCERPT_ONLY",
+        "verified": false,
+        "checked": "2026-12-13",
+        "observation": "2027年5月"
+      },
+      {
+        "url": "https://www.hilton.com/en-gb/locations/taiwan/tainan-city/signia-hilton/",
+        "classification": "OFFICIAL",
+        "inspection": "SEARCH_EXCERPT_ONLY",
+        "verified": false,
+        "checked": "2026-12-13",
+        "observation": "2027年3月"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -157,6 +188,13 @@
         "previousYear": 2027,
         "previousVerificationStatus": "VERIFIED",
         "reason": "最新美國英文官網搜尋摘要列2027年5月；英國英文摘要列3月；較舊全文列2026年12月，保留2027但月份待確認"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "previousVerificationStatus": "PENDING",
+        "reason": "官方美國英文頁面近期摘要列2027年5月，英國英文頁面列3月；年度一致，月份未定"
       }
     ],
     "legacy": {
@@ -751,8 +789,8 @@
     "groupVerification": "PENDING",
     "propertyType": "度假村",
     "openingKind": "REBRAND",
-    "openingYear": 2026,
-    "timing": "官方預計2026年第4季品牌轉換，實際日期待確認",
+    "openingYear": 2027,
+    "timing": "飯店官方近期公告以2027年1月1日為新品牌迎客目標；既有飯店品牌轉換，待原文複核",
     "sources": [
       {
         "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-opens-intercontinental-taipei-expanding-luxury-portfolio-in-greater-china",
@@ -764,6 +802,22 @@
         "classification": "OFFICIAL",
         "verified": true,
         "checked": "2026-12-12"
+      },
+      {
+        "url": "https://www.farglory-hotel.com.tw/news-detail/VC2027/",
+        "classification": "OFFICIAL",
+        "inspection": "SEARCH_EXCERPT_ONLY",
+        "verified": false,
+        "checked": "2026-12-13",
+        "observation": "2027年第一天以新品牌迎客"
+      },
+      {
+        "url": "https://howlife.cna.com.tw/life/20261124s009.aspx",
+        "classification": "MEDIA_REPORTED",
+        "inspection": "SEARCH_EXCERPT_ONLY",
+        "verified": false,
+        "checked": "2026-12-13",
+        "observation": "2027年第一季轉牌"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -775,7 +829,7 @@
       "lastVerified": null,
       "lastMaterialProgress": null,
       "archived": null,
-      "lastSourceReview": "2026-12-12"
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
@@ -787,6 +841,13 @@
         "event": "SOURCE_REVIEW",
         "reason": "官方預計2026年第4季品牌轉換，實際日期待確認",
         "previousYear": "TBA"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2026,
+        "previousVerificationStatus": "PENDING",
+        "reason": "飯店官方近期公告以2027年1月1日為新品牌迎客目標；既有飯店品牌轉換，待原文複核"
       }
     ],
     "legacy": {
@@ -806,6 +867,8 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
-    }
+    },
+    "expectedOpeningStart": "2027-01-01",
+    "expectedOpeningEnd": "2027-01-01"
   }
 ]
