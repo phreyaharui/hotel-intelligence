@@ -494,18 +494,32 @@
     "brand": "Capella",
     "group": "Capella Hotel Group",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
-    "openingYear": 2027,
-    "timing": "未定",
+    "openingYear": 2028,
+    "timing": "官方目的地選單列2028；較早新聞稿列2027，保留差異",
     "sources": [
       {
         "url": "https://thenewgrand.com/most-anticipated/2027/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://capellahotels.com/en",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
+      },
+      {
+        "url": "https://capellahotels.com/en/press",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -513,12 +527,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "官方目的地選單列2028；較早新聞稿列2027，保留差異"
       }
     ],
     "legacy": {
@@ -549,18 +570,39 @@
     "brand": "Rosewood",
     "group": "Rosewood Hotel Group",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
-    "openingYear": 2027,
-    "timing": "未定",
+    "openingYear": null,
+    "timing": "2022英文公告標題列2027，2026年近期集團公告僅稱未來開幕；現行年度未確認",
     "sources": [
       {
         "url": "https://thenewgrand.com/most-anticipated/2027/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.rosewoodhotels.com/en/milan",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT"
+      },
+      {
+        "url": "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/a-taste-of-italy-arrives-at-rosewood-schloss-fuschl-this-summer/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT"
+      },
+      {
+        "url": "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/rosewood-milan-to-open-in-2027/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -568,12 +610,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "2022英文公告標題列2027，2026年近期集團公告僅稱未來開幕；現行年度未確認"
       }
     ],
     "legacy": {
@@ -673,31 +722,45 @@
     "brand": "Raffles",
     "group": "Accor",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "未定",
+    "timing": "Raffles日文官方開幕名單列2027",
     "sources": [
       {
         "url": "https://thenewgrand.com/most-anticipated/2027/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.raffles.com/ja/opening-soon/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "Raffles日文官方開幕名單列2027"
       }
     ],
     "legacy": {
@@ -728,18 +791,39 @@
     "brand": "Mandarin Oriental",
     "group": "Mandarin Oriental",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "飯店",
     "openingKind": null,
-    "openingYear": 2027,
-    "timing": "未定",
+    "openingYear": 2028,
+    "timing": "英文官網列2028，日文官網列2027，2024簽約公告原訂2026；保留差異",
     "sources": [
       {
         "url": "https://thenewgrand.com/most-anticipated/2027/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.mandarinoriental.com/en/rome/via-veneto",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT"
+      },
+      {
+        "url": "https://www.mandarinoriental.com/ja/rome/via-veneto",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT"
+      },
+      {
+        "url": "https://press.mandarinoriental.com/mandarin-oriental-to-open-an-urban-oasis-in-the-heart-of-rome",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -747,12 +831,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "英文官網列2028，日文官網列2027，2024簽約公告原訂2026；保留差異"
       }
     ],
     "legacy": {
@@ -1127,31 +1218,52 @@
     "brand": "Les Sources",
     "group": null,
     "groupVerification": null,
-    "propertyType": null,
-    "openingKind": null,
+    "propertyType": "飯店",
+    "openingKind": "REOPEN",
     "openingYear": 2028,
-    "timing": "年初",
+    "timing": "現行飯店官網列2028年初重開，集團2025訪談列2027",
     "sources": [
       {
         "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.grandesetapes.com/chateau-hotel-isenbourg-alsace/en/contact/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT"
+      },
+      {
+        "url": "https://www.sources-hotels.com/en/blog/alice-jerome-tourbiers-interview/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2028,
+        "reason": "現行飯店官網列2028年初重開，集團2025訪談列2027"
       }
     ],
     "legacy": {
@@ -1182,31 +1294,45 @@
     "brand": "Raffles",
     "group": "Accor",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
     "openingYear": 2028,
-    "timing": "冬季",
+    "timing": "Accor 2026-05-13公告列2028冬季",
     "sources": [
       {
         "url": "https://www.raffles.com/opening-soon/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://press.accor.com/raffles-hotels-resorts-to-debut-its-first-alpine-resort-on-the-legendary-pistes-of-courchevel-1850/?lang=eng",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2028,
+        "reason": "Accor 2026-05-13公告列2028冬季"
       }
     ],
     "legacy": {
@@ -1237,18 +1363,39 @@
     "brand": "Six Senses",
     "group": "IHG Hotels & Resorts",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
-    "openingYear": 2028,
-    "timing": "未定",
+    "openingYear": 2029,
+    "timing": "Six Senses英文開幕專頁及中文名單列2029，法文頁列2027；原資料2028",
     "sources": [
       {
         "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.sixsenses.com/en/new-openings/loire-valley/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT"
+      },
+      {
+        "url": "https://www.sixsenses.com/zh/new-openings",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT"
+      },
+      {
+        "url": "https://www.sixsenses.com/fr/new-openings/loire-valley/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -1256,12 +1403,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2028,
+        "reason": "Six Senses英文開幕專頁及中文名單列2029，法文頁列2027；原資料2028"
       }
     ],
     "legacy": {
@@ -1292,18 +1446,25 @@
     "brand": "Evok",
     "group": null,
     "groupVerification": null,
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
-    "openingYear": 2029,
-    "timing": "年底",
+    "openingYear": null,
+    "timing": "Evok官方飯店名單確認即將開幕，未列年份；原2029待確認",
     "sources": [
       {
         "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.evokcollection.com/hotels/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT"
       }
     ],
-    "sourceStatus": null,
+    "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "dates": {
@@ -1311,12 +1472,19 @@
       "firstRecorded": null,
       "lastVerified": null,
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2029,
+        "reason": "Evok官方飯店名單確認即將開幕，未列年份；原2029待確認"
       }
     ],
     "legacy": {
@@ -1347,31 +1515,45 @@
     "brand": "Luxury Collection",
     "group": "Marriott International",
     "groupVerification": "PENDING",
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
     "openingYear": 2029,
-    "timing": "未定",
+    "timing": "Marriott 2026-07-09公告確認度假村及住宅，預計2029",
     "sources": [
       {
         "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://marriott.pressarea.com/en/news/09072026/marriott-international-signs-agreement-to-bring-the-luxury-collection-to-southern-france-with-the-brands-first-residences-in-the-country",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2029,
+        "reason": "Marriott 2026-07-09公告確認度假村及住宅，預計2029"
       }
     ],
     "legacy": {
@@ -1402,31 +1584,52 @@
     "brand": "One&Only",
     "group": null,
     "groupVerification": null,
-    "propertyType": null,
+    "propertyType": "度假村",
     "openingKind": null,
     "openingYear": 2030,
-    "timing": "未定",
+    "timing": "One&Only目的地專頁及2025-05-12 Kerzner公告均列2030",
     "sources": [
       {
         "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://www.oneandonlyresorts.com/destinations/courchevel",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT"
+      },
+      {
+        "url": "https://www.kerznercommunications.com/kerzner-international-announces-new-oneonly-resort-and-private-homes-in-courchevel-1850-france/?from=oneandonly&lang=eng",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "SEARCH_EXCERPT"
       }
     ],
-    "sourceStatus": null,
-    "verificationStatus": "PENDING",
-    "lifecycle": "REVIEW",
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": null,
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
-      "archived": null
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
         "date": "2026-12-12",
         "event": "MIGRATED_FROM_V19"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2030,
+        "reason": "One&Only目的地專頁及2025-05-12 Kerzner公告均列2030"
       }
     ],
     "legacy": {
