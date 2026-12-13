@@ -465,6 +465,11 @@
         "event": "SOURCE_REVIEW",
         "previousYear": 2027,
         "reason": "IHG 2026-09-16確認原InterContinental Bora Bora Thalasso Spa轉換；近期2027品牌展望"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "FORMER_NAME_VERIFIED",
+        "reason": "官方公告確認前身名稱；不變更開幕日期查證狀態"
       }
     ],
     "legacy": {
@@ -484,7 +489,10 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
-    }
+    },
+    "formerName": "InterContinental Bora Bora Resort & Thalasso Spa",
+    "formerSource": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/regent-hotels-and-resorts-to-debut-in-french-polynesia-with-signing-of-regent-bora-bora",
+    "formerNameVerified": true
   },
   {
     "id": "LHI-OCEANIA-00008",
