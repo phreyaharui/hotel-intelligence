@@ -427,6 +427,12 @@
         "verified": false,
         "checked": "2026-12-13",
         "inspection": "SEARCH_EXCERPT_ONLY"
+      },
+      {
+        "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-prepares-for-a-landmark-year-of-regent-and-six-senses-openings",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -503,6 +509,12 @@
         "verified": false,
         "checked": "2026-12-13",
         "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+      },
+      {
+        "url": "https://www.starwoodhotels.com/press-release/sh-hotels-resorts-embarks-major-global-expansion",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -572,6 +584,12 @@
         "verified": false,
         "checked": "2026-12-13",
         "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+      },
+      {
+        "url": "https://www.diriyah.sa/en/news/plethora-of-world-renowned-hotels-come-to-diriyah",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "DEVELOPER_REPORTED",
@@ -786,6 +804,12 @@
         "verified": false,
         "checked": "2026-12-13",
         "inspection": "SEARCH_EXCERPT_ONLY"
+      },
+      {
+        "url": "https://www.sixsenses.com/en/new-openings/wadi-safar/",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -924,6 +948,12 @@
         "verified": false,
         "checked": "2026-12-13",
         "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+      },
+      {
+        "url": "https://www.starwoodhotels.com/press-release/sh-hotels-resorts-embarks-major-global-expansion",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -1084,6 +1114,12 @@
         "verified": false,
         "checked": "2026-12-13",
         "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+      },
+      {
+        "url": "https://www.corinthia.com/",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -1153,6 +1189,12 @@
         "verified": false,
         "checked": "2026-12-13",
         "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+      },
+      {
+        "url": "https://www.ghmhotels.com/en/news/neom-hotel-development-selects-ghm-as-its-second-partner-with-the-signing-of-the-chedi-trojena/",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -1291,6 +1333,18 @@
         "verified": false,
         "checked": "2026-12-13",
         "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+      },
+      {
+        "url": "https://www.oberoihotels.com/in-the-news/",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+      },
+      {
+        "url": "https://www.oberoihotels.com/media-press-releases/oberoi-hotels-resorts-presents-a-first-glimpse-of-the-oberoi-sukoonvilas-wadi-safar/",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "DEVELOPER_REPORTED",
@@ -1436,6 +1490,12 @@
         "verified": false,
         "checked": "2026-12-13",
         "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+      },
+      {
+        "url": "https://embed-rech-01.dialog.cm/cliniquelaprairie/docs/_en_brochure_destination_-_amaala_",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -1685,7 +1745,10 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
-    }
+    },
+    "formerName": "Winter Palace, Luxor",
+    "formerSource": "https://press.mandarinoriental.com/?p=18656",
+    "formerNameVerified": true
   },
   {
     "id": "LHI-MEA-00025",
@@ -1754,7 +1817,10 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
-    }
+    },
+    "formerName": "Old Cataract, Aswan",
+    "formerSource": "https://press.mandarinoriental.com/?p=18656",
+    "formerNameVerified": true
   },
   {
     "id": "LHI-MEA-00026",
@@ -1850,6 +1916,18 @@
         "verified": false,
         "checked": "2026-12-13",
         "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+      },
+      {
+        "url": "https://prtimes.jp/main/html/rd/p/000001737.000005118.html",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+      },
+      {
+        "url": "https://timesofoman.com//article/175126-al-mouj-muscat-attracts-omr880mn-in-fdi-contributes-omr878mn-to-omans-gdp",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -1919,6 +1997,12 @@
         "verified": false,
         "checked": "2026-12-13",
         "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+      },
+      {
+        "url": "https://vestigecollection.com/xaudum/",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -2121,6 +2205,12 @@
         "verified": false,
         "checked": "2026-12-13",
         "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+      },
+      {
+        "url": "https://www.hilton.com/es/brands/lxr-hotels/",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -2197,6 +2287,12 @@
         "verified": false,
         "checked": "2026-12-13",
         "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+      },
+      {
+        "url": "https://singita.com/2026/09/lightening-our-guests-stay-sustainability-at-singita/",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "MEDIA_REPORTED",
@@ -2267,6 +2363,12 @@
         "verified": false,
         "checked": "2026-12-13",
         "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+      },
+      {
+        "url": "https://tengilemalamala.com/accommodation/khensani-river-lodge",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -2339,6 +2441,12 @@
         "verified": false,
         "checked": "2026-12-13",
         "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+      },
+      {
+        "url": "https://kerdowneyzambia.com/",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "MEDIA_REPORTED",
@@ -2408,6 +2516,12 @@
         "verified": false,
         "checked": "2026-12-13",
         "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+      },
+      {
+        "url": "https://gorongosasafaris.com/accommodation/",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -2473,6 +2587,18 @@
         "verified": false,
         "checked": "2026-12-13",
         "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+      },
+      {
+        "url": "https://greatplainsconservation.com/special-safari-offers/",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+      },
+      {
+        "url": "https://greatplainsconservation.com/shompole/",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "MEDIA_REPORTED",
@@ -2535,6 +2661,12 @@
         "url": "https://www.hospitalitynet.org/africa/announcements/pipeline",
         "classification": null,
         "verified": false
+      },
+      {
+        "url": "https://media.minorhotels.com/en-GLO/271005-elewana-to-open-second-explorer-property-overlooking-the-ngorongoro-crater-in-june-2027/",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": null,
