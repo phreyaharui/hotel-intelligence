@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-13",
+  "records": [
+    {
+      "id": "LHI-AMERICAS-00024",
+      "region": "americas",
+      "name": "Anamara by Anakata",
+      "country": "厄瓜多",
+      "city": "加拉巴哥群島",
+      "brand": "Anakata",
+      "group": null,
+      "groupVerification": null,
+      "propertyType": null,
+      "openingKind": null,
+      "openingYear": null,
+      "timing": "Relais & Châteaux官方會員頁確認是加拉巴哥群島遊艇，非陸上住宿",
+      "sources": [
+        {
+          "url": "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.relaischateaux.com/us/details/anakata/",
+          "classification": null,
+          "verified": false,
+          "checked": "2026-12-13",
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        }
+      ],
+      "sourceStatus": null,
+      "verificationStatus": "PENDING",
+      "lifecycle": "REVIEW",
+      "dates": {
+        "migrated": "2026-12-12",
+        "firstRecorded": null,
+        "lastVerified": null,
+        "lastMaterialProgress": null,
+        "archived": null,
+        "lastSourceReview": "2026-12-13"
+      },
+      "history": [
+        {
+          "date": "2026-12-12",
+          "event": "MIGRATED_FROM_V19"
+        },
+        {
+          "date": "2026-12-13",
+          "event": "SOURCE_REVIEW",
+          "previousYear": 2027,
+          "reason": "Relais & Châteaux官方會員頁確認是加拉巴哥群島遊艇，非陸上住宿"
+        },
+        {
+          "date": "2026-12-13",
+          "event": "EXCLUDED_FROM_SCOPE",
+          "reason": "YACHT_OUT_OF_SCOPE"
+        }
+      ],
+      "legacy": {
+        "row": [
+          "Anamara by Anakata",
+          "厄瓜多",
+          "加拉巴哥群島",
+          "Anakata",
+          "2027",
+          "11月 · 9間套房",
+          "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen",
+          "獨立旅宿"
+        ],
+        "official": false,
+        "profile": "Relais & Châteaux 2026年12月新成員名單所列的獨立旅宿；規模與開幕日期見報導。業主、經營歷史及正式星級尚待查證。",
+        "links": [
+          [
+            "情報來源",
+            "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen"
+          ]
+        ],
+        "progress": "",
+        "risk": "",
+        "checked": "2026-12-12"
+      },
+      "exclusionReason": "YACHT_OUT_OF_SCOPE"
+    }
+  ],
+  "note": "遊艇排除，不視為取消；保留永久ID"
+}
