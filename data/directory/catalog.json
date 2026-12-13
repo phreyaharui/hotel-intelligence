@@ -209,15 +209,29 @@
       "id": "LHI-GRP-00013",
       "name": "Kempinski",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
-      "foundingYear": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "源自1872年的歐洲奢華飯店體系；與首旅集團在中國成立合資管理公司，合作發展 NUO 及 Bristoria。",
+      "foundingYear": 1872,
       "origin": null,
       "headquarters": null,
       "founders": [],
-      "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "officialWebsite": "https://www.kempinski.com/",
+      "sources": [
+        {
+          "url": "https://www.keyhotels.com.cn/about/",
+          "title": "Key International joint venture history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.kempinski.com/en/press-room/kempinski-hotels-extends-strategic-partnership-with-btg-hotels-to-grow-luxury-hospitality-offering-in-china",
+          "title": "Kempinski strategic partnership",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true
     },
     {
       "id": "LHI-GRP-00014",
@@ -304,15 +318,24 @@
       "id": "LHI-GRP-00019",
       "name": "Minor Hotels",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "泰國 Minor International 旗下飯店營運體系，2026年第三季企業簡報列出三類共12個住宿品牌。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
-      "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "officialWebsite": "https://www.minorhotels.com/en/brands",
+      "sources": [
+        {
+          "url": "https://mint.listedcompany.com/misc/presentation/20261117-mint-company-profile-3q2026.pdf#page=8",
+          "title": "Minor International 3Q26 Company Profile p.8",
+          "inspection": "PDF_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "PDF text and visual description available; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "directoryEligible": true
     },
     {
       "id": "LHI-GRP-00020",
@@ -411,6 +434,62 @@
       "officialWebsite": null,
       "sources": [],
       "lastVerified": null
+    },
+    {
+      "id": "LHI-GRP-00027",
+      "name": "Radisson Hotel Group",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": "比利時（依 Choice 官方說明）",
+      "founders": [],
+      "officialWebsite": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
+      "profile": "涵蓋多種住宿定位；部分品牌在美洲的權利由 Choice Hotels 持有，與其他地區分開。",
+      "sources": [
+        {
+          "url": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
+          "title": "Radisson official brand directory",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://media.choicehotels.com/Radisson-press-kit",
+          "title": "Choice Hotels Radisson regional rights statement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-GRP-00028",
+      "name": "Key International Hotels Management",
+      "aliases": [],
+      "foundingYear": 2001,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": "https://www.keyhotels.com.cn/",
+      "profile": "Kempinski 與北京首旅集團於2001年成立的合資飯店管理公司，管理 Kempinski、NUO 與 Bristoria。",
+      "sources": [
+        {
+          "url": "https://www.keyhotels.com.cn/about/",
+          "title": "Key International joint venture history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.keyhotels.com.cn/brands/",
+          "title": "Key International official brands",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "lastVerified": "2026-12-13"
     }
   ],
   "brands": [
@@ -499,15 +578,26 @@
       "id": "LHI-BRD-00006",
       "name": "Anantara",
       "aliases": [],
-      "verificationStatus": "PENDING",
+      "verificationStatus": "VERIFIED",
       "profile": null,
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://mint.listedcompany.com/misc/presentation/20261117-mint-company-profile-3q2026.pdf#page=8",
+          "title": "Minor International 3Q26 Company Profile p.8",
+          "inspection": "PDF_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "PDF text and visual description available; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "segment": "Luxury",
+      "openingCoverage": "TRACKED",
+      "directoryEligible": true
     },
     {
       "id": "LHI-BRD-00007",
@@ -823,15 +913,26 @@
       "id": "LHI-BRD-00026",
       "name": "Elewana Collection",
       "aliases": [],
-      "verificationStatus": "PENDING",
+      "verificationStatus": "VERIFIED",
       "profile": null,
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://mint.listedcompany.com/misc/presentation/20261117-mint-company-profile-3q2026.pdf#page=8",
+          "title": "Minor International 3Q26 Company Profile p.8",
+          "inspection": "PDF_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "PDF text and visual description available; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "segment": "Luxury",
+      "openingCoverage": "TRACKED",
+      "directoryEligible": true
     },
     {
       "id": "LHI-BRD-00027",
@@ -1074,15 +1175,31 @@
       "id": "LHI-BRD-00040",
       "name": "Kempinski",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "涵蓋歷史地標飯店、城市飯店及度假村，重視所在地文化。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://www.keyhotels.com.cn/brands/",
+          "title": "Key International official brands",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.keyhotels.com.cn/about/",
+          "title": "Key International joint venture history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "segment": "Luxury",
+      "openingCoverage": "TRACKED",
+      "directoryEligible": true
     },
     {
       "id": "LHI-BRD-00041",
@@ -1249,15 +1366,26 @@
       "id": "LHI-BRD-00050",
       "name": "Minor Reserve Collection",
       "aliases": [],
-      "verificationStatus": "PENDING",
+      "verificationStatus": "VERIFIED",
       "profile": null,
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://mint.listedcompany.com/misc/presentation/20261117-mint-company-profile-3q2026.pdf#page=8",
+          "title": "Minor International 3Q26 Company Profile p.8",
+          "inspection": "PDF_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "PDF text and visual description available; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "segment": "Luxury",
+      "openingCoverage": "TRACKED",
+      "directoryEligible": true
     },
     {
       "id": "LHI-BRD-00051",
@@ -1807,17 +1935,30 @@
     },
     {
       "id": "LHI-BRD-00082",
-      "name": "The Wolseley",
-      "aliases": [],
-      "verificationStatus": "PENDING",
+      "name": "The Wolseley Hotels",
+      "aliases": [
+        "The Wolseley"
+      ],
+      "verificationStatus": "VERIFIED",
       "profile": null,
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://mint.listedcompany.com/misc/presentation/20261117-mint-company-profile-3q2026.pdf#page=8",
+          "title": "Minor International 3Q26 Company Profile p.8",
+          "inspection": "PDF_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "PDF text and visual description available; screenshot retrieval failed"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "segment": "Luxury",
+      "openingCoverage": "TRACKED",
+      "directoryEligible": true
     },
     {
       "id": "LHI-BRD-00083",
@@ -5365,6 +5506,500 @@
         }
       ],
       "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00227",
+      "name": "Tivoli",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "segment": "Luxury",
+      "openingCoverage": "TRACKED",
+      "sources": [
+        {
+          "url": "https://mint.listedcompany.com/misc/presentation/20261117-mint-company-profile-3q2026.pdf#page=8",
+          "title": "Minor International 3Q26 Company Profile p.8",
+          "inspection": "PDF_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "PDF text and visual description available; screenshot retrieval failed"
+        }
+      ],
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00228",
+      "name": "NH Collection",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "segment": "Premium",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://mint.listedcompany.com/misc/presentation/20261117-mint-company-profile-3q2026.pdf#page=8",
+          "title": "Minor International 3Q26 Company Profile p.8",
+          "inspection": "PDF_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "PDF text and visual description available; screenshot retrieval failed"
+        }
+      ],
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00229",
+      "name": "nhow",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "segment": "Premium",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://mint.listedcompany.com/misc/presentation/20261117-mint-company-profile-3q2026.pdf#page=8",
+          "title": "Minor International 3Q26 Company Profile p.8",
+          "inspection": "PDF_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "PDF text and visual description available; screenshot retrieval failed"
+        }
+      ],
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00230",
+      "name": "Avani",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "segment": "Premium",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://mint.listedcompany.com/misc/presentation/20261117-mint-company-profile-3q2026.pdf#page=8",
+          "title": "Minor International 3Q26 Company Profile p.8",
+          "inspection": "PDF_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "PDF text and visual description available; screenshot retrieval failed"
+        }
+      ],
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00231",
+      "name": "Colbert Collection",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "segment": "Premium",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://mint.listedcompany.com/misc/presentation/20261117-mint-company-profile-3q2026.pdf#page=8",
+          "title": "Minor International 3Q26 Company Profile p.8",
+          "inspection": "PDF_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "PDF text and visual description available; screenshot retrieval failed"
+        }
+      ],
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00232",
+      "name": "NH",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "segment": "Select",
+      "openingCoverage": "DIRECTORY_ONLY",
+      "sources": [
+        {
+          "url": "https://mint.listedcompany.com/misc/presentation/20261117-mint-company-profile-3q2026.pdf#page=8",
+          "title": "Minor International 3Q26 Company Profile p.8",
+          "inspection": "PDF_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "PDF text and visual description available; screenshot retrieval failed"
+        }
+      ],
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00233",
+      "name": "Oaks",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "segment": "Select",
+      "openingCoverage": "DIRECTORY_ONLY",
+      "sources": [
+        {
+          "url": "https://mint.listedcompany.com/misc/presentation/20261117-mint-company-profile-3q2026.pdf#page=8",
+          "title": "Minor International 3Q26 Company Profile p.8",
+          "inspection": "PDF_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "PDF text and visual description available; screenshot retrieval failed"
+        }
+      ],
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00234",
+      "name": "iStay",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "segment": "Select",
+      "openingCoverage": "DIRECTORY_ONLY",
+      "sources": [
+        {
+          "url": "https://mint.listedcompany.com/misc/presentation/20261117-mint-company-profile-3q2026.pdf#page=8",
+          "title": "Minor International 3Q26 Company Profile p.8",
+          "inspection": "PDF_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "PDF text and visual description available; screenshot retrieval failed"
+        }
+      ],
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00235",
+      "name": "Radisson Collection",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "segment": null,
+      "openingCoverage": "TRACKED",
+      "sources": [
+        {
+          "url": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
+          "title": "Radisson official brand directory",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00236",
+      "name": "Radisson Blu",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "segment": null,
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
+          "title": "Radisson official brand directory",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00237",
+      "name": "Radisson",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "segment": null,
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
+          "title": "Radisson official brand directory",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00238",
+      "name": "Radisson RED",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "segment": null,
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
+          "title": "Radisson official brand directory",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00239",
+      "name": "Radisson Individuals",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "segment": null,
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
+          "title": "Radisson official brand directory",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00240",
+      "name": "Park Plaza",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "segment": null,
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
+          "title": "Radisson official brand directory",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00241",
+      "name": "Park Inn by Radisson",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "segment": null,
+      "openingCoverage": "DIRECTORY_ONLY",
+      "sources": [
+        {
+          "url": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
+          "title": "Radisson official brand directory",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00242",
+      "name": "Country Inn & Suites by Radisson",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "segment": null,
+      "openingCoverage": "DIRECTORY_ONLY",
+      "sources": [
+        {
+          "url": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
+          "title": "Radisson official brand directory",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00243",
+      "name": "Prize by Radisson",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "segment": null,
+      "openingCoverage": "DIRECTORY_ONLY",
+      "sources": [
+        {
+          "url": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
+          "title": "Radisson official brand directory",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00244",
+      "name": "art’otel",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": null,
+      "segment": null,
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
+          "title": "Radisson official brand directory",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00245",
+      "name": "NUO",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": "以中國歷史文化為設計與服務特色的本土奢華飯店品牌。",
+      "segment": "Luxury",
+      "openingCoverage": "TRACKED",
+      "sources": [
+        {
+          "url": "https://www.keyhotels.com.cn/brands/",
+          "title": "Key International official brands",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.keyhotels.com.cn/about/",
+          "title": "Key International joint venture history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-BRD-00246",
+      "name": "Bristoria",
+      "aliases": [],
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "profile": "以歐式風格及商務休閒住宿為特色。",
+      "segment": "Upper Upscale",
+      "openingCoverage": "PENDING",
+      "sources": [
+        {
+          "url": "https://www.keyhotels.com.cn/brands/",
+          "title": "Key International official brands",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "directoryEligible": true,
+      "verificationStatus": "VERIFIED",
+      "lastVerified": "2026-12-13"
     }
   ],
   "relationships": [
@@ -8121,6 +8756,465 @@
         }
       ],
       "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00019",
+      "toId": "LHI-BRD-00006",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://mint.listedcompany.com/misc/presentation/20261117-mint-company-profile-3q2026.pdf#page=8",
+          "title": "Minor International 3Q26 Company Profile p.8",
+          "inspection": "PDF_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "PDF text and visual description available; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00019",
+      "toId": "LHI-BRD-00026",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://mint.listedcompany.com/misc/presentation/20261117-mint-company-profile-3q2026.pdf#page=8",
+          "title": "Minor International 3Q26 Company Profile p.8",
+          "inspection": "PDF_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "PDF text and visual description available; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00019",
+      "toId": "LHI-BRD-00082",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://mint.listedcompany.com/misc/presentation/20261117-mint-company-profile-3q2026.pdf#page=8",
+          "title": "Minor International 3Q26 Company Profile p.8",
+          "inspection": "PDF_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "PDF text and visual description available; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00019",
+      "toId": "LHI-BRD-00227",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://mint.listedcompany.com/misc/presentation/20261117-mint-company-profile-3q2026.pdf#page=8",
+          "title": "Minor International 3Q26 Company Profile p.8",
+          "inspection": "PDF_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "PDF text and visual description available; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00019",
+      "toId": "LHI-BRD-00050",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://mint.listedcompany.com/misc/presentation/20261117-mint-company-profile-3q2026.pdf#page=8",
+          "title": "Minor International 3Q26 Company Profile p.8",
+          "inspection": "PDF_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "PDF text and visual description available; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00019",
+      "toId": "LHI-BRD-00228",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://mint.listedcompany.com/misc/presentation/20261117-mint-company-profile-3q2026.pdf#page=8",
+          "title": "Minor International 3Q26 Company Profile p.8",
+          "inspection": "PDF_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "PDF text and visual description available; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00019",
+      "toId": "LHI-BRD-00229",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://mint.listedcompany.com/misc/presentation/20261117-mint-company-profile-3q2026.pdf#page=8",
+          "title": "Minor International 3Q26 Company Profile p.8",
+          "inspection": "PDF_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "PDF text and visual description available; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00019",
+      "toId": "LHI-BRD-00230",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://mint.listedcompany.com/misc/presentation/20261117-mint-company-profile-3q2026.pdf#page=8",
+          "title": "Minor International 3Q26 Company Profile p.8",
+          "inspection": "PDF_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "PDF text and visual description available; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00019",
+      "toId": "LHI-BRD-00231",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://mint.listedcompany.com/misc/presentation/20261117-mint-company-profile-3q2026.pdf#page=8",
+          "title": "Minor International 3Q26 Company Profile p.8",
+          "inspection": "PDF_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "PDF text and visual description available; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00019",
+      "toId": "LHI-BRD-00232",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://mint.listedcompany.com/misc/presentation/20261117-mint-company-profile-3q2026.pdf#page=8",
+          "title": "Minor International 3Q26 Company Profile p.8",
+          "inspection": "PDF_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "PDF text and visual description available; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00019",
+      "toId": "LHI-BRD-00233",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://mint.listedcompany.com/misc/presentation/20261117-mint-company-profile-3q2026.pdf#page=8",
+          "title": "Minor International 3Q26 Company Profile p.8",
+          "inspection": "PDF_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "PDF text and visual description available; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00019",
+      "toId": "LHI-BRD-00234",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://mint.listedcompany.com/misc/presentation/20261117-mint-company-profile-3q2026.pdf#page=8",
+          "title": "Minor International 3Q26 Company Profile p.8",
+          "inspection": "PDF_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "PDF text and visual description available; screenshot retrieval failed"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00027",
+      "toId": "LHI-BRD-00235",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
+          "title": "Radisson official brand directory",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED",
+      "regionScope": "依地區品牌權利及營運協議；美洲部分品牌權利由 Choice Hotels 持有（見集團介紹）"
+    },
+    {
+      "fromId": "LHI-GRP-00027",
+      "toId": "LHI-BRD-00236",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
+          "title": "Radisson official brand directory",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED",
+      "regionScope": "依地區品牌權利及營運協議；美洲部分品牌權利由 Choice Hotels 持有（見集團介紹）"
+    },
+    {
+      "fromId": "LHI-GRP-00027",
+      "toId": "LHI-BRD-00237",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
+          "title": "Radisson official brand directory",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED",
+      "regionScope": "依地區品牌權利及營運協議；美洲部分品牌權利由 Choice Hotels 持有（見集團介紹）"
+    },
+    {
+      "fromId": "LHI-GRP-00027",
+      "toId": "LHI-BRD-00238",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
+          "title": "Radisson official brand directory",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED",
+      "regionScope": "依地區品牌權利及營運協議；美洲部分品牌權利由 Choice Hotels 持有（見集團介紹）"
+    },
+    {
+      "fromId": "LHI-GRP-00027",
+      "toId": "LHI-BRD-00239",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
+          "title": "Radisson official brand directory",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED",
+      "regionScope": "依地區品牌權利及營運協議；美洲部分品牌權利由 Choice Hotels 持有（見集團介紹）"
+    },
+    {
+      "fromId": "LHI-GRP-00027",
+      "toId": "LHI-BRD-00240",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
+          "title": "Radisson official brand directory",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED",
+      "regionScope": "依地區品牌權利及營運協議；美洲部分品牌權利由 Choice Hotels 持有（見集團介紹）"
+    },
+    {
+      "fromId": "LHI-GRP-00027",
+      "toId": "LHI-BRD-00241",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
+          "title": "Radisson official brand directory",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED",
+      "regionScope": "依地區品牌權利及營運協議；美洲部分品牌權利由 Choice Hotels 持有（見集團介紹）"
+    },
+    {
+      "fromId": "LHI-GRP-00027",
+      "toId": "LHI-BRD-00242",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
+          "title": "Radisson official brand directory",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED",
+      "regionScope": "依地區品牌權利及營運協議；美洲部分品牌權利由 Choice Hotels 持有（見集團介紹）"
+    },
+    {
+      "fromId": "LHI-GRP-00027",
+      "toId": "LHI-BRD-00243",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
+          "title": "Radisson official brand directory",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED",
+      "regionScope": "依地區品牌權利及營運協議；美洲部分品牌權利由 Choice Hotels 持有（見集團介紹）"
+    },
+    {
+      "fromId": "LHI-GRP-00027",
+      "toId": "LHI-BRD-00244",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
+          "title": "Radisson official brand directory",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED",
+      "regionScope": "依地區品牌權利及營運協議；美洲部分品牌權利由 Choice Hotels 持有（見集團介紹）"
+    },
+    {
+      "fromId": "LHI-GRP-00013",
+      "toId": "LHI-BRD-00040",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.keyhotels.com.cn/brands/",
+          "title": "Key International official brands",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.keyhotels.com.cn/about/",
+          "title": "Key International joint venture history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "fromId": "LHI-GRP-00028",
+      "toId": "LHI-BRD-00040",
+      "type": "OPERATES_BRAND",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.keyhotels.com.cn/brands/",
+          "title": "Key International official brands",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.keyhotels.com.cn/about/",
+          "title": "Key International joint venture history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED",
+      "regionScope": "中國及蒙古的區域管理體系"
+    },
+    {
+      "fromId": "LHI-GRP-00028",
+      "toId": "LHI-BRD-00245",
+      "type": "OPERATES_BRAND",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.keyhotels.com.cn/brands/",
+          "title": "Key International official brands",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.keyhotels.com.cn/about/",
+          "title": "Key International joint venture history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED",
+      "regionScope": "中國及蒙古的區域管理體系"
+    },
+    {
+      "fromId": "LHI-GRP-00028",
+      "toId": "LHI-BRD-00246",
+      "type": "OPERATES_BRAND",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sources": [
+        {
+          "url": "https://www.keyhotels.com.cn/brands/",
+          "title": "Key International official brands",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "verificationStatus": "VERIFIED",
+      "regionScope": "中國及蒙古的區域管理體系"
     }
   ],
   "propertyLinks": [
