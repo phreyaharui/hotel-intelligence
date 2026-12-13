@@ -282,9 +282,9 @@
     "group": "Hyatt",
     "groupVerification": "PENDING",
     "propertyType": "飯店",
-    "openingKind": null,
+    "openingKind": "NEW_BUILD",
     "openingYear": 2027,
-    "timing": "Hyatt官方預計2027年開幕",
+    "timing": "2025-10-27品牌公告列2027；香港首間Andaz，新建125間客房",
     "sources": [
       {
         "url": "https://thenewgrand.com/most-anticipated/2027/",
@@ -295,7 +295,10 @@
         "url": "https://newsroom.hyatt.com/102725-Hyatt-Announces-Plans-for-First-Andaz-Hotel-in-Hong-Kong",
         "classification": "OFFICIAL",
         "verified": true,
-        "checked": "2026-12-12"
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT",
+        "observation": "2025-10-27品牌公告列2027；香港首間Andaz，新建125間客房",
+        "cacheNote": "retrieved snapshot crawled approximately four months earlier"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -304,10 +307,10 @@
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
       "archived": null,
-      "lastSourceReview": "2026-12-12"
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
@@ -319,6 +322,12 @@
         "event": "SOURCE_REVIEW",
         "reason": "Hyatt官方預計2027年開幕",
         "previousYear": 2027
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "2025-10-27品牌公告列2027；香港首間Andaz，新建125間客房；本次取得的網頁快照約四個月前擷取，非即時施工確認"
       }
     ],
     "legacy": {
@@ -352,7 +361,7 @@
     "propertyType": "飯店",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "品牌官網列2027春季",
+    "timing": "品牌飯店正文列2027年春季；194間客房",
     "sources": [
       {
         "url": "https://thenewgrand.com/most-anticipated/2027/",
@@ -363,7 +372,10 @@
         "url": "https://www.mandarinoriental.com/en/hangzhou/wulin",
         "classification": "OFFICIAL",
         "verified": true,
-        "checked": "2026-12-12"
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT",
+        "observation": "品牌飯店正文列2027年春季；194間客房",
+        "cacheNote": "retrieved snapshot crawled approximately four months earlier"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -372,10 +384,10 @@
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
       "archived": null,
-      "lastSourceReview": "2026-12-12"
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
@@ -387,6 +399,12 @@
         "event": "SOURCE_REVIEW",
         "reason": "品牌官網列2027春季",
         "previousYear": 2027
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "品牌飯店正文列2027年春季；194間客房；本次取得的網頁快照約四個月前擷取，非即時施工確認"
       }
     ],
     "legacy": {
@@ -1339,7 +1357,7 @@
     "propertyType": "度假村",
     "openingKind": null,
     "openingYear": 2028,
-    "timing": "品牌官網列2028年；較早開發商公告列2027",
+    "timing": "品牌飯店正文列2028；216間客房、套房及住宅合計，非純飯店客房數",
     "sources": [
       {
         "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
@@ -1347,16 +1365,19 @@
         "verified": false
       },
       {
-        "url": "https://www.anantara.com/en/dragon-seseh-bali",
+        "url": "https://media.minorhotels.com/en-GLO/237850-anantara-hotels-resorts-to-introduce-modern-luxury-to-balis-seseh-beach/",
         "classification": "OFFICIAL",
         "verified": true,
         "checked": "2026-12-12"
       },
       {
-        "url": "https://media.minorhotels.com/en-GLO/237850-anantara-hotels-resorts-to-introduce-modern-luxury-to-balis-seseh-beach/",
+        "url": "https://www.anantara.com/en/dragon-seseh-bali",
         "classification": "OFFICIAL",
         "verified": true,
-        "checked": "2026-12-12"
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT",
+        "observation": "品牌飯店正文列2028；216間客房、套房及住宅合計，非純飯店客房數",
+        "cacheNote": "retrieved snapshot crawled approximately four months earlier"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -1365,10 +1386,10 @@
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
       "archived": null,
-      "lastSourceReview": "2026-12-12"
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
@@ -1380,6 +1401,12 @@
         "event": "SOURCE_REVIEW",
         "previousYear": null,
         "reason": "品牌官網列2028年；較早開發商公告列2027"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2028,
+        "reason": "品牌飯店正文列2028；216間客房、套房及住宅合計，非純飯店客房數；本次取得的網頁快照約四個月前擷取，非即時施工確認"
       }
     ],
     "legacy": {
@@ -2687,7 +2714,7 @@
     "propertyType": "度假村",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "品牌官網列2027",
+    "timing": "品牌飯店正文列2027；196間湖景客房及套房",
     "sources": [
       {
         "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
@@ -2698,7 +2725,10 @@
         "url": "https://www.anantara.com/en/thousand-island-lake",
         "classification": "OFFICIAL",
         "verified": true,
-        "checked": "2026-12-12"
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT",
+        "observation": "品牌飯店正文列2027；196間湖景客房及套房",
+        "cacheNote": "retrieved snapshot crawled approximately four months earlier"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -2707,10 +2737,10 @@
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
       "archived": null,
-      "lastSourceReview": "2026-12-12"
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
@@ -2722,6 +2752,12 @@
         "event": "SOURCE_REVIEW",
         "reason": "品牌官網列2027",
         "previousYear": null
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "品牌飯店正文列2027；196間湖景客房及套房；本次取得的網頁快照約四個月前擷取，非即時施工確認"
       }
     ],
     "legacy": {
@@ -2755,7 +2791,7 @@
     "propertyType": "度假村",
     "openingKind": null,
     "openingYear": 2027,
-    "timing": "品牌官網列2027",
+    "timing": "品牌飯店正文列2027；90間客房及套房",
     "sources": [
       {
         "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
@@ -2766,7 +2802,10 @@
         "url": "https://www.anantara.com/en/clear-water-bay-sanya",
         "classification": "OFFICIAL",
         "verified": true,
-        "checked": "2026-12-12"
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT",
+        "observation": "品牌飯店正文列2027；90間客房及套房",
+        "cacheNote": "retrieved snapshot crawled approximately four months earlier"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -2775,10 +2814,10 @@
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
       "archived": null,
-      "lastSourceReview": "2026-12-12"
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
@@ -2790,6 +2829,12 @@
         "event": "SOURCE_REVIEW",
         "reason": "品牌官網列2027",
         "previousYear": null
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2027,
+        "reason": "品牌飯店正文列2027；90間客房及套房；本次取得的網頁快照約四個月前擷取，非即時施工確認"
       }
     ],
     "legacy": {
@@ -3458,7 +3503,7 @@
     "propertyType": "度假村",
     "openingKind": null,
     "openingYear": 2028,
-    "timing": "品牌官網列2028年，73間旅宿",
+    "timing": "品牌飯店正文列2028；Kaafu Atoll雙島計畫，主要島嶼73間住宿單位",
     "sources": [
       {
         "url": "https://saostay.com/hotel-openings/region/asia",
@@ -3469,7 +3514,10 @@
         "url": "https://www.corinthia.com/en-gb/maldives/",
         "classification": "OFFICIAL",
         "verified": true,
-        "checked": "2026-12-12"
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT",
+        "observation": "品牌飯店正文列2028；Kaafu Atoll雙島計畫，主要島嶼73間住宿單位",
+        "cacheNote": "retrieved snapshot crawled approximately four months earlier"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -3478,10 +3526,10 @@
     "dates": {
       "migrated": "2026-12-12",
       "firstRecorded": null,
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "lastMaterialProgress": null,
       "archived": null,
-      "lastSourceReview": "2026-12-12"
+      "lastSourceReview": "2026-12-13"
     },
     "history": [
       {
@@ -3493,6 +3541,12 @@
         "event": "SOURCE_REVIEW",
         "reason": "品牌官網列2028年，73間旅宿",
         "previousYear": 2028
+      },
+      {
+        "date": "2026-12-13",
+        "event": "SOURCE_REVIEW",
+        "previousYear": 2028,
+        "reason": "品牌飯店正文列2028；Kaafu Atoll雙島計畫，主要島嶼73間住宿單位；本次取得的網頁快照約四個月前擷取，非即時施工確認"
       }
     ],
     "legacy": {
