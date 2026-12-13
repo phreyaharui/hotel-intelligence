@@ -92,6 +92,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Taipei",
+    "adminArea1Zh": "台北市",
+    "adminArea1Type": "Municipality",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "台北"
     }
   },
   {
@@ -220,6 +229,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Tainan",
+    "adminArea1Zh": "台南市",
+    "adminArea1Type": "Municipality",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "台南"
     }
   },
   {
@@ -318,6 +336,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Taipei",
+    "adminArea1Zh": "台北市",
+    "adminArea1Type": "Municipality",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "台北信義區"
     }
   },
   {
@@ -410,6 +437,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Taipei",
+    "adminArea1Zh": "台北市",
+    "adminArea1Type": "Municipality",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "台北信義區"
     }
   },
   {
@@ -502,6 +538,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Taichung",
+    "adminArea1Zh": "台中市",
+    "adminArea1Type": "Municipality",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "台中"
     }
   },
   {
@@ -582,6 +627,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Taichung",
+    "adminArea1Zh": "台中市",
+    "adminArea1Type": "Municipality",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "台中"
     }
   },
   {
@@ -662,6 +716,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Taichung",
+    "adminArea1Zh": "台中市",
+    "adminArea1Type": "Municipality",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "台中"
     }
   },
   {
@@ -746,6 +809,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Kaohsiung",
+    "adminArea1Zh": "高雄市",
+    "adminArea1Type": "Municipality",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "高雄"
     }
   },
   {
@@ -823,6 +895,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Pingtung",
+    "adminArea1Zh": "屏東縣",
+    "adminArea1Type": "County",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "屏東墾丁"
     }
   },
   {
@@ -908,6 +989,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Taipei",
+    "adminArea1Zh": "台北市",
+    "adminArea1Type": "Municipality",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "台北"
     }
   },
   {
@@ -1004,6 +1094,15 @@
     "expectedOpeningEnd": "2027-01-01",
     "formerName": "Farglory Hotel Hualien",
     "formerSource": "https://www.farglory-hotel.com.tw/news-detail/001/",
-    "formerNameVerified": true
+    "formerNameVerified": true,
+    "adminArea1": "Hualien",
+    "adminArea1Zh": "花蓮縣",
+    "adminArea1Type": "County",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "花蓮"
+    }
   }
 ]
