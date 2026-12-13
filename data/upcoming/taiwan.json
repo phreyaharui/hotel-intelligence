@@ -158,6 +158,12 @@
         "verified": false,
         "checked": "2026-12-13",
         "observation": "2027年3月"
+      },
+      {
+        "url": "https://stories.hilton.com/apac/releases/hilton-luxury-sets-the-stage-for-2027",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "OFFICIAL",
@@ -257,6 +263,12 @@
         "verified": true,
         "checked": "2026-12-13",
         "observation": "2027年目標"
+      },
+      {
+        "url": "https://newsroom.hyatt.com/news-releases?item=124568",
+        "classification": null,
+        "verified": false,
+        "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
       }
     ],
     "sourceStatus": "MEDIA_REPORTED",
@@ -989,6 +1001,9 @@
       "checked": "2026-12-12"
     },
     "expectedOpeningStart": "2027-01-01",
-    "expectedOpeningEnd": "2027-01-01"
+    "expectedOpeningEnd": "2027-01-01",
+    "formerName": "Farglory Hotel Hualien",
+    "formerSource": "https://www.farglory-hotel.com.tw/news-detail/001/",
+    "formerNameVerified": true
   }
 ]
