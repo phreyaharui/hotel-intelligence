@@ -1,0 +1,3619 @@
+{
+  "date": "2026-12-13",
+  "scope": "All 233 records assessed for existing evidence; not all sources independently reopened",
+  "records": [
+    {
+      "id": "LHI-TAIWAN-00001",
+      "name": "Four Seasons Hotel Taipei",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named property in brand portfolio or development pipeline; not legal ownership or opening-date confirmation"
+    },
+    {
+      "id": "LHI-TAIWAN-00002",
+      "name": "Signia Hilton Tainan",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00010",
+      "brandId": "LHI-BRD-00072",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named property in brand portfolio or development pipeline; not legal ownership or opening-date confirmation"
+    },
+    {
+      "id": "LHI-TAIWAN-00003",
+      "name": "Park Hyatt Taipei",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00011",
+      "brandId": "LHI-BRD-00058",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named property in brand portfolio or development pipeline; not legal ownership or opening-date confirmation"
+    },
+    {
+      "id": "LHI-TAIWAN-00004",
+      "name": "Andaz Taipei",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00011",
+      "brandId": "LHI-BRD-00007",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named property in brand portfolio or development pipeline; not legal ownership or opening-date confirmation"
+    },
+    {
+      "id": "LHI-TAIWAN-00005",
+      "name": "Andaz Taichung",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00011",
+      "brandId": "LHI-BRD-00007",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named property in brand portfolio or development pipeline; not legal ownership or opening-date confirmation"
+    },
+    {
+      "id": "LHI-TAIWAN-00006",
+      "name": "JW Marriott Taichung",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00038",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://www.harpersbazaar.com/tw/life/trips/g74459792/2027-new-hotels-opening-in-taiwan/",
+          "classification": "MEDIA_REPORTED",
+          "verified": true,
+          "inspection": "PAGE_TEXT"
+        },
+        {
+          "url": "https://imreadygo.com/232782/",
+          "classification": "MEDIA_REPORTED",
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_ONLY"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-TAIWAN-00007",
+      "name": "Kempinski Taichung",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00013",
+      "brandId": "LHI-BRD-00040",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://www.harpersbazaar.com/tw/life/trips/g74459792/2027-new-hotels-opening-in-taiwan/",
+          "classification": "MEDIA_REPORTED",
+          "verified": true,
+          "inspection": "PAGE_TEXT"
+        },
+        {
+          "url": "https://travel.udn.com/travel/story/7934/9491055",
+          "classification": "MEDIA_REPORTED",
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_ONLY"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-TAIWAN-00008",
+      "name": "Hyatt Regency Kaohsiung",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00011",
+      "brandId": "LHI-BRD-00035",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named property in brand portfolio or development pipeline; not legal ownership or opening-date confirmation"
+    },
+    {
+      "id": "LHI-TAIWAN-00009",
+      "name": "Capella Kenting",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00005",
+      "brandId": "LHI-BRD-00015",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named property in brand portfolio or development pipeline; not legal ownership or opening-date confirmation"
+    },
+    {
+      "id": "LHI-TAIWAN-00010",
+      "name": "Taipei Twins hotel (brand TBA)",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00017",
+      "brandId": null,
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://twtv.jp/taipei/new-hotels-taipei-2027/",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.bella.tw/articles/travel%26foodies/55822/marriott-taipeitwins-hotel",
+          "classification": "MEDIA_REPORTED",
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_ONLY"
+        },
+        {
+          "url": "https://tophotel.news/taiwanese-hotel-groups-branch-out/",
+          "classification": "MEDIA_REPORTED",
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_ONLY"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-TAIWAN-00011",
+      "name": "Hualien Farglory Hotel, Vignette Collection",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00012",
+      "brandId": "LHI-BRD-00086",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named property in brand portfolio or development pipeline; not legal ownership or opening-date confirmation"
+    },
+    {
+      "id": "LHI-JAPAN-00001",
+      "name": "Four Seasons Resort and Residences Okinawa",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Existing verified official property announcement or listing, together with verified group-brand portfolio relationship; does not establish legal ownership or opening date."
+    },
+    {
+      "id": "LHI-JAPAN-00002",
+      "name": "Waldorf Astoria Tokyo Nihonbashi",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00010",
+      "brandId": "LHI-BRD-00090",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Existing verified official property announcement or listing, together with verified group-brand portfolio relationship; does not establish legal ownership or opening date."
+    },
+    {
+      "id": "LHI-JAPAN-00003",
+      "name": "HOSHINOYA Asuka",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00026",
+      "brandId": "LHI-BRD-00034",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named property and verified portfolio relationship; not legal ownership or opening-date confirmation"
+    },
+    {
+      "id": "LHI-JAPAN-00004",
+      "name": "Andaz Hiroshima",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00011",
+      "brandId": "LHI-BRD-00007",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Existing verified official property announcement or listing, together with verified group-brand portfolio relationship; does not establish legal ownership or opening date."
+    },
+    {
+      "id": "LHI-JAPAN-00005",
+      "name": "Alila Sengokuhara Hakone",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00011",
+      "brandId": "LHI-BRD-00004",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Existing verified official property announcement or listing, together with verified group-brand portfolio relationship; does not establish legal ownership or opening date."
+    },
+    {
+      "id": "LHI-JAPAN-00006",
+      "name": "Aman Niseko",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00002",
+      "brandId": "LHI-BRD-00005",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Existing verified official property announcement or listing, together with verified group-brand portfolio relationship; does not establish legal ownership or opening date."
+    },
+    {
+      "id": "LHI-JAPAN-00007",
+      "name": "Tokyo, Dorchester Collection",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00007",
+      "brandId": "LHI-BRD-00024",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named property and verified portfolio relationship; not legal ownership or opening-date confirmation"
+    },
+    {
+      "id": "LHI-JAPAN-00008",
+      "name": "Regent Kyoto",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00012",
+      "brandId": "LHI-BRD-00064",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Existing verified official property announcement or listing, together with verified group-brand portfolio relationship; does not establish legal ownership or opening date."
+    },
+    {
+      "id": "LHI-JAPAN-00009",
+      "name": "The Langham Tokyo",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00015",
+      "brandId": "LHI-BRD-00078",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named property and verified portfolio relationship; not legal ownership or opening-date confirmation"
+    },
+    {
+      "id": "LHI-JAPAN-00010",
+      "name": "Rosewood Tokyo",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00024",
+      "brandId": "LHI-BRD-00069",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Existing verified official property announcement or listing, together with verified group-brand portfolio relationship; does not establish legal ownership or opening date."
+    },
+    {
+      "id": "LHI-JAPAN-00011",
+      "name": "Mandarin Oriental Setouchi at Naoshima",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00016",
+      "brandId": "LHI-BRD-00048",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Existing verified official property announcement or listing, together with verified group-brand portfolio relationship; does not establish legal ownership or opening date."
+    },
+    {
+      "id": "LHI-JAPAN-00012",
+      "name": "Fairmont Niseko",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00001",
+      "brandId": "LHI-BRD-00029",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Existing verified official property announcement or listing, together with verified group-brand portfolio relationship; does not establish legal ownership or opening date."
+    },
+    {
+      "id": "LHI-JAPAN-00013",
+      "name": "TRUNK(HOTEL) SAPPORO",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00030",
+      "brandId": "LHI-BRD-00083",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named property and verified portfolio relationship; not legal ownership or opening-date confirmation"
+    },
+    {
+      "id": "LHI-JAPAN-00014",
+      "name": "Regent Karuizawa",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00012",
+      "brandId": "LHI-BRD-00064",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Existing verified official property announcement or listing, together with verified group-brand portfolio relationship; does not establish legal ownership or opening date."
+    },
+    {
+      "id": "LHI-JAPAN-00015",
+      "name": "Conrad Yokohama",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00010",
+      "brandId": "LHI-BRD-00022",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Existing verified official property announcement or listing, together with verified group-brand portfolio relationship; does not establish legal ownership or opening date."
+    },
+    {
+      "id": "LHI-JAPAN-00016",
+      "name": "Raffles Tokyo",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00001",
+      "brandId": "LHI-BRD-00063",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Existing verified official property announcement or listing, together with verified group-brand portfolio relationship; does not establish legal ownership or opening date."
+    },
+    {
+      "id": "LHI-JAPAN-00017",
+      "name": "Park Hyatt Sapporo",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00011",
+      "brandId": "LHI-BRD-00058",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Existing verified official property announcement or listing, together with verified group-brand portfolio relationship; does not establish legal ownership or opening date."
+    },
+    {
+      "id": "LHI-JAPAN-00018",
+      "name": "Conrad Kobe",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00010",
+      "brandId": "LHI-BRD-00022",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Existing verified official property announcement or listing, together with verified group-brand portfolio relationship; does not establish legal ownership or opening date."
+    },
+    {
+      "id": "LHI-KOREA-00001",
+      "name": "Rosewood Seoul",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00024",
+      "brandId": "LHI-BRD-00069",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review."
+    },
+    {
+      "id": "LHI-KOREA-00002",
+      "name": "Mandarin Oriental Seoul",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00016",
+      "brandId": "LHI-BRD-00048",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review."
+    },
+    {
+      "id": "LHI-KOREA-00003",
+      "name": "Janu South Korea",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00002",
+      "brandId": "LHI-BRD-00037",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.koreatimes.co.kr/amp/lifestyle/travel-food/20260820/k-culture-boom-is-reshaping-seouls-hotel-market",
+          "classification": "MEDIA_REPORTED",
+          "verified": true
+        },
+        {
+          "url": "https://www.janu.com/destinations/",
+          "classification": "OFFICIAL",
+          "verified": true
+        },
+        {
+          "url": "https://www.sophibee.com/travel/turks-caicos-and-beyond-exploring-janu-amans-soulful-sister-brand-and-its-new-destinations/",
+          "classification": "MEDIA_REPORTED",
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_ONLY"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-KOREA-00005",
+      "name": "Paradise Jangchung",
+      "status": "PROVISIONAL",
+      "groupId": null,
+      "brandId": "LHI-BRD-00057",
+      "disposition": "INDEPENDENT_OR_GROUP_UNRESOLVED",
+      "candidateSources": [
+        {
+          "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654455#page=3",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://blog.paradise.co.kr/2903?category=567285",
+          "classification": "OFFICIAL",
+          "verified": true
+        },
+        {
+          "url": "https://kind.krx.co.kr/external/2025/10/21/000050/20251021000081/10601.htm",
+          "classification": "OFFICIAL",
+          "verified": true
+        },
+        {
+          "url": "https://www.koreajoongangdaily.com/business/seouls-luxury-hotels-are-checking-into-a-new-level-of-opulence/12892095",
+          "classification": "MEDIA_REPORTED",
+          "verified": true
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-KOREA-00006",
+      "name": "Sheraton Seoul (Yongsan)",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00070",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654455#page=3",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.news1.kr/industry/hotel-tourism/5626479",
+          "classification": "MEDIA_REPORTED",
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_ONLY"
+        },
+        {
+          "url": "https://www.etnews.com/20241210000239",
+          "classification": "MEDIA_REPORTED",
+          "verified": true
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-KOREA-00007",
+      "name": "Aman Seoul",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00002",
+      "brandId": "LHI-BRD-00005",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review."
+    },
+    {
+      "id": "LHI-KOREA-00008",
+      "name": "The Plaza Seoul",
+      "status": "PROVISIONAL",
+      "groupId": null,
+      "brandId": "LHI-BRD-00081",
+      "disposition": "INDEPENDENT_OR_GROUP_UNRESOLVED",
+      "candidateSources": [
+        {
+          "url": "https://www.sentv.co.kr/article/view/sentv202609280109?d=pc",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.hoteltheplaza.com/jp/",
+          "classification": "OFFICIAL",
+          "verified": true
+        },
+        {
+          "url": "https://www.hwrc.co.kr/hwrc/news_room/news_room_view.do?news_room_seq=146&num=122&num=87",
+          "classification": "OFFICIAL",
+          "verified": true
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-KOREA-00010",
+      "name": "Ritz-Carlton Seoul (former Millennium Hilton site)",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00066",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://www.standardabroad.com/city/seoul/articles/where-to-stay-in-seoul",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.yna.co.kr/view/AKR20250421044000008",
+          "classification": "DEVELOPER_REPORTED",
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_ONLY"
+        },
+        {
+          "url": "https://en.fnnews.com/news/202608201430469136",
+          "classification": "MEDIA_REPORTED",
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_ONLY"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-KOREA-00011",
+      "name": "InterContinental Pyeongtaek",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00012",
+      "brandId": "LHI-BRD-00036",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-KOREA-00012",
+      "name": "JW Marriott Yeosu",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00038",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://chanveler.github.io/industry-notes/%EC%97%AC%ED%96%89/05_%EC%97%AC%ED%96%89_%ED%98%B8%ED%85%94%EA%B3%BC%EB%A0%8C%ED%84%B0%EC%B9%B4",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://en.sedaily.com/society/2026/02/19/jw-marriott-to-open-first-honam-region-location-on-yeosus",
+          "classification": "DEVELOPER_REPORTED",
+          "verified": true
+        },
+        {
+          "url": "https://biz.heraldcorp.com/article/10908967",
+          "classification": "DEVELOPER_REPORTED",
+          "verified": true
+        },
+        {
+          "url": "https://biz.heraldcorp.com/article/10965879",
+          "classification": "DEVELOPER_REPORTED",
+          "verified": true,
+          "inspection": "PAGE_TEXT"
+        },
+        {
+          "url": "https://www.yna.co.kr/view/AKR20260320043100008",
+          "classification": "DEVELOPER_REPORTED",
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_ONLY"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-ASIA-00001",
+      "name": "Four Seasons Hotel Shanghai",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-ASIA-00002",
+      "name": "Conrad Kuala Lumpur",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00010",
+      "brandId": "LHI-BRD-00022",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-ASIA-00003",
+      "name": "Conrad Phu Quoc",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00010",
+      "brandId": "LHI-BRD-00022",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-ASIA-00004",
+      "name": "Signia Hilton Jaipur",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00010",
+      "brandId": "LHI-BRD-00072",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-ASIA-00005",
+      "name": "Andaz Hong Kong Central",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00011",
+      "brandId": "LHI-BRD-00007",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review."
+    },
+    {
+      "id": "LHI-ASIA-00006",
+      "name": "Mandarin Oriental Hangzhou",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00016",
+      "brandId": "LHI-BRD-00048",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review."
+    },
+    {
+      "id": "LHI-ASIA-00007",
+      "name": "Mandarin Oriental Suzhou",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00016",
+      "brandId": "LHI-BRD-00048",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership."
+    },
+    {
+      "id": "LHI-ASIA-00008",
+      "name": "The Langham Kuala Lumpur",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00015",
+      "brandId": "LHI-BRD-00078",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review."
+    },
+    {
+      "id": "LHI-ASIA-00009",
+      "name": "Conrad Bangkok Sukhumvit Queen’s Park",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00010",
+      "brandId": "LHI-BRD-00022",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-ASIA-00010",
+      "name": "The Apurva Kempinski Ubud",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00013",
+      "brandId": "LHI-BRD-00040",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-ASIA-00011",
+      "name": "Aman Singapore",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00002",
+      "brandId": "LHI-BRD-00005",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-ASIA-00012",
+      "name": "W Singapore Marina View",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00089",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership."
+    },
+    {
+      "id": "LHI-ASIA-00013",
+      "name": "LUXNAM Phu Quoc",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00029",
+      "brandId": "LHI-BRD-00045",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.luxresorts.com/en/vietnam/hotel/luxnamphuquoc",
+          "classification": "OFFICIAL",
+          "verified": true,
+          "inspection": "PAGE_TEXT"
+        },
+        {
+          "url": "https://press.theluxcollective.com/press-releases/theluxcollective-globalexpansion-newsignings-worldwidepipeline",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-ASIA-00014",
+      "name": "Regent Kuala Lumpur",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00012",
+      "brandId": "LHI-BRD-00064",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership."
+    },
+    {
+      "id": "LHI-ASIA-00015",
+      "name": "Mandarin Oriental Langkawi",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00016",
+      "brandId": "LHI-BRD-00048",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-ASIA-00016",
+      "name": "Bulgari Resort Ranfushi",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00014",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.bulgarihotels.com/en-US/ranfushi",
+          "classification": "OFFICIAL",
+          "verified": true
+        },
+        {
+          "url": "https://www.bulgarihotels.com/en_US/bali/whats-on/article?articleTopic=Art&id=29224228-2a19-4d54-ba80-ba52a531b8e7",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-ASIA-00017",
+      "name": "Amanolu",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00002",
+      "brandId": "LHI-BRD-00005",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-ASIA-00018",
+      "name": "Atlantis The Royal Maldives",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00014",
+      "brandId": "LHI-BRD-00009",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review."
+    },
+    {
+      "id": "LHI-ASIA-00019",
+      "name": "Kempinski Saigon River",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00013",
+      "brandId": "LHI-BRD-00040",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-ASIA-00020",
+      "name": "Anantara Dragon Seseh Bali",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00019",
+      "brandId": "LHI-BRD-00006",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review."
+    },
+    {
+      "id": "LHI-ASIA-00021",
+      "name": "Nobu Hotel Bangkok",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00020",
+      "brandId": "LHI-BRD-00052",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-ASIA-00022",
+      "name": "Nobu Hotel Danang",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00020",
+      "brandId": "LHI-BRD-00052",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-ASIA-00023",
+      "name": "Baccarat Hotel & Residences Maldives",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00056",
+      "brandId": "LHI-BRD-00011",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.baccarathotels.com/hotels-residences",
+          "classification": "OFFICIAL",
+          "verified": true
+        },
+        {
+          "url": "https://www.starwoodhotels.com/node/211?from=shhotelsandresorts.com",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-ASIA-00024",
+      "name": "Rosewood Ranfaru",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00024",
+      "brandId": "LHI-BRD-00069",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-ASIA-00025",
+      "name": "Janu Maldives",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00002",
+      "brandId": "LHI-BRD-00037",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.janu.com/destinations/",
+          "classification": "OFFICIAL",
+          "verified": true
+        },
+        {
+          "url": "https://www.janu.com/development/",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-ASIA-00026",
+      "name": "Nobu Hotel Maldives",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00020",
+      "brandId": "LHI-BRD-00052",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-ASIA-00027",
+      "name": "Maxx Royal Maldives",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00018",
+      "brandId": "LHI-BRD-00049",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.travelandtourworld.com/news/article/maxx-royal-resorts-appoints-new-corporate-chef-ahead-of-2027-maldives-opening/",
+          "classification": "MEDIA_REPORTED",
+          "verified": true,
+          "inspection": "SEARCH_RESULT_OR_PAGE"
+        },
+        {
+          "url": "https://maldivesresortregister.com/new-resorts-maldives/maxx-royal-maldives/",
+          "classification": "MEDIA_REPORTED",
+          "verified": true,
+          "inspection": "SEARCH_RESULT_OR_PAGE"
+        },
+        {
+          "url": "https://www.maxxroyal.com/turkiye",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-ASIA-00028",
+      "name": "Four Seasons Hotel Xi’an",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-ASIA-00029",
+      "name": "Mandarin Oriental Tianfu Chengdu",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00016",
+      "brandId": "LHI-BRD-00048",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-ASIA-00030",
+      "name": "Patina Sanya",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00005",
+      "brandId": "LHI-BRD-00060",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review."
+    },
+    {
+      "id": "LHI-ASIA-00031",
+      "name": "Rosewood Shanghai",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00024",
+      "brandId": "LHI-BRD-00069",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.rosewoodhotels.com/en/discover",
+          "classification": "OFFICIAL",
+          "verified": true
+        },
+        {
+          "url": "https://www.rosewoodhotels.com/en/default?gclsrc=aw.ds",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-ASIA-00032",
+      "name": "Capella Shenzhen",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00005",
+      "brandId": "LHI-BRD-00015",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review."
+    },
+    {
+      "id": "LHI-ASIA-00033",
+      "name": "Regent Sanya",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00012",
+      "brandId": "LHI-BRD-00064",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership."
+    },
+    {
+      "id": "LHI-ASIA-00034",
+      "name": "The Shanghai EDITION Chang Feng Park",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00025",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-ASIA-00035",
+      "name": "The Langham Xiamen Seaworld",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00015",
+      "brandId": "LHI-BRD-00078",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership."
+    },
+    {
+      "id": "LHI-ASIA-00036",
+      "name": "The Langham Chengdu",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00015",
+      "brandId": "LHI-BRD-00078",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.greateagle.com.hk/storage/photos/shares/finance-reports/e-2021%20Interim%20Results%20presentation%20%28R%29.pdf#page=18",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        },
+        {
+          "url": "https://en.yanghd.com/projects/detail/61/3",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-ASIA-00037",
+      "name": "The Langham Nanjing",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00015",
+      "brandId": "LHI-BRD-00078",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership."
+    },
+    {
+      "id": "LHI-ASIA-00038",
+      "name": "The Langham Foshan",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00015",
+      "brandId": "LHI-BRD-00078",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership."
+    },
+    {
+      "id": "LHI-ASIA-00039",
+      "name": "Anantara Thousand Island Lake Resort",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00019",
+      "brandId": "LHI-BRD-00006",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review."
+    },
+    {
+      "id": "LHI-ASIA-00040",
+      "name": "Anantara Clear Water Bay Sanya",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00019",
+      "brandId": "LHI-BRD-00006",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review."
+    },
+    {
+      "id": "LHI-ASIA-00041",
+      "name": "Upper House Shenzhen",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00025",
+      "brandId": "LHI-BRD-00084",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://www.thenewstays.com/journal/new-hotels-asia-2027/",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.swirehotels.com/en/Our-Story/Media/Press-Release/SH/2025/UH-Rebrand/",
+          "classification": "OFFICIAL",
+          "verified": true
+        },
+        {
+          "url": "https://www.upperhouse.com/en/houses-not-hotels/",
+          "classification": "OFFICIAL",
+          "verified": true
+        },
+        {
+          "url": "https://www.swirehotels.com/en/our-story/media/press-release/sh/2025/uh-rebrand/",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-ASIA-00042",
+      "name": "Four Seasons Hotel Hanoi at Hoan Kiem Lake",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-ASIA-00043",
+      "name": "Mandarin Oriental Da Nang",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00016",
+      "brandId": "LHI-BRD-00048",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-ASIA-00044",
+      "name": "Mandarin Oriental Bali",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00016",
+      "brandId": "LHI-BRD-00048",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-ASIA-00045",
+      "name": "Waldorf Astoria Bali",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00010",
+      "brandId": "LHI-BRD-00090",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-ASIA-00046",
+      "name": "Raffles Ranthambore",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00001",
+      "brandId": "LHI-BRD-00063",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-ASIA-00047",
+      "name": "Waldorf Astoria Hanoi",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00010",
+      "brandId": "LHI-BRD-00090",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-ASIA-00048",
+      "name": "JW Marriott Phuket Chalong Bay",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00038",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership."
+    },
+    {
+      "id": "LHI-ASIA-00049",
+      "name": "W Phu Quoc",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00089",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership."
+    },
+    {
+      "id": "LHI-ASIA-00050",
+      "name": "Corinthia Maldives",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00065",
+      "brandId": "LHI-BRD-00023",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review."
+    },
+    {
+      "id": "LHI-ASIA-00051",
+      "name": "Rosewood Ningbo",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00024",
+      "brandId": "LHI-BRD-00069",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-ASIA-00052",
+      "name": "The Oberoi Grand Kolkata",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00036",
+      "brandId": "LHI-BRD-00054",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://saostay.com/hotel-openings/region/asia",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.oberoihotels.com/contact-us/",
+          "classification": "OFFICIAL",
+          "verified": true
+        },
+        {
+          "url": "https://www.oberoihotels.com/hotels-in-kolkata/dining/",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        },
+        {
+          "url": "https://www.bazaarwatch.com/announcement/49826/eih-limited-closure-of-operations",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-ASIA-00053",
+      "name": "The Ritz-Carlton Bangkok, The Riverside",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00066",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://www.assetworldcorp-th.com/en/newsroom/news-activities/1119/awc-expands-awc-riverside-journey-with-thb-29-billion-new-luxury-destination-in-one-of-the-most-prime-locations-along-the-chao-phraya-river",
+          "classification": "DEVELOPER_REPORTED",
+          "verified": true
+        },
+        {
+          "url": "https://www.assetworldcorp-th.com/en/newsroom/news-activities/931/awc-commences-first-piling-for-the-ritz-carlton-bangkok-the-riverside-preserving-and-transforming-the-lhong-1919-riverside-heritage-destination-and-song-wat-into-a-world-class-destination",
+          "classification": "DEVELOPER_REPORTED",
+          "verified": true
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-ASIA-00054",
+      "name": "The Ritz-Carlton Phuket Resort and Spa",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00066",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.assetworldcorp-th.com/en/newsroom/news-activities/590/awc-signs-agreement-with-marriott-international-to-launch-the-ritz-carlton-phuket-creating-a-new-benchmark-in-luxury-hospitality-on-the-island",
+          "classification": "DEVELOPER_REPORTED",
+          "verified": true
+        },
+        {
+          "url": "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf#page=2",
+          "classification": "DEVELOPER_REPORTED",
+          "verified": true,
+          "inspection": "TEXT_ONLY_SCREENSHOT_UNAVAILABLE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-ASIA-00055",
+      "name": "Plaza Athénée Nobu Hotel & Spa Bangkok",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00020",
+      "brandId": "LHI-BRD-00062",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.nobuhotels.com/hotel-collection/plaza-athenee-nobu-hotel-bangkok/",
+          "classification": "OFFICIAL",
+          "verified": true
+        },
+        {
+          "url": "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf#page=2",
+          "classification": "DEVELOPER_REPORTED",
+          "verified": true,
+          "inspection": "TEXT_ONLY_SCREENSHOT_UNAVAILABLE"
+        },
+        {
+          "url": "https://www.assetworldcorp-th.com/en/newsroom/news-activities/1119/awc-expands-awc-riverside-journey-with-thb-29-billion-new-luxury-destination-in-one-of-the-most-prime-locations-along-the-chao-phraya-river",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-ASIA-00056",
+      "name": "The Okura Prestige Sukhumvit Bangkok Hotel and Spa",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00021",
+      "brandId": "LHI-BRD-00055",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-ASIA-00057",
+      "name": "Okura Resort Chiang Mai",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00021",
+      "brandId": "LHI-BRD-00055",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-ASIA-00058",
+      "name": "Banyan Tree Jomtien Pattaya",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00001",
+      "brandId": "LHI-BRD-00012",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf#page=2",
+          "classification": "DEVELOPER_REPORTED",
+          "verified": true,
+          "inspection": "TEXT_ONLY_SCREENSHOT_UNAVAILABLE"
+        },
+        {
+          "url": "https://hub.optiwise.io/storage/8/annual-report/2023/awc-one-report2023-en.pdf#page=79",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-ASIA-00059",
+      "name": "InterContinental Bangkok Chinatown",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00012",
+      "brandId": "LHI-BRD-00036",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-ASIA-00060",
+      "name": "Pathom House, Bangkok",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00022",
+      "brandId": "LHI-BRD-00059",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://www.marriott.com/marriott-brands/portfolio/openings",
+          "classification": "OFFICIAL",
+          "verified": true
+        },
+        {
+          "url": "https://www.onebangkok.com/en/press-media/pathom-house/",
+          "classification": "DEVELOPER_REPORTED",
+          "verified": true
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-ASIA-00061",
+      "name": "KARV, a Luxury Collection Resort & Spa Jimbaran, Bali",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00046",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-ASIA-00062",
+      "name": "JW Marriott Bali Ubud Resort & Spa",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00038",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-ASIA-00063",
+      "name": "The Hari Singapore",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00009",
+      "brandId": "LHI-BRD-00077",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-ASIA-00064",
+      "name": "Casa Tuya",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00006",
+      "brandId": "LHI-BRD-00017",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/casa-tuya-joins-relais--chateaux-ahead-of-july-2027-opening-in-bali-302963964.html",
+          "classification": "OFFICIAL",
+          "verified": true
+        },
+        {
+          "url": "https://www.relaischateaux.com/gb/about/press-room/relais-and-chateaux-welcomes-sixteen-new-members/",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-ASIA-00065",
+      "name": "Rignas",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00023",
+      "brandId": "LHI-BRD-00065",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.relaischateaux.com/gb/about/press-room/relais-and-chateaux-welcomes-sixteen-new-members/",
+          "classification": "MEDIA_REPORTED",
+          "verified": true,
+          "inspection": "SEARCH_RESULT_OR_PAGE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-ASIA-00066",
+      "name": "Ritz-Carlton Reserve at Asiatique",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00067",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://www.assetworldcorp-th.com/en/newsroom/news-activities/267/asset-world-corporation-signs-new-landmark-multi-agreement-with-marriott-international",
+          "classification": "DEVELOPER_REPORTED",
+          "verified": true
+        },
+        {
+          "url": "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=98",
+          "classification": "DEVELOPER_REPORTED",
+          "verified": true,
+          "inspection": "TEXT_ONLY_SCREENSHOT_UNAVAILABLE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-ASIA-00067",
+      "name": "Upper House Xi’an",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00025",
+      "brandId": "LHI-BRD-00084",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://www.swirehotels.com/en/Our-Story/Media/Press-Release/SH/2025/UH-Rebrand/",
+          "classification": "OFFICIAL",
+          "verified": true
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-ASIA-00068",
+      "name": "The Langham Jinan",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00015",
+      "brandId": "LHI-BRD-00078",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership."
+    },
+    {
+      "id": "LHI-ASIA-00069",
+      "name": "The Langham Ningbo",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00015",
+      "brandId": "LHI-BRD-00078",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://www.langhamhotels.com/en/hotels/destination-listing",
+          "classification": "OFFICIAL",
+          "verified": true
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-EUROPE-00001",
+      "name": "Four Seasons Hotel Berlin",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-EUROPE-00002",
+      "name": "The Park Gstaad, A Four Seasons Hotel",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-EUROPE-00003",
+      "name": "Four Seasons Hotel Sevilla",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-EUROPE-00004",
+      "name": "Four Seasons Resort and Residences Porto Heli",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-EUROPE-00005",
+      "name": "Four Seasons Resort Puglia",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-EUROPE-00006",
+      "name": "Waldorf Astoria London – Admiralty Arch",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00010",
+      "brandId": "LHI-BRD-00090",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-EUROPE-00007",
+      "name": "Conrad Corfu",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00010",
+      "brandId": "LHI-BRD-00022",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-EUROPE-00008",
+      "name": "Cambridge House",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00003",
+      "brandId": "LHI-BRD-00010",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-EUROPE-00009",
+      "name": "Capella Florence",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00005",
+      "brandId": "LHI-BRD-00015",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review."
+    },
+    {
+      "id": "LHI-EUROPE-00010",
+      "name": "Rosewood Milan",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00024",
+      "brandId": "LHI-BRD-00069",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership."
+    },
+    {
+      "id": "LHI-EUROPE-00011",
+      "name": "Rosewood Rome",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00024",
+      "brandId": "LHI-BRD-00069",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership."
+    },
+    {
+      "id": "LHI-EUROPE-00012",
+      "name": "Raffles Lake Como",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00001",
+      "brandId": "LHI-BRD-00063",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-EUROPE-00013",
+      "name": "Mandarin Oriental Rome",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00016",
+      "brandId": "LHI-BRD-00048",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-EUROPE-00014",
+      "name": "Rosewood Blue Palace",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00024",
+      "brandId": "LHI-BRD-00069",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership."
+    },
+    {
+      "id": "LHI-EUROPE-00015",
+      "name": "The Langham Venice",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00015",
+      "brandId": "LHI-BRD-00078",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership."
+    },
+    {
+      "id": "LHI-EUROPE-00016",
+      "name": "La Citadelle Vauban",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00001",
+      "brandId": "LHI-BRD-00027",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-EUROPE-00017",
+      "name": "Masseria Furnirussi",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00001",
+      "brandId": "LHI-BRD-00027",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-EUROPE-00018",
+      "name": "Palazzo Sozzini Malavolti",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00001",
+      "brandId": "LHI-BRD-00027",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-EUROPE-00019",
+      "name": "Relais San Clemente",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00001",
+      "brandId": "LHI-BRD-00027",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-EUROPE-00020",
+      "name": "Les Sources d’Isenbourg",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00070",
+      "brandId": "LHI-BRD-00044",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.grandesetapes.com/chateau-hotel-isenbourg-alsace/en/contact/",
+          "classification": "OFFICIAL",
+          "verified": true,
+          "inspection": "SEARCH_EXCERPT"
+        },
+        {
+          "url": "https://www.sources-hotels.com/en/blog/alice-jerome-tourbiers-interview/",
+          "classification": "OFFICIAL",
+          "verified": true,
+          "inspection": "SEARCH_EXCERPT"
+        },
+        {
+          "url": "https://www.sources-hotels.com/histoire/",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-EUROPE-00021",
+      "name": "Raffles Courchevel",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00001",
+      "brandId": "LHI-BRD-00063",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review."
+    },
+    {
+      "id": "LHI-EUROPE-00022",
+      "name": "Six Senses Loire Valley",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00012",
+      "brandId": "LHI-BRD-00074",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-EUROPE-00023",
+      "name": "Nolinski Val d’Isère",
+      "status": "PROVISIONAL",
+      "groupId": null,
+      "brandId": "LHI-BRD-00028",
+      "disposition": "INDEPENDENT_OR_GROUP_UNRESOLVED",
+      "candidateSources": [
+        {
+          "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.evokcollection.com/hotels/",
+          "classification": "OFFICIAL",
+          "verified": true,
+          "inspection": "SEARCH_EXCERPT"
+        },
+        {
+          "url": "https://www.evokcollection.com/press/benjamin-piat-appointed-general-manager-of-nolinski-paris/",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-EUROPE-00024",
+      "name": "The Luxury Collection Resort & Residences Marseillan",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00046",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-EUROPE-00025",
+      "name": "One&Only Courchevel",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00014",
+      "brandId": "LHI-BRD-00056",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-EUROPE-00026",
+      "name": "Le Manoir aux Quat’Saisons",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00004",
+      "brandId": "LHI-BRD-00013",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-EUROPE-00027",
+      "name": "Mandarin Oriental Cristallo",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00016",
+      "brandId": "LHI-BRD-00048",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership."
+    },
+    {
+      "id": "LHI-EUROPE-00028",
+      "name": "Six Senses Quexigal Palace",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00012",
+      "brandId": "LHI-BRD-00074",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-EUROPE-00029",
+      "name": "Dukes London, Minor Reserve Collection",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00019",
+      "brandId": "LHI-BRD-00050",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-EUROPE-00030",
+      "name": "Villa Emo",
+      "status": "PROVISIONAL",
+      "groupId": null,
+      "brandId": "LHI-BRD-00088",
+      "disposition": "INDEPENDENT_OR_GROUP_UNRESOLVED",
+      "candidateSources": [
+        {
+          "url": "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.relaischateaux.com/gb/about/press-room/relais-and-chateaux-welcomes-sixteen-new-members/",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_ONLY"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-EUROPE-00031",
+      "name": "Villa Cose",
+      "status": "PROVISIONAL",
+      "groupId": null,
+      "brandId": "LHI-BRD-00087",
+      "disposition": "INDEPENDENT_OR_GROUP_UNRESOLVED",
+      "candidateSources": [
+        {
+          "url": "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.relaischateaux.com/gb/about/press-room/relais-and-chateaux-welcomes-sixteen-new-members/",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_ONLY"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-EUROPE-00032",
+      "name": "Château de Grissac",
+      "status": "PROVISIONAL",
+      "groupId": null,
+      "brandId": "LHI-BRD-00018",
+      "disposition": "INDEPENDENT_OR_GROUP_UNRESOLVED",
+      "candidateSources": [
+        {
+          "url": "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.relaischateaux.com/gb/about/press-room/relais-and-chateaux-welcomes-sixteen-new-members/",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_ONLY"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-EUROPE-00033",
+      "name": "Landhuis de Wielewaal",
+      "status": "PROVISIONAL",
+      "groupId": null,
+      "brandId": "LHI-BRD-00042",
+      "disposition": "INDEPENDENT_OR_GROUP_UNRESOLVED",
+      "candidateSources": [
+        {
+          "url": "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.relaischateaux.com/gb/about/press-room/relais-and-chateaux-welcomes-sixteen-new-members/",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_ONLY"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-EUROPE-00034",
+      "name": "The Osório Hotel",
+      "status": "PROVISIONAL",
+      "groupId": null,
+      "brandId": "LHI-BRD-00080",
+      "disposition": "INDEPENDENT_OR_GROUP_UNRESOLVED",
+      "candidateSources": [
+        {
+          "url": "https://preferredhotels.com/bulletin/preferred-hotels-resorts-revels-its-new-independent-hotel-openings-2027",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_ONLY"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-EUROPE-00035",
+      "name": "Hotel Palace Portorož",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00019",
+      "brandId": "LHI-BRD-00050",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-EUROPE-00036",
+      "name": "Anantara Adriatic Istria Resort",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00019",
+      "brandId": "LHI-BRD-00006",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-EUROPE-00037",
+      "name": "Hautes Roches · Pavillon des Vues",
+      "status": "PROVISIONAL",
+      "groupId": null,
+      "brandId": "LHI-BRD-00033",
+      "disposition": "INDEPENDENT_OR_GROUP_UNRESOLVED",
+      "candidateSources": [
+        {
+          "url": "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.relaischateaux.com/gb/about/press-room/relais-and-chateaux-welcomes-sixteen-new-members/",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_ONLY"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-EUROPE-00038",
+      "name": "ROMEO Massa Lubrense",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00054",
+      "brandId": "LHI-BRD-00068",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://www.euronews.com/2026/11/20/new-hotels-in-europe-in-2027-the-most-anticipated-openings-and-reopenings",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.thehospitalitynewsletter.com/deals/?q=victory-group",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_ONLY"
+        },
+        {
+          "url": "https://inrecruiting.intervieweb.it/romeoalberghi/it/career",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-EUROPE-00039",
+      "name": "Aethos Lisbon",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00066",
+      "brandId": "LHI-BRD-00003",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reconciled existing official named property evidence with verified brand portfolio relationship; source inspection not repeated."
+    },
+    {
+      "id": "LHI-EUROPE-00040",
+      "name": "Rosewood Hotel Bauer",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00024",
+      "brandId": "LHI-BRD-00069",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Named property in operator or developer announcement; portfolio association, not ownership or opening date."
+    },
+    {
+      "id": "LHI-EUROPE-00041",
+      "name": "Brach Roma",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00051",
+      "brandId": "LHI-BRD-00318",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Named property in operator or developer announcement; portfolio association, not ownership or opening date."
+    },
+    {
+      "id": "LHI-EUROPE-00042",
+      "name": "Nolinski Golfe de Saint-Tropez",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00051",
+      "brandId": "LHI-BRD-00319",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Named property in operator or developer announcement; portfolio association, not ownership or opening date."
+    },
+    {
+      "id": "LHI-EUROPE-00043",
+      "name": "Elatos Mountain Resort, Emblems Collection",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00001",
+      "brandId": "LHI-BRD-00027",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Named property in operator or developer announcement; portfolio association, not ownership or opening date."
+    },
+    {
+      "id": "LHI-EUROPE-00044",
+      "name": "Bellevue Hotel Cortina d’Ampezzo, Emblems Collection",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00001",
+      "brandId": "LHI-BRD-00027",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Named property in operator or developer announcement; portfolio association, not ownership or opening date."
+    },
+    {
+      "id": "LHI-MEA-00001",
+      "name": "Four Seasons Hotel Madinah",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-MEA-00002",
+      "name": "Four Seasons Hotel and Private Residences Jeddah",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-MEA-00003",
+      "name": "Four Seasons Hotel Diriyah",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-MEA-00004",
+      "name": "Four Seasons Resort NEOM at Sindalah",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-MEA-00005",
+      "name": "Four Seasons Resort Ajman at Al Zorah",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-MEA-00006",
+      "name": "Four Seasons Resort and Residences Ras Al Khaimah at Mina",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-MEA-00007",
+      "name": "Regent Jeddah Corniche",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00012",
+      "brandId": "LHI-BRD-00064",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership."
+    },
+    {
+      "id": "LHI-MEA-00008",
+      "name": "1 Hotel Diriyah",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00056",
+      "brandId": "LHI-BRD-00001",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://thenewgrand.com/most-anticipated/2027/",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.1hotels.com/sprouting-soon",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        },
+        {
+          "url": "https://thenewgrand.com/hotels/1-hotel-diriyah/",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        },
+        {
+          "url": "https://www.starwoodhotels.com/press-release/sh-hotels-resorts-embarks-major-global-expansion",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-MEA-00009",
+      "name": "Address Diriyah",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00061",
+      "brandId": "LHI-BRD-00002",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://thenewgrand.com/most-anticipated/2028/",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.diriyahcompany.sa/en/hotels/the-address-diriyah",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        },
+        {
+          "url": "https://www.diriyah.sa/en/news/plethora-of-world-renowned-hotels-come-to-diriyah",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-MEA-00010",
+      "name": "Baccarat Hotel Dubai",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00056",
+      "brandId": "LHI-BRD-00011",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://www.privata.travel/privatalist/the-openings-list-2026-2028",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.baccarathotels.com/hotels-residences",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-MEA-00011",
+      "name": "Rosewood Diriyah",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00024",
+      "brandId": "LHI-BRD-00069",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://www.privata.travel/privatalist/the-openings-list-2026-2028",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.diriyah.sa/en/news/plethora-of-world-renowned-hotels-come-to-diriyah",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-MEA-00012",
+      "name": "Six Senses Wadi Safar",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00012",
+      "brandId": "LHI-BRD-00074",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review."
+    },
+    {
+      "id": "LHI-MEA-00013",
+      "name": "Amansamar",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00002",
+      "brandId": "LHI-BRD-00005",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.aman.com/resorts/amansamar",
+          "classification": "OFFICIAL",
+          "verified": true,
+          "inspection": "PAGE_TEXT"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-MEA-00014",
+      "name": "Baccarat Hotel & Residences Diriyah",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00056",
+      "brandId": "LHI-BRD-00011",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.baccarathotels.com/hotels-residences",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        },
+        {
+          "url": "https://www.starwoodhotels.com/press-release/sh-hotels-resorts-embarks-major-global-expansion",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-MEA-00015",
+      "name": "Capella Diriyah",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00005",
+      "brandId": "LHI-BRD-00015",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review."
+    },
+    {
+      "id": "LHI-MEA-00016",
+      "name": "Corinthia Riyadh",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00065",
+      "brandId": "LHI-BRD-00023",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.corinthia.com/en-gb/riyadh/",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        },
+        {
+          "url": "https://www.corinthia.com/",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-MEA-00017",
+      "name": "The Chedi Trojena",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00059",
+      "brandId": "LHI-BRD-00019",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.chedihotels.com/destinations/",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        },
+        {
+          "url": "https://www.ghmhotels.com/en/news/neom-hotel-development-selects-ghm-as-its-second-partner-with-the-signing-of-the-chedi-trojena/",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-MEA-00018",
+      "name": "Chedi Soudah Peaks",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00059",
+      "brandId": "LHI-BRD-00019",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://theluxuryofattention.com/luxury-hotel-openings/",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://chedihospitality.com/a-new-era-unfolds/",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-MEA-00019",
+      "name": "Oberoi Sukoonvilas",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00036",
+      "brandId": "LHI-BRD-00054",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://thenewgrand.com/hotels/",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.diriyahcompany.sa/en/hotels",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        },
+        {
+          "url": "https://www.oberoihotels.com/in-the-news/",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        },
+        {
+          "url": "https://www.oberoihotels.com/media-press-releases/oberoi-hotels-resorts-presents-a-first-glimpse-of-the-oberoi-sukoonvilas-wadi-safar/",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-MEA-00020",
+      "name": "Andaz Jaumur Marina",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00011",
+      "brandId": "LHI-BRD-00007",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://thenewgrand.com/hotels/",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://newsroom.hyatt.com/2024-09-30-Hyatt-Announces-Plans-for-Two-Hotels-in-Magna%2C-NEOMs-Luxury-Coastal-Destination",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-MEA-00021",
+      "name": "Clinique La Prairie AMAALA",
+      "status": "PROVISIONAL",
+      "groupId": null,
+      "brandId": "LHI-BRD-00021",
+      "disposition": "INDEPENDENT_OR_GROUP_UNRESOLVED",
+      "candidateSources": [
+        {
+          "url": "https://thenewgrand.com/hotels/",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://cliniquelaprairie.com/about-clp/history/",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        },
+        {
+          "url": "https://www.amaala.com/en/resorts/clinique-la-prairie-health-resort-amaala",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        },
+        {
+          "url": "https://embed-rech-01.dialog.cm/cliniquelaprairie/docs/_en_brochure_destination_-_amaala_",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-MEA-00022",
+      "name": "Four Seasons Hotel and Private Residences New Cairo Capital at Madinaty",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-MEA-00023",
+      "name": "Four Seasons Hotel Luxor",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-MEA-00024",
+      "name": "Mandarin Oriental Winter Palace",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00016",
+      "brandId": "LHI-BRD-00048",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review."
+    },
+    {
+      "id": "LHI-MEA-00025",
+      "name": "Mandarin Oriental Old Cataract",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00016",
+      "brandId": "LHI-BRD-00048",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review."
+    },
+    {
+      "id": "LHI-MEA-00026",
+      "name": "Park Hyatt Jaumur",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00011",
+      "brandId": "LHI-BRD-00058",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://thenewgrand.com/hotels/",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://newsroom.hyatt.com/2024-09-30-Hyatt-Announces-Plans-for-Two-Hotels-in-Magna%2C-NEOMs-Luxury-Coastal-Destination",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-MEA-00027",
+      "name": "The Okura Resort Muscat",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00021",
+      "brandId": "LHI-BRD-00055",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://thenewgrand.com/hotels/",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://okura.com/press-room/press-release/",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        },
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000001737.000005118.html",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        },
+        {
+          "url": "https://timesofoman.com//article/175126-al-mouj-muscat-attracts-omr880mn-in-fdi-contributes-omr878mn-to-omans-gdp",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-MEA-00028",
+      "name": "Vestige Xaudum",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00069",
+      "brandId": "LHI-BRD-00085",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://jameshenri.com/hotels/openings/",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://vestigecollection.com/namibia/",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        },
+        {
+          "url": "https://vestigecollection.com/xaudum/",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-MEA-00029",
+      "name": "Four Seasons Resort Zanzibar",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-MEA-00030",
+      "name": "Raffles Diriyah",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00001",
+      "brandId": "LHI-BRD-00063",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://www.raffles.com/opening-soon/",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-MEA-00031",
+      "name": "Casa Alba Casablanca",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00010",
+      "brandId": "LHI-BRD-00047",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-MEA-00032",
+      "name": "Singita Elela",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00062",
+      "brandId": "LHI-BRD-00073",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://www.cntraveler.com/story/safari-openings-of-2027",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://singita.com/lodge/singita-elela/",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        },
+        {
+          "url": "https://news.jobsbotswana.info/2026/12/12/singita-opens-first-botswana-camp-on-lease-shared-with-public-officers-pension-fund/",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        },
+        {
+          "url": "https://singita.com/2026/09/lightening-our-guests-stay-sustainability-at-singita/",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-MEA-00033",
+      "name": "Khensani River Lodge",
+      "status": "PROVISIONAL",
+      "groupId": null,
+      "brandId": "LHI-BRD-00041",
+      "disposition": "INDEPENDENT_OR_GROUP_UNRESOLVED",
+      "candidateSources": [
+        {
+          "url": "https://www.cntraveler.com/story/safari-openings-of-2027",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://tengile-malamala.beehiiv.com/p/khensani-river-lodge",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        },
+        {
+          "url": "https://tengilemalamala.com/accommodation/khensani-river-lodge",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-MEA-00034",
+      "name": "Musesenji River Camp",
+      "status": "PROVISIONAL",
+      "groupId": null,
+      "brandId": "LHI-BRD-00051",
+      "disposition": "INDEPENDENT_OR_GROUP_UNRESOLVED",
+      "candidateSources": [
+        {
+          "url": "https://www.cntraveler.com/story/safari-openings-of-2027",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        },
+        {
+          "url": "https://www.vogue.com.tw/article/africa-safari",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        },
+        {
+          "url": "https://kerdowneyzambia.com/",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-MEA-00035",
+      "name": "Gorongosa Expedition Camp",
+      "status": "PROVISIONAL",
+      "groupId": null,
+      "brandId": "LHI-BRD-00032",
+      "disposition": "INDEPENDENT_OR_GROUP_UNRESOLVED",
+      "candidateSources": [
+        {
+          "url": "https://www.cntraveler.com/story/safari-openings-of-2027",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://gorongosasafaris.com/expedition-camp/",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        },
+        {
+          "url": "https://gorongosasafaris.com/accommodation/",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-MEA-00036",
+      "name": "Shompole",
+      "status": "PROVISIONAL",
+      "groupId": null,
+      "brandId": "LHI-BRD-00071",
+      "disposition": "INDEPENDENT_OR_GROUP_UNRESOLVED",
+      "candidateSources": [
+        {
+          "url": "https://www.cntraveler.com/story/safari-openings-of-2027",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        },
+        {
+          "url": "https://greatplainsconservation.com/special-safari-offers/",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        },
+        {
+          "url": "https://greatplainsconservation.com/shompole/",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-MEA-00037",
+      "name": "Ngorongoro Explorer Lodge",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00019",
+      "brandId": "LHI-BRD-00026",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://www.hospitalitynet.org/africa/announcements/pipeline",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://media.minorhotels.com/en-GLO/271005-elewana-to-open-second-explorer-property-overlooking-the-ngorongoro-crater-in-june-2027/",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-MEA-00038",
+      "name": "Mandarin Oriental Shepheard, Cairo",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00016",
+      "brandId": "LHI-BRD-00048",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Named property in operator or developer announcement; portfolio association, not ownership or opening date."
+    },
+    {
+      "id": "LHI-MEA-00039",
+      "name": "Six Senses Tel Aviv",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00012",
+      "brandId": "LHI-BRD-00074",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review."
+    },
+    {
+      "id": "LHI-MEA-00040",
+      "name": "Six Senses AlUla",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00012",
+      "brandId": "LHI-BRD-00074",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review."
+    },
+    {
+      "id": "LHI-MEA-00041",
+      "name": "Six Senses Victoria Falls",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00012",
+      "brandId": "LHI-BRD-00074",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review."
+    },
+    {
+      "id": "LHI-MEA-00042",
+      "name": "Raffles Trojena",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00001",
+      "brandId": "LHI-BRD-00063",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Reused previously recorded full-text official property evidence and verified directory portfolio relation; not a new source inspection or opening-date review."
+    },
+    {
+      "id": "LHI-AMERICAS-00001",
+      "name": "Four Seasons Hotel and Private Residences Jacksonville",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-AMERICAS-00002",
+      "name": "Four Seasons Resort The Biltmore Santa Barbara",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://www.fourseasons.com/newopenings/",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-AMERICAS-00003",
+      "name": "Four Seasons Resort and Residences Deer Valley",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-AMERICAS-00004",
+      "name": "Four Seasons Resort and Residences Telluride",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-AMERICAS-00005",
+      "name": "Four Seasons Hotel and Residences Charleston",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-AMERICAS-00006",
+      "name": "Four Seasons Hotel Rio de Janeiro",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-AMERICAS-00007",
+      "name": "NoMad Detroit Michigan Central",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00010",
+      "brandId": "LHI-BRD-00053",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-AMERICAS-00008",
+      "name": "Park Hyatt Vancouver",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00011",
+      "brandId": "LHI-BRD-00058",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://thenewgrand.com/most-anticipated/2027/",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://newsroom.hyatt.com/parkhyattlisbon",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-AMERICAS-00009",
+      "name": "Park Hyatt Mexico City Polanco",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00011",
+      "brandId": "LHI-BRD-00058",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://thenewgrand.com/most-anticipated/2027/",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://newsroom.hyatt.com/MexicoOpenings2026",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-AMERICAS-00010",
+      "name": "Rosewood Calistoga",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00024",
+      "brandId": "LHI-BRD-00069",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership."
+    },
+    {
+      "id": "LHI-AMERICAS-00011",
+      "name": "The Birdsall",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00003",
+      "brandId": "LHI-BRD-00010",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://thenewgrand.com/most-anticipated/2027/",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://auberge.com/",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        },
+        {
+          "url": "https://aubergeresorts.com/vacation-home-rentals/",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-AMERICAS-00012",
+      "name": "The Knox Hotel & Residences",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00003",
+      "brandId": "LHI-BRD-00010",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://thenewgrand.com/most-anticipated/2027/",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://auberge.com/",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        },
+        {
+          "url": "https://auberge.com/press/the-knox-accepting-reservations/",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-AMERICAS-00013",
+      "name": "Waldorf Astoria Miami Beach",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00010",
+      "brandId": "LHI-BRD-00090",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-AMERICAS-00014",
+      "name": "Aman Beverly Hills",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00002",
+      "brandId": "LHI-BRD-00005",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://thenewgrand.com/most-anticipated/2028/",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.aman.com/destinations/country/usa-caribbean",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        },
+        {
+          "url": "https://www.aman.com/hotels/aman-beverly-hills",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-AMERICAS-00015",
+      "name": "Aman Miami Beach",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00002",
+      "brandId": "LHI-BRD-00005",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://thenewgrand.com/most-anticipated/2028/",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.aman.com/hotels/aman-miami-beach",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-AMERICAS-00016",
+      "name": "Four Seasons Caye Chapel",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-AMERICAS-00017",
+      "name": "Four Seasons Tropicalia",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-AMERICAS-00018",
+      "name": "Milaroca",
+      "status": "PROVISIONAL",
+      "groupId": null,
+      "brandId": "LHI-BRD-00013",
+      "disposition": "INDEPENDENT_OR_GROUP_UNRESOLVED",
+      "candidateSources": [
+        {
+          "url": "https://thenewgrand.com/hotels/",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://mediahub.belmond.com/a-legend-in-the-makingmilaroca-a-belmond-hotel-rivieranayarit-opening-2025/?lang=en",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-AMERICAS-00019",
+      "name": "Shell Bay Club and Resort",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00003",
+      "brandId": "LHI-BRD-00010",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://thenewgrand.com/hotels/",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://auberge.com/",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        },
+        {
+          "url": "https://aubergeresorts.com/vacation-home-rentals/",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-AMERICAS-00020",
+      "name": "The Wolseley Hotel New York",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00019",
+      "brandId": "LHI-BRD-00082",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://media.minorhotels.com/en-GLO/274283-new-minor-hotels-openings-in-2027/",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-AMERICAS-00021",
+      "name": "The Nell New York",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00071",
+      "brandId": "LHI-BRD-00079",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://uncompromised.travel/travel-intelligence/most-anticipated-luxury-hotel-openings-2027",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.nellhotels.com/new-york",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-AMERICAS-00022",
+      "name": "The Botany",
+      "status": "PROVISIONAL",
+      "groupId": null,
+      "brandId": "LHI-BRD-00076",
+      "disposition": "INDEPENDENT_OR_GROUP_UNRESOLVED",
+      "candidateSources": [
+        {
+          "url": "https://www.globenewswire.com/news-release/2026/11/17/3404707/0/en/preferred-hotels-resorts-reveals-its-new-independent-hotel-openings-for-2027.html",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://preferredhotels.com/hotels/us-virgin-islands/the-botany",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-AMERICAS-00023",
+      "name": "ÀNI Shoal Bay",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00067",
+      "brandId": "LHI-BRD-00008",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://jameshenri.com/hotels/openings/",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://aniprivateresorts.com/ani-shoal-bay/",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-AMERICAS-00025",
+      "name": "Mandarin Oriental Kanai, Riviera Maya",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00016",
+      "brandId": "LHI-BRD-00048",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://press.mandarinoriental.com/riviera-maya-groundbreaking/?lang=eng",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-AMERICAS-00026",
+      "name": "Andaz Turks & Caicos at Grace Bay",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00011",
+      "brandId": "LHI-BRD-00007",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://expertoenhoteles.com/en/new-hotels-latin-america-caribbean-2027/",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.hyatt.com/andaz/en-US/plsaz-andaz-turks-and-caicos-at-grace-bay",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        },
+        {
+          "url": "https://www.turksandcaicosresidences.com/",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        },
+        {
+          "url": "https://onemileatatime.com/news/andaz-turks-caicos-grace-bay/",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-AMERICAS-00027",
+      "name": "Pendry Barbados",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00041",
+      "brandId": "LHI-BRD-00061",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://expertoenhoteles.com/en/new-hotels-latin-america-caribbean-2027/",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.pendry.com/media/pendry-barbados-tops-off-resort-and-residences-ahead-of-2027-opening/",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-AMERICAS-00028",
+      "name": "Cipriani Punta del Este",
+      "status": "PROVISIONAL",
+      "groupId": null,
+      "brandId": "LHI-BRD-00020",
+      "disposition": "INDEPENDENT_OR_GROUP_UNRESOLVED",
+      "candidateSources": [
+        {
+          "url": "https://expertoenhoteles.com/en/new-hotels-latin-america-caribbean-2027/",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.portada.com.uy/locanda-abrio-oficialmente-la-temporada-y-cipriani-confirmo-casino-nuevas-propuestas-y-fecha-para-el-gran-resort-punta-del-este-101694",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        },
+        {
+          "url": "https://mediospublicos.uy/cipriani-postergo-la-apertura-del-hotel-casino-san-rafael/",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        },
+        {
+          "url": "https://www.puntanews.com.uy/cipriani-dijo-obra-terminara",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        },
+        {
+          "url": "https://www.montevideo.com.uy/Noticias/-El-proyecto-sigue--Cipriani-preve-retomar-obras-en-San-Rafael-la-proxima-semana-uc972152?plantilla=1685&proceso=amp",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-AMERICAS-00029",
+      "name": "Fasano Península Punta del Este",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00068",
+      "brandId": "LHI-BRD-00030",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://expertoenhoteles.com/en/new-hotels-latin-america-caribbean-2027/",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.elpais.com.uy/negocios/empresas/nuevo-hotel-fasano-punta-del-este-por-dentro-reformas-shopping-ex-conrad",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        },
+        {
+          "url": "https://fasano.com.br/en/hotel/fasano-peninsula/",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        },
+        {
+          "url": "https://correopuntadeleste.com/jhsf-presenta-su-plan-de-transformacion-del-enjoy-punta-del-este/",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        },
+        {
+          "url": "https://www.fmgente.com.uy/noticias/enjoy-transforma-fasano-peninsula-como-83732.html",
+          "classification": null,
+          "verified": false,
+          "inspection": "LEGACY_RECONCILIATION_CANDIDATE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-AMERICAS-00030",
+      "name": "Casa Duhau Mendoza",
+      "status": "PROVISIONAL",
+      "groupId": null,
+      "brandId": "LHI-BRD-00016",
+      "disposition": "INDEPENDENT_OR_GROUP_UNRESOLVED",
+      "candidateSources": [
+        {
+          "url": "https://expertoenhoteles.com/en/new-hotels-latin-america-caribbean-2027/",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://newsroom.hyatt.com/CasaDuhauDevelopment",
+          "classification": "OFFICIAL",
+          "verified": true,
+          "inspection": "PAGE_TEXT"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-OCEANIA-00001",
+      "name": "Waldorf Astoria Sydney",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00010",
+      "brandId": "LHI-BRD-00090",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-OCEANIA-00002",
+      "name": "LXR Hotels & Resorts Gold Coast",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00010",
+      "brandId": "LHI-BRD-00047",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project announcement or opening list establishes brand portfolio association only; no opening date or legal ownership inference."
+    },
+    {
+      "id": "LHI-OCEANIA-00003",
+      "name": "Sheraton Christchurch",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00070",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership."
+    },
+    {
+      "id": "LHI-OCEANIA-00004",
+      "name": "Emirates Wolgan Valley, a Ritz-Carlton Lodge",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00066",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership."
+    },
+    {
+      "id": "LHI-OCEANIA-00005",
+      "name": "Le Méridien Lindeman Island",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00043",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership."
+    },
+    {
+      "id": "LHI-OCEANIA-00006",
+      "name": "The St. Regis Queenstown",
+      "status": "PROVISIONAL",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00075",
+      "disposition": "NAMED_PROPERTY_EVIDENCE_REVIEW_REQUIRED",
+      "candidateSources": [
+        {
+          "url": "https://thenewgrand.com/most-anticipated/2027/",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://marketing.queenstownnz.nz/acton/media/44251/qcb-newsletter-mar-2026",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-OCEANIA-00007",
+      "name": "Regent Bora Bora",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00012",
+      "brandId": "LHI-BRD-00064",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Official named project in retrieved search excerpt; portfolio association only, not opening date or ownership."
+    },
+    {
+      "id": "LHI-OCEANIA-00008",
+      "name": "NOCTIS by Kamana",
+      "status": "PROVISIONAL",
+      "groupId": null,
+      "brandId": "LHI-BRD-00039",
+      "disposition": "INDEPENDENT_OR_GROUP_UNRESOLVED",
+      "candidateSources": [
+        {
+          "url": "https://www.toda.co.jp/english/investor_relations/pdf/results-briefing-202509.pdf#page=51",
+          "classification": null,
+          "verified": false
+        },
+        {
+          "url": "https://www.queenstownnz.co.nz/stories/post/whats-new-in-queenstowns-business-events-scene/",
+          "classification": null,
+          "verified": false,
+          "inspection": "SEARCH_EXCERPT_OR_PAGE_REFERENCE"
+        }
+      ],
+      "note": "Do not publish as confirmed before individual source review."
+    },
+    {
+      "id": "LHI-OCEANIA-00009",
+      "name": "JW Marriott Fiji Resort & Spa",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00038",
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Named property in operator or developer announcement; portfolio association, not ownership or opening date."
+    },
+    {
+      "id": "LHI-OCEANIA-00010",
+      "name": "COMO Melbourne",
+      "status": "VERIFIED",
+      "groupId": "LHI-GRP-00035",
+      "brandId": null,
+      "disposition": "CONFIRMED_EXISTING_EVIDENCE",
+      "candidateSources": [],
+      "note": "Named property in operator or developer announcement; portfolio association, not ownership or opening date."
+    }
+  ]
+}
