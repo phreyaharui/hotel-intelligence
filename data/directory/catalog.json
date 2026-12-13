@@ -1,0 +1,3189 @@
+{
+  "schemaVersion": 1,
+  "groups": [
+    {
+      "id": "LHI-GRP-00001",
+      "name": "Accor",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-GRP-00002",
+      "name": "Aman Group",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-GRP-00003",
+      "name": "Auberge Collection",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-GRP-00004",
+      "name": "Belmond",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-GRP-00005",
+      "name": "Capella Hotel Group",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-GRP-00006",
+      "name": "Casa Tuya",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-GRP-00007",
+      "name": "Dorchester Collection",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-GRP-00008",
+      "name": "Four Seasons",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-GRP-00009",
+      "name": "Harilela Hotels",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-GRP-00010",
+      "name": "Hilton",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-GRP-00011",
+      "name": "Hyatt",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-GRP-00012",
+      "name": "IHG Hotels & Resorts",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-GRP-00013",
+      "name": "Kempinski",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-GRP-00014",
+      "name": "Kerzner International",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-GRP-00015",
+      "name": "Langham Hospitality Group",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-GRP-00016",
+      "name": "Mandarin Oriental Hotel Group",
+      "aliases": [
+        "Mandarin Oriental"
+      ],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-GRP-00017",
+      "name": "Marriott International",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-GRP-00018",
+      "name": "Maxx Royal Resorts",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-GRP-00019",
+      "name": "Minor Hotels",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-GRP-00020",
+      "name": "Nobu Hospitality",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-GRP-00021",
+      "name": "Okura Nikko Hotels",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-GRP-00022",
+      "name": "Pathom House",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-GRP-00023",
+      "name": "Rignas",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-GRP-00024",
+      "name": "Rosewood Hotel Group",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-GRP-00025",
+      "name": "Swire Hotels",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-GRP-00026",
+      "name": "星野集團",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    }
+  ],
+  "brands": [
+    {
+      "id": "LHI-BRD-00001",
+      "name": "1 Hotels",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00002",
+      "name": "Address",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00003",
+      "name": "Aethos",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00004",
+      "name": "Alila",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00005",
+      "name": "Aman",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00006",
+      "name": "Anantara",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00007",
+      "name": "Andaz",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00008",
+      "name": "ÀNI Private Resorts",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00009",
+      "name": "Atlantis",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00010",
+      "name": "Auberge",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00011",
+      "name": "Baccarat",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00012",
+      "name": "Banyan Tree",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00013",
+      "name": "Belmond",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00014",
+      "name": "Bulgari",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00015",
+      "name": "Capella",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00016",
+      "name": "Casa Duhau",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00017",
+      "name": "Casa Tuya",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00018",
+      "name": "Château de Grissac",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00019",
+      "name": "Chedi",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00020",
+      "name": "Cipriani",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00021",
+      "name": "Clinique La Prairie",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00022",
+      "name": "Conrad",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00023",
+      "name": "Corinthia",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00024",
+      "name": "Dorchester Collection",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00025",
+      "name": "EDITION",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00026",
+      "name": "Elewana Collection",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00027",
+      "name": "Emblems Collection",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00028",
+      "name": "Evok",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00029",
+      "name": "Fairmont",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00030",
+      "name": "Fasano",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00031",
+      "name": "Four Seasons",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00032",
+      "name": "Gorongosa Expedition Camp",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00033",
+      "name": "Hautes Roches",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00034",
+      "name": "HOSHINOYA",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00035",
+      "name": "Hyatt Regency",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00036",
+      "name": "InterContinental",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00037",
+      "name": "Janu",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00038",
+      "name": "JW Marriott",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00039",
+      "name": "Kamana",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00040",
+      "name": "Kempinski",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00041",
+      "name": "Khensani River Lodge",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00042",
+      "name": "Landhuis de Wielewaal",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00043",
+      "name": "Le Méridien",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00044",
+      "name": "Les Sources",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00045",
+      "name": "LUX*",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00046",
+      "name": "Luxury Collection",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00047",
+      "name": "LXR Hotels & Resorts",
+      "aliases": [
+        "LXR"
+      ],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00048",
+      "name": "Mandarin Oriental",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00049",
+      "name": "Maxx Royal",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00050",
+      "name": "Minor Reserve Collection",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00051",
+      "name": "Musesenji River Camp",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00052",
+      "name": "Nobu",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00053",
+      "name": "NoMad",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00054",
+      "name": "Oberoi",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00055",
+      "name": "Okura",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00056",
+      "name": "One&Only",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00057",
+      "name": "Paradise",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00058",
+      "name": "Park Hyatt",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00059",
+      "name": "Pathom House",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00060",
+      "name": "Patina",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00061",
+      "name": "Pendry",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00062",
+      "name": "Plaza Athénée Nobu",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00063",
+      "name": "Raffles",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00064",
+      "name": "Regent",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00065",
+      "name": "Rignas",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00066",
+      "name": "Ritz-Carlton",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00067",
+      "name": "Ritz-Carlton Reserve",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00068",
+      "name": "ROMEO",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00069",
+      "name": "Rosewood",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00070",
+      "name": "Sheraton",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00071",
+      "name": "Shompole",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00072",
+      "name": "Signia Hilton",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00073",
+      "name": "Singita",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00074",
+      "name": "Six Senses",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00075",
+      "name": "St. Regis",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00076",
+      "name": "The Botany",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00077",
+      "name": "The Hari",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00078",
+      "name": "The Langham",
+      "aliases": [
+        "Langham"
+      ],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00079",
+      "name": "The Nell",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00080",
+      "name": "The Osório Hotel",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00081",
+      "name": "The Plaza",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00082",
+      "name": "The Wolseley",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00083",
+      "name": "TRUNK",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00084",
+      "name": "Upper House",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00085",
+      "name": "Vestige Collection",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00086",
+      "name": "Vignette Collection",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00087",
+      "name": "Villa Cose",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00088",
+      "name": "Villa Emo",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00089",
+      "name": "W Hotels",
+      "aliases": [
+        "W"
+      ],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    },
+    {
+      "id": "LHI-BRD-00090",
+      "name": "Waldorf Astoria",
+      "aliases": [],
+      "verificationStatus": "PENDING",
+      "profile": null,
+      "foundingYear": null,
+      "origin": null,
+      "headquarters": null,
+      "founders": [],
+      "officialWebsite": null,
+      "sources": [],
+      "lastVerified": null
+    }
+  ],
+  "relationships": [],
+  "propertyLinks": [
+    {
+      "propertyId": "LHI-TAIWAN-00001",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-TAIWAN-00002",
+      "groupId": "LHI-GRP-00010",
+      "brandId": "LHI-BRD-00072",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-TAIWAN-00003",
+      "groupId": "LHI-GRP-00011",
+      "brandId": "LHI-BRD-00058",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-TAIWAN-00004",
+      "groupId": "LHI-GRP-00011",
+      "brandId": "LHI-BRD-00007",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-TAIWAN-00005",
+      "groupId": "LHI-GRP-00011",
+      "brandId": "LHI-BRD-00007",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-TAIWAN-00006",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00038",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-TAIWAN-00007",
+      "groupId": null,
+      "brandId": "LHI-BRD-00040",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-TAIWAN-00008",
+      "groupId": "LHI-GRP-00011",
+      "brandId": "LHI-BRD-00035",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-TAIWAN-00009",
+      "groupId": "LHI-GRP-00005",
+      "brandId": "LHI-BRD-00015",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-TAIWAN-00010",
+      "groupId": "LHI-GRP-00017",
+      "brandId": null,
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-TAIWAN-00011",
+      "groupId": "LHI-GRP-00012",
+      "brandId": "LHI-BRD-00086",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-JAPAN-00001",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-JAPAN-00002",
+      "groupId": "LHI-GRP-00010",
+      "brandId": "LHI-BRD-00090",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-JAPAN-00003",
+      "groupId": "LHI-GRP-00026",
+      "brandId": "LHI-BRD-00034",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-JAPAN-00004",
+      "groupId": "LHI-GRP-00011",
+      "brandId": "LHI-BRD-00007",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-JAPAN-00005",
+      "groupId": "LHI-GRP-00011",
+      "brandId": "LHI-BRD-00004",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-JAPAN-00006",
+      "groupId": "LHI-GRP-00002",
+      "brandId": "LHI-BRD-00005",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-JAPAN-00007",
+      "groupId": "LHI-GRP-00007",
+      "brandId": "LHI-BRD-00024",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-JAPAN-00008",
+      "groupId": "LHI-GRP-00012",
+      "brandId": "LHI-BRD-00064",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-JAPAN-00009",
+      "groupId": "LHI-GRP-00015",
+      "brandId": "LHI-BRD-00078",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-JAPAN-00010",
+      "groupId": "LHI-GRP-00024",
+      "brandId": "LHI-BRD-00069",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-JAPAN-00011",
+      "groupId": "LHI-GRP-00016",
+      "brandId": "LHI-BRD-00048",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-JAPAN-00012",
+      "groupId": "LHI-GRP-00001",
+      "brandId": "LHI-BRD-00029",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-JAPAN-00013",
+      "groupId": null,
+      "brandId": "LHI-BRD-00083",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-JAPAN-00014",
+      "groupId": "LHI-GRP-00012",
+      "brandId": "LHI-BRD-00064",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-JAPAN-00015",
+      "groupId": "LHI-GRP-00010",
+      "brandId": "LHI-BRD-00022",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-JAPAN-00016",
+      "groupId": "LHI-GRP-00001",
+      "brandId": "LHI-BRD-00063",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-JAPAN-00017",
+      "groupId": "LHI-GRP-00011",
+      "brandId": "LHI-BRD-00058",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-JAPAN-00018",
+      "groupId": "LHI-GRP-00010",
+      "brandId": "LHI-BRD-00022",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-KOREA-00001",
+      "groupId": "LHI-GRP-00024",
+      "brandId": "LHI-BRD-00069",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-KOREA-00002",
+      "groupId": "LHI-GRP-00016",
+      "brandId": "LHI-BRD-00048",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-KOREA-00003",
+      "groupId": "LHI-GRP-00002",
+      "brandId": "LHI-BRD-00037",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-KOREA-00005",
+      "groupId": null,
+      "brandId": "LHI-BRD-00057",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-KOREA-00006",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00070",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-KOREA-00007",
+      "groupId": "LHI-GRP-00002",
+      "brandId": "LHI-BRD-00005",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-KOREA-00008",
+      "groupId": null,
+      "brandId": "LHI-BRD-00081",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-KOREA-00010",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00066",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-KOREA-00011",
+      "groupId": "LHI-GRP-00012",
+      "brandId": "LHI-BRD-00036",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-KOREA-00012",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00038",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00001",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00002",
+      "groupId": "LHI-GRP-00010",
+      "brandId": "LHI-BRD-00022",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00003",
+      "groupId": "LHI-GRP-00010",
+      "brandId": "LHI-BRD-00022",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00004",
+      "groupId": "LHI-GRP-00010",
+      "brandId": "LHI-BRD-00072",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00005",
+      "groupId": "LHI-GRP-00011",
+      "brandId": "LHI-BRD-00007",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00006",
+      "groupId": "LHI-GRP-00016",
+      "brandId": "LHI-BRD-00048",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00007",
+      "groupId": "LHI-GRP-00016",
+      "brandId": "LHI-BRD-00048",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00008",
+      "groupId": "LHI-GRP-00015",
+      "brandId": "LHI-BRD-00078",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00009",
+      "groupId": "LHI-GRP-00010",
+      "brandId": "LHI-BRD-00022",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00010",
+      "groupId": "LHI-GRP-00013",
+      "brandId": "LHI-BRD-00040",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00011",
+      "groupId": "LHI-GRP-00002",
+      "brandId": "LHI-BRD-00005",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00012",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00089",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00013",
+      "groupId": null,
+      "brandId": "LHI-BRD-00045",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00014",
+      "groupId": "LHI-GRP-00012",
+      "brandId": "LHI-BRD-00064",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00015",
+      "groupId": "LHI-GRP-00016",
+      "brandId": "LHI-BRD-00048",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00016",
+      "groupId": null,
+      "brandId": "LHI-BRD-00014",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00017",
+      "groupId": "LHI-GRP-00002",
+      "brandId": "LHI-BRD-00005",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00018",
+      "groupId": "LHI-GRP-00014",
+      "brandId": "LHI-BRD-00009",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00019",
+      "groupId": null,
+      "brandId": "LHI-BRD-00040",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00020",
+      "groupId": "LHI-GRP-00019",
+      "brandId": "LHI-BRD-00006",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00021",
+      "groupId": "LHI-GRP-00020",
+      "brandId": "LHI-BRD-00052",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00022",
+      "groupId": "LHI-GRP-00020",
+      "brandId": "LHI-BRD-00052",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00023",
+      "groupId": null,
+      "brandId": "LHI-BRD-00011",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00024",
+      "groupId": "LHI-GRP-00024",
+      "brandId": "LHI-BRD-00069",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00025",
+      "groupId": "LHI-GRP-00002",
+      "brandId": "LHI-BRD-00037",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00026",
+      "groupId": "LHI-GRP-00020",
+      "brandId": "LHI-BRD-00052",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00027",
+      "groupId": "LHI-GRP-00018",
+      "brandId": "LHI-BRD-00049",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00028",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00029",
+      "groupId": "LHI-GRP-00016",
+      "brandId": "LHI-BRD-00048",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00030",
+      "groupId": "LHI-GRP-00005",
+      "brandId": "LHI-BRD-00060",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00031",
+      "groupId": "LHI-GRP-00024",
+      "brandId": "LHI-BRD-00069",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00032",
+      "groupId": "LHI-GRP-00005",
+      "brandId": "LHI-BRD-00015",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00033",
+      "groupId": "LHI-GRP-00012",
+      "brandId": "LHI-BRD-00064",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00034",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00025",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00035",
+      "groupId": "LHI-GRP-00015",
+      "brandId": "LHI-BRD-00078",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00036",
+      "groupId": "LHI-GRP-00015",
+      "brandId": "LHI-BRD-00078",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00037",
+      "groupId": "LHI-GRP-00015",
+      "brandId": "LHI-BRD-00078",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00038",
+      "groupId": "LHI-GRP-00015",
+      "brandId": "LHI-BRD-00078",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00039",
+      "groupId": "LHI-GRP-00019",
+      "brandId": "LHI-BRD-00006",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00040",
+      "groupId": "LHI-GRP-00019",
+      "brandId": "LHI-BRD-00006",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00041",
+      "groupId": "LHI-GRP-00025",
+      "brandId": "LHI-BRD-00084",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00042",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00043",
+      "groupId": "LHI-GRP-00016",
+      "brandId": "LHI-BRD-00048",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00044",
+      "groupId": "LHI-GRP-00016",
+      "brandId": "LHI-BRD-00048",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00045",
+      "groupId": "LHI-GRP-00010",
+      "brandId": "LHI-BRD-00090",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00046",
+      "groupId": "LHI-GRP-00001",
+      "brandId": "LHI-BRD-00063",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00047",
+      "groupId": "LHI-GRP-00010",
+      "brandId": "LHI-BRD-00090",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00048",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00038",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00049",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00089",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00050",
+      "groupId": null,
+      "brandId": "LHI-BRD-00023",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00051",
+      "groupId": "LHI-GRP-00024",
+      "brandId": "LHI-BRD-00069",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00052",
+      "groupId": null,
+      "brandId": "LHI-BRD-00054",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00053",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00066",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00054",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00066",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00055",
+      "groupId": "LHI-GRP-00020",
+      "brandId": "LHI-BRD-00062",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00056",
+      "groupId": "LHI-GRP-00021",
+      "brandId": "LHI-BRD-00055",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00057",
+      "groupId": "LHI-GRP-00021",
+      "brandId": "LHI-BRD-00055",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00058",
+      "groupId": null,
+      "brandId": "LHI-BRD-00012",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00059",
+      "groupId": "LHI-GRP-00012",
+      "brandId": "LHI-BRD-00036",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00060",
+      "groupId": "LHI-GRP-00022",
+      "brandId": "LHI-BRD-00059",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00061",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00046",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00062",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00038",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00063",
+      "groupId": "LHI-GRP-00009",
+      "brandId": "LHI-BRD-00077",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00064",
+      "groupId": "LHI-GRP-00006",
+      "brandId": "LHI-BRD-00017",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00065",
+      "groupId": "LHI-GRP-00023",
+      "brandId": "LHI-BRD-00065",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00066",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00067",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00067",
+      "groupId": "LHI-GRP-00025",
+      "brandId": "LHI-BRD-00084",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00068",
+      "groupId": "LHI-GRP-00015",
+      "brandId": "LHI-BRD-00078",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-ASIA-00069",
+      "groupId": "LHI-GRP-00015",
+      "brandId": "LHI-BRD-00078",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00001",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00002",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00003",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00004",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00005",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00006",
+      "groupId": "LHI-GRP-00010",
+      "brandId": "LHI-BRD-00090",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00007",
+      "groupId": "LHI-GRP-00010",
+      "brandId": "LHI-BRD-00022",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00008",
+      "groupId": "LHI-GRP-00003",
+      "brandId": "LHI-BRD-00010",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00009",
+      "groupId": "LHI-GRP-00005",
+      "brandId": "LHI-BRD-00015",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00010",
+      "groupId": "LHI-GRP-00024",
+      "brandId": "LHI-BRD-00069",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00011",
+      "groupId": "LHI-GRP-00024",
+      "brandId": "LHI-BRD-00069",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00012",
+      "groupId": "LHI-GRP-00001",
+      "brandId": "LHI-BRD-00063",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00013",
+      "groupId": "LHI-GRP-00016",
+      "brandId": "LHI-BRD-00048",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00014",
+      "groupId": "LHI-GRP-00024",
+      "brandId": "LHI-BRD-00069",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00015",
+      "groupId": "LHI-GRP-00015",
+      "brandId": "LHI-BRD-00078",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00016",
+      "groupId": "LHI-GRP-00001",
+      "brandId": "LHI-BRD-00027",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00017",
+      "groupId": "LHI-GRP-00001",
+      "brandId": "LHI-BRD-00027",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00018",
+      "groupId": "LHI-GRP-00001",
+      "brandId": "LHI-BRD-00027",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00019",
+      "groupId": "LHI-GRP-00001",
+      "brandId": "LHI-BRD-00027",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00020",
+      "groupId": null,
+      "brandId": "LHI-BRD-00044",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00021",
+      "groupId": "LHI-GRP-00001",
+      "brandId": "LHI-BRD-00063",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00022",
+      "groupId": "LHI-GRP-00012",
+      "brandId": "LHI-BRD-00074",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00023",
+      "groupId": null,
+      "brandId": "LHI-BRD-00028",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00024",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00046",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00025",
+      "groupId": null,
+      "brandId": "LHI-BRD-00056",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00026",
+      "groupId": "LHI-GRP-00004",
+      "brandId": "LHI-BRD-00013",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00027",
+      "groupId": "LHI-GRP-00016",
+      "brandId": "LHI-BRD-00048",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00028",
+      "groupId": "LHI-GRP-00012",
+      "brandId": "LHI-BRD-00074",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00029",
+      "groupId": "LHI-GRP-00019",
+      "brandId": "LHI-BRD-00050",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00030",
+      "groupId": null,
+      "brandId": "LHI-BRD-00088",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00031",
+      "groupId": null,
+      "brandId": "LHI-BRD-00087",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00032",
+      "groupId": null,
+      "brandId": "LHI-BRD-00018",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00033",
+      "groupId": null,
+      "brandId": "LHI-BRD-00042",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00034",
+      "groupId": null,
+      "brandId": "LHI-BRD-00080",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00035",
+      "groupId": "LHI-GRP-00019",
+      "brandId": "LHI-BRD-00050",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00036",
+      "groupId": "LHI-GRP-00019",
+      "brandId": "LHI-BRD-00006",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00037",
+      "groupId": null,
+      "brandId": "LHI-BRD-00033",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00038",
+      "groupId": null,
+      "brandId": "LHI-BRD-00068",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00039",
+      "groupId": null,
+      "brandId": "LHI-BRD-00003",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00001",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00002",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00003",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00004",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00005",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00006",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00007",
+      "groupId": "LHI-GRP-00012",
+      "brandId": "LHI-BRD-00064",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00008",
+      "groupId": null,
+      "brandId": "LHI-BRD-00001",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00009",
+      "groupId": null,
+      "brandId": "LHI-BRD-00002",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00010",
+      "groupId": null,
+      "brandId": "LHI-BRD-00011",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00011",
+      "groupId": "LHI-GRP-00024",
+      "brandId": "LHI-BRD-00069",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00012",
+      "groupId": "LHI-GRP-00012",
+      "brandId": "LHI-BRD-00074",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00013",
+      "groupId": "LHI-GRP-00002",
+      "brandId": "LHI-BRD-00005",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00014",
+      "groupId": null,
+      "brandId": "LHI-BRD-00011",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00015",
+      "groupId": "LHI-GRP-00005",
+      "brandId": "LHI-BRD-00015",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00016",
+      "groupId": null,
+      "brandId": "LHI-BRD-00023",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00017",
+      "groupId": null,
+      "brandId": "LHI-BRD-00019",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00018",
+      "groupId": null,
+      "brandId": "LHI-BRD-00019",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00019",
+      "groupId": null,
+      "brandId": "LHI-BRD-00054",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00020",
+      "groupId": "LHI-GRP-00011",
+      "brandId": "LHI-BRD-00007",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00021",
+      "groupId": null,
+      "brandId": "LHI-BRD-00021",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00022",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00023",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00024",
+      "groupId": "LHI-GRP-00016",
+      "brandId": "LHI-BRD-00048",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00025",
+      "groupId": "LHI-GRP-00016",
+      "brandId": "LHI-BRD-00048",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00026",
+      "groupId": "LHI-GRP-00011",
+      "brandId": "LHI-BRD-00058",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00027",
+      "groupId": null,
+      "brandId": "LHI-BRD-00055",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00028",
+      "groupId": null,
+      "brandId": "LHI-BRD-00085",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00029",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00030",
+      "groupId": "LHI-GRP-00001",
+      "brandId": "LHI-BRD-00063",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00031",
+      "groupId": "LHI-GRP-00010",
+      "brandId": "LHI-BRD-00047",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00032",
+      "groupId": null,
+      "brandId": "LHI-BRD-00073",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00033",
+      "groupId": null,
+      "brandId": "LHI-BRD-00041",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00034",
+      "groupId": null,
+      "brandId": "LHI-BRD-00051",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00035",
+      "groupId": null,
+      "brandId": "LHI-BRD-00032",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00036",
+      "groupId": null,
+      "brandId": "LHI-BRD-00071",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-MEA-00037",
+      "groupId": null,
+      "brandId": "LHI-BRD-00026",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-AMERICAS-00001",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-AMERICAS-00002",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-AMERICAS-00003",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-AMERICAS-00004",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-AMERICAS-00005",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-AMERICAS-00006",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-AMERICAS-00007",
+      "groupId": null,
+      "brandId": "LHI-BRD-00053",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-AMERICAS-00008",
+      "groupId": "LHI-GRP-00011",
+      "brandId": "LHI-BRD-00058",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-AMERICAS-00009",
+      "groupId": "LHI-GRP-00011",
+      "brandId": "LHI-BRD-00058",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-AMERICAS-00010",
+      "groupId": "LHI-GRP-00024",
+      "brandId": "LHI-BRD-00069",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-AMERICAS-00011",
+      "groupId": null,
+      "brandId": "LHI-BRD-00010",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-AMERICAS-00012",
+      "groupId": null,
+      "brandId": "LHI-BRD-00010",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-AMERICAS-00013",
+      "groupId": "LHI-GRP-00010",
+      "brandId": "LHI-BRD-00090",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-AMERICAS-00014",
+      "groupId": "LHI-GRP-00002",
+      "brandId": "LHI-BRD-00005",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-AMERICAS-00015",
+      "groupId": "LHI-GRP-00002",
+      "brandId": "LHI-BRD-00005",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-AMERICAS-00016",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-AMERICAS-00017",
+      "groupId": "LHI-GRP-00008",
+      "brandId": "LHI-BRD-00031",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-AMERICAS-00018",
+      "groupId": null,
+      "brandId": "LHI-BRD-00013",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-AMERICAS-00019",
+      "groupId": null,
+      "brandId": "LHI-BRD-00010",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-AMERICAS-00020",
+      "groupId": null,
+      "brandId": "LHI-BRD-00082",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-AMERICAS-00021",
+      "groupId": null,
+      "brandId": "LHI-BRD-00079",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-AMERICAS-00022",
+      "groupId": null,
+      "brandId": "LHI-BRD-00076",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-AMERICAS-00023",
+      "groupId": null,
+      "brandId": "LHI-BRD-00008",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-AMERICAS-00025",
+      "groupId": "LHI-GRP-00016",
+      "brandId": "LHI-BRD-00048",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-AMERICAS-00026",
+      "groupId": "LHI-GRP-00011",
+      "brandId": "LHI-BRD-00007",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-AMERICAS-00027",
+      "groupId": null,
+      "brandId": "LHI-BRD-00061",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-AMERICAS-00028",
+      "groupId": null,
+      "brandId": "LHI-BRD-00020",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-AMERICAS-00029",
+      "groupId": null,
+      "brandId": "LHI-BRD-00030",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-AMERICAS-00030",
+      "groupId": null,
+      "brandId": "LHI-BRD-00016",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-OCEANIA-00001",
+      "groupId": "LHI-GRP-00010",
+      "brandId": "LHI-BRD-00090",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-OCEANIA-00002",
+      "groupId": "LHI-GRP-00010",
+      "brandId": "LHI-BRD-00047",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-OCEANIA-00003",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00070",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-OCEANIA-00004",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00066",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-OCEANIA-00005",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00043",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-OCEANIA-00006",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00075",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-OCEANIA-00007",
+      "groupId": "LHI-GRP-00012",
+      "brandId": "LHI-BRD-00064",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-OCEANIA-00008",
+      "groupId": null,
+      "brandId": "LHI-BRD-00039",
+      "status": "PROVISIONAL",
+      "basis": "Existing property labels; not independently verified ownership"
+    }
+  ]
+}
