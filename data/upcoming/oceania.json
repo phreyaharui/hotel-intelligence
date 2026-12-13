@@ -72,6 +72,18 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "New South Wales",
+    "adminArea1Zh": "新南威爾斯州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [
+      "NSW",
+      "新南威爾士州"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "雪梨"
     }
   },
   {
@@ -155,7 +167,18 @@
     },
     "formerName": "The Imperial Hotel (originally Palazzo Versace)",
     "formerSource": "https://stories.hilton.com/apac/releases/lxr-hotels-resorts-debuts-in-australia-new-signing-in-south-east-queensland",
-    "formerNameVerified": true
+    "formerNameVerified": true,
+    "adminArea1": "Queensland",
+    "adminArea1Zh": "昆士蘭州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [
+      "QLD"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "黃金海岸"
+    }
   },
   {
     "id": "LHI-OCEANIA-00003",
@@ -225,6 +248,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Canterbury",
+    "adminArea1Zh": "坎特伯雷大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "基督城"
     }
   },
   {
@@ -311,7 +343,19 @@
     },
     "formerName": "Emirates One&Only Wolgan Valley",
     "formerSource": "https://abr.business.gov.au/ABN/View?id=26113608414",
-    "formerNameVerified": true
+    "formerNameVerified": true,
+    "adminArea1": "New South Wales",
+    "adminArea1Zh": "新南威爾斯州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [
+      "NSW",
+      "新南威爾士州"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Wolgan Valley"
+    }
   },
   {
     "id": "LHI-OCEANIA-00005",
@@ -398,6 +442,17 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Queensland",
+    "adminArea1Zh": "昆士蘭州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [
+      "QLD"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Lindeman Island"
     }
   },
   {
@@ -467,6 +522,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Otago",
+    "adminArea1Zh": "奧塔哥大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "皇后鎮"
     }
   },
   {
@@ -551,7 +615,16 @@
     },
     "formerName": "InterContinental Bora Bora Resort & Thalasso Spa",
     "formerSource": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/regent-hotels-and-resorts-to-debut-in-french-polynesia-with-signing-of-regent-bora-bora",
-    "formerNameVerified": true
+    "formerNameVerified": true,
+    "adminArea1": "Leeward Islands",
+    "adminArea1Zh": "背風群島",
+    "adminArea1Type": "Administrative subdivision",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Bora Bora"
+    }
   },
   {
     "id": "LHI-OCEANIA-00008",
@@ -633,6 +706,15 @@
       "progress": "2026-05-16",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Otago",
+    "adminArea1Zh": "奧塔哥大區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "皇后鎮"
     }
   },
   {
@@ -677,7 +759,16 @@
     ],
     "formerName": "The Westin (originally Regent Hotel)",
     "formerSource": "https://myfnpf.com.fj/2026/10/30/fnpf-strengthens-long-term-member-value-through-landmark-jw-marriott-fiji-resort-spa-development/",
-    "formerNameVerified": true
+    "formerNameVerified": true,
+    "adminArea1": "Western Division",
+    "adminArea1Zh": "西部行政區",
+    "adminArea1Type": "Division",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Denarau Island"
+    }
   },
   {
     "id": "LHI-OCEANIA-00010",
@@ -718,6 +809,17 @@
         "event": "ADDED_FROM_RECONCILIATION",
         "reason": "品牌媒體中心列2028"
       }
-    ]
+    ],
+    "adminArea1": "Victoria",
+    "adminArea1Zh": "維多利亞州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [
+      "維州"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "墨爾本"
+    }
   }
 ]
