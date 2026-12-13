@@ -1,1 +1,308 @@
-[{"row":["Waldorf Astoria Sydney","澳洲","雪梨","Waldorf Astoria","2027","Q3","https://stories.hilton.com/releases/hilton-luxury-sets-the-stage-for-2027",""],"official":true,"profile":"","links":[],"progress":"","risk":"","checked":"2026-12-11"},{"row":["LXR Hotels & Resorts Gold Coast","澳洲","黃金海岸","LXR","2027","Q3","https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027",""],"official":true,"profile":"","links":[],"progress":"","risk":"","checked":"2026-12-11"},{"row":["Sheraton Christchurch","紐西蘭","基督城","Sheraton","2027","Q4","https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",""],"official":true,"profile":"","links":[],"progress":"","risk":"","checked":"2026-12-12"},{"row":["Emirates Wolgan Valley, a Ritz-Carlton Lodge","澳洲","Wolgan Valley","Ritz-Carlton","2027","未定","https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",""],"official":true,"profile":"","links":[],"progress":"","risk":"","checked":"2026-12-12"},{"row":["Le Méridien Lindeman Island","澳洲","Lindeman Island","Le Méridien","2028","Q1","https://www.marriott.com/meeting-event-hotels/group-reservations/anzp-meetings",""],"official":true,"profile":"","links":[],"progress":"","risk":"","checked":"2026-12-11"},{"row":["The St. Regis Queenstown","紐西蘭","皇后鎮","St. Regis","2027","Q4","https://thenewgrand.com/most-anticipated/2027/",""],"official":false,"profile":"","links":[],"progress":"","risk":"","checked":"2026-12-11"},{"row":["Regent Bora Bora","法屬玻里尼西亞","Bora Bora","Regent","2027","未定","https://thenewgrand.com/hotels/",""],"official":false,"profile":"","links":[],"progress":"","risk":"","checked":"2026-12-12"},{"row":["NOCTIS by Kamana","紐西蘭","皇后鎮","Kamana","2027","年底 · 10棟別墅","https://www.toda.co.jp/english/investor_relations/pdf/results-briefing-202509.pdf#page=51","獨立奢華度假村"],"official":true,"profile":"由皇后鎮精品飯店 Kamana Lakehouse 團隊自行打造的獨立奢華度假品牌，開發商為 Coherent Hotel Ltd.，日本戶田建設於2024年取得其過半股權。規劃10棟奢華別墅、私人主廚服務、水療及無邊際泳池；正式星級與聯盟資格尚未確認。","links":[["品牌官網","https://www.noctisresort.co.nz/"],["品牌開發公告","https://www.hospitalitynet.org/announcement/41013064/kamana-lakehouse-team-announces-noctis-queenstowns-130m-luxury-resort-development"],["施工進度","https://www.odt.co.nz/otago/queenstown/ultra-luxury-queenstown-retreat-taking-shape-xdnyzeit"]],"progress":"2026-05-16","risk":"","checked":"2026-12-12"}]
+[
+  {
+    "row": [
+      "Waldorf Astoria Sydney",
+      "澳洲",
+      "雪梨",
+      "Waldorf Astoria",
+      "2027",
+      "Q3",
+      "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "查證來源",
+        "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027"
+      ],
+      [
+        "原來源",
+        "https://stories.hilton.com/releases/hilton-luxury-sets-the-stage-for-2027"
+      ]
+    ],
+    "progress": "",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "LXR Hotels & Resorts Gold Coast",
+      "澳洲",
+      "黃金海岸",
+      "LXR",
+      "2027",
+      "Q3 · 200間",
+      "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027",
+      "品牌轉換"
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "查證來源",
+        "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027"
+      ],
+      [
+        "前身來源",
+        "https://stories.hilton.com/releases/lxr-hotels-resorts-debuts-in-australia-new-signing-in-south-east-queensland"
+      ]
+    ],
+    "progress": "",
+    "risk": "",
+    "checked": "2026-12-13",
+    "formerName": "The Imperial Hotel (originally Palazzo Versace)",
+    "formerSource": "https://stories.hilton.com/releases/lxr-hotels-resorts-debuts-in-australia-new-signing-in-south-east-queensland"
+  },
+  {
+    "row": [
+      "Sheraton Christchurch",
+      "紐西蘭",
+      "基督城",
+      "Sheraton",
+      "2027",
+      "Q3 · 240間",
+      "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
+      "品牌轉換／翻新重開"
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "查證來源",
+        "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html"
+      ],
+      [
+        "前身來源",
+        "https://www.1news.co.nz/2025/08/12/long-shuttered-christchurch-hotel-to-reopen-as-a-five-star-sheraton/"
+      ]
+    ],
+    "progress": "",
+    "risk": "",
+    "checked": "2026-12-13",
+    "formerName": "Rydges (originally Noah’s Hotel)",
+    "formerSource": "https://www.1news.co.nz/2025/08/12/long-shuttered-christchurch-hotel-to-reopen-as-a-five-star-sheraton/"
+  },
+  {
+    "row": [
+      "Emirates Wolgan Valley, a Ritz-Carlton Lodge",
+      "澳洲",
+      "Wolgan Valley",
+      "Ritz-Carlton",
+      "2027",
+      "月份未定",
+      "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
+      "品牌轉換／翻新重開"
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "查證來源",
+        "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html"
+      ],
+      [
+        "前身來源",
+        "https://abr.business.gov.au/ABN/View?id=26113608414"
+      ],
+      [
+        "業主公告",
+        "https://www.emirates.com/media-centre/emirates-and-marriott-international-to-bring-first-ever-ritz-carlton-lodge-globally-to-australias-wolgan-valley/"
+      ]
+    ],
+    "progress": "",
+    "risk": "",
+    "checked": "2026-12-13",
+    "formerName": "Emirates One&Only Wolgan Valley",
+    "formerSource": "https://abr.business.gov.au/ABN/View?id=26113608414"
+  },
+  {
+    "row": [
+      "Le Méridien Lindeman Island",
+      "澳洲",
+      "Lindeman Island",
+      "Le Méridien",
+      "2028",
+      "Q1 · 200間（Marriott開幕表）",
+      "https://www.marriott.com/marriott-brands/portfolio/openings",
+      "既有度假村改建"
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "查證來源",
+        "https://www.marriott.com/marriott-brands/portfolio/openings"
+      ],
+      [
+        "前身來源",
+        "https://laviehotels.com/a-queensland-icon-reimagined-lindeman-island-returns/"
+      ],
+      [
+        "原來源",
+        "https://www.marriott.com/meeting-event-hotels/group-reservations/anzp-meetings"
+      ],
+      [
+        "營運商公告",
+        "https://laviehotels.com/la-vie-hotels-resorts-to-manage-le-meridien-lindeman-island-resort-spa-in-queenslands-whitsundays/"
+      ]
+    ],
+    "progress": "",
+    "risk": "Marriott開幕表列200間；營運商公告另列9間套房，總數待確認",
+    "checked": "2026-12-13",
+    "formerName": "Club Med Lindeman Island",
+    "formerSource": "https://laviehotels.com/a-queensland-icon-reimagined-lindeman-island-returns/"
+  },
+  {
+    "row": [
+      "The St. Regis Queenstown",
+      "紐西蘭",
+      "皇后鎮",
+      "St. Regis",
+      "2027",
+      "年底 · 145間",
+      "https://marketing.queenstownnz.nz/acton/media/44251/qcb-newsletter-mar-2026",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "查證來源",
+        "https://marketing.queenstownnz.nz/acton/media/44251/qcb-newsletter-mar-2026"
+      ],
+      [
+        "原來源",
+        "https://thenewgrand.com/most-anticipated/2027/"
+      ]
+    ],
+    "progress": "",
+    "risk": "官方觀光機構確認年底；品牌確切日期待公布",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Regent Bora Bora",
+      "法屬玻里尼西亞",
+      "Bora Bora",
+      "Regent",
+      "2027",
+      "年底 · 84棟水上別墅",
+      "https://www.ihgplc.com/en/news-and-media/news-releases/2026/regent-hotels-and-resorts-to-debut-in-french-polynesia-with-signing-of-regent-bora-bora",
+      "品牌轉換／翻新重開"
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "查證來源",
+        "https://www.ihgplc.com/en/news-and-media/news-releases/2026/regent-hotels-and-resorts-to-debut-in-french-polynesia-with-signing-of-regent-bora-bora"
+      ],
+      [
+        "前身來源",
+        "https://www.ihgplc.com/en/news-and-media/news-releases/2026/regent-hotels-and-resorts-to-debut-in-french-polynesia-with-signing-of-regent-bora-bora"
+      ],
+      [
+        "原來源",
+        "https://thenewgrand.com/hotels/"
+      ]
+    ],
+    "progress": "",
+    "risk": "",
+    "checked": "2026-12-13",
+    "formerName": "InterContinental Bora Bora Resort & Thalasso Spa",
+    "formerSource": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/regent-hotels-and-resorts-to-debut-in-french-polynesia-with-signing-of-regent-bora-bora"
+  },
+  {
+    "row": [
+      "NOCTIS by Kamana",
+      "紐西蘭",
+      "皇后鎮",
+      "Kamana",
+      "2027",
+      "2027 · 10棟別墅；年底待確認",
+      "https://www.queenstownnz.co.nz/stories/post/whats-new-in-queenstowns-business-events-scene/",
+      "獨立奢華度假村"
+    ],
+    "official": true,
+    "profile": "由皇后鎮精品飯店 Kamana Lakehouse 團隊自行打造的獨立奢華度假品牌，開發商為 Coherent Hotel Ltd.，日本戶田建設於2024年取得其過半股權。規劃10棟奢華別墅、私人主廚服務、水療及無邊際泳池；正式星級與聯盟資格尚未確認。",
+    "links": [
+      [
+        "查證來源",
+        "https://www.queenstownnz.co.nz/stories/post/whats-new-in-queenstowns-business-events-scene/"
+      ],
+      [
+        "品牌官網",
+        "https://www.noctisresort.co.nz/"
+      ],
+      [
+        "品牌開發公告",
+        "https://www.hospitalitynet.org/announcement/41013064/kamana-lakehouse-team-announces-noctis-queenstowns-130m-luxury-resort-development"
+      ],
+      [
+        "施工進度",
+        "https://www.odt.co.nz/otago/queenstown/ultra-luxury-queenstown-retreat-taking-shape-xdnyzeit"
+      ],
+      [
+        "原來源",
+        "https://www.toda.co.jp/english/investor_relations/pdf/results-briefing-202509.pdf#page=51"
+      ]
+    ],
+    "progress": "2026-05-16",
+    "risk": "觀光機構確認2027年；年底仍待核實",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "JW Marriott Fiji Resort & Spa",
+      "斐濟",
+      "Denarau Island",
+      "JW Marriott",
+      "2027",
+      "Q1 · 282間",
+      "https://myfnpf.com.fj/2026/10/30/fnpf-strengthens-long-term-member-value-through-landmark-jw-marriott-fiji-resort-spa-development/",
+      "品牌轉換／翻新重開"
+    ],
+    "official": true,
+    "formerName": "The Westin Fiji Golf Resort & Spa (originally Regent Hotel)",
+    "formerSource": "https://myfnpf.com.fj/2026/10/30/fnpf-strengthens-long-term-member-value-through-landmark-jw-marriott-fiji-resort-spa-development/",
+    "profile": "",
+    "links": [
+      [
+        "業主公告",
+        "https://myfnpf.com.fj/2026/10/30/fnpf-strengthens-long-term-member-value-through-landmark-jw-marriott-fiji-resort-spa-development/"
+      ],
+      [
+        "Marriott公告",
+        "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html"
+      ]
+    ],
+    "progress": "",
+    "risk": "訂房預計2026年12月開放，實際可訂日期待確認",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "COMO Melbourne",
+      "澳洲",
+      "墨爾本",
+      "COMO",
+      "2028",
+      "未定",
+      "https://www.comohotels.com/media-centre?updatelang=yes",
+      "新建"
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "品牌官方來源",
+        "https://www.comohotels.com/media-centre?updatelang=yes"
+      ]
+    ],
+    "progress": "",
+    "risk": "非現有Accor旗下The Como Melbourne",
+    "checked": "2026-12-13"
+  }
+]
