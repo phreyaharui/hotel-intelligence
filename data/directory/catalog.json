@@ -22550,6 +22550,194 @@
       "brandId": "LHI-BRD-00039",
       "status": "PROVISIONAL",
       "basis": "Existing property labels; not independently verified ownership"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00040",
+      "groupId": "LHI-GRP-00024",
+      "brandId": "LHI-BRD-00069",
+      "status": "VERIFIED",
+      "basis": "Named property in operator or developer announcement; portfolio association, not ownership or opening date.",
+      "sources": [
+        {
+          "url": "https://www.rosewoodhotels.com/en/hotel-bauer-venice",
+          "title": "Property announcement or listing",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00041",
+      "groupId": "LHI-GRP-00051",
+      "brandId": "LHI-BRD-00318",
+      "status": "VERIFIED",
+      "basis": "Named property in operator or developer announcement; portfolio association, not ownership or opening date.",
+      "sources": [
+        {
+          "url": "https://www.evokcollection.com/press/brach-roma-opening-2027/",
+          "title": "Property announcement or listing",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00042",
+      "groupId": "LHI-GRP-00051",
+      "brandId": "LHI-BRD-00319",
+      "status": "VERIFIED",
+      "basis": "Named property in operator or developer announcement; portfolio association, not ownership or opening date.",
+      "sources": [
+        {
+          "url": "https://www.evokcollection.com/nolinski-hotels/",
+          "title": "Property announcement or listing",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00043",
+      "groupId": "LHI-GRP-00001",
+      "brandId": "LHI-BRD-00027",
+      "status": "VERIFIED",
+      "basis": "Named property in operator or developer announcement; portfolio association, not ownership or opening date.",
+      "sources": [
+        {
+          "url": "https://www.emblemscollection.com/hotel/elatos-resort/",
+          "title": "Property announcement or listing",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "propertyId": "LHI-EUROPE-00044",
+      "groupId": "LHI-GRP-00001",
+      "brandId": "LHI-BRD-00027",
+      "status": "VERIFIED",
+      "basis": "Named property in operator or developer announcement; portfolio association, not ownership or opening date.",
+      "sources": [
+        {
+          "url": "https://www.emblemscollection.com/hotel/hotel-bellevue/",
+          "title": "Property announcement or listing",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "propertyId": "LHI-MEA-00038",
+      "groupId": "LHI-GRP-00016",
+      "brandId": "LHI-BRD-00048",
+      "status": "VERIFIED",
+      "basis": "Named property in operator or developer announcement; portfolio association, not ownership or opening date.",
+      "sources": [
+        {
+          "url": "https://press.mandarinoriental.com/?p=18656",
+          "title": "Property announcement or listing",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "propertyId": "LHI-MEA-00039",
+      "groupId": "LHI-GRP-00012",
+      "brandId": "LHI-BRD-00074",
+      "status": "PROVISIONAL",
+      "basis": "Existing canonical source candidate; named property source requires independent review.",
+      "sources": [
+        {
+          "url": "https://www.sixsenses.com/en/new-openings/",
+          "title": "Property announcement or listing",
+          "inspection": "PRIOR_REVIEW_UNSPECIFIED",
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "propertyId": "LHI-MEA-00040",
+      "groupId": "LHI-GRP-00012",
+      "brandId": "LHI-BRD-00074",
+      "status": "PROVISIONAL",
+      "basis": "Existing canonical source candidate; named property source requires independent review.",
+      "sources": [
+        {
+          "url": "https://www.sixsenses.com/en/new-openings/",
+          "title": "Property announcement or listing",
+          "inspection": "PRIOR_REVIEW_UNSPECIFIED",
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "propertyId": "LHI-MEA-00041",
+      "groupId": "LHI-GRP-00012",
+      "brandId": "LHI-BRD-00074",
+      "status": "PROVISIONAL",
+      "basis": "Existing canonical source candidate; named property source requires independent review.",
+      "sources": [
+        {
+          "url": "https://www.sixsenses.com/en/new-openings/",
+          "title": "Property announcement or listing",
+          "inspection": "PRIOR_REVIEW_UNSPECIFIED",
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "propertyId": "LHI-MEA-00042",
+      "groupId": "LHI-GRP-00001",
+      "brandId": "LHI-BRD-00063",
+      "status": "PROVISIONAL",
+      "basis": "Existing canonical source candidate; named property source requires independent review.",
+      "sources": [
+        {
+          "url": "https://press.accor.com/raffles-hotels-amp-resorts-to-debut-in-trojena-the-mountains-of-neom/?lang=eng",
+          "title": "Property announcement or listing",
+          "inspection": "PRIOR_REVIEW_UNSPECIFIED",
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "propertyId": "LHI-OCEANIA-00009",
+      "groupId": "LHI-GRP-00017",
+      "brandId": "LHI-BRD-00038",
+      "status": "VERIFIED",
+      "basis": "Named property in operator or developer announcement; portfolio association, not ownership or opening date.",
+      "sources": [
+        {
+          "url": "https://myfnpf.com.fj/2026/10/30/fnpf-strengthens-long-term-member-value-through-landmark-jw-marriott-fiji-resort-spa-development/",
+          "title": "Property announcement or listing",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "propertyId": "LHI-OCEANIA-00010",
+      "groupId": "LHI-GRP-00035",
+      "brandId": null,
+      "status": "VERIFIED",
+      "basis": "Named property in operator or developer announcement; portfolio association, not ownership or opening date.",
+      "sources": [
+        {
+          "url": "https://www.comohotels.com/media-centre?updatelang=yes",
+          "title": "Property announcement or listing",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     }
   ],
   "alliances": [
