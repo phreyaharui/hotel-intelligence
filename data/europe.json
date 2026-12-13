@@ -254,17 +254,19 @@
       "Elounda",
       "Rosewood",
       "2027",
-      "未定",
-      "https://thenewgrand.com/most-anticipated/2027/",
-      ""
+      "夏季",
+      "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/rosewood-blue-palace-to-mark-brand-s-debut-in-greece-with-first-european-coastal/",
+      "品牌轉換"
     ],
-    "official": false,
+    "official": true,
     "profile": "",
     "links": [],
-    "progress": "",
+    "progress": "2026-12-01 官方宣布開放2027夏季住宿預訂",
     "risk": "",
-    "checked": "2026-12-11",
-    "adminDivision1": "克里特大區"
+    "checked": "2026-12-13",
+    "adminDivision1": "克里特大區",
+    "formerName": "Blue Palace",
+    "bookingStatus": "已開放2027夏季住宿預訂"
   },
   {
     "row": [
@@ -539,17 +541,18 @@
       "倫敦",
       "Minor Reserve Collection",
       "2027",
-      "Q2 · 85間",
-      "https://jameshenri.com/hotels/openings/",
-      "翻新重開"
+      "Q2",
+      "https://media.minorhotels.com/en-GLO/272679-minor-hotels-to-bring-minor-reserve-collection-to-the-uk-with-reimagining-of-london-s-iconic-dukes/",
+      "品牌轉換"
     ],
-    "official": false,
+    "official": true,
     "profile": "",
     "links": [],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
-    "adminDivision1": "英格蘭"
+    "checked": "2026-12-13",
+    "adminDivision1": "英格蘭",
+    "formerName": "Dukes London"
   },
   {
     "row": [
@@ -668,22 +671,23 @@
   },
   {
     "row": [
-      "Hotel Palace Portorož",
+      "Hotel Palace Portorož, Minor Reserve Collection",
       "斯洛維尼亞",
       "Portorož",
       "Minor Reserve Collection",
       "2027",
-      "Q2 · 183間客房",
-      "https://media.minorhotels.com/en-GLO/274283-new-minor-hotels-openings-in-2027/",
-      "翻新重開"
+      "春季",
+      "https://www.minorhotels.com/en/destinations/slovenia/portoroz/hotel-palace-portoroz-minor-reserve-collection",
+      "品牌轉換"
     ],
     "official": true,
     "profile": "",
     "links": [],
-    "progress": "",
+    "progress": "2026-12 斯洛維尼亞觀光局確認2027春季重開",
     "risk": "",
-    "checked": "2026-12-12",
-    "adminDivision1": "Piran"
+    "checked": "2026-12-13",
+    "adminDivision1": "Piran",
+    "formerName": "Kempinski Palace Portorož"
   },
   {
     "row": [
