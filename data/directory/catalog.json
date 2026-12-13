@@ -227,7 +227,19 @@
       "founders": [],
       "officialWebsite": null,
       "sources": [],
-      "lastVerified": null
+      "lastVerified": null,
+      "directoryEligible": false,
+      "directoryDecision": "PROPERTY_ONLY",
+      "directoryDecisionSources": [
+        {
+          "url": "https://id.linkedin.com/company/casa-tuya-resort",
+          "title": "Property announcement July 2027",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "directoryDecisionNote": "Single-property evidence; no verified multi-property portfolio.",
+      "directoryDecisionAt": "2026-12-13"
     },
     {
       "id": "LHI-GRP-00007",
@@ -677,15 +689,26 @@
       "id": "LHI-GRP-00018",
       "name": "Maxx Royal Resorts",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "以土耳其度假住宿為核心的旅宿營運體系，官方目錄列有貝萊克、凱梅爾與博德魯姆三處度假村。各據點依海岸環境與休閒需求提供不同住宿體驗，旗下飯店的會員合作關係與實際營運權利分開記錄。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://www.maxxroyal.com/turkiye",
+          "title": "Official three resort portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": []
     },
     {
       "id": "LHI-GRP-00019",
@@ -716,15 +739,32 @@
       "id": "LHI-GRP-00020",
       "name": "Nobu Hospitality",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "由松久信幸、勞勃狄尼洛及梅爾泰珀共同發展的餐飲與旅宿事業，以日式料理及地方文化為特色，從拉斯維加斯首間酒店拓展至其他城市及海濱目的地。各館透過個別設計與餐飲體驗延續品牌理念。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://www.nobuhotels.com/our-story/",
+          "title": "Nobu founders and hotel philosophy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.nobuhotels.com/10th-anniversary/",
+          "title": "First hotel in Las Vegas",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": []
     },
     {
       "id": "LHI-GRP-00021",
@@ -768,7 +808,19 @@
       "founders": [],
       "officialWebsite": null,
       "sources": [],
-      "lastVerified": null
+      "lastVerified": null,
+      "directoryEligible": false,
+      "directoryDecision": "PROPERTY_ONLY",
+      "directoryDecisionSources": [
+        {
+          "url": "https://www.onebangkok.com/th/press-media/pathom-house/",
+          "title": "Developer hotel management announcement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "directoryDecisionNote": "Individual hotel at One Bangkok; management and future affiliation are property-level events.",
+      "directoryDecisionAt": "2026-12-13"
     },
     {
       "id": "LHI-GRP-00023",
@@ -782,7 +834,19 @@
       "founders": [],
       "officialWebsite": null,
       "sources": [],
-      "lastVerified": null
+      "lastVerified": null,
+      "directoryEligible": false,
+      "directoryDecision": "PROPERTY_ONLY",
+      "directoryDecisionSources": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000015.000010829.html",
+          "title": "Relais & Châteaux new members announcement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "directoryDecisionNote": "Individual property; no verified multi-property portfolio.",
+      "directoryDecisionAt": "2026-12-13"
     },
     {
       "id": "LHI-GRP-00024",
@@ -2191,10 +2255,10 @@
       "id": "LHI-GRP-00060",
       "name": "The Sukhothai",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": "以亞洲文化及當代設計為重要住宿特色的高端旅宿系列，透過地方藝術、餐飲及相對寧靜的空間呈現住宿理念。各館的經營背景、品牌使用及開發關係須依企業公告與個別飯店官方資料分別查證。",
-      "profileVerificationStatus": "PENDING",
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "素可泰酒店及度假村官方列有曼谷及上海兩間酒店，上海據點於二〇一八年開幕，由該酒店體系管理。兩間旅宿依各自城市文化及建築環境呈現不同風格，從曼谷經典設計延伸至上海當代簡潔的住宿理念。",
+      "profileVerificationStatus": "VERIFIED",
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
@@ -2202,26 +2266,56 @@
       "researchTargets": [
         "https://www.sukhothai.com/"
       ],
-      "sources": [],
-      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims."
+      "sources": [
+        {
+          "url": "https://www.sukhothai.com/",
+          "title": "Official Bangkok and Shanghai portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://scadmin.hkri.com/en/Our-Businesses/Hotel-Operations-and-Leisure-Businesses/Mainland-China/The-Sukhothai-Shanghai",
+          "title": "HKRI confirms management and opening year",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-GRP-00061",
-      "name": "Address Hotels + Resorts",
-      "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": "以中東城市地標、高端住宿及度假旅宿為重要發展方向的酒店品牌體系，結合現代建築、餐飲與休閒設施提供不同住宿體驗。企業管理及品牌權利需與實際飯店所有權分開記錄，避免混淆營運關係。",
-      "profileVerificationStatus": "PENDING",
+      "name": "Emaar Hospitality Group",
+      "aliases": [
+        "Address Hotels + Resorts"
+      ],
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "伊瑪爾旅宿集團為伊瑪爾地產的旅宿事業體系，官方目錄包含奢華及生活風格住宿、餐旅合作品牌與服務式住宅等項目。旗下不同品牌各具市場定位，合資、管理及合作關係須分開記錄，純住宅不列入飯店開幕統計。",
+      "profileVerificationStatus": "VERIFIED",
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "AE",
-      "officialWebsite": "https://www.addresshotels.com/",
+      "officialWebsite": "https://www.emaarhospitality.com/",
       "researchTargets": [
         "https://www.addresshotels.com/"
       ],
-      "sources": [],
-      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims."
+      "sources": [
+        {
+          "url": "https://www.emaarhospitality.com/en/hotels-and-resorts/",
+          "title": "Current official portfolio",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://ma.emaar.com/en/press-release-listing/emaar-hospitality-group-marks-historic-milestone-of-50-operational-and-upcoming-hotel-projects/",
+          "title": "Emaar three brands and Rove JV",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "LHI-GRP-00062",
@@ -2364,15 +2458,34 @@
       "id": "LHI-BRD-00002",
       "name": "Address",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "伊瑪爾旗下高端奢華住宿品牌，在阿聯、巴林、沙烏地阿拉伯及其他市場發展城市酒店和度假旅宿。品牌透過建築、餐飲與住宿設施服務商務及休閒旅客，與集團生活風格及中階住宿系列形成不同定位。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://www.emaarhospitality.com/en/hotels-and-resorts/",
+          "title": "Current official portfolio",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://ma.emaar.com/en/press-release-listing/emaar-hospitality-group-marks-historic-milestone-of-50-operational-and-upcoming-hotel-projects/",
+          "title": "Emaar three brands and Rove JV",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "segment": "Luxury",
+      "openingCoverage": "PENDING"
     },
     {
       "id": "LHI-BRD-00003",
@@ -2891,7 +3004,19 @@
       "founders": [],
       "officialWebsite": null,
       "sources": [],
-      "lastVerified": null
+      "lastVerified": null,
+      "directoryEligible": false,
+      "directoryDecision": "PROPERTY_ONLY",
+      "directoryDecisionSources": [
+        {
+          "url": "https://id.linkedin.com/company/casa-tuya-resort",
+          "title": "Property announcement July 2027",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "directoryDecisionNote": "Single-property evidence; no verified multi-property portfolio.",
+      "directoryDecisionAt": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00018",
@@ -3902,15 +4027,28 @@
       "id": "LHI-BRD-00049",
       "name": "Maxx Royal",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "以土耳其海濱度假村為主要特色的住宿品牌，旗下包括貝萊克高爾夫度假村、凱梅爾及博德魯姆據點。各館依所在地自然環境提供休閒住宿及不同設施，品牌百科保留其度假定位與個別旅宿識別。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://www.maxxroyal.com/turkiye",
+          "title": "Official three resort portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "segment": "Luxury resort",
+      "openingCoverage": "PENDING"
     },
     {
       "id": "LHI-BRD-00050",
@@ -3960,15 +4098,34 @@
       "id": "LHI-BRD-00052",
       "name": "Nobu",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "以松久信幸的餐飲事業為基礎發展的高端住宿品牌，首間酒店位於拉斯維加斯，後拓展至不同城市與度假目的地。品牌將餐飲、設計及地方文化融入住宿體驗，各館保留個別特色，與純餐廳業務分別記錄。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "sources": [
+        {
+          "url": "https://www.nobuhotels.com/our-story/",
+          "title": "Nobu founders and hotel philosophy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.nobuhotels.com/10th-anniversary/",
+          "title": "First hotel in Las Vegas",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "segment": "Luxury",
+      "openingCoverage": "PENDING"
     },
     {
       "id": "LHI-BRD-00053",
@@ -4151,7 +4308,19 @@
       "founders": [],
       "officialWebsite": null,
       "sources": [],
-      "lastVerified": null
+      "lastVerified": null,
+      "directoryEligible": false,
+      "directoryDecision": "PROPERTY_ONLY",
+      "directoryDecisionSources": [
+        {
+          "url": "https://www.onebangkok.com/th/press-media/pathom-house/",
+          "title": "Developer hotel management announcement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "directoryDecisionNote": "Individual hotel at One Bangkok; management and future affiliation are property-level events.",
+      "directoryDecisionAt": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00060",
@@ -4329,7 +4498,19 @@
       "founders": [],
       "officialWebsite": null,
       "sources": [],
-      "lastVerified": null
+      "lastVerified": null,
+      "directoryEligible": false,
+      "directoryDecision": "PROPERTY_ONLY",
+      "directoryDecisionSources": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000015.000010829.html",
+          "title": "Relais & Châteaux new members announcement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "directoryDecisionNote": "Individual property; no verified multi-property portfolio.",
+      "directoryDecisionAt": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00066",
@@ -13012,16 +13193,32 @@
       "id": "LHI-BRD-00304",
       "name": "The Sukhothai",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "directoryEligible": false,
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "profile": "素可泰的住宿系列涵蓋曼谷及上海，後者於二〇一八年開幕，為該營運體系第二間酒店。品牌透過各地文化、建築設計與個人化接待呈現住宿特色，曼谷及上海據點分別具有不同的空間風格與旅宿識別。",
       "originCountry": null,
       "originSources": [],
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://www.sukhothai.com/",
+          "title": "Official Bangkok and Shanghai portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://scadmin.hkri.com/en/Our-Businesses/Hotel-Operations-and-Leisure-Businesses/Mainland-China/The-Sukhothai-Shanghai",
+          "title": "HKRI confirms management and opening year",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "openingCoverage": "PENDING",
       "researchTargets": [
         "https://www.sukhothai.com/"
-      ]
+      ],
+      "profileVerificationStatus": "VERIFIED",
+      "lastVerified": "2026-12-13",
+      "segment": "Luxury"
     },
     {
       "id": "LHI-BRD-00305",
@@ -13572,6 +13769,118 @@
       ],
       "lastVerified": "2026-12-13",
       "openingCoverage": "PENDING"
+    },
+    {
+      "id": "LHI-BRD-00322",
+      "name": "Vida Hotels & Resorts",
+      "aliases": [],
+      "profile": "伊瑪爾旗下高端生活風格住宿品牌，官方目錄列有阿聯及巴林等地的住宿據點。品牌著重具創意的休憩與交流環境，面向都市商務及休閒旅客，與集團奢華及中階住宿系列採取不同市場定位。",
+      "verificationStatus": "VERIFIED",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "sources": [
+        {
+          "url": "https://www.emaarhospitality.com/en/hotels-and-resorts/",
+          "title": "Current official portfolio",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://ma.emaar.com/en/press-release-listing/emaar-hospitality-group-marks-historic-milestone-of-50-operational-and-upcoming-hotel-projects/",
+          "title": "Emaar three brands and Rove JV",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "segment": "Upscale lifestyle",
+      "openingCoverage": "PENDING"
+    },
+    {
+      "id": "LHI-BRD-00323",
+      "name": "Armani Hotels & Resorts",
+      "aliases": [],
+      "profile": "以亞曼尼設計理念為特色的高端住宿品牌，伊瑪爾官方旅宿目錄列有杜拜及米蘭據點。品牌透過簡潔設計及精緻細節呈現住宿風格，與伊瑪爾其他住宿品牌的營運及合作關係分別記錄，不推定法律所有權。",
+      "verificationStatus": "VERIFIED",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "sources": [
+        {
+          "url": "https://www.emaarhospitality.com/en/hotels-and-resorts/",
+          "title": "Current official portfolio",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://ma.emaar.com/en/press-release-listing/emaar-hospitality-group-marks-historic-milestone-of-50-operational-and-upcoming-hotel-projects/",
+          "title": "Emaar three brands and Rove JV",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "segment": "Luxury",
+      "openingCoverage": "PENDING"
+    },
+    {
+      "id": "LHI-BRD-00324",
+      "name": "Palace Hotels + Resorts",
+      "aliases": [],
+      "profile": "伊瑪爾官方列出的住宿系列，以所在地文化及環境作為旅宿體驗的重要設計背景，現有阿聯據點。此品牌與日本皇宮酒店並非相同住宿體系，百科分別保留永久識別及集團關係，避免因名稱相近而誤合併。",
+      "verificationStatus": "VERIFIED",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "sources": [
+        {
+          "url": "https://www.emaarhospitality.com/en/hotels-and-resorts/",
+          "title": "Current official portfolio",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://ma.emaar.com/en/press-release-listing/emaar-hospitality-group-marks-historic-milestone-of-50-operational-and-upcoming-hotel-projects/",
+          "title": "Emaar three brands and Rove JV",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "segment": "Hotel portfolio",
+      "openingCoverage": "PENDING"
+    },
+    {
+      "id": "LHI-BRD-00325",
+      "name": "Rove Hotels",
+      "aliases": [],
+      "profile": "伊瑪爾與梅拉斯共同發展的中階住宿品牌，著重當代都市旅行的實用需求及較精簡的住宿服務。品牌與集團旗艦奢華系列分開定位，透過合資合作發展住宿據點，本站不因百科收錄而主動追蹤非奢華開幕。",
+      "verificationStatus": "VERIFIED",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "sources": [
+        {
+          "url": "https://www.emaarhospitality.com/en/hotels-and-resorts/",
+          "title": "Current official portfolio",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://ma.emaar.com/en/press-release-listing/emaar-hospitality-group-marks-historic-milestone-of-50-operational-and-upcoming-hotel-projects/",
+          "title": "Emaar three brands and Rove JV",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "segment": "Midscale",
+      "openingCoverage": "DIRECTORY_ONLY"
     }
   ],
   "relationships": [
@@ -18749,8 +19058,21 @@
       "fromId": "LHI-GRP-00060",
       "toId": "LHI-BRD-00304",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.sukhothai.com/",
+          "title": "Official Bangkok and Shanghai portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://scadmin.hkri.com/en/Our-Businesses/Hotel-Operations-and-Leisure-Businesses/Mainland-China/The-Sukhothai-Shanghai",
+          "title": "HKRI confirms management and opening year",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.sukhothai.com/"
       ],
@@ -18761,8 +19083,21 @@
       "fromId": "LHI-GRP-00061",
       "toId": "LHI-BRD-00002",
       "type": "BRAND_PORTFOLIO",
-      "verificationStatus": "PENDING",
-      "sources": [],
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.emaarhospitality.com/en/hotels-and-resorts/",
+          "title": "Current official portfolio",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://ma.emaar.com/en/press-release-listing/emaar-hospitality-group-marks-historic-milestone-of-50-operational-and-upcoming-hotel-projects/",
+          "title": "Emaar three brands and Rove JV",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "researchTargets": [
         "https://www.addresshotels.com/"
       ],
@@ -19265,6 +19600,133 @@
           "checkedAt": "2026-12-13"
         }
       ]
+    },
+    {
+      "fromId": "LHI-GRP-00020",
+      "toId": "LHI-BRD-00052",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.nobuhotels.com/our-story/",
+          "title": "Nobu founders and hotel philosophy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.nobuhotels.com/10th-anniversary/",
+          "title": "First hotel in Las Vegas",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "fromId": "LHI-GRP-00018",
+      "toId": "LHI-BRD-00049",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.maxxroyal.com/turkiye",
+          "title": "Official three resort portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "fromId": "LHI-GRP-00061",
+      "toId": "LHI-BRD-00322",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.emaarhospitality.com/en/hotels-and-resorts/",
+          "title": "Current official portfolio",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://ma.emaar.com/en/press-release-listing/emaar-hospitality-group-marks-historic-milestone-of-50-operational-and-upcoming-hotel-projects/",
+          "title": "Emaar three brands and Rove JV",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "fromId": "LHI-GRP-00061",
+      "toId": "LHI-BRD-00323",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.emaarhospitality.com/en/hotels-and-resorts/",
+          "title": "Current official portfolio",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://ma.emaar.com/en/press-release-listing/emaar-hospitality-group-marks-historic-milestone-of-50-operational-and-upcoming-hotel-projects/",
+          "title": "Emaar three brands and Rove JV",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "fromId": "LHI-GRP-00061",
+      "toId": "LHI-BRD-00324",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.emaarhospitality.com/en/hotels-and-resorts/",
+          "title": "Current official portfolio",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://ma.emaar.com/en/press-release-listing/emaar-hospitality-group-marks-historic-milestone-of-50-operational-and-upcoming-hotel-projects/",
+          "title": "Emaar three brands and Rove JV",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "fromId": "LHI-GRP-00061",
+      "toId": "LHI-BRD-00325",
+      "type": "BRAND_PORTFOLIO",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.emaarhospitality.com/en/hotels-and-resorts/",
+          "title": "Current official portfolio",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://ma.emaar.com/en/press-release-listing/emaar-hospitality-group-marks-historic-milestone-of-50-operational-and-upcoming-hotel-projects/",
+          "title": "Emaar three brands and Rove JV",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "note": "Joint venture with Meraas; not sole ownership."
     }
   ],
   "propertyLinks": [
