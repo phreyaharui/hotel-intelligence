@@ -800,13 +800,14 @@
         {
           "id": "LHI-BRD-00111",
           "name": "Hilton Grand Vacations",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "特殊住宿類型",
+          "category": "special",
           "originalSegment": "Vacation membership",
           "description": "以度假所有權及會員住宿為核心的旅宿體系，主要提供度假公寓、套房及相關休閒設施。住宿安排與一般飯店訂房可能有所差異，品牌百科著重說明其經營模式與度假特色，不將所有會員據點自動視為新建飯店。",
           "source": "https://www.hilton.com/en/brands/",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "依原始品牌介紹判定住宿類型，未重新查證。"
         },
         {
           "id": "LHI-BRD-00097",
@@ -890,13 +891,15 @@
         {
           "id": "LHI-BRD-00101",
           "name": "Outset Collection by Hilton",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "生活風格",
+          "category": "lifestyle",
           "originalSegment": "Curated collections",
           "description": "希爾頓目錄中的獨立飯店集合品牌，核心在於讓具個別識別的旅宿加入共同品牌網絡。各館的設計、設施與服務內容可能依所在地而異，需透過個別飯店資料確認住宿特色及市場定位，不以集合名稱推定星級。",
           "source": "https://www.hilton.com/en/brands/",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "官方資料支持產品類型；本站編輯分類，非星級。",
+          "categorySource": "https://stories.hilton.com/releases/launch-of-outset-collection-by-hilton"
         },
         {
           "id": "LHI-BRD-00072",
@@ -1001,13 +1004,15 @@
         {
           "id": "LHI-BRD-00213",
           "name": "Alua Hotels & Resorts",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "特殊住宿類型",
+          "category": "special",
           "originalSegment": "Inclusive Collection",
           "description": "源自西班牙度假住宿市場的飯店品牌，主要在海濱及休閒旅遊目的地提供住宿選擇。各館依家庭或成人客群需求配置餐飲、泳池及其他休閒設施，並納入凱悅全包式品牌體系，實際餐飲方案依飯店而異。",
           "source": "https://newsroom.hyatt.com/EssentialsGrowth2026",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "官方資料支持產品類型；本站編輯分類，非星級。",
+          "categorySource": "https://newsroom.hyatt.com/2026-january-27-hyattinclusivecollectionleadershipappointment"
         },
         {
           "id": "LHI-BRD-00007",
@@ -1023,13 +1028,15 @@
         {
           "id": "LHI-BRD-00212",
           "name": "Bahia Principe Hotels & Resorts",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "特殊住宿類型",
+          "category": "special",
           "originalSegment": "Inclusive Collection",
           "description": "起源於西班牙旅遊企業體系的度假住宿品牌，在加勒比海及其他休閒目的地發展全包式旅宿。旗下飯店依客群需求提供家庭、成人及不同度假體驗，將住宿、餐飲與休閒設施整合，實際分類依各館資訊確認。",
           "source": "https://newsroom.hyatt.com/EssentialsGrowth2026",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "官方資料支持產品類型；本站編輯分類，非星級。",
+          "categorySource": "https://newsroom.hyatt.com/2026-january-27-hyattinclusivecollectionleadershipappointment"
         },
         {
           "id": "LHI-BRD-00202",
@@ -1089,13 +1096,15 @@
         {
           "id": "LHI-BRD-00210",
           "name": "Dreams Resorts & Spas",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "特殊住宿類型",
+          "category": "special",
           "originalSegment": "Inclusive Collection",
           "description": "面向家庭與不同年齡旅客的全包式度假品牌，將客房、餐飲及多種休閒活動結合於住宿體驗。度假村通常依所在環境規劃家庭娛樂、泳池與其他設施，實際包含服務及適用條件依個別飯店公告確認。",
           "source": "https://newsroom.hyatt.com/EssentialsGrowth2026",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "官方資料支持產品類型；本站編輯分類，非星級。",
+          "categorySource": "https://newsroom.hyatt.com/2026-january-27-hyattinclusivecollectionleadershipappointment"
         },
         {
           "id": "LHI-BRD-00215",
@@ -1189,13 +1198,15 @@
         {
           "id": "LHI-BRD-00218",
           "name": "Hyatt Vacation Club",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "特殊住宿類型",
+          "category": "special",
           "originalSegment": "Classics",
           "description": "以度假會籍及休閒住宿為核心的旅宿體系，提供適合家庭及較長停留的套房、公寓或別墅式住宿。其會員安排與一般飯店訂房模式可能不同，百科著重介紹度假住宿形式，不將所有會員據點視為新建飯店。",
           "source": "https://newsroom.hyatt.com/EssentialsGrowth2026",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "官方資料支持產品類型；本站編輯分類，非星級。",
+          "categorySource": "https://newsroom.hyatt.com/2026-june-10-secretsawaytogether"
         },
         {
           "id": "LHI-BRD-00211",
@@ -1212,24 +1223,28 @@
         {
           "id": "LHI-BRD-00208",
           "name": "Hyatt Zilara",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "特殊住宿類型",
+          "category": "special",
           "originalSegment": "Inclusive Collection",
           "description": "與凱悅吉瓦形成客群區隔的成人全包式度假住宿品牌，著重休閒、餐飲與相對安靜的度假環境。各度假村依目的地特色規劃水療、泳池及其他活動，住宿年齡限制與全包內容須以各館官方資訊為準。",
           "source": "https://newsroom.hyatt.com/EssentialsGrowth2026",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "官方資料支持產品類型；本站編輯分類，非星級。",
+          "categorySource": "https://newsroom.hyatt.com/2026-january-27-hyattinclusivecollectionleadershipappointment"
         },
         {
           "id": "LHI-BRD-00207",
           "name": "Hyatt Ziva",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "特殊住宿類型",
+          "category": "special",
           "originalSegment": "Inclusive Collection",
           "description": "凱悅旗下以家庭及不同年齡旅客為主要對象的全包式度假品牌，結合住宿、餐飲、泳池及多元休閒活動。各館依海濱或其他自然環境提供不同設施，適合希望將多數度假需求集中於同一旅宿的旅行客群。",
           "source": "https://newsroom.hyatt.com/EssentialsGrowth2026",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "官方資料支持產品類型；本站編輯分類，非星級。",
+          "categorySource": "https://newsroom.hyatt.com/2026-january-27-hyattinclusivecollectionleadershipappointment"
         },
         {
           "id": "LHI-BRD-00196",
@@ -1289,24 +1304,28 @@
         {
           "id": "LHI-BRD-00209",
           "name": "Secrets Resorts & Spas",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "特殊住宿類型",
+          "category": "special",
           "originalSegment": "Inclusive Collection",
           "description": "以成人旅客及伴侶度假需求為核心的全包式住宿品牌，透過海濱環境、餐飲、水療及休閒設施營造度假氛圍。旗下各館依所在地提供不同活動與住宿配置，適合希望在旅宿內完成主要餐飲及休閒安排的客群。",
           "source": "https://newsroom.hyatt.com/EssentialsGrowth2026",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "官方資料支持產品類型；本站編輯分類，非星級。",
+          "categorySource": "https://newsroom.hyatt.com/2026-january-27-hyattinclusivecollectionleadershipappointment"
         },
         {
           "id": "LHI-BRD-00214",
           "name": "Sunscape Resorts & Spas",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "特殊住宿類型",
+          "category": "special",
           "originalSegment": "Inclusive Collection",
           "description": "以家庭度假及住宿價值為重點的全包式度假品牌，提供結合餐飲、住宿及休閒活動的旅宿形式。各地度假村依自然環境與客群需求配置不同設施，主要服務希望以較簡單方式安排家庭休閒旅程的旅客。",
           "source": "https://newsroom.hyatt.com/EssentialsGrowth2026",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "官方資料支持產品類型；本站編輯分類，非星級。",
+          "categorySource": "https://newsroom.hyatt.com/2026-january-27-hyattinclusivecollectionleadershipappointment"
         },
         {
           "id": "LHI-BRD-00199",
@@ -1377,13 +1396,15 @@
         {
           "id": "LHI-BRD-00206",
           "name": "Zoëtry Wellness & Spa Resorts",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "特殊住宿類型",
+          "category": "special",
           "originalSegment": "Inclusive Collection",
           "description": "以身心休養及精品度假為主題的住宿品牌，透過水療、餐飲、自然環境及休閒服務提供相對寧靜的度假體驗。品牌列入凱悅全包式住宿體系，實際包含項目、活動安排與住宿條件依各度假村公布內容確認。",
           "source": "https://newsroom.hyatt.com/EssentialsGrowth2026",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "官方資料支持產品類型；本站編輯分類，非星級。",
+          "categorySource": "https://newsroom.hyatt.com/2026-january-27-hyattinclusivecollectionleadershipappointment"
         }
       ]
     },
@@ -1478,13 +1499,14 @@
         {
           "id": "LHI-BRD-00151",
           "name": "Holiday Inn Club Vacations",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "特殊住宿類型",
+          "category": "special",
           "originalSegment": "Suites",
           "description": "以度假會籍及家庭休閒住宿為核心的旅宿體系，提供公寓、套房或別墅式住宿以及相關度假設施。會員安排及住宿預訂方式與一般假日酒店可能不同，百科保留其經營特色，但不自動將會籍據點納入新飯店追蹤。",
           "source": "https://development.ihg.com/hotel-brands",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "依原始品牌介紹判定住宿類型，未重新查證。"
         },
         {
           "id": "LHI-BRD-00148",
@@ -2036,13 +2058,15 @@
         {
           "id": "LHI-BRD-00139",
           "name": "Outdoor Collection by Marriott Bonvoy",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "特殊住宿類型",
+          "category": "special",
           "originalSegment": "Collections",
           "description": "萬豪旅享家戶外住宿集合以接近自然環境的旅宿為主，將傳統飯店以外的戶外住宿形式納入品牌網絡。各據點依自然景觀與住宿設施提供不同體驗，本站仍依個別旅宿的奢華定位及開幕證據判斷是否納入追蹤。",
           "source": "https://www.marriott.com/brands.mi",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "官方資料支持產品類型；本站編輯分類，非星級。",
+          "categorySource": "https://www.marriott.com/brands/outdoor-collection.mi"
         },
         {
           "id": "LHI-BRD-00126",
@@ -2556,24 +2580,26 @@
         {
           "id": "LHI-BRD-00252",
           "name": "KAI",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "特殊住宿類型",
+          "category": "special",
           "originalSegment": "溫泉旅館",
           "description": "以日本溫泉旅館為基礎的住宿品牌，將傳統旅館文化與現代住宿舒適度結合。各館透過地方工藝、季節性會席料理、溫泉及在地文化活動呈現區域特色，適合希望深入了解日本不同地方生活方式的旅客。",
           "source": "https://hoshinoresorts.com/en/brands/",
           "aliases": [],
-          "countryCode": "JP"
+          "countryCode": "JP",
+          "categoryBasis": "依原始品牌介紹判定住宿類型，未重新查證。"
         },
         {
           "id": "LHI-BRD-00256",
           "name": "LUCY",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "特殊住宿類型",
+          "category": "special",
           "originalSegment": "山岳旅宿",
           "description": "星野集團於二〇二五年公布的山岳住宿品牌，以改善登山旅客的住宿舒適度為出發點。品牌將山岳觀光與自然體驗結合，透過適合戶外活動的住宿環境，降低旅客探索山林時對傳統山屋住宿條件的顧慮。",
           "source": "https://hoshinoresorts.com/en/brands/",
           "aliases": [],
-          "countryCode": "JP"
+          "countryCode": "JP",
+          "categoryBasis": "依原始品牌介紹判定住宿類型，未重新查證。"
         },
         {
           "id": "LHI-BRD-00254",
@@ -2590,13 +2616,14 @@
         {
           "id": "LHI-BRD-00253",
           "name": "RISONARE",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "特殊住宿類型",
+          "category": "special",
           "originalSegment": "度假飯店",
           "description": "星野集團以地方飲食文化為核心的度假飯店品牌，藉由各地自然景觀及當地食材發展住宿體驗。品牌著重在度假期間探索目的地，透過餐飲及依各館環境規劃的活動，呈現不同地區的風土與休閒特色。",
           "source": "https://hoshinoresorts.com/en/brands/",
           "aliases": [],
-          "countryCode": "JP"
+          "countryCode": "JP",
+          "categoryBasis": "依原始品牌介紹判定住宿類型，未重新查證。"
         }
       ]
     },
@@ -3229,35 +3256,40 @@
         {
           "id": "LHI-BRD-00316",
           "name": "amã Stays & Trails",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "特殊住宿類型",
+          "category": "special",
           "originalSegment": "Homestay",
           "description": "印度酒店公司旗下高端民宿及獨立度假住宅住宿概念，透過不同地區的獨棟旅宿提供有別於傳統酒店的休閒選擇。此系列屬企業成長事業，個別據點是否符合本站奢華旅宿開幕條件仍須另行判定。",
           "source": "https://www.tata.com/business/the-indian-hotels-company-taj-group",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "依原始品牌介紹判定住宿類型，未重新查證。"
         },
         {
           "id": "LHI-BRD-00313",
           "name": "Atmantan",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "特殊住宿類型",
+          "category": "special",
           "originalSegment": "Wellness",
           "description": "印度酒店公司列入品牌組合的整合式健康度假事業，重點在於住宿與健康休養體驗相結合。其定位不同於一般都市商務酒店，本站將具住宿功能的度假設施與純健康服務區分，具體開幕資格須依個別資料確認。",
           "source": "https://www.tata.com/business/the-indian-hotels-company-taj-group",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "官方資料支持產品類型；本站編輯分類，非星級。",
+          "categorySource": "https://www.ihcltata.com/press-room/ihcl-hounoured-for-customer-centricity-and-service-excellence-at-the-state-of-cx-india-2026"
         },
         {
           "id": "LHI-BRD-00312",
           "name": "Brij",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "特殊住宿類型",
+          "category": "special",
           "originalSegment": "Experiential leisure",
           "description": "印度酒店公司品牌體系中的體驗導向休閒住宿系列，以旅行體驗作為區別於一般商務酒店的市場定位。集團將此系列列入傳統住宿事業，旗下各館的目的地活動及實際服務仍須依個別旅宿官方資料確認。",
           "source": "https://www.tata.com/business/the-indian-hotels-company-taj-group",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "官方資料支持產品類型；本站編輯分類，非星級。",
+          "categorySource": "https://www.ihcltata.com/press-room/ihcl-hounoured-for-customer-centricity-and-service-excellence-at-the-state-of-cx-india-2026"
         },
         {
           "id": "LHI-BRD-00311",
@@ -3472,13 +3504,14 @@
         {
           "id": "LHI-BRD-00310",
           "name": "LOTTE RESORT",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "特殊住宿類型",
+          "category": "special",
           "originalSegment": "Resort",
           "description": "樂天旗下以休閒度假為重點的住宿系列，官方目錄列有濟州、扶餘及束草等度假據點。住宿體驗結合自然環境與不同休閒活動，主要回應家庭及一般度假旅行需求，與集團的城市商務酒店形成定位區隔。",
           "source": "https://app.lottehotel.com/global/en/about-lottehotel/history",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categoryBasis": "依原始品牌介紹判定住宿類型，未重新查證。"
         },
         {
           "id": "LHI-BRD-00289",
