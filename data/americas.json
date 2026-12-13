@@ -583,5 +583,43 @@
     "risk": "",
     "checked": "2026-12-12",
     "adminDivision1": "門多薩省"
+  },
+  {
+    "row": [
+      "The Langham San Francisco",
+      "美國",
+      "San Francisco",
+      "Langham",
+      "TBA",
+      "未定",
+      "https://www.langhamhotels.com/en/hotels/destination-listing",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "官方已列入未來開發計畫",
+    "risk": "",
+    "checked": "2026-12-13",
+    "adminDivision1": "加利福尼亞州"
+  },
+  {
+    "row": [
+      "The Langham Seattle",
+      "美國",
+      "Seattle",
+      "Langham",
+      "TBA",
+      "未定",
+      "https://www.langhamhotels.com/en/hotels/destination-listing",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "官方已列入未來開發計畫",
+    "risk": "",
+    "checked": "2026-12-13",
+    "adminDivision1": "華盛頓州"
   }
 ]
