@@ -9944,8 +9944,17 @@
       "propertyId": "LHI-TAIWAN-00005",
       "groupId": "LHI-GRP-00011",
       "brandId": "LHI-BRD-00007",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named property in brand portfolio or development pipeline; not legal ownership or opening-date confirmation",
+      "sources": [
+        {
+          "url": "https://www.hyatt.com/development/explore-hotels/",
+          "title": "Hyatt pipeline: Andaz Taichung CBD",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-TAIWAN-00006",
@@ -9965,15 +9974,33 @@
       "propertyId": "LHI-TAIWAN-00008",
       "groupId": "LHI-GRP-00011",
       "brandId": "LHI-BRD-00035",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named property in brand portfolio or development pipeline; not legal ownership or opening-date confirmation",
+      "sources": [
+        {
+          "url": "https://www.hyatt.com/development/explore-hotels/",
+          "title": "Hyatt pipeline: Hyatt Regency Kaohsiung",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-TAIWAN-00009",
       "groupId": "LHI-GRP-00005",
       "brandId": "LHI-BRD-00015",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named property in brand portfolio or development pipeline; not legal ownership or opening-date confirmation",
+      "sources": [
+        {
+          "url": "https://capellahotels.com/en",
+          "title": "Capella official destinations: Kenting",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-TAIWAN-00010",
@@ -9986,8 +10013,17 @@
       "propertyId": "LHI-TAIWAN-00011",
       "groupId": "LHI-GRP-00012",
       "brandId": "LHI-BRD-00086",
-      "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "status": "VERIFIED",
+      "basis": "Official named property in brand portfolio or development pipeline; not legal ownership or opening-date confirmation",
+      "sources": [
+        {
+          "url": "https://www.ihg.com/vignettecollection/hotels/gb/en/hualien/hunbo/hoteldetail",
+          "title": "IHG official property page: Farglory Hotel Hualien",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13"
     },
     {
       "propertyId": "LHI-JAPAN-00001",
