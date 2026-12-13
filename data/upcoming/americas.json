@@ -502,6 +502,11 @@
         "event": "SOURCE_REVIEW",
         "previousYear": 2027,
         "reason": "Hyatt近期公告列2027完成翻修，由既有Hyatt Vancouver Downtown Alberni轉換"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "FORMER_NAME_VERIFIED",
+        "reason": "官方公告確認前身名稱；不變更開幕日期查證狀態"
       }
     ],
     "legacy": {
@@ -521,7 +526,10 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
-    }
+    },
+    "formerName": "Hyatt Vancouver Downtown Alberni (originally Shangri-La Vancouver)",
+    "formerSource": "https://newsroom.hyatt.com/hyattvancouver",
+    "formerNameVerified": true
   },
   {
     "id": "LHI-AMERICAS-00009",
