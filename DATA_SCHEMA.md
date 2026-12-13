@@ -10,3 +10,6 @@ verificationStatus: PENDING / VERIFIED；lifecycle: ACTIVE / REVIEW / DORMANT / 
 官方來源複查上限：距預計開幕至少365天或TBA為180天，180–364天為90天，90–179天為30天，不足90天為14天。媒體及開發商最長90天。已知階段可縮短週期：裝修90天、籌備30天、即將開幕14天；未知不推測階段。
 expectedOpeningStart / expectedOpeningEnd 為有證據支持的日期窗口；僅知年份時採該年起訖作保守複查窗口，不當作實際開幕日。重大異動 materialChangeAlert 立即排入優先複查，無新消息不表示停工或取消。
 dates.lastSourceReview 為查閱日期；lastVerified 為支持目前紀錄的查證日期；lastEvidenceAsOf 為可確認的來源內容／快照日期（未知可省略，不可編造）；lastMaterialProgress 只在有新實質進展時更新。重讀舊公告不可冒充新進度或重設已知舊快照的時效。逾期仍保留紀錄及來源，等待複查。
+
+## 集團與品牌百科
+詳見 docs/brand-directory.md。data/directory/catalog.json 獨立管理 groups、brands、relationships、propertyLinks；候選名稱與關係必須標記 PENDING 或 PROVISIONAL，不能當作已確認所有權。
