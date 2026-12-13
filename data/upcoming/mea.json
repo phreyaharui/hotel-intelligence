@@ -2294,7 +2294,16 @@
       "risk": "",
       "checked": "2026-12-12"
     },
-    "locationVerification": "PENDING"
+    "locationVerification": "LOCALITY_MAPPING",
+    "adminArea1": "Kavango East",
+    "adminArea1Zh": "東卡萬戈區",
+    "adminArea1Type": "Region",
+    "adminArea1Aliases": [],
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Khaudum National Park",
+      "url": "https://visitnamibia.com.na/explore/national-parks/khaudum-national-park/"
+    }
   },
   {
     "id": "LHI-MEA-00029",
@@ -2771,7 +2780,16 @@
       "risk": "",
       "checked": "2026-12-12"
     },
-    "locationVerification": "PENDING"
+    "locationVerification": "LOCALITY_MAPPING",
+    "adminArea1": "Lusaka",
+    "adminArea1Zh": "路沙卡省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Musesenji River",
+      "url": "https://www.mot.gov.zm/dnpw/?page_id=1726"
+    }
   },
   {
     "id": "LHI-MEA-00035",
