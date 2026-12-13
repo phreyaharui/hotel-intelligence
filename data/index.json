@@ -283,8 +283,8 @@
     "sourceStatus": "OFFICIAL",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
-    "openingYear": null,
-    "openingKind": null,
+    "openingYear": 2028,
+    "openingKind": "NEW_BUILD",
     "path": "data/upcoming/japan.json"
   },
   {
@@ -556,7 +556,7 @@
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": null,
-    "openingKind": null,
+    "openingKind": "NEW_BUILD",
     "path": "data/upcoming/korea.json"
   },
   {
@@ -600,11 +600,11 @@
     "group": "IHG Hotels & Resorts",
     "region": "korea",
     "propertyType": null,
-    "sourceStatus": "OFFICIAL",
+    "sourceStatus": "MEDIA_REPORTED",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": null,
-    "openingKind": null,
+    "openingKind": "NEW_BUILD",
     "path": "data/upcoming/korea.json"
   },
   {
@@ -620,7 +620,7 @@
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": null,
-    "openingKind": null,
+    "openingKind": "NEW_BUILD",
     "path": "data/upcoming/korea.json"
   },
   {
