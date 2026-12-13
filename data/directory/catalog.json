@@ -4125,12 +4125,12 @@
       "id": "LHI-BRD-00112",
       "name": "Marriott Hotels",
       "aliases": [],
-      "foundingYear": null,
-      "origin": null,
+      "foundingYear": 1957,
+      "origin": "美國",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": "萬豪酒店是集團的核心全服務住宿品牌，歷史可追溯至萬豪於美國開設首間飯店的時期。旗下旅宿以商務與休閒客群為主要服務對象，結合會議空間、餐飲、客房及公共交流區域，提供適合不同旅行目的的住宿體驗。",
+      "profile": "萬豪酒店是集團的核心全服務住宿品牌，歷史可追溯至一九五七年萬豪於美國開設首間飯店。旗下旅宿面向商務及休閒旅客，透過住宿、餐飲與交流空間回應不同旅行需求，也是集團發展其他住宿品牌的重要歷史基礎。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Premium",
@@ -4138,20 +4138,30 @@
       "sources": [
         {
           "url": "https://www.marriott.com/brands.mi",
-          "title": "官方品牌目錄",
-          "checkedAt": "2026-12-13",
+          "title": "Marriott official brand positioning",
           "inspection": "PAGE_TEXT",
-          "snapshotNote": "網頁索引約四個月前擷取"
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.marriott.com/about/culture-and-values/history.mi",
+          "title": "Marriott corporate history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
-      "profileVerificationStatus": "PENDING",
-      "originCountry": null,
-      "originSources": [],
-      "proposedOriginCountry": "US",
-      "proposedOrigin": "美國",
-      "proposedFoundingYear": 1957,
-      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Brand history, origin and specific claims require independent source review before publication."
+      "profileVerificationStatus": "VERIFIED",
+      "originCountry": "US",
+      "originSources": [
+        {
+          "url": "https://www.marriott.com/about/culture-and-values/history.mi",
+          "title": "Marriott corporate history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "profileReviewNote": "Rewritten against retrieved corporate history and brand positioning; unsupported founding-country or date claims omitted.",
+      "profileVerifiedAt": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00113",
@@ -4190,11 +4200,11 @@
       "name": "Delta Hotels by Marriott",
       "aliases": [],
       "foundingYear": null,
-      "origin": null,
+      "origin": "加拿大",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": "德爾塔酒店起源於加拿大，後成為萬豪國際旗下的高端住宿品牌。其服務理念著重旅行過程中的實用需求，透過舒適客房、餐飲與商務設施提供較直接的住宿體驗，並逐步從加拿大拓展至其他國際市場。",
+      "profile": "德爾塔源於加拿大旅宿市場，萬豪於二〇一五年收購其住宿事業。品牌重視旅途中真正需要的基本服務與住宿效率，以簡潔的服務理念提供商務及休閒旅客高端住宿選擇，並從原有加拿大市場拓展國際品牌網絡。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Premium",
@@ -4202,31 +4212,41 @@
       "sources": [
         {
           "url": "https://www.marriott.com/brands.mi",
-          "title": "官方品牌目錄",
-          "checkedAt": "2026-12-13",
+          "title": "Marriott official brand positioning",
           "inspection": "PAGE_TEXT",
-          "snapshotNote": "網頁索引約四個月前擷取"
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.marriott.com/about/culture-and-values/history.mi",
+          "title": "Marriott corporate history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
-      "profileVerificationStatus": "PENDING",
-      "originCountry": null,
-      "originSources": [],
-      "proposedOriginCountry": "CA",
-      "proposedOrigin": "加拿大",
-      "proposedFoundingYear": 1962,
-      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Brand history, origin and specific claims require independent source review before publication."
+      "profileVerificationStatus": "VERIFIED",
+      "originCountry": "CA",
+      "originSources": [
+        {
+          "url": "https://www.marriott.com/about/culture-and-values/history.mi",
+          "title": "Marriott corporate history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "profileReviewNote": "Rewritten against retrieved corporate history and brand positioning; unsupported founding-country or date claims omitted.",
+      "profileVerifiedAt": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00115",
       "name": "Westin",
       "aliases": [],
       "foundingYear": null,
-      "origin": null,
+      "origin": "美國",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": "威斯汀的歷史可追溯至美國西北部的飯店營運體系，現以身心健康為高端住宿的核心特色。品牌透過睡眠設備、運動設施及餐飲理念回應旅客在工作與休閒期間維持生活平衡的需求，旗下涵蓋城市飯店及度假村。",
+      "profile": "威斯汀的歷史可追溯至一九三〇年於美國華盛頓州成立的西部酒店體系，現以身心健康為品牌核心。透過睡眠體驗及健康生活相關服務，讓商務與休閒旅客在旅途中維持生活平衡，旗下住宿包含都市飯店及度假旅宿。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Premium",
@@ -4234,20 +4254,30 @@
       "sources": [
         {
           "url": "https://www.marriott.com/brands.mi",
-          "title": "官方品牌目錄",
-          "checkedAt": "2026-12-13",
+          "title": "Marriott official brand positioning",
           "inspection": "PAGE_TEXT",
-          "snapshotNote": "網頁索引約四個月前擷取"
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://magazine.wsu.edu/2009/03/27/a-home-for-hotel-history/",
+          "title": "Washington State University: Western Hotels history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
-      "profileVerificationStatus": "PENDING",
-      "originCountry": null,
-      "originSources": [],
-      "proposedOriginCountry": "US",
-      "proposedOrigin": "美國西雅圖的 Western Hotels 體系",
-      "proposedFoundingYear": null,
-      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Brand history, origin and specific claims require independent source review before publication."
+      "profileVerificationStatus": "VERIFIED",
+      "originCountry": "US",
+      "originSources": [
+        {
+          "url": "https://magazine.wsu.edu/2009/03/27/a-home-for-hotel-history/",
+          "title": "Washington State University: Western Hotels history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "profileReviewNote": "Rewritten against retrieved corporate history and brand positioning; unsupported founding-country or date claims omitted.",
+      "profileVerifiedAt": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00116",
@@ -4258,7 +4288,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": "萬麗酒店以探索目的地為品牌特色，著重透過飯店設計、餐飲及地方資訊呈現所在城市的文化。旗下住宿涵蓋商務與休閒市場，鼓勵旅客在既定行程之外探索街區，並以公共空間及活動增進住宿與地方生活的連結。",
+      "profile": "萬豪於一九九七年收購萬麗酒店集團，藉此拓展多個國際住宿市場。現有品牌著重旅客探索目的地及個別飯店的地方識別，透過住宿設計與服務讓商務及休閒旅客接觸所在城市的文化，與一般標準化住宿形成不同體驗。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Premium",
@@ -4266,20 +4296,23 @@
       "sources": [
         {
           "url": "https://www.marriott.com/brands.mi",
-          "title": "官方品牌目錄",
-          "checkedAt": "2026-12-13",
+          "title": "Marriott official brand positioning",
           "inspection": "PAGE_TEXT",
-          "snapshotNote": "網頁索引約四個月前擷取"
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.marriott.com/about/culture-and-values/history.mi",
+          "title": "Marriott corporate history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
-      "profileVerificationStatus": "PENDING",
+      "profileVerificationStatus": "VERIFIED",
       "originCountry": null,
       "originSources": [],
-      "proposedOriginCountry": null,
-      "proposedOrigin": null,
-      "proposedFoundingYear": null,
-      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Brand history, origin and specific claims require independent source review before publication."
+      "profileReviewNote": "Rewritten against retrieved corporate history and brand positioning; unsupported founding-country or date claims omitted.",
+      "profileVerifiedAt": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00117",
@@ -4317,12 +4350,12 @@
       "id": "LHI-BRD-00118",
       "name": "Courtyard",
       "aliases": [],
-      "foundingYear": null,
-      "origin": null,
+      "foundingYear": 1983,
+      "origin": "美國",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": "萬怡酒店以精選服務模式回應商務及休閒旅行需求，起源於萬豪針對中價位住宿市場的品牌開發。飯店通常配置實用客房、工作區域與餐飲空間，讓旅客能在短期出差或城市旅行期間兼顧休息及工作。",
+      "profile": "萬怡於一九八三年由萬豪推出，定位精選服務住宿，面向需要兼顧工作與休息的商務及休閒旅客。品牌著重實用的住宿環境與旅行便利性，與集團旗下提供更多完整服務的高端飯店形成不同的市場選擇。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Select",
@@ -4330,19 +4363,30 @@
       "sources": [
         {
           "url": "https://www.marriott.com/brands.mi",
-          "title": "官方品牌目錄",
-          "checkedAt": "2026-12-13",
+          "title": "Marriott official brand positioning",
           "inspection": "PAGE_TEXT",
-          "snapshotNote": "網頁索引約四個月前擷取"
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.marriott.com/about/culture-and-values/history.mi",
+          "title": "Marriott corporate history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
-      "profileVerificationStatus": "PENDING",
-      "originCountry": null,
-      "originSources": [],
-      "proposedOriginCountry": "US",
-      "proposedFoundingYear": 1983,
-      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Historical details and origin require independent verification before release."
+      "profileVerificationStatus": "VERIFIED",
+      "originCountry": "US",
+      "originSources": [
+        {
+          "url": "https://www.marriott.com/about/culture-and-values/history.mi",
+          "title": "Marriott corporate history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "profileReviewNote": "Rewritten against retrieved corporate history and brand positioning; unsupported founding-country or date claims omitted.",
+      "profileVerifiedAt": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00119",
@@ -4410,12 +4454,12 @@
       "id": "LHI-BRD-00121",
       "name": "Fairfield by Marriott",
       "aliases": [],
-      "foundingYear": null,
-      "origin": null,
+      "foundingYear": 1987,
+      "origin": "美國",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": "萬楓酒店的名稱承襲萬豪家族農莊的歷史，定位於實用且親切的精選服務住宿。品牌著重穩定的客房品質、簡潔設計及日常住宿所需的基本服務，面向重視便利性與住宿價值的商務及休閒旅客。",
+      "profile": "萬楓於一九八七年在美國推出，名稱承襲萬豪家族農莊的歷史，也是集團進入較實惠住宿市場的重要品牌。住宿理念著重簡單、可靠與舒適，透過精選服務模式提供商務短住及一般休閒旅行所需的住宿選擇。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Select",
@@ -4423,19 +4467,30 @@
       "sources": [
         {
           "url": "https://www.marriott.com/brands.mi",
-          "title": "官方品牌目錄",
-          "checkedAt": "2026-12-13",
+          "title": "Marriott official brand positioning",
           "inspection": "PAGE_TEXT",
-          "snapshotNote": "網頁索引約四個月前擷取"
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.marriott.com/about/culture-and-values/history.mi",
+          "title": "Marriott corporate history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
-      "profileVerificationStatus": "PENDING",
-      "originCountry": null,
-      "originSources": [],
-      "proposedOriginCountry": "US",
-      "proposedFoundingYear": 1987,
-      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Historical details and origin require independent verification before release."
+      "profileVerificationStatus": "VERIFIED",
+      "originCountry": "US",
+      "originSources": [
+        {
+          "url": "https://www.marriott.com/about/culture-and-values/history.mi",
+          "title": "Marriott corporate history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "profileReviewNote": "Rewritten against retrieved corporate history and brand positioning; unsupported founding-country or date claims omitted.",
+      "profileVerifiedAt": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00122",
@@ -4477,7 +4532,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": "源自荷蘭的都市住宿品牌，透過精簡客房、科技輔助服務及具住宅感的公共空間重新安排飯店體驗。品牌著重藝術設計與住宿效率，讓旅客可以在共享大廳工作或休息，並以相對簡化的服務模式維持便利性。",
+      "profile": "此都市住宿品牌以科技輔助的客房服務、藝術設計及具住宅感的公共空間為特色，透過精簡客房與共享大廳重新安排旅行體驗。主要面向重視城市位置、住宿效率及設計的現代旅客，讓住客兼顧休息、工作與社交需求。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Select",
@@ -4485,19 +4540,23 @@
       "sources": [
         {
           "url": "https://www.marriott.com/brands.mi",
-          "title": "官方品牌目錄",
-          "checkedAt": "2026-12-13",
+          "title": "Marriott official brand positioning",
           "inspection": "PAGE_TEXT",
-          "snapshotNote": "網頁索引約四個月前擷取"
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.marriott.com/brands/citizenm/faqs.mi",
+          "title": "citizenM official FAQ",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
-      "profileVerificationStatus": "PENDING",
+      "profileVerificationStatus": "VERIFIED",
       "originCountry": null,
       "originSources": [],
-      "proposedOriginCountry": "NL",
-      "proposedFoundingYear": 2008,
-      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Historical details and origin require independent verification before release."
+      "profileReviewNote": "Rewritten against retrieved corporate history and brand positioning; unsupported founding-country or date claims omitted.",
+      "profileVerifiedAt": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00124",
@@ -4534,12 +4593,12 @@
       "id": "LHI-BRD-00125",
       "name": "Moxy Hotels",
       "aliases": [],
-      "foundingYear": null,
+      "foundingYear": 2013,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": "萬豪發展的生活風格精選服務品牌，首間飯店於義大利米蘭地區開幕。品牌以活潑設計、酒吧及共享公共空間為識別，透過較精簡的客房與服務配置，提供注重社交體驗及住宿價值的旅客不同於傳統飯店的選擇。",
+      "profile": "萬豪於二〇一三年公布此生活風格品牌，首間飯店於翌年在義大利米蘭開幕。品牌以精簡客房及活潑社交空間為特色，提供重視設計、價格與旅行趣味的客群住宿選擇，與集團傳統全服務飯店採取不同營運模式。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Select",
@@ -4547,19 +4606,23 @@
       "sources": [
         {
           "url": "https://www.marriott.com/brands.mi",
-          "title": "官方品牌目錄",
-          "checkedAt": "2026-12-13",
+          "title": "Marriott official brand positioning",
           "inspection": "PAGE_TEXT",
-          "snapshotNote": "網頁索引約四個月前擷取"
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.marriott.com/about/culture-and-values/history.mi",
+          "title": "Marriott corporate history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
-      "profileVerificationStatus": "PENDING",
+      "profileVerificationStatus": "VERIFIED",
       "originCountry": null,
       "originSources": [],
-      "proposedOriginCountry": null,
-      "proposedFoundingYear": 2014,
-      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Historical details and origin require independent verification before release."
+      "profileReviewNote": "Rewritten against retrieved corporate history and brand positioning; unsupported founding-country or date claims omitted.",
+      "profileVerifiedAt": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00126",
@@ -4689,12 +4752,12 @@
       "id": "LHI-BRD-00130",
       "name": "Residence Inn",
       "aliases": [],
-      "foundingYear": null,
-      "origin": null,
+      "foundingYear": 1975,
+      "origin": "美國",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": "以長期住宿為主要定位的飯店品牌，透過具廚房功能的套房及較完整的生活空間，讓旅客在異地維持日常生活。服務對象包括商務派駐、搬遷過渡及家庭旅行客群，住宿設計兼顧工作、休息與自主餐飲需求。",
+      "profile": "此品牌於一九七五年在美國堪薩斯州創立，一九八七年由萬豪收購，協助集團拓展長期住宿市場。住宿理念著重長住旅客的日常生活及社交需求，讓旅客在較長期間的異地停留中兼顧工作、休息與居家般的生活體驗。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Longer Stays",
@@ -4702,30 +4765,41 @@
       "sources": [
         {
           "url": "https://www.marriott.com/brands.mi",
-          "title": "官方品牌目錄",
-          "checkedAt": "2026-12-13",
+          "title": "Marriott official brand positioning",
           "inspection": "PAGE_TEXT",
-          "snapshotNote": "網頁索引約四個月前擷取"
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.marriott.com/about/culture-and-values/history.mi",
+          "title": "Marriott corporate history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
-      "profileVerificationStatus": "PENDING",
-      "originCountry": null,
-      "originSources": [],
-      "proposedOriginCountry": "US",
-      "proposedFoundingYear": 1975,
-      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Historical details and origin require independent verification before release."
+      "profileVerificationStatus": "VERIFIED",
+      "originCountry": "US",
+      "originSources": [
+        {
+          "url": "https://www.marriott.com/about/culture-and-values/history.mi",
+          "title": "Marriott corporate history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "profileReviewNote": "Rewritten against retrieved corporate history and brand positioning; unsupported founding-country or date claims omitted.",
+      "profileVerifiedAt": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00131",
       "name": "TownePlace Suites",
       "aliases": [],
-      "foundingYear": null,
-      "origin": null,
+      "foundingYear": 1997,
+      "origin": "美國",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": "萬豪旗下著重長期停留的住宿品牌，以實用套房及廚房設施提供接近居家生活的空間。品牌面向需要自行安排日常作息的商務及休閒旅客，透過較彈性的住宿配置，滿足工作派駐及較長旅程的生活需求。",
+      "profile": "萬豪於一九九七年推出的長住住宿品牌，著重價格適中的套房住宿及實用空間設計。品牌面向需要較長時間停留的商務與休閒旅客，讓住客維持日常工作及生活安排，與集團傳統短期全服務飯店形成不同定位。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Longer Stays",
@@ -4733,19 +4807,30 @@
       "sources": [
         {
           "url": "https://www.marriott.com/brands.mi",
-          "title": "官方品牌目錄",
-          "checkedAt": "2026-12-13",
+          "title": "Marriott official brand positioning",
           "inspection": "PAGE_TEXT",
-          "snapshotNote": "網頁索引約四個月前擷取"
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.marriott.com/about/culture-and-values/history.mi",
+          "title": "Marriott corporate history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
-      "profileVerificationStatus": "PENDING",
-      "originCountry": null,
-      "originSources": [],
-      "proposedOriginCountry": "US",
-      "proposedFoundingYear": 1997,
-      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Historical details and origin require independent verification before release."
+      "profileVerificationStatus": "VERIFIED",
+      "originCountry": "US",
+      "originSources": [
+        {
+          "url": "https://www.marriott.com/about/culture-and-values/history.mi",
+          "title": "Marriott corporate history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "profileReviewNote": "Rewritten against retrieved corporate history and brand positioning; unsupported founding-country or date claims omitted.",
+      "profileVerifiedAt": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00132",
@@ -4875,12 +4960,12 @@
       "id": "LHI-BRD-00136",
       "name": "Autograph Collection",
       "aliases": [],
-      "foundingYear": null,
-      "origin": null,
+      "foundingYear": 2009,
+      "origin": "美國",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": "傲途格精選於二〇一〇年由萬豪推出，以具有獨立識別的飯店組成品牌集合。各館保留自身名稱、建築設計及地方故事，透過共同的營運與行銷網絡接觸國際旅客，適合偏好個別飯店特色而非一致裝潢的住宿客群。",
+      "profile": "萬豪於二〇〇九年推出傲途格精選，集合具有獨立識別的高端及奢華飯店。各館保留個別設計、建築與待客理念，透過共同品牌網絡服務旅客，適合重視不同飯店特色而非統一裝潢的客群；品牌推出年份與個別飯店開幕年份應分開記錄。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Collections",
@@ -4888,31 +4973,41 @@
       "sources": [
         {
           "url": "https://www.marriott.com/brands.mi",
-          "title": "官方品牌目錄",
-          "checkedAt": "2026-12-13",
+          "title": "Marriott official brand positioning",
           "inspection": "PAGE_TEXT",
-          "snapshotNote": "網頁索引約四個月前擷取"
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.marriott.com/about/culture-and-values/history.mi",
+          "title": "Marriott corporate history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
-      "profileVerificationStatus": "PENDING",
-      "originCountry": null,
-      "originSources": [],
-      "proposedOriginCountry": "US",
-      "proposedOrigin": "美國萬豪國際推出",
-      "proposedFoundingYear": 2010,
-      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Brand history, origin and specific claims require independent source review before publication."
+      "profileVerificationStatus": "VERIFIED",
+      "originCountry": "US",
+      "originSources": [
+        {
+          "url": "https://www.marriott.com/about/culture-and-values/history.mi",
+          "title": "Marriott corporate history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "profileReviewNote": "Rewritten against retrieved corporate history and brand positioning; unsupported founding-country or date claims omitted.",
+      "profileVerifiedAt": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00137",
       "name": "Design Hotels",
       "aliases": [],
-      "foundingYear": null,
+      "foundingYear": 1993,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": "設計酒店於一九九三年在德國創立，以獨立設計旅宿的集合及行銷網絡為特色。成員飯店透過建築、室內設計、創意經營及地方文化形成各自識別，加入集合並不表示每間旅宿皆由萬豪直接持有或管理。",
+      "profile": "設計酒店自一九九三年開始建立獨立旅宿集合，成員以個別經營者的理念、建築及文化背景呈現不同住宿特色。二〇一五年與喜達屋擴大行銷合作，現列入萬豪品牌網絡，但集合成員仍保有個別經營識別，不等同於萬豪持有其飯店資產。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Collections",
@@ -4920,31 +5015,40 @@
       "sources": [
         {
           "url": "https://www.marriott.com/brands.mi",
-          "title": "官方品牌目錄",
-          "checkedAt": "2026-12-13",
+          "title": "Marriott official brand positioning",
           "inspection": "PAGE_TEXT",
-          "snapshotNote": "網頁索引約四個月前擷取"
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.designhotels.com/about/",
+          "title": "Design Hotels official history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.businesstraveller.com/news/starwood-unveils-design-hotels-as-11th-brand/",
+          "title": "2015 Starwood brand announcement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
-      "profileVerificationStatus": "PENDING",
+      "profileVerificationStatus": "VERIFIED",
       "originCountry": null,
       "originSources": [],
-      "proposedOriginCountry": "DE",
-      "proposedOrigin": "德國",
-      "proposedFoundingYear": 1993,
-      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Brand history, origin and specific claims require independent source review before publication."
+      "profileReviewNote": "Rewritten against retrieved corporate history and brand positioning; unsupported founding-country or date claims omitted.",
+      "profileVerifiedAt": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00138",
       "name": "Tribute Portfolio",
       "aliases": [],
-      "foundingYear": null,
+      "foundingYear": 2015,
       "origin": null,
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": "臻品之選於二〇一五年由喜達屋推出，後納入萬豪品牌體系，以具個性及地方特色的獨立飯店為核心。各館保留自己的設計理念與服務風格，透過共同的品牌網絡連結旅客，強調社交空間及目的地文化體驗。",
+      "profile": "臻品之選於二〇一五年由喜達屋推出，後納入萬豪住宿品牌體系。其核心為集合具有個別特色的獨立飯店，讓旅客透過不同設計、社交空間及地方文化體驗選擇住宿，並保留各成員旅宿自身的品牌故事與服務風格。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Collections",
@@ -4952,20 +5056,23 @@
       "sources": [
         {
           "url": "https://www.marriott.com/brands.mi",
-          "title": "官方品牌目錄",
-          "checkedAt": "2026-12-13",
+          "title": "Marriott official brand positioning",
           "inspection": "PAGE_TEXT",
-          "snapshotNote": "網頁索引約四個月前擷取"
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.businesstraveller.com/news/starwood-unveils-design-hotels-as-11th-brand/",
+          "title": "2015 Starwood brand announcement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
-      "profileVerificationStatus": "PENDING",
+      "profileVerificationStatus": "VERIFIED",
       "originCountry": null,
       "originSources": [],
-      "proposedOriginCountry": "US",
-      "proposedOrigin": "美國喜達屋酒店集團推出",
-      "proposedFoundingYear": 2015,
-      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Brand history, origin and specific claims require independent source review before publication."
+      "profileReviewNote": "Rewritten against retrieved corporate history and brand positioning; unsupported founding-country or date claims omitted.",
+      "profileVerifiedAt": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00139",
