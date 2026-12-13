@@ -1373,7 +1373,8 @@
     "lifecycle": "REVIEW",
     "openingYear": null,
     "openingKind": "REBRAND",
-    "path": "data/upcoming/asia.json"
+    "path": "data/upcoming/asia.json",
+    "formerName": "Hilton Hanoi Opera"
   },
   {
     "id": "LHI-ASIA-00048",
@@ -1630,7 +1631,8 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": "REBRAND",
-    "path": "data/upcoming/asia.json"
+    "path": "data/upcoming/asia.json",
+    "formerName": "Holiday Inn Singapore Orchard City Centre"
   },
   {
     "id": "LHI-ASIA-00064",
@@ -1760,7 +1762,8 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": "REBRAND",
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "formerName": "The Park Gstaad"
   },
   {
     "id": "LHI-EUROPE-00003",
@@ -1951,8 +1954,9 @@
     "verificationStatus": "VERIFIED",
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
-    "openingKind": null,
-    "path": "data/upcoming/europe.json"
+    "openingKind": "REBRAND",
+    "path": "data/upcoming/europe.json",
+    "formerName": "Blue Palace (former resort)"
   },
   {
     "id": "LHI-EUROPE-00015",
@@ -2192,7 +2196,8 @@
     "lifecycle": "ACTIVE",
     "openingYear": 2027,
     "openingKind": "REBRAND",
-    "path": "data/upcoming/europe.json"
+    "path": "data/upcoming/europe.json",
+    "formerName": "Dukes London"
   },
   {
     "id": "LHI-EUROPE-00030",
@@ -3608,8 +3613,9 @@
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": 2027,
-    "openingKind": null,
-    "path": "data/upcoming/oceania.json"
+    "openingKind": "REBRAND",
+    "path": "data/upcoming/oceania.json",
+    "formerName": "The Imperial Hotel (originally Palazzo Versace)"
   },
   {
     "id": "LHI-OCEANIA-00003",
