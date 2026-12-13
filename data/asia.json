@@ -398,16 +398,21 @@
       "South Malé Atoll",
       "Atlantis",
       "2029",
-      "未定",
-      "https://theluxuryofattention.com/luxury-hotel-openings/",
+      "官方目標年",
+      "https://www.kerznercommunications.com/kerzner-international-and-assets-group-announce-atlantis-the-royal-in-the-maldives-a-unique-new-icon-in-hospitality/?from=kerzner&lang=eng",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://theluxuryofattention.com/luxury-hotel-openings/"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "Kaafu Atoll"
   },
   {
@@ -436,21 +441,26 @@
   },
   {
     "row": [
-      "Anantara Dragon Seseh Bali",
+      "Anantara Dragon Seseh Bali Resort & Residences",
       "印尼",
       "峇里島",
       "Anantara",
       "TBA",
-      "2027或之後",
-      "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+      "未定",
+      "https://www.anantara.com/en/dragon-seseh-bali",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "峇里省"
   },
   {
@@ -508,16 +518,25 @@
       "South Malé Atoll",
       "Baccarat",
       "TBA",
-      "2027或之後",
-      "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+      "2024官方公告原目標2027，最新日期待確認",
+      "https://www.baccarathotels.com/hotels-residences",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+      ],
+      [
+        "Original signing announcement",
+        "https://www.prnewswire.com/news-releases/baccarat-hotel--residences-maldives-set-to-open-in-2027-302090740.html"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "Kaafu Atoll"
   },
   {
@@ -1083,21 +1102,26 @@
   },
   {
     "row": [
-      "JW Marriott Phuket Chalong Bay",
+      "JW Marriott Phuket Chalong Bay Resort & Spa",
       "泰國",
       "普吉島",
       "JW Marriott",
       "2028",
       "Q1 · 165間",
-      "https://www.marriott.com/en-us/marriott-brands/portfolio/openings",
+      "https://www.marriott.com/en-us/marriott-brands/portfolio/openings.mi",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://www.marriott.com/en-us/marriott-brands/portfolio/openings"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "普吉府"
   },
   {
@@ -1108,15 +1132,20 @@
       "W",
       "2027",
       "Q3 · 526間",
-      "https://www.marriott.com/en-us/marriott-brands/portfolio/openings",
+      "https://www.marriott.com/en-us/marriott-brands/portfolio/openings.mi",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://www.marriott.com/en-us/marriott-brands/portfolio/openings"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "安江省"
   },
   {
@@ -1313,16 +1342,21 @@
       "曼谷",
       "InterContinental",
       "2030",
-      "預計",
-      "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
+      "媒體目標年，官方日期待確認",
+      "https://www.assetworldcorp-th.com/en/newsroom/news-activities/1145/awc-and-ihg-hotels-and-resorts-sign-management-agreement-for-ruby-in-bangkok-bringing-the-first-ruby-hotel-in-thailand-and-asia-pacific",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "Previous source",
+        "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf"
+      ]
+    ],
+    "progress": "2026-11 開發商AWC再次確認已簽訂管理合約",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "曼谷"
   },
   {
