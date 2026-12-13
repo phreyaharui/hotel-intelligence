@@ -124,6 +124,11 @@
         "event": "SOURCE_REVIEW",
         "previousYear": 2027,
         "reason": "2027年；官方開幕名單較早版本列年中。原Park Gstaad翻修及品牌轉換"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "FORMER_NAME_VERIFIED",
+        "reason": "Brand announcement identifies predecessor; opening verification unchanged"
       }
     ],
     "legacy": {
@@ -143,7 +148,10 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
-    }
+    },
+    "formerName": "The Park Gstaad",
+    "formerSource": "https://press.fourseasons.com/news-releases/2025/new-four-seasons-in-gstaad/",
+    "formerNameVerified": true
   },
   {
     "id": "LHI-EUROPE-00003",
@@ -937,7 +945,7 @@
     "group": "Rosewood Hotel Group",
     "groupVerification": "PENDING",
     "propertyType": "度假村",
-    "openingKind": null,
+    "openingKind": "REBRAND",
     "openingYear": 2027,
     "timing": "2026-12-01官方公告開始接受2027夏季住宿預訂",
     "sources": [
@@ -975,6 +983,11 @@
         "event": "SOURCE_REVIEW",
         "previousYear": 2027,
         "reason": "2026-12-01官方公告開始接受2027夏季住宿預訂"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "FORMER_NAME_VERIFIED",
+        "reason": "Brand announcement identifies predecessor; opening verification unchanged"
       }
     ],
     "legacy": {
@@ -994,7 +1007,10 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
-    }
+    },
+    "formerName": "Blue Palace (former resort)",
+    "formerSource": "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/rosewood-hotels-and-resorts-embraces-mediterranean-living-with-the/",
+    "formerNameVerified": true
   },
   {
     "id": "LHI-EUROPE-00015",
@@ -2044,6 +2060,11 @@
         "event": "SOURCE_REVIEW",
         "previousYear": 2027,
         "reason": "2027 Q2；85間客房，翻修後加入Minor Reserve Collection"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "FORMER_NAME_VERIFIED",
+        "reason": "Brand announcement identifies predecessor; opening verification unchanged"
       }
     ],
     "legacy": {
@@ -2063,7 +2084,10 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
-    }
+    },
+    "formerName": "Dukes London",
+    "formerSource": "https://media.minorhotels.com/en-GLO/272679-minor-hotels-to-bring-minor-reserve-collection-to-the-uk-with-reimagining-of-london-s-iconic-dukes/",
+    "formerNameVerified": true
   },
   {
     "id": "LHI-EUROPE-00030",
