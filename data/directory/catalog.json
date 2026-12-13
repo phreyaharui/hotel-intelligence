@@ -20832,10 +20832,24 @@
     },
     {
       "propertyId": "LHI-TAIWAN-00007",
-      "groupId": null,
+      "groupId": "LHI-GRP-00013",
       "brandId": "LHI-BRD-00040",
       "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "portfolioEvidence": [
+        {
+          "url": "https://www.keyhotels.com.cn/brands/",
+          "title": "Key International official brands",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.keyhotels.com.cn/about/",
+          "title": "Key International joint venture history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "propertyId": "LHI-TAIWAN-00008",
@@ -21363,10 +21377,25 @@
     },
     {
       "propertyId": "LHI-ASIA-00013",
-      "groupId": null,
+      "groupId": "LHI-GRP-00029",
       "brandId": "LHI-BRD-00045",
       "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "portfolioEvidence": [
+        {
+          "url": "https://www.theluxcollective.com/en/development/our-hotel-brands",
+          "title": "The Lux Collective official brands",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "Retrieved page snapshot approximately four months old; newer search excerpts also support portfolio."
+        },
+        {
+          "url": "https://www.theluxcollective.com/membership-terms-conditions",
+          "title": "The Lux Collective brand ownership statement",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "propertyId": "LHI-ASIA-00014",
@@ -21384,10 +21413,24 @@
     },
     {
       "propertyId": "LHI-ASIA-00016",
-      "groupId": null,
+      "groupId": "LHI-GRP-00017",
       "brandId": "LHI-BRD-00014",
       "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "portfolioEvidence": [
+        {
+          "url": "https://www.hotel-development.marriott.com/brands/luxury-brands",
+          "title": "Marriott luxury development portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://careers.marriott.com/brands/bulgari/",
+          "title": "Marriott Bulgari brand profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "propertyId": "LHI-ASIA-00017",
@@ -21405,10 +21448,24 @@
     },
     {
       "propertyId": "LHI-ASIA-00019",
-      "groupId": null,
+      "groupId": "LHI-GRP-00013",
       "brandId": "LHI-BRD-00040",
       "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "portfolioEvidence": [
+        {
+          "url": "https://www.keyhotels.com.cn/brands/",
+          "title": "Key International official brands",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.keyhotels.com.cn/about/",
+          "title": "Key International joint venture history",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "propertyId": "LHI-ASIA-00020",
@@ -21433,10 +21490,24 @@
     },
     {
       "propertyId": "LHI-ASIA-00023",
-      "groupId": null,
+      "groupId": "LHI-GRP-00056",
       "brandId": "LHI-BRD-00011",
       "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "portfolioEvidence": [
+        {
+          "url": "https://www.starwoodhotels.com/our-company/our-brands",
+          "title": "Official current brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.starwoodhotels.com/press-release/sh-hotels-resorts-becomes-starwood-hotels-marking-decade-transformation-and-growth",
+          "title": "2025 company rename",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "propertyId": "LHI-ASIA-00024",
@@ -21622,10 +21693,24 @@
     },
     {
       "propertyId": "LHI-ASIA-00050",
-      "groupId": null,
+      "groupId": "LHI-GRP-00065",
       "brandId": "LHI-BRD-00023",
       "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "portfolioEvidence": [
+        {
+          "url": "https://www.corinthia.com/en-gb/our-story/",
+          "title": "Official history: Malta and first hotel 1968",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.corinthia.com/en-gb/development/",
+          "title": "Official management company and portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "propertyId": "LHI-ASIA-00051",
@@ -21636,10 +21721,24 @@
     },
     {
       "propertyId": "LHI-ASIA-00052",
-      "groupId": null,
+      "groupId": "LHI-GRP-00036",
       "brandId": "LHI-BRD-00054",
       "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "portfolioEvidence": [
+        {
+          "url": "https://www.oberoihotels.com/en/about-us/",
+          "title": "Oberoi and Trident portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.eihltd.com/about/",
+          "title": "EIH brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "propertyId": "LHI-ASIA-00053",
@@ -21678,10 +21777,19 @@
     },
     {
       "propertyId": "LHI-ASIA-00058",
-      "groupId": null,
+      "groupId": "LHI-GRP-00001",
       "brandId": "LHI-BRD-00012",
       "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "portfolioEvidence": [
+        {
+          "url": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "title": "Accor at a glance – July 2026, p. 2",
+          "checkedAt": "2026-12-13",
+          "inspection": "PDF_TEXT",
+          "note": "Extracted PDF text; screenshot retrieval failed"
+        }
+      ]
     },
     {
       "propertyId": "LHI-ASIA-00059",
@@ -21895,10 +22003,24 @@
     },
     {
       "propertyId": "LHI-EUROPE-00020",
-      "groupId": null,
+      "groupId": "LHI-GRP-00070",
       "brandId": "LHI-BRD-00044",
       "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "portfolioEvidence": [
+        {
+          "url": "https://www.sources-hotels.com/en/",
+          "title": "Official vineyard hotel collection",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.sources-hotels.com/en/destinations/",
+          "title": "Official multiple destinations",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "propertyId": "LHI-EUROPE-00021",
@@ -21930,10 +22052,24 @@
     },
     {
       "propertyId": "LHI-EUROPE-00025",
-      "groupId": null,
+      "groupId": "LHI-GRP-00014",
       "brandId": "LHI-BRD-00056",
       "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "portfolioEvidence": [
+        {
+          "url": "https://www.kerzner.com/our-brands",
+          "title": "Kerzner brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.kerznercommunications.com/section/our-brands/?lang=eng",
+          "title": "Kerzner brand descriptions",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "propertyId": "LHI-EUROPE-00026",
@@ -22021,17 +22157,51 @@
     },
     {
       "propertyId": "LHI-EUROPE-00038",
-      "groupId": null,
+      "groupId": "LHI-GRP-00054",
       "brandId": "LHI-BRD-00068",
       "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "portfolioEvidence": [
+        {
+          "url": "https://theromeocollection.com/en/all-about-romeo",
+          "title": "Italian hospitality and destinations",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://theromeocollection.com/en/",
+          "title": "Five-star collection",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://theromeocollection.com/en/romeo-napoli/",
+          "title": "Naples hotel architecture",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "propertyId": "LHI-EUROPE-00039",
-      "groupId": null,
+      "groupId": "LHI-GRP-00066",
       "brandId": "LHI-BRD-00003",
       "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "portfolioEvidence": [
+        {
+          "url": "https://www.aethos.com/about",
+          "title": "Official brand philosophy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.aethos.com/destinations",
+          "title": "Official hotel destinations",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "propertyId": "LHI-MEA-00001",
@@ -22084,24 +22254,66 @@
     },
     {
       "propertyId": "LHI-MEA-00008",
-      "groupId": null,
+      "groupId": "LHI-GRP-00056",
       "brandId": "LHI-BRD-00001",
       "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "portfolioEvidence": [
+        {
+          "url": "https://www.starwoodhotels.com/our-company/our-brands",
+          "title": "Official current brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.starwoodhotels.com/press-release/sh-hotels-resorts-becomes-starwood-hotels-marking-decade-transformation-and-growth",
+          "title": "2025 company rename",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "propertyId": "LHI-MEA-00009",
-      "groupId": null,
+      "groupId": "LHI-GRP-00061",
       "brandId": "LHI-BRD-00002",
       "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "portfolioEvidence": [
+        {
+          "url": "https://www.emaarhospitality.com/en/hotels-and-resorts/",
+          "title": "Current official portfolio",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://ma.emaar.com/en/press-release-listing/emaar-hospitality-group-marks-historic-milestone-of-50-operational-and-upcoming-hotel-projects/",
+          "title": "Emaar three brands and Rove JV",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "propertyId": "LHI-MEA-00010",
-      "groupId": null,
+      "groupId": "LHI-GRP-00056",
       "brandId": "LHI-BRD-00011",
       "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "portfolioEvidence": [
+        {
+          "url": "https://www.starwoodhotels.com/our-company/our-brands",
+          "title": "Official current brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.starwoodhotels.com/press-release/sh-hotels-resorts-becomes-starwood-hotels-marking-decade-transformation-and-growth",
+          "title": "2025 company rename",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "propertyId": "LHI-MEA-00011",
@@ -22126,10 +22338,24 @@
     },
     {
       "propertyId": "LHI-MEA-00014",
-      "groupId": null,
+      "groupId": "LHI-GRP-00056",
       "brandId": "LHI-BRD-00011",
       "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "portfolioEvidence": [
+        {
+          "url": "https://www.starwoodhotels.com/our-company/our-brands",
+          "title": "Official current brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.starwoodhotels.com/press-release/sh-hotels-resorts-becomes-starwood-hotels-marking-decade-transformation-and-growth",
+          "title": "2025 company rename",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "propertyId": "LHI-MEA-00015",
@@ -22140,31 +22366,87 @@
     },
     {
       "propertyId": "LHI-MEA-00016",
-      "groupId": null,
+      "groupId": "LHI-GRP-00065",
       "brandId": "LHI-BRD-00023",
       "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "portfolioEvidence": [
+        {
+          "url": "https://www.corinthia.com/en-gb/our-story/",
+          "title": "Official history: Malta and first hotel 1968",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.corinthia.com/en-gb/development/",
+          "title": "Official management company and portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "propertyId": "LHI-MEA-00017",
-      "groupId": null,
+      "groupId": "LHI-GRP-00059",
       "brandId": "LHI-BRD-00019",
       "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "portfolioEvidence": [
+        {
+          "url": "https://www.ghmhotels.com/en/about-ghm/company-profile/",
+          "title": "GHM history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ghmhotels.com/en/ghm30/",
+          "title": "Chedi history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "propertyId": "LHI-MEA-00018",
-      "groupId": null,
+      "groupId": "LHI-GRP-00059",
       "brandId": "LHI-BRD-00019",
       "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "portfolioEvidence": [
+        {
+          "url": "https://www.ghmhotels.com/en/about-ghm/company-profile/",
+          "title": "GHM history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ghmhotels.com/en/ghm30/",
+          "title": "Chedi history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "propertyId": "LHI-MEA-00019",
-      "groupId": null,
+      "groupId": "LHI-GRP-00036",
       "brandId": "LHI-BRD-00054",
       "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "portfolioEvidence": [
+        {
+          "url": "https://www.oberoihotels.com/en/about-us/",
+          "title": "Oberoi and Trident portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.eihltd.com/about/",
+          "title": "EIH brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "propertyId": "LHI-MEA-00020",
@@ -22217,17 +22499,39 @@
     },
     {
       "propertyId": "LHI-MEA-00027",
-      "groupId": null,
+      "groupId": "LHI-GRP-00021",
       "brandId": "LHI-BRD-00055",
       "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "portfolioEvidence": [
+        {
+          "url": "https://okura.com/our-brands/",
+          "title": "Okura Nikko official property directory",
+          "inspection": "PAGE_TEXT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "propertyId": "LHI-MEA-00028",
-      "groupId": null,
+      "groupId": "LHI-GRP-00069",
       "brandId": "LHI-BRD-00085",
       "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "portfolioEvidence": [
+        {
+          "url": "https://vestigecollection.com/about-us-vestige-collection/",
+          "title": "Family business and restoration origins in northern Spain",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://vestigecollection.com/collection/",
+          "title": "Official property collection",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "propertyId": "LHI-MEA-00029",
@@ -22252,10 +22556,18 @@
     },
     {
       "propertyId": "LHI-MEA-00032",
-      "groupId": null,
+      "groupId": "LHI-GRP-00062",
       "brandId": "LHI-BRD-00073",
       "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "portfolioEvidence": [
+        {
+          "url": "https://singita.com/about/",
+          "title": "Official conservation and hospitality history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "propertyId": "LHI-MEA-00033",
@@ -22287,10 +22599,19 @@
     },
     {
       "propertyId": "LHI-MEA-00037",
-      "groupId": null,
+      "groupId": "LHI-GRP-00019",
       "brandId": "LHI-BRD-00026",
       "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "portfolioEvidence": [
+        {
+          "url": "https://mint.listedcompany.com/misc/presentation/20261117-mint-company-profile-3q2026.pdf#page=8",
+          "title": "Minor International 3Q26 Company Profile p.8",
+          "inspection": "PDF_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "PDF text and visual description available; screenshot retrieval failed"
+        }
+      ]
     },
     {
       "propertyId": "LHI-AMERICAS-00001",
@@ -22336,10 +22657,19 @@
     },
     {
       "propertyId": "LHI-AMERICAS-00007",
-      "groupId": null,
+      "groupId": "LHI-GRP-00010",
       "brandId": "LHI-BRD-00053",
       "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "portfolioEvidence": [
+        {
+          "url": "https://www.hilton.com/en/brands/",
+          "title": "官方品牌目錄",
+          "checkedAt": "2026-12-13",
+          "inspection": "PAGE_TEXT",
+          "snapshotNote": "網頁索引約四個月前擷取"
+        }
+      ]
     },
     {
       "propertyId": "LHI-AMERICAS-00008",
@@ -22364,17 +22694,45 @@
     },
     {
       "propertyId": "LHI-AMERICAS-00011",
-      "groupId": null,
+      "groupId": "LHI-GRP-00003",
       "brandId": "LHI-BRD-00010",
       "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "portfolioEvidence": [
+        {
+          "url": "https://auberge.com/faqs/",
+          "title": "Official brand rename September 2025",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://auberge.com/about-us/",
+          "title": "Auberge corporate profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "propertyId": "LHI-AMERICAS-00012",
-      "groupId": null,
+      "groupId": "LHI-GRP-00003",
       "brandId": "LHI-BRD-00010",
       "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "portfolioEvidence": [
+        {
+          "url": "https://auberge.com/faqs/",
+          "title": "Official brand rename September 2025",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://auberge.com/about-us/",
+          "title": "Auberge corporate profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "propertyId": "LHI-AMERICAS-00013",
@@ -22420,24 +22778,61 @@
     },
     {
       "propertyId": "LHI-AMERICAS-00019",
-      "groupId": null,
+      "groupId": "LHI-GRP-00003",
       "brandId": "LHI-BRD-00010",
       "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "portfolioEvidence": [
+        {
+          "url": "https://auberge.com/faqs/",
+          "title": "Official brand rename September 2025",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://auberge.com/about-us/",
+          "title": "Auberge corporate profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "propertyId": "LHI-AMERICAS-00020",
-      "groupId": null,
+      "groupId": "LHI-GRP-00019",
       "brandId": "LHI-BRD-00082",
       "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "portfolioEvidence": [
+        {
+          "url": "https://mint.listedcompany.com/misc/presentation/20261117-mint-company-profile-3q2026.pdf#page=8",
+          "title": "Minor International 3Q26 Company Profile p.8",
+          "inspection": "PDF_TEXT",
+          "checkedAt": "2026-12-13",
+          "note": "PDF text and visual description available; screenshot retrieval failed"
+        }
+      ]
     },
     {
       "propertyId": "LHI-AMERICAS-00021",
-      "groupId": null,
+      "groupId": "LHI-GRP-00071",
       "brandId": "LHI-BRD-00079",
       "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "portfolioEvidence": [
+        {
+          "url": "https://aspen.com/articles/nell-hotels-the-nell-new-york/",
+          "title": "Official brand launch July 7 2026",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.nellhotels.com/",
+          "title": "Official hotel portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "propertyId": "LHI-AMERICAS-00022",
@@ -22448,10 +22843,24 @@
     },
     {
       "propertyId": "LHI-AMERICAS-00023",
-      "groupId": null,
+      "groupId": "LHI-GRP-00067",
       "brandId": "LHI-BRD-00008",
       "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "portfolioEvidence": [
+        {
+          "url": "https://aniprivateresorts.com/",
+          "title": "Official exclusive estate resort portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://aniprivateresorts.com/contact-us/",
+          "title": "One group per stay",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "propertyId": "LHI-AMERICAS-00025",
@@ -22469,10 +22878,18 @@
     },
     {
       "propertyId": "LHI-AMERICAS-00027",
-      "groupId": null,
+      "groupId": "LHI-GRP-00041",
       "brandId": "LHI-BRD-00061",
       "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "portfolioEvidence": [
+        {
+          "url": "https://www.montage.com/press-room/montage-international-receives-investment-from-luxor-capital-group-goldman-sachs-blackrock/",
+          "title": "Montage official two-brand portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "propertyId": "LHI-AMERICAS-00028",
@@ -22483,10 +22900,24 @@
     },
     {
       "propertyId": "LHI-AMERICAS-00029",
-      "groupId": null,
+      "groupId": "LHI-GRP-00068",
       "brandId": "LHI-BRD-00030",
       "status": "PROVISIONAL",
-      "basis": "Existing property labels; not independently verified ownership"
+      "basis": "Provisional property-brand label; unique verified portfolio relation supplies candidate group, not independent property verification.",
+      "portfolioEvidence": [
+        {
+          "url": "https://fasano.com.br/en/",
+          "title": "First hotel in São Paulo 2003 and multi-hotel portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://fasano.com.br/en/history/",
+          "title": "Official history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "propertyId": "LHI-AMERICAS-00030",
