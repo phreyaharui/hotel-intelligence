@@ -91,9 +91,9 @@
       "name": "Capella Hotel Group",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": "經營 Capella 與 Patina 兩個住宿品牌。",
-      "foundingYear": null,
-      "origin": null,
+      "profile": "集團前身為霍斯特舒爾茲於美國創立的飯店管理事業，後由新加坡郭氏家族收購。現以嘉佩樂與柏典兩個奢華住宿品牌發展國際旅宿，分別著重地方文化傳承與當代生活風格，形成不同的住宿定位。",
+      "foundingYear": 2002,
+      "origin": "美國亞特蘭大（現由新加坡企業持有）",
       "headquarters": null,
       "founders": [],
       "officialWebsite": "https://capellahotelgroup.com/",
@@ -104,10 +104,37 @@
           "inspection": "PAGE_TEXT",
           "checkedAt": "2026-12-13",
           "note": "Retrieved page snapshot approximately four months old; newer search excerpts also support portfolio."
+        },
+        {
+          "url": "https://www.ttgmedia.com/news/hotel-legend-sells-capella-hotel-group--12042",
+          "title": "Atlanta origins and Singapore acquisition",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://capellahotelgroup.com/about/",
+          "title": "Capella and Patina group positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
-      "directoryEligible": true
+      "directoryEligible": true,
+      "originCountry": "US",
+      "originSources": [
+        {
+          "url": "https://www.ttgmedia.com/news/hotel-legend-sells-capella-hotel-group--12042",
+          "title": "Atlanta origins and Singapore acquisition",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://capellahotelgroup.com/about/",
+          "title": "Capella and Patina group positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-GRP-00006",
@@ -156,9 +183,9 @@
       "name": "Four Seasons",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": "1961年開設首間飯店，2026年官方公告重申單一品牌策略。",
-      "foundingYear": null,
-      "origin": null,
+      "profile": "由加拿大建築師夏普創立，首間飯店於一九六一年在多倫多開幕。集團由北美逐步拓展至國際城市與度假目的地，持續採用單一住宿品牌策略，並將服務理念延伸至住宅及旅行體驗。",
+      "foundingYear": 1960,
+      "origin": "加拿大多倫多",
       "headquarters": null,
       "founders": [],
       "officialWebsite": "https://www.fourseasons.com/",
@@ -174,10 +201,49 @@
           "title": "Four Seasons single brand strategy",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.fourseasons.com/about_four_seasons/four_seasons_history/1960_to_1969/",
+          "title": "Four Seasons first hotel in Toronto",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.fourseasons.com/about_four_seasons/corporate_bios/isadore_sharp/",
+          "title": "Founder biography and company founding",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://press.fourseasons.com/content/fourseasons_pressroom/printView.html?pageToPrint=%2Fcontent%2Ffourseasons_pressroom%2Fen%2Fnews%2Fcorporate%2F2026%2Fstrategic_growth_and",
+          "title": "Single brand strategy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
-      "directoryEligible": true
+      "directoryEligible": true,
+      "originCountry": "CA",
+      "originSources": [
+        {
+          "url": "https://www.fourseasons.com/about_four_seasons/four_seasons_history/1960_to_1969/",
+          "title": "Four Seasons first hotel in Toronto",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.fourseasons.com/about_four_seasons/corporate_bios/isadore_sharp/",
+          "title": "Founder biography and company founding",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://press.fourseasons.com/content/fourseasons_pressroom/printView.html?pageToPrint=%2Fcontent%2Ffourseasons_pressroom%2Fen%2Fnews%2Fcorporate%2F2026%2Fstrategic_growth_and",
+          "title": "Single brand strategy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-GRP-00009",
@@ -267,9 +333,9 @@
       "name": "Kempinski",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": "源自1872年的歐洲奢華飯店體系；與首旅集團在中國成立合資管理公司，合作發展 NUO 及 Bristoria。",
-      "foundingYear": 1872,
-      "origin": null,
+      "profile": "凱賓斯基的歷史可追溯至柏林的葡萄酒及餐飲事業，官方以一八九七年為飯店集團歷史起點。其後由德國拓展至歐洲及其他國際市場，營運歷史地標飯店、城市飯店與度假村，並透過合作拓展中國市場。",
+      "foundingYear": 1897,
+      "origin": "德國柏林",
       "headquarters": null,
       "founders": [],
       "officialWebsite": "https://www.kempinski.com/",
@@ -285,10 +351,37 @@
           "title": "Kempinski strategic partnership",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.kempinski.com/en/about-us/our-story",
+          "title": "Kempinski official history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.kempinski.com/en/sindhorn-hotel/press-room/berthold-kempinski-still-inspiring-us-181-years-after-his-birth",
+          "title": "Berlin roots in 1872",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
-      "directoryEligible": true
+      "directoryEligible": true,
+      "originCountry": "DE",
+      "originSources": [
+        {
+          "url": "https://www.kempinski.com/en/about-us/our-story",
+          "title": "Kempinski official history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.kempinski.com/en/sindhorn-hotel/press-room/berthold-kempinski-still-inspiring-us-181-years-after-his-birth",
+          "title": "Berlin roots in 1872",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-GRP-00014",
@@ -342,9 +435,9 @@
         "Mandarin Oriental"
       ],
       "verificationStatus": "VERIFIED",
-      "profile": "歷史源於1963年香港 The Mandarin；1974年部分收購曼谷 The Oriental，形成雙重亞洲文化根源。",
+      "profile": "集團歷史起於一九六三年開幕的香港文華酒店，一九七四年取得曼谷東方酒店部分權益，逐步建立雙旗艦飯店的品牌傳統。其全球發展以奢華住宿及亞洲待客服務為核心，涵蓋都市飯店、度假村與住宅。",
       "foundingYear": null,
-      "origin": null,
+      "origin": "香港；另有泰國曼谷共同文化根源",
       "headquarters": null,
       "founders": [],
       "officialWebsite": "https://www.mandarinoriental.com/",
@@ -360,10 +453,31 @@
           "title": "Mandarin Oriental history",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://press.mandarinoriental.com/group-strategy/?lang=eng",
+          "title": "Dual heritage and strategy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
-      "directoryEligible": true
+      "directoryEligible": true,
+      "originCountry": "HK",
+      "originSources": [
+        {
+          "url": "https://www.mandarinoriental.com/en/our-company/our-history",
+          "title": "Mandarin Oriental history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://press.mandarinoriental.com/group-strategy/?lang=eng",
+          "title": "Dual heritage and strategy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-GRP-00017",
@@ -486,9 +600,9 @@
       "name": "Rosewood Hotel Group",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": "旗下住宿品牌為 Rosewood 及 New World；另有健康管理概念 Asaya 與私人會所 Carlyle & Co.，後兩者不列住宿品牌。",
+      "profile": "源自香港的新世界酒店管理體系，收購美國瑰麗品牌後發展為現今集團。旗下住宿業務包括主打超奢華市場的瑰麗及定位高端的新世界酒店，另經營健康管理與私人會所等非住宿業務。",
       "foundingYear": null,
-      "origin": null,
+      "origin": "香港（前身為新世界酒店管理體系）",
       "headquarters": null,
       "founders": [],
       "officialWebsite": "https://www.rosewoodhotelgroup.com/",
@@ -498,10 +612,43 @@
           "title": "Rosewood group portfolio",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://m.rosewoodhotels.com/en/about/story",
+          "title": "Rosewood history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://newworldhotels.com/en/about-us/",
+          "title": "New World official history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
-      "directoryEligible": true
+      "directoryEligible": true,
+      "originCountry": "HK",
+      "originSources": [
+        {
+          "url": "https://m.rosewoodhotels.com/en/about/story",
+          "title": "Rosewood history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.rosewoodhotelgroup.com/",
+          "title": "Rosewood group portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://newworldhotels.com/en/about-us/",
+          "title": "New World official history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-GRP-00025",
@@ -966,9 +1113,9 @@
       "name": "Capella",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": "重視個人化服務、設計與目的地文化。",
-      "foundingYear": null,
-      "origin": null,
+      "profile": "嘉佩樂由霍斯特舒爾茲於二〇〇五年發表，早期在歐洲及其他地區拓展飯店，後成為新加坡企業旗下奢華品牌。住宿體驗著重目的地文化、個人化服務及地方飲食傳承，旗下飯店依不同地點的歷史與自然環境發展設計特色。",
+      "foundingYear": 2005,
+      "origin": "美國亞特蘭大（品牌發表地）",
       "headquarters": null,
       "founders": [],
       "officialWebsite": "https://www.capellahotels.com/",
@@ -979,12 +1126,51 @@
           "inspection": "PAGE_TEXT",
           "checkedAt": "2026-12-13",
           "note": "Retrieved page snapshot approximately four months old; newer search excerpts also support portfolio."
+        },
+        {
+          "url": "https://www.hospitalitynet.org/news/4032276/highly-anticipated-capella-hotels-and-resorts-brand-debuts-hotels-in-austria-ireland-open-in-2007-with-four-more-set-for-2008",
+          "title": "Contemporary announcement of Capella launch",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ttgmedia.com/news/hotel-legend-sells-capella-hotel-group--12042",
+          "title": "Atlanta origins and Singapore acquisition",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://capellahotelgroup.com/about/",
+          "title": "Capella and Patina group positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "segment": "奢華",
       "openingCoverage": "TRACKED",
-      "directoryEligible": true
+      "directoryEligible": true,
+      "originCountry": "US",
+      "originSources": [
+        {
+          "url": "https://www.hospitalitynet.org/news/4032276/highly-anticipated-capella-hotels-and-resorts-brand-debuts-hotels-in-austria-ireland-open-in-2007-with-four-more-set-for-2008",
+          "title": "Contemporary announcement of Capella launch",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.ttgmedia.com/news/hotel-legend-sells-capella-hotel-group--12042",
+          "title": "Atlanta origins and Singapore acquisition",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://capellahotelgroup.com/about/",
+          "title": "Capella and Patina group positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00016",
@@ -1272,9 +1458,9 @@
       "name": "Four Seasons",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": "以一致的品牌服務理念經營城市飯店與度假村。",
+      "profile": "四季酒店始於一九六一年多倫多的一間汽車旅館，逐步發展為國際奢華住宿品牌。其核心在於細緻且一致的待客服務，旗下城市飯店及度假村結合地方環境與設計，並提供住宅和其他高端旅行體驗。",
       "foundingYear": 1961,
-      "origin": null,
+      "origin": "加拿大多倫多",
       "headquarters": null,
       "founders": [],
       "officialWebsite": "https://www.fourseasons.com/",
@@ -1290,12 +1476,51 @@
           "title": "Four Seasons single brand strategy",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.fourseasons.com/about_four_seasons/four_seasons_history/1960_to_1969/",
+          "title": "Four Seasons first hotel in Toronto",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.fourseasons.com/about_four_seasons/corporate_bios/isadore_sharp/",
+          "title": "Founder biography and company founding",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://press.fourseasons.com/content/fourseasons_pressroom/printView.html?pageToPrint=%2Fcontent%2Ffourseasons_pressroom%2Fen%2Fnews%2Fcorporate%2F2026%2Fstrategic_growth_and",
+          "title": "Single brand strategy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "segment": "奢華",
       "openingCoverage": "TRACKED",
-      "directoryEligible": true
+      "directoryEligible": true,
+      "originCountry": "CA",
+      "originSources": [
+        {
+          "url": "https://www.fourseasons.com/about_four_seasons/four_seasons_history/1960_to_1969/",
+          "title": "Four Seasons first hotel in Toronto",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.fourseasons.com/about_four_seasons/corporate_bios/isadore_sharp/",
+          "title": "Founder biography and company founding",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://press.fourseasons.com/content/fourseasons_pressroom/printView.html?pageToPrint=%2Fcontent%2Ffourseasons_pressroom%2Fen%2Fnews%2Fcorporate%2F2026%2Fstrategic_growth_and",
+          "title": "Single brand strategy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00032",
@@ -1508,9 +1733,9 @@
       "name": "Kempinski",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": "涵蓋歷史地標飯店、城市飯店及度假村，重視所在地文化。",
-      "foundingYear": null,
-      "origin": null,
+      "profile": "凱賓斯基承襲德國餐飲與歐洲奢華旅宿傳統，旗下飯店包括柏林阿德龍等歷史地標，也涵蓋現代城市飯店及度假村。品牌保留各旅宿的地方特色，以細緻待客、餐飲文化與經典歐洲服務理念建立識別。",
+      "foundingYear": 1897,
+      "origin": "德國柏林",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
@@ -1526,12 +1751,51 @@
           "title": "Key International joint venture history",
           "inspection": "PAGE_TEXT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.kempinski.com/en/about-us/our-story",
+          "title": "Kempinski official history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.kempinski.com/en/about-us",
+          "title": "Brand service philosophy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.kempinski.com/en/sindhorn-hotel/press-room/berthold-kempinski-still-inspiring-us-181-years-after-his-birth",
+          "title": "Berlin roots in 1872",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "segment": "Luxury",
       "openingCoverage": "TRACKED",
-      "directoryEligible": true
+      "directoryEligible": true,
+      "originCountry": "DE",
+      "originSources": [
+        {
+          "url": "https://www.kempinski.com/en/about-us/our-story",
+          "title": "Kempinski official history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.kempinski.com/en/about-us",
+          "title": "Brand service philosophy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.kempinski.com/en/sindhorn-hotel/press-room/berthold-kempinski-still-inspiring-us-181-years-after-his-birth",
+          "title": "Berlin roots in 1872",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00041",
@@ -1688,9 +1952,9 @@
       "name": "Mandarin Oriental",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": "以香港與曼谷兩間旗艦飯店的歷史為品牌發展基礎。",
+      "profile": "文華東方的品牌歷史結合香港文華酒店與曼谷東方酒店兩大傳統，前者代表現代都市飯店精神，後者承襲泰國悠久的待客文化。各地飯店融合地方工藝、設計與服務理念，形成兼具亞洲文化背景及國際奢華定位的住宿體系。",
       "foundingYear": null,
-      "origin": null,
+      "origin": "香港與泰國曼谷雙重文化根源",
       "headquarters": null,
       "founders": [],
       "officialWebsite": "https://www.mandarinoriental.com/",
@@ -1706,12 +1970,33 @@
           "title": "Mandarin Oriental history",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://press.mandarinoriental.com/group-strategy/?lang=eng",
+          "title": "Dual heritage and strategy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "segment": "奢華",
       "openingCoverage": "TRACKED",
-      "directoryEligible": true
+      "directoryEligible": true,
+      "originCountry": "HK",
+      "originSources": [
+        {
+          "url": "https://www.mandarinoriental.com/en/our-company/our-history",
+          "title": "Mandarin Oriental history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://press.mandarinoriental.com/group-strategy/?lang=eng",
+          "title": "Dual heritage and strategy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00049",
@@ -1905,9 +2190,9 @@
       "name": "Patina",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": "集團旗下另一住宿品牌，現有旅宿包括馬爾地夫與大阪。",
-      "foundingYear": null,
-      "origin": null,
+      "profile": "柏典是嘉佩樂酒店集團旗下的當代奢華生活風格品牌，以藝術、創意交流及自然環境為住宿體驗的重要元素。品牌從馬爾地夫度假村拓展至大阪城市飯店，透過地方藝術合作、餐飲及空間設計呈現不同的旅宿特色。",
+      "foundingYear": 2020,
+      "origin": "由新加坡集團推出；首間飯店位於馬爾地夫，發源國待進一步確認",
       "headquarters": null,
       "founders": [],
       "officialWebsite": "https://patinahotels.com/",
@@ -1918,12 +2203,26 @@
           "inspection": "PAGE_TEXT",
           "checkedAt": "2026-12-13",
           "note": "Retrieved page snapshot approximately four months old; newer search excerpts also support portfolio."
+        },
+        {
+          "url": "https://capellahotelgroup.com/about/",
+          "title": "Capella and Patina group positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://patinahotels.com/press",
+          "title": "Patina official creative programme and Osaka opening",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "segment": null,
       "openingCoverage": "TRACKED",
-      "directoryEligible": true
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": []
     },
     {
       "id": "LHI-BRD-00061",
@@ -2086,9 +2385,9 @@
       "name": "Rosewood",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": "集團定位為超奢華住宿品牌。",
-      "foundingYear": null,
-      "origin": null,
+      "profile": "瑰麗酒店品牌於一九七九年創立，以達拉斯一座歷史宅邸改建的餐廳與飯店為發展起點。其住宿理念強調地方感，透過建築、文化與住宅式空間呈現各地特色，旗下既有歷史地標飯店，也有現代城市旅宿與度假村。",
+      "foundingYear": 1979,
+      "origin": "美國德州達拉斯",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
@@ -2098,12 +2397,39 @@
           "title": "Rosewood group portfolio",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://m.rosewoodhotels.com/en/about/story",
+          "title": "Rosewood history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://m.rosewoodhotels.com/en/about",
+          "title": "Rosewood individual hotels",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "segment": "Ultra-luxury",
       "openingCoverage": "TRACKED",
-      "directoryEligible": true
+      "directoryEligible": true,
+      "originCountry": "US",
+      "originSources": [
+        {
+          "url": "https://m.rosewoodhotels.com/en/about/story",
+          "title": "Rosewood history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://m.rosewoodhotels.com/en/about",
+          "title": "Rosewood individual hotels",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00070",
@@ -6489,11 +6815,11 @@
       "name": "New World Hotels & Resorts",
       "aliases": [],
       "foundingYear": null,
-      "origin": null,
+      "origin": "香港",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": "集團定位為高端住宿品牌。",
+      "profile": "新世界酒店及度假村隸屬瑰麗酒店集團，源於香港的酒店發展事業。品牌定位高端住宿市場，與集團旗艦奢華品牌形成區隔，主要面向亞洲城市及度假目的地的商務與休閒旅客，提供結合地方文化的住宿服務。",
       "segment": "Upper-upscale",
       "openingCoverage": "PENDING",
       "sources": [
@@ -6502,11 +6828,32 @@
           "title": "Rosewood group portfolio",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://newworldhotels.com/en/about-us/",
+          "title": "New World official history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": "HK",
+      "originSources": [
+        {
+          "url": "https://newworldhotels.com/en/about-us/",
+          "title": "New World official history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.rosewoodhotelgroup.com/",
+          "title": "Rosewood group portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00249",
