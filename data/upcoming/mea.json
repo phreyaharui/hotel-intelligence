@@ -2579,5 +2579,213 @@
       "checked": "2026-12-12"
     },
     "trackingScope": "UNSUBSTANTIATED"
+  },
+  {
+    "id": "LHI-MEA-00038",
+    "region": "mea",
+    "name": "Mandarin Oriental Shepheard, Cairo",
+    "country": "埃及",
+    "city": "開羅",
+    "brand": "Mandarin Oriental",
+    "group": "Mandarin Oriental Hotel Group",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": "REBRAND",
+    "openingYear": 2027,
+    "timing": "188間客房及88間套房；官方招聘確認",
+    "sources": [
+      {
+        "url": "https://careers.mandarinoriental.com/jobs/director-of-people-culture-cairo-egypt",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
+      }
+    ],
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
+    "dates": {
+      "migrated": null,
+      "firstRecorded": "2026-12-13",
+      "lastVerified": "2026-12-13",
+      "lastMaterialProgress": null,
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
+    },
+    "history": [
+      {
+        "date": "2026-12-13",
+        "event": "ADDED_FROM_RECONCILIATION",
+        "reason": "188間客房及88間套房；官方招聘確認"
+      }
+    ],
+    "formerName": "Shepheard Hotel",
+    "formerSource": "https://press.mandarinoriental.com/mandarin-oriental-to-open-luxury-hotel-in-cairo-egypt/?lang=eng",
+    "formerNameVerified": true
+  },
+  {
+    "id": "LHI-MEA-00039",
+    "region": "mea",
+    "name": "Six Senses Tel Aviv",
+    "country": "以色列",
+    "city": "特拉維夫",
+    "brand": "Six Senses",
+    "group": "IHG Hotels & Resorts",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": 2027,
+    "timing": "140間旅宿單位；歷史建築融入新塔樓",
+    "sources": [
+      {
+        "url": "https://www.sixsenses.com/en/new-openings/tel-aviv",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
+      }
+    ],
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
+    "dates": {
+      "migrated": null,
+      "firstRecorded": "2026-12-13",
+      "lastVerified": "2026-12-13",
+      "lastMaterialProgress": null,
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
+    },
+    "history": [
+      {
+        "date": "2026-12-13",
+        "event": "ADDED_FROM_RECONCILIATION",
+        "reason": "140間旅宿單位；歷史建築融入新塔樓"
+      }
+    ]
+  },
+  {
+    "id": "LHI-MEA-00040",
+    "region": "mea",
+    "name": "Six Senses AlUla",
+    "country": "沙烏地阿拉伯",
+    "city": "AlUla",
+    "brand": "Six Senses",
+    "group": "IHG Hotels & Resorts",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "官方列未來開幕，無年度",
+    "sources": [
+      {
+        "url": "https://www.sixsenses.com/en/new-openings/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
+      }
+    ],
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
+    "dates": {
+      "migrated": null,
+      "firstRecorded": "2026-12-13",
+      "lastVerified": "2026-12-13",
+      "lastMaterialProgress": null,
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
+    },
+    "history": [
+      {
+        "date": "2026-12-13",
+        "event": "ADDED_FROM_RECONCILIATION",
+        "reason": "官方列未來開幕，無年度"
+      }
+    ]
+  },
+  {
+    "id": "LHI-MEA-00041",
+    "region": "mea",
+    "name": "Six Senses Victoria Falls",
+    "country": "辛巴威",
+    "city": "Victoria Falls",
+    "brand": "Six Senses",
+    "group": "IHG Hotels & Resorts",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "官方列未來開幕，無年度",
+    "sources": [
+      {
+        "url": "https://www.sixsenses.com/en/new-openings/",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
+      }
+    ],
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "VERIFIED",
+    "lifecycle": "ACTIVE",
+    "dates": {
+      "migrated": null,
+      "firstRecorded": "2026-12-13",
+      "lastVerified": "2026-12-13",
+      "lastMaterialProgress": null,
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
+    },
+    "history": [
+      {
+        "date": "2026-12-13",
+        "event": "ADDED_FROM_RECONCILIATION",
+        "reason": "官方列未來開幕，無年度"
+      }
+    ]
+  },
+  {
+    "id": "LHI-MEA-00042",
+    "region": "mea",
+    "name": "Raffles Trojena",
+    "country": "沙烏地阿拉伯",
+    "city": "Trojena",
+    "brand": "Raffles",
+    "group": "Accor",
+    "groupVerification": "PENDING",
+    "propertyType": null,
+    "openingKind": null,
+    "openingYear": null,
+    "timing": "2024簽約公告原訂2027；現行工期待確認",
+    "sources": [
+      {
+        "url": "https://press.accor.com/raffles-hotels-amp-resorts-to-debut-in-trojena-the-mountains-of-neom/?lang=eng",
+        "classification": "OFFICIAL",
+        "verified": true,
+        "checked": "2026-12-13",
+        "inspection": "PAGE_TEXT"
+      }
+    ],
+    "sourceStatus": "OFFICIAL",
+    "verificationStatus": "PENDING",
+    "lifecycle": "REVIEW",
+    "dates": {
+      "migrated": null,
+      "firstRecorded": "2026-12-13",
+      "lastVerified": null,
+      "lastMaterialProgress": null,
+      "archived": null,
+      "lastSourceReview": "2026-12-13"
+    },
+    "history": [
+      {
+        "date": "2026-12-13",
+        "event": "ADDED_FROM_RECONCILIATION",
+        "reason": "2024簽約公告原訂2027；現行工期待確認"
+      }
+    ]
   }
 ]
