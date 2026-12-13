@@ -83,15 +83,24 @@
       "Paradise",
       "2028",
       "189間全套房",
-      "https://consensus.hankyung.com/analysis/downpdf?report_idx=654455#page=3",
+      "https://kind.krx.co.kr/external/2025/10/21/000050/20251021000081/10601.htm",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "Previous source",
+        "https://consensus.hankyung.com/analysis/downpdf?report_idx=654455#page=3"
+      ],
+      [
+        "Construction management project",
+        "https://baumcm.co.kr/eng/project/project_view.php?page=1&prdcode=2510150021"
+      ]
+    ],
+    "progress": "2025-10-21 韓國證券交易所企業公告確認2028年開幕目標；工程管理公司確認興建中",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "首爾特別市"
   },
   {
@@ -225,16 +234,29 @@
       "麗水",
       "JW Marriott",
       "2029",
-      "261間",
-      "https://chanveler.github.io/industry-notes/%EC%97%AC%ED%96%89/05_%EC%97%AC%ED%96%89_%ED%98%B8%ED%85%94%EA%B3%BC%EB%A0%8C%ED%84%B0%EC%B9%B4",
+      "2029完工目標 · 261間（媒體資料）",
+      "https://www.demographics.gfez.go.kr/kor/index.do",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "Previous source",
+        "https://chanveler.github.io/industry-notes/%EC%97%AC%ED%96%89/05_%EC%97%AC%ED%96%89_%ED%98%B8%ED%85%94%EA%B3%BC%EB%A0%8C%ED%84%B0%EC%B9%B4"
+      ],
+      [
+        "Developer announcement reported by Yonhap",
+        "https://www.yna.co.kr/view/AKR20260320043100008"
+      ],
+      [
+        "Latest construction update",
+        "https://biz.heraldcorp.com/article/10965878"
+      ]
+    ],
+    "progress": "2026-12 主管機關公布預計2027年3月動工；2029年完工目標，開幕日期待確認",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "全羅南道"
   }
 ]
