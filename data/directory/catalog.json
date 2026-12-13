@@ -2419,6 +2419,254 @@
       ],
       "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
       "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "LHI-GRP-00065",
+      "name": "Corinthia Hotels",
+      "aliases": [],
+      "profile": "科林西亞源於馬爾他皮薩尼家族的餐飲事業，一九六八年開設首間酒店，逐步發展為國際奢華住宿品牌。旗下旅宿遍布多個城市及度假目的地，酒店管理公司由國際酒店投資企業持有，住宿管理與資產權利分開記錄。",
+      "verificationStatus": "VERIFIED",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": "MT",
+      "originSources": [
+        {
+          "url": "https://www.corinthia.com/en-gb/our-story/",
+          "title": "Official history: Malta and first hotel 1968",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.corinthia.com/en-gb/development/",
+          "title": "Official management company and portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "foundingYear": null,
+      "sources": [
+        {
+          "url": "https://www.corinthia.com/en-gb/our-story/",
+          "title": "Official history: Malta and first hotel 1968",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.corinthia.com/en-gb/development/",
+          "title": "Official management company and portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "officialWebsite": "https://www.corinthia.com/en-gb/our-story/"
+    },
+    {
+      "id": "LHI-GRP-00066",
+      "name": "Aethos",
+      "aliases": [],
+      "profile": "以精品酒店與會員社群為特色的住宿體系，在歐洲城市、地中海及山岳目的地發展旅宿。各館透過不同設計、地方文化與休閒體驗建立識別，並藉私人會員俱樂部及公共活動空間促進旅客交流與地方連結。",
+      "verificationStatus": "VERIFIED",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "foundingYear": null,
+      "sources": [
+        {
+          "url": "https://www.aethos.com/about",
+          "title": "Official brand philosophy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.aethos.com/destinations",
+          "title": "Official hotel destinations",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "officialWebsite": "https://www.aethos.com/about"
+    },
+    {
+      "id": "LHI-GRP-00067",
+      "name": "ÀNI Private Resorts",
+      "aliases": [],
+      "profile": "以整座度假旅宿供單一團體入住為核心的住宿品牌，在加勒比海及亞洲等地發展私人度假據點。每處旅宿結合客房、共享生活空間及專屬接待服務，讓同行親友依自身需求安排餐飲、休閒及目的地活動。",
+      "verificationStatus": "VERIFIED",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "foundingYear": null,
+      "sources": [
+        {
+          "url": "https://aniprivateresorts.com/",
+          "title": "Official exclusive estate resort portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://aniprivateresorts.com/contact-us/",
+          "title": "One group per stay",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "officialWebsite": "https://aniprivateresorts.com/"
+    },
+    {
+      "id": "LHI-GRP-00068",
+      "name": "Fasano Group",
+      "aliases": [],
+      "profile": "法薩諾承襲家族的義大利餐飲文化，在巴西發展高端餐旅事業，於二〇〇三年在聖保羅開設首間飯店。其住宿系列結合家族餐飲傳統與各地旅宿設計，並拓展至巴西其他城市及休閒度假目的地。",
+      "verificationStatus": "VERIFIED",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": "BR",
+      "originSources": [
+        {
+          "url": "https://fasano.com.br/en/",
+          "title": "First hotel in São Paulo 2003 and multi-hotel portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://fasano.com.br/en/history/",
+          "title": "Official history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "foundingYear": 2003,
+      "sources": [
+        {
+          "url": "https://fasano.com.br/en/",
+          "title": "First hotel in São Paulo 2003 and multi-hotel portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://fasano.com.br/en/history/",
+          "title": "Official history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "officialWebsite": "https://fasano.com.br/en/"
+    },
+    {
+      "id": "LHI-GRP-00069",
+      "name": "Vestige Collection",
+      "aliases": [],
+      "profile": "由家族修復西班牙北部歷史宮殿的事業發展而來，逐步建立包含精品飯店及私人宅邸的住宿集合。各館保留不同建築歷史及自然環境特色，品牌著重歷史場所的再利用，並將旅宿與其他活動場地分別介紹。",
+      "verificationStatus": "VERIFIED",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": "ES",
+      "originSources": [
+        {
+          "url": "https://vestigecollection.com/about-us-vestige-collection/",
+          "title": "Family business and restoration origins in northern Spain",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://vestigecollection.com/collection/",
+          "title": "Official property collection",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "foundingYear": null,
+      "sources": [
+        {
+          "url": "https://vestigecollection.com/about-us-vestige-collection/",
+          "title": "Family business and restoration origins in northern Spain",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://vestigecollection.com/collection/",
+          "title": "Official property collection",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "officialWebsite": "https://vestigecollection.com/about-us-vestige-collection/"
+    },
+    {
+      "id": "LHI-GRP-00070",
+      "name": "Les Sources Hotels",
+      "aliases": [],
+      "profile": "以法國葡萄酒產區為核心的住宿集合，包括波爾多與羅亞爾河谷等地的特色酒店。各館結合葡萄園環境、地方餐飲與身心休閒體驗，透過不同產區的文化與歷史呈現住宿特色，適合重視地方飲食及自然景觀的旅客。",
+      "verificationStatus": "VERIFIED",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "foundingYear": null,
+      "sources": [
+        {
+          "url": "https://www.sources-hotels.com/en/",
+          "title": "Official vineyard hotel collection",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.sources-hotels.com/en/destinations/",
+          "title": "Official multiple destinations",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "officialWebsite": "https://www.sources-hotels.com/en/"
+    },
+    {
+      "id": "LHI-GRP-00071",
+      "name": "Aspen Hospitality",
+      "aliases": [],
+      "profile": "由阿斯本酒店事業於二〇二六年七月發表的奢華住宿品牌，承襲科羅拉多州小內爾酒店的服務傳統，並延伸至紐約洛克斐勒中心的新旅宿。旗下住宅及飯店分別記錄，品牌發表日期不等同個別飯店開幕日期。",
+      "verificationStatus": "VERIFIED",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": "US",
+      "originSources": [
+        {
+          "url": "https://aspen.com/articles/nell-hotels-the-nell-new-york/",
+          "title": "Official brand launch July 7 2026",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.nellhotels.com/",
+          "title": "Official hotel portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "foundingYear": null,
+      "sources": [
+        {
+          "url": "https://aspen.com/articles/nell-hotels-the-nell-new-york/",
+          "title": "Official brand launch July 7 2026",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.nellhotels.com/",
+          "title": "Official hotel portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "officialWebsite": "https://aspen.com/articles/nell-hotels-the-nell-new-york/"
     }
   ],
   "brands": [
@@ -2491,15 +2739,34 @@
       "id": "LHI-BRD-00003",
       "name": "Aethos",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "以精品酒店與會員社群為特色的住宿體系，在歐洲城市、地中海及山岳目的地發展旅宿。各館透過不同設計、地方文化與休閒體驗建立識別，並藉私人會員俱樂部及公共活動空間促進旅客交流與地方連結。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
-      "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "officialWebsite": "https://www.aethos.com/about",
+      "sources": [
+        {
+          "url": "https://www.aethos.com/about",
+          "title": "Official brand philosophy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.aethos.com/destinations",
+          "title": "Official hotel destinations",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "segment": "Luxury",
+      "openingCoverage": "PENDING"
     },
     {
       "id": "LHI-BRD-00004",
@@ -2652,15 +2919,34 @@
       "id": "LHI-BRD-00008",
       "name": "ÀNI Private Resorts",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "以整座度假旅宿供單一團體入住為核心的住宿品牌，在加勒比海及亞洲等地發展私人度假據點。每處旅宿結合客房、共享生活空間及專屬接待服務，讓同行親友依自身需求安排餐飲、休閒及目的地活動。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
-      "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "officialWebsite": "https://aniprivateresorts.com/",
+      "sources": [
+        {
+          "url": "https://aniprivateresorts.com/",
+          "title": "Official exclusive estate resort portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://aniprivateresorts.com/contact-us/",
+          "title": "One group per stay",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "segment": "Luxury",
+      "openingCoverage": "PENDING"
     },
     {
       "id": "LHI-BRD-00009",
@@ -3126,15 +3412,47 @@
       "id": "LHI-BRD-00023",
       "name": "Corinthia",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "科林西亞源於馬爾他皮薩尼家族的餐飲事業，一九六八年開設首間酒店，逐步發展為國際奢華住宿品牌。旗下旅宿遍布多個城市及度假目的地，酒店管理公司由國際酒店投資企業持有，住宿管理與資產權利分開記錄。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
-      "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "officialWebsite": "https://www.corinthia.com/en-gb/our-story/",
+      "sources": [
+        {
+          "url": "https://www.corinthia.com/en-gb/our-story/",
+          "title": "Official history: Malta and first hotel 1968",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.corinthia.com/en-gb/development/",
+          "title": "Official management company and portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": "MT",
+      "originSources": [
+        {
+          "url": "https://www.corinthia.com/en-gb/our-story/",
+          "title": "Official history: Malta and first hotel 1968",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.corinthia.com/en-gb/development/",
+          "title": "Official management company and portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "segment": "Luxury",
+      "openingCoverage": "PENDING"
     },
     {
       "id": "LHI-BRD-00024",
@@ -3317,7 +3635,11 @@
       "founders": [],
       "officialWebsite": null,
       "sources": [],
-      "lastVerified": null
+      "lastVerified": null,
+      "directoryEligible": false,
+      "directoryDecision": "GROUP_ALIAS",
+      "directoryDecisionNote": "Evok Collection group entry retained; not a distinct brand.",
+      "directoryDecisionAt": "2026-12-13"
     },
     {
       "id": "LHI-BRD-00029",
@@ -3375,15 +3697,47 @@
       "id": "LHI-BRD-00030",
       "name": "Fasano",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
-      "foundingYear": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "法薩諾承襲家族的義大利餐飲文化，在巴西發展高端餐旅事業，於二〇〇三年在聖保羅開設首間飯店。其住宿系列結合家族餐飲傳統與各地旅宿設計，並拓展至巴西其他城市及休閒度假目的地。",
+      "foundingYear": 2003,
       "origin": null,
       "headquarters": null,
       "founders": [],
-      "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "officialWebsite": "https://fasano.com.br/en/",
+      "sources": [
+        {
+          "url": "https://fasano.com.br/en/",
+          "title": "First hotel in São Paulo 2003 and multi-hotel portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://fasano.com.br/en/history/",
+          "title": "Official history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": "BR",
+      "originSources": [
+        {
+          "url": "https://fasano.com.br/en/",
+          "title": "First hotel in São Paulo 2003 and multi-hotel portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://fasano.com.br/en/history/",
+          "title": "Official history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "segment": "Luxury",
+      "openingCoverage": "PENDING"
     },
     {
       "id": "LHI-BRD-00031",
@@ -3842,15 +4196,34 @@
       "id": "LHI-BRD-00044",
       "name": "Les Sources",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "以法國葡萄酒產區為核心的住宿集合，包括波爾多與羅亞爾河谷等地的特色酒店。各館結合葡萄園環境、地方餐飲與身心休閒體驗，透過不同產區的文化與歷史呈現住宿特色，適合重視地方飲食及自然景觀的旅客。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
-      "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "officialWebsite": "https://www.sources-hotels.com/en/",
+      "sources": [
+        {
+          "url": "https://www.sources-hotels.com/en/",
+          "title": "Official vineyard hotel collection",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.sources-hotels.com/en/destinations/",
+          "title": "Official multiple destinations",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": null,
+      "originSources": [],
+      "segment": "Luxury",
+      "openingCoverage": "PENDING"
     },
     {
       "id": "LHI-BRD-00045",
@@ -5015,17 +5388,51 @@
     },
     {
       "id": "LHI-BRD-00079",
-      "name": "The Nell",
-      "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
-      "foundingYear": null,
+      "name": "Nell Hotels",
+      "aliases": [
+        "The Nell"
+      ],
+      "verificationStatus": "VERIFIED",
+      "profile": "由阿斯本酒店事業於二〇二六年七月發表的奢華住宿品牌，承襲科羅拉多州小內爾酒店的服務傳統，並延伸至紐約洛克斐勒中心的新旅宿。旗下住宅及飯店分別記錄，品牌發表日期不等同個別飯店開幕日期。",
+      "foundingYear": 2026,
       "origin": null,
       "headquarters": null,
       "founders": [],
-      "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "officialWebsite": "https://aspen.com/articles/nell-hotels-the-nell-new-york/",
+      "sources": [
+        {
+          "url": "https://aspen.com/articles/nell-hotels-the-nell-new-york/",
+          "title": "Official brand launch July 7 2026",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.nellhotels.com/",
+          "title": "Official hotel portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": "US",
+      "originSources": [
+        {
+          "url": "https://aspen.com/articles/nell-hotels-the-nell-new-york/",
+          "title": "Official brand launch July 7 2026",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.nellhotels.com/",
+          "title": "Official hotel portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "segment": "Luxury",
+      "openingCoverage": "PENDING"
     },
     {
       "id": "LHI-BRD-00080",
@@ -5162,15 +5569,47 @@
       "id": "LHI-BRD-00085",
       "name": "Vestige Collection",
       "aliases": [],
-      "verificationStatus": "PENDING",
-      "profile": null,
+      "verificationStatus": "VERIFIED",
+      "profile": "由家族修復西班牙北部歷史宮殿的事業發展而來，逐步建立包含精品飯店及私人宅邸的住宿集合。各館保留不同建築歷史及自然環境特色，品牌著重歷史場所的再利用，並將旅宿與其他活動場地分別介紹。",
       "foundingYear": null,
       "origin": null,
       "headquarters": null,
       "founders": [],
-      "officialWebsite": null,
-      "sources": [],
-      "lastVerified": null
+      "officialWebsite": "https://vestigecollection.com/about-us-vestige-collection/",
+      "sources": [
+        {
+          "url": "https://vestigecollection.com/about-us-vestige-collection/",
+          "title": "Family business and restoration origins in northern Spain",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://vestigecollection.com/collection/",
+          "title": "Official property collection",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "profileVerificationStatus": "VERIFIED",
+      "directoryEligible": true,
+      "originCountry": "ES",
+      "originSources": [
+        {
+          "url": "https://vestigecollection.com/about-us-vestige-collection/",
+          "title": "Family business and restoration origins in northern Spain",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://vestigecollection.com/collection/",
+          "title": "Official property collection",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "segment": "Luxury",
+      "openingCoverage": "PENDING"
     },
     {
       "id": "LHI-BRD-00086",
@@ -19727,6 +20166,160 @@
         }
       ],
       "note": "Joint venture with Meraas; not sole ownership."
+    },
+    {
+      "fromId": "LHI-GRP-00065",
+      "toId": "LHI-BRD-00023",
+      "type": "BRAND_PORTFOLIO",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.corinthia.com/en-gb/our-story/",
+          "title": "Official history: Malta and first hotel 1968",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.corinthia.com/en-gb/development/",
+          "title": "Official management company and portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null
+    },
+    {
+      "fromId": "LHI-GRP-00066",
+      "toId": "LHI-BRD-00003",
+      "type": "BRAND_PORTFOLIO",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.aethos.com/about",
+          "title": "Official brand philosophy",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.aethos.com/destinations",
+          "title": "Official hotel destinations",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null
+    },
+    {
+      "fromId": "LHI-GRP-00067",
+      "toId": "LHI-BRD-00008",
+      "type": "BRAND_PORTFOLIO",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://aniprivateresorts.com/",
+          "title": "Official exclusive estate resort portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://aniprivateresorts.com/contact-us/",
+          "title": "One group per stay",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null
+    },
+    {
+      "fromId": "LHI-GRP-00068",
+      "toId": "LHI-BRD-00030",
+      "type": "BRAND_PORTFOLIO",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://fasano.com.br/en/",
+          "title": "First hotel in São Paulo 2003 and multi-hotel portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://fasano.com.br/en/history/",
+          "title": "Official history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null
+    },
+    {
+      "fromId": "LHI-GRP-00069",
+      "toId": "LHI-BRD-00085",
+      "type": "BRAND_PORTFOLIO",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://vestigecollection.com/about-us-vestige-collection/",
+          "title": "Family business and restoration origins in northern Spain",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://vestigecollection.com/collection/",
+          "title": "Official property collection",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null
+    },
+    {
+      "fromId": "LHI-GRP-00070",
+      "toId": "LHI-BRD-00044",
+      "type": "BRAND_PORTFOLIO",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.sources-hotels.com/en/",
+          "title": "Official vineyard hotel collection",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.sources-hotels.com/en/destinations/",
+          "title": "Official multiple destinations",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null
+    },
+    {
+      "fromId": "LHI-GRP-00071",
+      "toId": "LHI-BRD-00079",
+      "type": "BRAND_PORTFOLIO",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        {
+          "url": "https://aspen.com/articles/nell-hotels-the-nell-new-york/",
+          "title": "Official brand launch July 7 2026",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.nellhotels.com/",
+          "title": "Official hotel portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null
     }
   ],
   "propertyLinks": [
