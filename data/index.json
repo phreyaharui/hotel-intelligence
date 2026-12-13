@@ -40,11 +40,11 @@
     "group": "Hyatt",
     "region": "taiwan",
     "propertyType": "飯店",
-    "sourceStatus": "OFFICIAL",
+    "sourceStatus": "MEDIA_REPORTED",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": 2027,
-    "openingKind": null,
+    "openingKind": "NEW_BUILD",
     "path": "data/upcoming/taiwan.json"
   },
   {
@@ -56,11 +56,11 @@
     "group": "Hyatt",
     "region": "taiwan",
     "propertyType": "飯店",
-    "sourceStatus": "OFFICIAL",
+    "sourceStatus": "MEDIA_REPORTED",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": 2027,
-    "openingKind": null,
+    "openingKind": "NEW_BUILD",
     "path": "data/upcoming/taiwan.json"
   },
   {
@@ -92,7 +92,7 @@
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": 2027,
-    "openingKind": null,
+    "openingKind": "NEW_BUILD",
     "path": "data/upcoming/taiwan.json"
   },
   {
@@ -108,7 +108,7 @@
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": 2027,
-    "openingKind": null,
+    "openingKind": "NEW_BUILD",
     "path": "data/upcoming/taiwan.json"
   },
   {
@@ -120,11 +120,11 @@
     "group": "Hyatt",
     "region": "taiwan",
     "propertyType": "飯店",
-    "sourceStatus": "OFFICIAL",
+    "sourceStatus": "MEDIA_REPORTED",
     "verificationStatus": "PENDING",
     "lifecycle": "REVIEW",
     "openingYear": 2027,
-    "openingKind": null,
+    "openingKind": "NEW_BUILD",
     "path": "data/upcoming/taiwan.json"
   },
   {
