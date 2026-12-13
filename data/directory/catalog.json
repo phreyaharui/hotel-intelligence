@@ -6,9 +6,9 @@
       "name": "Accor",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": "涵蓋奢華、生活風格、高端、中階及經濟型住宿的國際飯店集團。",
-      "foundingYear": null,
-      "origin": null,
+      "profile": "雅高由兩位法國創業者於一九六七年開設首間諾富特飯店起步，逐步建立涵蓋不同價格帶的國際旅宿網絡。集團透過自創品牌、併購與合作擴充業務，現有住宿體系包含奢華、生活風格、高端、中階及經濟型品牌。",
+      "foundingYear": 1967,
+      "origin": "法國里爾附近 Lesquin",
       "headquarters": null,
       "founders": [],
       "officialWebsite": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands",
@@ -19,10 +19,49 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://group.accor.com/en/group/our-history",
+          "title": "Accor corporate history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands",
+          "title": "Accor official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/news-stories/Gerard-Pelisson",
+          "title": "Accor founders",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
-      "directoryEligible": true
+      "directoryEligible": true,
+      "originCountry": "FR",
+      "originSources": [
+        {
+          "url": "https://group.accor.com/en/group/our-history",
+          "title": "Accor corporate history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands",
+          "title": "Accor official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/news-stories/Gerard-Pelisson",
+          "title": "Accor founders",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-GRP-00002",
@@ -1060,9 +1099,9 @@
       "name": "Banyan Tree",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": null,
-      "foundingYear": null,
-      "origin": null,
+      "profile": "悅榕庄始於一九九四年泰國普吉島的度假村，將自然環境、別墅住宿及身心休養結合，並重視社區參與與環境保護。品牌由新加坡旅宿集團發展，與雅高建立策略合作關係，並非因加入雅高體系而成為法國起源品牌。",
+      "foundingYear": 1994,
+      "origin": "泰國普吉島首間度假村；營運集團源自新加坡",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
@@ -1073,12 +1112,51 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://www.banyantree.com/our-brand-story",
+          "title": "Banyan Tree origin",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.banyantree.com/mexico/mayakoba/blog/from-dream-to-legacy",
+          "title": "First resort in Phuket",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/group/our-history",
+          "title": "Accor corporate history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "directoryEligible": true,
       "segment": "Luxury & Lifestyle",
-      "openingCoverage": "TRACKED"
+      "openingCoverage": "TRACKED",
+      "originCountry": "TH",
+      "originSources": [
+        {
+          "url": "https://www.banyantree.com/our-brand-story",
+          "title": "Banyan Tree origin",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.banyantree.com/mexico/mayakoba/blog/from-dream-to-legacy",
+          "title": "First resort in Phuket",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/group/our-history",
+          "title": "Accor corporate history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00013",
@@ -1380,9 +1458,9 @@
       "name": "Emblems Collection",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": null,
-      "foundingYear": null,
-      "origin": null,
+      "profile": "雅高於二〇二一年推出的奢華飯店集合品牌，著重旅宿本身的建築價值、設計特色及地方歷史。不同於採用統一設計的連鎖形式，旗下飯店保留個別識別，透過共同的品牌體系提供奢華住宿及具地方特色的服務。",
+      "foundingYear": 2021,
+      "origin": "法國雅高集團推出",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
@@ -1393,12 +1471,39 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://group.accor.com/en/news-stories/collection-brands-handwritten-emblems-mgallery",
+          "title": "Accor collection brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/emblems-collection",
+          "title": "Official Emblems profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "directoryEligible": true,
       "segment": "Luxury & Lifestyle",
-      "openingCoverage": "TRACKED"
+      "openingCoverage": "TRACKED",
+      "originCountry": "FR",
+      "originSources": [
+        {
+          "url": "https://group.accor.com/en/news-stories/collection-brands-handwritten-emblems-mgallery",
+          "title": "Accor collection brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/emblems-collection",
+          "title": "Official Emblems profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00028",
@@ -1419,9 +1524,9 @@
       "name": "Fairmont",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": null,
-      "foundingYear": null,
-      "origin": null,
+      "profile": "費爾蒙的名稱源自一九〇七年開幕的舊金山費爾蒙飯店，後來的品牌體系亦承襲加拿大歷史旅宿傳統。旗下飯店涵蓋具有歷史意義的都市地標及自然度假目的地，透過建築特色、餐飲及地方文化呈現不同的住宿體驗。",
+      "foundingYear": 1907,
+      "origin": "美國舊金山；另承襲加拿大鐵路飯店傳統",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
@@ -1432,12 +1537,39 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://www.fairmont.com/en/our-story.html",
+          "title": "Fairmont history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/group/our-history",
+          "title": "Accor corporate history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "directoryEligible": true,
       "segment": "Luxury & Lifestyle",
-      "openingCoverage": "TRACKED"
+      "openingCoverage": "TRACKED",
+      "originCountry": "US",
+      "originSources": [
+        {
+          "url": "https://www.fairmont.com/en/our-story.html",
+          "title": "Fairmont history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/group/our-history",
+          "title": "Accor corporate history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00030",
@@ -2257,9 +2389,9 @@
       "name": "Raffles",
       "aliases": [],
       "verificationStatus": "VERIFIED",
-      "profile": null,
-      "foundingYear": null,
-      "origin": null,
+      "profile": "萊佛士的歷史始於一八八七年新加坡開業的飯店，由薩基斯兄弟經營。品牌以歷史建築、文學文化與個人化待客為特色，從原有旗艦飯店拓展至各國城市及度假目的地，並延續各地地標旅宿的獨特識別。",
+      "foundingYear": 1887,
+      "origin": "新加坡",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
@@ -2270,12 +2402,39 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://www.raffles.com/about/",
+          "title": "Raffles history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands",
+          "title": "Accor official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "directoryEligible": true,
       "segment": "Luxury & Lifestyle",
-      "openingCoverage": "TRACKED"
+      "openingCoverage": "TRACKED",
+      "originCountry": "SG",
+      "originSources": [
+        {
+          "url": "https://www.raffles.com/about/",
+          "title": "Raffles history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands",
+          "title": "Accor official portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00064",
@@ -4477,11 +4636,11 @@
       "name": "Orient Express",
       "aliases": [],
       "foundingYear": null,
-      "origin": null,
+      "origin": "歷史列車由比利時企業家創辦，首航自法國巴黎出發；現代飯店品牌發源國待確認",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "東方快車承襲十九世紀歐洲跨國鐵路旅行的歷史，現代品牌將其旅行文化延伸至奢華飯店，透過歷史宮殿修復、藝術及工藝設計重新呈現經典旅程的文化意象。本站僅追蹤其住宿項目，不收錄列車與遊艇開幕情報。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Luxury & Lifestyle",
@@ -4493,20 +4652,34 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://www.orient-express.com/en/about-orient-express",
+          "title": "Orient Express heritage",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/orient-express",
+          "title": "Modern hospitality portfolio",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": null,
+      "originSources": []
     },
     {
       "id": "LHI-BRD-00156",
       "name": "Sofitel Legend",
       "aliases": [],
-      "foundingYear": null,
-      "origin": null,
+      "foundingYear": 2009,
+      "origin": "法國索菲特品牌體系",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "索菲特傳奇於二〇〇九年推出，是以歷史與文化價值為重點的奢華飯店集合。旗下旅宿多具有地標性建築及獨特歷史，保留原有空間特色之餘融入現代住宿需求，並透過個人化服務延續法式待客傳統。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Luxury & Lifestyle",
@@ -4518,20 +4691,47 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://sofitel.accor.com/en/discover-sofitel.html",
+          "title": "Sofitel and Legend official history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/news-stories/Sofitel-MGallery-Emblems-promising-a-modern-luxury-hospitality-experience",
+          "title": "Legend heritage positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": "FR",
+      "originSources": [
+        {
+          "url": "https://sofitel.accor.com/en/discover-sofitel.html",
+          "title": "Sofitel and Legend official history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/news-stories/Sofitel-MGallery-Emblems-promising-a-modern-luxury-hospitality-experience",
+          "title": "Legend heritage positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00157",
       "name": "Sofitel",
       "aliases": [],
-      "foundingYear": null,
-      "origin": null,
+      "foundingYear": 1964,
+      "origin": "法國史特拉斯堡",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "索菲特於一九六四年在法國史特拉斯堡開設首間飯店，後逐步發展成國際奢華旅宿品牌。品牌將法式餐飲、設計與生活文化融入各地飯店，同時結合目的地特色，在城市及度假市場提供具有法國風格的住宿體驗。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Luxury & Lifestyle",
@@ -4543,20 +4743,35 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://sofitel.accor.com/en/discover-sofitel.html",
+          "title": "Sofitel and Legend official history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": "FR",
+      "originSources": [
+        {
+          "url": "https://sofitel.accor.com/en/discover-sofitel.html",
+          "title": "Sofitel and Legend official history",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00158",
       "name": "MGallery",
       "aliases": [],
-      "foundingYear": null,
-      "origin": null,
+      "foundingYear": 2008,
+      "origin": "法國雅高集團推出",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
-      "profile": null,
+      "profile": "美憬閣於二〇〇八年發展為精品飯店集合，以各間旅宿的歷史背景與所在地文化建立個別識別。其設計及餐飲體驗融入地方元素，讓旅客透過住宿認識目的地，定位有別於強調一致性的大型標準化飯店品牌。",
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "segment": "Luxury & Lifestyle",
@@ -4568,9 +4783,36 @@
           "checkedAt": "2026-12-13",
           "inspection": "PDF_TEXT",
           "note": "Extracted PDF text; screenshot retrieval failed"
+        },
+        {
+          "url": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/mgallery",
+          "title": "MGallery official profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/news-stories/collection-brands-handwritten-emblems-mgallery",
+          "title": "Accor collection brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "originCountry": "FR",
+      "originSources": [
+        {
+          "url": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/mgallery",
+          "title": "MGallery official profile",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://group.accor.com/en/news-stories/collection-brands-handwritten-emblems-mgallery",
+          "title": "Accor collection brands",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-BRD-00159",
