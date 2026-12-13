@@ -400,7 +400,7 @@
       "verificationStatus": "VERIFIED",
       "profile": "哈里萊拉家族於一九五九年建立香港旅宿投資與管理企業，業務涉及亞洲及其他國際市場。旗下哈里酒店於二〇二六年公布與洲際酒店集團的住宿集合合作協議，本站將企業持有、營運及品牌合作分別記錄。",
       "foundingYear": null,
-      "origin": null,
+      "origin": "香港；1959年成立，1961年開始飯店投資",
       "headquarters": null,
       "founders": [],
       "officialWebsite": null,
@@ -421,8 +421,15 @@
       "lastVerified": "2026-12-13",
       "profileVerificationStatus": "VERIFIED",
       "directoryEligible": true,
-      "originCountry": null,
-      "originSources": []
+      "originCountry": "HK",
+      "originSources": [
+        {
+          "url": "https://www.harilela.com/about-us/company-information/",
+          "title": "Group historical origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-GRP-00010",
@@ -815,7 +822,7 @@
       "verificationStatus": "VERIFIED",
       "profile": "美諾酒店源於泰國企業的國際旅宿營運事業，透過自創品牌、併購及合作逐步拓展亞洲、歐洲、澳洲與其他市場。旗下住宿涵蓋奢華度假、高端城市飯店及公寓式旅宿，依個別品牌定位服務不同旅行客群。",
       "foundingYear": null,
-      "origin": null,
+      "origin": "泰國芭達雅；Royal Garden Resorts 事業起點",
       "headquarters": null,
       "founders": [],
       "officialWebsite": "https://www.minorhotels.com/en/brands",
@@ -826,12 +833,27 @@
           "inspection": "PDF_TEXT",
           "checkedAt": "2026-12-13",
           "note": "PDF text and visual description available; screenshot retrieval failed"
+        },
+        {
+          "url": "https://www.minorhotels.com/en/about-us/history",
+          "title": "Group historical origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "directoryEligible": true,
       "profileVerificationStatus": "PENDING",
-      "profileReviewNote": "Expanded editorial draft; independent source review required."
+      "profileReviewNote": "Expanded editorial draft; independent source review required.",
+      "originCountry": "TH",
+      "originSources": [
+        {
+          "url": "https://www.minorhotels.com/en/about-us/history",
+          "title": "Group historical origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "LHI-GRP-00020",
@@ -871,7 +893,7 @@
       "verificationStatus": "VERIFIED",
       "profile": "大倉日航的官方住宿網絡包含大倉、日航及日航城市酒店等系列，並列有高端日航及生活風格日航住宿據點。各系列在日本及海外發展不同旅宿，另有合作飯店，合作名單不能直接解讀為自有品牌或資產。",
       "foundingYear": null,
-      "origin": null,
+      "origin": "日本；2015年整合大倉與日航飯店連鎖營運業務",
       "headquarters": null,
       "founders": [],
       "officialWebsite": "https://www.okura-nikko.com/",
@@ -881,12 +903,25 @@
           "title": "Okura Nikko official property directory",
           "inspection": "PAGE_TEXT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://okura.com/corporate/history/",
+          "title": "Group historical origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "profileVerificationStatus": "VERIFIED",
-      "originCountry": null,
-      "originSources": [],
+      "originCountry": "JP",
+      "originSources": [
+        {
+          "url": "https://okura.com/corporate/history/",
+          "title": "Group historical origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "proposedOriginCountry": "JP",
       "researchTargets": [
         "https://www.okura-nikko.com/"
@@ -1008,7 +1043,7 @@
       "verificationStatus": "VERIFIED",
       "profile": "太古酒店以城市精品與生活風格旅宿為核心，現有居舍及東隅兩個品牌，在香港、中國內地與美國等地發展住宿。二〇二五年十月將原居舍系列整合為統一品牌，延續個別旅宿的設計及個人化待客理念。",
       "foundingYear": null,
-      "origin": null,
+      "origin": "香港太古地產於2008年成立飯店事業；首館位於北京",
       "headquarters": null,
       "founders": [],
       "officialWebsite": "https://www.swirehotels.com/",
@@ -1024,12 +1059,37 @@
           "title": "Upper House launch 2025-10-15",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.swirepacific.com/en/investor-relations/updates-to-our-shareholders/press-releases/swire-properties-announces-launch-of-swire-hotels",
+          "title": "Group historical origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.swireproperties.com/en/about-us/history-and-milestones/",
+          "title": "Group historical origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "lastVerified": "2026-12-13",
       "profileVerificationStatus": "VERIFIED",
-      "originCountry": null,
-      "originSources": [],
+      "originCountry": "HK",
+      "originSources": [
+        {
+          "url": "https://www.swirepacific.com/en/investor-relations/updates-to-our-shareholders/press-releases/swire-properties-announces-launch-of-swire-hotels",
+          "title": "Group historical origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.swireproperties.com/en/about-us/history-and-milestones/",
+          "title": "Group historical origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "proposedOriginCountry": "HK",
       "researchTargets": [
         "https://www.swirehotels.com/"
@@ -1629,8 +1689,15 @@
       "directoryEligible": true,
       "profile": "香格里拉集團以亞洲待客文化為核心發展國際旅宿，官方品牌體系包含香格里拉、香格里拉臻選、嘉里、旅之及商貿酒店五個系列。各系列依不同住宿需求形成定位，涵蓋奢華度假、都市商務與生活風格市場。",
       "profileVerificationStatus": "VERIFIED",
-      "originCountry": null,
-      "originSources": [],
+      "originCountry": "SG",
+      "originSources": [
+        {
+          "url": "https://www.shangri-la.com/group/our-businesses/",
+          "title": "Group historical origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "proposedOriginCountry": null,
       "officialWebsite": "https://www.shangri-la.com/",
       "researchTargets": [
@@ -1648,10 +1715,17 @@
           "title": "Shangri-La brand positioning",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.shangri-la.com/group/our-businesses/",
+          "title": "Group historical origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "origin": "新加坡；1971年首間香格里拉飯店，非現任總部判定"
     },
     {
       "id": "LHI-GRP-00040",
@@ -1852,8 +1926,15 @@
       "directoryEligible": true,
       "profile": "新羅酒店及度假村以高端住宿事業為基礎，透過新羅酒店、新羅莫諾格蘭及新羅舒泰三個品牌形成不同住宿定位。其品牌體系涵蓋奢華旅宿、地方文化導向的生活風格酒店及較實惠的商務住宿選擇。",
       "profileVerificationStatus": "VERIFIED",
-      "originCountry": null,
-      "originSources": [],
+      "originCountry": "KR",
+      "originSources": [
+        {
+          "url": "https://www.shillahotels.com/en/shillahotels/hub/brand/index.do",
+          "title": "Group historical origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "proposedOriginCountry": "KR",
       "officialWebsite": "https://www.shilla.net/",
       "researchTargets": [
@@ -1874,7 +1955,8 @@
         }
       ],
       "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "origin": "韓國首爾；1979年首爾新羅酒店開幕"
     },
     {
       "id": "LHI-GRP-00045",
@@ -2177,8 +2259,15 @@
       "directoryEligible": true,
       "profile": "埃沃克自二〇一四年發展當代奢華住宿理念，透過飯店、餐飲及身心休閒空間連結地方生活。現行官方品牌架構以布拉克及諾林斯基兩個系列為核心，另有具個別識別的孚日廣場旅宿，各據點呈現不同文化與設計特色。",
       "profileVerificationStatus": "VERIFIED",
-      "originCountry": null,
-      "originSources": [],
+      "originCountry": "FR",
+      "originSources": [
+        {
+          "url": "https://www.evokcollection.com/group/",
+          "title": "Group historical origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "proposedOriginCountry": "FR",
       "officialWebsite": "https://evokcollection.com/",
       "researchTargets": [
@@ -2205,7 +2294,8 @@
         }
       ],
       "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "origin": "法國巴黎；2014年創立，最初於巴黎發展"
     },
     {
       "id": "LHI-GRP-00052",
@@ -2588,8 +2678,21 @@
       "directoryEligible": true,
       "profile": "辛吉塔自一九九三年開設首間非洲野生動物旅宿起發展自然保育及住宿事業，以地方社區與自然環境為重要理念。旗下旅宿與私人別墅分布於不同自然保護地區，各據點依環境特色提供休閒住宿與自然探索體驗。",
       "profileVerificationStatus": "VERIFIED",
-      "originCountry": null,
-      "originSources": [],
+      "originCountry": "ZA",
+      "originSources": [
+        {
+          "url": "https://singita.com/about/",
+          "title": "Group historical origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://empowersafrica.org/ea-sponsors/singita/",
+          "title": "Group historical origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "proposedOriginCountry": null,
       "officialWebsite": "https://singita.com/",
       "researchTargets": [
@@ -2601,10 +2704,17 @@
           "title": "Official conservation and hospitality history",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://empowersafrica.org/ea-sponsors/singita/",
+          "title": "Group historical origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "origin": "南非；1993年首間 Ebony Lodge"
     },
     {
       "id": "LHI-GRP-00063",
@@ -2614,8 +2724,21 @@
       "directoryEligible": true,
       "profile": "此自然旅行企業於一九九一年成立，從野生動物旅宿事業發展至多地區的客製旅行服務，著重土地、野生動物及地方居民的照顧。本站將其直接營運或管理的住宿設施與旅行安排服務分開，避免將所有合作旅宿視為旗下飯店。",
       "profileVerificationStatus": "VERIFIED",
-      "originCountry": null,
-      "originSources": [],
+      "originCountry": "ZA",
+      "originSources": [
+        {
+          "url": "https://www.andbeyond.com/our-dream/",
+          "title": "Group historical origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://luxuryhospitalitylibrary.com/history/south-africa/",
+          "title": "Group historical origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
+        }
+      ],
       "proposedOriginCountry": null,
       "officialWebsite": "https://www.andbeyond.com/",
       "researchTargets": [
@@ -2633,10 +2756,17 @@
           "title": "Official history",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://luxuryhospitalitylibrary.com/history/south-africa/",
+          "title": "Group historical origins",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-13"
         }
       ],
       "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "origin": "南非；1991年保育旅遊事業起點"
     },
     {
       "id": "LHI-GRP-00064",
