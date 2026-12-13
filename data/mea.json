@@ -438,41 +438,43 @@
   },
   {
     "row": [
-      "Mandarin Oriental Winter Palace",
+      "Mandarin Oriental Winter Palace, Luxor",
       "埃及",
       "Luxor",
       "Mandarin Oriental",
       "2027",
-      "未定",
-      "https://thenewgrand.com/hotels/",
-      ""
+      "7月",
+      "https://press.mandarinoriental.com/mo-luxor-aswan-nile-cruise/?lang=eng",
+      "品牌轉換"
     ],
-    "official": false,
+    "official": true,
     "profile": "",
     "links": [],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
-    "adminDivision1": "盧克索省"
+    "checked": "2026-12-13",
+    "adminDivision1": "盧克索省",
+    "formerName": "Winter Palace Luxor"
   },
   {
     "row": [
-      "Mandarin Oriental Old Cataract",
+      "Mandarin Oriental Old Cataract, Aswan",
       "埃及",
       "Aswan",
       "Mandarin Oriental",
       "2027",
-      "07",
-      "https://thenewgrand.com/hotels/",
-      ""
+      "7月全面翻修完成",
+      "https://press.mandarinoriental.com/mo-luxor-aswan-nile-cruise/?lang=eng",
+      "品牌轉換"
     ],
-    "official": false,
+    "official": true,
     "profile": "",
     "links": [],
-    "progress": "",
+    "progress": "官方宣布2026年5月接手管理，歷史主樓維持營運，Nile Wing 翻修",
     "risk": "",
-    "checked": "2026-12-12",
-    "adminDivision1": "阿斯旺省"
+    "checked": "2026-12-13",
+    "adminDivision1": "阿斯旺省",
+    "formerName": "Old Cataract Aswan"
   },
   {
     "row": [
