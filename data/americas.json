@@ -380,21 +380,26 @@
   },
   {
     "row": [
-      "Milaroca",
+      "Milaroca, A Belmond Hotel, Riviera Nayarit",
       "墨西哥",
       "Riviera Nayarit",
       "Belmond",
       "2027",
       "未定",
-      "https://thenewgrand.com/hotels/",
+      "https://mediahub.belmond.com/a-legend-in-the-makingmilaroca-a-belmond-hotel-rivieranayarit-opening-2025/?lang=en",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://thenewgrand.com/hotels/"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "納亞里特州"
   },
   {
@@ -576,16 +581,21 @@
       "Speightstown",
       "Pendry",
       "2027",
-      "",
-      "https://expertoenhoteles.com/en/new-hotels-latin-america-caribbean-2027/",
+      "80間客房",
+      "https://www.pendry.com/media/pendry-barbados-tops-off-resort-and-residences-ahead-of-2027-opening/",
       "奢華度假村"
     ],
-    "official": false,
+    "official": true,
     "profile": "Pendry 為 Montage International 旗下奢華生活風格品牌。",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "Previous source",
+        "https://expertoenhoteles.com/en/new-hotels-latin-america-caribbean-2027/"
+      ]
+    ],
+    "progress": "2026-04-23 官方宣布封頂，目標2027年開幕",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "聖彼得堂區"
   },
   {
@@ -843,14 +853,19 @@
       "Miami Beach",
       "Rosewood",
       "2027",
-      "媒體預估",
-      "https://www.leading-hoteliers.com/post/notable-luxury-hotel-openings-set-to-define-2027",
+      "媒體目標年，官方日期待確認",
+      "https://www.rosewoodhotels.com/en/residences/ownership/miami-beach",
       "品牌轉換"
     ],
     "adminDivision1": "佛羅里達州",
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://www.leading-hoteliers.com/post/notable-luxury-hotel-openings-set-to-define-2027"
+      ]
+    ],
     "progress": "媒體情報，正式日期及開發進度待確認",
     "risk": "",
     "checked": "2026-12-13",
@@ -968,14 +983,19 @@
       "Pendry",
       "TBA",
       "未定",
-      "https://saostay.com/hotel-openings/region/north-america",
+      "https://www.pendry.com/media/pendry-tampa-celebrates-topping-off-of-hotel-and-pendry-residences/",
       ""
     ],
     "adminDivision1": "田納西州",
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "媒體情報，正式日期及開發進度待確認",
+    "links": [
+      [
+        "Previous source",
+        "https://saostay.com/hotel-openings/region/north-america"
+      ]
+    ],
+    "progress": "2026-10-13 官方新聞稿確認仍在開發",
     "risk": "",
     "checked": "2026-12-13"
   },
@@ -1120,14 +1140,19 @@
       "Pendry",
       "TBA",
       "未定",
-      "https://saostay.com/hotel-openings/region/north-america",
+      "https://www.pendry.com/media/pendry-tampa-celebrates-topping-off-of-hotel-and-pendry-residences/",
       ""
     ],
     "adminDivision1": "墨西哥城",
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "媒體情報，正式日期及開發進度待確認",
+    "links": [
+      [
+        "Previous source",
+        "https://saostay.com/hotel-openings/region/north-america"
+      ]
+    ],
+    "progress": "2026-10-13 官方新聞稿確認仍在開發",
     "risk": "",
     "checked": "2026-12-13"
   },
@@ -1225,5 +1250,64 @@
     "progress": "官方開發資訊",
     "risk": "",
     "checked": "2026-12-13"
+  },
+  {
+    "official": true,
+    "profile": "",
+    "links": [],
+    "risk": "",
+    "progress": "2026-10-13 官方宣布封頂",
+    "checked": "2026-12-13",
+    "row": [
+      "Pendry Tampa",
+      "美國",
+      "Tampa",
+      "Pendry",
+      "2027",
+      "未定",
+      "https://www.pendry.com/media/pendry-tampa-celebrates-topping-off-of-hotel-and-pendry-residences/",
+      ""
+    ],
+    "adminDivision1": "佛羅里達州"
+  },
+  {
+    "official": true,
+    "profile": "",
+    "links": [],
+    "risk": "",
+    "progress": "官方確認開發包含飯店及品牌住宅",
+    "checked": "2026-12-13",
+    "row": [
+      "Amansanu",
+      "美國",
+      "Texas Hill Country",
+      "Aman",
+      "TBA",
+      "住宅目標2029，飯店日期待確認",
+      "https://www.aman.com/resorts/amansanu",
+      ""
+    ],
+    "adminDivision1": "德克薩斯州"
+  },
+  {
+    "official": true,
+    "profile": "",
+    "links": [],
+    "risk": "",
+    "progress": "",
+    "checked": "2026-12-13",
+    "row": [
+      "Signia Hilton Naples Grande Beach Resort",
+      "美國",
+      "Naples",
+      "Signia Hilton",
+      "2027",
+      "1月1日",
+      "https://stories.hilton.com/releases/naples-grande-beach-resort-to-debut-as-signia-hilton",
+      "品牌轉換"
+    ],
+    "adminDivision1": "佛羅里達州",
+    "formerName": "Naples Grande Beach Resort",
+    "bookingStatus": "已開放2027年1月1日起住宿預訂"
   }
 ]
