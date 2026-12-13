@@ -1648,5 +1648,86 @@
       "新飯店"
     ],
     "adminDivision1": "布拉索夫縣"
+  },
+  {
+    "profile": "",
+    "links": [],
+    "risk": "",
+    "checked": "2026-12-13",
+    "row": [
+      "Four Seasons Copenhagen",
+      "丹麥",
+      "哥本哈根",
+      "Four Seasons",
+      "2028",
+      "逾100間（丹麥觀光局資料）",
+      "https://www.visitdenmark.com/travel-trade/news-traveltrade/what-is-new-in-denmark-for-2027",
+      "歷史建築改建"
+    ],
+    "adminDivision1": "首都大區",
+    "official": true,
+    "progress": "丹麥官方觀光機構公布2028年目標，改建原Danske Bank總部部分建築。"
+  },
+  {
+    "profile": "",
+    "links": [],
+    "risk": "",
+    "checked": "2026-12-13",
+    "row": [
+      "The Encounter Amsterdam",
+      "荷蘭",
+      "阿姆斯特丹",
+      "The Encounter",
+      "2027",
+      "夏季",
+      "https://concreteamsterdam.nl/projects/the-encounter/",
+      "新飯店"
+    ],
+    "adminDivision1": "北荷蘭省",
+    "official": false,
+    "progress": "設計公司確認五星級飯店已動工，目標2027年夏季。"
+  },
+  {
+    "profile": "",
+    "links": [],
+    "risk": "",
+    "checked": "2026-12-13",
+    "row": [
+      "Amstel 111",
+      "荷蘭",
+      "阿姆斯特丹",
+      "Amstel 111",
+      "2027",
+      "未定",
+      "https://www.aedes.co/en/our-places/amstel-111/",
+      "獨立奢華飯店"
+    ],
+    "adminDivision1": "北荷蘭省",
+    "official": true,
+    "progress": "開發及營運方Aedes公布2027年開幕及最高端市場定位。"
+  },
+  {
+    "profile": "",
+    "links": [
+      [
+        "設計公司資料",
+        "https://jkmm.fi/work/kotona-manor/"
+      ]
+    ],
+    "risk": "",
+    "checked": "2026-12-13",
+    "row": [
+      "Kotona Manor",
+      "芬蘭",
+      "Rantasalmi",
+      "Kotona Manor",
+      "2027",
+      "未定",
+      "https://kotonamanor.com/",
+      "獨立奢華旅宿"
+    ],
+    "adminDivision1": "南薩沃區",
+    "official": true,
+    "progress": "飯店官網列2027年開幕；設計公司舊頁面曾列2026年夏季，以飯店官網為準。"
   }
 ]
