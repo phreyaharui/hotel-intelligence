@@ -24,17 +24,26 @@
       "馬來西亞",
       "吉隆坡",
       "Conrad",
-      "2027",
-      "Q1 · 481間",
-      "https://hospitalityasiamedia.com/news/hilton-luxury-outlines-2027-hotel-openings-across-asia",
+      "TBA",
+      "官方資料分別列2026年底及2027 Q1",
+      "https://stories.hilton.com/releases/hilton-luxury-sets-the-stage-for-2027",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://hospitalityasiamedia.com/news/hilton-luxury-outlines-2027-hotel-openings-across-asia"
+      ],
+      [
+        "Conflicting official opening timing",
+        "https://stories.hilton.com/apac/releases/conrad-kuala-lumpur-dining-and-social-experiences"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "吉隆坡聯邦直轄區"
   },
   {
@@ -83,15 +92,20 @@
       "Andaz",
       "2027",
       "未定",
-      "https://thenewgrand.com/most-anticipated/2027/",
+      "https://newsroom.hyatt.com/102725-Hyatt-Announces-Plans-for-First-Andaz-Hotel-in-Hong-Kong",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://thenewgrand.com/most-anticipated/2027/"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-11",
+    "checked": "2026-12-13",
     "adminDivision1": "中西區"
   },
   {
@@ -101,16 +115,21 @@
       "杭州",
       "Mandarin Oriental",
       "2027",
-      "Q2",
-      "https://thenewgrand.com/most-anticipated/2027/",
+      "春季 · 194間",
+      "https://www.mandarinoriental.com/en/hangzhou/wulin",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://thenewgrand.com/most-anticipated/2027/"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-11",
+    "checked": "2026-12-13",
     "adminDivision1": "浙江省"
   },
   {
@@ -120,16 +139,21 @@
       "蘇州",
       "Mandarin Oriental",
       "2027",
-      "未定",
-      "https://thenewgrand.com/most-anticipated/2027/",
+      "目標年待更新確認",
+      "https://press.mandarinoriental.com/mo-suzhou",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://thenewgrand.com/most-anticipated/2027/"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-11",
+    "checked": "2026-12-13",
     "adminDivision1": "江蘇省"
   },
   {
@@ -253,16 +277,21 @@
       "吉隆坡",
       "Regent",
       "2027",
-      "夏季",
-      "https://theluxuryofattention.com/luxury-hotel-openings/",
+      "未定",
+      "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-prepares-for-a-landmark-year-of-regent-and-six-senses-openings",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://theluxuryofattention.com/luxury-hotel-openings/"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "吉隆坡聯邦直轄區"
   },
   {
@@ -272,16 +301,21 @@
       "蘭卡威",
       "Mandarin Oriental",
       "2030",
-      "未定",
-      "https://theluxuryofattention.com/luxury-hotel-openings/",
+      "目標年",
+      "https://press.mandarinoriental.com/langkawi/?lang=eng",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://theluxuryofattention.com/luxury-hotel-openings/"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "吉打州"
   },
   {
@@ -519,16 +553,21 @@
       "西安",
       "Four Seasons",
       "TBA",
-      "2027或之後",
-      "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+      "早期官方目標2026，最新年份待確認",
+      "https://press.fourseasons.com/news-releases/2022/new-four-seasons-in-xian/",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "陝西省"
   },
   {
@@ -538,16 +577,21 @@
       "成都",
       "Mandarin Oriental",
       "TBA",
-      "2027或之後",
-      "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+      "最新開幕日期待確認",
+      "https://press.mandarinoriental.com/mandarin-oriental-increases-footprint-in-china-with-a-luxury-hotel-in-new-business-district-of-chengdu/?lang=eng",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "四川省"
   },
   {
@@ -556,17 +600,22 @@
       "中國大陸",
       "三亞",
       "Patina",
-      "TBA",
-      "2027或之後",
-      "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+      "2029",
+      "未定",
+      "https://patinahotels.com/destinations",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "海南省"
   },
   {
@@ -576,16 +625,21 @@
       "上海",
       "Rosewood",
       "TBA",
-      "2027或之後",
-      "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+      "最新開幕日期待確認",
+      "https://www.rosewoodhotels.com/en/shanghai",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "上海市"
   },
   {
@@ -609,21 +663,26 @@
   },
   {
     "row": [
-      "Regent Sanya",
+      "Regent Sanya Haitang Bay",
       "中國大陸",
       "三亞",
       "Regent",
-      "TBA",
-      "2027或之後",
-      "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+      "2027",
+      "未定",
+      "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-prepares-for-a-landmark-year-of-regent-and-six-senses-openings",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "海南省"
   },
   {
@@ -766,16 +825,21 @@
       "深圳",
       "Upper House",
       "2027",
-      "預計",
-      "https://www.thenewstays.com/journal/new-hotels-asia-2027/",
+      "目標年",
+      "https://www.swireproperties.com/en/portfolio/future-developments/other-future-developments/",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://www.thenewstays.com/journal/new-hotels-asia-2027/"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "廣東省"
   },
   {
@@ -956,16 +1020,21 @@
       "寧波",
       "Rosewood",
       "TBA",
-      "2028或之後",
-      "https://saostay.com/hotel-openings/region/asia",
+      "最新開幕日期待確認",
+      "https://www.rosewoodhotels.com/en/ningbo",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://saostay.com/hotel-openings/region/asia"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "浙江省"
   },
   {
