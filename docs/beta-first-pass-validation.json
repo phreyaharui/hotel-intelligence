@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-13",
+  "stage": "BETA_FIRST_PASS",
+  "records": 221,
+  "indexRecords": 221,
+  "uniqueIds": 221,
+  "missingReviewDate": [],
+  "indexMismatch": [],
+  "verifiedFlags": 88,
+  "byRegion": [
+    {
+      "region": "taiwan",
+      "total": 11,
+      "reviewed": 11,
+      "verified": 3
+    },
+    {
+      "region": "japan",
+      "total": 18,
+      "reviewed": 18,
+      "verified": 15
+    },
+    {
+      "region": "korea",
+      "total": 10,
+      "reviewed": 10,
+      "verified": 4
+    },
+    {
+      "region": "asia",
+      "total": 69,
+      "reviewed": 69,
+      "verified": 27
+    },
+    {
+      "region": "europe",
+      "total": 39,
+      "reviewed": 39,
+      "verified": 23
+    },
+    {
+      "region": "mea",
+      "total": 37,
+      "reviewed": 37,
+      "verified": 9
+    },
+    {
+      "region": "americas",
+      "total": 29,
+      "reviewed": 29,
+      "verified": 7
+    },
+    {
+      "region": "oceania",
+      "total": 8,
+      "reviewed": 8,
+      "verified": 0
+    }
+  ],
+  "exceptions": [
+    {
+      "id": "LHI-TAIWAN-00011",
+      "name": "Hualien Farglory Hotel, Vignette Collection",
+      "year": 2026,
+      "trackingScope": "OUTSIDE_YEAR_RANGE"
+    },
+    {
+      "id": "LHI-KOREA-00010",
+      "name": "Ritz-Carlton Seoul (former Millennium Hilton site)",
+      "year": 2031,
+      "trackingScope": "OUTSIDE_YEAR_RANGE"
+    },
+    {
+      "id": "LHI-ASIA-00002",
+      "name": "Conrad Kuala Lumpur",
+      "year": 2026,
+      "trackingScope": "OUTSIDE_YEAR_RANGE"
+    },
+    {
+      "id": "LHI-ASIA-00066",
+      "name": "Ritz-Carlton Reserve at Asiatique",
+      "year": null,
+      "trackingScope": "LONG_TERM"
+    },
+    {
+      "id": "LHI-MEA-00032",
+      "name": "Singita Elela",
+      "year": 2026,
+      "trackingScope": "RECENT_OPENING_REVIEW"
+    },
+    {
+      "id": "LHI-MEA-00033",
+      "name": "Khensani River Lodge",
+      "year": 2026,
+      "trackingScope": "RECENT_OPENING_REVIEW"
+    },
+    {
+      "id": "LHI-MEA-00035",
+      "name": "Gorongosa Expedition Camp",
+      "year": null,
+      "trackingScope": "EXISTING_PROPERTY_REVIEW"
+    },
+    {
+      "id": "LHI-MEA-00037",
+      "name": "Ngorongoro Explorer Lodge",
+      "year": null,
+      "trackingScope": "UNSUBSTANTIATED"
+    }
+  ],
+  "limitations": [
+    "First-pass review is not final independent verification.",
+    "Earlier batches contain source flags requiring evidence revalidation; VERIFIED counts are stored flags, not independently confirmed total.",
+    "Search excerpts and unavailable full pages remain pending where applicable.",
+    "Frontend exclusion logic, runtime tests, historical backfill, automation and deployment remain incomplete."
+  ]
+}
