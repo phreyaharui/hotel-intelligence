@@ -132,9 +132,9 @@
       "倫敦",
       "Auberge",
       "2027",
-      "2月1日（媒體預估）",
+      "年份官方確認；2月1日媒體預估",
       "https://aubergeresorts.com/vacation-home-rentals/",
-      ""
+      "歷史建築活化"
     ],
     "official": false,
     "profile": "",
@@ -142,14 +142,10 @@
       [
         "官方來源",
         "https://aubergeresorts.com/vacation-home-rentals/"
-      ],
-      [
-        "原追蹤來源",
-        "https://thenewgrand.com/most-anticipated/2027/"
       ]
     ],
     "progress": "",
-    "risk": "官方確認開發案；日期待核實",
+    "risk": "官方確認開幕年份或季節；更細日期待核實",
     "checked": "2026-12-13"
   },
   {
@@ -379,16 +375,25 @@
       "Lecce",
       "Emblems",
       "2027",
-      "04",
-      "https://thenewgrand.com/most-anticipated/2027/",
-      ""
+      "4月（媒體預估）；官方確認年份",
+      "https://www.emblemscollection.com/fr/hotel/masseria-furnirussi/",
+      "品牌轉換"
     ],
     "official": false,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "官方來源",
+        "https://www.emblemscollection.com/fr/hotel/masseria-furnirussi/"
+      ],
+      [
+        "原追蹤來源",
+        "https://thenewgrand.com/most-anticipated/2027/"
+      ]
+    ],
     "progress": "",
-    "risk": "",
-    "checked": "2026-12-11"
+    "risk": "官方確認開幕年份或季節；更細日期待核實",
+    "checked": "2026-12-13"
   },
   {
     "row": [
@@ -397,16 +402,25 @@
       "Siena",
       "Emblems",
       "2027",
-      "04",
-      "https://thenewgrand.com/most-anticipated/2027/",
-      ""
+      "4月（媒體預估）；官方確認年份",
+      "https://www.emblemscollection.com/it/hotel/palazzo-sozzini-malavolti/",
+      "歷史建築活化"
     ],
     "official": false,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "官方來源",
+        "https://www.emblemscollection.com/it/hotel/palazzo-sozzini-malavolti/"
+      ],
+      [
+        "原追蹤來源",
+        "https://thenewgrand.com/most-anticipated/2027/"
+      ]
+    ],
     "progress": "",
-    "risk": "",
-    "checked": "2026-12-11"
+    "risk": "官方確認開幕年份或季節；更細日期待核實",
+    "checked": "2026-12-13"
   },
   {
     "row": [
@@ -415,16 +429,25 @@
       "Perugia",
       "Emblems",
       "2027",
-      "03",
-      "https://thenewgrand.com/most-anticipated/2027/",
-      ""
+      "春季；3月媒體預估",
+      "https://www.emblemscollection.com/private-escapes/",
+      "品牌轉換"
     ],
     "official": false,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "官方來源",
+        "https://www.emblemscollection.com/private-escapes/"
+      ],
+      [
+        "原追蹤來源",
+        "https://thenewgrand.com/most-anticipated/2027/"
+      ]
+    ],
     "progress": "",
-    "risk": "",
-    "checked": "2026-12-11"
+    "risk": "官方確認開幕年份或季節；更細日期待核實",
+    "checked": "2026-12-13"
   },
   {
     "row": [
@@ -434,15 +457,24 @@
       "Les Sources",
       "2028",
       "年初",
-      "https://theluxuryofattention.com/luxury-hotel-openings/",
-      ""
+      "https://www.sources-hotels.com/histoire/",
+      "翻新重開"
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "官方來源",
+        "https://www.sources-hotels.com/histoire/"
+      ],
+      [
+        "原追蹤來源",
+        "https://theluxuryofattention.com/luxury-hotel-openings/"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12"
+    "checked": "2026-12-13"
   },
   {
     "row": [
@@ -496,16 +528,25 @@
       "Val d’Isère",
       "Evok",
       "2029",
-      "年底",
-      "https://theluxuryofattention.com/luxury-hotel-openings/",
+      "官方確認年份；冬季月份待定",
+      "https://www.evokcollection.com/press/benjamin-piat-appointed-general-manager-of-nolinski-paris/",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "官方來源",
+        "https://www.evokcollection.com/press/benjamin-piat-appointed-general-manager-of-nolinski-paris/"
+      ],
+      [
+        "原追蹤來源",
+        "https://theluxuryofattention.com/luxury-hotel-openings/"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12"
+    "checked": "2026-12-13"
   },
   {
     "row": [
@@ -514,16 +555,25 @@
       "Marseillan",
       "Luxury Collection",
       "2029",
-      "未定",
-      "https://theluxuryofattention.com/luxury-hotel-openings/",
+      "72間客房；189戶住宅",
+      "https://marriott.pressarea.com/en/news/09072026/marriott-international-signs-agreement-to-bring-the-luxury-collection-to-southern-france-with-the-brands-first-residences-in-the-country",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "官方來源",
+        "https://marriott.pressarea.com/en/news/09072026/marriott-international-signs-agreement-to-bring-the-luxury-collection-to-southern-france-with-the-brands-first-residences-in-the-country"
+      ],
+      [
+        "原追蹤來源",
+        "https://theluxuryofattention.com/luxury-hotel-openings/"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12"
+    "checked": "2026-12-13"
   },
   {
     "row": [
@@ -532,16 +582,25 @@
       "Courchevel",
       "One&Only",
       "2030",
-      "未定",
-      "https://theluxuryofattention.com/luxury-hotel-openings/",
+      "官方目標",
+      "https://www.oneandonlyresorts.com/destinations/courchevel",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "官方來源",
+        "https://www.oneandonlyresorts.com/destinations/courchevel"
+      ],
+      [
+        "原追蹤來源",
+        "https://theluxuryofattention.com/luxury-hotel-openings/"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12"
+    "checked": "2026-12-13"
   },
   {
     "row": [
@@ -663,20 +722,24 @@
       "Villa Emo",
       "2027",
       "5月 · 20間",
-      "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen",
+      "https://www.relaischateaux.com/gb/about/press-room/relais-and-chateaux-welcomes-sixteen-new-members/",
       "歷史建築旅宿"
     ],
-    "official": false,
+    "official": true,
     "profile": "Relais & Châteaux 2026年12月新成員名單所列的獨立旅宿；規模與開幕日期見報導。業主、經營歷史及正式星級尚待查證。",
     "links": [
       [
-        "情報來源",
+        "官方來源",
+        "https://www.relaischateaux.com/gb/about/press-room/relais-and-chateaux-welcomes-sixteen-new-members/"
+      ],
+      [
+        "原追蹤來源",
         "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen"
       ]
     ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12"
+    "checked": "2026-12-13"
   },
   {
     "row": [
@@ -686,20 +749,24 @@
       "Villa Cose",
       "2027",
       "春季 · 23間",
-      "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen",
+      "https://www.relaischateaux.com/gb/about/press-room/relais-and-chateaux-welcomes-sixteen-new-members/",
       "獨立精品飯店"
     ],
-    "official": false,
+    "official": true,
     "profile": "Relais & Châteaux 2026年12月新成員名單所列的獨立旅宿；規模與開幕日期見報導。業主、經營歷史及正式星級尚待查證。",
     "links": [
       [
-        "情報來源",
+        "官方來源",
+        "https://www.relaischateaux.com/gb/about/press-room/relais-and-chateaux-welcomes-sixteen-new-members/"
+      ],
+      [
+        "原追蹤來源",
         "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen"
       ]
     ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12"
+    "checked": "2026-12-13"
   },
   {
     "row": [
@@ -709,20 +776,24 @@
       "Château de Grissac",
       "2027",
       "6月 · 36間",
-      "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen",
+      "https://www.relaischateaux.com/gb/about/press-room/relais-and-chateaux-welcomes-sixteen-new-members/",
       "城堡旅宿"
     ],
-    "official": false,
+    "official": true,
     "profile": "Relais & Châteaux 2026年12月新成員名單所列的獨立旅宿；規模與開幕日期見報導。業主、經營歷史及正式星級尚待查證。",
     "links": [
       [
-        "情報來源",
+        "官方來源",
+        "https://www.relaischateaux.com/gb/about/press-room/relais-and-chateaux-welcomes-sixteen-new-members/"
+      ],
+      [
+        "原追蹤來源",
         "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen"
       ]
     ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12"
+    "checked": "2026-12-13"
   },
   {
     "row": [
@@ -732,20 +803,24 @@
       "Landhuis de Wielewaal",
       "2027",
       "3月 · 9間套房",
-      "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen",
+      "https://www.relaischateaux.com/gb/about/press-room/relais-and-chateaux-welcomes-sixteen-new-members/",
       "獨立莊園旅宿"
     ],
-    "official": false,
+    "official": true,
     "profile": "Relais & Châteaux 2026年12月新成員名單所列的獨立旅宿；規模與開幕日期見報導。業主、經營歷史及正式星級尚待查證。",
     "links": [
       [
-        "情報來源",
+        "官方來源",
+        "https://www.relaischateaux.com/gb/about/press-room/relais-and-chateaux-welcomes-sixteen-new-members/"
+      ],
+      [
+        "原追蹤來源",
         "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen"
       ]
     ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12"
+    "checked": "2026-12-13"
   },
   {
     "row": [
@@ -808,16 +883,25 @@
       "Rochecorbon",
       "Hautes Roches",
       "2027",
-      "9月 · 15間客房",
-      "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen",
+      "9月 · 15間",
+      "https://www.relaischateaux.com/gb/about/press-room/relais-and-chateaux-welcomes-sixteen-new-members/",
       "擴建"
     ],
-    "official": false,
+    "official": true,
     "profile": "Relais & Châteaux 成員旅宿的新增住宿設施，非全新獨立飯店。",
-    "links": [],
+    "links": [
+      [
+        "官方來源",
+        "https://www.relaischateaux.com/gb/about/press-room/relais-and-chateaux-welcomes-sixteen-new-members/"
+      ],
+      [
+        "原追蹤來源",
+        "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12"
+    "checked": "2026-12-13"
   },
   {
     "row": [
@@ -826,16 +910,25 @@
       "Massa Lubrense",
       "ROMEO",
       "2027",
-      "5月1日",
-      "https://www.euronews.com/2026/11/20/new-hotels-in-europe-in-2027-the-most-anticipated-openings-and-reopenings",
+      "官方招聘確認年份；5月1日待確認",
+      "https://inrecruiting.intervieweb.it/romeoalberghi/it/career",
       "奢華度假村"
     ],
     "official": false,
     "profile": "ROMEO 為義大利奢華飯店品牌。",
-    "links": [],
+    "links": [
+      [
+        "官方來源",
+        "https://inrecruiting.intervieweb.it/romeoalberghi/it/career"
+      ],
+      [
+        "原追蹤來源",
+        "https://www.euronews.com/2026/11/20/new-hotels-in-europe-in-2027-the-most-anticipated-openings-and-reopenings"
+      ]
+    ],
     "progress": "",
-    "risk": "",
-    "checked": "2026-12-12"
+    "risk": "官方確認開幕年份或季節；更細日期待核實",
+    "checked": "2026-12-13"
   },
   {
     "row": [
@@ -844,15 +937,139 @@
       "里斯本",
       "Aethos",
       "2027",
-      "6月",
-      "https://www.euronews.com/2026/11/20/new-hotels-in-europe-in-2027-the-most-anticipated-openings-and-reopenings",
+      "6月 · 官方招聘",
+      "https://jobs.lever.co/aethoshotels/bed57b30-c5d0-4a79-b6a1-ab72e06836ac",
       "精品飯店"
     ],
-    "official": false,
+    "official": true,
     "profile": "Aethos 為生活風格精品旅宿品牌。",
-    "links": [],
+    "links": [
+      [
+        "官方來源",
+        "https://jobs.lever.co/aethoshotels/bed57b30-c5d0-4a79-b6a1-ab72e06836ac"
+      ],
+      [
+        "原追蹤來源",
+        "https://www.euronews.com/2026/11/20/new-hotels-in-europe-in-2027-the-most-anticipated-openings-and-reopenings"
+      ]
+    ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12"
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Rosewood Hotel Bauer",
+      "義大利",
+      "威尼斯",
+      "Rosewood",
+      "TBA",
+      "官方確認翻新後開幕；2027為媒體預估",
+      "https://www.rosewoodhotels.com/en/hotel-bauer-venice",
+      "品牌轉換"
+    ],
+    "official": false,
+    "profile": "",
+    "links": [
+      [
+        "官方來源",
+        "https://www.rosewoodhotels.com/en/hotel-bauer-venice"
+      ]
+    ],
+    "progress": "",
+    "risk": "開幕年份尚未確認",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Brach Roma",
+      "義大利",
+      "羅馬",
+      "Brach",
+      "2027",
+      "官方目標",
+      "https://www.evokcollection.com/",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "官方來源",
+        "https://www.evokcollection.com/"
+      ]
+    ],
+    "progress": "",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Nolinski Golfe de Saint-Tropez",
+      "法國",
+      "Gassin",
+      "Nolinski",
+      "2027",
+      "4月",
+      "https://www.evokcollection.com/press/",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "官方來源",
+        "https://www.evokcollection.com/press/"
+      ]
+    ],
+    "progress": "",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Elatos Mountain Escape, Emblems Collection",
+      "希臘",
+      "Parnassus",
+      "Emblems",
+      "2027",
+      "官方目標",
+      "https://www.emblemscollection.com/hotel/elatos-resort/",
+      "品牌轉換"
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "官方來源",
+        "https://www.emblemscollection.com/hotel/elatos-resort/"
+      ]
+    ],
+    "progress": "",
+    "risk": "",
+    "checked": "2026-12-13"
+  },
+  {
+    "row": [
+      "Bellevue Hotel Cortina d’Ampezzo, Emblems Collection",
+      "義大利",
+      "Cortina",
+      "Emblems",
+      "2027",
+      "官方目標",
+      "https://www.emblemscollection.com/hotel/hotel-bellevue/",
+      "品牌轉換"
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "官方來源",
+        "https://www.emblemscollection.com/hotel/hotel-bellevue/"
+      ]
+    ],
+    "progress": "",
+    "risk": "",
+    "checked": "2026-12-13"
   }
 ]
