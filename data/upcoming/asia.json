@@ -60,6 +60,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Shanghai",
+    "adminArea1Zh": "上海市",
+    "adminArea1Type": "Municipality",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "上海"
     }
   },
   {
@@ -146,6 +155,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Kuala Lumpur",
+    "adminArea1Zh": "吉隆坡聯邦直轄區",
+    "adminArea1Type": "Federal territory",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "吉隆坡"
     }
   },
   {
@@ -220,6 +238,18 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "An Giang",
+    "adminArea1Zh": "安江省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [
+      "An Giang Province"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "富國島",
+      "url": "https://visitphuquoc.com.vn/en/phu-quoc-officially-becomes-a-special-zone-igniting-a-new-growth-engine"
     }
   },
   {
@@ -288,6 +318,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Rajasthan",
+    "adminArea1Zh": "拉賈斯坦邦",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "齋浦爾"
     }
   },
   {
@@ -365,7 +404,8 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
-    }
+    },
+    "locationVerification": "NOT_APPLICABLE"
   },
   {
     "id": "LHI-ASIA-00006",
@@ -442,6 +482,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Zhejiang",
+    "adminArea1Zh": "浙江省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "杭州"
     }
   },
   {
@@ -516,6 +565,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Jiangsu",
+    "adminArea1Zh": "江蘇省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "蘇州"
     }
   },
   {
@@ -600,6 +658,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Kuala Lumpur",
+    "adminArea1Zh": "吉隆坡聯邦直轄區",
+    "adminArea1Type": "Federal territory",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "吉隆坡"
     }
   },
   {
@@ -670,6 +737,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Bangkok",
+    "adminArea1Zh": "曼谷",
+    "adminArea1Type": "Special administrative area",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "曼谷"
     }
   },
   {
@@ -752,6 +828,18 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "Bali",
+    "adminArea1Zh": "峇里省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [
+      "峇里島",
+      "巴厘島"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "烏布"
     }
   },
   {
@@ -815,7 +903,8 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
-    }
+    },
+    "locationVerification": "NOT_APPLICABLE"
   },
   {
     "id": "LHI-ASIA-00012",
@@ -883,7 +972,8 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
-    }
+    },
+    "locationVerification": "NOT_APPLICABLE"
   },
   {
     "id": "LHI-ASIA-00013",
@@ -966,6 +1056,18 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-11"
+    },
+    "adminArea1": "An Giang",
+    "adminArea1Zh": "安江省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [
+      "An Giang Province"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "富國島",
+      "url": "https://visitphuquoc.com.vn/en/phu-quoc-officially-becomes-a-special-zone-igniting-a-new-growth-engine"
     }
   },
   {
@@ -1034,6 +1136,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Kuala Lumpur",
+    "adminArea1Zh": "吉隆坡聯邦直轄區",
+    "adminArea1Type": "Federal territory",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "吉隆坡"
     }
   },
   {
@@ -1110,6 +1221,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Kedah",
+    "adminArea1Zh": "吉打州",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "蘭卡威"
     }
   },
   {
@@ -1190,6 +1310,17 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Raa",
+    "adminArea1Zh": "拉環礁",
+    "adminArea1Type": "Administrative atoll",
+    "adminArea1Aliases": [
+      "Raa Atoll"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Raa Atoll"
     }
   },
   {
@@ -1264,6 +1395,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Vaavu",
+    "adminArea1Zh": "瓦武環礁",
+    "adminArea1Type": "Administrative atoll",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Vaavu Atoll"
     }
   },
   {
@@ -1348,6 +1488,18 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Kaafu",
+    "adminArea1Zh": "卡夫環礁",
+    "adminArea1Type": "Administrative atoll",
+    "adminArea1Aliases": [
+      "South Malé Atoll",
+      "南馬列環礁"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "South Malé Atoll"
     }
   },
   {
@@ -1422,6 +1574,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Ho Chi Minh City",
+    "adminArea1Zh": "胡志明市",
+    "adminArea1Type": "Municipality",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "胡志明市"
     }
   },
   {
@@ -1511,6 +1672,18 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Bali",
+    "adminArea1Zh": "峇里省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [
+      "峇里島",
+      "巴厘島"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "峇里島"
     }
   },
   {
@@ -1595,6 +1768,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Bangkok",
+    "adminArea1Zh": "曼谷",
+    "adminArea1Type": "Special administrative area",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "曼谷"
     }
   },
   {
@@ -1664,6 +1846,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Da Nang",
+    "adminArea1Zh": "峴港市",
+    "adminArea1Type": "Municipality",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "峴港"
     }
   },
   {
@@ -1738,6 +1929,18 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Kaafu",
+    "adminArea1Zh": "卡夫環礁",
+    "adminArea1Type": "Administrative atoll",
+    "adminArea1Aliases": [
+      "South Malé Atoll",
+      "南馬列環礁"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "South Malé Atoll"
     }
   },
   {
@@ -1812,6 +2015,19 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Kaafu",
+    "adminArea1Zh": "卡夫環礁",
+    "adminArea1Type": "Administrative atoll",
+    "adminArea1Aliases": [
+      "South Malé Atoll",
+      "南馬列環礁"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Ranfaru",
+      "url": "https://www.rosewoodhotels.com/en/ranfaru"
     }
   },
   {
@@ -1886,7 +2102,8 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
-    }
+    },
+    "locationVerification": "PENDING"
   },
   {
     "id": "LHI-ASIA-00026",
@@ -1962,6 +2179,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Laamu",
+    "adminArea1Zh": "拉姆環礁",
+    "adminArea1Type": "Administrative atoll",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Laamu Atoll"
     }
   },
   {
@@ -2044,6 +2270,18 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Kaafu",
+    "adminArea1Zh": "卡夫環礁",
+    "adminArea1Type": "Administrative atoll",
+    "adminArea1Aliases": [
+      "South Malé Atoll",
+      "南馬列環礁"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Kaafu Atoll"
     }
   },
   {
@@ -2124,6 +2362,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Shaanxi",
+    "adminArea1Zh": "陝西省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "西安"
     }
   },
   {
@@ -2192,6 +2439,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Sichuan",
+    "adminArea1Zh": "四川省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "成都"
     }
   },
   {
@@ -2275,6 +2531,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Hainan",
+    "adminArea1Zh": "海南省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "三亞"
     }
   },
   {
@@ -2349,6 +2614,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Shanghai",
+    "adminArea1Zh": "上海市",
+    "adminArea1Type": "Municipality",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "上海"
     }
   },
   {
@@ -2438,6 +2712,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Guangdong",
+    "adminArea1Zh": "廣東省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "深圳"
     }
   },
   {
@@ -2512,6 +2795,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Hainan",
+    "adminArea1Zh": "海南省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "三亞"
     }
   },
   {
@@ -2586,6 +2878,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Shanghai",
+    "adminArea1Zh": "上海市",
+    "adminArea1Type": "Municipality",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "上海"
     }
   },
   {
@@ -2654,6 +2955,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Fujian",
+    "adminArea1Zh": "福建省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "廈門"
     }
   },
   {
@@ -2730,6 +3040,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Sichuan",
+    "adminArea1Zh": "四川省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "成都"
     }
   },
   {
@@ -2798,6 +3117,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Jiangsu",
+    "adminArea1Zh": "江蘇省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "南京"
     }
   },
   {
@@ -2872,6 +3200,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Guangdong",
+    "adminArea1Zh": "廣東省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "佛山"
     }
   },
   {
@@ -2961,6 +3298,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Zhejiang",
+    "adminArea1Zh": "浙江省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "千島湖"
     }
   },
   {
@@ -3050,6 +3396,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Hainan",
+    "adminArea1Zh": "海南省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "三亞"
     }
   },
   {
@@ -3130,6 +3485,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Guangdong",
+    "adminArea1Zh": "廣東省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "深圳"
     }
   },
   {
@@ -3206,6 +3570,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Hanoi",
+    "adminArea1Zh": "河內市",
+    "adminArea1Type": "Municipality",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "河內"
     }
   },
   {
@@ -3274,7 +3647,8 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
-    }
+    },
+    "locationVerification": "PENDING"
   },
   {
     "id": "LHI-ASIA-00044",
@@ -3348,6 +3722,18 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Bali",
+    "adminArea1Zh": "峇里省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [
+      "峇里島",
+      "巴厘島"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "峇里島"
     }
   },
   {
@@ -3416,6 +3802,18 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Bali",
+    "adminArea1Zh": "峇里省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [
+      "峇里島",
+      "巴厘島"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "峇里島"
     }
   },
   {
@@ -3490,6 +3888,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Rajasthan",
+    "adminArea1Zh": "拉賈斯坦邦",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Ranthambore"
     }
   },
   {
@@ -3578,7 +3985,16 @@
     },
     "formerName": "Hilton Hanoi Opera",
     "formerSource": "https://stories.hilton.com/apac/releases/waldorf-astoria-hanoi-vietnam-signing",
-    "formerNameVerified": true
+    "formerNameVerified": true,
+    "adminArea1": "Hanoi",
+    "adminArea1Zh": "河內市",
+    "adminArea1Type": "Municipality",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "河內"
+    }
   },
   {
     "id": "LHI-ASIA-00048",
@@ -3654,6 +4070,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Phuket",
+    "adminArea1Zh": "普吉府",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "普吉島"
     }
   },
   {
@@ -3729,6 +4154,18 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "An Giang",
+    "adminArea1Zh": "安江省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [
+      "An Giang Province"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "富國島",
+      "url": "https://visitphuquoc.com.vn/en/phu-quoc-officially-becomes-a-special-zone-igniting-a-new-growth-engine"
     }
   },
   {
@@ -3806,6 +4243,18 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Kaafu",
+    "adminArea1Zh": "卡夫環礁",
+    "adminArea1Type": "Administrative atoll",
+    "adminArea1Aliases": [
+      "South Malé Atoll",
+      "南馬列環礁"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "Kaafu Atoll"
     }
   },
   {
@@ -3880,6 +4329,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Zhejiang",
+    "adminArea1Zh": "浙江省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "寧波"
     }
   },
   {
@@ -3960,6 +4418,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "West Bengal",
+    "adminArea1Zh": "西孟加拉邦",
+    "adminArea1Type": "State",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "加爾各答"
     }
   },
   {
@@ -4032,6 +4499,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Bangkok",
+    "adminArea1Zh": "曼谷",
+    "adminArea1Type": "Special administrative area",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "曼谷"
     }
   },
   {
@@ -4118,7 +4594,16 @@
     },
     "formerName": "The Westin Siray Bay Resort & Spa, Phuket",
     "formerSource": "https://www.assetworldcorp-th.com/en/newsroom/news-activities/590/awc-signs-agreement-with-marriott-international-to-launch-the-ritz-carlton-phuket-creating-a-new-benchmark-in-luxury-hospitality-on-the-island",
-    "formerNameVerified": true
+    "formerNameVerified": true,
+    "adminArea1": "Phuket",
+    "adminArea1Zh": "普吉府",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "普吉島"
+    }
   },
   {
     "id": "LHI-ASIA-00055",
@@ -4202,6 +4687,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Bangkok",
+    "adminArea1Zh": "曼谷",
+    "adminArea1Type": "Special administrative area",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "曼谷"
     }
   },
   {
@@ -4286,6 +4780,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Bangkok",
+    "adminArea1Zh": "曼谷",
+    "adminArea1Type": "Special administrative area",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "曼谷"
     }
   },
   {
@@ -4370,6 +4873,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Chiang Mai",
+    "adminArea1Zh": "清邁府",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "清邁"
     }
   },
   {
@@ -4447,6 +4959,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Chon Buri",
+    "adminArea1Zh": "春武里府",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "芭達雅"
     }
   },
   {
@@ -4531,6 +5052,15 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Bangkok",
+    "adminArea1Zh": "曼谷",
+    "adminArea1Type": "Special administrative area",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "曼谷"
     }
   },
   {
@@ -4604,7 +5134,16 @@
       "risk": "",
       "checked": "2026-12-12"
     },
-    "affiliation": "Marriott International 管理；預計2032加入 The Luxury Collection"
+    "affiliation": "Marriott International 管理；預計2032加入 The Luxury Collection",
+    "adminArea1": "Bangkok",
+    "adminArea1Zh": "曼谷",
+    "adminArea1Type": "Special administrative area",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "曼谷"
+    }
   },
   {
     "id": "LHI-ASIA-00061",
@@ -4672,6 +5211,18 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Bali",
+    "adminArea1Zh": "峇里省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [
+      "峇里島",
+      "巴厘島"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "峇里島"
     }
   },
   {
@@ -4741,6 +5292,18 @@
       "progress": "",
       "risk": "",
       "checked": "2026-12-12"
+    },
+    "adminArea1": "Bali",
+    "adminArea1Zh": "峇里省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [
+      "峇里島",
+      "巴厘島"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "烏布"
     }
   },
   {
@@ -4837,7 +5400,8 @@
     "affiliation": "IHG Vignette Collection",
     "formerName": "Holiday Inn Singapore Orchard City Centre",
     "formerSource": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-and-harilela-group-announce-the-haris-three-hotels-will-join-luxury-collection-brand-vignette-collection",
-    "formerNameVerified": true
+    "formerNameVerified": true,
+    "locationVerification": "NOT_APPLICABLE"
   },
   {
     "id": "LHI-ASIA-00064",
@@ -4917,7 +5481,19 @@
       "risk": "",
       "checked": "2026-12-12"
     },
-    "affiliation": "Relais & Châteaux"
+    "affiliation": "Relais & Châteaux",
+    "adminArea1": "Bali",
+    "adminArea1Zh": "峇里省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [
+      "峇里島",
+      "巴厘島"
+    ],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "峇里島 Taro"
+    }
   },
   {
     "id": "LHI-ASIA-00065",
@@ -4992,7 +5568,16 @@
       "risk": "",
       "checked": "2026-12-12"
     },
-    "affiliation": "Relais & Châteaux"
+    "affiliation": "Relais & Châteaux",
+    "adminArea1": "Ladakh",
+    "adminArea1Zh": "拉達克",
+    "adminArea1Type": "Union territory",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "拉達克努布拉山谷"
+    }
   },
   {
     "id": "LHI-ASIA-00066",
@@ -5044,7 +5629,16 @@
         "reason": "使用者提供線索；開發商簽約及年報支持，長期追蹤"
       }
     ],
-    "legacy": null
+    "legacy": null,
+    "adminArea1": "Bangkok",
+    "adminArea1Zh": "曼谷",
+    "adminArea1Type": "Special administrative area",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "曼谷"
+    }
   },
   {
     "id": "LHI-ASIA-00067",
@@ -5085,7 +5679,16 @@
         "reason": "品牌官方開發名單"
       }
     ],
-    "legacy": null
+    "legacy": null,
+    "adminArea1": "Shaanxi",
+    "adminArea1Zh": "陝西省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "西安"
+    }
   },
   {
     "id": "LHI-ASIA-00068",
@@ -5126,7 +5729,16 @@
         "reason": "品牌官方開發名單"
       }
     ],
-    "legacy": null
+    "legacy": null,
+    "adminArea1": "Shandong",
+    "adminArea1Zh": "山東省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "濟南"
+    }
   },
   {
     "id": "LHI-ASIA-00069",
@@ -5167,6 +5779,15 @@
         "reason": "品牌官方開發名單"
       }
     ],
-    "legacy": null
+    "legacy": null,
+    "adminArea1": "Zhejiang",
+    "adminArea1Zh": "浙江省",
+    "adminArea1Type": "Province",
+    "adminArea1Aliases": [],
+    "locationVerification": "LOCALITY_MAPPING",
+    "locationSource": {
+      "method": "EXISTING_LOCALITY",
+      "locality": "寧波"
+    }
   }
 ]
