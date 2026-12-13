@@ -65,15 +65,15 @@
       "Andaz",
       "2027",
       "未定",
-      "https://thenewgrand.com/most-anticipated/2027/",
+      "https://newsroom.hyatt.com/102725-Hyatt-Announces-Plans-for-Andaz-Hiroshima",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
     "links": [],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-11",
+    "checked": "2026-12-13",
     "adminDivision1": "廣島縣"
   },
   {
@@ -84,15 +84,15 @@
       "Alila",
       "2028",
       "未定",
-      "https://thenewgrand.com/most-anticipated/2028/",
+      "https://newsroom.hyatt.com/Introducing_Alila_Sengokuhara_Hakone_A_Mindful_Mountain_Retreat_for_Japans_Onsen_Country",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
     "links": [],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-11",
+    "checked": "2026-12-13",
     "adminDivision1": "神奈川縣"
   },
   {
@@ -196,17 +196,22 @@
       "日本",
       "直島",
       "Mandarin Oriental",
-      "2027",
-      "預計",
-      "https://www.thenewstays.com/journal/new-hotels-asia-2027/",
+      "2028",
+      "目標春季 · 22間",
+      "https://www.smop.co.jp/",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
-    "risk": "",
-    "checked": "2026-12-12",
+    "links": [
+      [
+        "延期報導",
+        "https://www.ohk.co.jp/ohknews/20260731-00000006/"
+      ]
+    ],
+    "progress": "2026-07-31 開發方說明原2027夏季計畫延期，目標2028年",
+    "risk": "DELAYED",
+    "checked": "2026-12-13",
     "adminDivision1": "香川縣"
   },
   {
@@ -236,15 +241,39 @@
       "TRUNK",
       "2027",
       "9月17日 · 107間",
-      "https://www.ttgasia.com/page/44/?p=docs_sitemap",
+      "https://wedding-sapporo-fair.trunk-hotel.com/plan",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
     "links": [],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "adminDivision1": "北海道"
+  },
+  {
+    "row": [
+      "Mandarin Oriental Setouchi at Takamatsu",
+      "日本",
+      "高松",
+      "Mandarin Oriental",
+      "2028",
+      "目標春季 · 92間",
+      "https://www.smop.co.jp/",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "延期報導",
+        "https://www.ohk.co.jp/ohknews/20260731-00000006/"
+      ]
+    ],
+    "progress": "2026-07-31 開發方說明原2027夏季計畫延期，目標2028年",
+    "risk": "DELAYED",
+    "checked": "2026-12-13",
+    "adminDivision1": "香川縣"
   }
 ]
