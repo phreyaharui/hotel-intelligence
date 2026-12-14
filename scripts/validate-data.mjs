@@ -19,8 +19,8 @@ console.log(JSON.stringify({active:active.length,archived:rows.length-active.len
 
 // Brand taxonomy regression: execute production classifier without network or browser.
 const stubDocument={getElementById:()=>({add(){},addEventListener(){}})};
-const guideScript=read('brands.js').replace(/load\\(\\);\\s*$/,'');
-const classifier=new Function('document','Option',guideScript+'\\nreturn {brandMarket,brandTypes};')(stubDocument,function(){});
+const guideScript=read('brands.js').trimEnd().replace(/load\(\);$/,'');
+const classifier=new Function('document','Option',guideScript+String.fromCharCode(10)+'return {brandMarket,brandTypes};')(stubDocument,function(){});
 const byName=name=>{const b=brands.find(b=>b.name===name);assert(b,'Missing fixture '+name);return b;};
 for(const [name,tag,want] of [["Cassia","apartment",true],["Cassia","aparthotel",false],["STORYLINE","apartment",false],["STORYLINE","aparthotel",true],["Adagio","aparthotel",true],["Adagio","apartment",false],["The Sebel","apartment",true],["The Sebel","aparthotel",true],["Arena Hotels & Apartments","self-catering",true],["Arena Hotels & Apartments","apartment",false],["Murwab Hotel Group","resort",false],["Policy","lifestyle",false],["Hyatt Vacation Club","club",true],["Shilla Monogram","full",true],["Shilla Stay","select",true]]) assert.equal(classifier.brandTypes(byName(name)).includes(tag),want,'Brand product tag '+name+' / '+tag);
 for(const b of brands){if(b.editorialMarketTier==='Ultra Luxury'){assert(b.editorialMarketEvidence,'Missing editorial evidence '+b.name);assert.equal(classifier.brandMarket(b).key,'ultra');}if(b.recordKind==='operatingPlatform')assert.equal(classifier.brandTypes(b).length,0);}
