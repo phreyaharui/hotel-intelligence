@@ -617,8 +617,8 @@
           "tier": "奢華",
           "category": "luxury",
           "originalSegment": "奢華",
-          "description": "品牌始於一九八八年在泰國普吉島開幕的安縵普瑞，以安靜私密的住宿環境、低調設計與地方文化為核心。其旅宿由海濱及自然度假目的地逐步拓展至東京、紐約等城市，並延伸至住宅及生活風格領域。",
-          "source": "https://www.aman.com/",
+          "description": "安縵（Aman）由 Adrian Zecha 開創，1988年首間度假村 Amanpuri 在泰國普吉島開幕，名稱意指和平之地。品牌以小型、私密的住宿空間、低調服務及融入當地建築與自然環境的設計，建立有別於大型奢華度假村的發展路線。1989年峇里島 Amandari 延續村落式旅宿概念；1997年開幕的 Amanjiwo 以婆羅浮屠周邊歷史景觀為背景。2004年不丹 Amankora 開始營運，其五座旅宿串聯不同山谷，使旅客得以深入探索當地文化。2018年上海 Amanyangyun 則透過移建明清古宅與香樟樹，呈現文化資產保存與當代度假空間的結合。2014年 Aman Tokyo 開幕，首次將其隱逸式住宿理念帶入高密度都市；2022年 Aman New York 延續城市旅宿路線。Vlad Doronin 自2014年起領導集團，品牌亦拓展住宅與生活風格事業，但始終應與同集團較重視社交互動的 Janu 分別理解。",
+          "source": "https://www.aman.com/about-us",
           "aliases": [],
           "countryCode": "TH",
           "country": "泰國"
@@ -651,10 +651,22 @@
       ],
       "history": [
         {
+          "year": 1988,
+          "type": "brand_launch",
+          "description": "泰國普吉島 Amanpuri 開幕，建立 Aman 度假旅宿模式。",
+          "source": "https://www.aman.com/about-us"
+        },
+        {
           "year": 2014,
           "type": "acquisition",
           "description": "Vlad Doronin 取得 Aman，並開始領導集團。",
           "source": "https://www.aman.com/leadership"
+        },
+        {
+          "year": 2014,
+          "type": "expansion",
+          "description": "Aman Tokyo 開幕，成為品牌首間都市型飯店。",
+          "source": "https://www.aman.com/stories/aman-tokyo-a-timeless-beacon"
         },
         {
           "year": 2015,
@@ -839,14 +851,32 @@
           "tier": "奢華",
           "category": "luxury",
           "originalSegment": "奢華",
-          "description": "四季酒店始於一九六一年多倫多的一間汽車旅館，逐步發展為國際奢華住宿品牌。其核心在於細緻且一致的待客服務，旗下城市飯店及度假村結合地方環境與設計，並提供住宅和其他高端旅行體驗。",
-          "source": "https://www.fourseasons.com/",
+          "description": "四季酒店（Four Seasons）由加拿大建築背景的 Isadore Sharp 於1960年創立公司，1961年在多倫多開設首間125間客房的汽車旅館。1970年倫敦 Inn on the Park（今日 Four Seasons Hotel London at Park Lane）開幕，將居家般舒適、全天候客房餐飲與個人化服務融入奢華飯店，成為品牌發展方向的重要轉捩點。四季的企業文化以 Golden Rule 為核心，強調以期待自己被對待的方式對待客人與同事。1980年代集團逐步由持有並營運物業轉向專業酒店管理，1985年在波士頓引入品牌住宅。1990年夏威夷茂宜島首間熱帶度假村開幕，1992年藉收購 Regent International Hotels 擴大亞洲市場；1993年米蘭四季以歷史修道院改造，開啟歷史建築再利用的發展路線。2006年開幕的泰國金三角帳篷營地亦展現其自然旅宿的多元化。2022年 Cascade Investment 關聯企業完成取得多數股權。品牌以飯店管理、服務文化與住宅事業發展全球版圖，管理合約並不等於飯店產權。",
+          "source": "https://www.fourseasons.com/about_four_seasons/",
           "aliases": [],
           "countryCode": "CA",
           "country": "加拿大"
         }
       ],
       "history": [
+        {
+          "year": 1960,
+          "type": "founding",
+          "description": "Isadore Sharp 在加拿大創立公司，翌年於多倫多開設首間飯店。",
+          "source": "https://press.fourseasons.com/corporate-bios/isadore-sharp.html"
+        },
+        {
+          "year": 1985,
+          "type": "expansion",
+          "description": "波士頓四季引入品牌住宅，拓展飯店管理以外的住宅服務。",
+          "source": "https://www.fourseasons.com/about_four_seasons/four_seasons_history/1980_to_1989/"
+        },
+        {
+          "year": 1992,
+          "type": "acquisition",
+          "description": "收購 Regent International Hotels，擴大亞洲等地酒店管理業務；此為當年交易，非現今 Regent 品牌歸屬。",
+          "source": "https://www.fourseasons.com/about_four_seasons/four_seasons_history/1990_to_1999/"
+        },
         {
           "year": 2022,
           "date": "2022-01-04",
@@ -2214,14 +2244,32 @@
           "tier": "奢華",
           "category": "luxury",
           "originalSegment": "奢華",
-          "description": "文華東方的品牌歷史結合香港文華酒店與曼谷東方酒店兩大傳統，前者代表現代都市飯店精神，後者承襲泰國悠久的待客文化。各地飯店融合地方工藝、設計與服務理念，形成兼具亞洲文化背景及國際奢華定位的住宿體系。",
-          "source": "https://www.mandarinoriental.com/",
+          "description": "文華東方（Mandarin Oriental）承襲兩間亞洲地標飯店的歷史：1876年創立於曼谷昭披耶河畔的 The Oriental，以及1963年開幕、位於香港中環的 The Mandarin。前者以歷史河岸旅宿及 Authors’ Lounge 的文藝傳統聞名，後者代表香港戰後現代化都市飯店的發展。1974年集團取得曼谷東方酒店部分股權，1985年統一品牌名稱與扇形識別，將兩地的待客傳統整合為國際品牌。各館以結合所在城市的設計、工藝和飲食文化為特色；扇形標誌亦可依物業呈現不同地方藝術。2000年推出以名人與扇子雙關為主題的 Fans 品牌宣傳，延續其文化識別。品牌由香港與曼谷拓展至歐美城市及度假村，餐飲、水療及個人化服務皆為住宿體驗的重要部分。2026年怡和旗下 Jardine Strategic 完成剩餘股權收購；集團股權與個別飯店產權、經營權仍須分別理解。",
+          "source": "https://www.mandarinoriental.com/en/our-company/our-history",
           "aliases": [],
           "countryCode": "HK",
           "country": "香港"
         }
       ],
       "history": [
+        {
+          "year": 1963,
+          "type": "brand_launch",
+          "description": "香港 The Mandarin 開幕，成為文華東方集團的原始旗艦。",
+          "source": "https://www.mandarinoriental.com/en/our-company/our-history"
+        },
+        {
+          "year": 1974,
+          "type": "acquisition",
+          "description": "取得曼谷 The Oriental 部分股權，建立香港與曼谷雙旗艦體系。",
+          "source": "https://www.mandarinoriental.com/en/our-company/our-history"
+        },
+        {
+          "year": 1985,
+          "type": "rebranding",
+          "description": "統一文華東方名稱及扇形品牌識別，結合香港與曼谷兩間旗艦的文化傳承。",
+          "source": "https://press.mandarinoriental.com/new-visual-id/?lang=eng"
+        },
         {
           "year": 2026,
           "type": "acquisition",
@@ -3156,14 +3204,20 @@
           "tier": "奢華",
           "category": "luxury",
           "originalSegment": "Ultra-luxury",
-          "description": "瑰麗酒店品牌於一九七九年創立，以達拉斯一座歷史宅邸改建的餐廳與飯店為發展起點。其住宿理念強調地方感，透過建築、文化與住宅式空間呈現各地特色，旗下既有歷史地標飯店，也有現代城市旅宿與度假村。",
-          "source": "https://www.rosewoodhotelgroup.com/",
+          "description": "瑰麗酒店（Rosewood）的品牌歷史始於1979年美國德州達拉斯的事業發展，1980年由1925年建成的歷史宅邸改建為 Rosewood Mansion on Turtle Creek，奠定住宅式奢華旅宿的概念。品牌以 A Sense of Place® 為理念，讓每間飯店透過建築、室內設計、地方文化與服務方式展現其所在城市或自然環境的特色，而非以完全統一的建築風格複製各館。2000年收購並管理紐約上東區地標 The Carlyle；2017年巴黎 Hôtel de Crillon 經四年修復後重新營業，由建築師、設計師與工藝職人共同重新詮釋歷史建築。2019年香港瑰麗於尖沙咀 Victoria Dockside 開幕，呈現住宅式設計、當代都市文化及 Asaya 身心健康概念。企業層面上，2011年香港 New World Hospitality 完成收購美國瑰麗酒店事業，2013年更名為 Rosewood Hotel Group，目前屬周大福企業體系。美國品牌起源與香港母集團背景須分別理解。",
+          "source": "https://m.rosewoodhotels.com/en/about/story",
           "aliases": [],
           "countryCode": "US",
           "country": "美國"
         }
       ],
       "history": [
+        {
+          "year": 1979,
+          "type": "founding",
+          "description": "Rosewood 品牌事業在美國達拉斯展開，1980年歷史宅邸改建的 Mansion on Turtle Creek 開業。",
+          "source": "https://m.rosewoodhotels.com/en/about/story"
+        },
         {
           "year": 2011,
           "date": "2011-07-29",
@@ -3176,6 +3230,12 @@
           "type": "rebranding",
           "description": "New World Hospitality 更名為 Rosewood Hotel Group。",
           "source": "https://www.ttgasia.com/2013/05/30/new-world-hospitality-changes-name-to-rosewood-hotel-group/"
+        },
+        {
+          "year": 2019,
+          "type": "expansion",
+          "description": "香港瑰麗酒店在 Victoria Dockside 開幕，成為品牌在香港的重要發展里程碑。",
+          "source": "https://www.rosewoodhotels.com/tc/hong-kong/media/press/2019/rosewood-hong-kong-opening-release"
         }
       ]
     },
