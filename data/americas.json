@@ -1198,17 +1198,30 @@
     "row": [
       "Six Senses Belize",
       "貝里斯",
-      "未定",
+      "Ambergris Caye",
       "Six Senses",
       "TBA",
       "未定",
       "https://www.sixsenses.com/en/corporate/media-center/press-releases/2026/six-senses-camo-korongo-announcement/",
       ""
     ],
-    "adminDivision1": "",
+    "adminDivision1": "貝里斯區",
     "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Official project announcement",
+        "https://www.sixsenses.com/en/corporate/media-center/press-releases/2021/six-senses-belize-announcement"
+      ],
+      [
+        "Official residences",
+        "https://www.sixsenses.com/en/residences/belize"
+      ],
+      [
+        "Administrative division",
+        "https://visitbelize.silvatech.bz/destinations/ambergris-caye"
+      ]
+    ],
     "progress": "官方開發資訊",
     "risk": "",
     "checked": "2026-12-13"
