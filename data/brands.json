@@ -6431,14 +6431,29 @@
         {
           "id": "LHI-BRD-00083",
           "name": "TRUNK",
-          "tier": "生活風格",
+          "tier": "生活風格（設計精品飯店）",
           "category": "lifestyle",
           "originalSegment": "精品生活風格",
           "description": "源自日本東京的精品生活風格住宿品牌，透過建築設計、地方創意合作及社區交流形成各間飯店的識別。公共空間與餐飲活動著重連結住客及所在地文化，並將城市生活與個別旅宿的設計理念融入住宿體驗。",
           "source": "https://www.trunk-base.com/en/about/",
           "aliases": [],
           "countryCode": "JP",
-          "country": "日本"
+          "country": "日本",
+          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，不推定價格帶或星級。",
+          "marketPosition": "Boutique lifestyle",
+          "accommodationType": "設計導向生活風格精品飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.trunk-base.com/en/about/",
+          "positioningSupportingSources": [
+            "https://www.trunk-base.com/en/about/",
+            "https://www.tgn.co.jp/business/hotel/"
+          ],
+          "categorySource": "https://www.trunk-base.com/en/about/",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "官方明確強調精品設計及生活風格；不以個別物業的奢華評價推定整個品牌價格級距。"
         }
       ],
       "history": [
@@ -8075,15 +8090,29 @@
         {
           "id": "LHI-BRD-00321",
           "name": "Zentis",
-          "tier": "生活風格",
-          "category": "lifestyle",
+          "tier": "高端（生活風格飯店）",
+          "category": "premium",
           "originalSegment": "",
-          "description": "禪提斯是日本皇宮酒店公司旗下的另一住宿品牌，官方目錄列有大阪堂島濱據點。品牌與集團皇宮酒店系列分別建立住宿風格，旅客可依目的地及需求選擇不同旅宿，個別飯店的服務設施與市場定位須依官方資料確認。",
+          "description": "日本皇宮酒店集團旗下高端生活風格品牌，首間 Zentis Osaka 於2020年在大阪開幕。以設計、地方文化與精選服務型住宿為核心，透過公共空間及餐飲提供具個性的城市旅宿體驗，與皇宮酒店旗艦奢華產品形成區隔。",
           "source": "https://www.palacehotel.co.jp/",
           "aliases": [],
-          "countryCode": null,
-          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
-          "country": "創立國家待確認"
+          "countryCode": "JP",
+          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，不推定價格帶或星級。",
+          "country": "日本",
+          "marketPosition": "Upscale lifestyle",
+          "accommodationType": "精選服務型生活風格飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://zentishotels.com/en/osaka/archive/202306274578/",
+          "positioningSupportingSources": [
+            "https://zentishotels.com/en/osaka/archive/202306274578/",
+            "https://zentishotels.com/en/osaka/archive/202007153579/"
+          ],
+          "categorySource": "https://zentishotels.com/en/osaka/archive/202306274578/",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "官方明確稱為Upscale Lifestyle，並定位精選服務型；日本大阪為首間飯店。"
         }
       ],
       "history": [
@@ -9271,7 +9300,7 @@
         {
           "id": "LHI-BRD-00358",
           "name": "The Prince Akatoki",
-          "tier": "奢華",
+          "tier": "奢華（精品都市飯店）",
           "category": "luxury",
           "originalSegment": "依官方品牌及產品介紹",
           "description": "以日本待客文化為靈感的國際奢華品牌，透過寧靜空間、精緻服務及日本美學，讓旅客在海外城市亦能體驗日式款待。由西武王子海外營運體系發展，與日本境內 The Prince 旗艦品牌具不同產品識別。",
@@ -9279,9 +9308,21 @@
           "aliases": [],
           "countryCode": null,
           "country": "創立國家待確認",
-          "categorySource": "https://www.seibuprince.com/brands",
-          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
-          "categoryCheckedAt": "2026-12-14"
+          "categorySource": "https://www.seibuprince.com/brands/the-prince-akatoki",
+          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，不推定價格帶或星級。",
+          "categoryCheckedAt": "2026-12-14",
+          "marketPosition": "Luxury",
+          "accommodationType": "日式奢華都市飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.seibuprince.com/brands/the-prince-akatoki",
+          "positioningSupportingSources": [
+            "https://www.seibuprince.com/brands/the-prince-akatoki",
+            "https://www.princehotels.com/blog/about-us/"
+          ],
+          "positioningNote": "官方明確定位奢華；首間倫敦飯店的五星不等於品牌整體星級。創立國家暫不變更。"
         },
         {
           "id": "LHI-BRD-00359",
@@ -9435,7 +9476,7 @@
         {
           "id": "LHI-BRD-00365",
           "name": "Policy",
-          "tier": "定位待確認",
+          "tier": "定位待確認（歷史資料：生活風格）",
           "category": "other",
           "originalSegment": "依官方品牌及產品介紹",
           "description": "西武王子官方公司介紹仍列 Policy 為海外營運體系品牌，但目前品牌訂房總覽未明確呈現其可預訂物業。保留官方企業品牌記載，實際營運狀態、品牌定位及創立地待進一步查證，不據此判定已有營業飯店或品牌已停止發展。",
@@ -9444,8 +9485,21 @@
           "countryCode": null,
           "country": "創立國家待確認",
           "categorySource": "https://www.princehotels.com/blog/about-us/",
-          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
-          "categoryCheckedAt": "2026-12-14"
+          "categoryBasis": "現行官方品牌歸屬已核；歷史定位僅有索引線索，現行市場級距待確認。",
+          "categoryCheckedAt": "2026-12-14",
+          "marketPosition": "Lifestyle（歷史定位，待複核）",
+          "accommodationType": "生活風格飯店（歷史規劃）",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.princehotels.com/blog/about-us/",
+          "positioningSupportingSources": [
+            "https://www.princehotels.com/blog/about-us/",
+            "https://www.staywellgroup.com/wp-content/uploads/2022/12/Staywell-Corporate-Overview_Online.pdf",
+            "https://www.seibuprince.com/terms"
+          ],
+          "positioningNote": "StayWell 2022企業簡介搜尋索引列為Lifestyle；PDF直接開啟及截圖失敗，故僅作歷史索引線索。現行官方公司介紹仍列品牌，現行定位、開業據點及營運狀態未確認；保留待確認分類。"
         }
       ],
       "history": [
