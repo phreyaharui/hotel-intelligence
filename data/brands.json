@@ -4751,6 +4751,42 @@
           "categoryBasis": "本站編輯分類，非官方星級。"
         }
       ]
+    },
+    {
+      "id": "LHI-GRP-00072",
+      "name": "Mitsui Fudosan Group",
+      "zh": "三井不動產集團",
+      "country": "日本",
+      "countryCode": "JP",
+      "description": "三井不動產為日本不動產開發及營運企業，旗下飯店及度假村事業透過不同管理公司營運。Mitsui Fudosan Resort Management 負責頂級奢華旅宿體系，HOTEL THE MITSUI 為集團自主發展的品牌，2020年於京都推出首間飯店，2026年擴展至箱根。集團亦參與國際飯店品牌開發及營運，相關合作不等同於持有該國際品牌。",
+      "source": "https://www.mitsuifudosan.co.jp/english/business/organization/hotelresort/",
+      "brands": [
+        {
+          "id": "LHI-BRD-00338",
+          "name": "HOTEL THE MITSUI",
+          "tier": "奢華",
+          "category": "luxury",
+          "description": "三井不動產集團自主發展的頂級奢華飯店品牌，以日本之美為核心，結合地方歷史、傳統工藝、建築、料理與細緻款待。首間京都飯店於2020年11月3日開幕，第二間箱根飯店預定2026年12月15日開幕。京都單館與萬豪 Luxury Collection 的合作不代表品牌本身隸屬萬豪。",
+          "source": "https://www.mitsuifudosan.co.jp/english/corporate/news/2026/0713_01/",
+          "aliases": [],
+          "countryCode": "JP",
+          "country": "日本",
+          "categoryBasis": "三井不動產官方定位為集團最高級奢華飯店品牌。"
+        }
+      ],
+      "subgroups": [
+        {
+          "id": "LHI-SUB-MITSUI-RESORT",
+          "name": "Mitsui Fudosan Resort Management",
+          "countryCode": "JP",
+          "relationship": "subsidiary",
+          "description": "三井不動產旗下飯店及度假村營運公司，負責 HOTEL THE MITSUI 等奢華飯店事業；國際品牌合作不等同品牌所有權。",
+          "brandIds": [
+            "LHI-BRD-00338"
+          ],
+          "source": "https://www.mitsuifudosan.co.jp/english/corporate/news/2026/0713_01/"
+        }
+      ]
     }
   ],
   "alliances": [
