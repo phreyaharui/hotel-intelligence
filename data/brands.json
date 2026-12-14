@@ -5488,7 +5488,7 @@
         {
           "id": "LHI-BRD-00326",
           "name": "Okura Heritage",
-          "tier": "奢華",
+          "tier": "奢華（日式精品飯店）",
           "category": "luxury",
           "originalSegment": "Okura Hotels & Resorts",
           "description": "大倉旗下獨立奢華品牌，以日本待客文化及傳統美學為品牌背景，與 Okura Prestige 及 Hotel Okura 並列於官方大倉酒店與度假村系列。",
@@ -5496,12 +5496,25 @@
           "aliases": [],
           "countryCode": "JP",
           "country": "日本",
-          "categoryBasis": "本站編輯分類，非官方星級；品牌歸屬依大倉官方七品牌架構。"
+          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "marketPosition": "Luxury",
+          "accommodationType": "奢華日式飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://theokuratokyo.jp/en",
+          "positioningSupportingSources": [
+            "https://theokuratokyo.jp/en"
+          ],
+          "categorySource": "https://theokuratokyo.jp/en",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "東京旗艦官方明確定位奢華，未將STR Okura整體級距轉移至Heritage。"
         },
         {
           "id": "LHI-BRD-00327",
           "name": "Okura Prestige",
-          "tier": "奢華",
+          "tier": "奢華（都市飯店）",
           "category": "luxury",
           "originalSegment": "Okura Hotels & Resorts",
           "description": "大倉旗下奢華酒店品牌，結合日本式服務與國際城市住宿體驗，官方酒店目錄列有台北及曼谷據點，與 Heritage 同屬大倉系列。",
@@ -5509,27 +5522,54 @@
           "aliases": [],
           "countryCode": "JP",
           "country": "日本",
-          "categoryBasis": "本站編輯分類，非官方星級；品牌歸屬依大倉官方七品牌架構。"
+          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "marketPosition": "Luxury",
+          "accommodationType": "奢華都市飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://theokuratokyo.jp/en",
+          "positioningSupportingSources": [
+            "https://theokuratokyo.jp/en",
+            "https://okura.com/our-brands/"
+          ],
+          "categorySource": "https://theokuratokyo.jp/en",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "東京旗艦官方明確定位奢華，未將STR Okura整體級距轉移至Prestige。"
         },
         {
           "id": "LHI-BRD-00055",
           "name": "Hotel Okura",
-          "tier": "奢華",
-          "category": "luxury",
+          "tier": "高階高端（完整服務型）",
+          "category": "premium",
           "originalSegment": "Okura Hotels & Resorts",
-          "description": "大倉酒店與度假村旗下經典品牌，延續日本式住宿、餐飲及服務理念，官方目錄涵蓋京都、神戶、福岡及阿姆斯特丹等城市。",
+          "description": "大倉酒店與度假村旗下經典品牌，延續日本式住宿、餐飲及服務理念，官方目錄涵蓋京都、神戶、福岡及阿姆斯特丹等城市。 STR 的 Okura 品牌整體為 Upper Upscale；Heritage 與 Prestige 的個別奢華定位另列，不能據此判定所有大倉飯店為同一等級。",
           "source": "https://www.okura.com/jp/news/pdf/240523.pdf",
           "aliases": [
             "Okura"
           ],
           "countryCode": "JP",
           "country": "日本",
-          "categoryBasis": "本站編輯分類，非官方星級；品牌歸屬依大倉官方七品牌架構。"
+          "categoryBasis": "CoStar STR 2026年2月級距（全球品牌平均每日房價）；住宿類型依官方資料，非個別飯店星級。",
+          "marketPosition": null,
+          "accommodationType": "完整服務型商務及觀光飯店",
+          "chainScale": "Upper Upscale",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "STR Okura 品牌列，未分 Heritage/Prestige",
+          "positioningSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "positioningSupportingSources": [
+            "https://okura.com/our-brands/"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "STR僅列Okura整體；本站一般Hotel Okura依此作參考，並非獨立子系列級距。"
         },
         {
           "id": "LHI-BRD-00328",
           "name": "Grand Nikko",
-          "tier": "高端",
+          "tier": "高端（完整服務型，編輯分類）",
           "category": "premium",
           "originalSegment": "Nikko Hotels International",
           "description": "日航酒店國際連鎖旗下獨立品牌，官方住宿目錄包括東京台場、東京灣舞濱及淡路島等據點，涵蓋都市及度假住宿。",
@@ -5537,12 +5577,25 @@
           "aliases": [],
           "countryCode": "JP",
           "country": "日本",
-          "categoryBasis": "本站編輯分類，非官方星級；品牌歸屬依大倉官方七品牌架構。"
+          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "marketPosition": null,
+          "accommodationType": "完整服務型飯店及度假住宿",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://okura.com/our-brands/",
+          "positioningSupportingSources": [
+            "https://okura.com/our-brands/"
+          ],
+          "categorySource": "https://okura.com/our-brands/",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": ""
         },
         {
           "id": "LHI-BRD-00284",
           "name": "Hotel Nikko",
-          "tier": "高端",
+          "tier": "高階高端（完整服務型）",
           "category": "premium",
           "originalSegment": "Nikko Hotels International",
           "description": "日航酒店國際連鎖旗下核心酒店品牌，住宿網絡涵蓋日本及海外城市，提供商務與休閒住宿；系列名稱不等於單一酒店品牌。",
@@ -5552,20 +5605,47 @@
           ],
           "countryCode": "JP",
           "country": "日本",
-          "categoryBasis": "本站編輯分類，非官方星級；品牌歸屬依大倉官方七品牌架構。"
+          "categoryBasis": "CoStar STR 2026年2月級距（全球品牌平均每日房價）；住宿類型依官方資料，非個別飯店星級。",
+          "marketPosition": null,
+          "accommodationType": "完整服務型商務及觀光飯店",
+          "chainScale": "Upper Upscale",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "positioningSupportingSources": [
+            "https://okura.com/our-brands/"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": ""
         },
         {
           "id": "LHI-BRD-00329",
           "name": "Nikko Style",
-          "tier": "生活風格",
-          "category": "lifestyle",
+          "tier": "高端（生活風格）",
+          "category": "premium",
           "originalSegment": "Nikko Hotels International",
           "description": "日航酒店國際連鎖旗下生活風格酒店品牌，官方住宿目錄包括名古屋及二世谷花園據點，與 Grand Nikko 及 Hotel Nikko 分列。",
           "source": "https://www.okura.com/jp/news/pdf/240523.pdf",
           "aliases": [],
           "countryCode": "JP",
           "country": "日本",
-          "categoryBasis": "本站編輯分類，非官方星級；品牌歸屬依大倉官方七品牌架構。"
+          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "marketPosition": "Upmarket lifestyle",
+          "accommodationType": "高端生活風格飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://okura.com/corporate/history/",
+          "positioningSupportingSources": [
+            "https://okura.com/corporate/history/",
+            "https://okura.com/our-brands/"
+          ],
+          "categorySource": "https://okura.com/corporate/history/",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "官方企業沿革明確描述 upmarket lifestyle；未確認獨立STR級距。"
         },
         {
           "id": "LHI-BRD-00285",
@@ -5761,79 +5841,159 @@
         {
           "id": "LHI-BRD-00255",
           "name": "BEB",
-          "tier": "生活風格",
+          "tier": "生活風格（級距待確認）",
           "category": "lifestyle",
           "originalSegment": "休閒住宿",
           "description": "以朋友結伴旅行及輕鬆自在的住宿方式為主題的品牌，與傳統正式飯店服務形成區別。公共空間著重交流與休閒，旅客可以依自己的步調安排活動，適合希望與同行者共享時間、享受彈性旅行體驗的客群。",
           "source": "https://hoshinoresorts.com/en/brands/",
           "aliases": [],
           "countryCode": "JP",
-          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
-          "country": "日本"
+          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "country": "日本",
+          "marketPosition": "Free-spirited hotel",
+          "accommodationType": "朋友結伴休閒及生活風格飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://hoshinoresorts.com/en/aboutus/",
+          "positioningSupportingSources": [
+            "https://hoshinoresorts.com/en/aboutus/"
+          ],
+          "categorySource": "https://hoshinoresorts.com/en/aboutus/",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": ""
         },
         {
           "id": "LHI-BRD-00034",
           "name": "HOSHINOYA",
-          "tier": "奢華",
+          "tier": "奢華（奢華旅宿）",
           "category": "luxury",
           "originalSegment": "奢華旅宿",
           "description": "星野集團的奢華旅宿品牌，從日本輕井澤發展而來，將所在地的自然環境、歷史及生活文化融入住宿設計。各地飯店保有不同的空間特色，服務與活動著重深入體驗目的地，而非複製統一的飯店形式。",
           "source": "https://hoshinoresorts.com/en/brands/",
           "aliases": [],
           "countryCode": "JP",
-          "country": "日本"
+          "country": "日本",
+          "marketPosition": "Luxury",
+          "accommodationType": "奢華飯店及度假旅宿",
+          "chainScale": "Luxury",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "positioningSupportingSources": [
+            "https://hoshinoresorts.com/en/aboutus/"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryBasis": "CoStar STR 2026年2月級距（全球品牌平均每日房價）；住宿類型依官方資料，非個別飯店星級。",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": ""
         },
         {
           "id": "LHI-BRD-00252",
           "name": "KAI",
-          "tier": "特殊住宿類型",
-          "category": "special",
+          "tier": "高端（日式溫泉旅館）",
+          "category": "premium",
           "originalSegment": "溫泉旅館",
           "description": "以日本溫泉旅館為基礎的住宿品牌，將傳統旅館文化與現代住宿舒適度結合。各館透過地方工藝、季節性會席料理、溫泉及在地文化活動呈現區域特色，適合希望深入了解日本不同地方生活方式的旅客。",
           "source": "https://hoshinoresorts.com/en/brands/",
           "aliases": [],
           "countryCode": "JP",
-          "categoryBasis": "依原始品牌介紹判定住宿類型，未重新查證。",
-          "country": "日本"
+          "categoryBasis": "CoStar STR 2026年2月級距（全球品牌平均每日房價）；住宿類型依官方資料，非個別飯店星級。",
+          "country": "日本",
+          "marketPosition": "Hot spring ryokan",
+          "accommodationType": "日式精品溫泉旅館",
+          "chainScale": "Upscale",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "positioningSupportingSources": [
+            "https://hoshinoresorts.com/en/brands/"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "STR級距是品牌平均房價分類；溫泉旅館及含餐方案不能直接與單純房價比較。"
         },
         {
           "id": "LHI-BRD-00256",
           "name": "LUCY",
-          "tier": "特殊住宿類型",
+          "tier": "山岳旅宿（級距待確認）",
           "category": "special",
           "originalSegment": "山岳旅宿",
           "description": "星野集團於二〇二五年公布的山岳住宿品牌，以改善登山旅客的住宿舒適度為出發點。品牌將山岳觀光與自然體驗結合，透過適合戶外活動的住宿環境，降低旅客探索山林時對傳統山屋住宿條件的顧慮。",
           "source": "https://hoshinoresorts.com/en/brands/",
           "aliases": [],
           "countryCode": "JP",
-          "categoryBasis": "依原始品牌介紹判定住宿類型，未重新查證。",
-          "country": "日本"
+          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "country": "日本",
+          "marketPosition": "Mountain hotel",
+          "accommodationType": "山岳旅宿",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://hoshinoresorts.com/en/aboutus/",
+          "positioningSupportingSources": [
+            "https://hoshinoresorts.com/en/aboutus/"
+          ],
+          "categorySource": "https://hoshinoresorts.com/en/aboutus/",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": ""
         },
         {
           "id": "LHI-BRD-00254",
           "name": "OMO",
-          "tier": "生活風格",
-          "category": "lifestyle",
+          "tier": "中階（都市觀光飯店）",
+          "category": "midscale",
           "originalSegment": "都市觀光飯店",
-          "description": "面向都市觀光旅客的飯店品牌，以探索住宿地點周邊的街區與地方生活為特色。飯店不只是休息場所，也作為認識城市的出發點，透過在地資訊及各館設計的導覽體驗，協助旅客發掘一般觀光路線之外的景點。",
+          "description": "面向都市觀光旅客的飯店品牌，以探索住宿地點周邊的街區與地方生活為特色。飯店不只是休息場所，也作為認識城市的出發點，透過在地資訊及各館設計的導覽體驗，協助旅客發掘一般觀光路線之外的景點。 官方數字及圖示區分服務類型：OMO1 膠囊飯店、OMO3 基本住宿型飯店、OMO5 精品飯店、OMO7 完整服務型飯店，另有機場飯店類型；並非星級。STR 的 Midscale 是 OMO 整體級距，不代表各系列均為同級。",
           "source": "https://hoshinoresorts.com/en/brands/",
           "aliases": [],
           "countryCode": "JP",
-          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
-          "country": "日本"
+          "categoryBasis": "CoStar STR 2026年2月級距（全球品牌平均每日房價）；住宿類型依官方資料，非個別飯店星級。",
+          "country": "日本",
+          "marketPosition": "City tourism hotel",
+          "accommodationType": "都市觀光飯店",
+          "chainScale": "Midscale",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "OMO整體，未按數字子系列分列",
+          "positioningSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "positioningSupportingSources": [
+            "https://hoshinoresorts.com/zh_tw/brands/omo/",
+            "https://hoshinoresorts.com/en/brands/"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": ""
         },
         {
           "id": "LHI-BRD-00253",
           "name": "RISONARE",
-          "tier": "特殊住宿類型",
+          "tier": "特色度假村（級距待確認）",
           "category": "special",
           "originalSegment": "度假飯店",
           "description": "星野集團以地方飲食文化為核心的度假飯店品牌，藉由各地自然景觀及當地食材發展住宿體驗。品牌著重在度假期間探索目的地，透過餐飲及依各館環境規劃的活動，呈現不同地區的風土與休閒特色。",
           "source": "https://hoshinoresorts.com/en/brands/",
           "aliases": [],
           "countryCode": "JP",
-          "categoryBasis": "依原始品牌介紹判定住宿類型，未重新查證。",
-          "country": "日本"
+          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "country": "日本",
+          "marketPosition": "Countryside resort hotel",
+          "accommodationType": "以地方飲食文化為特色的度假村",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://hoshinoresorts.com/en/brands/",
+          "positioningSupportingSources": [
+            "https://hoshinoresorts.com/en/brands/"
+          ],
+          "categorySource": "https://hoshinoresorts.com/en/brands/",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "官方度假型態已核對；未確認獨立STR級距。"
         }
       ],
       "history": [
@@ -6245,7 +6405,7 @@
         {
           "id": "LHI-BRD-00260",
           "name": "GENTLE",
-          "tier": "生活風格",
+          "tier": "生活風格（級距待確認）",
           "category": "lifestyle",
           "originalSegment": "",
           "description": "日本T&G在TRUNK之後推出的生活風格酒店品牌，以感官探索與安靜休憩之間的平衡為住宿設計核心。首館THE GENTLE KAMAKURA於2026年12月8日開放預訂，官方預定2027年2月28日試營運、4月17日正式開幕。",
@@ -6253,9 +6413,20 @@
           "aliases": [],
           "countryCode": null,
           "categorySource": "https://www.tgn.co.jp/news/post/603/",
-          "categoryBasis": "官方2026年12月8日新聞稿明確稱生活風格酒店。；本站編輯分類，非官方星級。",
+          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
           "categoryCheckedAt": "2026-12-14",
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Lifestyle",
+          "accommodationType": "生活風格飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.tgn.co.jp/news/post/603/",
+          "positioningSupportingSources": [
+            "https://www.tgn.co.jp/news/post/603/"
+          ],
+          "positioningNote": "2027年2月28日試營運、4月17日正式開幕；未開幕品牌不推定STR實績級距。"
         },
         {
           "id": "LHI-BRD-00083",
@@ -7030,38 +7201,81 @@
         {
           "id": "LHI-BRD-00288",
           "name": "Shilla Monogram",
-          "tier": "生活風格",
+          "tier": "生活風格（級距待確認）",
           "category": "lifestyle",
           "originalSegment": "Lifestyle",
           "description": "新羅莫諾格蘭是集團以地方文化與生活風格為重點的住宿品牌，將新羅的待客傳統與各目的地特色結合。透過個別旅宿的空間及服務呈現所在地文化，與集團旗艦高端住宿及精選商務住宿系列形成區隔。",
           "source": "https://www.shillahotels.com/en/shillahotels/hub/footer/inquires/hotelDevelopment.do",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Lifestyle",
+          "accommodationType": "生活風格精品飯店及度假住宿",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.shillahotels.com/en/shillahotels/hub/brand/index.do",
+          "positioningSupportingSources": [
+            "https://www.shillahotels.com/en/shillahotels/hub/brand/index.do"
+          ],
+          "categorySource": "https://www.shillahotels.com/en/shillahotels/hub/brand/index.do",
+          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": ""
         },
         {
           "id": "LHI-BRD-00287",
           "name": "Shilla Stay",
-          "tier": "高端",
+          "tier": "高端（商務及觀光）",
           "category": "premium",
           "originalSegment": "Premium business",
-          "description": "新羅舒泰以較實惠的住宿價格提供承襲新羅品牌價值的商務住宿選擇，重視實用性與具現代感的旅行體驗。品牌與集團旗艦奢華住宿及生活風格系列採取不同市場定位，面向一般商務及休閒旅行需求。",
+          "description": "新羅舒泰以較實惠的住宿價格提供承襲新羅品牌價值的商務住宿選擇，重視實用性與具現代感的旅行體驗。品牌與集團旗艦奢華住宿及生活風格系列採取不同市場定位，面向一般商務及休閒旅行需求。 Shilla Stay Plus Ihotewoo 是位於濟州的休閒度假型延伸產品，官網仍列於 Shilla Stay 名下，不另推定獨立級距。",
           "source": "https://www.shillahotels.com/en/shillahotels/hub/footer/inquires/hotelDevelopment.do",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Premium business hotel",
+          "accommodationType": "商務及觀光飯店",
+          "chainScale": "Upscale",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "positioningSupportingSources": [
+            "https://www.shillahotels.com/en/shillahotels/hub/brand/index.do",
+            "https://www.shillahotels.com/en/shillastay/ihotewoo/introduction/about.do"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryBasis": "CoStar STR 2026年2月級距（全球品牌平均每日房價）；住宿類型依官方資料，非個別飯店星級。",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": ""
         },
         {
           "id": "LHI-BRD-00286",
           "name": "The Shilla",
-          "tier": "奢華",
+          "tier": "奢華（旗艦飯店）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "新羅是集團核心高端住宿品牌，亦為其他住宿系列的品牌價值及服務傳承基礎。旗下飯店面向重視精緻住宿體驗的旅客，與集團生活風格系列及較實惠的商務住宿系列形成不同定位，供旅客依旅行需求選擇。",
           "source": "https://www.shillahotels.com/en/shillahotels/hub/footer/inquires/hotelDevelopment.do",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Luxury",
+          "accommodationType": "旗艦奢華飯店及度假村",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.shillahotels.com/en/shillahotels/hub/brand/index.do",
+          "positioningSupportingSources": [
+            "https://www.shillahotels.com/en/shillahotels/hub/brand/index.do"
+          ],
+          "categorySource": "https://www.shillahotels.com/en/shillahotels/hub/brand/index.do",
+          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": ""
         }
       ],
       "history": [
@@ -7085,88 +7299,191 @@
         {
           "id": "LHI-BRD-00309",
           "name": "BREEV by LOTTE HOTELS",
-          "tier": "生活風格",
+          "tier": "生活風格（級距待確認）",
           "category": "lifestyle",
           "originalSegment": "Urban lifestyle",
           "description": "樂天於二〇二六年推出的都市生活風格住宿品牌，官方企業歷史列有光州首間據點的開幕紀錄。此系列與集團既有生活風格及商務住宿品牌分開記錄，其個別飯店的設施及服務內容仍依各館官方資料確認。",
           "source": "https://app.lottehotel.com/global/en/about-lottehotel/history",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Urban Lifestyle",
+          "accommodationType": "都市生活風格飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://app.lottehotel.com/global/en/about-lottehotel/history",
+          "positioningSupportingSources": [
+            "https://app.lottehotel.com/global/en/about-lottehotel/history",
+            "https://app.lottehotel.com/global/en/contact-information"
+          ],
+          "categorySource": "https://app.lottehotel.com/global/en/about-lottehotel/history",
+          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": ""
         },
         {
           "id": "LHI-BRD-00291",
           "name": "L7",
-          "tier": "生活風格",
-          "category": "lifestyle",
+          "tier": "高階高端（生活風格）",
+          "category": "premium",
           "originalSegment": "Lifestyle",
           "description": "樂天於二〇一六年推出的生活風格住宿品牌，透過具設計感的空間及交流場所回應現代城市旅行需求。據點由韓國延伸至越南與美國等市場，與集團的傳統全服務及商務住宿系列形成不同的旅行選擇。",
           "source": "https://app.lottehotel.com/global/en/about-lottehotel/history",
           "aliases": [],
           "countryCode": "KR",
-          "country": "南韓"
+          "country": "南韓",
+          "marketPosition": "Lifestyle",
+          "accommodationType": "都市生活風格飯店",
+          "chainScale": "Upper Upscale",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "positioningSupportingSources": [
+            "https://app.lottehotel.com/global/en/about-lottehotel/history",
+            "https://app.lottehotel.com/global/en/contact-information"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryBasis": "CoStar STR 2026年2月級距（全球品牌平均每日房價）；住宿類型依官方資料，非個別飯店星級。",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": ""
         },
         {
           "id": "LHI-BRD-00292",
           "name": "LOTTE City Hotel",
-          "tier": "中階",
-          "category": "midscale",
+          "tier": "高端（商務及觀光）",
+          "category": "premium",
           "originalSegment": "Business",
           "description": "樂天旗下著重城市商務住宿的酒店系列，於二十一世紀初開始發展，設有韓國及海外據點。品牌以便利住宿及現代客房服務回應商務旅行需求，與奢華及度假系列採取不同設施配置和市場定位。",
           "source": "https://app.lottehotel.com/global/en/about-lottehotel/history",
           "aliases": [],
           "countryCode": null,
-          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
-          "country": "創立國家待確認"
+          "categoryBasis": "CoStar STR 2026年2月級距（全球品牌平均每日房價）；住宿類型依官方資料，非個別飯店星級。",
+          "country": "創立國家待確認",
+          "marketPosition": "Business",
+          "accommodationType": "都市商務及觀光飯店",
+          "chainScale": "Upscale",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "positioningSupportingSources": [
+            "https://app.lottehotel.com/global/en/about-lottehotel/history",
+            "https://app.lottehotel.com/global/en/contact-information"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": ""
         },
         {
           "id": "LHI-BRD-00290",
           "name": "LOTTE HOTEL",
-          "tier": "奢華",
+          "tier": "奢華（完整服務型）",
           "category": "luxury",
           "originalSegment": "Five-star",
           "description": "樂天酒店的核心全服務住宿系列，歷史與一九七九年開幕的首爾樂天酒店相連，後續拓展至亞洲、歐洲及北美。品牌結合餐飲、宴會與住宿設施，兼顧國際商務及休閒旅客的旅行需求。",
           "source": "https://app.lottehotel.com/global/en/about-lottehotel/history",
           "aliases": [],
           "countryCode": "KR",
-          "country": "南韓"
+          "country": "南韓",
+          "marketPosition": null,
+          "accommodationType": "完整服務型飯店及度假村",
+          "chainScale": "Luxury",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "positioningSupportingSources": [
+            "https://app.lottehotel.com/global/en/about-lottehotel/history",
+            "https://app.lottehotel.com/global/en/contact-information"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryBasis": "CoStar STR 2026年2月級距（全球品牌平均每日房價）；住宿類型依官方資料，非個別飯店星級。",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "STR為Lotte Hotel品牌整體；不宣稱各館均獲官方五星。"
         },
         {
           "id": "LHI-BRD-00310",
           "name": "LOTTE RESORT",
-          "tier": "特殊住宿類型",
+          "tier": "度假住宿（級距待確認）",
           "category": "special",
           "originalSegment": "Resort",
           "description": "樂天旗下以休閒度假為重點的住宿系列，官方目錄列有濟州、扶餘及束草等度假據點。住宿體驗結合自然環境與不同休閒活動，主要回應家庭及一般度假旅行需求，與集團的城市商務酒店形成定位區隔。",
           "source": "https://app.lottehotel.com/global/en/about-lottehotel/history",
           "aliases": [],
           "countryCode": null,
-          "categoryBasis": "依原始品牌介紹判定住宿類型，未重新查證。",
-          "country": "創立國家待確認"
+          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "country": "創立國家待確認",
+          "marketPosition": "Resort",
+          "accommodationType": "度假村及別墅住宿",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://app.lottehotel.com/global/en/contact-information",
+          "positioningSupportingSources": [
+            "https://app.lottehotel.com/global/en/contact-information",
+            "https://app.lottehotel.com/global/en/about-lottehotel/history"
+          ],
+          "categorySource": "https://app.lottehotel.com/global/en/contact-information",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": ""
         },
         {
           "id": "LHI-BRD-00289",
           "name": "SIGNIEL",
-          "tier": "奢華",
+          "tier": "奢華（精品飯店）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "二〇一七年推出的樂天奢華住宿品牌，以首爾及釜山的地標酒店為代表，重視個人化服務及高端住宿體驗。與樂天一般全服務酒店及都市生活風格系列形成不同市場定位，提供重視精緻服務的旅客住宿選擇。",
           "source": "https://app.lottehotel.com/global/en/about-lottehotel/history",
           "aliases": [],
           "countryCode": "KR",
-          "country": "南韓"
+          "country": "南韓",
+          "marketPosition": "Luxury",
+          "accommodationType": "奢華飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://app.lottehotel.com/global/en/about-lottehotel/history",
+          "positioningSupportingSources": [
+            "https://app.lottehotel.com/global/en/about-lottehotel/history",
+            "https://app.lottehotel.com/global/en/contact-information"
+          ],
+          "categorySource": "https://app.lottehotel.com/global/en/about-lottehotel/history",
+          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": ""
         },
         {
           "id": "LHI-BRD-00308",
           "name": "THE GRAND LOTTE",
-          "tier": "奢華",
+          "tier": "奢華（經典飯店）",
           "category": "luxury",
           "originalSegment": "Classic luxury",
           "description": "樂天於二〇二六年公布的經典奢華住宿品牌，官方目錄已列出首爾據點。此系列與既有高端住宿及生活風格品牌分別定位，百科記錄品牌成立與個別旅宿開幕的不同事件，不將品牌推出直接視為全新建造飯店。",
           "source": "https://app.lottehotel.com/global/en/about-lottehotel/history",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Classic Luxury",
+          "accommodationType": "經典奢華飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://app.lottehotel.com/global/en/about-lottehotel/history",
+          "positioningSupportingSources": [
+            "https://app.lottehotel.com/global/en/about-lottehotel/history",
+            "https://app.lottehotel.com/global/en/contact-information"
+          ],
+          "categorySource": "https://app.lottehotel.com/global/en/about-lottehotel/history",
+          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": ""
         }
       ],
       "history": [
@@ -7687,15 +8004,28 @@
         {
           "id": "LHI-BRD-00302",
           "name": "Imperial Hotel",
-          "tier": "奢華",
+          "tier": "奢華（完整服務型）",
           "category": "luxury",
           "originalSegment": "",
           "description": "帝國酒店的品牌歷史可追溯至一八九〇年東京飯店的創立，當時以接待海外訪客為重要任務。住宿事業其後拓展至不同日本目的地，旗下各館延續待客傳統與自身地方歷史，呈現日本近代飯店文化的發展。",
           "source": "https://www.imperialhotel.co.jp/en/special/brand-story",
           "aliases": [],
           "countryCode": "JP",
-          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
-          "country": "日本"
+          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "country": "日本",
+          "marketPosition": "Luxury hotels",
+          "accommodationType": "完整服務型奢華飯店及山岳度假住宿",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.imperialhotel.co.jp/en",
+          "positioningSupportingSources": [
+            "https://www.imperialhotel.co.jp/en"
+          ],
+          "categorySource": "https://www.imperialhotel.co.jp/en",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "STR同名 Imperial Hotel 列屬其他營運企業，不能套用至日本帝國酒店。"
         }
       ],
       "history": [
@@ -7719,15 +8049,28 @@
         {
           "id": "LHI-BRD-00303",
           "name": "Palace Hotel",
-          "tier": "奢華",
+          "tier": "奢華（旗艦定位）",
           "category": "luxury",
           "originalSegment": "",
           "description": "皇宮酒店是日本皇宮酒店公司旗下的住宿系列，以東京皇宮酒店等據點呈現品牌的住宿識別。與同集團禪提斯品牌分開營運及定位，個別旅宿的餐飲、設計與服務內容依各館官方資料介紹，不以企業名稱推定所有成員星級。",
           "source": "https://www.palacehotel.co.jp/",
           "aliases": [],
           "countryCode": null,
-          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
-          "country": "創立國家待確認"
+          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "country": "創立國家待確認",
+          "marketPosition": "Luxury（東京旗艦官方定位）",
+          "accommodationType": "完整服務型飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://en.palacehoteltokyo.com/hotel-overview/",
+          "positioningSupportingSources": [
+            "https://en.palacehoteltokyo.com/hotel-overview/"
+          ],
+          "categorySource": "https://en.palacehoteltokyo.com/hotel-overview/",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "官方證據為東京旗艦，不宣稱所有Palace Hotel據點皆為奢華或五星。"
         },
         {
           "id": "LHI-BRD-00321",
@@ -8281,14 +8624,27 @@
         {
           "id": "LHI-BRD-00338",
           "name": "HOTEL THE MITSUI",
-          "tier": "奢華",
+          "tier": "奢華（飯店及度假村）",
           "category": "luxury",
           "description": "三井不動產集團自主發展的頂級奢華飯店品牌，以日本之美為核心，結合地方歷史、傳統工藝、建築、料理與細緻款待。首間京都飯店於2020年11月3日開幕，第二間箱根飯店預定2026年12月15日開幕。京都單館與萬豪 Luxury Collection 的合作不代表品牌本身隸屬萬豪。",
           "source": "https://www.mitsuifudosan.co.jp/english/corporate/news/2026/0713_01/",
           "aliases": [],
           "countryCode": "JP",
           "country": "日本",
-          "categoryBasis": "三井不動產官方定位為集團最高級奢華飯店品牌。"
+          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "marketPosition": "Luxury",
+          "accommodationType": "奢華飯店及度假村",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.mitsuifudosan.co.jp/corporate/news/2026/1207_01/",
+          "positioningSupportingSources": [
+            "https://www.mitsuifudosan.co.jp/corporate/news/2026/1207_01/"
+          ],
+          "categorySource": "https://www.mitsuifudosan.co.jp/corporate/news/2026/1207_01/",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": ""
         },
         {
           "id": "LHI-BRD-00351",
@@ -8339,7 +8695,7 @@
         {
           "id": "LHI-BRD-00352",
           "name": "THE CELESTINE HOTELS",
-          "tier": "高端",
+          "tier": "高端（精品飯店，編輯分類）",
           "category": "premium",
           "originalSegment": "依官方品牌及產品介紹",
           "description": "三井不動產旗下以住宿本身成為旅行目的為方向的酒店品牌，重視安靜舒適的空間、細緻接待及所在城市文化。與偏廣泛商務休閒市場的三井花園酒店有所區隔，著重具地方識別的高階住宿體驗。",
@@ -8347,14 +8703,26 @@
           "aliases": [],
           "countryCode": "JP",
           "country": "日本",
-          "categorySource": "https://www.mitsuifudosan.co.jp/english/business/organization/hotelresort/",
-          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
-          "categoryCheckedAt": "2026-12-14"
+          "categorySource": "https://www.mitsuifudosan.co.jp/english/corporate/news/2022/1121_02/",
+          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "categoryCheckedAt": "2026-12-14",
+          "marketPosition": "Destination-type lodging-focused hotel",
+          "accommodationType": "以住宿體驗為目的的精品飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.mitsuifudosan.co.jp/english/corporate/news/2022/1121_02/",
+          "positioningSupportingSources": [
+            "https://www.mitsuifudosan.co.jp/english/corporate/news/2022/1121_02/",
+            "https://www.mitsuifudosan.co.jp/english/corporate/news/2026/0304_02/"
+          ],
+          "positioningNote": "官方強調住宿本身即旅行目的；獨立STR級距未確認。"
         },
         {
           "id": "LHI-BRD-00353",
           "name": "sequence",
-          "tier": "生活風格",
+          "tier": "生活風格（級距待確認）",
           "category": "lifestyle",
           "originalSegment": "依官方品牌及產品介紹",
           "description": "三井不動產於2020年推出的生活風格品牌，以 SMART、OPEN、CULTURE 為概念，透過彈性住宿方式、數位服務、共享空間與街區交流，讓旅客依自身步調安排城市生活。與集團傳統都市住宿及頂級奢華品牌形成不同定位。",
@@ -8362,9 +8730,21 @@
           "aliases": [],
           "countryCode": "JP",
           "country": "日本",
-          "categorySource": "https://www.mitsuifudosan.co.jp/english/business/organization/hotelresort/",
-          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
-          "categoryCheckedAt": "2026-12-14"
+          "categorySource": "https://www.mitsuifudosan.co.jp/english/corporate/news/2022/1121_02/",
+          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "categoryCheckedAt": "2026-12-14",
+          "marketPosition": "Lifestyle",
+          "accommodationType": "生活風格住宿主體型飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.mitsuifudosan.co.jp/english/corporate/news/2022/1121_02/",
+          "positioningSupportingSources": [
+            "https://www.mitsuifudosan.co.jp/english/corporate/news/2022/1121_02/",
+            "https://www.mitsuifudosan.co.jp/english/corporate/news/2026/0304_02/"
+          ],
+          "positioningNote": ""
         }
       ],
       "subgroups": [
@@ -8787,7 +9167,7 @@
         {
           "id": "LHI-BRD-00354",
           "name": "The Prince",
-          "tier": "奢華",
+          "tier": "奢華（旗艦飯店）",
           "category": "luxury",
           "originalSegment": "依官方品牌及產品介紹",
           "description": "西武王子旗艦品牌，以精緻的日式款待、完整服務與高階休閒住宿為特色，涵蓋重要城市及自然度假據點。旗下各館仍具個別設計與服務特色，與 Grand Prince Hotel、Prince Hotel 的定位分開呈現。",
@@ -8795,14 +9175,25 @@
           "aliases": [],
           "countryCode": "JP",
           "country": "日本",
-          "categorySource": "https://www.seibuprince.com/brands",
-          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
-          "categoryCheckedAt": "2026-12-14"
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryBasis": "CoStar STR 2026年2月級距（全球品牌平均每日房價）；住宿類型依官方資料，非個別飯店星級。",
+          "categoryCheckedAt": "2026-12-14",
+          "marketPosition": "Flagship",
+          "accommodationType": "完整服務型奢華飯店及度假村",
+          "chainScale": "Luxury",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "positioningSupportingSources": [
+            "https://www.seibuprince.com/zh-hant/brands"
+          ],
+          "positioningNote": ""
         },
         {
           "id": "LHI-BRD-00355",
           "name": "Grand Prince Hotel",
-          "tier": "高端",
+          "tier": "高階高端（完整服務型）",
           "category": "premium",
           "originalSegment": "依官方品牌及產品介紹",
           "description": "西武王子旗下高端完整服務型品牌，重視寬敞住宿空間、餐飲、宴會及商務活動，面向都市休閒、會議及家庭旅行需求。其產品特色是兼具舒適住宿及多用途公共設施，不同於旗艦奢華及精簡服務系列。",
@@ -8810,14 +9201,25 @@
           "aliases": [],
           "countryCode": "JP",
           "country": "日本",
-          "categorySource": "https://www.seibuprince.com/brands",
-          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
-          "categoryCheckedAt": "2026-12-14"
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryBasis": "CoStar STR 2026年2月級距（全球品牌平均每日房價）；住宿類型依官方資料，非個別飯店星級。",
+          "categoryCheckedAt": "2026-12-14",
+          "marketPosition": null,
+          "accommodationType": "完整服務型飯店及宴會會議住宿",
+          "chainScale": "Upper Upscale",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "positioningSupportingSources": [
+            "https://www.seibuprince.com/zh-hant/brands"
+          ],
+          "positioningNote": ""
         },
         {
           "id": "LHI-BRD-00356",
           "name": "Prince Hotel",
-          "tier": "高端",
+          "tier": "高端（完整服務型）",
           "category": "premium",
           "originalSegment": "依官方品牌及產品介紹",
           "description": "西武王子的核心住宿品牌，源自日本飯店及休閒事業的發展，涵蓋都市飯店、山岳及海濱度假據點。品牌將日本款待傳統與各目的地的自然及文化特色結合，服務商務、休閒和家庭旅行等不同客群。",
@@ -8825,14 +9227,25 @@
           "aliases": [],
           "countryCode": "JP",
           "country": "日本",
-          "categorySource": "https://www.seibuprince.com/brands",
-          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
-          "categoryCheckedAt": "2026-12-14"
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryBasis": "CoStar STR 2026年2月級距（全球品牌平均每日房價）；住宿類型依官方資料，非個別飯店星級。",
+          "categoryCheckedAt": "2026-12-14",
+          "marketPosition": null,
+          "accommodationType": "完整服務型商務及觀光飯店",
+          "chainScale": "Upscale",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "positioningSupportingSources": [
+            "https://www.seibuprince.com/zh-hant/brands"
+          ],
+          "positioningNote": ""
         },
         {
           "id": "LHI-BRD-00357",
           "name": "Prince Smart Inn",
-          "tier": "中階",
+          "tier": "中階（精簡服務型，編輯分類）",
           "category": "midscale",
           "originalSegment": "依官方品牌及產品介紹",
           "description": "以智慧化、簡便與實用住宿為定位的西武王子品牌，透過數位化服務、精簡設施及便利的都市據點滿足短期旅客需求。與集團完整服務飯店分開定位，著重基本住宿品質與入住流程效率。",
@@ -8840,9 +9253,20 @@
           "aliases": [],
           "countryCode": "JP",
           "country": "日本",
-          "categorySource": "https://www.seibuprince.com/brands",
-          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
-          "categoryCheckedAt": "2026-12-14"
+          "categorySource": "https://www.seibuprince.com/zh-hant/brands",
+          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "categoryCheckedAt": "2026-12-14",
+          "marketPosition": "Functionality and convenience",
+          "accommodationType": "智慧化精簡服務型飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.seibuprince.com/zh-hant/brands",
+          "positioningSupportingSources": [
+            "https://www.seibuprince.com/zh-hant/brands"
+          ],
+          "positioningNote": "官方功能性與便利性定位已核；獨立市場級距未確認。"
         },
         {
           "id": "LHI-BRD-00358",
@@ -8862,7 +9286,7 @@
         {
           "id": "LHI-BRD-00359",
           "name": "Park Regis by Prince",
-          "tier": "高端",
+          "tier": "高端（精品飯店，編輯分類）",
           "category": "premium",
           "originalSegment": "依官方品牌及產品介紹",
           "description": "西武王子海外高端品牌，以精緻而容易親近的完整服務體驗為方向，結合當代設計、傳統酒店服務及便利地點。與 Park Regis 並列於官方品牌網絡，保留不同的產品識別。",
@@ -8870,9 +9294,20 @@
           "aliases": [],
           "countryCode": null,
           "country": "創立國家待確認",
-          "categorySource": "https://www.seibuprince.com/brands",
-          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
-          "categoryCheckedAt": "2026-12-14"
+          "categorySource": "https://www.seibuprince.com/zh-hant/brands",
+          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "categoryCheckedAt": "2026-12-14",
+          "marketPosition": "Boutique hotel",
+          "accommodationType": "高端精品飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.seibuprince.com/zh-hant/brands",
+          "positioningSupportingSources": [
+            "https://www.seibuprince.com/zh-hant/brands"
+          ],
+          "positioningNote": "不能沿用Park Regis的STR Upper Midscale。"
         },
         {
           "id": "LHI-BRD-00360",
@@ -8899,7 +9334,7 @@
         {
           "id": "LHI-BRD-00361",
           "name": "Park Proxi",
-          "tier": "生活風格",
+          "tier": "生活風格（級距待確認）",
           "category": "lifestyle",
           "originalSegment": "依官方品牌及產品介紹",
           "description": "以機能設計、彈性空間、現代科技及街區互動為方向的生活風格住宿品牌，透過在地商家與居民的連結，使飯店成為旅客探索目的地的出發點，而非複製統一的度假村設計。",
@@ -8907,14 +9342,25 @@
           "aliases": [],
           "countryCode": null,
           "country": "創立國家待確認",
-          "categorySource": "https://www.seibuprince.com/brands",
-          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
-          "categoryCheckedAt": "2026-12-14"
+          "categorySource": "https://www.seibuprince.com/zh-hant/brands",
+          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "categoryCheckedAt": "2026-12-14",
+          "marketPosition": null,
+          "accommodationType": "生活風格商務及觀光飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.seibuprince.com/zh-hant/brands",
+          "positioningSupportingSources": [
+            "https://www.seibuprince.com/zh-hant/brands"
+          ],
+          "positioningNote": ""
         },
         {
           "id": "LHI-BRD-00362",
           "name": "Leisure Inn",
-          "tier": "中階",
+          "tier": "中階（商務及觀光）",
           "category": "midscale",
           "originalSegment": "依官方品牌及產品介紹",
           "description": "西武王子海外營運體系旗下中階住宿品牌，以便利地點、舒適客房、實用設施及具合理價格的服務為特色，服務商務及休閒市場。品牌重視容易理解的住宿體驗與日常需求，不以奢華設施為主要定位。",
@@ -8922,9 +9368,20 @@
           "aliases": [],
           "countryCode": null,
           "country": "創立國家待確認",
-          "categorySource": "https://www.seibuprince.com/brands",
-          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
-          "categoryCheckedAt": "2026-12-14"
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryBasis": "CoStar STR 2026年2月級距（全球品牌平均每日房價）；住宿類型依官方資料，非個別飯店星級。",
+          "categoryCheckedAt": "2026-12-14",
+          "marketPosition": null,
+          "accommodationType": "實用型飯店及公寓式住宿",
+          "chainScale": "Midscale",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "positioningSupportingSources": [
+            "https://www.seibuprince.com/zh-hant/brands"
+          ],
+          "positioningNote": ""
         },
         {
           "id": "LHI-BRD-00363",
@@ -8952,7 +9409,7 @@
         {
           "id": "LHI-BRD-00364",
           "name": "Prince Vacation Club",
-          "tier": "特殊住宿類型",
+          "tier": "度假會籍",
           "category": "special",
           "originalSegment": "依官方品牌及產品介紹",
           "description": "西武王子旗下會員制度假酒店計畫，以定期度假及會員住宿權益為核心，與一般飯店自由預訂及品牌授權模式有所不同。其會員據點及住宿權利不直接視為新增奢華飯店，仍依個別物業的實際產品及開幕證據判斷。",
@@ -8960,9 +9417,20 @@
           "aliases": [],
           "countryCode": "JP",
           "country": "日本",
-          "categorySource": "https://www.seibuprince.com/brands",
-          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
-          "categoryCheckedAt": "2026-12-14"
+          "categorySource": "https://www.seibuprince.com/zh-hant/brands",
+          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "categoryCheckedAt": "2026-12-14",
+          "marketPosition": "Membership resort",
+          "accommodationType": "會員制度假住宿",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.seibuprince.com/zh-hant/brands",
+          "positioningSupportingSources": [
+            "https://www.seibuprince.com/zh-hant/brands"
+          ],
+          "positioningNote": ""
         },
         {
           "id": "LHI-BRD-00365",
@@ -9048,7 +9516,7 @@
         {
           "id": "LHI-BRD-00366",
           "name": "Tokyu Hotel",
-          "tier": "高端",
+          "tier": "高階高端（完整服務型）",
           "category": "premium",
           "originalSegment": "依官方品牌及產品介紹",
           "description": "東急酒店旗下完整服務型品牌，承襲日本都市酒店與接待事業的傳統，透過餐飲、宴會及住宿服務回應商務與休閒需求。與東急 REI 的精簡住宿、Excel Hotel Tokyu 的便利都市定位分開呈現，並保留各地物業特色。",
@@ -9056,14 +9524,25 @@
           "aliases": [],
           "countryCode": "JP",
           "country": "日本",
-          "categorySource": "https://www.tokyuhotels.co.jp/hotel/index.html",
-          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
-          "categoryCheckedAt": "2026-12-14"
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryBasis": "CoStar STR 2026年2月級距（全球品牌平均每日房價）；住宿類型依官方資料，非個別飯店星級。",
+          "categoryCheckedAt": "2026-12-14",
+          "marketPosition": null,
+          "accommodationType": "完整服務型都市飯店",
+          "chainScale": "Upper Upscale",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "positioningSupportingSources": [
+            "https://www.tokyuhotels.co.jp/en/company/pressrelease/139088/index.html"
+          ],
+          "positioningNote": ""
         },
         {
           "id": "LHI-BRD-00367",
           "name": "Tokyu Resort Hotel",
-          "tier": "高端",
+          "tier": "高端（度假飯店，編輯分類）",
           "category": "premium",
           "originalSegment": "依官方品牌及產品介紹",
           "description": "東急酒店旗下度假住宿系列，以自然景觀、休閒活動及地方飲食文化為核心，將住宿與各目的地的季節性體驗相互結合。品牌著重度假需求與舒適服務，實際設施依個別山岳、海濱及其他度假物業而異。",
@@ -9071,14 +9550,25 @@
           "aliases": [],
           "countryCode": "JP",
           "country": "日本",
-          "categorySource": "https://www.tokyuhotels.co.jp/hotel/index.html",
-          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
-          "categoryCheckedAt": "2026-12-14"
+          "categorySource": "https://www.tokyuhotels.co.jp/en/company/pressrelease/139088/index.html",
+          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "categoryCheckedAt": "2026-12-14",
+          "marketPosition": "Resort hotel",
+          "accommodationType": "度假飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.tokyuhotels.co.jp/en/company/pressrelease/139088/index.html",
+          "positioningSupportingSources": [
+            "https://www.tokyuhotels.co.jp/en/company/pressrelease/139088/index.html"
+          ],
+          "positioningNote": ""
         },
         {
           "id": "LHI-BRD-00368",
           "name": "Excel Hotel Tokyu",
-          "tier": "高端",
+          "tier": "高端（商務及觀光）",
           "category": "premium",
           "originalSegment": "依官方品牌及產品介紹",
           "description": "東急旗下以都市便利性及舒適完整住宿為主的品牌，透過交通便捷的據點、實用客房及餐飲服務滿足商務、休閒及轉乘旅客。品牌介於旗艦型高端飯店與更精簡的住宿系列之間，保留各館所在區域特色。",
@@ -9086,14 +9576,25 @@
           "aliases": [],
           "countryCode": "JP",
           "country": "日本",
-          "categorySource": "https://www.tokyuhotels.co.jp/hotel/index.html",
-          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
-          "categoryCheckedAt": "2026-12-14"
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryBasis": "CoStar STR 2026年2月級距（全球品牌平均每日房價）；住宿類型依官方資料，非個別飯店星級。",
+          "categoryCheckedAt": "2026-12-14",
+          "marketPosition": null,
+          "accommodationType": "都市商務及觀光飯店",
+          "chainScale": "Upscale",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "positioningSupportingSources": [
+            "https://www.tokyuhotels.co.jp/en/company/pressrelease/139088/index.html"
+          ],
+          "positioningNote": ""
         },
         {
           "id": "LHI-BRD-00369",
           "name": "Tokyu REI Hotel",
-          "tier": "中階",
+          "tier": "中高階（商務及觀光）",
           "category": "midscale",
           "originalSegment": "依官方品牌及產品介紹",
           "description": "東急酒店旗下著重日常住宿及實用服務的品牌，以交通便利、舒適客房及友善接待回應都市商務和休閒需求。其產品定位與集團旗艦酒店及自然度假系列不同，強調基本服務的可靠性與住宿效率。",
@@ -9101,14 +9602,25 @@
           "aliases": [],
           "countryCode": "JP",
           "country": "日本",
-          "categorySource": "https://www.tokyuhotels.co.jp/hotel/index.html",
-          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
-          "categoryCheckedAt": "2026-12-14"
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryBasis": "CoStar STR 2026年2月級距（全球品牌平均每日房價）；住宿類型依官方資料，非個別飯店星級。",
+          "categoryCheckedAt": "2026-12-14",
+          "marketPosition": null,
+          "accommodationType": "都市商務及觀光飯店",
+          "chainScale": "Upper Midscale",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "positioningSupportingSources": [
+            "https://www.tokyuhotels.co.jp/en/company/pressrelease/139088/index.html"
+          ],
+          "positioningNote": ""
         },
         {
           "id": "LHI-BRD-00370",
           "name": "STREAM HOTEL",
-          "tier": "生活風格",
+          "tier": "生活風格（級距待確認）",
           "category": "lifestyle",
           "originalSegment": "依官方品牌及產品介紹",
           "description": "東急酒店於2023年公布的生活風格品牌方向，以城市流動、地方文化與人際交流為主題，透過具設計特色的住宿和公共空間連結所在街區。屬可拓展的系列品牌，與集團單館型 Distinctive Selection 物業分開理解。",
@@ -9116,29 +9628,52 @@
           "aliases": [],
           "countryCode": "JP",
           "country": "日本",
-          "categorySource": "https://www.tokyuhotels.co.jp/hotel/index.html",
-          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
-          "categoryCheckedAt": "2026-12-14"
+          "categorySource": "https://www.tokyuhotels.co.jp/en/company/pressrelease/139088/index.html",
+          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "categoryCheckedAt": "2026-12-14",
+          "marketPosition": "Distinctive Selection",
+          "accommodationType": "都市生活風格飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.tokyuhotels.co.jp/en/company/pressrelease/139088/index.html",
+          "positioningSupportingSources": [
+            "https://www.tokyuhotels.co.jp/en/company/pressrelease/139088/index.html"
+          ],
+          "positioningNote": ""
         },
         {
           "id": "LHI-BRD-00371",
           "name": "STORYLINE",
-          "tier": "特殊住宿類型",
-          "category": "special",
+          "tier": "公寓式住宿（級距待確認）",
+          "category": "extended",
           "originalSegment": "依官方品牌及產品介紹",
           "description": "東急酒店旗下酒店式公寓品牌，以彈性居住空間、度假體驗及較長停留需求為方向，將住宅式使用便利性與住宿服務結合。可預訂旅宿與住宅銷售或會籍產品須分開判斷，不因品牌列入百科而自動納入奢華開幕清單。",
           "source": "https://www.tokyuhotels.co.jp/hotel/index.html",
           "aliases": [],
           "countryCode": "JP",
           "country": "日本",
-          "categorySource": "https://www.tokyuhotels.co.jp/hotel/index.html",
-          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
-          "categoryCheckedAt": "2026-12-14"
+          "categorySource": "https://www.tokyuhotels.co.jp/en/company/pressrelease/107425/index.html",
+          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "categoryCheckedAt": "2026-12-14",
+          "marketPosition": "Hotel condominium",
+          "accommodationType": "公寓式度假飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.tokyuhotels.co.jp/en/company/pressrelease/107425/index.html",
+          "positioningSupportingSources": [
+            "https://www.tokyuhotels.co.jp/en/company/pressrelease/107425/index.html",
+            "https://www.tokyuhotels.co.jp/en/company/pressrelease/139088/index.html"
+          ],
+          "positioningNote": "官方定義為hotel-condominium式可預訂旅宿，與純住宅銷售及品牌住宅分開。"
         },
         {
           "id": "LHI-BRD-00372",
           "name": "Tokyu Vacations",
-          "tier": "特殊住宿類型",
+          "tier": "度假會籍",
           "category": "special",
           "originalSegment": "依官方品牌及產品介紹",
           "description": "東急的會員制停留型度假住宿系列，透過會員權益與不同目的地的住宿空間提供定期休閒體驗。其經營模式與一般飯店訂房有所不同，個別度假住宅及會員據點不直接計為新建飯店，也不屬已公布的東急 GHA 會員整合範圍。",
@@ -9146,9 +9681,20 @@
           "aliases": [],
           "countryCode": "JP",
           "country": "日本",
-          "categorySource": "https://www.tokyuhotels.co.jp/information/139092/index.html",
-          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
-          "categoryCheckedAt": "2026-12-14"
+          "categorySource": "https://www.tokyuhotels.co.jp/en/company/pressrelease/139088/index.html",
+          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "categoryCheckedAt": "2026-12-14",
+          "marketPosition": "Membership-type resort",
+          "accommodationType": "會員制度假住宿",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.tokyuhotels.co.jp/en/company/pressrelease/139088/index.html",
+          "positioningSupportingSources": [
+            "https://www.tokyuhotels.co.jp/en/company/pressrelease/139088/index.html"
+          ],
+          "positioningNote": ""
         }
       ],
       "history": [
@@ -9211,7 +9757,7 @@
         {
           "id": "LHI-BRD-00373",
           "name": "Laforet Hotels & Resorts",
-          "tier": "高端",
+          "tier": "高端（度假住宿，編輯分類）",
           "category": "premium",
           "originalSegment": "依官方品牌及產品介紹",
           "description": "森信託旗下自有度假住宿品牌，承襲1973年創辦的法人會員制度假事業，將休閒住宿、自然環境及地方體驗相結合。旗下度假村面向企業會員、家庭及一般旅客等不同需求，與國際品牌合作營運的飯店分開識別。",
@@ -9219,14 +9765,25 @@
           "aliases": [],
           "countryCode": "JP",
           "country": "日本",
-          "categorySource": "https://www.mori-trust.co.jp/business/hotel/",
-          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
-          "categoryCheckedAt": "2026-12-14"
+          "categorySource": "https://www.mori-trust.co.jp/business/hotel/list/",
+          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "categoryCheckedAt": "2026-12-14",
+          "marketPosition": "Resort",
+          "accommodationType": "度假飯店及溫泉旅宿",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.mori-trust.co.jp/business/hotel/list/",
+          "positioningSupportingSources": [
+            "https://www.mori-trust.co.jp/business/hotel/list/"
+          ],
+          "positioningNote": ""
         },
         {
           "id": "LHI-BRD-00374",
           "name": "SUI",
-          "tier": "奢華",
+          "tier": "奢華（飯店及度假村）",
           "category": "luxury",
           "originalSegment": "依官方品牌及產品介紹",
           "description": "翠 SUI 為森信託自主建立的奢華旅宿品牌，於2017年正式公布，以日本各地的自然、獨特文化及療癒體驗為核心，重視在地美學與精緻款待。部分物業以 SUI 與 Marriott Luxury Collection 雙品牌方式發展，合作不代表森信託持有萬豪品牌。",
@@ -9234,9 +9791,21 @@
           "aliases": [],
           "countryCode": "JP",
           "country": "日本",
-          "categorySource": "https://www.mori-trust.co.jp/business/hotel/list/",
-          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
-          "categoryCheckedAt": "2026-12-14"
+          "categorySource": "https://www.mori-trust.co.jp/news/2024/20240516/",
+          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "categoryCheckedAt": "2026-12-14",
+          "marketPosition": "Luxury",
+          "accommodationType": "奢華飯店及度假旅宿",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.mori-trust.co.jp/news/2024/20240516/",
+          "positioningSupportingSources": [
+            "https://www.mori-trust.co.jp/news/2024/20240516/",
+            "https://www.mori-trust.co.jp/business/hotel/list/"
+          ],
+          "positioningNote": ""
         }
       ],
       "history": [
