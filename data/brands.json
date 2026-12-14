@@ -11121,7 +11121,7 @@
           "name": "Grand Prince Hotel",
           "tier": "高階高端（完整服務型）",
           "category": "premium",
-          "originalSegment": "依官方品牌及產品介紹",
+          "originalSegment": "Full-service hotel",
           "description": "西武王子旗下高端完整服務型品牌，重視寬敞住宿空間、餐飲、宴會及商務活動，面向都市休閒、會議及家庭旅行需求。其產品特色是兼具舒適住宿及多用途公共設施，不同於旗艦奢華及精簡服務系列。",
           "source": "https://www.seibuprince.com/brands",
           "aliases": [],
@@ -11140,14 +11140,16 @@
           "positioningSupportingSources": [
             "https://www.seibuprince.com/zh-hant/brands"
           ],
-          "positioningNote": ""
+          "positioningNote": "官網強調完整服務及宴會、商務活動，未明訂市場級距；此為產品定位摘要。",
+          "officialSegmentSource": "https://www.seibuprince.com/brands",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00356",
           "name": "Prince Hotel",
           "tier": "高端（完整服務型）",
           "category": "premium",
-          "originalSegment": "依官方品牌及產品介紹",
+          "originalSegment": "Refined casual hotel",
           "description": "西武王子的核心住宿品牌，源自日本飯店及休閒事業的發展，涵蓋都市飯店、山岳及海濱度假據點。品牌將日本款待傳統與各目的地的自然及文化特色結合，服務商務、休閒和家庭旅行等不同客群。",
           "source": "https://www.seibuprince.com/brands",
           "aliases": [],
@@ -11166,14 +11168,16 @@
           "positioningSupportingSources": [
             "https://www.seibuprince.com/zh-hant/brands"
           ],
-          "positioningNote": ""
+          "positioningNote": "官網描述精緻而自在的住宿與在地體驗，未明訂市場級距；此為產品定位摘要。",
+          "officialSegmentSource": "https://www.seibuprince.com/brands",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00357",
           "name": "Prince Smart Inn",
           "tier": "中階（精簡服務型，編輯分類）",
           "category": "midscale",
-          "originalSegment": "依官方品牌及產品介紹",
+          "originalSegment": "Smart functional hotel",
           "description": "以智慧化、簡便與實用住宿為定位的西武王子品牌，透過數位化服務、精簡設施及便利的都市據點滿足短期旅客需求。與集團完整服務飯店分開定位，著重基本住宿品質與入住流程效率。",
           "source": "https://www.seibuprince.com/brands",
           "aliases": [],
@@ -11194,7 +11198,9 @@
             "https://www.seibuprince.com/company/history",
             "https://www.seibuprince.com/zh-hant/brands"
           ],
-          "positioningNote": "官方品牌介紹強調機能與便利；公司沿革稱次世代住宿專門飯店，尚不足以認定Midscale或Economy。"
+          "positioningNote": "官方品牌介紹強調機能與便利；公司沿革稱次世代住宿專門飯店，尚不足以認定Midscale或Economy。；官網強調便利性及功能性，未明訂市場級距；此為產品定位摘要。",
+          "officialSegmentSource": "https://www.seibuprince.com/brands",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00358",
@@ -11284,7 +11290,7 @@
           "name": "Park Proxi",
           "tier": "生活風格（級距待確認）",
           "category": "lifestyle",
-          "originalSegment": "依官方品牌及產品介紹",
+          "originalSegment": "Modern functional hotel",
           "description": "以機能設計、彈性空間、現代科技及街區互動為方向的生活風格住宿品牌，透過在地商家與居民的連結，使飯店成為旅客探索目的地的出發點，而非複製統一的度假村設計。",
           "source": "https://www.seibuprince.com/brands",
           "aliases": [],
@@ -11304,7 +11310,9 @@
             "https://www.seibuprince.com/brands?updatelang=yes",
             "https://www.seibuprince.com/zh-hant/brands"
           ],
-          "positioningNote": "官方強調機能設計、彈性使用及科技，服務移動中的旅客；未確認單一市場級距。"
+          "positioningNote": "官方強調機能設計、彈性使用及科技，服務移動中的旅客；未確認單一市場級距。；官網強調機能設計、科技與社區連結，未明訂市場級距；此為產品定位摘要。",
+          "officialSegmentSource": "https://www.seibuprince.com/brands",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00362",
@@ -11489,7 +11497,7 @@
           "name": "Tokyu Hotel",
           "tier": "高階高端（完整服務型）",
           "category": "premium",
-          "originalSegment": "依官方品牌及產品介紹",
+          "originalSegment": "TOKYU BRAND HOTELS",
           "description": "東急酒店旗下完整服務型品牌，承襲日本都市酒店與接待事業的傳統，透過餐飲、宴會及住宿服務回應商務與休閒需求。與東急 REI 的精簡住宿、Excel Hotel Tokyu 的便利都市定位分開呈現，並保留各地物業特色。",
           "source": "https://www.tokyuhotels.co.jp/hotel/index.html",
           "aliases": [],
@@ -11508,14 +11516,16 @@
           "positioningSupportingSources": [
             "https://www.tokyuhotels.co.jp/en/company/pressrelease/139088/index.html"
           ],
-          "positioningNote": ""
+          "positioningNote": "官方品牌群為東急品牌飯店；市場級距另列。",
+          "officialSegmentSource": "https://www.tokyuhotels.co.jp/en/hotel/index.html",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00367",
           "name": "Tokyu Resort Hotel",
           "tier": "高端（度假飯店，編輯分類）",
           "category": "premium",
-          "originalSegment": "依官方品牌及產品介紹",
+          "originalSegment": "TOKYU BRAND HOTELS",
           "description": "東急酒店旗下度假住宿系列，以自然景觀、休閒活動及地方飲食文化為核心，將住宿與各目的地的季節性體驗相互結合。品牌著重度假需求與舒適服務，實際設施依個別山岳、海濱及其他度假物業而異。",
           "source": "https://www.tokyuhotels.co.jp/hotel/index.html",
           "aliases": [],
@@ -11535,14 +11545,16 @@
             "https://www.tokyuhotels.co.jp/en/company/pressrelease/139088/index.html",
             "https://www.tokyuhotels.co.jp/en/information/139092/index.html"
           ],
-          "positioningNote": "2026官方公司架構確認東急度假飯店屬Tokyu Brand Hotels；2027年9月預計加入TOKYU HOTELS DISCOVERY，會員計畫不代表市場級距。"
+          "positioningNote": "2026官方公司架構確認東急度假飯店屬Tokyu Brand Hotels；2027年9月預計加入TOKYU HOTELS DISCOVERY，會員計畫不代表市場級距。；官方品牌群為東急品牌飯店，度假型產品；市場級距另列。",
+          "officialSegmentSource": "https://www.tokyuhotels.co.jp/en/hotel/index.html",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00368",
           "name": "Excel Hotel Tokyu",
           "tier": "高端（商務及觀光）",
           "category": "premium",
-          "originalSegment": "依官方品牌及產品介紹",
+          "originalSegment": "TOKYU BRAND HOTELS",
           "description": "東急旗下以都市便利性及舒適完整住宿為主的品牌，透過交通便捷的據點、實用客房及餐飲服務滿足商務、休閒及轉乘旅客。品牌介於旗艦型高端飯店與更精簡的住宿系列之間，保留各館所在區域特色。",
           "source": "https://www.tokyuhotels.co.jp/hotel/index.html",
           "aliases": [],
@@ -11561,14 +11573,16 @@
           "positioningSupportingSources": [
             "https://www.tokyuhotels.co.jp/en/company/pressrelease/139088/index.html"
           ],
-          "positioningNote": ""
+          "positioningNote": "官方品牌群為東急品牌飯店；品牌概念強調便利舒適及餐飲款待，不等同統一星等。",
+          "officialSegmentSource": "https://www.tokyuhotels.co.jp/en/hotel/index.html",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00369",
           "name": "Tokyu REI Hotel",
           "tier": "中高階（商務及觀光）",
           "category": "midscale",
-          "originalSegment": "依官方品牌及產品介紹",
+          "originalSegment": "TOKYU BRAND HOTELS",
           "description": "東急酒店旗下著重日常住宿及實用服務的品牌，以交通便利、舒適客房及友善接待回應都市商務和休閒需求。其產品定位與集團旗艦酒店及自然度假系列不同，強調基本服務的可靠性與住宿效率。",
           "source": "https://www.tokyuhotels.co.jp/hotel/index.html",
           "aliases": [],
@@ -11587,14 +11601,16 @@
           "positioningSupportingSources": [
             "https://www.tokyuhotels.co.jp/en/company/pressrelease/139088/index.html"
           ],
-          "positioningNote": ""
+          "positioningNote": "官方品牌群為東急品牌飯店；品牌概念為旅途據點及在地連結，不等同統一星等。",
+          "officialSegmentSource": "https://www.tokyuhotels.co.jp/en/hotel/index.html",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00370",
           "name": "STREAM HOTEL",
           "tier": "生活風格（級距待確認）",
           "category": "lifestyle",
-          "originalSegment": "依官方品牌及產品介紹",
+          "originalSegment": "DISTINCTIVE SELECTION",
           "description": "東急酒店於2023年公布的生活風格品牌方向，以城市流動、地方文化與人際交流為主題，透過具設計特色的住宿和公共空間連結所在街區。屬可拓展的系列品牌，與集團單館型 Distinctive Selection 物業分開理解。",
           "source": "https://www.tokyuhotels.co.jp/hotel/index.html",
           "aliases": [],
@@ -11614,14 +11630,16 @@
             "https://www-new.tokyuhotels.co.jp/en/company/pressrelease/122156/index.html",
             "https://www.tokyuhotels.co.jp/en/company/pressrelease/139088/index.html"
           ],
-          "positioningNote": "2024官方品牌設計公告列Distinctive Selection；2026會員公告確認預定2027年4月加入DISCOVERY，未指定級距。"
+          "positioningNote": "2024官方品牌設計公告列Distinctive Selection；2026會員公告確認預定2027年4月加入DISCOVERY，未指定級距。；官方明稱生活風格飯店品牌，歸於特色品牌系列。",
+          "officialSegmentSource": "https://www-new.tokyuhotels.co.jp/company/pressrelease/127282/index.html",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00371",
           "name": "STORYLINE",
           "tier": "公寓式住宿（級距待確認）",
           "category": "extended",
-          "originalSegment": "依官方品牌及產品介紹",
+          "originalSegment": "Hotel Condominium",
           "description": "東急酒店旗下酒店式公寓品牌，以彈性居住空間、度假體驗及較長停留需求為方向，將住宅式使用便利性與住宿服務結合。可預訂旅宿與住宅銷售或會籍產品須分開判斷，不因品牌列入百科而自動納入奢華開幕清單。",
           "source": "https://www.tokyuhotels.co.jp/hotel/index.html",
           "aliases": [],
@@ -11641,14 +11659,16 @@
             "https://www.tokyuhotels.co.jp/en/company/pressrelease/107425/index.html",
             "https://www.tokyuhotels.co.jp/en/company/pressrelease/139088/index.html"
           ],
-          "positioningNote": "官方明確定義可提供住宿的hotel-condominium，首館2024年4月11日開幕；非純品牌住宅，未確認單一市場級距。"
+          "positioningNote": "官方明確定義可提供住宿的hotel-condominium，首館2024年4月11日開幕；非純品牌住宅，未確認單一市場級距。；官方明稱酒店式公寓，未明訂市場級距。",
+          "officialSegmentSource": "https://www-new.tokyuhotels.co.jp/en/company/pressrelease/139088/index.html",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00372",
           "name": "Tokyu Vacations",
           "tier": "度假會籍",
           "category": "special",
-          "originalSegment": "依官方品牌及產品介紹",
+          "originalSegment": "MEMBERSHIP-TYPE RESORT",
           "description": "東急的會員制停留型度假住宿系列，透過會員權益與不同目的地的住宿空間提供定期休閒體驗。其經營模式與一般飯店訂房有所不同，個別度假住宅及會員據點不直接計為新建飯店，也不屬已公布的東急 GHA 會員整合範圍。",
           "source": "https://www.tokyuhotels.co.jp/information/139092/index.html",
           "aliases": [],
@@ -11668,7 +11688,9 @@
             "https://www.tokyuhotels.co.jp/en/company/pressrelease/118001/index.html",
             "https://www.tokyuhotels.co.jp/en/company/pressrelease/139088/index.html"
           ],
-          "positioningNote": "官方描述具完整廚房與居住空間的會員制度假住宿；2026公告確認不列入TOKYU HOTELS DISCOVERY適用範圍。不自動認定一般酒店式公寓或開幕追蹤資格。"
+          "positioningNote": "官方描述具完整廚房與居住空間的會員制度假住宿；2026公告確認不列入TOKYU HOTELS DISCOVERY適用範圍。不自動認定一般酒店式公寓或開幕追蹤資格。；官方明稱會員制度假村，不推定飯店星級。",
+          "officialSegmentSource": "https://www-new.tokyuhotels.co.jp/en/company/pressrelease/139088/index.html",
+          "officialSegmentCheckedAt": "2026-12-14"
         }
       ],
       "history": [
