@@ -1,0 +1,30 @@
+name: Audit source links and public website
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/audit-links.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Public site smoke check
+        continue-on-error: true
+        run: |
+          curl -fLsS --max-time 30 'https://phreyaharui.github.io/hotel-intelligence/' -o /tmp/home.html
+          curl -fLsS --max-time 30 'https://phreyaharui.github.io/hotel-intelligence/brands.html' -o /tmp/brands.html
+          grep -q 'app.js?v=1.0-rc2' /tmp/home.html
+          grep -q 'brands.js?v=1.0-rc2' /tmp/brands.html
+      - run: node scripts/check-sources.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: source-audit
+          path: source-audit.json
