@@ -6678,7 +6678,7 @@
           "name": "Country Inn & Suites by Radisson",
           "tier": "中階至中高階",
           "category": "midscale",
-          "originalSegment": "",
+          "originalSegment": "Midscale",
           "description": "源於北美住宿市場的品牌，以親切的接待氛圍、實用客房及套房配置服務家庭與商務旅行客群。品牌著重基本住宿便利性與日常休息需求，其現行區域品牌權利與營運企業須依不同市場的正式資料分別確認。",
           "source": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
           "aliases": [],
@@ -6697,7 +6697,9 @@
           "positioningSupportingSources": [
             "https://www.radissonhotels.com/en-us/corporate/development-opportunities/our-brands"
           ],
-          "positioningNote": "RHG開發頁稱Midscale，STR 2026-02列Upper Midscale；保留雙口徑。"
+          "positioningNote": "RHG開發頁稱Midscale，STR 2026-02列Upper Midscale；保留雙口徑。",
+          "officialSegmentSource": "https://www.radissonhotels.com/en-us/corporate/development-opportunities/our-brands",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00241",
@@ -6730,7 +6732,7 @@
           "name": "Park Plaza",
           "tier": "高端至高階高端（區域差異）",
           "category": "premium",
-          "originalSegment": "",
+          "originalSegment": "Upscale / Upper Upscale",
           "description": "Park Plaza 為源自美國的完整服務型旅宿品牌，面向都市商務、休閒及會議市場。PPHE Hotel Group 自1990年代取得區域授權，現持有歐洲、中東及非洲的獨家永久品牌授權，得在指定區域發展及營運 Park Plaza 飯店。其他地區須依麗笙及美洲品牌權利分拆安排查證；區域營運權不等同全球品牌所有權。",
           "source": "https://www.pphe.com/about/company-overview/company-information",
           "aliases": [],
@@ -6749,14 +6751,16 @@
           "positioningSupportingSources": [
             "https://www.radissonhotels.com/en-us/corporate/development-opportunities/our-brands"
           ],
-          "positioningNote": "STR：Radisson Park Plaza 與 Choice Park Plaza 為 Upscale；PPHE 區域營運系列為 Upper Upscale。不能合併為單一級距。"
+          "positioningNote": "STR：Radisson Park Plaza 與 Choice Park Plaza 為 Upscale；PPHE 區域營運系列為 Upper Upscale。不能合併為單一級距。",
+          "officialSegmentSource": "https://www.radissonhotels.com/en-us/corporate/development-opportunities/our-brands",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00243",
           "name": "Prize by Radisson",
           "tier": "中階（生活風格）",
           "category": "midscale",
-          "originalSegment": "",
+          "originalSegment": "Lifestyle Midscale",
           "description": "源自德國的設計導向住宿概念，透過簡潔客房、鮮明色彩及精簡服務模式提供重視價格與設計的旅行客群住宿選擇。品牌著重城市短住及日常住宿效率，與麗笙旗下較完整服務的高端飯店形成不同市場定位。",
           "source": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
           "aliases": [],
@@ -6775,7 +6779,9 @@
           "positioningSupportingSources": [
             "https://www.radissonhotels.com/en-us/corporate/development-opportunities/our-brands",
             "https://www.radissonhotels.com/en-us/corporate/development-opportunities/our-brands/prize-by-radisson"
-          ]
+          ],
+          "officialSegmentSource": "https://www.radissonhotels.com/en-us/corporate/development-opportunities/our-brands/prize-by-radisson",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00237",
@@ -6807,7 +6813,7 @@
           "name": "Radisson Blu",
           "tier": "高階高端（完整服務型）",
           "category": "premium",
-          "originalSegment": "",
+          "originalSegment": "Upper Upscale",
           "description": "麗笙體系中的完整服務型飯店品牌，以現代住宿空間及商務休閒服務為主要特色。旗下旅宿涵蓋都市商務據點及度假目的地，透過客房、餐飲與會議設施回應多元旅客需求，並依所在地文化及建築環境發展不同設計。",
           "source": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
           "aliases": [],
@@ -6825,14 +6831,16 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningSupportingSources": [
             "https://www.radissonhotels.com/en-us/corporate/development-opportunities/our-brands"
-          ]
+          ],
+          "officialSegmentSource": "https://www.radissonhotels.com/en-us/corporate/development-opportunities/our-brands/radisson-blu",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00235",
           "name": "Radisson Collection",
           "tier": "奢華（精選系列）",
           "category": "luxury",
-          "originalSegment": "",
+          "originalSegment": "Luxury lifestyle",
           "description": "麗笙旗下的高端飯店精選系列，著重個別旅宿的建築設計、所在地文化及住宿品質。各館透過餐飲、藝術與服務呈現不同目的地特色，並藉共同品牌網絡建立國際識別，實際設施及服務配置依個別飯店而異。",
           "source": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
           "aliases": [],
@@ -6850,7 +6858,9 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningSupportingSources": [
             "https://www.radissonhotels.com/en-us/corporate/development-opportunities/our-brands"
-          ]
+          ],
+          "officialSegmentSource": "https://www.radissonhotels.com/en-us/corporate/development-opportunities/our-brands/radisson-collection",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00239",
