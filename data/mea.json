@@ -616,11 +616,20 @@
     ],
     "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Project architect",
+        "https://www.moma.design/projects/four-seasons-zanzibar"
+      ],
+      [
+        "Administrative division",
+        "https://gadm.org/maps/TZA/zanzibarsouthandcentral/kati_3.html"
+      ]
+    ],
     "progress": "",
     "risk": "",
     "checked": "2026-12-12",
-    "adminDivision1": ""
+    "adminDivision1": "桑給巴爾中南區"
   },
   {
     "row": [
@@ -987,12 +996,25 @@
       "https://www.minorhotels.com/en/upcoming-openings",
       ""
     ],
-    "adminDivision1": "",
+    "adminDivision1": "桑給巴爾北區",
     "official": true,
     "progress": "",
     "risk": "",
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Official resort",
+        "https://www.anantara.com/en/zanzibar"
+      ],
+      [
+        "Project location",
+        "https://anantarazanzibar.com/faq-2/"
+      ],
+      [
+        "Administrative division",
+        "https://www.geonames.org/7284275"
+      ]
+    ],
     "checked": "2026-12-13"
   },
   {
@@ -1360,20 +1382,25 @@
     "row": [
       "Achikunda Luxury Camp",
       "尚比亞",
-      "Lower Zambezi",
+      "South Luangwa National Park",
       "Achikunda Luxury Camp",
       "2027",
-      "媒體預估",
-      "https://www.privatetourscapetown.com/blog/luxury-safari-lodges-opening-africa-2027",
+      "營運商官網確認",
+      "https://shearzonesafaris.com/property/achikunda-luxury-camp/",
       "奢華野生動物旅宿"
     ],
     "adminDivision1": "",
-    "official": false,
-    "progress": "",
+    "official": true,
+    "progress": "營運商官網確認預計2027年開幕，設8頂雙人豪華帳篷及2頂家庭帳篷；所在地為 South Luangwa National Park，確切第一層行政區尚待確認。",
     "risk": "",
     "profile": "",
-    "links": [],
-    "checked": "2026-12-13"
+    "links": [
+      [
+        "Previous source",
+        "https://www.privatetourscapetown.com/blog/luxury-safari-lodges-opening-africa-2027"
+      ]
+    ],
+    "checked": "2026-12-14"
   },
   {
     "row": [
