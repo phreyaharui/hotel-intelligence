@@ -14,7 +14,7 @@
           "name": "21c Museum Hotels",
           "tier": "奢華（生活風格）",
           "category": "luxury",
-          "originalSegment": "Luxury & Lifestyle",
+          "originalSegment": "Lifestyle",
           "description": "由當代藝術收藏家於二〇〇六年在路易維爾創辦，將歷史倉庫改造為兼具美術館與精品飯店功能的旅宿。透過公開展覽、藝術策展及餐飲空間，讓住客與地方居民都能接觸當代藝術，並促進城市文化交流。 生活風格是住宿產品特色，依CoStar STR 2026年2月品牌基準，市場級距為 Luxury；個別物業仍須獨立判斷。",
           "source": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
           "aliases": [],
@@ -33,14 +33,16 @@
           "positioningSupportingSources": [
             "https://ennismore.com/brands/hotels-and-residences/"
           ],
-          "positioningNote": "上一輪因事業群證據不足改列生活風格；本輪找到獨立STR證據，恢復Luxury。"
+          "positioningNote": "上一輪因事業群證據不足改列生活風格；本輪找到獨立STR證據，恢復Luxury。",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00161",
           "name": "25hours",
           "tier": "高階高端（生活風格）",
           "category": "premium",
-          "originalSegment": "Luxury & Lifestyle",
+          "originalSegment": "Lifestyle",
           "description": "品牌構想於二〇〇三年萌芽於德國漢堡，主張每間飯店應擁有不同的故事。設計團隊從地方建築、歷史與社區文化發展空間主題，餐廳及酒吧亦成為住客與居民相遇的場所，形成富有趣味的都市住宿體驗。 生活風格是住宿產品特色，依CoStar STR 2026年2月品牌基準，市場級距為 Upper Upscale；個別物業仍須獨立判斷。",
           "source": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
           "aliases": [],
@@ -58,7 +60,9 @@
           "chainScaleScope": "品牌整體",
           "positioningSupportingSources": [
             "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/25hours-hotels"
-          ]
+          ],
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00188",
@@ -85,7 +89,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距，主要依全球平均每日房價；官方產品定位及住宿類型獨立記錄。非個別飯店星級或服務評等。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "Adagio Original 對應一般 Aparthotel Adagio；STR 另列 Adagio Access 為 Midscale。官方 Adagio Premium 為 Upscale 公寓式飯店產品，未取得獨立STR列。"
+          "positioningNote": "Adagio Original 對應一般 Aparthotel Adagio；STR 另列 Adagio Access 為 Midscale。官方 Adagio Premium 為 Upscale 公寓式飯店產品，未取得獨立STR列。",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00177",
@@ -112,7 +118,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距，主要依全球平均每日房價；官方產品定位及住宿類型獨立記錄。非個別飯店星級或服務評等。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00194",
@@ -139,14 +147,16 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距，主要依全球平均每日房價；官方產品定位及住宿類型獨立記錄。非個別飯店星級或服務評等。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "STR對應 BreakFree Resort；官方歸 Economy。"
+          "positioningNote": "STR對應 BreakFree Resort；官方歸 Economy。",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00162",
           "name": "Delano",
           "tier": "奢華（生活風格）",
           "category": "luxury",
-          "originalSegment": "Luxury & Lifestyle",
+          "originalSegment": "Lifestyle",
           "description": "品牌承襲邁阿密海灘一九四七年開幕的歷史飯店，於一九九五年透過重新設計建立現代生活風格旅宿定位。其特色結合精緻的空間美學、休閒社交與餐飲服務，並將原有海濱飯店的文化意象延伸至其他國際城市。",
           "source": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
           "aliases": [],
@@ -166,14 +176,16 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距，主要依全球平均每日房價；官方產品定位及住宿類型獨立記錄。非個別飯店星級或服務評等。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00027",
           "name": "Emblems Collection",
           "tier": "奢華（精選系列）",
           "category": "luxury",
-          "originalSegment": "Luxury & Lifestyle",
+          "originalSegment": "Luxury",
           "description": "雅高於二〇二一年推出的奢華飯店精選品牌，著重旅宿本身的建築價值、設計特色及地方歷史。不同於採用統一設計的連鎖形式，旗下飯店保留個別識別，透過共同的品牌體系提供奢華住宿及具地方特色的服務。",
           "source": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
           "aliases": [],
@@ -193,14 +205,16 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距，主要依全球平均每日房價；官方產品定位及住宿類型獨立記錄。非個別飯店星級或服務評等。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00159",
           "name": "Faena",
           "tier": "奢華（生活風格）",
           "category": "luxury",
-          "originalSegment": "Luxury & Lifestyle",
+          "originalSegment": "Luxury",
           "description": "Faena 由 Alan Faena 與 Len Blavatnik 於2000年創立，將藝術、文化活動、設計及住宅與奢華旅宿結合，以具地方特色的文化生活街區為發展方向。2021年 Faena Group 與雅高宣布全球策略合作，由新合作事業管理既有及共同開發的飯店項目。品牌仍列於雅高2026年官方品牌網絡，但該合作公告不等於雅高全資收購 Faena Group，未公開的股權比例不予推定。",
           "source": "https://press.accor.com/faena-eng/?lang=eng",
           "aliases": [],
@@ -220,14 +234,16 @@
           ],
           "categoryBasis": "CoStar STR 2026年2月品牌級距，主要依全球平均每日房價；官方產品定位及住宿類型獨立記錄。非個別飯店星級或服務評等。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00029",
           "name": "Fairmont",
           "tier": "奢華（完整服務型）",
           "category": "luxury",
-          "originalSegment": "Luxury & Lifestyle",
+          "originalSegment": "Luxury",
           "description": "費爾蒙（Fairmont）名稱源自1907年開幕的舊金山旗艦飯店，1999年與 Canadian Pacific Hotels 的事業整合，承襲美國歷史地標與加拿大鐵路飯店的雙重傳統。品牌在加拿大洛磯山脈及國家公園的旅宿發展，尤其體現鐵路旅行、山岳觀光與歷史建築保護之間的關係。旗下飯店兼具都市地標及自然度假村，以各館的歷史背景、地方文化與目的地體驗建立識別；在國家公園營運亦涉及環境保育及土地管理責任。2016年隨 FRHI 納入雅高集團。",
           "source": "https://www.fairmont.com/en/our-story.html",
           "aliases": [],
@@ -247,7 +263,9 @@
           ],
           "categoryBasis": "CoStar STR 2026年2月品牌級距，主要依全球平均每日房價；官方產品定位及住宿類型獨立記錄。非個別飯店星級或服務評等。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00175",
@@ -274,7 +292,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距，主要依全球平均每日房價；官方產品定位及住宿類型獨立記錄。非個別飯店星級或服務評等。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00193",
@@ -301,7 +321,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距，主要依全球平均每日房價；官方產品定位及住宿類型獨立記錄。非個別飯店星級或服務評等。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00181",
@@ -328,7 +350,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距，主要依全球平均每日房價；官方產品定位及住宿類型獨立記錄。非個別飯店星級或服務評等。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00187",
@@ -356,14 +380,16 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距，主要依全球平均每日房價；官方產品定位及住宿類型獨立記錄。非個別飯店星級或服務評等。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "雅高官方Economy與STR Economy一致；官方明確低成本、實用短住定位；不推定各館統一設施或青年旅舍類型。"
+          "positioningNote": "雅高官方Economy與STR Economy一致；官方明確低成本、實用短住定位；不推定各館統一設施或青年旅舍類型。",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00163",
           "name": "Hyde",
           "tier": "高階高端（生活風格）",
           "category": "premium",
-          "originalSegment": "Luxury & Lifestyle",
+          "originalSegment": "Lifestyle",
           "description": "源自洛杉磯日落大道的夜生活與音樂文化，早期以二〇〇五年開幕的酒廊建立識別，其後拓展至飯店、住宅及海灘俱樂部。住宿空間延續音樂與社交活動的特色，讓旅客能透過餐飲及娛樂體驗接觸當地生活風格。 生活風格是住宿產品特色，依CoStar STR 2026年2月品牌基準，市場級距為 Upper Upscale；個別物業仍須獨立判斷。",
           "source": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
           "aliases": [],
@@ -381,7 +407,9 @@
           "chainScaleScope": "品牌整體",
           "positioningSupportingSources": [
             "https://ennismore.com/brands/hotels-and-residences/"
-          ]
+          ],
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00190",
@@ -408,7 +436,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距，主要依全球平均每日房價；官方產品定位及住宿類型獨立記錄。非個別飯店星級或服務評等。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00192",
@@ -435,7 +465,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距，主要依全球平均每日房價；官方產品定位及住宿類型獨立記錄。非個別飯店星級或服務評等。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00189",
@@ -462,7 +494,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距，主要依全球平均每日房價；官方產品定位及住宿類型獨立記錄。非個別飯店星級或服務評等。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00191",
@@ -489,14 +523,16 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距，主要依全球平均每日房價；官方產品定位及住宿類型獨立記錄。非個別飯店星級或服務評等。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "2026年3月手冊列Lifestyle，7月版改列Economy；採較新官方品牌分類，企業關係獨立記錄。",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00164",
           "name": "Mama Shelter",
           "tier": "中高階（生活風格）",
           "category": "midscale",
-          "originalSegment": "Luxury & Lifestyle",
+          "originalSegment": "Lifestyle",
           "description": "由法國企業家特里加諾家族創辦，首間飯店於二〇〇八年在巴黎第二十區開幕。品牌以活潑室內設計、親切價格定位與共享餐飲空間為特色，打造適合居民與旅客交流的都市住宿，並在不同城市融入地方文化。 生活風格是住宿產品特色，依CoStar STR 2026年2月品牌基準，市場級距為 Upper Midscale；個別物業仍須獨立判斷。",
           "source": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
           "aliases": [],
@@ -514,7 +550,9 @@
           "chainScaleScope": "品牌整體",
           "positioningSupportingSources": [
             "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/mama-shelter"
-          ]
+          ],
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00176",
@@ -541,7 +579,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距，主要依全球平均每日房價；官方產品定位及住宿類型獨立記錄。非個別飯店星級或服務評等。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方列 Premium；STR Mantis Collection 為 Luxury。旗下自然旅宿個別服務與設施不同。"
+          "positioningNote": "官方列 Premium；STR Mantis Collection 為 Luxury。旗下自然旅宿個別服務與設施不同。",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00185",
@@ -568,7 +608,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距，主要依全球平均每日房價；官方產品定位及住宿類型獨立記錄。非個別飯店星級或服務評等。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00183",
@@ -595,14 +637,16 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距，主要依全球平均每日房價；官方產品定位及住宿類型獨立記錄。非個別飯店星級或服務評等。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00158",
           "name": "MGallery",
           "tier": "奢華（精選系列）",
           "category": "luxury",
-          "originalSegment": "Luxury & Lifestyle",
+          "originalSegment": "Luxury",
           "description": "美憬閣於二〇〇八年發展為精品飯店精選系列，以各間旅宿的歷史背景與所在地文化建立個別識別。其設計及餐飲體驗融入地方元素，讓旅客透過住宿認識目的地，定位有別於強調一致性的大型標準化飯店品牌。",
           "source": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
           "aliases": [],
@@ -622,14 +666,16 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距，主要依全球平均每日房價；官方產品定位及住宿類型獨立記錄。非個別飯店星級或服務評等。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00165",
           "name": "Mondrian",
           "tier": "奢華（生活風格）",
           "category": "luxury",
-          "originalSegment": "Luxury & Lifestyle",
+          "originalSegment": "Lifestyle",
           "description": "品牌承襲美國洛杉磯精品飯店的發展歷史，以藝術及前衛設計作為住宿體驗的重要部分。各地飯店透過建築、餐飲與公共空間反映城市文化，並將具辨識度的生活風格延伸至度假村及品牌住宅等不同旅宿形式。",
           "source": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
           "aliases": [],
@@ -649,14 +695,16 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距，主要依全球平均每日房價；官方產品定位及住宿類型獨立記錄。非個別飯店星級或服務評等。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00166",
           "name": "Morgans Originals",
           "tier": "高階高端（生活風格精選系列）",
           "category": "premium",
-          "originalSegment": "Luxury & Lifestyle",
+          "originalSegment": "Lifestyle",
           "description": "品牌承襲紐約早期生活風格飯店的歷史，現以獨立飯店精選系列的方式呈現具有個別文化故事的旅宿。各間飯店保有自己的設計與地方識別，透過餐飲、社交活動及創意合作，將住宿空間與所在城市的生活連結。 生活風格是住宿產品特色，依CoStar STR 2026年2月品牌基準，市場級距為 Upper Upscale；個別物業仍須獨立判斷。",
           "source": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
           "aliases": [],
@@ -674,7 +722,9 @@
           "chainScaleScope": "品牌整體",
           "positioningSupportingSources": [
             "https://ennismore.com/brands/hotels-and-residences/"
-          ]
+          ],
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00174",
@@ -701,14 +751,16 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距，主要依全球平均每日房價；官方產品定位及住宿類型獨立記錄。非個別飯店星級或服務評等。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00186",
           "name": "NEQTA",
           "tier": "中階（生活風格）",
           "category": "midscale",
-          "originalSegment": "Premium, Midscale & Economy",
+          "originalSegment": "Midscale",
           "description": "NEQTA（諾閣雅）由 FRHI Hotels & Resorts 與中國江蘇金大地集團合作開創，2015年發展品牌、2016年正式對外公布，以中國中階偏高端的生活風格住宿為方向，強調當代設計及本地商務休閒需求。Accor 2026年7月官方品牌總覽仍明確列出 NEQTA，因此保留在雅高品牌網絡。歷史合資關係已有證據，但現行股權及實際營運規模尚待確認，不據此宣稱品牌停業或已退出。",
           "source": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
           "aliases": [],
@@ -728,7 +780,9 @@
             "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf",
             "https://group.accor.com/en/brands-and-experiences/our-hotel-brands"
           ],
-          "positioningNote": "2026年7月官方品牌手冊列入 Midscale；STR 未找到直接對應列。現行營運規模與股權未確認，不推定停業。"
+          "positioningNote": "2026年7月官方品牌手冊列入 Midscale；STR 未找到直接對應列。現行營運規模與股權未確認，不推定停業。",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00182",
@@ -755,14 +809,16 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距，主要依全球平均每日房價；官方產品定位及住宿類型獨立記錄。非個別飯店星級或服務評等。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "STR另外列Novotel Suites為Upscale，該系列未在本輪新增。"
+          "positioningNote": "STR另外列Novotel Suites為Upscale，該系列未在本輪新增。",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00155",
           "name": "Orient Express",
           "tier": "頂級奢華（奢華旅宿）",
           "category": "luxury",
-          "originalSegment": "Luxury & Lifestyle",
+          "originalSegment": "Luxury",
           "description": "東方快車承襲十九世紀歐洲跨國鐵路旅行的歷史，現代品牌將其旅行文化延伸至奢華飯店，透過歷史宮殿修復、藝術及工藝設計重新呈現經典旅程的文化意象。本站僅追蹤其住宿項目，不收錄列車與遊艇開幕情報。",
           "source": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
           "aliases": [],
@@ -786,14 +842,16 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningNote": "雅高2023年公告明示兩品牌屬ultra-luxury；本站僅計飯店及住宿，不計列車或遊艇；STR Luxury保留。",
           "editorialMarketTier": "Ultra Luxury",
-          "editorialMarketEvidence": "官方母集團品牌級明示"
+          "editorialMarketEvidence": "官方母集團品牌級明示",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00167",
           "name": "Our Habitas",
           "tier": "奢華（生活風格）",
           "category": "luxury",
-          "originalSegment": "Luxury & Lifestyle",
+          "originalSegment": "Lifestyle",
           "description": "Our Habitas 以墨西哥圖盧姆的原始住宿據點為起點，強調自然環境、人際交流、音樂、藝術與身心休養。2024年與 Ennismore 建立策略合作，由後者負責品牌管理及拓展；雅高2026年官方仍列其於 Ennismore 網絡。英國登記法人 Habitas Group Ltd 自2026年4月10日進入管理程序（administration），後續品牌資產及營運關係須另行查證。此法人狀態不代表所有 Our Habitas 飯店停止營業或開發案取消。",
           "source": "https://ennismore.com/stories/ennismore-welcomes-our-habitas-to-its-global-collective-of-lifestyle-brands/",
           "aliases": [],
@@ -813,7 +871,9 @@
           ],
           "categoryBasis": "CoStar STR 2026年2月品牌級距，主要依全球平均每日房價；官方產品定位及住宿類型獨立記錄。非個別飯店星級或服務評等。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "STR列Luxury；現行營運及企業狀態問題仍保留在原介紹，不由級距推定營運狀態。"
+          "positioningNote": "STR列Luxury；現行營運及企業狀態問題仍保留在原介紹，不由級距推定營運狀態。",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00179",
@@ -840,7 +900,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距，主要依全球平均每日房價；官方產品定位及住宿類型獨立記錄。非個別飯店星級或服務評等。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00173",
@@ -867,14 +929,16 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距，主要依全球平均每日房價；官方產品定位及住宿類型獨立記錄。非個別飯店星級或服務評等。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00063",
           "name": "Raffles",
           "tier": "頂級奢華（完整服務型）",
           "category": "luxury",
-          "originalSegment": "Luxury & Lifestyle",
+          "originalSegment": "Luxury",
           "description": "萊佛士（Raffles）始於1887年的新加坡，由 Sarkies 兄弟開創，逐步形成結合歷史建築、文學文化與個人化管家服務的奢華待客傳統。1990年代由新加坡拓展至其他亞洲目的地，後續延伸至歐洲及全球城市與度假市場。品牌重視所在地的藝術、文化及旅宿歷史，既經營歷史地標，也發展具有地方特色的新建飯店，而非要求各館複製旗艦的建築風格。2016年隨 FRHI 納入雅高集團。",
           "source": "https://www.raffles.com/about/",
           "aliases": [],
@@ -900,14 +964,16 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningNote": "雅高2023年領導團隊公告明示Raffles與Orient Express均為ultra-luxury品牌，品牌歷史頁亦支持。STR Luxury保留。",
           "editorialMarketTier": "Ultra Luxury",
-          "editorialMarketEvidence": "官方母集團品牌級明示"
+          "editorialMarketEvidence": "官方母集團品牌級明示",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00168",
           "name": "Rixos",
           "tier": "奢華（全包式度假）",
           "category": "luxury",
-          "originalSegment": "Luxury & Lifestyle",
+          "originalSegment": "Lifestyle",
           "description": "於二〇〇〇年在土耳其安塔利亞創立的奢華全包式度假品牌，將住宿、餐飲、運動、娛樂及家庭活動整合於度假體驗。各地度假村保留土耳其待客文化並融合地方特色，面向希望在單一目的地享受完整休閒服務的旅客。",
           "source": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
           "aliases": [],
@@ -927,14 +993,16 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距，主要依全球平均每日房價；官方產品定位及住宿類型獨立記錄。非個別飯店星級或服務評等。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00169",
           "name": "SLS",
           "tier": "奢華（生活風格）",
           "category": "luxury",
-          "originalSegment": "Luxury & Lifestyle",
+          "originalSegment": "Lifestyle",
           "description": "由美國餐旅娛樂企業發展的奢華生活風格品牌，首間飯店於二〇〇八年在比佛利山莊地區開幕。品牌結合設計師主導的空間、特色餐飲及社交娛樂，後續拓展至城市飯店、海濱度假村和品牌住宅等住宿形式。",
           "source": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
           "aliases": [],
@@ -954,14 +1022,16 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距，主要依全球平均每日房價；官方產品定位及住宿類型獨立記錄。非個別飯店星級或服務評等。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00170",
           "name": "SO/",
           "tier": "奢華（生活風格）",
           "category": "luxury",
-          "originalSegment": "Luxury & Lifestyle",
+          "originalSegment": "Lifestyle",
           "description": "前身為索菲特的生活風格住宿概念，首間飯店於二〇一〇年在模里西斯開幕，透過時尚設計及跨界創作建立不同於傳統奢華飯店的風格。現代品牌延續設計與地方文化的結合，並拓展城市住宿、度假及住宅市場。",
           "source": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
           "aliases": [],
@@ -981,14 +1051,16 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距，主要依全球平均每日房價；官方產品定位及住宿類型獨立記錄。非個別飯店星級或服務評等。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00157",
           "name": "Sofitel",
           "tier": "奢華（完整服務型）",
           "category": "luxury",
-          "originalSegment": "Luxury & Lifestyle",
+          "originalSegment": "Luxury",
           "description": "索菲特於一九六四年在法國史特拉斯堡開設首間飯店，後逐步發展成國際奢華旅宿品牌。品牌將法式餐飲、設計與生活文化融入各地飯店，同時結合目的地特色，在城市及度假市場提供具有法國風格的住宿體驗。",
           "source": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
           "aliases": [],
@@ -1008,14 +1080,16 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距，主要依全球平均每日房價；官方產品定位及住宿類型獨立記錄。非個別飯店星級或服務評等。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00156",
           "name": "Sofitel Legend",
           "tier": "奢華（歷史地標）",
           "category": "luxury",
-          "originalSegment": "Luxury & Lifestyle",
+          "originalSegment": "Luxury",
           "description": "索菲特傳奇於二〇〇九年推出，是以歷史與文化價值為重點的奢華飯店精選系列。旗下旅宿多具有地標性建築及獨特歷史，保留原有空間特色之餘融入現代住宿需求，並透過個人化服務延續法式待客傳統。",
           "source": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
           "aliases": [],
@@ -1035,7 +1109,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距，主要依全球平均每日房價；官方產品定位及住宿類型獨立記錄。非個別飯店星級或服務評等。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00172",
@@ -1062,14 +1138,16 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距，主要依全球平均每日房價；官方產品定位及住宿類型獨立記錄。非個別飯店星級或服務評等。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00171",
           "name": "The Hoxton",
           "tier": "高階高端（生活風格）",
           "category": "premium",
-          "originalSegment": "Luxury & Lifestyle",
+          "originalSegment": "Lifestyle",
           "description": "首間飯店於二〇〇六年在倫敦東區開幕，品牌以開放式大廳及街區文化作為住宿理念。各地飯店透過室內設計、藝術合作、餐飲與活動呈現鄰里特色，讓公共空間同時服務住客及居民，形成兼具住宿與社交功能的都市旅宿。 生活風格是住宿產品特色，依CoStar STR 2026年2月品牌基準，市場級距為 Upper Upscale；個別物業仍須獨立判斷。",
           "source": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
           "aliases": [],
@@ -1087,7 +1165,9 @@
           "chainScaleScope": "品牌整體",
           "positioningSupportingSources": [
             "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/the-hoxton"
-          ]
+          ],
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00180",
@@ -1114,7 +1194,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距，主要依全球平均每日房價；官方產品定位及住宿類型獨立記錄。非個別飯店星級或服務評等。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00184",
@@ -1141,14 +1223,16 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距，主要依全球平均每日房價；官方產品定位及住宿類型獨立記錄。非個別飯店星級或服務評等。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00337",
           "name": "Gleneagles",
           "tier": "奢華（度假及精品）",
           "category": "luxury",
-          "originalSegment": "Ennismore",
+          "originalSegment": "Lifestyle",
           "description": "源自蘇格蘭的奢華旅宿系列，結合鄉間度假、休閒活動與餐飲服務，並延伸至都市住宿體驗。雅高2026年官方開發文件將其列於 Ennismore 品牌組合。",
           "source": "https://group.accor.com/files/accor-luxury-lifestyle-development-presentation.pdf",
           "aliases": [],
@@ -1168,7 +1252,9 @@
           ],
           "categorySource": "https://gleneagles.com/",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "雅高官方歸Lifestyle事業組合；Gleneagles自身官網明確定位奢華。STR未找到獨立列。"
+          "positioningNote": "雅高官方歸Lifestyle事業組合；Gleneagles自身官網明確定位奢華。STR未找到獨立列。；2026年7月品牌手冊列Lifestyle；奢華度假產品定位與Ennismore企業關係另列。",
+          "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
+          "officialSegmentCheckedAt": "2026-12-14"
         }
       ],
       "history": [
