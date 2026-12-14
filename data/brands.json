@@ -6,7 +6,7 @@
       "zh": "",
       "country": "法國",
       "countryCode": "FR",
-      "description": "雅高集團由 Paul Dubrule 與 Gérard Pélisson 於1967年在法國創立，首間 Novotel 位於里爾，從標準化住宿模式逐步發展為跨價格帶的國際旅宿企業，總部位於法國伊西萊穆利諾。1980年收購 Sofitel，正式拓展奢華市場，1983年於巴黎上市；2016年收購 Fairmont、Raffles 與 Swissôtel 所屬酒店體系，進一步強化高端版圖。旗下品牌從 Raffles、Fairmont、Sofitel 延伸至 Pullman、Novotel、Mercure 及 ibis，並透過生活風格品牌合作拓展設計與餐飲體驗。集團採輕資產經營方向，結合管理合約、品牌授權及 ALL Accor 會員生態，服務商務、休閒與奢華旅遊等不同市場。 2021年與 Sharan Pasricha 創立的 Ennismore 組成合資企業，整合生活風格旅宿事業；Faena 為合作品牌，Banyan Tree 與 Angsana 則屬分銷及會員合作，不應視為雅高直接持有的品牌。",
+      "description": "雅高集團由 Paul Dubrule 與 Gérard Pélisson 於1967年在法國創立，首間 Novotel 位於里爾，從標準化住宿模式逐步發展為跨價格帶的國際旅宿企業，總部位於法國伊西萊穆利諾。1980年收購 Sofitel，正式拓展奢華市場，1983年於巴黎上市；2016年收購 Fairmont、Raffles 與 Swissôtel 所屬酒店體系，進一步強化高端版圖。旗下品牌從 Raffles、Fairmont、Sofitel 延伸至 Pullman、Novotel、Mercure 及 ibis，並透過生活風格品牌合作拓展設計與餐飲體驗。集團採輕資產經營方向，結合管理合約、品牌授權及 ALL Accor 會員生態，服務商務、休閒與奢華旅遊等不同市場。 2021年與 Sharan Pasricha 創立的 Ennismore 組成合資企業，整合生活風格旅宿事業；Faena 為合作品牌，Banyan Tree 與 Angsana 則屬分銷及會員合作，品牌介紹另見獨立的 Banyan Group 集團卡片，不應視為雅高直接持有。",
       "source": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands",
       "brands": [
         {
@@ -46,18 +46,6 @@
           "country": "創立國家待確認"
         },
         {
-          "id": "LHI-BRD-00178",
-          "name": "Angsana",
-          "tier": "高端",
-          "category": "premium",
-          "originalSegment": "Premium",
-          "description": "悅椿由悅榕集團發展，首間度假村於二〇〇〇年在印尼民丹島開幕。品牌著重自然環境、家庭及同行旅客的共享活動，結合地方文化與身心休養體驗；與雅高的合作關係不等同於雅高全資持有。 雅高官方全球分布資料明確將其列為分銷及會員合作品牌，非雅高直接持有。",
-          "source": "https://group.accor.com/en/group/global-presence-map",
-          "aliases": [],
-          "countryCode": "ID",
-          "country": "印尼"
-        },
-        {
           "id": "LHI-BRD-00177",
           "name": "Art Series",
           "tier": "高端",
@@ -68,19 +56,6 @@
           "aliases": [],
           "countryCode": "AU",
           "country": "澳洲"
-        },
-        {
-          "id": "LHI-BRD-00012",
-          "name": "Banyan Tree",
-          "tier": "奢華",
-          "category": "luxury",
-          "originalSegment": "Luxury & Lifestyle",
-          "description": "悅榕庄（Banyan Tree）由 Ho Kwon Ping 與 Claire Chiang 開創的旅宿事業發展而來，1994年首間度假村於泰國普吉島開幕。品牌以 Sanctuary for the Senses 為核心，將私密別墅、自然地景、身心休養及亞洲水療傳統融入住宿體驗，重視地方文化、環境修復與社區參與。其定位由熱帶海濱度假延伸至其他自然與城市目的地，透過設計及服務呈現各館的環境特色。Banyan Tree 是獨立 Banyan Group 的旗艦品牌，與雅高自2016年建立策略合作；列於雅高分銷及會員合作體系並不代表由雅高直接持有。",
-          "source": "https://www.banyantree.com/our-brand-story",
-          "aliases": [],
-          "countryCode": "TH",
-          "country": "泰國",
-          "categorySource": "https://group.accor.com/en/group/global-presence-map"
         },
         {
           "id": "LHI-BRD-00194",
@@ -565,6 +540,12 @@
           "source": "https://press.accor.com/accorhotels-officially-welcomes-fairmont-raffles-and-swissotel/?lang=eng"
         },
         {
+          "year": 2016,
+          "type": "partnership",
+          "description": "與 Banyan Tree Holdings 建立策略合作，涉及全球飯店開發、營運及訂房會員網絡；不等於收購整個集團。",
+          "source": "https://press.accor.com/banyan-tree-and-accorhotels-announce-strategic-partnership/?lang=eng"
+        },
+        {
           "year": 2018,
           "type": "acquisition",
           "description": "收購 Mantra、Mövenpick 與 21c Museum Hotels。",
@@ -600,6 +581,18 @@
             "LHI-BRD-00171"
           ],
           "source": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf"
+        },
+        {
+          "id": "LHI-SUB-ACCOR-BANYAN",
+          "name": "Banyan Group",
+          "countryCode": "SG",
+          "relationship": "partnership",
+          "description": "2016年建立策略合作，涉及品牌拓展、訂房通路及會員網絡。集團仍獨立營運，以下為跨集團合作品牌引用，並非雅高自有品牌。",
+          "brandIds": [
+            "LHI-BRD-00178",
+            "LHI-BRD-00012"
+          ],
+          "source": "https://press.accor.com/banyan-tree-and-accorhotels-announce-strategic-partnership/?lang=eng"
         }
       ]
     },
@@ -5717,6 +5710,245 @@
           "type": "brand_launch",
           "description": "11月3日 HOTEL THE MITSUI KYOTO 開幕。",
           "source": "https://www.hotelthemitsui.com/en/kyoto/about/"
+        }
+      ]
+    },
+    {
+      "id": "LHI-GRP-00073",
+      "name": "Banyan Group",
+      "zh": "悅榕集團",
+      "country": "新加坡",
+      "countryCode": "SG",
+      "description": "悅榕集團（Banyan Tree Holdings Limited，SGX：B58）由 Ho Kwon Ping 與 Claire Chiang 開創，1994年在泰國普吉島開設旗艦度假村，將受破壞土地的修復與旅宿開發結合。集團由奢華度假品牌逐步拓展至不同價格帶、生活風格、長住及養生住宿，另經營住宅、綜合度假區、水療及零售事業。2016年與雅高建立策略合作，仍維持獨立營運；2024年由 Banyan Tree Group 改用 Banyan Group 集團名稱，以反映多品牌發展。2026年9月17日完成 Newmark 首階段70%股權收購，擴展非洲都市及自然旅宿市場。依最新官方公告，旗下14個住宿及住宅品牌／延伸系列中，本指南列11個住宿品牌，另列 Laguna、Skypark、Bellaguna 三個住宅及綜合度假開發系列。住宅項目不直接計入飯店開幕追蹤。",
+      "source": "https://www.groupbanyan.com/about-us",
+      "brands": [
+        {
+          "id": "LHI-BRD-00178",
+          "name": "Angsana",
+          "tier": "高端",
+          "category": "premium",
+          "originalSegment": "Premium",
+          "description": "悅椿（Angsana）於2000年推出，與悅榕庄較著重私密休養的定位不同，以當代住宿空間、親友共享活動及目的地探索為核心。品牌涵蓋自然度假村和城市旅宿，強調活力、地方文化、餐飲與身心休養之間的平衡，面向家庭、伴侶及朋友等不同旅客。其旗下 Heritage Collection 則以歷史建築與地方文化傳承形成延伸系列。Angsana 隸屬 Banyan Group，與雅高的分銷及會員合作並非品牌所有權。",
+          "source": "https://www.groupbanyan.com/angsana",
+          "aliases": [],
+          "countryCode": "ID",
+          "country": "印尼",
+          "categorySource": "https://group.accor.com/en/group/global-presence-map"
+        },
+        {
+          "id": "LHI-BRD-00012",
+          "name": "Banyan Tree",
+          "tier": "奢華",
+          "category": "luxury",
+          "originalSegment": "Luxury & Lifestyle",
+          "description": "悅榕庄（Banyan Tree）由 Ho Kwon Ping 與 Claire Chiang 開創的旅宿事業發展而來，1994年首間度假村於泰國普吉島開幕。品牌以 Sanctuary for the Senses 為核心，將私密別墅、自然地景、身心休養及亞洲水療傳統融入住宿體驗，重視地方文化、環境修復與社區參與。其定位由熱帶海濱度假延伸至其他自然與城市目的地，透過設計及服務呈現各館的環境特色。Banyan Tree 是獨立 Banyan Group 的旗艦品牌，與雅高自2016年建立策略合作；列於雅高分銷及會員合作體系並不代表由雅高直接持有。",
+          "source": "https://www.banyantree.com/our-brand-story",
+          "aliases": [],
+          "countryCode": "TH",
+          "country": "泰國",
+          "categorySource": "https://group.accor.com/en/group/global-presence-map"
+        },
+        {
+          "id": "LHI-BRD-00339",
+          "name": "Cassia",
+          "tier": "長住",
+          "category": "extended",
+          "originalSegment": "Hotel residences",
+          "description": "Cassia 於2015年以泰國普吉島的酒店式公寓為起點，結合當代設計、彈性起居空間及自助生活方式，服務家庭、朋友及較長時間停留的旅客。品牌將住宿與日常生活連結，在保留旅宿服務的同時提供不同於傳統酒店客房的居住體驗。其住宅銷售項目與可預訂酒店住宿須分別理解。",
+          "source": "https://www.groupbanyan.com/hotels-and-resorts",
+          "aliases": [],
+          "countryCode": "TH",
+          "country": "泰國",
+          "categorySource": "https://www.groupbanyan.com/hotels-and-resorts",
+          "categoryBasis": "依官方住宿產品描述編輯分類，非集團正式星級或價格帶認定",
+          "categoryCheckedAt": "2026-12-14"
+        },
+        {
+          "id": "LHI-BRD-00340",
+          "name": "Dhawa",
+          "tier": "生活風格",
+          "category": "lifestyle",
+          "originalSegment": "Design-led lifestyle",
+          "description": "Dhawa 是悅榕集團旗下以設計及地方探索為核心的生活風格住宿品牌，著重當代空間、個人選擇及與周邊街區文化的連結。與旗艦悅榕庄較私密的奢華度假定位不同，Dhawa 強調自由、自在及具創意的住宿方式，讓不同目的地的設計與體驗保留自身特色。",
+          "source": "https://www.groupbanyan.com/hotels-and-resorts",
+          "aliases": [],
+          "countryCode": null,
+          "country": "創立國家待確認",
+          "categorySource": "https://www.groupbanyan.com/hotels-and-resorts",
+          "categoryBasis": "依官方住宿產品描述編輯分類，非集團正式星級或價格帶認定",
+          "categoryCheckedAt": "2026-12-14"
+        },
+        {
+          "id": "LHI-BRD-00341",
+          "name": "Folio",
+          "tier": "中階",
+          "category": "midscale",
+          "originalSegment": "Compact functional hotels",
+          "description": "Folio 以機能化的微型飯店為主要方向，透過緊湊而有效率的客房、具設計感的公共空間及便利的住宿安排，服務重視城市探索及實用性的旅客。品牌聚焦以有限空間提供完整的基本住宿體驗，而非以大型度假設施或奢華全服務作為核心。",
+          "source": "https://www.groupbanyan.com/hotels-and-resorts",
+          "aliases": [],
+          "countryCode": null,
+          "country": "創立國家待確認",
+          "categorySource": "https://www.groupbanyan.com/hotels-and-resorts",
+          "categoryBasis": "依官方住宿產品描述編輯分類，非集團正式星級或價格帶認定",
+          "categoryCheckedAt": "2026-12-14"
+        },
+        {
+          "id": "LHI-BRD-00342",
+          "name": "Garrya",
+          "tier": "高端",
+          "category": "premium",
+          "originalSegment": "Minimalist wellbeing",
+          "description": "Garrya 是集團旗下以簡約設計與身心休養為重點的住宿品牌，2021年首間飯店在中國湖州開幕。品牌透過寧靜空間、簡化生活及養生體驗，服務重視內在平衡與當代美學的旅客。其定位有別於悅榕庄以私密奢華及度假環境為主的產品，著重以簡潔方式將休養融入住宿。",
+          "source": "https://news.groupbanyan.com/223889-banyan-tree-group-introduces-5-brands-to-multi-brand-ecosystem-grounded-in-purposeful-travel/",
+          "aliases": [],
+          "countryCode": "CN",
+          "country": "中國大陸",
+          "categorySource": "https://news.groupbanyan.com/223889-banyan-tree-group-introduces-5-brands-to-multi-brand-ecosystem-grounded-in-purposeful-travel/",
+          "categoryBasis": "依官方住宿產品描述編輯分類，非集團正式星級或價格帶認定",
+          "categoryCheckedAt": "2026-12-14"
+        },
+        {
+          "id": "LHI-BRD-00343",
+          "name": "Homm",
+          "tier": "中階",
+          "category": "midscale",
+          "originalSegment": "Comfort and familiarity",
+          "description": "Homm 是以如家般熟悉感為理念的住宿品牌，著重可靠服務、具一致性的基礎設施及舒適實用的客房，提供相對容易負擔的住宿選擇。品牌在保留地方特色的同時，強調旅客日常所需及可預期的住宿體驗，與集團的奢華度假及專門養生系列形成區隔。",
+          "source": "https://www.groupbanyan.com/hotels-and-resorts",
+          "aliases": [],
+          "countryCode": null,
+          "country": "創立國家待確認",
+          "categorySource": "https://www.groupbanyan.com/hotels-and-resorts",
+          "categoryBasis": "依官方住宿產品描述編輯分類，非集團正式星級或價格帶認定",
+          "categoryCheckedAt": "2026-12-14"
+        },
+        {
+          "id": "LHI-BRD-00344",
+          "name": "Banyan Tree Escape",
+          "tier": "奢華",
+          "category": "luxury",
+          "originalSegment": "Banyan Tree brand extension",
+          "description": "Banyan Tree Escape 是悅榕庄於2021年公布的品牌延伸系列，以沉浸自然、較少人為隔絕的住宿空間及地方社區連結為特色。品牌著重探索環境、自然節奏及與所在文化的互動，透過具個性的小型度假旅宿呈現不同地景。其設計與活動依實際物業而異，不應將單一飯店的建築形式視為所有據點的統一規格。",
+          "source": "https://news.groupbanyan.com/276358-banyan-group-unveils-two-new-destinations-for-banyan-tree-escape-in-indonesia-and-mexico/",
+          "aliases": [],
+          "countryCode": null,
+          "country": "創立國家待確認",
+          "categorySource": "https://news.groupbanyan.com/276358-banyan-group-unveils-two-new-destinations-for-banyan-tree-escape-in-indonesia-and-mexico/",
+          "categoryBasis": "依官方住宿產品描述編輯分類，非集團正式星級或價格帶認定",
+          "categoryCheckedAt": "2026-12-14"
+        },
+        {
+          "id": "LHI-BRD-00345",
+          "name": "Banyan Tree Veya",
+          "tier": "奢華",
+          "category": "luxury",
+          "originalSegment": "Banyan Tree brand extension",
+          "description": "Banyan Tree Veya 是悅榕庄的身心健康延伸系列，透過個人化養生、身體活動、休養及與自然的連結，協助旅客建立能延續到日常生活的健康習慣。品牌以悅榕庄的服務及養生傳統為基礎，著重連續性的身心體驗，而非僅提供短期水療療程。養生活動並不等同醫療診斷或治療。",
+          "source": "https://www.banyantree.com/veya",
+          "aliases": [],
+          "countryCode": null,
+          "country": "創立國家待確認",
+          "categorySource": "https://www.banyantree.com/veya",
+          "categoryBasis": "依官方住宿產品描述編輯分類，非集團正式星級或價格帶認定",
+          "categoryCheckedAt": "2026-12-14"
+        },
+        {
+          "id": "LHI-BRD-00346",
+          "name": "Angsana Heritage Collection",
+          "tier": "高端",
+          "category": "premium",
+          "originalSegment": "Angsana brand extension",
+          "description": "Angsana Heritage Collection 於2023年推出，是悅椿旗下以歷史及文化傳承為重點的精選住宿系列。成員旅宿透過既有建築、地方工藝、飲食及文化背景呈現各自的身份，讓旅客從住宿深入了解目的地歷史。系列保留物業特色，不代表所有成員皆採用統一建築形式或相同服務等級。",
+          "source": "https://news.groupbanyan.com/228244-angsana-introduces-heritage-collection-hacienda-xcanatun-and-riads-marrakech/",
+          "aliases": [],
+          "countryCode": null,
+          "country": "創立國家待確認",
+          "categorySource": "https://news.groupbanyan.com/228244-angsana-introduces-heritage-collection-hacienda-xcanatun-and-riads-marrakech/",
+          "categoryBasis": "依官方住宿產品描述編輯分類，非集團正式星級或價格帶認定",
+          "categoryCheckedAt": "2026-12-14"
+        },
+        {
+          "id": "LHI-BRD-00347",
+          "name": "Newmark Collection",
+          "tier": "特殊住宿集合",
+          "category": "special",
+          "originalSegment": "Collection brand — hotels, lodges and reserves",
+          "description": "Newmark 由 Neil Markovitz 於2007年在南非創立，總部位於開普敦，以在地酒店管理及自然旅宿為發展核心。其集合涵蓋歷史都市飯店、鄉間旅宿、島嶼度假及野生動物保護區住宿，保留各物業名稱、地方文化及營運特色。2026年9月納入悅榕集團，第一階段70%股權交易已完成，後續30%另待交割。品牌為跨住宿類型的精選集合，不代表所有成員均為五星級飯店。",
+          "source": "https://news.groupbanyan.com/271182-banyan-group-announces-acquisition-of-newmark-hotels-reserves-adding-26-hotels-lodges-and-reserves-across-seven-african-countries/",
+          "aliases": [],
+          "countryCode": "ZA",
+          "country": "南非",
+          "categorySource": "https://news.groupbanyan.com/271182-banyan-group-announces-acquisition-of-newmark-hotels-reserves-adding-26-hotels-lodges-and-reserves-across-seven-african-countries/",
+          "categoryBasis": "依官方住宿產品描述編輯分類，非集團正式星級或價格帶認定",
+          "categoryCheckedAt": "2026-12-14"
+        }
+      ],
+      "history": [
+        {
+          "year": 1994,
+          "type": "founding",
+          "description": "以泰國普吉島首間 Banyan Tree 度假村為事業起點，開創重視環境與社區的旅宿發展方向。",
+          "source": "https://www.groupbanyan.com/investor-relations"
+        },
+        {
+          "year": 2016,
+          "type": "partnership",
+          "description": "與 Accor 建立策略合作，擴展開發、銷售、訂房及會員通路，維持獨立企業營運。",
+          "source": "https://press.accor.com/banyan-tree-and-accorhotels-announce-strategic-partnership/?lang=eng"
+        },
+        {
+          "year": 2021,
+          "type": "expansion",
+          "description": "公布 Garrya、Homm、Folio 及 Banyan Tree Veya、Escape 五個品牌與延伸系列。",
+          "source": "https://news.groupbanyan.com/223889-banyan-tree-group-introduces-5-brands-to-multi-brand-ecosystem-grounded-in-purposeful-travel/"
+        },
+        {
+          "year": 2024,
+          "type": "rebranding",
+          "description": "集團由 Banyan Tree Group 改用 Banyan Group 名稱，反映多品牌事業；旗艦 Banyan Tree 名稱及上市法人名稱不因此更改。",
+          "source": "https://news.groupbanyan.com/233522-banyan-tree-group-announces-a-shift-of-its-name-to-banyan-group/"
+        },
+        {
+          "year": 2026,
+          "date": "2026-09-17",
+          "type": "acquisition",
+          "description": "完成 Newmark Hotels Proprietary Limited 第一階段交易，取得70%股權；另30%為後續交易，尚不可視為已完成全資收購。",
+          "source": "https://www.groupbanyan.com/sites/btg/files/2026-09/31-26_SGX_17%20Sep%202026_Closing%20of%20Tranche%201%20Transactions%20in%20Transaction%20relating%20to%20Newmark%20Hotels%20Proprietary%20Limited_full%20set.pdf"
+        }
+      ],
+      "subgroups": [
+        {
+          "id": "LHI-SUB-BANYAN-ACCOR",
+          "name": "Accor",
+          "countryCode": "FR",
+          "relationship": "partnership",
+          "description": "2016年建立策略合作，涉及飯店開發、營運及訂房會員網絡；雙方並非母子公司。",
+          "brandIds": [
+            "LHI-BRD-00178",
+            "LHI-BRD-00012"
+          ],
+          "source": "https://press.accor.com/banyan-tree-and-accorhotels-announce-strategic-partnership/?lang=eng"
+        },
+        {
+          "id": "LHI-SUB-BANYAN-NEWMARK",
+          "name": "Newmark Hotels & Reserves",
+          "countryCode": "ZA",
+          "relationship": "subsidiary",
+          "description": "南非酒店管理公司，2026年9月17日完成首階段70%股權收購，保留原品牌與地方營運團隊，剩餘30%依後續交易進行。",
+          "brandIds": [
+            "LHI-BRD-00347"
+          ],
+          "source": "https://news.groupbanyan.com/271182-banyan-group-announces-acquisition-of-newmark-hotels-reserves-adding-26-hotels-lodges-and-reserves-across-seven-african-countries/"
+        },
+        {
+          "id": "LHI-SUB-BANYAN-RES",
+          "name": "住宅與綜合度假開發系列",
+          "countryCode": "TH",
+          "relationship": "非飯店品牌",
+          "description": "Laguna：綜合度假目的地及住宅開發，結合海濱、湖畔居住及休閒設施。Skypark：以集合住宅、服務式公寓及共享屋頂空間為主的住宅系列。Bellaguna：以現代住宅設計及度假環境為主的住宅系列，獨立於酒店客房庫存。三者均保留於集團架構介紹，但不列入飯店品牌總數。",
+          "brandIds": [],
+          "source": "https://www.banyangroupresidences.com/brands"
         }
       ]
     }
