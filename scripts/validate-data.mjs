@@ -16,3 +16,12 @@ for(const s of stats){const g=declared.find(x=>x.key===s.key);assert(g,'Missing 
 const markets=new Set(active.map(h=>h.row[1])).size;assert.equal(Number(app.match(/\['有資料市場',(\d+)\]/)[1]),markets,'Market count mismatch');
 const index=read('index.html'),guide=read('brands.html');assert(!index.includes('const fallback='),'Stale embedded guide');assert(index.includes('brands.html'),'Missing guide navigation');assert(guide.includes('brands.js'),'Missing guide script');
 console.log(JSON.stringify({active:active.length,archived:rows.length-active.length,official:active.filter(h=>h.official).length,markets,groups:data.groups.length,brands:brands.length,history:data.groups.flatMap(g=>g.history).length,alliances:data.alliances.length,missingAdmin:active.filter(h=>!h.adminDivision1).length},null,2));
+
+// Brand taxonomy regression: execute production classifier without network or browser.
+const stubDocument={getElementById:()=>({add(){},addEventListener(){}})};
+const guideScript=read('brands.js').replace(/load\\(\\);\\s*$/,'');
+const classifier=new Function('document','Option',guideScript+'\\nreturn {brandMarket,brandTypes};')(stubDocument,function(){});
+const byName=name=>{const b=brands.find(b=>b.name===name);assert(b,'Missing fixture '+name);return b;};
+for(const [name,tag,want] of [["Cassia","apartment",true],["Cassia","aparthotel",false],["STORYLINE","apartment",false],["STORYLINE","aparthotel",true],["Adagio","aparthotel",true],["Adagio","apartment",false],["The Sebel","apartment",true],["The Sebel","aparthotel",true],["Arena Hotels & Apartments","self-catering",true],["Arena Hotels & Apartments","apartment",false],["Murwab Hotel Group","resort",false],["Policy","lifestyle",false],["Hyatt Vacation Club","club",true],["Shilla Monogram","full",true],["Shilla Stay","select",true]]) assert.equal(classifier.brandTypes(byName(name)).includes(tag),want,'Brand product tag '+name+' / '+tag);
+for(const b of brands){if(b.editorialMarketTier==='Ultra Luxury'){assert(b.editorialMarketEvidence,'Missing editorial evidence '+b.name);assert.equal(classifier.brandMarket(b).key,'ultra');}if(b.recordKind==='operatingPlatform')assert.equal(classifier.brandTypes(b).length,0);}
+console.log('Brand taxonomy regression passed');
