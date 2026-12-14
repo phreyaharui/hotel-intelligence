@@ -6706,7 +6706,7 @@
           "name": "Park Inn by Radisson",
           "tier": "中階至中高階",
           "category": "midscale",
-          "originalSegment": "",
+          "originalSegment": "Midscale / Upper Midscale",
           "description": "麗笙體系中著重實用住宿及旅行便利性的品牌，以色彩活潑的設計、基本客房品質及餐飲服務提供住宿選擇。主要面向商務短住與一般休閒旅客，在服務配置及住宿成本方面與高端完整服務型品牌有所區隔。",
           "source": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
           "aliases": [],
@@ -6725,7 +6725,9 @@
           "positioningSupportingSources": [
             "https://www.radissonhotels.com/en-us/corporate/development-opportunities/our-brands",
             "https://www.radissonhotels.com/en-us/corporate/development-opportunities/our-brands/park-inn"
-          ]
+          ],
+          "officialSegmentSource": "https://www.radissonhotels.com/en-us/corporate/development-opportunities/our-brands/park-inn",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00240",
@@ -6788,7 +6790,7 @@
           "name": "Radisson",
           "tier": "高端（完整服務型）",
           "category": "premium",
-          "originalSegment": "",
+          "originalSegment": "Upscale",
           "description": "麗笙住宿品牌的歷史與美國旅宿發展有關，現行營運及區域品牌權利涉及不同企業體系。品牌著重舒適住宿、餐飲及旅行便利性，服務商務與休閒旅客，各地飯店的實際營運關係及住宿定位須依官方資料分別確認。",
           "source": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
           "aliases": [],
@@ -6806,7 +6808,9 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningSupportingSources": [
             "https://www.radissonhotels.com/en-us/corporate/development-opportunities/our-brands"
-          ]
+          ],
+          "officialSegmentSource": "https://www.radissonhotels.com/en-us/corporate/development-opportunities/our-brands/radisson",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00236",
@@ -6867,7 +6871,7 @@
           "name": "Radisson Individuals",
           "tier": "中高階至高階高端（精選系列）",
           "category": "premium",
-          "originalSegment": "",
+          "originalSegment": "Upscale",
           "description": "麗笙旗下供具獨立識別的飯店加入共同住宿網絡的精選系列品牌，各館可以保留自身名稱、設計及地方文化特色。透過品牌行銷與住宿服務標準建立合作關係，不代表每間成員飯店皆由麗笙直接持有或屬於新建旅宿。 2025年9月官方公布 Premier、Boutique 及 Retreats 三個延伸系列，整體涵蓋中高階至高階高端；Premier 明確定位 Upper Upscale，其他系列依實際產品證據判定。",
           "source": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
           "aliases": [],
@@ -6887,14 +6891,16 @@
             "https://www.radissonhotels.com/en-us/corporate/development-opportunities/our-brands",
             "https://www.radissonhotels.com/en-us/corporate/media/press-releases/Radisson-Individuals-brand-celebrates-100th-property-milestone-and-now-offers-even-more-opportunities-for-guests-and-owners"
           ],
-          "positioningNote": "2025-09-23官方宣布 Premier、Boutique、Retreats 延伸系列；Premier 為 Upper Upscale，其餘未明確指定單一級距。暫在母品牌內分述，獨立系列資料尚未建檔。"
+          "positioningNote": "2025-09-23官方宣布 Premier、Boutique、Retreats 延伸系列；Premier 為 Upper Upscale，其餘未明確指定單一級距。暫在母品牌內分述，獨立系列資料尚未建檔。 官方開發頁母品牌定位為 Upscale，延伸系列定位另計。",
+          "officialSegmentSource": "https://www.radissonhotels.com/en-us/corporate/development-opportunities/our-brands/radisson-individuals",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00238",
           "name": "Radisson RED",
           "tier": "高端至高階高端（生活風格）",
           "category": "premium",
-          "originalSegment": "",
+          "originalSegment": "Upscale / Upper Upscale",
           "description": "以都市文化、當代藝術及生活風格為重點的麗笙住宿品牌，透過鮮明設計與公共交流空間提供不同於傳統商務飯店的體驗。客房及餐飲設施著重實用性，面向偏好自由旅行節奏及創意環境的商務與休閒客群。",
           "source": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
           "aliases": [],
@@ -6913,7 +6919,9 @@
           "positioningSupportingSources": [
             "https://www.radissonhotels.com/en-us/corporate/development-opportunities/our-brands",
             "https://www.radissonhotels.com/en-us/corporate/development-opportunities/our-brands/radisson-red"
-          ]
+          ],
+          "officialSegmentSource": "https://www.radissonhotels.com/en-us/corporate/development-opportunities/our-brands/radisson-red",
+          "officialSegmentCheckedAt": "2026-12-14"
         }
       ],
       "history": [
