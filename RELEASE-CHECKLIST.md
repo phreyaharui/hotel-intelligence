@@ -16,7 +16,7 @@ Release candidate, not a final release.
 - [ ] Mobile/desktop browser visual and interaction smoke test.
 - [x] Initial primary-source URL audit: 404 checked; 323 reachable, 79 access/network issues, 2 HTTP 404/410 (49225530465).
 - [x] Replace two reported missing primary links (Regent Kyoto and Accor/Ennismore; commits 0c89f16b and 7d0a6d8f).
-- [ ] Second source audit 49229903136: review missing URLs and distinguish access restrictions from missing evidence. HTTP success alone does not establish factual accuracy.
+- [x] Second source audit 49229903136 completed: 325 reachable, 79 access/network issues (403:59, 429:6, 500:4, network:10), zero HTTP 404/410. Access issues remain maintenance items; HTTP success alone does not establish factual accuracy.
 - [ ] Create final v1.0.0 tag and release.
 
 Run `node scripts/validate-data.mjs` before each release. Do not treat an inaccessible or blocked source as proof of cancellation. Opening dates are subject to change.
