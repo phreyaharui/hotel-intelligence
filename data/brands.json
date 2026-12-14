@@ -135,11 +135,12 @@
           "tier": "奢華",
           "category": "luxury",
           "originalSegment": "Luxury & Lifestyle",
-          "description": "費爾蒙的名稱源自一九〇七年開幕的舊金山費爾蒙飯店，後來的品牌體系亦承襲加拿大歷史旅宿傳統。旗下飯店涵蓋具有歷史意義的都市地標及自然度假目的地，透過建築特色、餐飲及地方文化呈現不同的住宿體驗。",
-          "source": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "description": "費爾蒙（Fairmont）名稱源於1907年開幕的 Fairmont San Francisco，現代品牌體系則在1999年由 Canadian Pacific Hotels 收購美國 Fairmont 後整合發展，兼具美國地標飯店與加拿大鐵路旅宿兩大歷史脈絡。其加拿大洛磯山脈代表飯店包括1888年開幕的 Fairmont Banff Springs、1890年始建於湖畔的 Fairmont Château Lake Louise，以及由加拿大國家鐵路於1922年正式開設的 Fairmont Jasper Park Lodge。前兩者源自加拿大太平洋鐵路，三者分別位於班夫及賈斯珀國家公園，見證鐵路旅行、山岳度假與自然觀光的發展。品牌亦面對歷史建築維護與國家公園保育的責任；例如 Château Lake Louise 的開發協議涉及限制飯店進一步擴建及將未使用租地歸還公園。2016年雅高完成收購 FRHI，Fairmont 與 Raffles、Swissôtel 一同納入集團。今日品牌結合歷史都市地標與自然目的地的奢華度假體驗。",
+          "source": "https://www.fairmont.com/en/our-story.html",
           "aliases": [],
           "countryCode": "US",
-          "country": "美國"
+          "country": "美國",
+          "categorySource": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2"
         },
         {
           "id": "LHI-BRD-00175",
@@ -555,6 +556,12 @@
         }
       ],
       "history": [
+        {
+          "year": 2016,
+          "type": "acquisition",
+          "description": "7月12日完成收購 FRHI Hotels & Resorts，旗下 Fairmont、Raffles 及 Swissôtel 納入雅高集團，擴大奢華飯店品牌版圖。",
+          "source": "https://press.accor.com/accorhotels-officially-welcomes-fairmont-raffles-and-swissotel/?lang=eng"
+        },
         {
           "year": 2018,
           "type": "acquisition",
