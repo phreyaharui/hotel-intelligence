@@ -3161,7 +3161,10 @@
       "directoryEligible": true,
       "originCountry": null,
       "originSources": [],
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00002",
@@ -3194,7 +3197,9 @@
       "originCountry": null,
       "originSources": [],
       "segment": "Luxury",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00003",
@@ -3227,7 +3232,9 @@
       "originCountry": null,
       "originSources": [],
       "segment": "Luxury",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00004",
@@ -3257,7 +3264,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00005",
@@ -3314,7 +3323,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00006",
@@ -3344,7 +3355,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "TH",
-      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00007",
@@ -3374,7 +3387,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格"
     },
     {
       "id": "LHI-BRD-00008",
@@ -3407,7 +3422,9 @@
       "originCountry": null,
       "originSources": [],
       "segment": "Luxury",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00009",
@@ -3440,7 +3457,9 @@
       "originCountry": null,
       "originSources": [],
       "segment": "Luxury",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00010",
@@ -3476,7 +3495,9 @@
       "originCountry": null,
       "originSources": [],
       "segment": "Luxury",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00011",
@@ -3508,7 +3529,10 @@
       "directoryEligible": true,
       "originCountry": null,
       "originSources": [],
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00012",
@@ -3572,7 +3596,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00013",
@@ -3599,7 +3625,9 @@
       "originCountry": null,
       "originSources": [],
       "segment": "Luxury",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00014",
@@ -3659,7 +3687,9 @@
       ],
       "directoryEligible": true,
       "segment": "Luxury",
-      "openingCoverage": "TRACKED"
+      "openingCoverage": "TRACKED",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00015",
@@ -3723,7 +3753,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00016",
@@ -3809,7 +3841,10 @@
       "directoryEligible": true,
       "originCountry": null,
       "originSources": [],
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00020",
@@ -3867,7 +3902,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required."
+      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required.",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00023",
@@ -3913,7 +3950,9 @@
         }
       ],
       "segment": "Luxury",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00024",
@@ -3948,7 +3987,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles."
+      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles.",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00025",
@@ -4000,7 +4041,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00026",
@@ -4030,7 +4073,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00027",
@@ -4082,7 +4127,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00028",
@@ -4152,7 +4199,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00030",
@@ -4198,7 +4247,9 @@
         }
       ],
       "segment": "Luxury",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00031",
@@ -4267,7 +4318,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00032",
@@ -4346,7 +4399,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00035",
@@ -4376,7 +4431,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00036",
@@ -4406,7 +4463,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00037",
@@ -4444,7 +4503,10 @@
       "openingCoverage": "TRACKED",
       "directoryEligible": true,
       "originCountry": null,
-      "originSources": []
+      "originSources": [],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00038",
@@ -4508,7 +4570,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00039",
@@ -4591,7 +4655,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00041",
@@ -4651,7 +4717,9 @@
       "proposedOriginCountry": "FR",
       "proposedOrigin": "法國巴黎",
       "proposedFoundingYear": 1972,
-      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Brand history, origin and specific claims require independent source review before publication."
+      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Brand history, origin and specific claims require independent source review before publication.",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00044",
@@ -4684,7 +4752,9 @@
       "originCountry": null,
       "originSources": [],
       "segment": "Luxury",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00045",
@@ -4720,7 +4790,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "MU",
-      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles."
+      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles.",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00046",
@@ -4772,7 +4844,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00047",
@@ -4804,7 +4878,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required."
+      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required.",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00048",
@@ -4855,7 +4931,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00049",
@@ -4882,7 +4960,9 @@
       "originCountry": null,
       "originSources": [],
       "segment": "Luxury resort",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00050",
@@ -4912,7 +4992,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00051",
@@ -4959,7 +5041,9 @@
       "originCountry": null,
       "originSources": [],
       "segment": "Luxury",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00053",
@@ -4989,7 +5073,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required."
+      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required.",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00054",
@@ -5024,7 +5110,9 @@
       "originCountry": null,
       "originSources": [],
       "segment": "Luxury",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00055",
@@ -5051,7 +5139,10 @@
       "segment": "Hotel portfolio",
       "originCountry": null,
       "originSources": [],
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00056",
@@ -5084,7 +5175,9 @@
       "originCountry": null,
       "originSources": [],
       "segment": "Luxury",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00057",
@@ -5128,7 +5221,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00059",
@@ -5193,7 +5288,10 @@
       "openingCoverage": "TRACKED",
       "directoryEligible": true,
       "originCountry": null,
-      "originSources": []
+      "originSources": [],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00061",
@@ -5222,7 +5320,9 @@
       "segment": "Luxury",
       "originCountry": null,
       "originSources": [],
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00062",
@@ -5288,7 +5388,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00064",
@@ -5318,7 +5420,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00065",
@@ -5408,7 +5512,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00067",
@@ -5472,7 +5578,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00068",
@@ -5511,7 +5619,9 @@
       "originCountry": null,
       "originSources": [],
       "segment": "Luxury collection",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00069",
@@ -5562,7 +5672,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00070",
@@ -5594,7 +5706,9 @@
       "proposedOriginCountry": "US",
       "proposedOrigin": "美國麻薩諸塞州",
       "proposedFoundingYear": 1937,
-      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Brand history, origin and specific claims require independent source review before publication."
+      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Brand history, origin and specific claims require independent source review before publication.",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00071",
@@ -5638,7 +5752,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required."
+      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required.",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00073",
@@ -5664,7 +5780,10 @@
       "directoryEligible": true,
       "originCountry": null,
       "originSources": [],
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00074",
@@ -5694,7 +5813,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00075",
@@ -5746,7 +5867,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00076",
@@ -5792,7 +5915,12 @@
       "directoryEligible": true,
       "originCountry": null,
       "originSources": [],
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華",
+      "editorialCategoryBasis": "官方自稱五星奢華精品飯店。；本站編輯分類，非官方星級。",
+      "editorialCategorySource": "https://www.thehari.com/london/",
+      "editorialCategoryCheckedAt": "2026-12-14"
     },
     {
       "id": "LHI-BRD-00078",
@@ -5845,7 +5973,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00079",
@@ -5893,7 +6023,9 @@
         }
       ],
       "segment": "Luxury",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00080",
@@ -5953,7 +6085,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "GB",
-      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00083",
@@ -5988,7 +6122,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "JP",
-      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles."
+      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles.",
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格"
     },
     {
       "id": "LHI-BRD-00084",
@@ -6024,7 +6160,9 @@
       "segment": "奢華",
       "originCountry": null,
       "originSources": [],
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00085",
@@ -6070,7 +6208,9 @@
         }
       ],
       "segment": "Luxury",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00086",
@@ -6100,7 +6240,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "GB",
-      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00087",
@@ -6194,7 +6336,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00090",
@@ -6224,7 +6368,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required."
+      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required.",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00091",
@@ -6254,7 +6400,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00092",
@@ -6284,7 +6432,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required."
+      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required.",
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格"
     },
     {
       "id": "LHI-BRD-00093",
@@ -6314,7 +6464,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required."
+      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required.",
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格"
     },
     {
       "id": "LHI-BRD-00094",
@@ -6344,7 +6496,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required."
+      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required.",
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格"
     },
     {
       "id": "LHI-BRD-00095",
@@ -6374,7 +6528,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required."
+      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required.",
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格"
     },
     {
       "id": "LHI-BRD-00096",
@@ -6404,7 +6560,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required."
+      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required.",
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格"
     },
     {
       "id": "LHI-BRD-00097",
@@ -6434,7 +6592,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required."
+      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required.",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00098",
@@ -6464,7 +6624,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required."
+      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required.",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00099",
@@ -6494,7 +6656,10 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required."
+      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required.",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00100",
@@ -6524,7 +6689,10 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required."
+      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required.",
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00101",
@@ -6554,7 +6722,11 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required."
+      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required.",
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格",
+      "editorialCategoryBasis": "官方資料支持產品類型；本站編輯分類，非星級。",
+      "editorialCategorySource": "https://stories.hilton.com/releases/launch-of-outset-collection-by-hilton"
     },
     {
       "id": "LHI-BRD-00102",
@@ -6584,7 +6756,10 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required."
+      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required.",
+      "editorialCategory": "extended",
+      "editorialCategoryLabel": "長住",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00103",
@@ -6614,7 +6789,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required."
+      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required.",
+      "editorialCategory": "extended",
+      "editorialCategoryLabel": "長住"
     },
     {
       "id": "LHI-BRD-00104",
@@ -6644,7 +6821,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required."
+      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required.",
+      "editorialCategory": "extended",
+      "editorialCategoryLabel": "長住"
     },
     {
       "id": "LHI-BRD-00105",
@@ -6674,7 +6853,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required."
+      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required.",
+      "editorialCategory": "extended",
+      "editorialCategoryLabel": "長住"
     },
     {
       "id": "LHI-BRD-00106",
@@ -6704,7 +6885,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required."
+      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required.",
+      "editorialCategory": "extended",
+      "editorialCategoryLabel": "長住"
     },
     {
       "id": "LHI-BRD-00107",
@@ -6734,7 +6917,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required."
+      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required.",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00108",
@@ -6764,7 +6949,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required."
+      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required.",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00109",
@@ -6794,7 +6981,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required."
+      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required.",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00110",
@@ -6824,7 +7013,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required."
+      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required.",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00111",
@@ -6854,7 +7045,10 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required."
+      "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required.",
+      "editorialCategory": "special",
+      "editorialCategoryLabel": "特殊住宿類型",
+      "editorialCategoryBasis": "依原始品牌介紹判定住宿類型，未重新查證。"
     },
     {
       "id": "LHI-BRD-00112",
@@ -6896,7 +7090,9 @@
         }
       ],
       "profileReviewNote": "Rewritten against retrieved corporate history and brand positioning; unsupported founding-country or date claims omitted.",
-      "profileVerifiedAt": "2026-12-13"
+      "profileVerifiedAt": "2026-12-13",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00113",
@@ -6928,7 +7124,9 @@
       "proposedOriginCountry": "US",
       "proposedOrigin": "美國度假會籍業務",
       "proposedFoundingYear": null,
-      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Brand history, origin and specific claims require independent source review before publication."
+      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Brand history, origin and specific claims require independent source review before publication.",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00114",
@@ -6970,7 +7168,9 @@
         }
       ],
       "profileReviewNote": "Rewritten against retrieved corporate history and brand positioning; unsupported founding-country or date claims omitted.",
-      "profileVerifiedAt": "2026-12-13"
+      "profileVerifiedAt": "2026-12-13",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00115",
@@ -7012,7 +7212,9 @@
         }
       ],
       "profileReviewNote": "Rewritten against retrieved corporate history and brand positioning; unsupported founding-country or date claims omitted.",
-      "profileVerifiedAt": "2026-12-13"
+      "profileVerifiedAt": "2026-12-13",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00116",
@@ -7047,7 +7249,9 @@
       "originCountry": null,
       "originSources": [],
       "profileReviewNote": "Rewritten against retrieved corporate history and brand positioning; unsupported founding-country or date claims omitted.",
-      "profileVerifiedAt": "2026-12-13"
+      "profileVerifiedAt": "2026-12-13",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00117",
@@ -7079,7 +7283,9 @@
       "proposedOriginCountry": "US",
       "proposedOrigin": "美國田納西州",
       "proposedFoundingYear": null,
-      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Brand history, origin and specific claims require independent source review before publication."
+      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Brand history, origin and specific claims require independent source review before publication.",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00118",
@@ -7121,7 +7327,9 @@
         }
       ],
       "profileReviewNote": "Rewritten against retrieved corporate history and brand positioning; unsupported founding-country or date claims omitted.",
-      "profileVerifiedAt": "2026-12-13"
+      "profileVerifiedAt": "2026-12-13",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00119",
@@ -7152,7 +7360,9 @@
       "originSources": [],
       "proposedOriginCountry": "US",
       "proposedFoundingYear": null,
-      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Historical details and origin require independent verification before release."
+      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Historical details and origin require independent verification before release.",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00120",
@@ -7183,7 +7393,9 @@
       "originSources": [],
       "proposedOriginCountry": "US",
       "proposedFoundingYear": 1998,
-      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Historical details and origin require independent verification before release."
+      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Historical details and origin require independent verification before release.",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00121",
@@ -7225,7 +7437,9 @@
         }
       ],
       "profileReviewNote": "Rewritten against retrieved corporate history and brand positioning; unsupported founding-country or date claims omitted.",
-      "profileVerifiedAt": "2026-12-13"
+      "profileVerifiedAt": "2026-12-13",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00122",
@@ -7256,7 +7470,9 @@
       "originSources": [],
       "proposedOriginCountry": "ES",
       "proposedFoundingYear": 1998,
-      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Historical details and origin require independent verification before release."
+      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Historical details and origin require independent verification before release.",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00123",
@@ -7291,7 +7507,9 @@
       "originCountry": null,
       "originSources": [],
       "profileReviewNote": "Rewritten against retrieved corporate history and brand positioning; unsupported founding-country or date claims omitted.",
-      "profileVerifiedAt": "2026-12-13"
+      "profileVerifiedAt": "2026-12-13",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00124",
@@ -7322,7 +7540,9 @@
       "originSources": [],
       "proposedOriginCountry": "US",
       "proposedFoundingYear": 2008,
-      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Historical details and origin require independent verification before release."
+      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Historical details and origin require independent verification before release.",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00125",
@@ -7357,7 +7577,9 @@
       "originCountry": null,
       "originSources": [],
       "profileReviewNote": "Rewritten against retrieved corporate history and brand positioning; unsupported founding-country or date claims omitted.",
-      "profileVerifiedAt": "2026-12-13"
+      "profileVerifiedAt": "2026-12-13",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00126",
@@ -7388,7 +7610,9 @@
       "originSources": [],
       "proposedOriginCountry": "ZA",
       "proposedFoundingYear": 1984,
-      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Historical details and origin require independent verification before release."
+      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Historical details and origin require independent verification before release.",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00127",
@@ -7419,7 +7643,9 @@
       "originSources": [],
       "proposedOriginCountry": "MX",
       "proposedFoundingYear": 2002,
-      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Historical details and origin require independent verification before release."
+      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Historical details and origin require independent verification before release.",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00128",
@@ -7450,7 +7676,9 @@
       "originSources": [],
       "proposedOriginCountry": null,
       "proposedFoundingYear": null,
-      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Historical details and origin require independent verification before release."
+      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Historical details and origin require independent verification before release.",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00129",
@@ -7481,7 +7709,9 @@
       "originSources": [],
       "proposedOriginCountry": null,
       "proposedFoundingYear": 2025,
-      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Historical details and origin require independent verification before release."
+      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Historical details and origin require independent verification before release.",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00130",
@@ -7523,7 +7753,9 @@
         }
       ],
       "profileReviewNote": "Rewritten against retrieved corporate history and brand positioning; unsupported founding-country or date claims omitted.",
-      "profileVerifiedAt": "2026-12-13"
+      "profileVerifiedAt": "2026-12-13",
+      "editorialCategory": "extended",
+      "editorialCategoryLabel": "長住"
     },
     {
       "id": "LHI-BRD-00131",
@@ -7565,7 +7797,9 @@
         }
       ],
       "profileReviewNote": "Rewritten against retrieved corporate history and brand positioning; unsupported founding-country or date claims omitted.",
-      "profileVerifiedAt": "2026-12-13"
+      "profileVerifiedAt": "2026-12-13",
+      "editorialCategory": "extended",
+      "editorialCategoryLabel": "長住"
     },
     {
       "id": "LHI-BRD-00132",
@@ -7596,7 +7830,9 @@
       "originSources": [],
       "proposedOriginCountry": "US",
       "proposedFoundingYear": 2008,
-      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Historical details and origin require independent verification before release."
+      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Historical details and origin require independent verification before release.",
+      "editorialCategory": "extended",
+      "editorialCategoryLabel": "長住"
     },
     {
       "id": "LHI-BRD-00133",
@@ -7627,7 +7863,9 @@
       "originSources": [],
       "proposedOriginCountry": "US",
       "proposedFoundingYear": 2023,
-      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Historical details and origin require independent verification before release."
+      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Historical details and origin require independent verification before release.",
+      "editorialCategory": "extended",
+      "editorialCategoryLabel": "長住"
     },
     {
       "id": "LHI-BRD-00134",
@@ -7658,7 +7896,9 @@
       "originSources": [],
       "proposedOriginCountry": null,
       "proposedFoundingYear": 2022,
-      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Historical details and origin require independent verification before release."
+      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Historical details and origin require independent verification before release.",
+      "editorialCategory": "extended",
+      "editorialCategoryLabel": "長住"
     },
     {
       "id": "LHI-BRD-00135",
@@ -7689,7 +7929,9 @@
       "originSources": [],
       "proposedOriginCountry": null,
       "proposedFoundingYear": null,
-      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Historical details and origin require independent verification before release."
+      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Historical details and origin require independent verification before release.",
+      "editorialCategory": "extended",
+      "editorialCategoryLabel": "長住"
     },
     {
       "id": "LHI-BRD-00136",
@@ -7731,7 +7973,10 @@
         }
       ],
       "profileReviewNote": "Rewritten against retrieved corporate history and brand positioning; unsupported founding-country or date claims omitted.",
-      "profileVerifiedAt": "2026-12-13"
+      "profileVerifiedAt": "2026-12-13",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00137",
@@ -7772,7 +8017,10 @@
       "originCountry": null,
       "originSources": [],
       "profileReviewNote": "Rewritten against retrieved corporate history and brand positioning; unsupported founding-country or date claims omitted.",
-      "profileVerifiedAt": "2026-12-13"
+      "profileVerifiedAt": "2026-12-13",
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00138",
@@ -7807,7 +8055,10 @@
       "originCountry": null,
       "originSources": [],
       "profileReviewNote": "Rewritten against retrieved corporate history and brand positioning; unsupported founding-country or date claims omitted.",
-      "profileVerifiedAt": "2026-12-13"
+      "profileVerifiedAt": "2026-12-13",
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00139",
@@ -7839,7 +8090,11 @@
       "proposedOriginCountry": null,
       "proposedOrigin": null,
       "proposedFoundingYear": null,
-      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Brand history, origin and specific claims require independent source review before publication."
+      "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Brand history, origin and specific claims require independent source review before publication.",
+      "editorialCategory": "special",
+      "editorialCategoryLabel": "特殊住宿類型",
+      "editorialCategoryBasis": "官方資料支持產品類型；本站編輯分類，非星級。",
+      "editorialCategorySource": "https://www.marriott.com/brands/outdoor-collection.mi"
     },
     {
       "id": "LHI-BRD-00140",
@@ -7869,7 +8124,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00141",
@@ -7899,7 +8156,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00142",
@@ -7929,7 +8188,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00143",
@@ -7959,7 +8220,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "DE",
-      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00144",
@@ -7989,7 +8252,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "CN",
-      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00145",
@@ -8019,7 +8284,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00146",
@@ -8049,7 +8316,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00147",
@@ -8079,7 +8348,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00148",
@@ -8109,7 +8380,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00149",
@@ -8139,7 +8412,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00150",
@@ -8169,7 +8444,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00151",
@@ -8199,7 +8476,10 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
+      "editorialCategory": "special",
+      "editorialCategoryLabel": "特殊住宿類型",
+      "editorialCategoryBasis": "依原始品牌介紹判定住宿類型，未重新查證。"
     },
     {
       "id": "LHI-BRD-00152",
@@ -8229,7 +8509,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
+      "editorialCategory": "extended",
+      "editorialCategoryLabel": "長住"
     },
     {
       "id": "LHI-BRD-00153",
@@ -8259,7 +8541,10 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
+      "editorialCategory": "extended",
+      "editorialCategoryLabel": "長住",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00154",
@@ -8289,7 +8574,10 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
+      "editorialCategory": "extended",
+      "editorialCategoryLabel": "長住",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00155",
@@ -8328,7 +8616,9 @@
       ],
       "lastVerified": "2026-12-13",
       "originCountry": null,
-      "originSources": []
+      "originSources": [],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00156",
@@ -8380,7 +8670,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00157",
@@ -8420,7 +8712,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00158",
@@ -8472,7 +8766,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00159",
@@ -8524,7 +8820,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00160",
@@ -8576,7 +8874,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00161",
@@ -8628,7 +8928,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00162",
@@ -8680,7 +8982,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00163",
@@ -8732,7 +9036,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00164",
@@ -8784,7 +9090,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00165",
@@ -8836,7 +9144,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00166",
@@ -8875,7 +9185,9 @@
       ],
       "lastVerified": "2026-12-13",
       "originCountry": null,
-      "originSources": []
+      "originSources": [],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00167",
@@ -8927,7 +9239,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00168",
@@ -8979,7 +9293,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00169",
@@ -9031,7 +9347,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00170",
@@ -9083,7 +9401,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00171",
@@ -9135,7 +9455,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00172",
@@ -9187,7 +9509,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00173",
@@ -9239,7 +9563,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00174",
@@ -9291,7 +9617,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00175",
@@ -9330,7 +9658,9 @@
       ],
       "lastVerified": "2026-12-13",
       "originCountry": null,
-      "originSources": []
+      "originSources": [],
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00176",
@@ -9382,7 +9712,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00177",
@@ -9434,7 +9766,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00178",
@@ -9498,7 +9832,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00179",
@@ -9543,7 +9879,9 @@
       ],
       "lastVerified": "2026-12-13",
       "originCountry": null,
-      "originSources": []
+      "originSources": [],
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00180",
@@ -9595,7 +9933,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00181",
@@ -9647,7 +9987,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00182",
@@ -9699,7 +10041,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00183",
@@ -9751,7 +10095,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00184",
@@ -9803,7 +10149,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00185",
@@ -9842,7 +10190,9 @@
       ],
       "lastVerified": "2026-12-13",
       "originCountry": null,
-      "originSources": []
+      "originSources": [],
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00186",
@@ -9872,7 +10222,12 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles."
+      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles.",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階",
+      "editorialCategoryBasis": "品牌共同創建方描述中國生活風格商務旅宿；中階為本站暫定，另參考Skift中高階定位。；本站編輯分類，非官方星級。",
+      "editorialCategorySource": "https://www.labbrand.com/news/lab-news/labbrand-facilitated-development-of-new-hotel-brand-neqta-for-frhi-golden-land-group.html",
+      "editorialCategoryCheckedAt": "2026-12-14"
     },
     {
       "id": "LHI-BRD-00187",
@@ -9924,7 +10279,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "economy",
+      "editorialCategoryLabel": "經濟"
     },
     {
       "id": "LHI-BRD-00188",
@@ -9957,7 +10314,9 @@
       ],
       "lastVerified": "2026-12-13",
       "originCountry": null,
-      "originSources": []
+      "originSources": [],
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00189",
@@ -10021,7 +10380,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "economy",
+      "editorialCategoryLabel": "經濟"
     },
     {
       "id": "LHI-BRD-00190",
@@ -10073,7 +10434,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "economy",
+      "editorialCategoryLabel": "經濟"
     },
     {
       "id": "LHI-BRD-00191",
@@ -10137,7 +10500,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "economy",
+      "editorialCategoryLabel": "經濟"
     },
     {
       "id": "LHI-BRD-00192",
@@ -10201,7 +10566,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "economy",
+      "editorialCategoryLabel": "經濟"
     },
     {
       "id": "LHI-BRD-00193",
@@ -10253,7 +10620,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "economy",
+      "editorialCategoryLabel": "經濟"
     },
     {
       "id": "LHI-BRD-00194",
@@ -10298,7 +10667,9 @@
       ],
       "lastVerified": "2026-12-13",
       "originCountry": null,
-      "originSources": []
+      "originSources": [],
+      "editorialCategory": "economy",
+      "editorialCategoryLabel": "經濟"
     },
     {
       "id": "LHI-BRD-00195",
@@ -10328,7 +10699,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00196",
@@ -10358,7 +10731,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00197",
@@ -10388,7 +10763,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00198",
@@ -10418,7 +10795,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格"
     },
     {
       "id": "LHI-BRD-00199",
@@ -10448,7 +10827,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格"
     },
     {
       "id": "LHI-BRD-00200",
@@ -10478,7 +10859,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格"
     },
     {
       "id": "LHI-BRD-00201",
@@ -10508,7 +10891,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格"
     },
     {
       "id": "LHI-BRD-00202",
@@ -10538,7 +10923,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格"
     },
     {
       "id": "LHI-BRD-00203",
@@ -10568,7 +10955,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格"
     },
     {
       "id": "LHI-BRD-00204",
@@ -10598,7 +10987,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格"
     },
     {
       "id": "LHI-BRD-00205",
@@ -10628,7 +11019,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "DE",
-      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格"
     },
     {
       "id": "LHI-BRD-00206",
@@ -10658,7 +11051,11 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
+      "editorialCategory": "special",
+      "editorialCategoryLabel": "特殊住宿類型",
+      "editorialCategoryBasis": "官方資料支持產品類型；本站編輯分類，非星級。",
+      "editorialCategorySource": "https://newsroom.hyatt.com/2026-january-27-hyattinclusivecollectionleadershipappointment"
     },
     {
       "id": "LHI-BRD-00207",
@@ -10688,7 +11085,11 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
+      "editorialCategory": "special",
+      "editorialCategoryLabel": "特殊住宿類型",
+      "editorialCategoryBasis": "官方資料支持產品類型；本站編輯分類，非星級。",
+      "editorialCategorySource": "https://newsroom.hyatt.com/2026-january-27-hyattinclusivecollectionleadershipappointment"
     },
     {
       "id": "LHI-BRD-00208",
@@ -10718,7 +11119,11 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
+      "editorialCategory": "special",
+      "editorialCategoryLabel": "特殊住宿類型",
+      "editorialCategoryBasis": "官方資料支持產品類型；本站編輯分類，非星級。",
+      "editorialCategorySource": "https://newsroom.hyatt.com/2026-january-27-hyattinclusivecollectionleadershipappointment"
     },
     {
       "id": "LHI-BRD-00209",
@@ -10748,7 +11153,11 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
+      "editorialCategory": "special",
+      "editorialCategoryLabel": "特殊住宿類型",
+      "editorialCategoryBasis": "官方資料支持產品類型；本站編輯分類，非星級。",
+      "editorialCategorySource": "https://newsroom.hyatt.com/2026-january-27-hyattinclusivecollectionleadershipappointment"
     },
     {
       "id": "LHI-BRD-00210",
@@ -10778,7 +11187,11 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
+      "editorialCategory": "special",
+      "editorialCategoryLabel": "特殊住宿類型",
+      "editorialCategoryBasis": "官方資料支持產品類型；本站編輯分類，非星級。",
+      "editorialCategorySource": "https://newsroom.hyatt.com/2026-january-27-hyattinclusivecollectionleadershipappointment"
     },
     {
       "id": "LHI-BRD-00211",
@@ -10808,7 +11221,10 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00212",
@@ -10838,7 +11254,11 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "ES",
-      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
+      "editorialCategory": "special",
+      "editorialCategoryLabel": "特殊住宿類型",
+      "editorialCategoryBasis": "官方資料支持產品類型；本站編輯分類，非星級。",
+      "editorialCategorySource": "https://newsroom.hyatt.com/2026-january-27-hyattinclusivecollectionleadershipappointment"
     },
     {
       "id": "LHI-BRD-00213",
@@ -10868,7 +11288,11 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "ES",
-      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
+      "editorialCategory": "special",
+      "editorialCategoryLabel": "特殊住宿類型",
+      "editorialCategoryBasis": "官方資料支持產品類型；本站編輯分類，非星級。",
+      "editorialCategorySource": "https://newsroom.hyatt.com/2026-january-27-hyattinclusivecollectionleadershipappointment"
     },
     {
       "id": "LHI-BRD-00214",
@@ -10898,7 +11322,11 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
+      "editorialCategory": "special",
+      "editorialCategoryLabel": "特殊住宿類型",
+      "editorialCategoryBasis": "官方資料支持產品類型；本站編輯分類，非星級。",
+      "editorialCategorySource": "https://newsroom.hyatt.com/2026-january-27-hyattinclusivecollectionleadershipappointment"
     },
     {
       "id": "LHI-BRD-00215",
@@ -10928,7 +11356,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00216",
@@ -10958,7 +11388,12 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端",
+      "editorialCategoryBasis": "官方定位橫跨高端至奢華，本站採高端分類。；本站編輯分類，非官方星級。",
+      "editorialCategorySource": "https://newsroom.hyatt.com/Destination-by-Hyatt-brand-information",
+      "editorialCategoryCheckedAt": "2026-12-14"
     },
     {
       "id": "LHI-BRD-00217",
@@ -10988,7 +11423,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格"
     },
     {
       "id": "LHI-BRD-00218",
@@ -11018,7 +11455,11 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
+      "editorialCategory": "special",
+      "editorialCategoryLabel": "特殊住宿類型",
+      "editorialCategoryBasis": "官方資料支持產品類型；本站編輯分類，非星級。",
+      "editorialCategorySource": "https://newsroom.hyatt.com/2026-june-10-secretsawaytogether"
     },
     {
       "id": "LHI-BRD-00219",
@@ -11048,7 +11489,10 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00220",
@@ -11078,7 +11522,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00221",
@@ -11108,7 +11554,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00222",
@@ -11138,7 +11586,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00223",
@@ -11168,7 +11618,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00224",
@@ -11198,7 +11650,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00225",
@@ -11228,7 +11682,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00226",
@@ -11258,7 +11714,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "CN",
-      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication."
+      "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00227",
@@ -11288,7 +11746,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "PT",
-      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00228",
@@ -11318,7 +11778,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "ES",
-      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00229",
@@ -11348,7 +11810,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00230",
@@ -11378,7 +11842,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "TH",
-      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00231",
@@ -11408,7 +11874,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00232",
@@ -11438,7 +11906,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "ES",
-      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00233",
@@ -11468,7 +11938,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "AU",
-      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00234",
@@ -11498,7 +11970,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication."
+      "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00235",
@@ -11527,7 +12001,10 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles."
+      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles.",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00236",
@@ -11556,7 +12033,10 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles."
+      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles.",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00237",
@@ -11585,7 +12065,10 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles."
+      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles.",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00238",
@@ -11614,7 +12097,10 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles."
+      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles.",
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00239",
@@ -11643,7 +12129,12 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles."
+      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles.",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端",
+      "editorialCategoryBasis": "官方橫跨中高階至高端，本站採高端分類。；本站編輯分類，非官方星級。",
+      "editorialCategorySource": "https://www.radissonhotels.com/en-us/corporate/media/press-releases/Radisson-Individuals-brand-celebrates-100th-property-milestone-and-now-offers-even-more-opportunities-for-guests-and-owners",
+      "editorialCategoryCheckedAt": "2026-12-14"
     },
     {
       "id": "LHI-BRD-00240",
@@ -11672,7 +12163,10 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles."
+      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles.",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00241",
@@ -11701,7 +12195,10 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles."
+      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles.",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00242",
@@ -11730,7 +12227,10 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "US",
-      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles."
+      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles.",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00243",
@@ -11759,7 +12259,10 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "DE",
-      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles."
+      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles.",
+      "editorialCategory": "economy",
+      "editorialCategoryLabel": "經濟",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00244",
@@ -11788,7 +12291,10 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles."
+      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles.",
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00245",
@@ -11823,7 +12329,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "CN",
-      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles."
+      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles.",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00246",
@@ -11852,7 +12360,9 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles."
+      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles.",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00247",
@@ -11896,7 +12406,9 @@
       "verificationStatus": "VERIFIED",
       "lastVerified": "2026-12-13",
       "originCountry": null,
-      "originSources": []
+      "originSources": [],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00248",
@@ -11941,7 +12453,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00249",
@@ -11977,7 +12491,10 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "MU",
-      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles."
+      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles.",
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00250",
@@ -12013,7 +12530,12 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "MU",
-      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles."
+      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles.",
+      "editorialCategory": "special",
+      "editorialCategoryLabel": "特殊住宿類型",
+      "editorialCategoryBasis": "官方提供全包式度假產品。；本站編輯分類，非官方星級。",
+      "editorialCategorySource": "https://www.tamassaresorts.com/en/mauritius/hotel/bel-ombre",
+      "editorialCategoryCheckedAt": "2026-12-14"
     },
     {
       "id": "LHI-BRD-00251",
@@ -12024,7 +12546,7 @@
       "headquarters": null,
       "founders": [],
       "officialWebsite": "https://www.sociohotels.com/",
-      "profile": "現有集團品牌資料列出的住宿概念，品牌名稱及營運體系已納入候選百科資料。其正式發表歷史、實際旅宿形式與目標客群仍須官方品牌說明確認，不能單憑名稱推定住宿價格、星級、設計特色或開幕追蹤資格。",
+      "profile": "The Lux Collective旗下都市商務與生活風格住宿品牌，以城市文化、社交交流及彈性工作休閒需求為核心。首館規劃於模里西斯Tribeca Central，品牌亦公布阿曼據點；個別飯店開幕日期依正式公告確認。",
       "segment": null,
       "openingCoverage": "DIRECTORY_ONLY",
       "sources": [
@@ -12040,6 +12562,12 @@
           "title": "The Lux Collective brand ownership statement",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://tribecacentral.com/stay.html",
+          "title": "Official brand positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-14"
         }
       ],
       "directoryEligible": true,
@@ -12049,7 +12577,12 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": null,
-      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles."
+      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles.",
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格",
+      "editorialCategoryBasis": "首館開發方明確定位為都市商務與生活風格飯店。；本站編輯分類，非官方星級。",
+      "editorialCategorySource": "https://tribecacentral.com/stay.html",
+      "editorialCategoryCheckedAt": "2026-12-14"
     },
     {
       "id": "LHI-BRD-00252",
@@ -12100,7 +12633,10 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "special",
+      "editorialCategoryLabel": "特殊住宿類型",
+      "editorialCategoryBasis": "依原始品牌介紹判定住宿類型，未重新查證。"
     },
     {
       "id": "LHI-BRD-00253",
@@ -12151,7 +12687,10 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "special",
+      "editorialCategoryLabel": "特殊住宿類型",
+      "editorialCategoryBasis": "依原始品牌介紹判定住宿類型，未重新查證。"
     },
     {
       "id": "LHI-BRD-00254",
@@ -12202,7 +12741,10 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00255",
@@ -12253,7 +12795,10 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00256",
@@ -12304,7 +12849,10 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "special",
+      "editorialCategoryLabel": "特殊住宿類型",
+      "editorialCategoryBasis": "依原始品牌介紹判定住宿類型，未重新查證。"
     },
     {
       "id": "LHI-BRD-00257",
@@ -12355,7 +12903,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00258",
@@ -12393,7 +12943,9 @@
       "directoryEligible": true,
       "verificationStatus": "VERIFIED",
       "originCountry": null,
-      "originSources": []
+      "originSources": [],
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格"
     },
     {
       "id": "LHI-BRD-00259",
@@ -12450,7 +13002,9 @@
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
         }
-      ]
+      ],
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00260",
@@ -12460,7 +13014,7 @@
       "origin": null,
       "headquarters": null,
       "founders": [],
-      "profile": "日本旅宿企業發展的新住宿品牌，與既有精品飯店事業共同構成集團住宿體系。品牌的個別開發案仍需依正式公告確認設計、服務與市場定位，百科先保留其品牌背景及營運關聯，不因品牌新設而自動收錄所有開幕案。",
+      "profile": "日本T&G在TRUNK之後推出的生活風格酒店品牌，以感官探索與安靜休憩之間的平衡為住宿設計核心。首館THE GENTLE KAMAKURA於2026年12月8日開放預訂，官方預定2027年2月28日試營運、4月17日正式開幕。",
       "segment": null,
       "openingCoverage": "PENDING",
       "sources": [
@@ -12469,6 +13023,12 @@
           "title": "T&G official GENTLE brand launch",
           "inspection": "SEARCH_EXCERPT",
           "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.tgn.co.jp/news/post/603/",
+          "title": "Official brand positioning",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-14"
         }
       ],
       "officialWebsite": null,
@@ -12479,7 +13039,12 @@
       "originCountry": null,
       "originSources": [],
       "proposedOriginCountry": "JP",
-      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles."
+      "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles.",
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格",
+      "editorialCategoryBasis": "官方2026年12月8日新聞稿明確稱生活風格酒店。；本站編輯分類，非官方星級。",
+      "editorialCategorySource": "https://www.tgn.co.jp/news/post/603/",
+      "editorialCategoryCheckedAt": "2026-12-14"
     },
     {
       "id": "LHI-BRD-00261",
@@ -12527,7 +13092,9 @@
       "officialWebsite": "https://www.hshgroup.com/en/our-businesses/hotels/the-peninsula-hong-kong",
       "lastVerified": "2026-12-13",
       "headquarters": null,
-      "founders": []
+      "founders": [],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00262",
@@ -12561,7 +13128,9 @@
       "officialWebsite": "https://www.oetkerhotels.com/about/history/",
       "lastVerified": "2026-12-13",
       "headquarters": null,
-      "founders": []
+      "founders": [],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00263",
@@ -12595,7 +13164,9 @@
       "officialWebsite": "https://www.maybourne.com/en/about-us",
       "lastVerified": "2026-12-13",
       "headquarters": null,
-      "founders": []
+      "founders": [],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00264",
@@ -12627,7 +13198,9 @@
       "officialWebsite": "https://www.roccofortehotels.com/forte-family/the-rocco-forte-hotels-story/",
       "lastVerified": "2026-12-13",
       "headquarters": null,
-      "founders": []
+      "founders": [],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00265",
@@ -12659,7 +13232,9 @@
       "officialWebsite": "https://www.comogroup.com/hotels-resorts/",
       "lastVerified": "2026-12-13",
       "headquarters": null,
-      "founders": []
+      "founders": [],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00266",
@@ -12691,7 +13266,9 @@
       "officialWebsite": "https://www.comogroup.com/hotels-resorts/",
       "lastVerified": "2026-12-13",
       "headquarters": null,
-      "founders": []
+      "founders": [],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00267",
@@ -12723,7 +13300,10 @@
       "officialWebsite": "https://www.kerzner.com/our-brands",
       "lastVerified": "2026-12-13",
       "headquarters": null,
-      "founders": []
+      "founders": [],
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00268",
@@ -12755,7 +13335,9 @@
       "officialWebsite": "https://www.kerzner.com/our-brands",
       "lastVerified": "2026-12-13",
       "headquarters": null,
-      "founders": []
+      "founders": [],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00269",
@@ -12789,7 +13371,9 @@
       "officialWebsite": "https://www.oberoihotels.com/en/about-us/",
       "lastVerified": "2026-12-13",
       "headquarters": null,
-      "founders": []
+      "founders": [],
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00270",
@@ -12816,7 +13400,9 @@
       ],
       "profileVerificationStatus": "VERIFIED",
       "segment": "生活風格",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格"
     },
     {
       "id": "LHI-BRD-00271",
@@ -12848,7 +13434,9 @@
       "profileVerificationStatus": "VERIFIED",
       "segment": "Luxury",
       "foundingYear": null,
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00272",
@@ -12880,7 +13468,9 @@
       "profileVerificationStatus": "VERIFIED",
       "foundingYear": 1997,
       "lastVerified": "2026-12-13",
-      "segment": "Luxury"
+      "segment": "Luxury",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00273",
@@ -12913,7 +13503,9 @@
       ],
       "profileVerificationStatus": "VERIFIED",
       "segment": "奢華",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00274",
@@ -12946,7 +13538,9 @@
       ],
       "profileVerificationStatus": "VERIFIED",
       "segment": "高端",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00275",
@@ -12979,7 +13573,9 @@
       ],
       "profileVerificationStatus": "VERIFIED",
       "segment": "生活風格",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格"
     },
     {
       "id": "LHI-BRD-00276",
@@ -13012,7 +13608,10 @@
       ],
       "profileVerificationStatus": "VERIFIED",
       "segment": "商務住宿",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00277",
@@ -13057,7 +13656,9 @@
       "profileVerificationStatus": "VERIFIED",
       "foundingYear": 1995,
       "lastVerified": "2026-12-13",
-      "segment": "Luxury"
+      "segment": "Luxury",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00278",
@@ -13084,7 +13685,9 @@
       ],
       "profileVerificationStatus": "VERIFIED",
       "segment": "Ultra-luxury",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00279",
@@ -13141,7 +13744,9 @@
       "profileVerificationStatus": "VERIFIED",
       "segment": "Luxury",
       "foundingYear": 1903,
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00280",
@@ -13179,7 +13784,12 @@
       "profileVerificationStatus": "VERIFIED",
       "segment": "Named collection",
       "foundingYear": null,
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端",
+      "editorialCategoryBasis": "具個別特色的高端集合，本站編輯分類。；本站編輯分類，非官方星級。",
+      "editorialCategorySource": "https://www.ihcltata.com/our-brands?jarvisId=5e368405-25f9-4039-9534-df6888c63340",
+      "editorialCategoryCheckedAt": "2026-12-14"
     },
     {
       "id": "LHI-BRD-00281",
@@ -13217,7 +13827,9 @@
       "profileVerificationStatus": "VERIFIED",
       "segment": "Upscale",
       "foundingYear": null,
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00282",
@@ -13255,7 +13867,9 @@
       "profileVerificationStatus": "VERIFIED",
       "segment": "Select service",
       "foundingYear": null,
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00283",
@@ -13288,7 +13902,9 @@
       "profileVerificationStatus": "VERIFIED",
       "segment": "Luxury",
       "foundingYear": 1986,
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00284",
@@ -13314,7 +13930,10 @@
       "profileVerificationStatus": "VERIFIED",
       "segment": "Hotel portfolio",
       "foundingYear": null,
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00285",
@@ -13340,7 +13959,10 @@
       "profileVerificationStatus": "VERIFIED",
       "segment": "Hotel portfolio",
       "foundingYear": null,
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00286",
@@ -13372,7 +13994,9 @@
       "profileVerificationStatus": "VERIFIED",
       "foundingYear": null,
       "lastVerified": "2026-12-13",
-      "segment": "Luxury"
+      "segment": "Luxury",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00287",
@@ -13404,7 +14028,9 @@
       "profileVerificationStatus": "VERIFIED",
       "foundingYear": null,
       "lastVerified": "2026-12-13",
-      "segment": "Premium business"
+      "segment": "Premium business",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00288",
@@ -13436,7 +14062,9 @@
       "profileVerificationStatus": "VERIFIED",
       "foundingYear": null,
       "lastVerified": "2026-12-13",
-      "segment": "Lifestyle"
+      "segment": "Lifestyle",
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格"
     },
     {
       "id": "LHI-BRD-00289",
@@ -13493,7 +14121,9 @@
       "profileVerificationStatus": "VERIFIED",
       "segment": "Luxury",
       "foundingYear": 2017,
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00290",
@@ -13550,7 +14180,9 @@
       "profileVerificationStatus": "VERIFIED",
       "segment": "Five-star",
       "foundingYear": 1979,
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00291",
@@ -13607,7 +14239,9 @@
       "profileVerificationStatus": "VERIFIED",
       "segment": "Lifestyle",
       "foundingYear": 2016,
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格"
     },
     {
       "id": "LHI-BRD-00292",
@@ -13645,7 +14279,10 @@
       "profileVerificationStatus": "VERIFIED",
       "segment": "Business",
       "foundingYear": null,
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00293",
@@ -13702,7 +14339,9 @@
       "profileVerificationStatus": "VERIFIED",
       "foundingYear": 1876,
       "segment": "Luxury collection",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00294",
@@ -13740,7 +14379,9 @@
       "profileVerificationStatus": "VERIFIED",
       "foundingYear": null,
       "segment": "Luxury collection",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00295",
@@ -13785,7 +14426,9 @@
       "profileVerificationStatus": "VERIFIED",
       "foundingYear": 1985,
       "segment": "Luxury collection",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00296",
@@ -13842,7 +14485,9 @@
       "profileVerificationStatus": "VERIFIED",
       "foundingYear": 1984,
       "segment": "Luxury collection",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00297",
@@ -13875,7 +14520,9 @@
       "profileVerificationStatus": "VERIFIED",
       "foundingYear": null,
       "segment": "Luxury collection",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00298",
@@ -13920,7 +14567,9 @@
       "profileVerificationStatus": "VERIFIED",
       "foundingYear": null,
       "segment": "Luxury collection",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00299",
@@ -13965,7 +14614,9 @@
       "profileVerificationStatus": "VERIFIED",
       "foundingYear": 1974,
       "segment": "Luxury collection",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00300",
@@ -14003,7 +14654,9 @@
       "profileVerificationStatus": "VERIFIED",
       "foundingYear": null,
       "segment": "Luxury collection",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00301",
@@ -14033,7 +14686,10 @@
         "https://www.shhotelsandresorts.com/"
       ],
       "profileVerificationStatus": "VERIFIED",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00302",
@@ -14063,7 +14719,10 @@
         "https://www.imperialhotel.co.jp/"
       ],
       "profileVerificationStatus": "VERIFIED",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00303",
@@ -14087,7 +14746,10 @@
         "https://www.palacehotel.co.jp/"
       ],
       "profileVerificationStatus": "VERIFIED",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00304",
@@ -14118,7 +14780,9 @@
       ],
       "profileVerificationStatus": "VERIFIED",
       "lastVerified": "2026-12-13",
-      "segment": "Luxury"
+      "segment": "Luxury",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00305",
@@ -14148,7 +14812,10 @@
         "https://www.andbeyond.com/"
       ],
       "profileVerificationStatus": "VERIFIED",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00306",
@@ -14178,7 +14845,10 @@
         "https://www.wildernessdestinations.com/"
       ],
       "profileVerificationStatus": "VERIFIED",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00307",
@@ -14215,7 +14885,9 @@
       "lastVerified": "2026-12-13",
       "openingCoverage": "PENDING",
       "foundingYear": 2025,
-      "origin": "首個品牌據點及正式推出地：杭州"
+      "origin": "首個品牌據點及正式推出地：杭州",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00308",
@@ -14250,7 +14922,9 @@
         }
       ],
       "lastVerified": "2026-12-13",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00309",
@@ -14285,7 +14959,9 @@
         }
       ],
       "lastVerified": "2026-12-13",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格"
     },
     {
       "id": "LHI-BRD-00310",
@@ -14320,7 +14996,10 @@
         }
       ],
       "lastVerified": "2026-12-13",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "special",
+      "editorialCategoryLabel": "特殊住宿類型",
+      "editorialCategoryBasis": "依原始品牌介紹判定住宿類型，未重新查證。"
     },
     {
       "id": "LHI-BRD-00311",
@@ -14355,7 +15034,9 @@
         }
       ],
       "lastVerified": "2026-12-13",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00312",
@@ -14390,7 +15071,11 @@
         }
       ],
       "lastVerified": "2026-12-13",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "special",
+      "editorialCategoryLabel": "特殊住宿類型",
+      "editorialCategoryBasis": "官方資料支持產品類型；本站編輯分類，非星級。",
+      "editorialCategorySource": "https://www.ihcltata.com/press-room/ihcl-hounoured-for-customer-centricity-and-service-excellence-at-the-state-of-cx-india-2026"
     },
     {
       "id": "LHI-BRD-00313",
@@ -14425,7 +15110,11 @@
         }
       ],
       "lastVerified": "2026-12-13",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "special",
+      "editorialCategoryLabel": "特殊住宿類型",
+      "editorialCategoryBasis": "官方資料支持產品類型；本站編輯分類，非星級。",
+      "editorialCategorySource": "https://www.ihcltata.com/press-room/ihcl-hounoured-for-customer-centricity-and-service-excellence-at-the-state-of-cx-india-2026"
     },
     {
       "id": "LHI-BRD-00314",
@@ -14460,7 +15149,12 @@
         }
       ],
       "lastVerified": "2026-12-13",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端",
+      "editorialCategoryBasis": "官方完整服務型，本站暫列高端，非官方價格級別。；本站編輯分類，非官方星級。",
+      "editorialCategorySource": "https://www.ihcltata.com/press-room/ihcl-hounoured-for-customer-centricity-and-service-excellence-at-the-state-of-cx-india-2026",
+      "editorialCategoryCheckedAt": "2026-12-14"
     },
     {
       "id": "LHI-BRD-00315",
@@ -14495,7 +15189,9 @@
         }
       ],
       "lastVerified": "2026-12-13",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     },
     {
       "id": "LHI-BRD-00316",
@@ -14530,7 +15226,10 @@
         }
       ],
       "lastVerified": "2026-12-13",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "special",
+      "editorialCategoryLabel": "特殊住宿類型",
+      "editorialCategoryBasis": "依原始品牌介紹判定住宿類型，未重新查證。"
     },
     {
       "id": "LHI-BRD-00317",
@@ -14577,7 +15276,12 @@
         }
       ],
       "lastVerified": "2026-12-13",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "special",
+      "editorialCategoryLabel": "特殊住宿類型",
+      "editorialCategoryBasis": "合作與分銷集合；不推定全系列統一價格帶。；本站編輯分類，非官方星級。",
+      "editorialCategorySource": "https://www.ihcltata.com/press-room/ihcl-enters-into-sales-marketing-and-distribution-agreement-for-the-storied-clarks-brand",
+      "editorialCategoryCheckedAt": "2026-12-14"
     },
     {
       "id": "LHI-BRD-00318",
@@ -14612,7 +15316,9 @@
         }
       ],
       "lastVerified": "2026-12-13",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00319",
@@ -14647,7 +15353,9 @@
         }
       ],
       "lastVerified": "2026-12-13",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00320",
@@ -14674,7 +15382,12 @@
         }
       ],
       "lastVerified": "2026-12-13",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "special",
+      "editorialCategoryLabel": "特殊住宿類型",
+      "editorialCategoryBasis": "涵蓋多樣獨立旅宿，未強制單一價格級別。；本站編輯分類，非官方星級。",
+      "editorialCategorySource": "https://www.starwoodhotels.com/sh-collection",
+      "editorialCategoryCheckedAt": "2026-12-14"
     },
     {
       "id": "LHI-BRD-00321",
@@ -14695,7 +15408,10 @@
         }
       ],
       "lastVerified": "2026-12-13",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "lifestyle",
+      "editorialCategoryLabel": "生活風格",
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
     },
     {
       "id": "LHI-BRD-00322",
@@ -14723,7 +15439,9 @@
       ],
       "lastVerified": "2026-12-13",
       "segment": "Upscale lifestyle",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "premium",
+      "editorialCategoryLabel": "高端"
     },
     {
       "id": "LHI-BRD-00323",
@@ -14751,7 +15469,9 @@
       ],
       "lastVerified": "2026-12-13",
       "segment": "Luxury",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華"
     },
     {
       "id": "LHI-BRD-00324",
@@ -14779,7 +15499,12 @@
       ],
       "lastVerified": "2026-12-13",
       "segment": "Hotel portfolio",
-      "openingCoverage": "PENDING"
+      "openingCoverage": "PENDING",
+      "editorialCategory": "luxury",
+      "editorialCategoryLabel": "奢華",
+      "editorialCategoryBasis": "官方描述奢華及個人化服務。；本站編輯分類，非官方星級。",
+      "editorialCategorySource": "https://www.addresshotels.com/en/palace-hotels/",
+      "editorialCategoryCheckedAt": "2026-12-14"
     },
     {
       "id": "LHI-BRD-00325",
@@ -14807,7 +15532,9 @@
       ],
       "lastVerified": "2026-12-13",
       "segment": "Midscale",
-      "openingCoverage": "DIRECTORY_ONLY"
+      "openingCoverage": "DIRECTORY_ONLY",
+      "editorialCategory": "midscale",
+      "editorialCategoryLabel": "中階"
     }
   ],
   "relationships": [
