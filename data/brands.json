@@ -2640,46 +2640,102 @@
       "country": "日本",
       "countryCode": "JP",
       "description": "大倉酒店集團的前身大成觀光株式會社於1958年成立，1962年開設東京旗艦飯店，1971年拓展至阿姆斯特丹。2010年取得JAL Hotels當時79.6%股權，2013年整合會員計畫One Harmony，2015年將酒店營運部門整合至子公司Okura Nikko Hotel Management。2019年重建後的The Okura Tokyo開幕。依官方品牌架構，大倉系列包含Okura Heritage、Okura Prestige及Hotel Okura；日航系列包含Grand Nikko、Hotel Nikko及Nikko Style，另有Hotel JAL City，共三大系列七個品牌。母公司亦從事資產管理及開發顧問業務，酒店管理與物業所有權須分別理解。",
-      "source": "https://okura.com/ja/about-us/corporate-overview/",
+      "source": "https://www.okura.com/jp/news/pdf/240523.pdf",
       "brands": [
+        {
+          "id": "LHI-BRD-00326",
+          "name": "Okura Heritage",
+          "tier": "奢華",
+          "category": "luxury",
+          "originalSegment": "Okura Hotels & Resorts",
+          "description": "大倉旗下獨立奢華品牌，以日本待客文化及傳統美學為品牌背景，與 Okura Prestige 及 Hotel Okura 並列於官方大倉酒店與度假村系列。",
+          "source": "https://www.okura.com/jp/news/pdf/240523.pdf",
+          "aliases": [],
+          "countryCode": "JP",
+          "country": "日本",
+          "categoryBasis": "本站編輯分類，非官方星級；品牌歸屬依大倉官方七品牌架構。"
+        },
+        {
+          "id": "LHI-BRD-00327",
+          "name": "Okura Prestige",
+          "tier": "奢華",
+          "category": "luxury",
+          "originalSegment": "Okura Hotels & Resorts",
+          "description": "大倉旗下奢華酒店品牌，結合日本式服務與國際城市住宿體驗，官方酒店目錄列有台北及曼谷據點，與 Heritage 同屬大倉系列。",
+          "source": "https://www.okura.com/jp/news/pdf/240523.pdf",
+          "aliases": [],
+          "countryCode": "JP",
+          "country": "日本",
+          "categoryBasis": "本站編輯分類，非官方星級；品牌歸屬依大倉官方七品牌架構。"
+        },
+        {
+          "id": "LHI-BRD-00055",
+          "name": "Hotel Okura",
+          "tier": "奢華",
+          "category": "luxury",
+          "originalSegment": "Okura Hotels & Resorts",
+          "description": "大倉酒店與度假村旗下經典品牌，延續日本式住宿、餐飲及服務理念，官方目錄涵蓋京都、神戶、福岡及阿姆斯特丹等城市。",
+          "source": "https://www.okura.com/jp/news/pdf/240523.pdf",
+          "aliases": [
+            "Okura"
+          ],
+          "countryCode": "JP",
+          "country": "日本",
+          "categoryBasis": "本站編輯分類，非官方星級；品牌歸屬依大倉官方七品牌架構。"
+        },
+        {
+          "id": "LHI-BRD-00328",
+          "name": "Grand Nikko",
+          "tier": "高端",
+          "category": "premium",
+          "originalSegment": "Nikko Hotels International",
+          "description": "日航酒店國際連鎖旗下獨立品牌，官方住宿目錄包括東京台場、東京灣舞濱及淡路島等據點，涵蓋都市及度假住宿。",
+          "source": "https://www.okura.com/jp/news/pdf/240523.pdf",
+          "aliases": [],
+          "countryCode": "JP",
+          "country": "日本",
+          "categoryBasis": "本站編輯分類，非官方星級；品牌歸屬依大倉官方七品牌架構。"
+        },
+        {
+          "id": "LHI-BRD-00284",
+          "name": "Hotel Nikko",
+          "tier": "高端",
+          "category": "premium",
+          "originalSegment": "Nikko Hotels International",
+          "description": "日航酒店國際連鎖旗下核心酒店品牌，住宿網絡涵蓋日本及海外城市，提供商務與休閒住宿；系列名稱不等於單一酒店品牌。",
+          "source": "https://www.okura.com/jp/news/pdf/240523.pdf",
+          "aliases": [
+            "Nikko Hotels International"
+          ],
+          "countryCode": "JP",
+          "country": "日本",
+          "categoryBasis": "本站編輯分類，非官方星級；品牌歸屬依大倉官方七品牌架構。"
+        },
+        {
+          "id": "LHI-BRD-00329",
+          "name": "Nikko Style",
+          "tier": "生活風格",
+          "category": "lifestyle",
+          "originalSegment": "Nikko Hotels International",
+          "description": "日航酒店國際連鎖旗下生活風格酒店品牌，官方住宿目錄包括名古屋及二世谷花園據點，與 Grand Nikko 及 Hotel Nikko 分列。",
+          "source": "https://www.okura.com/jp/news/pdf/240523.pdf",
+          "aliases": [],
+          "countryCode": "JP",
+          "country": "日本",
+          "categoryBasis": "本站編輯分類，非官方星級；品牌歸屬依大倉官方七品牌架構。"
+        },
         {
           "id": "LHI-BRD-00285",
           "name": "Hotel JAL City",
           "tier": "中階",
           "category": "midscale",
-          "originalSegment": "Hotel portfolio",
-          "description": "日航城市酒店是大倉日航住宿網絡中的獨立命名系列，據點包括札幌、仙台、東京及其他日本城市，也延伸至曼谷。其旅宿與大倉及其他日航系列分開記錄，個別飯店的市場定位與服務設施依官方資料確認。",
-          "source": "https://okura.com/our-brands/",
+          "originalSegment": "Hotel JAL City",
+          "description": "大倉日航旗下獨立酒店系列，著重都市住宿需求，官方目錄涵蓋札幌、仙台、東京及曼谷等地，與其他日航酒店品牌分列。",
+          "source": "https://www.okura.com/jp/news/pdf/240523.pdf",
           "aliases": [],
-          "countryCode": null,
-          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
-          "country": "創立國家待確認"
-        },
-        {
-          "id": "LHI-BRD-00284",
-          "name": "Nikko Hotels International",
-          "tier": "高端",
-          "category": "premium",
-          "originalSegment": "Hotel portfolio",
-          "description": "日航酒店系列在日本及海外擁有多個住宿據點，官方目錄列有大阪、台北、高雄及曼谷等地的日航飯店。品牌涵蓋不同城市及旅客住宿需求，個別飯店的星級與營運方式仍須依實際旅宿資料確認。",
-          "source": "https://okura.com/our-brands/",
-          "aliases": [],
-          "countryCode": null,
-          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
-          "country": "創立國家待確認"
-        },
-        {
-          "id": "LHI-BRD-00055",
-          "name": "Okura",
-          "tier": "奢華",
-          "category": "luxury",
-          "originalSegment": "Hotel portfolio",
-          "description": "大倉系列以日本及海外的城市住宿為主要發展據點，官方目錄列有東京大倉、京都大倉及台北大倉等旅宿。旗下飯店各有個別名稱與服務定位，百科以住宿系列及其營運關係為主，不將合作飯店直接視為大倉所有。",
-          "source": "https://okura.com/our-brands/",
-          "aliases": [],
-          "countryCode": null,
-          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
-          "country": "創立國家待確認"
+          "countryCode": "JP",
+          "country": "日本",
+          "categoryBasis": "本站編輯分類，非官方星級；品牌歸屬依大倉官方七品牌架構。"
         }
       ]
     },
