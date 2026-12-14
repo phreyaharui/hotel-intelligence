@@ -681,6 +681,15 @@
           "countryCode": null,
           "country": "創立國家待確認"
         }
+      ],
+      "history": [
+        {
+          "year": 2025,
+          "date": "2025-09-29",
+          "type": "rebranding",
+          "description": "Auberge Resorts Collection 更名為 Auberge Collection，反映城市及文化目的地的拓展。",
+          "source": "https://auberge.com/press/introducing-auberge-collection/"
+        }
       ]
     },
     {
@@ -748,6 +757,14 @@
           "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
           "country": "創立國家待確認"
         }
+      ],
+      "history": [
+        {
+          "year": 2017,
+          "type": "acquisition",
+          "description": "Pontiac Land 收購 Capella Hotel Group，使其成為旗下旅宿事業。",
+          "source": "https://capellahotelgroup.com/about/"
+        }
       ]
     },
     {
@@ -793,6 +810,15 @@
           "aliases": [],
           "countryCode": "CA",
           "country": "加拿大"
+        }
+      ],
+      "history": [
+        {
+          "year": 2022,
+          "date": "2022-01-04",
+          "type": "acquisition",
+          "description": "Cascade Investment 關聯企業完成收購額外23.75%股權，交易後持股71.25%；Kingdom Holding 關聯企業保留23.75%。此為交易當時比例。",
+          "source": "https://kingdomhotels.com/investor-relations/kingdom-holding-companys-affiliate-completes-sale-of-23-75-ownership-in-four-seasons-hotels-and-resorts-to-its-long-time-strategic-partner-an-affiliate-of-cascade-investment/"
         }
       ]
     },
@@ -3505,6 +3531,20 @@
           "countryCode": "HK",
           "country": "香港"
         }
+      ],
+      "history": [
+        {
+          "year": 1866,
+          "type": "founding",
+          "description": "香港上海大酒店有限公司的企業歷史始於1866年。",
+          "source": "https://www.hshgroup.com/en/about/corporate-profile"
+        },
+        {
+          "year": 1928,
+          "type": "brand_launch",
+          "description": "首間半島酒店於香港開幕。",
+          "source": "https://www.hshgroup.com/en/our-businesses/hotels/the-peninsula-hong-kong"
+        }
       ]
     },
     {
@@ -3529,6 +3569,14 @@
           ],
           "countryCode": null,
           "country": "創立國家待確認"
+        }
+      ],
+      "history": [
+        {
+          "year": 2008,
+          "type": "founding",
+          "description": "成立酒店營運體系，管理 Oetker 家族既有四間飯店並拓展其他物業。",
+          "source": "https://www.oetkerhotels.com/about/history/"
         }
       ]
     },
@@ -3555,6 +3603,14 @@
           "countryCode": null,
           "country": "創立國家待確認"
         }
+      ],
+      "history": [
+        {
+          "year": 2005,
+          "type": "founding",
+          "description": "Maybourne Hotel Group 成立，整合 Claridge’s、The Berkeley 與 The Connaught。",
+          "source": "https://www.maybourne.com/en/about-us/history"
+        }
       ]
     },
     {
@@ -3577,6 +3633,15 @@
           "aliases": [],
           "countryCode": null,
           "country": "創立國家待確認"
+        }
+      ],
+      "history": [
+        {
+          "year": 2023,
+          "date": "2023-12-04",
+          "type": "investment_agreement",
+          "description": "沙烏地阿拉伯公共投資基金 PIF 宣布簽署取得重大少數股權的協議；此紀錄為簽約公告，非交割確認。",
+          "source": "https://press.roccofortehotels.com/pif-enters-into-definitive-agreement-to-acquire-significant-minority-stake-in-rocco-forte-hotels/?lang=en"
         }
       ]
     },
