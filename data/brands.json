@@ -3487,6 +3487,20 @@
           "countryCode": null,
           "country": "創立國家待確認"
         }
+      ],
+      "history": [
+        {
+          "year": 2001,
+          "type": "joint_venture",
+          "description": "6月5日北京首旅集團與 Kempinski 成立合資酒店管理公司。",
+          "source": "https://www.keyhotels.com.cn/about/"
+        },
+        {
+          "year": 2021,
+          "type": "expansion",
+          "description": "營運北京環球度假區兩間飯店，包括 NUO Resort Hotel。",
+          "source": "https://www.kempinski.com/en/press-room/kempinski-hotels-and-universal-beijing-resort-embark-on-a-new-venture"
+        }
       ]
     },
     {
@@ -4844,6 +4858,14 @@
           "countryCode": null,
           "country": "創立國家待確認"
         }
+      ],
+      "history": [
+        {
+          "year": 2008,
+          "type": "brand_launch",
+          "description": "ROMEO Napoli 開幕。",
+          "source": "https://destinationnaples.org/hotel-romeo/"
+        }
       ]
     },
     {
@@ -4866,6 +4888,14 @@
           "aliases": [],
           "countryCode": null,
           "country": "創立國家待確認"
+        }
+      ],
+      "history": [
+        {
+          "year": 2003,
+          "type": "brand_launch",
+          "description": "La Réserve Genève 成為集團首間 Maison。",
+          "source": "https://www.lareserve-mag.com/eternal-youth/"
         }
       ]
     },
@@ -5189,6 +5219,14 @@
           "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
           "country": "創立國家待確認"
         }
+      ],
+      "history": [
+        {
+          "year": 1993,
+          "type": "brand_launch",
+          "description": "首間 Singita Ebony Lodge 開幕。",
+          "source": "https://singita.com/about/"
+        }
       ]
     },
     {
@@ -5212,6 +5250,14 @@
           "countryCode": null,
           "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
           "country": "創立國家待確認"
+        }
+      ],
+      "history": [
+        {
+          "year": 1991,
+          "type": "founding",
+          "description": "成立高端旅遊及自然保育事業。",
+          "source": "https://www.andbeyond.com/our-dream/"
         }
       ]
     },
@@ -5237,6 +5283,14 @@
           "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
           "country": "創立國家待確認"
         }
+      ],
+      "history": [
+        {
+          "year": 1983,
+          "type": "founding",
+          "description": "成立自然旅遊事業。",
+          "source": "https://www.wildernessdestinations.com/about/our-story"
+        }
       ]
     },
     {
@@ -5259,6 +5313,26 @@
           "aliases": [],
           "countryCode": "MT",
           "country": "馬爾他"
+        }
+      ],
+      "history": [
+        {
+          "year": 1962,
+          "type": "founding",
+          "description": "Pisani 家族於馬爾他開設餐廳，為集團歷史起點。",
+          "source": "https://corinthiagroup.com/about/"
+        },
+        {
+          "year": 1968,
+          "type": "brand_launch",
+          "description": "首間 Corinthia Palace Hotel 開幕。",
+          "source": "https://corinthiagroup.com/about/"
+        },
+        {
+          "year": 2019,
+          "type": "investment",
+          "description": "Corinthia Hotels 宣布策略投資 Global Hotel Alliance，並非收購聯盟。",
+          "source": "https://corinthiagroup.com/corinthia-hotels-takes-a-shareholding-in-global-hotel-alliance/"
         }
       ]
     },
@@ -5283,6 +5357,14 @@
           "countryCode": null,
           "country": "創立國家待確認"
         }
+      ],
+      "history": [
+        {
+          "year": 2018,
+          "type": "founding",
+          "description": "依企業 LinkedIn 資料，Aethos 於2018年創立；官方品牌網站確認創辦人為 Benjamin Habbel 與 Jeff Coe。",
+          "source": "https://www.linkedin.com/company/originalhospitality"
+        }
       ]
     },
     {
@@ -5305,6 +5387,14 @@
           "aliases": [],
           "countryCode": null,
           "country": "創立國家待確認"
+        }
+      ],
+      "history": [
+        {
+          "year": 2010,
+          "type": "founding",
+          "description": "Tim Reynolds 創立私人度假村事業及藝術教育計畫。",
+          "source": "https://aniprivateresorts.com/"
         }
       ]
     },
@@ -5329,6 +5419,14 @@
           "countryCode": "BR",
           "country": "巴西"
         }
+      ],
+      "history": [
+        {
+          "year": 1972,
+          "type": "founding",
+          "description": "JHSF 於巴西成立，後續發展高端不動產及旅宿事業。",
+          "source": "https://ri.jhsf.com.br/en/the-company/history/"
+        }
       ]
     },
     {
@@ -5352,6 +5450,14 @@
           "countryCode": "ES",
           "country": "西班牙"
         }
+      ],
+      "history": [
+        {
+          "year": 2023,
+          "type": "brand_launch",
+          "description": "首間精品飯店 Son Vell 於西班牙 Menorca 開幕。",
+          "source": "https://www.faustconcept.com/en-vestige-collection"
+        }
       ]
     },
     {
@@ -5374,6 +5480,14 @@
           "aliases": [],
           "countryCode": null,
           "country": "創立國家待確認"
+        }
+      ],
+      "history": [
+        {
+          "year": 1999,
+          "type": "brand_launch",
+          "description": "Alice 與 Jérôme Tourbier 開設 Les Sources de Caudalie。",
+          "source": "https://www.sources-hotels.com/en/history/"
         }
       ]
     },
@@ -5412,6 +5526,14 @@
           "country": "美國",
           "countryCode": "US",
           "categoryBasis": "本站編輯分類，非官方星級。"
+        }
+      ],
+      "history": [
+        {
+          "year": 1946,
+          "type": "founding",
+          "description": "旗下 Aspen Skiing Company 的歷史始於1946年；非 Aspen One 現行法人設立日期。",
+          "source": "https://www.aspensnowmass.com/discover/who-we-are"
         }
       ]
     },
