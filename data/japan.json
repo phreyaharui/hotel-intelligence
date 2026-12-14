@@ -127,10 +127,23 @@
     ],
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
-    "risk": "",
-    "checked": "2026-12-13",
+    "links": [
+      [
+        "Official hotel development page",
+        "https://www.dorchestercollection.com/tokyo/tokyo-future-opening"
+      ],
+      [
+        "Developer completion schedule",
+        "https://office.mec.co.jp/en/search/detail/011527"
+      ],
+      [
+        "Official media release citing 2029",
+        "https://media.dorchestercollection.com/new-general-manager-hotel-eden-rome/?lang=eng"
+      ]
+    ],
+    "progress": "三菱地所物業資訊預計 Torch Tower 於2028年6月竣工；Dorchester Collection 飯店官網仍標2028，官方媒體中心標題及近期人事新聞稿則標2029。大樓竣工與飯店開幕分開追蹤。",
+    "risk": "官方開幕年份不一致（2028／2029）",
+    "checked": "2026-12-14",
     "adminDivision1": "東京都"
   },
   {
