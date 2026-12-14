@@ -7024,7 +7024,7 @@
           "name": "LUX*",
           "tier": "奢華（飯店及度假村）",
           "category": "luxury",
-          "originalSegment": "奢華",
+          "originalSegment": "Luxury",
           "description": "以海島度假及高端休閒住宿為核心的旅宿品牌，承襲模里西斯度假飯店市場的發展背景。住宿體驗結合自然環境、餐飲、水療及文化活動，透過較自在的服務理念提供有別於傳統正式奢華飯店的度假選擇。",
           "source": "https://www.luxresorts.com/",
           "aliases": [],
@@ -7043,14 +7043,16 @@
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "STR LUX* / The Lux Collective；與其他同集團品牌分開。"
+          "positioningNote": "STR LUX* / The Lux Collective；與其他同集團品牌分開。；2025年報第34–35頁官方定位。",
+          "officialSegmentSource": "https://www.theluxcollective.com/media/1483/tlc_annual-report_2025.pdf#page=19",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00249",
           "name": "SALT",
           "tier": "永續生活風格（市場級距待確認）",
           "category": "lifestyle",
-          "originalSegment": "",
+          "originalSegment": "Eco-conscious lifestyle",
           "description": "以地方文化、社區交流及較具個人特色的度假住宿為主題的旅宿品牌，與模里西斯旅宿市場具有關聯。品牌著重地方餐飲、設計及生活體驗，讓旅客透過住宿接觸目的地居民與文化，實際服務內容依各館而異。",
           "source": "https://www.saltresorts.com/",
           "aliases": [],
@@ -7070,14 +7072,16 @@
           ],
           "categorySource": "https://www.theluxcollective.com/media/1483/tlc_annual-report_2025.pdf#page=19",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "2025年年報明確定位永續生活風格，未定義市場級距；不沿用LUX* Luxury。"
+          "positioningNote": "2025年年報明確定位永續生活風格，未定義市場級距；不沿用LUX* Luxury。；2025年報官方定位；無明定單一市場級距。",
+          "officialSegmentSource": "https://www.theluxcollective.com/media/1483/tlc_annual-report_2025.pdf#page=19",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00251",
           "name": "SOCIO",
           "tier": "高端生活風格（細分級距待確認）",
           "category": "premium",
-          "originalSegment": "",
+          "originalSegment": "Premium lifestyle",
           "description": "The Lux Collective旗下都市商務與生活風格住宿品牌，以城市文化、社交交流及彈性工作休閒需求為核心。首館規劃於模里西斯Tribeca Central，品牌亦公布阿曼據點；個別飯店開幕日期依正式公告確認。",
           "source": "https://www.sociohotels.com/",
           "aliases": [],
@@ -7097,14 +7101,16 @@
             "https://www.theluxcollective.com/media/1483/tlc_annual-report_2025.pdf#page=19",
             "https://www.theluxcollective.com/en/development/our-hotel-brands"
           ],
-          "positioningNote": "2025年年報印刷頁34–35、PDF第19頁原圖確認官方Premium lifestyle；細分房價級距尚未確認。"
+          "positioningNote": "2025年年報印刷頁34–35、PDF第19頁原圖確認官方Premium lifestyle；細分房價級距尚未確認。；2025年報官方定位。",
+          "officialSegmentSource": "https://www.theluxcollective.com/media/1483/tlc_annual-report_2025.pdf#page=19",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00250",
           "name": "Tamassa",
           "tier": "高端（官方Premium；細分級距待確認）",
           "category": "premium",
-          "originalSegment": "",
+          "originalSegment": "Premium",
           "description": "以輕鬆活潑的海島度假體驗為特色的住宿品牌，主要面向家庭、朋友及一般休閒旅客。度假村透過自然景觀、餐飲與共享活動空間提供住宿選擇，與集團著重私密及個人化服務的奢華品牌形成不同度假定位。",
           "source": "https://www.tamassaresort.com/",
           "aliases": [],
@@ -7124,7 +7130,9 @@
             "https://www.theluxcollective.com/media/1483/tlc_annual-report_2025.pdf#page=19",
             "https://www.theluxcollective.com/en/development/our-hotel-brands"
           ],
-          "positioningNote": "2025年年報印刷頁34–35、PDF第19頁原圖確認官方Premium；不將Premium直接等同STR Upscale或Upper Upscale。全包式型態由既有官方品牌資料支持。"
+          "positioningNote": "2025年年報印刷頁34–35、PDF第19頁原圖確認官方Premium；不將Premium直接等同STR Upscale或Upper Upscale。全包式型態由既有官方品牌資料支持。；2025年報官方定位。",
+          "officialSegmentSource": "https://www.theluxcollective.com/media/1483/tlc_annual-report_2025.pdf#page=19",
+          "officialSegmentCheckedAt": "2026-12-14"
         }
       ],
       "history": [
@@ -9368,7 +9376,7 @@
           "name": "1 Hotels",
           "tier": "奢華（生活風格飯店）",
           "category": "luxury",
-          "originalSegment": "",
+          "originalSegment": "Nature-inspired lifestyle",
           "description": "以自然環境與永續理念為核心的住宿品牌，透過設計及旅宿營運呈現與自然的連結。其住宿系列為星伍德酒店旗下不同理念之一，與集團水晶工藝導向的奢華酒店及生活風格品牌形成不同的市場識別。",
           "source": "https://www.starwoodhotels.com/our-company/our-brands",
           "aliases": [],
@@ -9387,14 +9395,16 @@
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "STR列名1 Hotel / Starwood Hotels；現行Starwood與原被萬豪收購的Starwood體系不同。"
+          "positioningNote": "STR列名1 Hotel / Starwood Hotels；現行Starwood與原被萬豪收購的Starwood體系不同。；官方產品概念；集團整體奢華願景不等同各品牌統一星等。",
+          "officialSegmentSource": "https://www.starwoodhotels.com/our-company/our-brands",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00011",
           "name": "Baccarat Hotels",
           "tier": "奢華（精品飯店）",
           "category": "luxury",
-          "originalSegment": "",
+          "originalSegment": "Luxury",
           "description": "承襲法國巴卡拉水晶工藝的奢華住宿品牌，以精緻設計及細節服務呈現其住宿理念。旗下旅宿將水晶品牌的文化識別延伸至酒店體驗，與集團其他自然環境及生活風格住宿系列分別建立自身定位。",
           "source": "https://www.starwoodhotels.com/our-company/our-brands",
           "aliases": [
@@ -9415,14 +9425,16 @@
           ],
           "categorySource": "https://www.starwoodhotels.com/our-company/our-brands",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方明確奢華；未找到獨立STR列項。"
+          "positioningNote": "官方明確奢華；未找到獨立STR列項。；官方明稱奢華品牌。",
+          "officialSegmentSource": "https://www.starwoodhotels.com/our-company/our-brands",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00320",
           "name": "SH Collection",
           "tier": "特色飯店系列",
           "category": "special",
-          "originalSegment": "",
+          "originalSegment": "Collection of distinctive properties",
           "description": "星伍德酒店旗下保留個別旅宿特色的酒店精選系列，各館透過自身設計及文化背景建立住宿識別，並由共同酒店營運體系提供支持。此系列與集團其他具統一品牌理念的住宿系列分開介紹，不將成員名稱視為獨立連鎖品牌。",
           "source": "https://www.starwoodhotels.com/our-company/our-brands",
           "aliases": [],
@@ -9442,14 +9454,16 @@
             "https://www.starwoodhotels.com/sh-collection",
             "https://www.starwoodhotels.com/our-company/our-brands"
           ],
-          "positioningNote": "官方描述多樣獨特物業，整體集團涵蓋奢華及生活風格；SH Collection未明定單一級距，不將Hacienda Beach Club Residences當作一般飯店。"
+          "positioningNote": "官方描述多樣獨特物業，整體集團涵蓋奢華及生活風格；SH Collection未明定單一級距，不將Hacienda Beach Club Residences當作一般飯店。；官方產品概念摘要，未明訂單一級距。",
+          "officialSegmentSource": "https://www.starwoodhotels.com/our-company/our-brands",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00301",
           "name": "Treehouse Hotels",
           "tier": "生活風格（設計飯店）",
           "category": "lifestyle",
-          "originalSegment": "",
+          "originalSegment": "Playful lifestyle",
           "description": "星伍德酒店旗下以自在氛圍及生活風格為特色的住宿品牌，與集團其他奢華及自然環境導向的住宿系列共同構成多元旅宿體系。品牌著重不同於傳統正式酒店的住宿風格，各館設計與設施依官方資料確認。",
           "source": "https://www.starwoodhotels.com/our-company/our-brands",
           "aliases": [],
@@ -9468,7 +9482,9 @@
           ],
           "categorySource": "https://www.starwoodhotels.com/our-company/our-brands",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "現行Starwood品牌目錄及2025更名公告分開描述Baccarat Luxury與Treehouse生活風格；母集團奢華旅宿願景非各品牌獨立級距。"
+          "positioningNote": "現行Starwood品牌目錄及2025更名公告分開描述Baccarat Luxury與Treehouse生活風格；母集團奢華旅宿願景非各品牌獨立級距。；官方產品概念摘要，未明訂單一級距。",
+          "officialSegmentSource": "https://www.starwoodhotels.com/our-company/our-brands",
+          "officialSegmentCheckedAt": "2026-12-14"
         }
       ],
       "history": [
@@ -10397,7 +10413,10 @@
           ],
           "categorySource": "https://www.mitsuifudosan.co.jp/corporate/news/2026/1207_01/",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "2026年7月官方公告明列奢華飯店業務。",
+          "originalSegment": "Luxury",
+          "officialSegmentSource": "https://www.mitsuifudosan.co.jp/english/corporate/news/2026/0713_01/",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00351",
@@ -10420,7 +10439,9 @@
           "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "chainScaleAsOf": "2026-02",
           "chainScaleScope": "Mitsui Garden Hotel 整體品牌，未分一般與PREMIER",
-          "positioningNote": "STR整體品牌為Upscale，未單獨分類一般系列及PREMIER。一般系列暫維持原商務／中高階編輯分類，不將整體STR級距直接套用至任一子系列。"
+          "positioningNote": "STR整體品牌為Upscale，未單獨分類一般系列及PREMIER。一般系列暫維持原商務／中高階編輯分類，不將整體STR級距直接套用至任一子系列。；官方歷史品牌定位；2026年仍列住宿主體型業務。PREMIER另列。",
+          "officialSegmentSource": "https://www.mitsuifudosan.co.jp/english/corporate/news/2022/1019/",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00375",
@@ -10443,14 +10464,17 @@
           "positioningSource": "https://www.mitsuifudosan.co.jp/english/corporate/news/2024/0201/",
           "positioningSupportingSources": [
             "https://www.mitsuifudosan.co.jp/english/corporate/news/2022/1121_01/"
-          ]
+          ],
+          "officialSegmentSource": "https://www.mitsuifudosan.co.jp/english/corporate/news/2022/1121_01/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "positioningNote": "官方稱PREMIER為premium-class；屬母品牌系列。"
         },
         {
           "id": "LHI-BRD-00352",
           "name": "THE CELESTINE HOTELS",
           "tier": "高端（住宿主體型，編輯分類）",
           "category": "premium",
-          "originalSegment": "依官方品牌及產品介紹",
+          "originalSegment": "High-class lodging-focused hotel",
           "description": "三井不動產旗下以住宿本身成為旅行目的為方向的酒店品牌，重視安靜舒適的空間、細緻接待及所在城市文化。與偏廣泛商務休閒市場的三井花園酒店有所區隔，著重具地方識別的高階住宿體驗。",
           "source": "https://www.mitsuifudosan.co.jp/english/business/organization/hotelresort/",
           "aliases": [],
@@ -10473,14 +10497,16 @@
             "https://www.mitsuifudosan.co.jp/english/corporate/news/2022/1121_02/",
             "https://www.mitsuifudosan.co.jp/english/corporate/news/2026/0304_02/"
           ],
-          "positioningNote": "2022官方明確稱high-class lodging-focused hotel，與一般Mitsui Garden的upper-middle class區隔；本站編輯對應Upscale，非官方使用STR英文級距。2026年7月公告仍確認住宿主體型業務，非奢華度假事業。2026整合報告圖表截圖無法取得，未將其集團整體示意圖當作個別品牌級距。"
+          "positioningNote": "2022官方明確稱high-class lodging-focused hotel，與一般Mitsui Garden的upper-middle class區隔；本站編輯對應Upscale，非官方使用STR英文級距。2026年7月公告仍確認住宿主體型業務，非奢華度假事業。2026整合報告圖表截圖無法取得，未將其集團整體示意圖當作個別品牌級距。；官方歷史定位為high-class，2026年仍列住宿主體型業務，主張住宿本身即目的。",
+          "officialSegmentSource": "https://www.mitsuifudosan.co.jp/english/corporate/news/2020/1222_02/",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00353",
           "name": "sequence",
           "tier": "生活風格（級距待確認）",
           "category": "lifestyle",
-          "originalSegment": "依官方品牌及產品介紹",
+          "originalSegment": "Next-generation lifestyle hotel",
           "description": "三井不動產於2020年推出的生活風格品牌，以 SMART、OPEN、CULTURE 為概念，透過彈性住宿方式、數位服務、共享空間與街區交流，讓旅客依自身步調安排城市生活。與集團傳統都市住宿及頂級奢華品牌形成不同定位。",
           "source": "https://www.mitsuifudosan.co.jp/english/business/organization/hotelresort/",
           "aliases": [],
@@ -10501,7 +10527,9 @@
             "https://www.mitsuifudosan.co.jp/english/corporate/news/2022/1121_02/",
             "https://www.mitsuifudosan.co.jp/english/corporate/news/2026/0304_02/"
           ],
-          "positioningNote": "2026年7月官方仍列次世代生活風格及住宿主體型業務，未指定獨立市場級距。"
+          "positioningNote": "2026年7月官方仍列次世代生活風格及住宿主體型業務，未指定獨立市場級距。；官方產品概念，未明訂統一市場級距。",
+          "officialSegmentSource": "https://www.mitsuifudosan.co.jp/english/corporate/news/2026/0713_01/",
+          "officialSegmentCheckedAt": "2026-12-14"
         }
       ],
       "subgroups": [
@@ -11755,7 +11783,7 @@
           "name": "Laforet Hotels & Resorts",
           "tier": "高端（度假住宿，編輯分類）",
           "category": "premium",
-          "originalSegment": "依官方品牌及產品介紹",
+          "originalSegment": "Own-brand hotels and resorts",
           "description": "森信託旗下自有度假住宿品牌，承襲1973年創辦的法人會員制度假事業，將休閒住宿、自然環境及地方體驗相結合。旗下度假村面向企業會員、家庭及一般旅客等不同需求，與國際品牌合作營運的飯店分開識別。",
           "source": "https://www.mori-trust.co.jp/business/hotel/",
           "aliases": [],
@@ -11776,14 +11804,16 @@
             "https://www.mori-trust.co.jp/english/business/hotel/list/",
             "https://www.mori-trust.co.jp/business/hotel/list/"
           ],
-          "positioningNote": "森信託官方確認為自有品牌，與同集團營運的國際第三方品牌區分。Laforet Club與品牌住宿不直接等同同一會籍限定產品；未確認單一市場級距。"
+          "positioningNote": "森信託官方確認為自有品牌，與同集團營運的國際第三方品牌區分。Laforet Club與品牌住宿不直接等同同一會籍限定產品；未確認單一市場級距。；集團自有品牌，與Laforet Club法人會員計畫分開；未明訂市場級距。",
+          "officialSegmentSource": "https://www.mori-trust.co.jp/english/business/hotel/",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00374",
           "name": "SUI",
           "tier": "奢華（飯店及度假村）",
           "category": "luxury",
-          "originalSegment": "依官方品牌及產品介紹",
+          "originalSegment": "Luxury",
           "description": "翠 SUI 為森信託自主建立的奢華旅宿品牌，於2017年正式公布，以日本各地的自然、獨特文化及療癒體驗為核心，重視在地美學與精緻款待。部分物業以 SUI 與 Marriott Luxury Collection 雙品牌方式發展，合作不代表森信託持有萬豪品牌。",
           "source": "https://www.mori-trust.co.jp/business/hotel/list/",
           "aliases": [],
@@ -11803,7 +11833,9 @@
             "https://www.mori-trust.co.jp/news/2024/20240516/",
             "https://www.mori-trust.co.jp/business/hotel/list/"
           ],
-          "positioningNote": ""
+          "positioningNote": "官方財報明稱奢華品牌；與萬豪Luxury Collection雙品牌合作，不等同品牌持有權。",
+          "officialSegmentSource": "https://www.mori-trust.co.jp/english/news/2024/20240611/",
+          "officialSegmentCheckedAt": "2026-12-14"
         }
       ],
       "history": [
