@@ -689,6 +689,14 @@
           "countryCode": null,
           "country": "創立國家待確認"
         }
+      ],
+      "history": [
+        {
+          "year": 2019,
+          "type": "acquisition",
+          "description": "LVMH 完成收購 Belmond，品牌保留獨立識別。",
+          "source": "https://www.lvmh.com/en/publications/lvmh-completes-the-agreement-with-belmond/"
+        }
       ]
     },
     {
@@ -1115,6 +1123,28 @@
           "aliases": [],
           "countryCode": null,
           "country": "創立國家待確認"
+        }
+      ],
+      "history": [
+        {
+          "year": 2024,
+          "date": "2024-02-07",
+          "type": "partnership",
+          "description": "宣布與 Small Luxury Hotels of the World 建立策略合作，並非收購該聯盟。",
+          "source": "https://stories.hilton.com/releases/hilton-partners-with-small-luxury-hotels-of-the-world-to-dramatically-expand-global-luxury-portfolio"
+        },
+        {
+          "year": 2024,
+          "date": "2024-04-03",
+          "type": "acquisition",
+          "description": "宣布已取得 Sydell Group 多數控制權，拓展 NoMad 品牌。",
+          "source": "https://stories.hilton.com/apac/releases/hilton-acquires-majority-controlling-interest-in-sydell-group-to-expand-nomad-hotels-brand-worldwide"
+        },
+        {
+          "year": 2024,
+          "type": "acquisition",
+          "description": "Graduate 品牌加入希爾頓，品牌交易不代表收購所有飯店物業。",
+          "source": "https://stories.hilton.com/2024-annual-report"
         }
       ]
     },
@@ -2757,6 +2787,20 @@
           "countryCode": "PT",
           "country": "葡萄牙"
         }
+      ],
+      "history": [
+        {
+          "year": 2018,
+          "type": "acquisition",
+          "description": "母公司 Minor International 收購 NH Hotel Group，拓展歐洲及拉丁美洲業務。",
+          "source": "https://www.minor.com/en/about-us/minors-story"
+        },
+        {
+          "year": 2024,
+          "type": "rebranding",
+          "description": "NH Hotel Group 公司更名為 Minor Hotels Europe & Americas；NH 住宿品牌仍保留。",
+          "source": "https://corporate.minor-hotels.com/en/about-minor-hotels/history"
+        }
       ]
     },
     {
@@ -2885,6 +2929,48 @@
           "countryCode": "JP",
           "country": "日本",
           "categoryBasis": "本站編輯分類，非官方星級；品牌歸屬依大倉官方七品牌架構。"
+        }
+      ],
+      "history": [
+        {
+          "year": 2010,
+          "date": "2010-09-30",
+          "type": "acquisition",
+          "description": "大倉取得 JAL Hotels 當時79.6%股權，使其成為合併子公司。",
+          "source": "https://okura.com/about-us/history/history-of-jal-city/"
+        },
+        {
+          "year": 2013,
+          "date": "2013-04-01",
+          "type": "integration",
+          "description": "推出三大飯店系列共同會員計畫 One Harmony。",
+          "source": "https://okura.com/about-us/history/history-of-okura/"
+        },
+        {
+          "year": 2015,
+          "date": "2015-10-01",
+          "type": "integration",
+          "description": "將大倉飯店管理職能整合至 JAL Hotels，後者更名為 Okura Nikko Hotel Management；母公司 Hotel Okura 並未更名。",
+          "source": "https://okura.com/about-us/corporate-overview/"
+        }
+      ],
+      "subgroups": [
+        {
+          "id": "LHI-SUB-OKURA-NIKKO",
+          "name": "Okura Nikko Hotel Management",
+          "countryCode": "JP",
+          "relationship": "subsidiary",
+          "description": "大倉飯店旗下營運公司，管理大倉、日航國際及日航都市三大系列；品牌管理不代表各物業所有權。",
+          "brandIds": [
+            "LHI-BRD-00326",
+            "LHI-BRD-00327",
+            "LHI-BRD-00055",
+            "LHI-BRD-00328",
+            "LHI-BRD-00284",
+            "LHI-BRD-00329",
+            "LHI-BRD-00285"
+          ],
+          "source": "https://okura.com/zh-hant/about-us/corporate-overview/"
         }
       ]
     },
@@ -3191,6 +3277,26 @@
           "countryCode": null,
           "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
           "country": "創立國家待確認"
+        }
+      ],
+      "history": [
+        {
+          "year": 2018,
+          "type": "acquisition",
+          "description": "錦江國際主導的財團宣布收購麗笙相關公司股權，後續完成控制權整合。",
+          "source": "https://news.cision.com/jin-jiang-international--holding--co--ltd/r/jin-jiang-led-consortium-enters-into-agreements-to-acquire-shares-in-radisson-hospitality-ab-and-a-s%2Cc2671175"
+        },
+        {
+          "year": 2022,
+          "type": "divestiture",
+          "description": "美洲業務由 Choice Hotels 收購；美洲以外品牌權利仍屬獨立的 Radisson Hotel Group，不應將全球麗笙統一歸入 Choice。",
+          "source": "https://media.choicehotels.com/Radisson-press-kit"
+        },
+        {
+          "year": 2023,
+          "type": "integration",
+          "description": "Choice Hotels 完成 Radisson Hotels Americas 業務整合。",
+          "source": "https://investor.choicehotels.com/news/news-details/2023/Choice-Hotels-Completes-Radisson-Hotels-Americas-Integration-Just-16-Months-After-Acquisition/default.aspx"
         }
       ]
     },
@@ -3514,6 +3620,27 @@
           "aliases": [],
           "countryCode": null,
           "country": "創立國家待確認"
+        }
+      ],
+      "history": [
+        {
+          "year": 2019,
+          "type": "acquisition",
+          "description": "完成 Belmond 收購，與 Cheval Blanc 保持不同品牌識別；本站保留 Belmond 獨立營運介紹。",
+          "source": "https://www.lvmh.com/en/publications/lvmh-completes-the-agreement-with-belmond/"
+        }
+      ],
+      "subgroups": [
+        {
+          "id": "LHI-SUB-BELMOND",
+          "name": "Belmond",
+          "countryCode": "GB",
+          "relationship": "subsidiary",
+          "description": "2019年由 LVMH 收購，品牌資料維持於 Belmond 獨立集團卡片，不重複建立品牌。",
+          "brandIds": [
+            "LHI-BRD-00013"
+          ],
+          "source": "https://www.lvmh.com/en/publications/lvmh-completes-the-agreement-with-belmond/"
         }
       ]
     },
