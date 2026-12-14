@@ -3319,8 +3319,8 @@
       "zh": "",
       "country": "法國",
       "countryCode": "FR",
-      "description": "法國奢侈品集團的旅宿事業以貝夢德及白馬酒店呈現不同奢華住宿理念，兩者皆保有獨立識別。白馬著重法式工藝及個人化接待，貝夢德則包含具歷史特色的酒店與其他旅行產品，本站分開管理住宿及非住宿業務。 其旅宿布局延伸自奢侈品事業對工藝、文化及個別體驗的重視。Cheval Blanc與Belmond並非採用相同的飯店樣式：前者著重當代法式奢華待客，後者保留歷史旅宿及旅行產品的自身身份。這種差異化策略讓兩個系列各自維持市場辨識度。",
-      "source": "https://www.lvmh.com/",
+      "description": "法國精品集團 LVMH 於1987年由 Moët Hennessy 與 Louis Vuitton 合併成立，1989年起由 Bernard Arnault 領導。其企業模式強調旗下各 Maison 保留自身歷史及專業特色，旅宿事業列於官方其他業務類別。Cheval Blanc 自2006年發展奢華住宿，以較少客房、個人化服務及法式工藝為產品特色，2021年開設巴黎據點。集團另擁有 Belmond，本站保留其獨立營運介紹，避免重複統計品牌。LVMH Hospitality 為本站旅宿事業的整理名稱，不代表官方將所有酒店事業歸入同一法律實體。",
+      "source": "https://www.lvmh.com/our-maisons/other-activities/cheval-blanc",
       "brands": [
         {
           "id": "LHI-BRD-00013",
@@ -4211,8 +4211,8 @@
       "zh": "",
       "country": "創立國家待確認",
       "countryCode": "",
-      "description": "吉合睦酒店管理公司於一九九二年成立，以亞洲設計理念與個別目的地文化發展高端旅宿。旗下澈笛品牌自一九九五年普吉島飯店開幕起拓展至其他市場，集團著重各地歷史、傳統及自然環境的住宿表達。 The Chedi系列以亞洲設計與各目的地文化結合為重要特色，透過空間、景觀及服務呈現不同旅宿個性。集團的營運方向重視建築與所在地之間的關係，讓城市飯店與度假旅宿依環境條件形成不同體驗。",
-      "source": "https://www.ghmhotels.com/",
+      "description": "General Hotel Management（GHM）由 Adrian Zecha 於1992年創立，1993年以馬來西亞 The Datai Langkawi 開啟酒店營運歷程，1995年於普吉島推出 The Chedi。集團將亞洲待客文化與各地建築及自然環境結合，歷史營運版圖延伸至美洲及中東。2022年成立三十週年之際，官方以卡達 The Chedi Katara 的開幕作為發展里程碑。The Chedi 是其代表性住宿品牌；過往曾營運的飯店不必然仍屬現行管理組合，歷史管理關係亦不代表物業所有權。",
+      "source": "https://www.ghmhotels.com/en/ghm30/",
       "brands": [
         {
           "id": "LHI-BRD-00019",
@@ -4258,8 +4258,8 @@
       "zh": "",
       "country": "阿拉伯聯合大公國",
       "countryCode": "AE",
-      "description": "伊瑪爾旅宿集團為伊瑪爾地產的旅宿事業體系，官方目錄包含奢華及生活風格住宿、餐旅合作品牌與服務式住宅等項目。旗下不同品牌各具市場定位，合資、管理及合作關係須分開記錄，純住宅不列入飯店開幕統計。 Address、Vida及Palace等住宿系列提供不同形式的高端城市與休閒旅宿，Armani及Rove則涉及不同品牌合作或營運安排。與地產事業相連的背景，使住宿、服務式住宅及其他物業形式並存，因此理解其品牌組合時須區分實際住宿產品與住宅開發。",
-      "source": "https://www.emaarhospitality.com/",
+      "description": "Emaar Hospitality Group 為杜拜不動產開發商 Emaar Properties 旗下酒店及休閒事業，將住宿、服務式住宅、餐飲與複合式開發結合。依母公司2025年整合年報，住宿組合包括 Address、Palace、Vida，以及與 Meraas 合資的 Rove。Address 著重奢華住宿，Vida 面向現代生活風格旅客，Rove 則提供較易負擔的住宿選擇。集團另營運高爾夫、馬術及遊艇會所，並涉及住宅品牌授權及管理服務。母公司歷年文件亦曾列出 Armani 酒店授權合作，不能因此將 Armani 精品品牌視為 Emaar 自有品牌；現行授權狀態須另行查證。",
+      "source": "https://uae-cms.emaar.com/uploads/Emaar_Properties_IR_2025_English_F_1_3ad06ed115.pdf",
       "brands": [
         {
           "id": "LHI-BRD-00002",
