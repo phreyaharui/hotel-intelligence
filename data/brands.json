@@ -8942,32 +8942,59 @@
         {
           "id": "LHI-BRD-00299",
           "name": "Baglioni",
-          "tier": "奢華",
+          "tier": "奢華（飯店及度假村）",
           "category": "luxury",
           "originalSegment": "Luxury collection",
           "description": "巴廖尼酒店的歷史始於一九七四年托斯卡尼海岸的度假住宿，品牌以義大利生活文化及待客理念為核心。其城市酒店精選系列透過各地藝術、歷史環境與住宿服務呈現不同特色，讓旅客接觸義大利城市的文化傳承。",
           "source": "https://www.baglionihotels.com/about-us/our-history",
           "aliases": [],
           "countryCode": "IT",
-          "country": "義大利"
+          "country": "義大利",
+          "marketPosition": "Luxury",
+          "accommodationType": "奢華飯店及度假村；馬爾地夫個別據點為全包式度假村",
+          "chainScale": "Luxury",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.thepalacecompany.com/press-room/palazzo-firenze-new-design",
+          "positioningSupportingSources": [
+            "https://www.thepalacecompany.com/press-room/palazzo-firenze-new-design"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "categoryBasis": "CoStar STR 2026年2月品牌級距；官方定位及住宿型態分開記錄，非飯店星級。",
+          "positioningNote": "STR Baglioni / The Palace Company Europe；歐洲飯店不概括為全包式。"
         },
         {
           "id": "LHI-BRD-00330",
           "name": "Palace Resorts",
-          "tier": "高端",
-          "category": "premium",
+          "tier": "奢華（全包式度假村）",
+          "category": "luxury",
           "originalSegment": "Hotel portfolio",
           "description": "以墨西哥加勒比海全包式度假住宿為核心，旗下物業提供餐飲、休閒及娛樂設施，並依不同據點服務家庭或成人旅客。品牌與 Moon Palace Resorts 分列。",
           "source": "https://www.thepalacecompany.com/press-room/the-palace-company",
           "aliases": [],
           "country": "墨西哥",
           "countryCode": "MX",
-          "categoryBasis": "本站編輯分類，非官方星級。"
+          "categoryBasis": "CoStar STR 2026年2月品牌級距；官方定位及住宿型態分開記錄，非飯店星級。",
+          "marketPosition": "Luxury",
+          "accommodationType": "全包式度假村",
+          "chainScale": "Luxury",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.thepalacecompany.com/press-room/palazzo-firenze-new-design",
+          "positioningSupportingSources": [
+            "https://www.thepalacecompany.com/press-room/palazzo-firenze-new-design"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "STR Palace Resort / Palace Resorts；排除無關同名Palace Hotels，不延伸至Moon Palace或Le Blanc。"
         },
         {
           "id": "LHI-BRD-00331",
           "name": "Moon Palace Resorts",
-          "tier": "高端",
+          "tier": "全包式度假（級距待確認）",
           "category": "premium",
           "originalSegment": "Hotel portfolio",
           "description": "以家庭友善全包式度假村為核心，提供多樣餐飲、娛樂與休閒設施，住宿組合涵蓋墨西哥及牙買加等加勒比海目的地，亦服務團體旅客。",
@@ -8975,12 +9002,25 @@
           "aliases": [],
           "country": "墨西哥",
           "countryCode": "MX",
-          "categoryBasis": "本站編輯分類，非官方星級。"
+          "categoryBasis": "官方產品資料核對；未建立獨立STR級距，依官方文字或保留／調整編輯判定；證據限制見備註。",
+          "marketPosition": "Family-friendly all-inclusive",
+          "accommodationType": "家庭導向全包式度假村",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.thepalacecompany.com/press-room/palazzo-firenze-new-design",
+          "positioningSupportingSources": [
+            "https://www.thepalacecompany.com/press-room/palazzo-firenze-new-design"
+          ],
+          "categorySource": "https://www.thepalacecompany.com/press-room/palazzo-firenze-new-design",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "官方明確家庭導向，未找到獨立STR；不沿用Palace Resorts級距。"
         },
         {
           "id": "LHI-BRD-00332",
           "name": "Le Blanc Spa Resorts",
-          "tier": "奢華",
+          "tier": "奢華（成人限定全包式度假村）",
           "category": "luxury",
           "originalSegment": "Hotel portfolio",
           "description": "成人限定的奢華全包式度假品牌，重視水療、餐飲及個人化服務，官方住宿組合包括墨西哥坎昆與洛斯卡沃斯，與家庭導向品牌分列。",
@@ -8988,7 +9028,20 @@
           "aliases": [],
           "country": "墨西哥",
           "countryCode": "MX",
-          "categoryBasis": "本站編輯分類，非官方星級。"
+          "categoryBasis": "官方產品資料核對；未建立獨立STR級距，依官方文字或保留／調整編輯判定；證據限制見備註。",
+          "marketPosition": "Luxury",
+          "accommodationType": "成人限定全包式度假村及水療",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.thepalacecompany.com/press-room/palazzo-firenze-new-design",
+          "positioningSupportingSources": [
+            "https://www.thepalacecompany.com/press-room/palazzo-firenze-new-design"
+          ],
+          "categorySource": "https://www.thepalacecompany.com/press-room/palazzo-firenze-new-design",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "官方稱成人限定Five Diamond度假村，奢華為編輯定位；鑽石評級不是STR，未找到獨立列項。"
         }
       ],
       "history": [
@@ -9030,14 +9083,28 @@
         {
           "id": "LHI-BRD-00068",
           "name": "ROMEO",
-          "tier": "奢華",
+          "tier": "奢華（設計精品飯店）",
           "category": "luxury",
           "originalSegment": "Luxury collection",
           "description": "羅密歐以義大利文化及當代建築藝術為主要住宿特色，那不勒斯與羅馬的飯店呈現不同建築設計及歷史環境。品牌將藝術展示、餐飲與身心休閒融入高端旅宿，透過各館個別設計呈現不同目的地的文化識別。",
           "source": "https://theromeocollection.com/en/all-about-romeo",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Luxury",
+          "accommodationType": "藝術與建築設計導向奢華精品飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://theromeocollection.com/en/",
+          "positioningSupportingSources": [
+            "https://theromeocollection.com/en/"
+          ],
+          "categorySource": "https://theromeocollection.com/en/",
+          "categoryCheckedAt": "2026-12-14",
+          "categoryBasis": "官方產品資料核對；未建立獨立STR級距，依官方文字或保留／調整編輯判定；證據限制見備註。",
+          "positioningNote": "官方五星彩館及奢華定位；不推定獨立STR。"
         }
       ],
       "history": [
@@ -9061,14 +9128,28 @@
         {
           "id": "LHI-BRD-00300",
           "name": "La Réserve",
-          "tier": "奢華",
+          "tier": "奢華（精品飯店及度假旅宿）",
           "category": "luxury",
           "originalSegment": "Luxury collection",
           "description": "拉瑞澤夫是米歇爾雷比耶餐旅體系的代表性住宿品牌，以較私密的待客環境及個別旅宿特色為核心。旗下酒店分布於巴黎、日內瓦、蘇黎世及法國地中海地區，將餐飲與高端住宿結合，並保留不同地點的文化識別。",
           "source": "https://www.michelreybierhospitality.com/",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Luxury",
+          "accommodationType": "私密奢華精品飯店及度假村",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.michelreybierhospitality.com/",
+          "positioningSupportingSources": [
+            "https://www.michelreybierhospitality.com/"
+          ],
+          "categorySource": "https://www.michelreybierhospitality.com/",
+          "categoryCheckedAt": "2026-12-14",
+          "categoryBasis": "官方產品資料核對；未建立獨立STR級距，依官方文字或保留／調整編輯判定；證據限制見備註。",
+          "positioningNote": "集團官網呈現奢華定位及La Réserve各館，私人宅邸與酒店分列；不涵蓋集團所有其他品牌。"
         }
       ],
       "history": [
@@ -9335,15 +9416,29 @@
         {
           "id": "LHI-BRD-00019",
           "name": "Chedi",
-          "tier": "奢華",
+          "tier": "奢華（飯店及度假村）",
           "category": "luxury",
           "originalSegment": "",
           "description": "澈笛品牌於一九九五年以普吉島首間飯店建立住宿識別，強調寧靜環境與亞洲設計理念，並依不同目的地的文化與自然條件呈現各館特色。品牌其後拓展至亞洲以外市場，延續相對私密的高端住宿體驗。",
           "source": "https://www.ghmhotels.com/en/about-ghm/company-profile/",
           "aliases": [],
           "countryCode": null,
-          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
-          "country": "創立國家待確認"
+          "categoryBasis": "CoStar STR 2026年2月品牌級距；官方定位及住宿型態分開記錄，非飯店星級。",
+          "country": "創立國家待確認",
+          "marketPosition": "Luxury",
+          "accommodationType": "地方設計導向奢華飯店及度假村",
+          "chainScale": "Luxury",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.chedihotels.com/",
+          "positioningSupportingSources": [
+            "https://www.chedihotels.com/",
+            "https://chedihospitality.com/about/"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "STR The Chedi / Chedi Hospitality；舊GHM連結不可直接取得，現行品牌官網可查；集團更名及沿革另行核對。"
         }
       ],
       "history": [
@@ -9367,14 +9462,29 @@
         {
           "id": "LHI-BRD-00304",
           "name": "The Sukhothai",
-          "tier": "奢華",
+          "tier": "奢華（精選都市飯店）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "素可泰的住宿系列涵蓋曼谷及上海，後者於二〇一八年開幕，為該營運體系第二間酒店。品牌透過各地文化、建築設計與個人化接待呈現住宿特色，曼谷及上海據點分別具有不同的空間風格與旅宿識別。",
           "source": "https://www.sukhothai.com/",
           "aliases": [],
           "countryCode": "TH",
-          "country": "泰國"
+          "country": "泰國",
+          "marketPosition": "Luxury",
+          "accommodationType": "地方文化導向精選飯店系列",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.sukhothai.com/",
+          "positioningSupportingSources": [
+            "https://www.sukhothai.com/",
+            "https://shanghai.sukhothai.com/en/"
+          ],
+          "categorySource": "https://www.sukhothai.com/",
+          "categoryCheckedAt": "2026-12-14",
+          "categoryBasis": "官方產品資料核對；未建立獨立STR級距，依官方文字或保留／調整編輯判定；證據限制見備註。",
+          "positioningNote": "上海館官網明示奢華五星定位；集團官網另列Auberge Discovery Bay，不將其他名稱物業視為同名品牌或同一星級；奢華為編輯定位。"
         }
       ],
       "history": [
@@ -9577,15 +9687,28 @@
         {
           "id": "LHI-BRD-00073",
           "name": "Singita",
-          "tier": "奢華",
+          "tier": "奢華（自然與野生動物旅宿）",
           "category": "luxury",
           "originalSegment": "",
           "description": "辛吉塔以非洲自然環境中的奢華旅宿為核心，自一九九三年首間旅宿開幕以來，將住宿服務與自然保育及社區發展理念結合。旗下山林旅宿與私人別墅依不同地點提供自然探索體驗，並保有各自住宿識別。",
           "source": "https://singita.com/about/",
           "aliases": [],
           "countryCode": null,
-          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
-          "country": "創立國家待確認"
+          "categoryBasis": "CoStar STR 2026年2月品牌級距；官方定位及住宿型態分開記錄，非飯店星級。",
+          "country": "創立國家待確認",
+          "marketPosition": "Luxury",
+          "accommodationType": "自然保育導向野生動物旅宿及獨棟別墅",
+          "chainScale": "Luxury",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://singita.com/about/",
+          "positioningSupportingSources": [
+            "https://singita.com/about/"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "STR Singita / Singita Management Company；營地、旅宿與私人別墅按個別產品區分。"
         }
       ],
       "history": [
@@ -9609,15 +9732,28 @@
         {
           "id": "LHI-BRD-00305",
           "name": "&Beyond",
-          "tier": "奢華",
+          "tier": "奢華（自然特色旅宿）",
           "category": "luxury",
           "originalSegment": "",
           "description": "以自然旅行及高端山林旅宿為核心的住宿系列，源自一九九一年成立的旅遊企業，將野生動物探索及地方保育理念融入旅程。其住宿設施與一般客製行程所使用的合作飯店須區分，個別營運關係依官方資料確認。",
           "source": "https://www.andbeyond.com/our-dream/",
           "aliases": [],
           "countryCode": null,
-          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
-          "country": "創立國家待確認"
+          "categoryBasis": "官方產品資料核對；未建立獨立STR級距，依官方文字或保留／調整編輯判定；證據限制見備註。",
+          "country": "創立國家待確認",
+          "marketPosition": "Luxury",
+          "accommodationType": "野生動物及自然旅宿、營地",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.andbeyond.com/our-lodges/",
+          "positioningSupportingSources": [
+            "https://www.andbeyond.com/our-lodges/"
+          ],
+          "categorySource": "https://www.andbeyond.com/our-lodges/",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "官方搜尋索引列自有住宿及遊艇，直接頁僅回傳iframe；屬部分可讀證據，奢華為編輯定位，不計合作酒店或遊艇。"
         }
       ],
       "history": [
@@ -9641,15 +9777,28 @@
         {
           "id": "LHI-BRD-00306",
           "name": "Wilderness",
-          "tier": "奢華",
+          "tier": "奢華（自然特色旅宿）",
           "category": "luxury",
           "originalSegment": "",
           "description": "荒野住宿系列承襲一九八三年波札那自然旅行事業的歷史，透過不同自然保護區的營地及山林旅宿提供高端度假體驗。各營地依所在地景觀與野生動物環境發展個別特色，並結合企業自然保育理念。",
           "source": "https://www.wildernessdestinations.com/about/our-story",
           "aliases": [],
           "countryCode": null,
-          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
-          "country": "創立國家待確認"
+          "categoryBasis": "官方產品資料核對；未建立獨立STR級距，依官方文字或保留／調整編輯判定；證據限制見備註。",
+          "country": "創立國家待確認",
+          "marketPosition": "Luxury",
+          "accommodationType": "野生動物及自然旅宿、營地",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.wildernessdestinations.com/about/our-story",
+          "positioningSupportingSources": [
+            "https://www.wildernessdestinations.com/about/our-story"
+          ],
+          "categorySource": "https://www.wildernessdestinations.com/about/our-story",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "官網營地組合與奢華自然旅行定位；未確認獨立STR。"
         }
       ],
       "history": [
@@ -9673,14 +9822,28 @@
         {
           "id": "LHI-BRD-00023",
           "name": "Corinthia",
-          "tier": "奢華",
+          "tier": "奢華（精品飯店）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "科林西亞源於馬爾他皮薩尼家族的餐飲事業，一九六八年開設首間酒店，逐步發展為國際奢華住宿品牌。旗下旅宿遍布多個城市及度假目的地，酒店管理公司由國際酒店投資企業持有，住宿管理與資產權利分開記錄。",
           "source": "https://www.corinthia.com/en-gb/our-story/",
           "aliases": [],
           "countryCode": "MT",
-          "country": "馬爾他"
+          "country": "馬爾他",
+          "marketPosition": "Luxury",
+          "accommodationType": "完整服務型奢華精品飯店",
+          "chainScale": "Luxury",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.corinthia.com/en-gb/our-story/",
+          "positioningSupportingSources": [
+            "https://www.corinthia.com/en-gb/our-story/"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "categoryBasis": "CoStar STR 2026年2月品牌級距；官方定位及住宿型態分開記錄，非飯店星級。",
+          "positioningNote": "STR Corinthia / Corinthia Hotels International；官方強調精品式服務及宏偉飯店特色。"
         }
       ],
       "history": [
@@ -9716,14 +9879,28 @@
         {
           "id": "LHI-BRD-00003",
           "name": "Aethos",
-          "tier": "奢華",
+          "tier": "奢華（STR；精品生活風格飯店）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "以精品酒店與會員社群為特色的住宿體系，在歐洲城市、地中海及山岳目的地發展旅宿。各館透過不同設計、地方文化與休閒體驗建立識別，並藉私人會員俱樂部及公共活動空間促進旅客交流與地方連結。",
           "source": "https://www.aethos.com/about",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Boutique lifestyle",
+          "accommodationType": "精品生活風格飯店",
+          "chainScale": "Luxury",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.aethos.com/about",
+          "positioningSupportingSources": [
+            "https://www.aethos.com/about"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "categoryBasis": "CoStar STR 2026年2月品牌級距；官方定位及住宿型態分開記錄，非飯店星級。",
+          "positioningNote": "STR Aethos / Aethos AG；會員俱樂部與住宿產品區分。"
         }
       ],
       "history": [
@@ -9747,14 +9924,28 @@
         {
           "id": "LHI-BRD-00008",
           "name": "ÀNI Private Resorts",
-          "tier": "奢華",
+          "tier": "奢華（私人全包式度假旅宿）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "以整座度假旅宿供單一團體入住為核心的住宿品牌，在加勒比海及亞洲等地發展私人度假據點。每處旅宿結合客房、共享生活空間及專屬接待服務，讓同行親友依自身需求安排餐飲、休閒及目的地活動。",
           "source": "https://aniprivateresorts.com/",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Luxury",
+          "accommodationType": "單一團體專屬全包式度假村",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://aniprivateresorts.com/",
+          "positioningSupportingSources": [
+            "https://aniprivateresorts.com/"
+          ],
+          "categorySource": "https://aniprivateresorts.com/",
+          "categoryCheckedAt": "2026-12-14",
+          "categoryBasis": "官方產品資料核對；未建立獨立STR級距，依官方文字或保留／調整編輯判定；證據限制見備註。",
+          "positioningNote": "官方明確整座私人全包式旅宿供單一團體使用；奢華為編輯定位，未確認獨立STR。"
         }
       ],
       "history": [
@@ -9778,14 +9969,28 @@
         {
           "id": "LHI-BRD-00030",
           "name": "Fasano",
-          "tier": "奢華",
+          "tier": "奢華（飯店及度假旅宿）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "法薩諾承襲家族的義大利餐飲文化，在巴西發展高端餐旅事業，於二〇〇三年在聖保羅開設首間飯店。其住宿系列結合家族餐飲傳統與各地旅宿設計，並拓展至巴西其他城市及休閒度假目的地。",
           "source": "https://fasano.com.br/en/",
           "aliases": [],
           "countryCode": "BR",
-          "country": "巴西"
+          "country": "巴西",
+          "marketPosition": "Luxury",
+          "accommodationType": "餐飲及設計導向飯店及度假旅宿",
+          "chainScale": "Luxury",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://fasano.com.br/en/",
+          "positioningSupportingSources": [
+            "https://fasano.com.br/en/"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "categoryBasis": "CoStar STR 2026年2月品牌級距；官方定位及住宿型態分開記錄，非飯店星級。",
+          "positioningNote": "STR Fasano / JHSF；餐廳、純住宅與酒店不混計。"
         }
       ],
       "history": [
@@ -9809,14 +10014,28 @@
         {
           "id": "LHI-BRD-00085",
           "name": "Vestige Collection",
-          "tier": "奢華",
+          "tier": "歷史精品旅宿（市場級距待確認）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "由家族修復西班牙北部歷史宮殿的事業發展而來，逐步建立包含精品飯店及私人宅邸的精選住宿系列。各館保留不同建築歷史及自然環境特色，品牌著重歷史場所的再利用，並將旅宿與其他活動場地分別介紹。",
           "source": "https://vestigecollection.com/about-us-vestige-collection/",
           "aliases": [],
           "countryCode": "ES",
-          "country": "西班牙"
+          "country": "西班牙",
+          "marketPosition": "Heritage collection",
+          "accommodationType": "歷史建築精品飯店及私人宅邸",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://vestigecollection.com/about-us-vestige-collection/",
+          "positioningSupportingSources": [
+            "https://vestigecollection.com/about-us-vestige-collection/"
+          ],
+          "categorySource": "https://vestigecollection.com/about-us-vestige-collection/",
+          "categoryCheckedAt": "2026-12-14",
+          "categoryBasis": "官方產品資料核對；未建立獨立STR級距，依官方文字或保留／調整編輯判定；證據限制見備註。",
+          "positioningNote": "官方證明精品住宿組合及私人宅邸區別；未確認單一市場級距，保留原分類為歷史參考。"
         }
       ],
       "history": [
@@ -9840,14 +10059,28 @@
         {
           "id": "LHI-BRD-00044",
           "name": "Les Sources",
-          "tier": "奢華",
+          "tier": "葡萄園特色旅宿（市場級距待確認）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "以法國葡萄酒產區為核心的精選住宿系列，包括波爾多與羅亞爾河谷等地的特色酒店。各館結合葡萄園環境、地方餐飲與身心休閒體驗，透過不同產區的文化與歷史呈現住宿特色，適合重視地方飲食及自然景觀的旅客。",
           "source": "https://www.sources-hotels.com/en/",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Vineyard hospitality",
+          "accommodationType": "葡萄園特色旅宿及精品飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.sources-hotels.com/en/",
+          "positioningSupportingSources": [
+            "https://www.sources-hotels.com/en/"
+          ],
+          "categorySource": "https://www.sources-hotels.com/en/",
+          "categoryCheckedAt": "2026-12-14",
+          "categoryBasis": "官方產品資料核對；未建立獨立STR級距，依官方文字或保留／調整編輯判定；證據限制見備註。",
+          "positioningNote": "官方確認葡萄園旅宿組合；未建立單一品牌市場級距。"
         }
       ],
       "history": [
@@ -9871,7 +10104,7 @@
         {
           "id": "LHI-BRD-00079",
           "name": "Nell Hotels",
-          "tier": "奢華",
+          "tier": "奢華（飯店）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "由阿斯本酒店事業於二〇二六年七月發表的奢華住宿品牌，承襲科羅拉多州小內爾酒店的服務傳統，並延伸至紐約洛克斐勒中心的新旅宿。旗下住宅及飯店分別記錄，品牌發表日期不等同個別飯店開幕日期。",
@@ -9880,12 +10113,26 @@
             "The Nell"
           ],
           "countryCode": "US",
-          "country": "美國"
+          "country": "美國",
+          "marketPosition": "Luxury",
+          "accommodationType": "獨立精神導向奢華飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://aspen.com/articles/nell-hotels-the-nell-new-york/",
+          "positioningSupportingSources": [
+            "https://aspen.com/articles/nell-hotels-the-nell-new-york/"
+          ],
+          "categorySource": "https://aspen.com/articles/nell-hotels-the-nell-new-york/",
+          "categoryCheckedAt": "2026-12-14",
+          "categoryBasis": "官方產品資料核對；未建立獨立STR級距，依官方文字或保留／調整編輯判定；證據限制見備註。",
+          "positioningNote": "官方明確Luxury；品牌發布與飯店開幕分開，未確認獨立STR。"
         },
         {
           "id": "LHI-BRD-00333",
           "name": "Limelight Hotels",
-          "tier": "生活風格",
+          "tier": "生活風格（市場級距待確認）",
           "category": "lifestyle",
           "originalSegment": "Hotel portfolio",
           "description": "Aspen Hospitality 旗下生活風格酒店品牌，結合戶外活動、社交公共空間及休閒住宿，官方組合涵蓋山區與都市據點，並規劃拓展至美國東岸。",
@@ -9893,7 +10140,20 @@
           "aliases": [],
           "country": "美國",
           "countryCode": "US",
-          "categoryBasis": "本站編輯分類，非官方星級。"
+          "categoryBasis": "官方產品資料核對；未建立獨立STR級距，依官方文字或保留／調整編輯判定；證據限制見備註。",
+          "marketPosition": "Lifestyle",
+          "accommodationType": "都市及山區生活風格飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://aspenhospitality.co/",
+          "positioningSupportingSources": [
+            "https://aspenhospitality.co/"
+          ],
+          "categorySource": "https://aspenhospitality.co/",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "母集團組合涵蓋upscale及luxury，未將集團級距套用至Limelight。"
         }
       ],
       "history": [
@@ -10484,21 +10744,33 @@
         {
           "id": "LHI-BRD-00244",
           "name": "art’otel",
-          "tier": "生活風格",
-          "category": "lifestyle",
+          "tier": "高階高端（藝術生活風格飯店）",
+          "category": "premium",
           "originalSegment": "",
           "description": "art’otel 是以藝術、建築與個別創作理念為核心的生活風格住宿品牌，2007年由 PPHE Hotel Group 取得全球品牌權利，官方明確列為 PPHE 全資自有品牌。各館以專屬藝術家及藝術導向的空間設計呈現地方特色。PPHE 與 Radisson Hotel Group 於2022年延伸策略合作，共同發展 art’otel 並連結麗笙訂房及會員網絡；合作不等於麗笙收購該品牌。",
           "source": "https://www.pphe.com/brands/artotel",
           "aliases": [],
           "countryCode": null,
-          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
+          "categoryBasis": "CoStar STR 2026年2月品牌級距；官方定位及住宿型態分開記錄，非飯店星級。",
           "country": "創立國家待確認",
-          "categorySource": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands"
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "marketPosition": "Premium lifestyle",
+          "accommodationType": "藝術導向生活風格飯店",
+          "chainScale": "Upper Upscale",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.pphe.com/brands/artotel",
+          "positioningSupportingSources": [
+            "https://www.pphe.com/brands/artotel"
+          ],
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "STR art'otel / PPHE Hotel Group；官方稱premium lifestyle，個別五星物業不等同品牌統一星級。"
         },
         {
           "id": "LHI-BRD-00349",
           "name": "Arena Hotels & Apartments",
-          "tier": "特色住宿系列",
+          "tier": "混合住宿系列（級距待確認）",
           "category": "special",
           "originalSegment": "Hotels and self-catering apartments",
           "description": "Arena Hotels & Apartments 隸屬 PPHE 控股的克羅埃西亞 Arena Hospitality Group，涵蓋海濱飯店、自助式公寓及山區住宿。品牌重視自然環境、家庭休閒與彈性居住體驗，並保留不同目的地的住宿特色，不將全系列視為單一星級或奢華飯店。",
@@ -10507,13 +10779,24 @@
           "countryCode": null,
           "country": "創立國家待確認",
           "categorySource": "https://www.pphe.com/brands/arena-hotels-and-apartments",
-          "categoryBasis": "依官方產品描述的編輯分類，非官方星級",
-          "categoryCheckedAt": "2026-12-14"
+          "categoryBasis": "官方產品資料核對；未建立獨立STR級距，依官方文字或保留／調整編輯判定；證據限制見備註。",
+          "categoryCheckedAt": "2026-12-14",
+          "marketPosition": "Mixed hotels and self-catering apartments",
+          "accommodationType": "海濱度假飯店及自助式公寓",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.pphe.com/brands/arena-hotels-and-apartments",
+          "positioningSupportingSources": [
+            "https://www.pphe.com/brands/arena-hotels-and-apartments"
+          ],
+          "positioningNote": "官方明確為飯店與自助式公寓組合；自助式公寓不等同有酒店服務的酒店式公寓。"
         },
         {
           "id": "LHI-BRD-00350",
           "name": "Arena Campsites",
-          "tier": "特殊住宿類型",
+          "tier": "戶外特色住宿（級距待確認）",
           "category": "special",
           "originalSegment": "Camping and glamping",
           "description": "Arena Campsites 由 Arena Hospitality Group 營運，聚焦克羅埃西亞伊斯特拉半島的海濱戶外住宿，涵蓋傳統露營、移動式度假住宅與豪華露營設施。各據點住宿型態及服務有所差異，露營地不自動納入飯店開幕清單，僅在有明確符合追蹤範圍的獨立旅宿時另行研究。",
@@ -10522,8 +10805,19 @@
           "countryCode": null,
           "country": "創立國家待確認",
           "categorySource": "https://www.pphe.com/brands/arena-campsites",
-          "categoryBasis": "依官方產品描述的編輯分類，非官方星級",
-          "categoryCheckedAt": "2026-12-14"
+          "categoryBasis": "官方產品資料核對；未建立獨立STR級距，依官方文字或保留／調整編輯判定；證據限制見備註。",
+          "categoryCheckedAt": "2026-12-14",
+          "marketPosition": "Camping and glamping",
+          "accommodationType": "戶外露營及豪華露營特色旅宿",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.pphe.com/brands/arena-campsites",
+          "positioningSupportingSources": [
+            "https://www.pphe.com/brands/arena-campsites"
+          ],
+          "positioningNote": "官方各營地產品不同，個別豪華露營與四星營地不代表全系列為奢華飯店。"
         }
       ],
       "history": [
