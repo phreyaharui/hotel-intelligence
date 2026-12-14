@@ -12,26 +12,38 @@
         {
           "id": "LHI-BRD-00160",
           "name": "21c Museum Hotels",
-          "tier": "奢華",
-          "category": "luxury",
+          "tier": "生活風格",
+          "category": "lifestyle",
           "originalSegment": "Luxury & Lifestyle",
-          "description": "由當代藝術收藏家於二〇〇六年在路易維爾創辦，將歷史倉庫改造為兼具美術館與精品飯店功能的旅宿。透過公開展覽、藝術策展及餐飲空間，讓住客與地方居民都能接觸當代藝術，並促進城市文化交流。",
+          "description": "由當代藝術收藏家於二〇〇六年在路易維爾創辦，將歷史倉庫改造為兼具美術館與精品飯店功能的旅宿。透過公開展覽、藝術策展及餐飲空間，讓住客與地方居民都能接觸當代藝術，並促進城市文化交流。 屬生活風格酒店體系；個別飯店的高端或奢華等級仍需依實際物業證據判定。",
           "source": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
           "aliases": [],
           "countryCode": "US",
-          "country": "美國"
+          "country": "美國",
+          "marketPosition": null,
+          "accommodationType": "生活風格酒店",
+          "positioningSource": "https://ennismore.com/brands/hotels-and-residences/",
+          "categorySource": "https://ennismore.com/brands/hotels-and-residences/",
+          "categoryBasis": "官方品牌及Ennismore生活風格組合資料支持產品類型；Luxury & Lifestyle 為事業群，不能推定所有成員皆為 Luxury。確切價格級距未確認。",
+          "categoryCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00161",
           "name": "25hours",
-          "tier": "奢華",
-          "category": "luxury",
+          "tier": "生活風格",
+          "category": "lifestyle",
           "originalSegment": "Luxury & Lifestyle",
-          "description": "品牌構想於二〇〇三年萌芽於德國漢堡，主張每間飯店應擁有不同的故事。設計團隊從地方建築、歷史與社區文化發展空間主題，餐廳及酒吧亦成為住客與居民相遇的場所，形成富有趣味的都市住宿體驗。",
+          "description": "品牌構想於二〇〇三年萌芽於德國漢堡，主張每間飯店應擁有不同的故事。設計團隊從地方建築、歷史與社區文化發展空間主題，餐廳及酒吧亦成為住客與居民相遇的場所，形成富有趣味的都市住宿體驗。 屬生活風格酒店體系；個別飯店的高端或奢華等級仍需依實際物業證據判定。",
           "source": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
           "aliases": [],
           "countryCode": "DE",
-          "country": "德國"
+          "country": "德國",
+          "marketPosition": null,
+          "accommodationType": "生活風格酒店",
+          "positioningSource": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/25hours-hotels",
+          "categorySource": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/25hours-hotels",
+          "categoryBasis": "官方品牌及Ennismore生活風格組合資料支持產品類型；Luxury & Lifestyle 為事業群，不能推定所有成員皆為 Luxury。確切價格級距未確認。",
+          "categoryCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00188",
@@ -170,14 +182,20 @@
         {
           "id": "LHI-BRD-00163",
           "name": "Hyde",
-          "tier": "奢華",
-          "category": "luxury",
+          "tier": "生活風格",
+          "category": "lifestyle",
           "originalSegment": "Luxury & Lifestyle",
-          "description": "源自洛杉磯日落大道的夜生活與音樂文化，早期以二〇〇五年開幕的酒廊建立識別，其後拓展至飯店、住宅及海灘俱樂部。住宿空間延續音樂與社交活動的特色，讓旅客能透過餐飲及娛樂體驗接觸當地生活風格。",
+          "description": "源自洛杉磯日落大道的夜生活與音樂文化，早期以二〇〇五年開幕的酒廊建立識別，其後拓展至飯店、住宅及海灘俱樂部。住宿空間延續音樂與社交活動的特色，讓旅客能透過餐飲及娛樂體驗接觸當地生活風格。 屬生活風格酒店體系；個別飯店的高端或奢華等級仍需依實際物業證據判定。",
           "source": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
           "aliases": [],
           "countryCode": "US",
-          "country": "美國"
+          "country": "美國",
+          "marketPosition": null,
+          "accommodationType": "生活風格酒店",
+          "positioningSource": "https://ennismore.com/brands/hotels-and-residences/",
+          "categorySource": "https://ennismore.com/brands/hotels-and-residences/",
+          "categoryBasis": "官方品牌及Ennismore生活風格組合資料支持產品類型；Luxury & Lifestyle 為事業群，不能推定所有成員皆為 Luxury。確切價格級距未確認。",
+          "categoryCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00190",
@@ -230,14 +248,20 @@
         {
           "id": "LHI-BRD-00164",
           "name": "Mama Shelter",
-          "tier": "奢華",
-          "category": "luxury",
+          "tier": "生活風格",
+          "category": "lifestyle",
           "originalSegment": "Luxury & Lifestyle",
-          "description": "由法國企業家特里加諾家族創辦，首間飯店於二〇〇八年在巴黎第二十區開幕。品牌以活潑室內設計、親切價格定位與共享餐飲空間為特色，打造適合居民與旅客交流的都市住宿，並在不同城市融入地方文化。",
+          "description": "由法國企業家特里加諾家族創辦，首間飯店於二〇〇八年在巴黎第二十區開幕。品牌以活潑室內設計、親切價格定位與共享餐飲空間為特色，打造適合居民與旅客交流的都市住宿，並在不同城市融入地方文化。 屬生活風格酒店體系；個別飯店的高端或奢華等級仍需依實際物業證據判定。",
           "source": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
           "aliases": [],
           "countryCode": "FR",
-          "country": "法國"
+          "country": "法國",
+          "marketPosition": null,
+          "accommodationType": "生活風格酒店",
+          "positioningSource": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/mama-shelter",
+          "categorySource": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/mama-shelter",
+          "categoryBasis": "官方品牌及Ennismore生活風格組合資料支持產品類型；Luxury & Lifestyle 為事業群，不能推定所有成員皆為 Luxury。確切價格級距未確認。",
+          "categoryCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00176",
@@ -302,14 +326,20 @@
         {
           "id": "LHI-BRD-00166",
           "name": "Morgans Originals",
-          "tier": "奢華",
-          "category": "luxury",
+          "tier": "生活風格",
+          "category": "lifestyle",
           "originalSegment": "Luxury & Lifestyle",
-          "description": "品牌承襲紐約早期生活風格飯店的歷史，現以獨立飯店集合的方式呈現具有個別文化故事的旅宿。各間飯店保有自己的設計與地方識別，透過餐飲、社交活動及創意合作，將住宿空間與所在城市的生活連結。",
+          "description": "品牌承襲紐約早期生活風格飯店的歷史，現以獨立飯店集合的方式呈現具有個別文化故事的旅宿。各間飯店保有自己的設計與地方識別，透過餐飲、社交活動及創意合作，將住宿空間與所在城市的生活連結。 屬生活風格酒店體系；個別飯店的高端或奢華等級仍需依實際物業證據判定。",
           "source": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
           "aliases": [],
           "countryCode": "US",
-          "country": "美國"
+          "country": "美國",
+          "marketPosition": null,
+          "accommodationType": "生活風格獨立飯店集合",
+          "positioningSource": "https://ennismore.com/brands/hotels-and-residences/",
+          "categorySource": "https://ennismore.com/brands/hotels-and-residences/",
+          "categoryBasis": "官方品牌及Ennismore生活風格組合資料支持產品類型；Luxury & Lifestyle 為事業群，不能推定所有成員皆為 Luxury。確切價格級距未確認。",
+          "categoryCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00174",
@@ -487,14 +517,20 @@
         {
           "id": "LHI-BRD-00171",
           "name": "The Hoxton",
-          "tier": "奢華",
-          "category": "luxury",
+          "tier": "生活風格",
+          "category": "lifestyle",
           "originalSegment": "Luxury & Lifestyle",
-          "description": "首間飯店於二〇〇六年在倫敦東區開幕，品牌以開放式大廳及街區文化作為住宿理念。各地飯店透過室內設計、藝術合作、餐飲與活動呈現鄰里特色，讓公共空間同時服務住客及居民，形成兼具住宿與社交功能的都市旅宿。",
+          "description": "首間飯店於二〇〇六年在倫敦東區開幕，品牌以開放式大廳及街區文化作為住宿理念。各地飯店透過室內設計、藝術合作、餐飲與活動呈現鄰里特色，讓公共空間同時服務住客及居民，形成兼具住宿與社交功能的都市旅宿。 屬生活風格酒店體系；個別飯店的高端或奢華等級仍需依實際物業證據判定。",
           "source": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
           "aliases": [],
           "countryCode": "GB",
-          "country": "英國"
+          "country": "英國",
+          "marketPosition": null,
+          "accommodationType": "生活風格酒店",
+          "positioningSource": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/the-hoxton",
+          "categorySource": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/the-hoxton",
+          "categoryBasis": "官方品牌及Ennismore生活風格組合資料支持產品類型；Luxury & Lifestyle 為事業群，不能推定所有成員皆為 Luxury。確切價格級距未確認。",
+          "categoryCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00180",
@@ -1062,14 +1098,23 @@
         {
           "id": "LHI-BRD-00103",
           "name": "Embassy Suites by Hilton",
-          "tier": "長住",
-          "category": "extended",
+          "tier": "高階高端（全套房）",
+          "category": "premium",
           "originalSegment": "Spacious suites",
           "description": "以套房式住宿為主要特色的希爾頓品牌，通常提供分隔生活與休息功能的客房，並結合餐飲及公共活動空間。面向家庭旅行、商務住宿及團體需求，讓旅客在短期停留時享有較寬敞的室內生活環境。",
           "source": "https://www.hilton.com/en/brands/",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Upper Upscale",
+          "accommodationType": "全套房／完整服務型酒店",
+          "positioningSource": "https://ir.hilton.com/sec-filings/all-sec-filings/content/0001585689-25-000008/hlt-20241231.htm",
+          "categorySource": "https://ir.hilton.com/sec-filings/all-sec-filings/content/0001585689-25-000008/hlt-20241231.htm",
+          "categoryBasis": "Hilton 2024年度10-K描述為 Upper Upscale，全套房且提供短期商務及休閒服務；2026年11月矩陣仍列於 All Suites，不能直接等同長住。",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningSupportingSources": [
+            "https://ir.hilton.com/_assets/_1b8c7eb4404e1b898e80b7925c80837e/hilton/db/3577/34740/pdf/HLT_Investor_Presentation_-_November_2026.pdf#page=4"
+          ]
         },
         {
           "id": "LHI-BRD-00093",
@@ -1224,26 +1269,41 @@
         {
           "id": "LHI-BRD-00072",
           "name": "Signia Hilton",
-          "tier": "奢華",
+          "tier": "奢華（會議型）",
           "category": "luxury",
           "originalSegment": "Luxurious getaways",
           "description": "以大型會議活動及高端住宿為核心的希爾頓品牌，著重結合會議空間、餐飲、休閒設施與舒適客房。主要面向商務團體、展覽活動及休閒客群，在具備大型活動需求的目的地發展全服務飯店。",
           "source": "https://www.hilton.com/en/brands/",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Luxury",
+          "accommodationType": "大型會議／活動導向完整服務型酒店",
+          "positioningSource": "https://ir.hilton.com/_assets/_1b8c7eb4404e1b898e80b7925c80837e/hilton/db/3577/34740/pdf/HLT_Investor_Presentation_-_November_2026.pdf#page=4",
+          "categorySource": "https://ir.hilton.com/_assets/_1b8c7eb4404e1b898e80b7925c80837e/hilton/db/3577/34740/pdf/HLT_Investor_Presentation_-_November_2026.pdf#page=4",
+          "categoryBasis": "2026年11月投資人簡報品牌矩陣明確將 Signia 列於 Luxury（已核對原圖）；2024年度10-K亦明確稱為奢華品牌。歷史上的 Upper Upscale 定位不可覆蓋現行定位。",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningSupportingSources": [
+            "https://ir.hilton.com/sec-filings/all-sec-filings/content/0001585689-25-000008/hlt-20241231.htm"
+          ]
         },
         {
           "id": "LHI-BRD-00110",
           "name": "Spark by Hilton",
-          "tier": "中階",
-          "category": "midscale",
+          "tier": "經濟型（Premium Economy）",
+          "category": "economy",
           "originalSegment": "Elevated essentials",
           "description": "希爾頓以經濟型住宿及既有飯店轉換為重點發展的品牌，強調基本住宿品質、簡潔客房及方便的服務流程。品牌面向重視價格與可靠住宿體驗的旅客，與集團全服務及奢華飯店採取不同的營運模式。",
           "source": "https://www.hilton.com/en/brands/",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Premium Economy",
+          "accommodationType": "精簡服務型酒店",
+          "positioningSource": "https://stories.hilton.com/brands/spark-by-hilton",
+          "categorySource": "https://stories.hilton.com/brands/spark-by-hilton",
+          "categoryBasis": "Hilton 官方明確稱 premium economy；此處 premium 修飾經濟型產品，不等於高端飯店。",
+          "categoryCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00100",
@@ -1528,14 +1588,20 @@
         {
           "id": "LHI-BRD-00223",
           "name": "Hyatt House",
-          "tier": "中階",
-          "category": "midscale",
+          "tier": "長住",
+          "category": "extended",
           "originalSegment": "Essentials",
           "description": "凱悅旗下以長住及公寓式生活機能為重點的住宿品牌，透過套房、廚房功能及共享設施回應較長期停留需求。主要服務商務派駐、家庭旅行及搬遷過渡客群，讓住客能在外地維持一定的日常生活自主性。",
           "source": "https://newsroom.hyatt.com/EssentialsGrowth2026",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": null,
+          "accommodationType": "長住／精選服務型酒店",
+          "positioningSource": "https://www.hyatt.com/development/ourbrands/hyatthouse",
+          "categorySource": "https://www.hyatt.com/development/ourbrands/hyatthouse",
+          "categoryBasis": "Hyatt 開發官網明確定位長住精選服務住宿；本輪不推定尚未查證的市場級距。",
+          "categoryCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00222",
@@ -1576,14 +1642,20 @@
         {
           "id": "LHI-BRD-00224",
           "name": "Hyatt Studios",
-          "tier": "中階",
-          "category": "midscale",
+          "tier": "中高階（長住）",
+          "category": "extended",
           "originalSegment": "Essentials",
           "description": "以較長期住宿需求為核心的精選服務品牌，著重實用的居住空間、基本廚房機能及相對精簡的營運模式。面向工作派駐與其他需要長時間停留的旅客，提供接近居家生活而有別於完整服務飯店的住宿選擇。",
           "source": "https://newsroom.hyatt.com/EssentialsGrowth2026",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Upper Midscale",
+          "accommodationType": "長住／公寓式酒店",
+          "positioningSource": "https://www.hyatt.com/development/ourbrands/hyattstudios",
+          "categorySource": "https://www.hyatt.com/development/ourbrands/hyattstudios",
+          "categoryBasis": "Hyatt 開發官網明確定位 Upper Midscale 長住酒店。",
+          "categoryCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00218",
@@ -1889,15 +1961,24 @@
         {
           "id": "LHI-BRD-00153",
           "name": "Atwell Suites",
-          "tier": "長住",
-          "category": "extended",
+          "tier": "中高階（全套房）",
+          "category": "midscale",
           "originalSegment": "Suites",
-          "description": "洲際旗下著重套房空間及彈性住宿體驗的品牌，透過客房生活區域與公共工作休憩場所提供不同使用方式。面向商務及休閒旅行需求，讓較短或較長的停留皆可兼顧工作、社交與日常生活便利性。",
+          "description": "洲際旗下著重套房空間及彈性住宿體驗的品牌，透過客房生活區域與公共工作休憩場所提供不同使用方式。面向商務及休閒旅行需求，讓較短或較長的停留皆可兼顧工作、社交與日常生活便利性。 官方定位為 Upper Midscale 全套房酒店，支援短住及原始設計重點4至6晚的彈性住宿，而非專門長住品牌。",
           "source": "https://development.ihg.com/hotel-brands",
           "aliases": [],
           "countryCode": null,
-          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
-          "country": "創立國家待確認"
+          "categoryBasis": "依IHG 2026年12月投資人簡報品牌級距圖（同年5月簡報第42頁已核對原圖）；本站分類與住宿類型分開記錄，非個別飯店星級。 官方全套房定位並非一律長住，原始設計重點為4至6晚。",
+          "country": "創立國家待確認",
+          "marketPosition": "Upper Midscale",
+          "accommodationType": "全套房／短中期彈性住宿",
+          "positioningSource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categorySource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningSupportingSources": [
+            "https://www.ihgplc.com/en/our-brands/atwell-suites",
+            "https://www.ihgplc.com/en/news-and-media/news-releases/2019/ihg-strengthens-mainstream-leadership-with-launch-of-new-atwell-suites-brand"
+          ]
         },
         {
           "id": "LHI-BRD-00149",
@@ -1905,24 +1986,35 @@
           "tier": "中階",
           "category": "midscale",
           "originalSegment": "Essentials",
-          "description": "洲際旗下經濟型住宿品牌，著重清潔、睡眠舒適度及基本旅行服務，透過簡潔客房及有效率的營運模式控制住宿成本。適合短期出差與一般休閒行程，面向重視可靠住宿品質而不需要大量附加設施的旅客。",
+          "description": "洲際旗下中階精選服務型住宿品牌，著重清潔、睡眠舒適度及基本旅行服務，透過簡潔客房及有效率的營運模式控制住宿成本。適合短期出差與一般休閒行程，面向重視可靠住宿品質而不需要大量附加設施的旅客。",
           "source": "https://development.ihg.com/hotel-brands",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Midscale",
+          "accommodationType": "精選服務型住宿",
+          "positioningSource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categorySource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categoryBasis": "依IHG 2026年12月投資人簡報品牌級距圖（同年5月簡報第42頁已核對原圖）；本站分類與住宿類型分開記錄，非個別飯店星級。",
+          "categoryCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00154",
           "name": "Candlewood Suites",
-          "tier": "長住",
+          "tier": "中階（長住）",
           "category": "extended",
           "originalSegment": "Suites",
           "description": "以長住住宿為主要定位的洲際品牌，採用具廚房功能的客房及精簡服務模式，回應較長期停留的生活需求。服務對象包含工作派駐、搬遷過渡及其他需要自主安排日常生活的客群，著重實用性與住宿成本。",
           "source": "https://development.ihg.com/hotel-brands",
           "aliases": [],
           "countryCode": null,
-          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
-          "country": "創立國家待確認"
+          "categoryBasis": "依IHG 2026年12月投資人簡報品牌級距圖（同年5月簡報第42頁已核對原圖）；本站分類與住宿類型分開記錄，非個別飯店星級。",
+          "country": "創立國家待確認",
+          "marketPosition": "Midscale",
+          "accommodationType": "長住套房酒店",
+          "positioningSource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categorySource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categoryCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00145",
@@ -1934,7 +2026,13 @@
           "source": "https://development.ihg.com/hotel-brands",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Upscale",
+          "accommodationType": "完整服務型商務／會議酒店",
+          "positioningSource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categorySource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categoryBasis": "依IHG 2026年12月投資人簡報品牌級距圖（同年5月簡報第42頁已核對原圖）；本站分類與住宿類型分開記錄，非個別飯店星級。",
+          "categoryCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00146",
@@ -1946,7 +2044,13 @@
           "source": "https://development.ihg.com/hotel-brands",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Upscale",
+          "accommodationType": "健康生活主題酒店",
+          "positioningSource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categorySource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categoryBasis": "依IHG 2026年12月投資人簡報品牌級距圖（同年5月簡報第42頁已核對原圖）；本站分類與住宿類型分開記錄，非個別飯店星級。",
+          "categoryCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00150",
@@ -1958,57 +2062,85 @@
           "source": "https://development.ihg.com/hotel-brands",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Midscale",
+          "accommodationType": "精選服務型／品牌轉換酒店",
+          "positioningSource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categorySource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categoryBasis": "依IHG 2026年12月投資人簡報品牌級距圖（同年5月簡報第42頁已核對原圖）；本站分類與住宿類型分開記錄，非個別飯店星級。",
+          "categoryCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00147",
           "name": "Holiday Inn",
-          "tier": "中階",
+          "tier": "中高階",
           "category": "midscale",
           "originalSegment": "Essentials",
           "description": "假日酒店源自美國大眾旅遊市場，以可靠及親切的全服務住宿為核心，面向家庭、商務及一般休閒旅客。旗下飯店依目的地提供餐飲、會議或休閒設施，在國際品牌便利性與日常旅行需求之間取得平衡。",
           "source": "https://development.ihg.com/hotel-brands",
           "aliases": [],
           "countryCode": "US",
-          "country": "美國"
+          "country": "美國",
+          "marketPosition": "Upper Midscale",
+          "accommodationType": "完整服務型商務／觀光酒店",
+          "positioningSource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categorySource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categoryBasis": "依IHG 2026年12月投資人簡報品牌級距圖（同年5月簡報第42頁已核對原圖）；本站分類與住宿類型分開記錄，非個別飯店星級。",
+          "categoryCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00151",
           "name": "Holiday Inn Club Vacations",
-          "tier": "特殊住宿類型",
+          "tier": "中高階（度假會籍）",
           "category": "special",
           "originalSegment": "Suites",
           "description": "Holiday Inn Club Vacations 於2008年由 IHG 與 Orange Lake Resorts 建立獨家授權及行銷合作而推出，以家庭休閒及分時度假所有權為核心。2019年續訂協議，授予 Orange Lake Resorts 至2119年的全球獨家相關權利。營運公司 Holiday Inn Club Vacations Incorporated 獨立於 IHG，旗下度假村及會員計畫亦由其獨立營運。保留在 IHG 品牌網絡是商標授權關係，非 IHG 子公司或一般 Holiday Inn 飯店。",
           "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2019/ihg-and-orange-lake-resorts-extend-holiday-inn-club-vacations-brand-strategic-alliance",
           "aliases": [],
           "countryCode": null,
-          "categoryBasis": "依原始品牌介紹判定住宿類型，未重新查證。",
+          "categoryBasis": "依IHG 2026年12月投資人簡報品牌級距圖（同年5月簡報第42頁已核對原圖）；本站分類與住宿類型分開記錄，非個別飯店星級。",
           "country": "創立國家待確認",
-          "categorySource": "https://development.ihg.com/hotel-brands"
+          "categorySource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "marketPosition": "Upper Midscale",
+          "accommodationType": "分時度假／會員住宿",
+          "positioningSource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categoryCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00148",
           "name": "Holiday Inn Express",
-          "tier": "中階",
+          "tier": "中高階",
           "category": "midscale",
           "originalSegment": "Essentials",
           "description": "智選假日是以精選服務及住宿效率為重點的飯店品牌，透過實用客房、早餐及基本工作設施提供日常旅行所需。主要面向商務短住、自駕及休閒客群，與全服務假日酒店採取不同的服務配置及價格定位。",
           "source": "https://development.ihg.com/hotel-brands",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Upper Midscale",
+          "accommodationType": "精選服務型商務／觀光酒店",
+          "positioningSource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categorySource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categoryBasis": "依IHG 2026年12月投資人簡報品牌級距圖（同年5月簡報第42頁已核對原圖）；本站分類與住宿類型分開記錄，非個別飯店星級。",
+          "categoryCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00140",
           "name": "Hotel Indigo",
-          "tier": "奢華",
-          "category": "luxury",
+          "tier": "高階高端（生活風格）",
+          "category": "premium",
           "originalSegment": "Luxury & Lifestyle",
-          "description": "英迪格以所在地街區的歷史與文化作為飯店設計主題，每間旅宿透過藝術、餐飲及室內空間呈現不同地方故事。品牌面向喜愛探索城市生活的商務及休閒旅客，鼓勵從住宿據點認識周邊社區特色。",
+          "description": "英迪格以所在地街區的歷史與文化作為飯店設計主題，每間旅宿透過藝術、餐飲及室內空間呈現不同地方故事。品牌面向喜愛探索城市生活的商務及休閒旅客，鼓勵從住宿據點認識周邊社區特色。 雖屬集團 Luxury & Lifestyle 事業群，2026年官方市場級距為 Upper Upscale，本站不將事業群名稱直接視為奢華等級。",
           "source": "https://development.ihg.com/hotel-brands",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Upper Upscale",
+          "accommodationType": "生活風格精品酒店",
+          "positioningSource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categorySource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categoryBasis": "依IHG 2026年12月投資人簡報品牌級距圖（同年5月簡報第42頁已核對原圖）；本站分類與住宿類型分開記錄，非個別飯店星級。",
+          "categoryCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00144",
@@ -2020,7 +2152,13 @@
           "source": "https://development.ihg.com/hotel-brands",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Upscale",
+          "accommodationType": "完整服務型商務／觀光酒店",
+          "positioningSource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categorySource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categoryBasis": "依IHG 2026年12月投資人簡報品牌級距圖（同年5月簡報第42頁已核對原圖）；本站分類與住宿類型分開記錄，非個別飯店星級。",
+          "categoryCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00036",
@@ -2032,36 +2170,57 @@
           "source": "https://development.ihg.com/hotel-brands",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Luxury",
+          "accommodationType": "完整服務型酒店／度假村",
+          "positioningSource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categorySource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categoryBasis": "依IHG 2026年12月投資人簡報品牌級距圖（同年5月簡報第42頁已核對原圖）；本站分類與住宿類型分開記錄，非個別飯店星級。",
+          "categoryCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00091",
           "name": "Kimpton",
-          "tier": "奢華",
-          "category": "luxury",
+          "tier": "高階高端（生活風格）",
+          "category": "premium",
           "originalSegment": "Luxury & Lifestyle",
-          "description": "源自美國精品飯店市場的生活風格品牌，強調個別飯店設計、親切服務及特色餐飲。公共區域著重社交與地方文化，旗下住宿涵蓋都市旅宿及度假飯店，提供有別於傳統標準化全服務連鎖的住宿選擇。",
+          "description": "源自美國精品飯店市場的生活風格品牌，強調個別飯店設計、親切服務及特色餐飲。公共區域著重社交與地方文化，旗下住宿涵蓋都市旅宿及度假飯店，提供有別於傳統標準化全服務連鎖的住宿選擇。 雖屬集團 Luxury & Lifestyle 事業群，2026年官方市場級距為 Upper Upscale，本站不將事業群名稱直接視為奢華等級。",
           "source": "https://development.ihg.com/hotel-brands",
           "aliases": [],
           "countryCode": "US",
-          "country": "美國"
+          "country": "美國",
+          "marketPosition": "Upper Upscale",
+          "accommodationType": "生活風格精品酒店",
+          "positioningSource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categorySource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categoryBasis": "依IHG 2026年12月投資人簡報品牌級距圖（同年5月簡報第42頁已核對原圖）；本站分類與住宿類型分開記錄，非個別飯店星級。",
+          "categoryCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00142",
           "name": "Noted Collection",
-          "tier": "高端",
+          "tier": "高端至高階高端",
           "category": "premium",
           "originalSegment": "Premium",
-          "description": "現有集團目錄列為高端住宿集合品牌，主要以個別飯店加入共同品牌體系的模式建立住宿選擇。其完整品牌定位、正式發表歷史及成員飯店服務標準仍需官方資料確認，不能直接以其他精選系列的特色推定。",
+          "description": "IHG 於2026年2月推出的高端精選住宿集合，主要面向既有飯店轉換，官方市場級距為 Upscale 至 Upper Upscale。成員飯店以保留自身特色、接入品牌標準及會員網絡為方向，個別設施及產權仍依各館資料確認。",
           "source": "https://development.ihg.com/hotel-brands",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Upscale–Upper Upscale",
+          "accommodationType": "精選飯店集合",
+          "positioningSource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categorySource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categoryBasis": "依IHG 2026年12月投資人簡報品牌級距圖（同年5月簡報第42頁已核對原圖）；本站分類與住宿類型分開記錄，非個別飯店星級。 官方發表明確定位於 Upscale 至 Upper Upscale。",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningSupportingSources": [
+            "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-unveils-new-premium-collection-brand-noted-collection"
+          ]
         },
         {
           "id": "LHI-BRD-00064",
           "name": "Regent",
-          "tier": "奢華",
+          "tier": "頂級奢華",
           "category": "luxury",
           "originalSegment": "Luxury & Lifestyle",
           "description": "麗晶（Regent）由 Robert H. Burns 與日本東急集團合作，於1970年在香港建立 Regent International Hotels，以結合亞洲待客文化與西方奢華住宿理念為核心，強調個人化服務及各間飯店的獨特性。1992年被 Four Seasons 收購，1997年品牌轉入 Carlson 體系，2010年由台灣晶華國際酒店集團取得品牌事業，2018年 IHG 取得控制性權益，2020年推出重新塑造的品牌定位。現代 Regent 著重寧靜空間、精緻設計與直覺式服務，涵蓋都市及度假目的地。歷史收購關係不代表現行飯店產權或品牌歸屬。",
@@ -2069,24 +2228,35 @@
           "aliases": [],
           "countryCode": "HK",
           "country": "香港",
-          "categorySource": "https://development.ihg.com/hotel-brands"
+          "categorySource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "marketPosition": "Ultra Luxury",
+          "accommodationType": "完整服務型奢華酒店／度假村",
+          "positioningSource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categoryBasis": "依IHG 2026年12月投資人簡報品牌級距圖（同年5月簡報第42頁已核對原圖）；本站分類與住宿類型分開記錄，非個別飯店星級。",
+          "categoryCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00143",
           "name": "Ruby",
-          "tier": "高端",
+          "tier": "高端（生活風格）",
           "category": "premium",
           "originalSegment": "Premium",
           "description": "源自歐洲的生活風格住宿品牌，著重精簡服務與具設計感的城市飯店空間。透過實用客房、具社交功能的大廳及餐飲服務，面向重視地點、住宿效率與當代設計的旅客，並與傳統全服務住宿形成區隔。",
           "source": "https://development.ihg.com/hotel-brands",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Upscale",
+          "accommodationType": "精簡服務型生活風格酒店",
+          "positioningSource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categorySource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categoryBasis": "依IHG 2026年12月投資人簡報品牌級距圖（同年5月簡報第42頁已核對原圖）；本站分類與住宿類型分開記錄，非個別飯店星級。",
+          "categoryCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00074",
           "name": "Six Senses",
-          "tier": "奢華",
+          "tier": "頂級奢華",
           "category": "luxury",
           "originalSegment": "Luxury & Lifestyle",
           "description": "六善（Six Senses）的旅宿理念始於1995年，將身心健康、環境責任與目的地體驗視為奢華住宿的核心，2019年納入 IHG 集團。品牌透過整合式養生方案連結水療、睡眠、運動及生活習慣，並於2017年推出 Earth Lab，讓旅客了解減少資源消耗、在地生產及生態保護等措施。其發展由自然度假村延伸至城市酒店、專門養生旅宿及品牌住宅，在不同住宿場景維持健康與永續理念。養生體驗不等同醫療服務，各項環境成果亦應依實際物業及公開資料判斷。",
@@ -2094,31 +2264,48 @@
           "aliases": [],
           "countryCode": null,
           "country": "創立國家待確認",
-          "categorySource": "https://development.ihg.com/hotel-brands"
+          "categorySource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "marketPosition": "Ultra Luxury",
+          "accommodationType": "養生度假／城市酒店",
+          "positioningSource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categoryBasis": "依IHG 2026年12月投資人簡報品牌級距圖（同年5月簡報第42頁已核對原圖）；本站分類與住宿類型分開記錄，非個別飯店星級。",
+          "categoryCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00152",
           "name": "Staybridge Suites",
-          "tier": "長住",
+          "tier": "高端（長住）",
           "category": "extended",
           "originalSegment": "Suites",
           "description": "以較長期停留為核心的套房住宿品牌，透過廚房機能、生活空間及共享設施提供接近居家的住宿環境。主要面向商務派駐、家庭搬遷及長期旅行客群，讓旅客在異地維持自主餐飲、工作與休息的日常安排。",
           "source": "https://development.ihg.com/hotel-brands",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Upscale",
+          "accommodationType": "長住套房酒店",
+          "positioningSource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categorySource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categoryBasis": "依IHG 2026年12月投資人簡報品牌級距圖（同年5月簡報第42頁已核對原圖）；本站分類與住宿類型分開記錄，非個別飯店星級。",
+          "categoryCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00086",
           "name": "Vignette Collection",
-          "tier": "奢華",
+          "tier": "奢華（精選集合）",
           "category": "luxury",
           "originalSegment": "Luxury & Lifestyle",
           "description": "洲際旗下的獨立奢華飯店集合，成員旅宿保留各自名稱、設計及經營故事，透過共同品牌網絡提供住宿服務。各館著重地方文化及具個別識別的體驗，加入集合不必然代表新建飯店或由洲際直接持有。",
           "source": "https://development.ihg.com/hotel-brands",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Luxury",
+          "accommodationType": "獨立飯店集合",
+          "positioningSource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categorySource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categoryBasis": "依IHG 2026年12月投資人簡報品牌級距圖（同年5月簡報第42頁已核對原圖）；本站分類與住宿類型分開記錄，非個別飯店星級。",
+          "categoryCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00141",
@@ -2130,7 +2317,13 @@
           "source": "https://development.ihg.com/hotel-brands",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Upscale",
+          "accommodationType": "完整服務型／品牌轉換酒店",
+          "positioningSource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categorySource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "categoryBasis": "依IHG 2026年12月投資人簡報品牌級距圖（同年5月簡報第42頁已核對原圖）；本站分類與住宿類型分開記錄，非個別飯店星級。",
+          "categoryCheckedAt": "2026-12-14"
         }
       ],
       "history": [
@@ -6025,8 +6218,11 @@
           "countryCode": "JP",
           "country": "日本",
           "categorySource": "https://www.mitsuifudosan.co.jp/english/corporate/news/2022/1121_01/",
-          "categoryBasis": "官方歷史定位為 upper-middle-class lodging-focused hotel；依標準系列與 PREMIER 級別差異，本站將一般系列編為中階（中高階商務／觀光），屬編輯分類而非官方 STR 或星級認定。整體品牌認知升級資料保留於研究紀錄。",
-          "categoryCheckedAt": "2026-12-14"
+          "categoryBasis": "沿用上一輪一般系列與 PREMIER 分列決策；官方上位品牌整體定位不等於一般系列的獨立 STR 級距。",
+          "categoryCheckedAt": "2026-12-14",
+          "marketPosition": "Upper-middle-class lodging-focused（一般系列編輯定位）",
+          "accommodationType": "住宿主體型商務／觀光酒店",
+          "positioningSource": "https://www.mitsuifudosan.co.jp/english/corporate/news/2022/1121_01/"
         },
         {
           "id": "LHI-BRD-00375",
@@ -6041,9 +6237,15 @@
           ],
           "countryCode": "JP",
           "country": "日本",
-          "categorySource": "https://www.mitsuifudosan.co.jp/english/corporate/news/2022/1121_01/",
-          "categoryBasis": "2022年官方公告稱 PREMIER 為 premium-class hotels；2024年官方稱 PREMIER Series。本站獨立列為高端延伸系列，非官方星級。",
-          "categoryCheckedAt": "2026-12-14"
+          "categorySource": "https://www.mitsuifudosan.co.jp/english/corporate/news/2024/0201/",
+          "categoryBasis": "沿用上一輪官方 PREMIER Series 產品級別；不是獨立母品牌，也不宣稱官方 STR 級距。",
+          "categoryCheckedAt": "2026-12-14",
+          "marketPosition": "Premium-class series（品牌內部級別）",
+          "accommodationType": "高階住宿主體型酒店",
+          "positioningSource": "https://www.mitsuifudosan.co.jp/english/corporate/news/2024/0201/",
+          "positioningSupportingSources": [
+            "https://www.mitsuifudosan.co.jp/english/corporate/news/2022/1121_01/"
+          ]
         },
         {
           "id": "LHI-BRD-00352",
