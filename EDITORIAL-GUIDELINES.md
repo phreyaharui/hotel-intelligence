@@ -13,3 +13,6 @@ Building and design history, architects, former names, renovation and conversion
 
 ## Evidence and maintenance
 Retain research notes and original sources; distinguish verified evidence from uncertainty. Preserve existing brand IDs, classifications and references. Do not add or delete hotel opening records solely to support a brand narrative. Separate data validation, public deployment, browser tests and visual review.
+
+## Traditional Chinese terminology
+Use natural Taiwan hospitality industry phrasing, not literal English calques. Hotel Collection: 精選飯店系列／精選飯店品牌; luxury collection (generic): 奢華飯店精選系列; specialty stays: 特色住宿系列; lifestyle collection: 生活風格精選系列. Preserve established official brand names and original English. Use 匯集 when describing the act of bringing properties together. Do not replace legitimate terms such as 集合住宅. Editorial terminology does not alter brand category, chain scale, or ownership.
