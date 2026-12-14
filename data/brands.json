@@ -4044,12 +4044,12 @@
     },
     {
       "id": "LHI-GRP-00053",
-      "name": "Baglioni Hotels & Resorts",
+      "name": "The Palace Company",
       "zh": "",
-      "country": "義大利",
-      "countryCode": "IT",
-      "description": "Baglioni Hotels & Resorts 源自義大利奢華旅宿事業，由 Roberto Polito 與其子 Guido Polito 推動國際發展。2022年11月墨西哥 Palace Resorts 收購75%股權，2023年10月完成全資收購，2024年母集團宣布採用 The Palace Company 名稱。集團官方將 Baglioni 與 Palace Resorts、Moon Palace Resorts、Le Blanc Spa Resorts 並列為四大品牌。Baglioni 延續義大利城市酒店與度假村的產品特色，並拓展至馬爾地夫；母集團藉此將原以墨西哥及加勒比海全包式度假村為主的事業延伸至歐洲與亞洲。品牌起源與現行母公司國籍應分別記錄。",
-      "source": "https://www.palaceresorts.com/press-room/palace-resorts-sole-shareholder-baglioni-hotels-resorts",
+      "country": "墨西哥",
+      "countryCode": "MX",
+      "description": "墨西哥 The Palace Company 源於 Palace Resorts 的全包式度假村事業，2022年11月取得義大利 Baglioni 控股公司75%股權，2023年10月完成全資收購，2024年1月宣布以 The Palace Company 統整四大品牌。Palace Resorts 主打加勒比海全包式住宿，Moon Palace Resorts 著重家庭度假，Le Blanc Spa Resorts 提供成人限定高端療癒體驗，Baglioni 則延續義大利城市酒店與度假村傳統，並拓展至馬爾地夫。集團透過收購將原有墨西哥及加勒比海事業延伸至歐洲與亞洲；品牌起源與母公司國籍分別記錄。",
+      "source": "https://www.thepalacecompany.com/press-room/the-palace-company",
       "brands": [
         {
           "id": "LHI-BRD-00299",
@@ -4062,6 +4062,45 @@
           "aliases": [],
           "countryCode": "IT",
           "country": "義大利"
+        },
+        {
+          "id": "LHI-BRD-00330",
+          "name": "Palace Resorts",
+          "tier": "高端",
+          "category": "premium",
+          "originalSegment": "Hotel portfolio",
+          "description": "以墨西哥加勒比海全包式度假住宿為核心，旗下物業提供餐飲、休閒及娛樂設施，並依不同據點服務家庭或成人旅客。品牌與 Moon Palace Resorts 分列。",
+          "source": "https://www.thepalacecompany.com/press-room/the-palace-company",
+          "aliases": [],
+          "country": "墨西哥",
+          "countryCode": "MX",
+          "categoryBasis": "本站編輯分類，非官方星級。"
+        },
+        {
+          "id": "LHI-BRD-00331",
+          "name": "Moon Palace Resorts",
+          "tier": "高端",
+          "category": "premium",
+          "originalSegment": "Hotel portfolio",
+          "description": "以家庭友善全包式度假村為核心，提供多樣餐飲、娛樂與休閒設施，住宿組合涵蓋墨西哥及牙買加等加勒比海目的地，亦服務團體旅客。",
+          "source": "https://www.thepalacecompany.com/press-room/the-palace-company",
+          "aliases": [],
+          "country": "墨西哥",
+          "countryCode": "MX",
+          "categoryBasis": "本站編輯分類，非官方星級。"
+        },
+        {
+          "id": "LHI-BRD-00332",
+          "name": "Le Blanc Spa Resorts",
+          "tier": "奢華",
+          "category": "luxury",
+          "originalSegment": "Hotel portfolio",
+          "description": "成人限定的奢華全包式度假品牌，重視水療、餐飲及個人化服務，官方住宿組合包括墨西哥坎昆與洛斯卡沃斯，與家庭導向品牌分列。",
+          "source": "https://www.thepalacecompany.com/press-room/the-palace-company",
+          "aliases": [],
+          "country": "墨西哥",
+          "countryCode": "MX",
+          "categoryBasis": "本站編輯分類，非官方星級。"
         }
       ]
     },
@@ -4570,12 +4609,12 @@
     },
     {
       "id": "LHI-GRP-00071",
-      "name": "Aspen Hospitality",
+      "name": "Aspen One",
       "zh": "",
       "country": "美國",
       "countryCode": "US",
-      "description": "Aspen Hospitality 為美國 Aspen One 旗下旅宿事業，母集團的山區休閒事業可追溯至1946年 Aspen Mountain 滑雪場開幕，1989年開設 The Little Nell 酒店。現行企業架構將滑雪營運、旅宿及零售體驗分為 Aspen Skiing Company、Aspen Hospitality 與 Aspen Collection。旅宿事業以 The Little Nell 及 Limelight 兩大品牌為核心，涵蓋奢華酒店、休閒生活風格住宿、私人俱樂部及品牌住宅，將戶外活動與住宿服務結合，並由山區市場向都市拓展。1946年為滑雪事業起源，並非旅宿公司成立年份；滑雪場合作住宿名單也不等於自有品牌。",
-      "source": "https://www.aspensnowmass.com/discover/who-we-are",
+      "description": "Aspen Hospitality 為美國 Aspen One 旗下旅宿事業，母集團的山區休閒事業可追溯至1946年 Aspen Mountain 滑雪場開幕，1989年開設 The Little Nell 酒店。現行企業架構將滑雪營運、旅宿及零售體驗分為 Aspen Skiing Company、Aspen Hospitality 與 Aspen Collection。旅宿事業以 The Little Nell 及 Limelight 兩大品牌為核心，涵蓋奢華酒店、休閒生活風格住宿、私人俱樂部及品牌住宅，將戶外活動與住宿服務結合，並由山區市場向都市拓展。1946年為滑雪事業起源，並非旅宿公司成立年份；滑雪場合作住宿名單也不等於自有品牌。 本站以 Aspen One 作為母集團分類，Aspen Hospitality 為旅宿事業部門。",
+      "source": "https://aspen.com/our-brands/",
       "brands": [
         {
           "id": "LHI-BRD-00079",
@@ -4590,6 +4629,19 @@
           ],
           "countryCode": "US",
           "country": "美國"
+        },
+        {
+          "id": "LHI-BRD-00333",
+          "name": "Limelight Hotels",
+          "tier": "生活風格",
+          "category": "lifestyle",
+          "originalSegment": "Hotel portfolio",
+          "description": "Aspen Hospitality 旗下生活風格酒店品牌，結合戶外活動、社交公共空間及休閒住宿，官方組合涵蓋山區與都市據點，並規劃拓展至美國東岸。",
+          "source": "https://aspenhospitality.co/",
+          "aliases": [],
+          "country": "美國",
+          "countryCode": "US",
+          "categoryBasis": "本站編輯分類，非官方星級。"
         }
       ]
     }
