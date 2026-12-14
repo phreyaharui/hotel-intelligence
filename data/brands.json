@@ -1708,17 +1708,29 @@
         {
           "id": "LHI-BRD-00077",
           "name": "The Hari",
-          "tier": "奢華",
+          "tier": "奢華（精品飯店）",
           "category": "luxury",
           "originalSegment": "",
           "description": "哈里酒店是哈里萊拉集團的住宿系列，二〇二六年八月公布三間飯店加入洲際旗下雋選系列的合作協議。各館實際加入時間與品牌安排仍須依個別官方公告確認，不將簽約日期視為所有飯店已完成品牌轉換。",
           "source": "https://www.harilela.com/about-us/company-information/",
           "aliases": [],
           "countryCode": null,
-          "categorySource": "https://www.thehari.com/london/",
-          "categoryBasis": "官方自稱五星奢華精品飯店。；本站編輯分類，非官方星級。",
+          "categorySource": "https://www.thehari.com/london/about/",
+          "categoryBasis": "官方產品資料核對，未建立獨立STR級距；品牌定位依官方文字或保留編輯判定。",
           "categoryCheckedAt": "2026-12-14",
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Luxury",
+          "accommodationType": "奢華都市精品飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.thehari.com/london/about/",
+          "positioningSupportingSources": [
+            "https://www.thehari.com/london/about/",
+            "https://www.thehari.com/hong-kong/"
+          ],
+          "positioningNote": "倫敦及香港兩館官方定位奢華；非品牌獨立STR級距。"
         }
       ],
       "history": [
@@ -5535,14 +5547,28 @@
         {
           "id": "LHI-BRD-00049",
           "name": "Maxx Royal",
-          "tier": "奢華",
+          "tier": "奢華（度假村）",
           "category": "luxury",
           "originalSegment": "Luxury resort",
           "description": "以土耳其海濱度假村為主要特色的住宿品牌，旗下包括貝萊克高爾夫度假村、凱梅爾及博德魯姆據點。各館依所在地自然環境提供休閒住宿及不同設施，品牌百科保留其度假定位與個別旅宿識別。",
           "source": "https://www.maxxroyal.com/turkiye",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Luxury",
+          "accommodationType": "奢華度假村",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.maxxroyal.com/",
+          "positioningSupportingSources": [
+            "https://www.maxxroyal.com/"
+          ],
+          "categorySource": "https://www.maxxroyal.com/",
+          "categoryCheckedAt": "2026-12-14",
+          "categoryBasis": "官方產品資料核對，未建立獨立STR級距；品牌定位依官方文字或保留編輯判定。",
+          "positioningNote": "官網列其奢華獨立飯店聯盟背景；保留編輯奢華定位，不將聯盟當作星級認證。"
         }
       ],
       "history": [
@@ -7187,7 +7213,7 @@
         {
           "id": "LHI-BRD-00263",
           "name": "Maybourne",
-          "tier": "奢華",
+          "tier": "奢華（精選飯店系列）",
           "category": "luxury",
           "originalSegment": "Luxury collection",
           "description": "梅博恩酒店精選系列以各館的個別歷史及文化識別為住宿特色，旗下既有倫敦經典地標飯店，也有現代城市與海濱旅宿。品牌透過設計、餐飲及個人化接待呈現不同目的地的風格，並不要求所有飯店採用統一名稱。",
@@ -7196,7 +7222,22 @@
             "Maybourne Hotel Collection"
           ],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Luxury",
+          "accommodationType": "保留個別名稱的奢華精選飯店系列",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.maybourne.com/en/hotels",
+          "positioningSupportingSources": [
+            "https://www.maybourne.com/en/hotels",
+            "https://www.maybourne.com/en/about-us"
+          ],
+          "categorySource": "https://www.maybourne.com/en/hotels",
+          "categoryCheckedAt": "2026-12-14",
+          "categoryBasis": "官方產品資料核對，未建立獨立STR級距；品牌定位依官方文字或保留編輯判定。",
+          "positioningNote": "集團精選系列，非統一物業名稱；未核得獨立STR列項。"
         }
       ],
       "history": [
@@ -7220,14 +7261,28 @@
         {
           "id": "LHI-BRD-00264",
           "name": "Rocco Forte Hotels",
-          "tier": "奢華",
+          "tier": "奢華（精選飯店系列）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "羅科福特酒店以歐洲城市地標及度假旅宿為重要住宿特色，旗下包括倫敦布朗酒店與西西里島歷史建築改建旅宿。品牌透過個別飯店的文化背景、空間設計及身心休養服務，呈現有別於標準化連鎖的奢華住宿體驗。",
           "source": "https://www.roccofortehotels.com/forte-family/the-rocco-forte-hotels-story/",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Luxury",
+          "accommodationType": "設計導向精選飯店系列及度假村",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.roccofortehotels.com/forte-family/the-rocco-forte-hotels-story/",
+          "positioningSupportingSources": [
+            "https://www.roccofortehotels.com/forte-family/the-rocco-forte-hotels-story/"
+          ],
+          "categorySource": "https://www.roccofortehotels.com/forte-family/the-rocco-forte-hotels-story/",
+          "categoryCheckedAt": "2026-12-14",
+          "categoryBasis": "官方產品資料核對，未建立獨立STR級距；品牌定位依官方文字或保留編輯判定。",
+          "positioningNote": "品牌住宅、私人公寓不直接計為飯店。"
         }
       ],
       "history": [
@@ -7398,14 +7453,28 @@
         {
           "id": "LHI-BRD-00271",
           "name": "Cheval Blanc",
-          "tier": "奢華",
+          "tier": "奢華（精選飯店系列）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "白馬酒店為路威酩軒旗下奢華住宿品牌，著重法式工藝、創意設計及具私密感的住宿環境。旗下旅宿涵蓋巴黎、山岳及海島目的地，透過餐飲、水療與細緻的個人化接待呈現各地文化與品牌服務理念。",
           "source": "https://www.lvmh.com/en/news-lvmh/six-destinations-iconiques-du-groupe-lvmh",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Luxury",
+          "accommodationType": "個人化款待導向奢華精選飯店系列及度假村",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.lvmh.com/en/our-maisons/other-activities/cheval-blanc",
+          "positioningSupportingSources": [
+            "https://www.lvmh.com/en/our-maisons/other-activities/cheval-blanc"
+          ],
+          "categorySource": "https://www.lvmh.com/en/our-maisons/other-activities/cheval-blanc",
+          "categoryCheckedAt": "2026-12-14",
+          "categoryBasis": "官方產品資料核對，未建立獨立STR級距；品牌定位依官方文字或保留編輯判定。",
+          "positioningNote": "官方Maison資料支持產品型態與個人化服務；奢華為保留的編輯定位，未確認獨立STR；不擅自升為超奢華。"
         }
       ],
       "history": [
@@ -7667,14 +7736,28 @@
         {
           "id": "LHI-BRD-00277",
           "name": "Soneva",
-          "tier": "奢華",
+          "tier": "奢華（自然度假旅宿）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "Soneva 由 Sonu 與 Eva Shivdasani 創辦，1995年以馬爾地夫度假村為起點，建立 Barefoot Luxury（赤足奢華）理念，將自在生活、自然環境與環境責任置於繁複的奢華形式之前。品牌重視低干擾的海島體驗、個人化服務及生態保護，並將資源循環、海洋保育和社區參與納入旅宿理念。2026年將原有定位演進為 Bare Luxury（純粹奢華），更著重簡化不必要的形式與真實的人際及自然連結。Soneva 與 Six Senses 具有共同創辦背景，但如今為不同經營體系，不應混為同一品牌或母子公司。",
           "source": "https://soneva.com/about-soneva/",
           "aliases": [],
           "countryCode": "MV",
-          "country": "馬爾地夫"
+          "country": "馬爾地夫",
+          "marketPosition": "Luxury",
+          "accommodationType": "自然及身心健康導向奢華度假村",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://soneva.com/about-soneva/",
+          "positioningSupportingSources": [
+            "https://soneva.com/about-soneva/"
+          ],
+          "categorySource": "https://soneva.com/about-soneva/",
+          "categoryCheckedAt": "2026-12-14",
+          "categoryBasis": "官方產品資料核對，未建立獨立STR級距；品牌定位依官方文字或保留編輯判定。",
+          "positioningNote": "官方Bare Luxury理念；未核得獨立STR列項。"
         }
       ],
       "history": [
@@ -7698,7 +7781,7 @@
         {
           "id": "LHI-BRD-00278",
           "name": "Montage",
-          "tier": "奢華",
+          "tier": "超奢華（飯店及度假村）",
           "category": "luxury",
           "originalSegment": "Ultra-luxury",
           "description": "蒙太奇是集團定位超奢華的酒店及度假村品牌，另發展同名高端住宅業務。品牌與集團旗下當代奢華定位的彭德里共同構成住宿系列，本站只收錄符合旅宿資格的飯店及度假村，不將純住宅案計入開幕情報。",
@@ -7707,12 +7790,26 @@
             "Montage Hotels & Resorts"
           ],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Ultra-luxury",
+          "accommodationType": "超奢華飯店及度假村",
+          "chainScale": "Luxury",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.montageinternational.com/",
+          "positioningSupportingSources": [
+            "https://www.montageinternational.com/"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "categoryBasis": "CoStar STR 2026年2月品牌級距；官方定位及住宿型態分開記錄，非飯店星級。",
+          "positioningNote": "母集團明確稱Ultra-luxury；STR Montage為Luxury。住宅及高爾夫俱樂部不算飯店。"
         },
         {
           "id": "LHI-BRD-00061",
           "name": "Pendry",
-          "tier": "奢華",
+          "tier": "奢華（生活風格飯店）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "彭德里是蒙太奇國際旗下的當代奢華酒店及度假村品牌，與集團超奢華住宿系列形成不同定位。旗下亦有品牌住宅業務，百科以住宿品牌與營運體系為介紹重點，純住宅與實際提供住宿服務的旅宿分別管理。",
@@ -7721,7 +7818,21 @@
             "Pendry Hotels & Resorts"
           ],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Luxury",
+          "accommodationType": "藝術、音樂及設計導向奢華生活風格飯店及度假村",
+          "chainScale": "Luxury",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.montageinternational.com/",
+          "positioningSupportingSources": [
+            "https://www.montageinternational.com/"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "categoryBasis": "CoStar STR 2026年2月品牌級距；官方定位及住宿型態分開記錄，非飯店星級。",
+          "positioningNote": "母集團明確區分Pendry Luxury和Montage Ultra-luxury；STR兩者同為Luxury。"
         }
       ],
       "history": [
@@ -8075,14 +8186,28 @@
         {
           "id": "LHI-BRD-00283",
           "name": "The Leela",
-          "tier": "奢華",
+          "tier": "奢華（飯店及度假村）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "麗拉酒店始於一九八六年孟買的住宿事業，將印度藝術、文化及飲食融入個別飯店的服務體驗。旗下旅宿涵蓋宮殿式建築、城市酒店與度假住宿，透過各地特色與個人化待客理念呈現印度奢華旅宿風格。",
           "source": "https://www.theleela.com/about-us",
           "aliases": [],
           "countryCode": "IN",
-          "country": "印度"
+          "country": "印度",
+          "marketPosition": "Luxury",
+          "accommodationType": "印度文化導向飯店及度假村",
+          "chainScale": "Luxury",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.theleela.com/about-us",
+          "positioningSupportingSources": [
+            "https://www.theleela.com/about-us"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "categoryBasis": "CoStar STR 2026年2月品牌級距；官方定位及住宿型態分開記錄，非飯店星級。",
+          "positioningNote": "STR The Leela / The Leela Palaces, Hotels and Resorts；住宅不計入飯店。"
         }
       ],
       "history": [
@@ -8424,14 +8549,28 @@
         {
           "id": "LHI-BRD-00293",
           "name": "Sacher",
-          "tier": "奢華",
+          "tier": "奢華（歷史飯店）",
           "category": "luxury",
           "originalSegment": "Luxury collection",
           "description": "薩赫的住宿系列承襲維也納歷史飯店的家族傳統，現有維也納及薩爾斯堡兩間五星級酒店。品牌重視個別飯店的歷史與待客文化，將奧地利餐飲傳承與高端住宿結合，並保留各館自身的城市特色。",
           "source": "https://www.sacher.com/en/world-of-sacher/sacher-history/",
           "aliases": [],
           "countryCode": "AT",
-          "country": "奧地利"
+          "country": "奧地利",
+          "marketPosition": "Luxury",
+          "accommodationType": "歷史文化導向奢華都市飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.sacher.com/en/",
+          "positioningSupportingSources": [
+            "https://www.sacher.com/en/"
+          ],
+          "categorySource": "https://www.sacher.com/en/",
+          "categoryCheckedAt": "2026-12-14",
+          "categoryBasis": "官方產品資料核對，未建立獨立STR級距；品牌定位依官方文字或保留編輯判定。",
+          "positioningNote": "官方列維也納、薩爾斯堡五星奢華住宿；不宣稱所有將來據點同一評等。"
         }
       ],
       "history": [
@@ -8461,7 +8600,7 @@
         {
           "id": "LHI-BRD-00294",
           "name": "Bürgenstock Collection",
-          "tier": "奢華",
+          "tier": "奢華（精選飯店系列）",
           "category": "luxury",
           "originalSegment": "Luxury collection",
           "description": "布爾根施托克酒店精選系列以山岳休閒、都市高端住宿及身心休養等不同旅宿體驗為特色，成員飯店保留個別名稱與地理環境。旅客可依不同目的地選擇住宿，純住宅與實際提供住宿服務的飯店仍須分別記錄。",
@@ -8470,12 +8609,26 @@
             "Bürgenstock Selection"
           ],
           "countryCode": "CH",
-          "country": "瑞士"
+          "country": "瑞士",
+          "marketPosition": "Luxury",
+          "accommodationType": "都市精選飯店系列及山岳度假村",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://burgenstockcollection.com/en/hotels-and-destinations",
+          "positioningSupportingSources": [
+            "https://burgenstockcollection.com/en/hotels-and-destinations"
+          ],
+          "categorySource": "https://burgenstockcollection.com/en/hotels-and-destinations",
+          "categoryCheckedAt": "2026-12-14",
+          "categoryBasis": "官方產品資料核對，未建立獨立STR級距；品牌定位依官方文字或保留編輯判定。",
+          "positioningNote": "官方精選組合定位奢華；個別酒店和住宅不可混計。"
         },
         {
           "id": "LHI-BRD-00334",
           "name": "Murwab Hotel Group",
-          "tier": "高端",
+          "tier": "營運平台（官方高端）",
           "category": "premium",
           "originalSegment": "Operating collection",
           "description": "Katara Hospitality 旗下卡達酒店營運體系，管理精品高端酒店與度假村，結合當地文化及現代住宿服務。官方物業目錄以 Murwab Hotel 或 Murwab Resort 識別相關據點，與委託國際品牌營運的資產分列。",
@@ -8486,7 +8639,20 @@
           ],
           "country": "卡達",
           "countryCode": "QA",
-          "categoryBasis": "本站編輯分類，非官方星級。"
+          "categoryBasis": "官方產品資料核對，未建立獨立STR級距；品牌定位依官方文字或保留編輯判定。",
+          "marketPosition": "Upscale management platform",
+          "accommodationType": "飯店及度假村營運平台",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.katarahospitality.com/subsidiaries/",
+          "positioningSupportingSources": [
+            "https://www.katarahospitality.com/subsidiaries/"
+          ],
+          "categorySource": "https://www.katarahospitality.com/subsidiaries/",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "官方稱內部營運平台，專注upscale飯店與品牌管理；不代表旗下各館單一市場級距。保留現有條目，市場列待確認／跨級距，後續複查是否移至企業關係。"
         }
       ],
       "history": [
@@ -8516,14 +8682,28 @@
         {
           "id": "LHI-BRD-00295",
           "name": "Firmdale Hotels",
-          "tier": "奢華",
+          "tier": "奢華（設計精品飯店）",
           "category": "luxury",
           "originalSegment": "Luxury collection",
           "description": "費姆戴爾的精品酒店精選系列以凱特肯普主導的室內設計為特色，旗下旅宿遍及倫敦及紐約。各館維持不同的空間風格，透過餐飲、藝術及文化活動呈現城市生活，讓住客在具有住宅感的環境中體驗地方創意。",
           "source": "https://www.firmdalehotels.com/the-firmdale-journal/celebrating-40-years-of-firmdale",
           "aliases": [],
           "countryCode": "GB",
-          "country": "英國"
+          "country": "英國",
+          "marketPosition": "Luxury",
+          "accommodationType": "設計導向奢華精品飯店",
+          "chainScale": "Luxury",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.firmdalehotels.com/about-firmdale-hotels",
+          "positioningSupportingSources": [
+            "https://www.firmdalehotels.com/about-firmdale-hotels"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "categoryBasis": "CoStar STR 2026年2月品牌級距；官方定位及住宿型態分開記錄，非飯店星級。",
+          "positioningNote": "STR Firmdale / Firmdale Hotels plc。"
         }
       ],
       "history": [
@@ -8547,14 +8727,28 @@
         {
           "id": "LHI-BRD-00296",
           "name": "Red Carnation Hotel Collection",
-          "tier": "奢華",
+          "tier": "奢華（精選飯店系列）",
           "category": "luxury",
           "originalSegment": "Luxury collection",
           "description": "紅康乃馨酒店精選系列由倫敦首間旅宿發展而來，名稱與創辦家族的故事相關。旗下酒店保留不同建築及室內設計，將所在地歷史與家族待客理念結合，並透過餐飲和個別服務呈現各間旅宿的文化特色。",
           "source": "https://redcarnationhotels.com/our-hotels",
           "aliases": [],
           "countryCode": "GB",
-          "country": "英國"
+          "country": "英國",
+          "marketPosition": "Luxury",
+          "accommodationType": "保留個別特色的奢華精選飯店系列",
+          "chainScale": "Luxury",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://redcarnationhotels.com/our-hotels",
+          "positioningSupportingSources": [
+            "https://redcarnationhotels.com/our-hotels"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "categoryBasis": "CoStar STR 2026年2月品牌級距；官方定位及住宿型態分開記錄，非飯店星級。",
+          "positioningNote": "STR Red Carnation / Red Carnation Hotels。"
         }
       ],
       "history": [
@@ -8578,14 +8772,28 @@
         {
           "id": "LHI-BRD-00297",
           "name": "Airelles",
-          "tier": "奢華",
+          "tier": "奢華（精選飯店系列）",
           "category": "luxury",
           "originalSegment": "Luxury collection",
           "description": "艾瑞爾斯以法國高雪維爾的住宿事業為歷史起點，從山岳休閒旅宿逐步發展具歷史背景的奢華飯店精選系列。品牌著重各間旅宿自身的場所文化及歷史傳承，讓不同目的地的住宿體驗保有獨特識別。",
           "source": "https://lovgroup.com/en/hotel/",
           "aliases": [],
           "countryCode": "FR",
-          "country": "法國"
+          "country": "法國",
+          "marketPosition": "Luxury",
+          "accommodationType": "歷史文化及地方體驗導向奢華精選飯店系列",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://lovgroup.com/en/hotel/",
+          "positioningSupportingSources": [
+            "https://lovgroup.com/en/hotel/"
+          ],
+          "categorySource": "https://lovgroup.com/en/hotel/",
+          "categoryCheckedAt": "2026-12-14",
+          "categoryBasis": "官方產品資料核對，未建立獨立STR級距；品牌定位依官方文字或保留編輯判定。",
+          "positioningNote": "官方強調奢華與環境責任；不推定獨立STR級距。"
         }
       ],
       "history": [
@@ -8615,26 +8823,57 @@
         {
           "id": "LHI-BRD-00318",
           "name": "Brach",
-          "tier": "奢華",
+          "tier": "奢華（生活風格飯店）",
           "category": "luxury",
           "originalSegment": "Luxury collection",
           "description": "布拉克為埃沃克酒店精選系列旗下的住宿品牌，在巴黎及馬德里設有旅宿據點，結合餐飲、身心休閒及城市社交空間。其旅宿設計依不同城市環境呈現地方特色，與集團另一住宿品牌分別建立文化及空間識別。",
           "source": "https://www.evokcollection.com/press/evok-collection-press-kit/",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Luxury",
+          "accommodationType": "設計、文化及身心健康導向生活風格飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.evokcollection.com/press/evok-collection-press-kit/",
+          "positioningSupportingSources": [
+            "https://www.evokcollection.com/press/evok-collection-press-kit/",
+            "https://www.evokcollection.com/brach-hotels/",
+            "https://www.evokcollection.com/the-best-hotel-booking-service-for-luxury-stays/"
+          ],
+          "categorySource": "https://www.evokcollection.com/press/evok-collection-press-kit/",
+          "categoryCheckedAt": "2026-12-14",
+          "categoryBasis": "官方產品資料核對，未建立獨立STR級距；品牌定位依官方文字或保留編輯判定。",
+          "positioningNote": "官方Evok奢華品牌組合及現有五星彩館資料；不推定個別物業星級或獨立STR級距。"
         },
         {
           "id": "LHI-BRD-00319",
           "name": "Nolinski",
-          "tier": "奢華",
+          "tier": "奢華（精品飯店）",
           "category": "luxury",
           "originalSegment": "Luxury collection",
           "description": "諾林斯基是埃沃克酒店精選系列旗下的奢華住宿品牌，於巴黎及威尼斯等地發展旅宿。各館透過所在城市的歷史環境、設計及餐飲呈現個別文化特色，與集團布拉克品牌共同構成官方住宿體系，並保留各自品牌識別。",
           "source": "https://www.evokcollection.com/press/evok-collection-press-kit/",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Luxury",
+          "accommodationType": "設計及地方文化導向奢華精品飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.evokcollection.com/nolinski-hotels/",
+          "positioningSupportingSources": [
+            "https://www.evokcollection.com/nolinski-hotels/",
+            "https://www.evokcollection.com/press/evok-collection-press-kit/"
+          ],
+          "categorySource": "https://www.evokcollection.com/nolinski-hotels/",
+          "categoryCheckedAt": "2026-12-14",
+          "categoryBasis": "官方產品資料核對，未建立獨立STR級距；品牌定位依官方文字或保留編輯判定。",
+          "positioningNote": "官方品牌低調奢華定位。"
         }
       ],
       "history": [
@@ -8658,14 +8897,28 @@
         {
           "id": "LHI-BRD-00298",
           "name": "Maisons Pariente",
-          "tier": "奢華",
+          "tier": "奢華（精選飯店系列）",
           "category": "luxury",
           "originalSegment": "Luxury collection",
           "description": "帕里安特家族的五星級酒店精選系列以個別住宅般的設計與親切待客為特色，旗下旅宿涵蓋法國鄉村、山岳及都市環境。各館尊重所在地文化與建築特色，透過藝術、工藝與空間設計呈現不同的住宿體驗。",
           "source": "https://www.maisonspariente.com/pariente-family-luxury-hotels-maisons-pariente/",
           "aliases": [],
           "countryCode": "FR",
-          "country": "法國"
+          "country": "法國",
+          "marketPosition": "Luxury",
+          "accommodationType": "具地方特色的奢華精選飯店系列",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.maisonspariente.com/",
+          "positioningSupportingSources": [
+            "https://www.maisonspariente.com/"
+          ],
+          "categorySource": "https://www.maisonspariente.com/",
+          "categoryCheckedAt": "2026-12-14",
+          "categoryBasis": "官方產品資料核對，未建立獨立STR級距；品牌定位依官方文字或保留編輯判定。",
+          "positioningNote": "官方五星與奢華品牌理念，非獨立STR級距。"
         }
       ],
       "history": [
