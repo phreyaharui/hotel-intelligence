@@ -3894,12 +3894,12 @@
     },
     {
       "id": "LHI-GRP-00047",
-      "name": "Bürgenstock Collection",
+      "name": "Katara Hospitality",
       "zh": "",
-      "country": "創立國家待確認",
-      "countryCode": "",
-      "description": "Bürgenstock Collection 為瑞士歷史奢華旅宿系列，旗下歷史可追溯至1859年，琉森湖山區度假事業則始於1873年首間 Grand Hotel 開幕。官方沿革記載2007年 Katara Hospitality 接手山區度假村，2017年完成重建並重新開幕；伯恩 Schweizerhof 於2011年、洛桑 Royal Savoy 於2015年完成整修重開。2023年系列納入倫敦 The Adria，拓展瑞士以外的住宿版圖。官方法律聲明確認網站營運者為 Katara Hospitality Switzerland AG，各酒店另有相應法律實體。系列著重歷史建築、餐飲、山區休閒及健康療癒，品牌起源、營運公司與物業所有權應分別記錄。",
-      "source": "https://burgenstockcollection.com/en/heritage",
+      "country": "卡達",
+      "countryCode": "QA",
+      "description": "Katara Hospitality 為卡達酒店資產投資及管理企業，歷史可追溯至1970年卡達政府成立 Qatar National Hotels Limited。集團跨國投資歷史酒店及度假村，並與國際酒店管理公司合作。官方列出 Bürgenstock Selection 與 Murwab Hotel Group 兩個獨立營運體系；前者承襲瑞士歷史旅宿文化，後者以卡達精品高端住宿為主。Bürgenstock 山區酒店歷史始於1873年，2007年由Katara接手，2017年重建開幕。旗下投資物業使用的第三方品牌不列為自有品牌。",
+      "source": "https://www.katarahospitality.com/about/",
       "brands": [
         {
           "id": "LHI-BRD-00294",
@@ -3909,9 +3909,27 @@
           "originalSegment": "Luxury collection",
           "description": "布爾根施托克酒店集合以山岳休閒、都市高端住宿及身心休養等不同旅宿體驗為特色，成員飯店保留個別名稱與地理環境。旅客可依不同目的地選擇住宿，純住宅與實際提供住宿服務的飯店仍須分別記錄。",
           "source": "https://burgenstockcollection.com/en/hotels-and-destinations",
-          "aliases": [],
-          "countryCode": null,
-          "country": "創立國家待確認"
+          "aliases": [
+            "Bürgenstock Selection"
+          ],
+          "countryCode": "CH",
+          "country": "瑞士"
+        },
+        {
+          "id": "LHI-BRD-00334",
+          "name": "Murwab Hotel Group",
+          "tier": "高端",
+          "category": "premium",
+          "originalSegment": "Operating collection",
+          "description": "Katara Hospitality 旗下卡達酒店營運體系，管理精品高端酒店與度假村，結合當地文化及現代住宿服務。官方物業目錄以 Murwab Hotel 或 Murwab Resort 識別相關據點，與委託國際品牌營運的資產分列。",
+          "source": "https://www.katarahospitality.com/about/",
+          "aliases": [
+            "Murwab Hotel",
+            "Murwab Resort"
+          ],
+          "country": "卡達",
+          "countryCode": "QA",
+          "categoryBasis": "本站編輯分類，非官方星級。"
         }
       ]
     },
@@ -4302,12 +4320,12 @@
     },
     {
       "id": "LHI-GRP-00060",
-      "name": "The Sukhothai",
-      "zh": "",
-      "country": "泰國",
-      "countryCode": "TH",
-      "description": "素凱泰酒店及度假村以泰國歷史文化為品牌靈感，曼谷旗艦酒店將古都素凱泰的佛塔造型、傳統工藝與現代奢華住宿結合，上海據點則融入當地都市文化。曼谷酒店官方新聞稿確認其為香港興業國際集團（HKR International Limited）成員；該集團自1989年於香港上市，業務涵蓋地產、物業管理、酒店及其他投資。素凱泰官方住宿目錄另列香港愉景灣酒店。上海酒店所在興業太古匯為香港興業與太古地產各持一半權益的合資開發項目，但開發案股權不等同酒店品牌股權。品牌起源、企業歸屬及物業所有權須分別記錄，完整品牌創立沿革仍待確認。",
-      "source": "https://shanghai.sukhothai.com/file/media_center/press_release/20240523-the-essences-of-the-sukhothai-shanghai-en.pdf",
+      "name": "HKR International",
+      "zh": "香港興業國際集團",
+      "country": "香港",
+      "countryCode": "HK",
+      "description": "香港興業國際集團於1989年在香港上市，業務涵蓋地產、物業管理及酒店休閒服務。官方確認集團創立素凱泰品牌，旗下素凱泰酒店及度假村公司負責亞洲酒店管理與開發；2026年6月官方附屬公司名單亦列有該公司。素凱泰以泰國藝術及文化為品牌特色，住宿據點涵蓋曼谷與上海。2019年成立的 Auberge Hospitality 整合愉景灣酒店及休閒設施，與美國 Auberge Collection 無關；依2025/26中期報告，集團持有香港愉景灣酒店50%權益。個別酒店投資權益不等於品牌所有權。",
+      "source": "https://scadmin.hkri.com/zh-CN/Our-Businesses/Hotel-Operations-and-Leisure-Businesses?goto=map_tab&tabshow=hospitality",
       "brands": [
         {
           "id": "LHI-BRD-00304",
@@ -4318,8 +4336,8 @@
           "description": "素可泰的住宿系列涵蓋曼谷及上海，後者於二〇一八年開幕，為該營運體系第二間酒店。品牌透過各地文化、建築設計與個人化接待呈現住宿特色，曼谷及上海據點分別具有不同的空間風格與旅宿識別。",
           "source": "https://www.sukhothai.com/",
           "aliases": [],
-          "countryCode": null,
-          "country": "創立國家待確認"
+          "countryCode": "TH",
+          "country": "泰國"
         }
       ]
     },
@@ -4540,12 +4558,12 @@
     },
     {
       "id": "LHI-GRP-00068",
-      "name": "Fasano Group",
+      "name": "JHSF",
       "zh": "",
       "country": "巴西",
       "countryCode": "BR",
-      "description": "Fasano 集團源於1902年義大利移民 Vittorio Fasano 在巴西聖保羅創立的餐飲事業，歷經家族世代傳承，由 Gero Fasano 推動高端餐飲與旅宿結合，2003年開設首間酒店。2007年與巴西不動產企業 JHSF 整合，2010年進入烏拉圭，2021年拓展至紐約。集團將義式餐飲傳統、巴西當代建築及個人化住宿服務結合，官方企業沿革亦記載2024年開始營運由 JHSF 持有的 Boa Vista Surf Lodge。其品牌起源應歸於巴西，而非創辦家族祖籍義大利；餐飲品牌、酒店管理權與物業所有權應分別記錄。",
-      "source": "https://fasano.com.br/en/history/",
+      "description": "Fasano 集團源於1902年義大利移民 Vittorio Fasano 在巴西聖保羅創立的餐飲事業，歷經家族世代傳承，由 Gero Fasano 推動高端餐飲與旅宿結合，2003年開設首間酒店。2007年與巴西不動產企業 JHSF 整合，2010年進入烏拉圭，2021年拓展至紐約。集團將義式餐飲傳統、巴西當代建築及個人化住宿服務結合，官方企業沿革亦記載2024年開始營運由 JHSF 持有的 Boa Vista Surf Lodge。其品牌起源應歸於巴西，而非創辦家族祖籍義大利；餐飲品牌、酒店管理權與物業所有權應分別記錄。 母公司JHSF成立於1972年，業務涵蓋高端地產、商場、旅宿餐飲及其他生活服務；官方投資人問答披露對Fasano持有約73.57%權益，並非全資持有。",
+      "source": "https://ri.jhsf.com.br/en/other-information/common-questions/",
       "brands": [
         {
           "id": "LHI-BRD-00030",
