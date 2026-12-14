@@ -11,9 +11,12 @@ Release candidate, not a final release.
 - [x] Data integrity and headline count checks (simulated against repository data).
 - [x] Shared navigation and version identifiers.
 - [x] Creator attribution.
-- [ ] GitHub Actions successful run.
-- [ ] Public GitHub Pages deployment and mobile/desktop smoke test.
-- [ ] Source URL availability review (HTTP success alone does not establish factual accuracy).
+- [x] GitHub Actions successful run (49229903034).
+- [x] Public GitHub Pages HTTP and RC2 version checks (49225530465; second run 49229903136 step also completed).
+- [ ] Mobile/desktop browser visual and interaction smoke test.
+- [x] Initial primary-source URL audit: 404 checked; 323 reachable, 79 access/network issues, 2 HTTP 404/410 (49225530465).
+- [x] Replace two reported missing primary links (Regent Kyoto and Accor/Ennismore; commits 0c89f16b and 7d0a6d8f).
+- [ ] Second source audit 49229903136: review missing URLs and distinguish access restrictions from missing evidence. HTTP success alone does not establish factual accuracy.
 - [ ] Create final v1.0.0 tag and release.
 
 Run `node scripts/validate-data.mjs` before each release. Do not treat an inaccessible or blocked source as proof of cancellation. Opening dates are subject to change.
