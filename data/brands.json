@@ -333,7 +333,7 @@
         {
           "id": "LHI-BRD-00187",
           "name": "HotelF1",
-          "tier": "經濟型（精簡服務型）",
+          "tier": "經濟型（精簡住宿）",
           "category": "economy",
           "originalSegment": "Economy",
           "description": "源自法國的經濟型汽車旅館概念，以自駕及重視住宿成本的旅客為主要對象。品牌強調基本住宿功能與實惠價格，並透過公路旅行主題及共享空間更新住宿體驗，適合將旅宿視為旅程中短暫休息據點的客群。",
@@ -342,20 +342,21 @@
           "countryCode": "FR",
           "country": "法國",
           "marketPosition": "Economy",
-          "accommodationType": "經濟型旅館",
+          "accommodationType": "低成本精簡住宿旅館",
           "chainScale": "Economy",
           "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "chainScaleAsOf": "2026-02",
           "chainScaleScope": "品牌整體",
-          "positioningSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "positioningSource": "https://all.accor.com/a/en/brands/hotelf1.html",
           "positioningSupportingSources": [
+            "https://all.accor.com/a/en/brands/hotelf1.html",
             "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf",
             "https://group.accor.com/en/brands-and-experiences/our-hotel-brands"
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距，主要依全球平均每日房價；官方產品定位及住宿類型獨立記錄。非個別飯店星級或服務評等。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "雅高官方Economy與STR Economy一致；官方明確低成本、實用短住定位；不推定各館統一設施或青年旅舍類型。"
         },
         {
           "id": "LHI-BRD-00163",
@@ -1288,7 +1289,7 @@
         {
           "id": "LHI-BRD-00005",
           "name": "Aman",
-          "tier": "奢華（飯店及度假村）",
+          "tier": "超奢華（飯店及度假村）",
           "category": "luxury",
           "originalSegment": "奢華",
           "description": "安縵（Aman）由 Adrian Zecha 開創，1988年以泰國普吉島 Amanpuri 為起點，建立小型、私密、低調的奢華度假模式。品牌強調建築融入自然地景、地方文化與安靜的住宿環境，並透過文化資產保存及跨目的地旅宿呈現不同地區的特色。2014年由自然度假目的地延伸至都市型飯店，將隱逸式住宿理念帶入國際城市；亦拓展品牌住宅與生活風格事業。其私密、寧靜的定位與同集團較強調社交互動的 Janu 有所區別。",
@@ -1297,20 +1298,21 @@
           "countryCode": "TH",
           "country": "泰國",
           "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
-          "marketPosition": "Luxury",
+          "marketPosition": "Ultra-luxury",
           "accommodationType": "奢華飯店及度假村",
           "chainScale": "Luxury",
           "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "chainScaleAsOf": "2026-02",
           "chainScaleScope": "品牌整體",
-          "positioningSource": "https://www.aman.com/about-us",
+          "positioningSource": "https://colville-walker.com/work/aman-branding-identity-development-and-expansion",
           "positioningSupportingSources": [
-            "https://www.aman.com/about-us",
-            "https://www.aman.com/aman-group"
+            "https://colville-walker.com/work/aman-branding-identity-development-and-expansion",
+            "https://www.aman.com/aman-group",
+            "https://www.aman.com/about-us"
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "STR Aman / Aman Group；不延伸至姊妹品牌或住宅。"
+          "positioningNote": "品牌策略合作公司Colville Walker明確描述Aman為ultra-luxury lifestyle brand，官方Aman Group現行資料佐證產品及品牌身份；此為編輯分類，非Aman官方網站明示同一級距，STR Luxury不變。"
         },
         {
           "id": "LHI-BRD-00247",
@@ -1520,7 +1522,7 @@
         {
           "id": "LHI-BRD-00015",
           "name": "Capella",
-          "tier": "奢華（飯店及度假村）",
+          "tier": "超奢華（飯店及度假村）",
           "category": "luxury",
           "originalSegment": "奢華",
           "description": "嘉佩樂（Capella）由曾參與麗思卡爾頓發展的酒店經營者 Horst Schulze 於2005年發表，2017年納入新加坡 Pontiac Land 的旅宿事業。品牌以精緻的個人化服務及目的地文化策劃為核心，透過 Capella Culturists 為旅客安排符合個人興趣的文化探索，並以 The Living Room 作為交流及體驗活動的共同空間。其城市酒店與自然度假村皆重視在地工藝、飲食、建築及社區連結，在共同服務理念下保留個別物業的設計特色。品牌起源與今日母集團所在地須分別理解。",
@@ -1530,19 +1532,22 @@
           "country": "美國",
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
-          "marketPosition": "Luxury",
-          "accommodationType": "個人化服務及地方文化導向奢華飯店",
+          "marketPosition": "Ultra-luxury",
+          "accommodationType": "個人化服務及地方文化導向超奢華飯店及度假村",
           "chainScale": "Luxury",
           "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "chainScaleAsOf": "2026-02",
           "chainScaleScope": "品牌整體",
-          "positioningSource": "https://capellahotels.com/en",
+          "positioningSource": "https://capellahotels.com/assets/docs/ubud/2018/%5BMEDIA_RELEASE%5D-Capella_Ubud_Bali-Auriga_Wellness_25062018.pdf",
           "positioningSupportingSources": [
+            "https://capellahotels.com/assets/docs/ubud/2018/%5BMEDIA_RELEASE%5D-Capella_Ubud_Bali-Auriga_Wellness_25062018.pdf",
+            "https://capellahotelgroup.com/about/",
+            "https://capellahotels.com/en/press",
             "https://capellahotels.com/en",
             "https://capellahotelgroup.com/"
           ],
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "獨立STR品牌級距，不轉移至Patina。"
+          "positioningNote": "2018官方品牌級描述明確稱Ultra-luxury（第3頁原圖已核對）；現行2026官方集團網站確認Capella與Patina分立。沿用超奢華為編輯分類，STR Luxury不變；並非2026年新發表的定位。"
         },
         {
           "id": "LHI-BRD-00060",
@@ -7738,7 +7743,7 @@
         {
           "id": "LHI-BRD-00277",
           "name": "Soneva",
-          "tier": "奢華（自然度假旅宿）",
+          "tier": "超奢華（自然度假旅宿）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "Soneva 由 Sonu 與 Eva Shivdasani 創辦，1995年以馬爾地夫度假村為起點，建立 Barefoot Luxury（赤足奢華）理念，將自在生活、自然環境與環境責任置於繁複的奢華形式之前。品牌重視低干擾的海島體驗、個人化服務及生態保護，並將資源循環、海洋保育和社區參與納入旅宿理念。2026年將原有定位演進為 Bare Luxury（純粹奢華），更著重簡化不必要的形式與真實的人際及自然連結。Soneva 與 Six Senses 具有共同創辦背景，但如今為不同經營體系，不應混為同一品牌或母子公司。",
@@ -7746,20 +7751,21 @@
           "aliases": [],
           "countryCode": "MV",
           "country": "馬爾地夫",
-          "marketPosition": "Luxury",
+          "marketPosition": "Ultra-luxury",
           "accommodationType": "自然及身心健康導向奢華度假村",
           "chainScale": null,
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://soneva.com/about-soneva/",
+          "positioningSource": "https://soneva.com/press-release/new-global-headquarters/",
           "positioningSupportingSources": [
+            "https://soneva.com/press-release/new-global-headquarters/",
             "https://soneva.com/about-soneva/"
           ],
-          "categorySource": "https://soneva.com/about-soneva/",
+          "categorySource": "https://soneva.com/press-release/new-global-headquarters/",
           "categoryCheckedAt": "2026-12-14",
           "categoryBasis": "官方產品資料核對，未建立獨立STR級距；品牌定位依官方文字或保留編輯判定。",
-          "positioningNote": "官方Bare Luxury理念；未核得獨立STR列項。"
+          "positioningNote": "2025年9月12日官方企業新聞稿稱Soneva Group為ultra luxury hospitality領域企業，同文確認Soneva度假品牌；編輯分類為超奢華，無獨立STR確認。"
         }
       ],
       "history": [
@@ -8650,11 +8656,13 @@
           "chainScaleScope": null,
           "positioningSource": "https://www.katarahospitality.com/subsidiaries/",
           "positioningSupportingSources": [
-            "https://www.katarahospitality.com/subsidiaries/"
+            "https://www.katarahospitality.com/subsidiaries/",
+            "https://www.katarahospitality.com/about/"
           ],
           "categorySource": "https://www.katarahospitality.com/subsidiaries/",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方稱內部營運平台，專注upscale飯店與品牌管理；不代表旗下各館單一市場級距。保留現有條目，市場列待確認／跨級距，後續複查是否移至企業關係。"
+          "positioningNote": "2026-12-14重新確認官方稱internal operating platform，成立於2015年。保留識別及歷史資料，非單一可比較市場級距之品牌；另有歷史資料稱home-grown hospitality brand，故保留紀錄，不直接刪除或斷言沒有同名住宿識別。",
+          "recordKind": "operatingPlatform"
         }
       ],
       "history": [
@@ -10573,20 +10581,21 @@
           "aliases": [],
           "countryCode": null,
           "country": "創立國家待確認",
-          "categorySource": "https://news.groupbanyan.com/276358-banyan-group-unveils-two-new-destinations-for-banyan-tree-escape-in-indonesia-and-mexico/",
+          "categorySource": "https://news.groupbanyan.com/assets/230845/",
           "categoryBasis": "官方品牌／住宿產品資料已核對；本輪未建立獨立STR級距，依官方定位或保留原編輯分類，不推定價格帶。",
           "categoryCheckedAt": "2026-12-14",
-          "marketPosition": "Nature immersion",
+          "marketPosition": "Luxury",
           "accommodationType": "自然沉浸式度假旅宿",
           "chainScale": null,
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://news.groupbanyan.com/276358-banyan-group-unveils-two-new-destinations-for-banyan-tree-escape-in-indonesia-and-mexico/",
+          "positioningSource": "https://news.groupbanyan.com/assets/230845/",
           "positioningSupportingSources": [
+            "https://news.groupbanyan.com/assets/230845/",
             "https://news.groupbanyan.com/276358-banyan-group-unveils-two-new-destinations-for-banyan-tree-escape-in-indonesia-and-mexico/"
           ],
-          "positioningNote": "官方確認為Banyan Tree延伸系列，保留原分類，不沿用母品牌STR。"
+          "positioningNote": "官方品牌媒體資料明示barefoot-luxury resorts；獨立品牌延伸定位，不沿用母品牌STR。"
         },
         {
           "id": "LHI-BRD-00345",
@@ -10599,20 +10608,21 @@
           "aliases": [],
           "countryCode": null,
           "country": "創立國家待確認",
-          "categorySource": "https://www.banyantree.com/veya",
+          "categorySource": "https://news.groupbanyan.com/239502-banyan-group-announces-the-opening-of-its-first-standalone-banyan-tree-veya-valle-de-guadalupe-in-mexico/",
           "categoryBasis": "官方品牌／住宿產品資料已核對；本輪未建立獨立STR級距，依官方定位或保留原編輯分類，不推定價格帶。",
           "categoryCheckedAt": "2026-12-14",
-          "marketPosition": "Wellbeing",
+          "marketPosition": "Luxury",
           "accommodationType": "身心健康度假旅宿",
           "chainScale": null,
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://www.banyantree.com/veya",
+          "positioningSource": "https://news.groupbanyan.com/239502-banyan-group-announces-the-opening-of-its-first-standalone-banyan-tree-veya-valle-de-guadalupe-in-mexico/",
           "positioningSupportingSources": [
+            "https://news.groupbanyan.com/239502-banyan-group-announces-the-opening-of-its-first-standalone-banyan-tree-veya-valle-de-guadalupe-in-mexico/",
             "https://www.banyantree.com/veya"
           ],
-          "positioningNote": "品牌延伸系列；不沿用母品牌STR。"
+          "positioningNote": "2024年官方首間獨立Veya度假村新聞稿支持奢華健康度假編輯定位；屬物業及品牌產品證據，不代表獨立STR級距。"
         },
         {
           "id": "LHI-BRD-00346",
