@@ -6,6 +6,10 @@ on:
     paths:
       - '.github/workflows/browser-acceptance.yml'
       - 'scripts/browser-smoke.mjs'
+      - '**/*.html'
+      - '**/*.js'
+      - '**/*.css'
+      - 'data/**'
 permissions:
   contents: read
 jobs:
@@ -19,6 +23,31 @@ jobs:
           node-version: '22'
       - run: npm install --no-save playwright
       - run: npx playwright install --with-deps chromium webkit
+      - name: Verify deployed website matches this commit
+        run: |
+          node --input-type=module <<'JS'
+          import {readFileSync} from 'node:fs';
+          const base = 'https://phreyaharui.github.io/hotel-intelligence/';
+          const files = ['index.html','brands.html','app.js','brands.js','data/brands.json',...['taiwan','japan','korea','asia','europe','mea','americas','oceania'].map(region=>'data/'+region+'.json')];
+          const local = new Map(files.map(path=>[path,readFileSync(path)]));
+          const deadline = Date.now()+5*60*1000;
+          let mismatches = [];
+          do {
+            mismatches = (await Promise.all(files.map(async path=>{
+              try {
+                const url = new URL(path,base);
+                url.searchParams.set('acceptance',process.env.GITHUB_SHA+'-'+Date.now());
+                const response = await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(15000)});
+                if(!response.ok) return path+' HTTP '+response.status;
+                return Buffer.from(await response.arrayBuffer()).equals(local.get(path)) ? null : path+' differs from checkout';
+              } catch(error) { return path+' '+error.message; }
+            }))).filter(Boolean);
+            if(!mismatches.length) { console.log('Deployment matches checkout: '+files.length+' files'); break; }
+            console.log('Waiting for deployment: '+mismatches.join('; '));
+            if(Date.now()<deadline) await new Promise(resolve=>setTimeout(resolve,15000));
+          } while(Date.now()<deadline);
+          if(mismatches.length) throw new Error('Public deployment not verified: '+mismatches.join('; '));
+          JS
       - run: node scripts/browser-smoke.mjs
       - uses: actions/upload-artifact@v4
         if: always()
