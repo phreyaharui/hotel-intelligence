@@ -5650,7 +5650,7 @@
         {
           "id": "LHI-BRD-00231",
           "name": "Colbert Collection",
-          "tier": "高端（精選飯店系列）",
+          "tier": "高階高端至入門奢華（精選飯店系列）",
           "category": "premium",
           "originalSegment": "Premium",
           "description": "美諾酒店品牌體系中的高端飯店精選系列，著重具有個別文化背景與住宿識別的旅宿。各館可能保留既有建築、設計與地方故事，具體品牌歷史及服務標準仍須查閱正式公告，不單憑系列名稱推定飯店星級或營運權利。",
@@ -5659,19 +5659,21 @@
           "countryCode": null,
           "country": "創立國家待確認",
           "categoryBasis": "官方品牌／住宿產品資料已核對；本輪未建立獨立STR級距，依官方定位或保留原編輯分類，不推定價格帶。",
-          "marketPosition": "Premium",
+          "marketPosition": "Upper Upscale–entry-level Luxury (official Premium)",
           "accommodationType": "文化與餐飲導向精選飯店",
           "chainScale": null,
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://www.minorhotels.com/en/brands",
+          "positioningSource": "https://www.minorhotels.com/en/development/colbert-collection",
           "positioningSupportingSources": [
-            "https://www.minorhotels.com/en/brands"
+            "https://www.minorhotels.com/en/brands",
+            "https://www.minorhotels.com/en/development/colbert-collection",
+            "https://media.minorhotels.com/en-GLO/265757-minor-hotels-opens-the-first-colbert-collection-hotel-with-porta-rossa-in-florence/"
           ],
-          "categorySource": "https://www.minorhotels.com/en/brands",
+          "categorySource": "https://www.minorhotels.com/en/development/colbert-collection",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "新品牌，不推定既有房價實績。"
+          "positioningNote": "官方開發資料明確涵蓋Upper Upscale至入門Luxury；2026年首間Porta Rossa Hotel Firenze已開幕。跨級距為明確官方定位，不是STR獨立級距。"
         },
         {
           "id": "LHI-BRD-00026",
@@ -9542,20 +9544,21 @@
           "aliases": [],
           "countryCode": null,
           "country": "創立國家待確認",
-          "categorySource": "https://www.emaarhospitality.com/en/hotels-and-resorts/",
+          "categorySource": "https://www.armanihotels.com/en",
           "categoryBasis": "官方品牌／住宿產品資料已核對；本輪未建立獨立STR級距，依官方定位或保留原編輯分類，不推定價格帶。",
-          "marketPosition": "Design-led hospitality",
+          "marketPosition": "Luxury",
           "accommodationType": "設計導向奢華飯店",
           "chainScale": null,
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://www.emaarhospitality.com/en/hotels-and-resorts/",
+          "positioningSource": "https://www.armanihotels.com/en",
           "positioningSupportingSources": [
-            "https://www.emaarhospitality.com/en/hotels-and-resorts/"
+            "https://www.emaarhospitality.com/en/hotels-and-resorts/",
+            "https://www.armanihotels.com/en"
           ],
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方列入Emaar營運組合；品牌所有權未重新查證，不據此推定Emaar持有Armani商標。"
+          "positioningNote": "品牌官網明確使用Luxury，獨立STR級距未確認。與Emaar的營運合作不代表Emaar持有Armani商標，所有權另核。"
         },
         {
           "id": "LHI-BRD-00324",
