@@ -329,14 +329,14 @@
           "tier": "中階",
           "category": "midscale",
           "originalSegment": "Premium, Midscale & Economy",
-          "description": "雅高現有品牌資料列出的住宿品牌，需進一步釐清其與地方營運企業的合作方式及市場定位。百科保留品牌識別與既有目錄來源，待取得正式品牌歷史及實際飯店服務資料後，再補充可供旅客參考的客觀介紹。 2026年雅高官方品牌目錄未列此品牌，現行營運及合作狀態待確認。",
+          "description": "NEQTA（諾閣雅）由 FRHI Hotels & Resorts 與中國江蘇金大地集團合作開創，2015年發展品牌、2016年正式對外公布，以中國中階偏高端的生活風格住宿為方向，強調當代設計及本地商務休閒需求。Accor 2026年7月官方品牌總覽仍明確列出 NEQTA，因此保留在雅高品牌網絡。歷史合資關係已有證據，但現行股權及實際營運規模尚待確認，不據此宣稱品牌停業或已退出。",
           "source": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
           "aliases": [],
-          "countryCode": null,
+          "countryCode": "CN",
           "categorySource": "https://www.labbrand.com/news/lab-news/labbrand-facilitated-development-of-new-hotel-brand-neqta-for-frhi-golden-land-group.html",
           "categoryBasis": "品牌共同創建方描述中國生活風格商務旅宿；中階為本站暫定，另參考Skift中高階定位。；本站編輯分類，非官方星級。",
           "categoryCheckedAt": "2026-12-14",
-          "country": "創立國家待確認"
+          "country": "中國大陸"
         },
         {
           "id": "LHI-BRD-00182",
@@ -548,6 +548,12 @@
           "source": "https://press.accor.com/banyan-tree-and-accorhotels-announce-strategic-partnership/?lang=eng"
         },
         {
+          "year": 2016,
+          "type": "joint_venture",
+          "description": "FRHI 在納入雅高之前，與江蘇金大地合作正式公布 NEQTA 品牌；現行合資權利待確認。",
+          "source": "https://www.hospitalitynet.org/news/4073794/frhi-hotels-resorts-introduces-neqta-hotels-a-new-lifestyle-hotel-brand-for-todays-chinese-traveler"
+        },
+        {
           "year": 2018,
           "type": "acquisition",
           "description": "收購 Mantra、Mövenpick 與 21c Museum Hotels。",
@@ -630,6 +636,17 @@
             "LHI-BRD-00167"
           ],
           "source": "https://find-and-update.company-information.service.gov.uk/company/12599804/insolvency"
+        },
+        {
+          "id": "LHI-SUB-ACCOR-NEQTA",
+          "name": "江蘇金大地集團／NEQTA",
+          "countryCode": "CN",
+          "relationship": "joint_venture",
+          "description": "2015至2016年 FRHI 與江蘇金大地共同發展品牌，2026年7月仍列於雅高官方總覽；現行合資股權及營運狀態待確認。",
+          "brandIds": [
+            "LHI-BRD-00186"
+          ],
+          "source": "https://www.hospitalitynet.org/news/4073794/frhi-hotels-resorts-introduces-neqta-hotels-a-new-lifestyle-hotel-brand-for-todays-chinese-traveler"
         }
       ]
     },
@@ -2429,11 +2446,12 @@
           "tier": "中階",
           "category": "midscale",
           "originalSegment": "Select",
-          "description": "源自西班牙的飯店品牌，以歐洲當代設計及簡潔空間為特色，後與萬豪建立合作並拓展國際市場。住宿理念著重有目的的設計、便利的工作環境及餐飲社交空間，適合偏好現代都市風格的旅行客群。",
-          "source": "https://www.marriott.com/brands.mi",
+          "description": "AC Hotels 源自西班牙酒店經營者 Antonio Catalán 的旅宿事業，2010年與萬豪宣布成立合資公司，2011年推出 AC Hotels by Marriott 並逐步整合既有歐洲飯店。品牌著重當代歐洲設計、精簡而有目的的住宿服務及都市社交空間，後續拓展國際市場。合資為歷史品牌形成及營運關係，尚未確認現行合資持股比例，不將每間飯店視為萬豪直接持有。",
+          "source": "https://www.prnewswire.com/news-releases/marriott-international-and-ac-hotels-sign-agreement-to-form-hotel-joint-venture-and-new-co-brand-ac-by-marriott-104480784.html",
           "aliases": [],
           "countryCode": "ES",
-          "country": "西班牙"
+          "country": "西班牙",
+          "categorySource": "https://www.marriott.com/brands.mi"
         },
         {
           "id": "LHI-BRD-00124",
@@ -2478,14 +2496,15 @@
           "tier": "奢華",
           "category": "luxury",
           "originalSegment": "Luxury",
-          "description": "寶格麗飯店及度假村將義大利珠寶品牌的設計傳統延伸至奢華旅宿，首間飯店位於米蘭。由寶格麗與萬豪合作發展，旗下住宿結合義式美學、餐飲、工藝及精緻服務，主要選擇國際都市與高端度假目的地。",
-          "source": "https://www.bulgarihotels.com/",
+          "description": "寶格麗飯店及度假村（Bulgari Hotels & Resorts）將義大利精品品牌的珠寶、工藝與設計理念延伸至奢華旅宿。2001年寶格麗與萬豪宣布成立合資事業，2004年首間飯店於米蘭開幕；2011年寶格麗精品企業納入 LVMH。旅宿品牌以義式美學、個人化款待及餐飲文化為核心，拓展至國際都市與度假目的地。萬豪的旅宿合作關係與 LVMH 對寶格麗精品企業的所有權並存，未確認現行合資股權比例，不視為萬豪全資品牌。",
+          "source": "https://marriott.gcs-web.com/news-releases/news-release-details/marriott-international-joins-bulgari-launch-new-luxury-hotel",
           "aliases": [
             "Bvlgari Hotels & Resorts",
             "Bulgari Hotels & Resorts"
           ],
           "countryCode": "IT",
-          "country": "義大利"
+          "country": "義大利",
+          "categorySource": "https://www.bulgarihotels.com/"
         },
         {
           "id": "LHI-BRD-00123",
@@ -2541,12 +2560,13 @@
           "tier": "生活風格",
           "category": "lifestyle",
           "originalSegment": "Collections",
-          "description": "設計酒店自一九九三年開始建立獨立旅宿集合，成員以個別經營者的理念、建築及文化背景呈現不同住宿特色。二〇一五年與喜達屋擴大行銷合作，現列入萬豪品牌網絡，但集合成員仍保有個別經營識別，不等同於萬豪持有其飯店資產。",
-          "source": "https://www.marriott.com/brands.mi",
+          "description": "Design Hotels 自1993年發展以獨立飯店經營者為核心的精選旅宿集合，以建築、設計、地方文化與個別經營理念作為成員特色。依品牌官方 FAQ，萬豪自2021年2月起全資持有 Design Hotels GmbH，但集合內的飯店仍由各自業主獨立持有及營運。企業所有權與成員物業產權應分開理解；會員合作亦依各館參與安排而異。",
+          "source": "https://www.designhotels.com/pro/faq/",
           "aliases": [],
           "countryCode": null,
           "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "categorySource": "https://www.marriott.com/brands.mi"
         },
         {
           "id": "LHI-BRD-00025",
@@ -2698,8 +2718,8 @@
           "tier": "特殊住宿類型",
           "category": "special",
           "originalSegment": "Collections",
-          "description": "萬豪旅享家戶外住宿集合以接近自然環境的旅宿為主，將傳統飯店以外的戶外住宿形式納入品牌網絡。各據點依自然景觀與住宿設施提供不同體驗，本站仍依個別旅宿的奢華定位及開幕證據判斷是否納入追蹤。 旗下包括萬豪收購後重新推出的 Postcard Cabins，以及透過長期授權合作加入的 Trailborn；後者並非萬豪全資品牌。",
-          "source": "https://www.hotel-development.marriott.com/ResourceFiles/2026-fdd-document/2026-city-express-fdd-3-31-2026.pdf",
+          "description": "Outdoor Collection by Marriott Bonvoy 是萬豪戶外住宿集合，將自然目的地的木屋及設計旅宿納入訂房及會員體系。2024年萬豪收購 Postcard Cabins 品牌，另與 Trailborn 簽訂長期合作協議；兩者企業關係不同。集合內成員依其自然環境及住宿形式提供不同體驗，個別飯店與木屋據點是否符合本站奢華開幕追蹤標準須另行判斷。",
+          "source": "https://www.prnewswire.com/news-releases/marriott-international-explores-the-outdoors-with-postcard-cabins-and-trailborn-302330128.html",
           "aliases": [],
           "countryCode": null,
           "categoryBasis": "官方資料支持產品類型；本站編輯分類，非星級。",
@@ -2834,11 +2854,12 @@
           "tier": "高端",
           "category": "premium",
           "originalSegment": "Premium",
-          "description": "萬豪度假會籍體系集合多個度假所有權品牌，提供以會員及度假住宿為核心的旅行服務，部分旅宿採用公寓或別墅式配置。其經營模式與一般飯店訂房有所不同，百科介紹品牌體系，但不將會籍據點自動列為新增奢華飯店。",
-          "source": "https://www.marriott.com/brands.mi",
+          "description": "The Marriott Vacation Clubs 是度假所有權及會籍住宿體系，與一般萬豪飯店的商務或休閒訂房模式不同。Marriott Vacations Worldwide 於2011年自 Marriott International 分拆為獨立上市企業，透過品牌授權營運 Marriott 及相關度假所有權產品。列於萬豪會員及品牌網絡並不代表營運公司是萬豪國際的子公司；會籍度假據點亦不自動列入新建奢華飯店清單。",
+          "source": "https://www.sec.gov/Archives/edgar/data/1524358/000152435826000010/vac-20251231.htm",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "categorySource": "https://www.marriott.com/brands.mi"
         },
         {
           "id": "LHI-BRD-00131",
@@ -2894,7 +2915,7 @@
         {
           "id": "LHI-BRD-00335",
           "name": "Lefay",
-          "description": "由 Leali 家族於2006年創立的義大利奢華健康療癒品牌，以自然環境、整合式水療及身心健康療程為核心。2026年6月家族與萬豪成立合資企業，並規劃整合會員服務，非全資收購。",
+          "description": "Lefay 由 Leali 家族於2006年創立，將義大利自然地景、整合式水療、身心休養及健康生活理念結合為奢華度假體驗。品牌著重個人化養生及目的地環境，而非一般都市飯店的標準化設施。2026年6月 Leali 家族與萬豪成立合資企業，並發展會員服務整合。此為合資合作而非萬豪全資收購，未公開股權比例及個別物業所有權不予推定。",
           "source": "https://help.marriott.com/s/article/Lefay-and-Marriott-Bonvoy",
           "country": "義大利",
           "countryCode": "IT",
@@ -2916,6 +2937,21 @@
           "originalSegment": "",
           "aliases": [],
           "categoryBasis": "本站編輯分類，非官方星級。"
+        },
+        {
+          "id": "LHI-BRD-00348",
+          "name": "Trailborn",
+          "tier": "高端",
+          "category": "premium",
+          "originalSegment": "Outdoor hospitality",
+          "description": "Trailborn 以美國自然目的地及戶外探索為主軸，將具設計特色的住宿與在地活動結合，服務希望接近國家公園及山海景觀的旅客。2024年與萬豪簽訂長期合作協議，部分據點納入 Outdoor Collection by Marriott Bonvoy；此為合作關係而非萬豪收購 Trailborn。本站仍依個別飯店定位及開幕證據判斷是否納入追蹤。",
+          "source": "https://www.prnewswire.com/news-releases/marriott-international-explores-the-outdoors-with-postcard-cabins-and-trailborn-302330128.html",
+          "aliases": [],
+          "countryCode": "US",
+          "country": "美國",
+          "categorySource": "https://www.prnewswire.com/news-releases/marriott-international-explores-the-outdoors-with-postcard-cabins-and-trailborn-302330128.html",
+          "categoryBasis": "依官方產品描述的編輯分類，非官方星級",
+          "categoryCheckedAt": "2026-12-14"
         }
       ],
       "history": [
@@ -2932,11 +2968,116 @@
           "source": "https://www.marriott.com/about/culture-and-values/history.mi"
         },
         {
+          "year": 2001,
+          "type": "joint_venture",
+          "description": "與 Bulgari 宣布成立合資事業，開創 Bvlgari Hotels & Resorts。",
+          "source": "https://marriott.gcs-web.com/news-releases/news-release-details/marriott-international-joins-bulgari-launch-new-luxury-hotel"
+        },
+        {
+          "year": 2011,
+          "type": "joint_venture",
+          "description": "推出與 Antonio Catalán 合作發展的 AC Hotels by Marriott 品牌。",
+          "source": "https://www.marriott.com/about/culture-and-values/history.mi"
+        },
+        {
+          "year": 2011,
+          "type": "restructuring",
+          "description": "Marriott Vacations Worldwide 分拆為獨立上市企業，保留品牌授權。",
+          "source": "https://www.sec.gov/Archives/edgar/data/1524358/000152435817000004/a201610kdocument.htm"
+        },
+        {
           "year": 2016,
           "date": "2016-09-23",
           "type": "acquisition",
           "description": "收購原 Starwood Hotels & Resorts Worldwide；與2025年由 SH Hotels & Resorts 更名的 Starwood Hotels 為不同企業沿革。",
           "source": "https://www.sec.gov/Archives/edgar/data/1048286/000119312516718014/d241360d8k.htm"
+        },
+        {
+          "year": 2021,
+          "type": "acquisition",
+          "description": "依 Design Hotels 官方 FAQ，2021年2月起全資持有 Design Hotels GmbH，成員物業維持獨立。",
+          "source": "https://www.designhotels.com/pro/faq/"
+        },
+        {
+          "year": 2024,
+          "type": "partnership",
+          "description": "收購 Postcard Cabins 品牌並另與 Trailborn 建立長期合作，作為戶外住宿集合的基礎。",
+          "source": "https://www.prnewswire.com/news-releases/marriott-international-explores-the-outdoors-with-postcard-cabins-and-trailborn-302330128.html"
+        },
+        {
+          "year": 2026,
+          "type": "joint_venture",
+          "description": "2026年6月與 Lefay 創辦家族成立合資企業。",
+          "source": "https://help.marriott.com/s/article/Lefay-and-Marriott-Bonvoy"
+        }
+      ],
+      "subgroups": [
+        {
+          "id": "LHI-SUB-MAR-BULGARI",
+          "name": "Bulgari／LVMH",
+          "countryCode": "IT",
+          "relationship": "joint_venture",
+          "description": "2001年宣布與 Bulgari 合資開創酒店品牌；精品企業2011年納入 LVMH。現行合資比例待確認。",
+          "brandIds": [
+            "LHI-BRD-00014"
+          ],
+          "source": "https://marriott.gcs-web.com/news-releases/news-release-details/marriott-international-joins-bulgari-launch-new-luxury-hotel"
+        },
+        {
+          "id": "LHI-SUB-MAR-LEFAY",
+          "name": "Leali 家族／Lefay",
+          "countryCode": "IT",
+          "relationship": "joint_venture",
+          "description": "2026年6月成立合資企業；未公開股權比例不予推定。",
+          "brandIds": [
+            "LHI-BRD-00335"
+          ],
+          "source": "https://help.marriott.com/s/article/Lefay-and-Marriott-Bonvoy"
+        },
+        {
+          "id": "LHI-SUB-MAR-AC",
+          "name": "AC Hotels／Antonio Catalán",
+          "countryCode": "ES",
+          "relationship": "joint_venture",
+          "description": "2010年公告、2011年推出合資品牌；此為歷史關係，現行持股待確認。",
+          "brandIds": [
+            "LHI-BRD-00122"
+          ],
+          "source": "https://www.prnewswire.com/news-releases/marriott-international-and-ac-hotels-sign-agreement-to-form-hotel-joint-venture-and-new-co-brand-ac-by-marriott-104480784.html"
+        },
+        {
+          "id": "LHI-SUB-MAR-DESIGN",
+          "name": "Design Hotels GmbH",
+          "countryCode": "DE",
+          "relationship": "subsidiary",
+          "description": "官方 FAQ 確認自2021年2月由萬豪全資持有；成員飯店仍獨立持有及營運。",
+          "brandIds": [
+            "LHI-BRD-00137"
+          ],
+          "source": "https://www.designhotels.com/pro/faq/"
+        },
+        {
+          "id": "LHI-SUB-MAR-TRAILBORN",
+          "name": "Trailborn",
+          "countryCode": "US",
+          "relationship": "partnership",
+          "description": "2024年簽訂長期合作協議，部分據點加入 Outdoor Collection；非品牌收購。",
+          "brandIds": [
+            "LHI-BRD-00348",
+            "LHI-BRD-00139"
+          ],
+          "source": "https://www.prnewswire.com/news-releases/marriott-international-explores-the-outdoors-with-postcard-cabins-and-trailborn-302330128.html"
+        },
+        {
+          "id": "LHI-SUB-MAR-VAC",
+          "name": "Marriott Vacations Worldwide",
+          "countryCode": "US",
+          "relationship": "partnership",
+          "description": "2011年分拆成獨立上市企業，透過品牌授權營運度假所有權產品。",
+          "brandIds": [
+            "LHI-BRD-00113"
+          ],
+          "source": "https://www.sec.gov/Archives/edgar/data/1524358/000152435826000010/vac-20251231.htm"
         }
       ]
     },
@@ -3545,22 +3686,9 @@
       "zh": "",
       "country": "創立國家待確認",
       "countryCode": "",
-      "description": "麗笙酒店集團的歐洲發展脈絡可追溯至1960年哥本哈根的 SAS Royal Hotel；美國 Carlson 於1962年收購 Radisson Hotels，1986年與 SAS 旅宿事業合作拓展歐洲。雙方其後形成 Carlson Rezidor 體系，2018年改用 Radisson Hotel Group 名稱並推出 Radisson Collection。2019年由錦江國際領導的財團完成對 Radisson Hospitality AB 的股份收購。集團品牌涵蓋高端設計旅宿、完整服務型飯店、生活風格與較平價住宿，Radisson Blu、Radisson RED 等各有不同客群。其歐洲、中東、非洲及亞太品牌網絡與美洲業務的權利安排須分開理解，不宜僅依相同品牌名稱判定企業歸屬。",
+      "description": "麗笙酒店集團的歐洲發展脈絡可追溯至1960年哥本哈根的 SAS Royal Hotel；美國 Carlson 於1962年收購 Radisson Hotels，1986年與 SAS 旅宿事業合作拓展歐洲。雙方其後形成 Carlson Rezidor 體系，2018年改用 Radisson Hotel Group 名稱並推出 Radisson Collection。2019年由錦江國際領導的財團完成對 Radisson Hospitality AB 的股份收購。集團品牌涵蓋高端設計旅宿、完整服務型飯店、生活風格與較平價住宿，Radisson Blu、Radisson RED 等各有不同客群。其歐洲、中東、非洲及亞太品牌網絡與美洲業務的權利安排須分開理解，不宜僅依相同品牌名稱判定企業歸屬。 與 PPHE 的合作涵蓋區域品牌授權及 art’otel 網絡合作；art’otel 自有品牌條目另見 PPHE Hotel Group。",
       "source": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
       "brands": [
-        {
-          "id": "LHI-BRD-00244",
-          "name": "art’otel",
-          "tier": "生活風格",
-          "category": "lifestyle",
-          "originalSegment": "",
-          "description": "以藝術及設計為核心的生活風格住宿品牌，各間旅宿透過藝術家合作、作品展示及公共空間呈現不同創意主題。住宿體驗結合餐飲、社交與城市文化，品牌於各地的營運及合作關係須依個別飯店官方資訊確認。",
-          "source": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
-          "aliases": [],
-          "countryCode": null,
-          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
-          "country": "創立國家待確認"
-        },
         {
           "id": "LHI-BRD-00242",
           "name": "Country Inn & Suites by Radisson",
@@ -3593,12 +3721,13 @@
           "tier": "高端",
           "category": "premium",
           "originalSegment": "",
-          "description": "以都市全服務住宿及商務休閒旅客為主要市場的飯店品牌，透過客房、餐飲及會議空間回應不同旅行需求。品牌於不同地區的營運及授權關係可能有所差異，旗下各館的設計特色與設施配置須依個別飯店確認。",
-          "source": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
+          "description": "Park Plaza 為源自美國的完整服務型旅宿品牌，面向都市商務、休閒及會議市場。PPHE Hotel Group 自1990年代取得區域授權，現持有歐洲、中東及非洲的獨家永久品牌授權，得在指定區域發展及營運 Park Plaza 飯店。其他地區須依麗笙及美洲品牌權利分拆安排查證；區域營運權不等同全球品牌所有權。",
+          "source": "https://www.pphe.com/about/company-overview/company-information",
           "aliases": [],
-          "countryCode": null,
+          "countryCode": "US",
           "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
-          "country": "創立國家待確認"
+          "country": "美國",
+          "categorySource": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands"
         },
         {
           "id": "LHI-BRD-00243",
@@ -3699,6 +3828,20 @@
           "type": "integration",
           "description": "Choice Hotels 完成 Radisson Hotels Americas 業務整合。",
           "source": "https://investor.choicehotels.com/news/news-details/2023/Choice-Hotels-Completes-Radisson-Hotels-Americas-Integration-Just-16-Months-After-Acquisition/default.aspx"
+        }
+      ],
+      "subgroups": [
+        {
+          "id": "LHI-SUB-RAD-PPHE",
+          "name": "PPHE Hotel Group",
+          "countryCode": "NL",
+          "relationship": "partnership",
+          "description": "PPHE 全資持有 art’otel，並持有 Park Plaza 歐洲、中東及非洲永久區域授權；2022年擴大合作。",
+          "brandIds": [
+            "LHI-BRD-00244",
+            "LHI-BRD-00240"
+          ],
+          "source": "https://www.pphe.com/about/company-overview/company-information"
         }
       ]
     },
@@ -4113,7 +4256,7 @@
       "zh": "",
       "country": "法國",
       "countryCode": "FR",
-      "description": "法國精品集團 LVMH 於1987年由 Moët Hennessy 與 Louis Vuitton 合併成立，1989年起由 Bernard Arnault 領導。其企業模式強調旗下各 Maison 保留自身歷史及專業特色，旅宿事業列於官方其他業務類別。Cheval Blanc 自2006年發展奢華住宿，以較少客房、個人化服務及法式工藝為產品特色，2021年開設巴黎據點。集團另擁有 Belmond，本站保留其獨立營運介紹，避免重複統計品牌。LVMH Hospitality 為本站旅宿事業的整理名稱，不代表官方將所有酒店事業歸入同一法律實體。 Belmond 品牌卡片僅保留於其獨立營運集團，避免重複收錄。",
+      "description": "法國精品集團 LVMH 於1987年由 Moët Hennessy 與 Louis Vuitton 合併成立，1989年起由 Bernard Arnault 領導。其企業模式強調旗下各 Maison 保留自身歷史及專業特色，旅宿事業列於官方其他業務類別。Cheval Blanc 自2006年發展奢華住宿，以較少客房、個人化服務及法式工藝為產品特色，2021年開設巴黎據點。集團另擁有 Belmond，本站保留其獨立營運介紹，避免重複統計品牌。LVMH Hospitality 為本站旅宿事業的整理名稱，不代表官方將所有酒店事業歸入同一法律實體。 Belmond 品牌卡片僅保留於其獨立營運集團，避免重複收錄。 Bulgari 精品企業2011年加入 LVMH，其酒店事業與 Marriott 的合資傳承另見萬豪品牌條目。",
       "source": "https://www.lvmh.com/our-maisons/other-activities/cheval-blanc",
       "brands": [
         {
@@ -4130,6 +4273,12 @@
         }
       ],
       "history": [
+        {
+          "year": 2011,
+          "type": "acquisition",
+          "description": "Bulgari 精品企業加入 LVMH；不等於取得旅宿合資公司的全部股權。",
+          "source": "https://www.lvmh.com/en/publications/appointments-at-the-helm-of-lvmh-watches--jewelry-division/"
+        },
         {
           "year": 2019,
           "type": "acquisition",
@@ -4148,6 +4297,17 @@
             "LHI-BRD-00013"
           ],
           "source": "https://www.lvmh.com/en/publications/lvmh-completes-the-agreement-with-belmond/"
+        },
+        {
+          "id": "LHI-SUB-LVMH-BULGARI",
+          "name": "Bulgari 精品企業／旅宿合資",
+          "countryCode": "IT",
+          "relationship": "partnership",
+          "description": "精品企業2011年加入 LVMH；酒店事業2001年由 Bulgari 與 Marriott 合資開創，品牌條目另見 Marriott，不重複收錄。",
+          "brandIds": [
+            "LHI-BRD-00014"
+          ],
+          "source": "https://www.lvmh.com/en/publications/appointments-at-the-helm-of-lvmh-watches--jewelry-division/"
         }
       ]
     },
@@ -4428,14 +4588,14 @@
           "tier": "特殊住宿類型",
           "category": "special",
           "originalSegment": "",
-          "description": "印度酒店公司與克拉克斯集團建立策略合作，將合作酒店逐步接入其銷售及分銷網絡。印度酒店公司的開發資料亦列出克拉克斯名稱；此項合作涉及品牌及通路整合，但不應據此推定所有酒店均由印度酒店公司持有。",
-          "source": "https://www.tata.com/business/the-indian-hotels-company-taj-group",
+          "description": "Clarks Group of Hotels 於1947年在印度創立，長期發展歷史城市的旅宿及地方觀光服務。IHCL 與 Clarks 建立行銷及分銷策略合作，公告涉及四間 Clarks 飯店透過 SeleQtions 平台行銷，並規劃品牌拓展。這不是收購整個 Clarks 集團；IHCL 於2026年另宣布收購 Brij Hospitality 51%股權的協議，須與 Clarks 分銷合作分開理解。保留各館實際品牌轉換及產權的獨立查證。",
+          "source": "https://www.ihcltata.com/press-room/ihcl-enters-into-sales-marketing-and-distribution-agreement-for-the-storied-clarks-brand",
           "aliases": [],
-          "countryCode": null,
+          "countryCode": "IN",
           "categorySource": "https://www.ihcltata.com/press-room/ihcl-enters-into-sales-marketing-and-distribution-agreement-for-the-storied-clarks-brand",
           "categoryBasis": "合作與分銷集合；不推定全系列統一價格帶。；本站編輯分類，非官方星級。",
           "categoryCheckedAt": "2026-12-14",
-          "country": "創立國家待確認"
+          "country": "印度"
         },
         {
           "id": "LHI-BRD-00314",
@@ -4528,6 +4688,19 @@
           "type": "brand_launch",
           "description": "推出 SeleQtions 品牌，初期包含12間飯店。",
           "source": "https://www.ihcltata.com/legacy"
+        }
+      ],
+      "subgroups": [
+        {
+          "id": "LHI-SUB-IHCL-CLARKS",
+          "name": "Clarks Group of Hotels",
+          "countryCode": "IN",
+          "relationship": "partnership",
+          "description": "行銷與分銷合作，四間 Clarks 飯店透過 SeleQtions 行銷；不等於收購整個 Clarks 集團。",
+          "brandIds": [
+            "LHI-BRD-00317"
+          ],
+          "source": "https://www.ihcltata.com/press-room/ihcl-enters-into-sales-marketing-and-distribution-agreement-for-the-storied-clarks-brand"
         }
       ]
     },
@@ -5392,11 +5565,12 @@
           "tier": "奢華",
           "category": "luxury",
           "originalSegment": "Luxury",
-          "description": "以亞曼尼設計理念為特色的高端住宿品牌，伊瑪爾官方旅宿目錄列有杜拜及米蘭據點。品牌透過簡潔設計及精緻細節呈現住宿風格，與伊瑪爾其他住宿品牌的營運及合作關係分別記錄，不推定法律所有權。",
-          "source": "https://www.emaarhospitality.com/en/hotels-and-resorts/",
+          "description": "Armani Hotels & Resorts 將 Giorgio Armani 的義大利時尚美學延伸至奢華住宿，強調簡潔設計、細節工藝及個人化待客。依 Emaar 官方資料，此旅宿事業由 Emaar 與 Giorgio Armani 合資發展，並非單純將 Armani 視為 Emaar 全資自有品牌。其國際都市據點的管理、物業所有權及精品企業股權應分別理解，未披露的合資比例不予推定。",
+          "source": "https://sa.emaar.com/en/emaar-development-management/",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "categorySource": "https://www.emaarhospitality.com/en/hotels-and-resorts/"
         },
         {
           "id": "LHI-BRD-00324",
@@ -5419,11 +5593,12 @@
           "tier": "中階",
           "category": "midscale",
           "originalSegment": "Midscale",
-          "description": "伊瑪爾與梅拉斯共同發展的中階住宿品牌，著重當代都市旅行的實用需求及較精簡的住宿服務。品牌與集團旗艦奢華系列分開定位，透過合資合作發展住宿據點，本站不因百科收錄而主動追蹤非奢華開幕。",
-          "source": "https://www.emaarhospitality.com/en/hotels-and-resorts/",
+          "description": "Rove Hotels 是 Emaar Properties 與 Meraas 共同發展的中階生活風格旅宿品牌，2016年首間飯店於杜拜開幕。品牌以當代設計、便利交通、實用空間及自在社交為重點，服務都市探索及商務休閒旅客，並延伸至其他目的地與住宅產品。其合資關係與 Emaar 的直屬品牌不同，具體物業及住宅業務不等於新建奢華飯店。",
+          "source": "https://ma.emaar.com/en/press-release-listing/emaar-hospitality-group-marks-historic-milestone-of-50-operational-and-upcoming-hotel-projects/",
           "aliases": [],
-          "countryCode": null,
-          "country": "創立國家待確認"
+          "countryCode": "AE",
+          "country": "阿聯酋",
+          "categorySource": "https://www.emaarhospitality.com/en/hotels-and-resorts/"
         },
         {
           "id": "LHI-BRD-00322",
@@ -5444,6 +5619,36 @@
           "type": "brand_launch",
           "description": "推出 Address Hotels + Resorts 品牌。",
           "source": "https://properties.emaar.com/wp-content/uploads/2021/04/2008-annual-report.pdf#page=7"
+        },
+        {
+          "year": 2016,
+          "type": "brand_launch",
+          "description": "與 Meraas 合資發展的 Rove Hotels 首間飯店在杜拜開幕。",
+          "source": "https://www.rovehotels.com/en/blog/rove-al-marjan-island-launch/"
+        }
+      ],
+      "subgroups": [
+        {
+          "id": "LHI-SUB-EMAAR-ARMANI",
+          "name": "Giorgio Armani／旅宿合資",
+          "countryCode": "IT",
+          "relationship": "joint_venture",
+          "description": "Emaar 官方描述為與 Giorgio Armani 合資發展酒店及度假村，現行持股比例待確認。",
+          "brandIds": [
+            "LHI-BRD-00323"
+          ],
+          "source": "https://sa.emaar.com/en/emaar-development-management/"
+        },
+        {
+          "id": "LHI-SUB-EMAAR-ROVE",
+          "name": "Meraas／Rove Hotels",
+          "countryCode": "AE",
+          "relationship": "joint_venture",
+          "description": "Emaar Properties 與 Meraas 共同發展 Rove 品牌，未推定各物業股權。",
+          "brandIds": [
+            "LHI-BRD-00325"
+          ],
+          "source": "https://ma.emaar.com/en/press-release-listing/emaar-hospitality-group-marks-historic-milestone-of-50-operational-and-upcoming-hotel-projects/"
         }
       ]
     },
@@ -6073,6 +6278,107 @@
           "description": "Laguna：綜合度假目的地及住宅開發，結合海濱、湖畔居住及休閒設施。Skypark：以集合住宅、服務式公寓及共享屋頂空間為主的住宅系列。Bellaguna：以現代住宅設計及度假環境為主的住宅系列，獨立於酒店客房庫存。三者均保留於集團架構介紹，但不列入飯店品牌總數。",
           "brandIds": [],
           "source": "https://www.banyangroupresidences.com/brands"
+        }
+      ]
+    },
+    {
+      "id": "LHI-GRP-00074",
+      "name": "PPHE Hotel Group",
+      "zh": "PPHE 酒店集團",
+      "country": "荷蘭",
+      "countryCode": "NL",
+      "description": "PPHE Hotel Group 的事業始於1989年 Eli Papouchado 在荷蘭 Eindhoven 的飯店投資，後續發展為結合不動產持有、開發及酒店營運的國際旅宿企業。2007年取得 art’otel 全球品牌權利，旗下亦透過控股的克羅埃西亞 Arena Hospitality Group 發展飯店、公寓及露營住宿。PPHE 持有 Park Plaza 在歐洲、中東及非洲的獨家永久授權，並與麗笙於2022年擴大策略合作，發展 art’otel 及其他麗笙品牌物業。集團的創立地為荷蘭，法律註冊與上市地則涉及其他司法管轄區。自有品牌、區域授權及營運個別麗笙飯店分別記錄。",
+      "source": "https://www.pphe.com/about/company-overview/company-information",
+      "brands": [
+        {
+          "id": "LHI-BRD-00244",
+          "name": "art’otel",
+          "tier": "生活風格",
+          "category": "lifestyle",
+          "originalSegment": "",
+          "description": "art’otel 是以藝術、建築與個別創作理念為核心的生活風格住宿品牌，2007年由 PPHE Hotel Group 取得全球品牌權利，官方明確列為 PPHE 全資自有品牌。各館以專屬藝術家及藝術導向的空間設計呈現地方特色。PPHE 與 Radisson Hotel Group 於2022年延伸策略合作，共同發展 art’otel 並連結麗笙訂房及會員網絡；合作不等於麗笙收購該品牌。",
+          "source": "https://www.pphe.com/brands/artotel",
+          "aliases": [],
+          "countryCode": null,
+          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
+          "country": "創立國家待確認",
+          "categorySource": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands"
+        },
+        {
+          "id": "LHI-BRD-00349",
+          "name": "Arena Hotels & Apartments",
+          "tier": "特殊住宿集合",
+          "category": "special",
+          "originalSegment": "Hotels and self-catering apartments",
+          "description": "Arena Hotels & Apartments 隸屬 PPHE 控股的克羅埃西亞 Arena Hospitality Group，涵蓋海濱飯店、自助式公寓及山區住宿。品牌重視自然環境、家庭休閒與彈性居住體驗，並保留不同目的地的住宿特色，不將全系列視為單一星級或奢華飯店。",
+          "source": "https://www.pphe.com/brands/arena-hotels-and-apartments",
+          "aliases": [],
+          "countryCode": null,
+          "country": "創立國家待確認",
+          "categorySource": "https://www.pphe.com/brands/arena-hotels-and-apartments",
+          "categoryBasis": "依官方產品描述的編輯分類，非官方星級",
+          "categoryCheckedAt": "2026-12-14"
+        },
+        {
+          "id": "LHI-BRD-00350",
+          "name": "Arena Campsites",
+          "tier": "特殊住宿類型",
+          "category": "special",
+          "originalSegment": "Camping and glamping",
+          "description": "Arena Campsites 由 Arena Hospitality Group 營運，聚焦克羅埃西亞伊斯特拉半島的海濱戶外住宿，涵蓋傳統露營、移動式度假住宅與豪華露營設施。各據點住宿型態及服務有所差異，露營地不自動納入飯店開幕清單，僅在有明確符合追蹤範圍的獨立旅宿時另行研究。",
+          "source": "https://www.pphe.com/brands/arena-campsites",
+          "aliases": [],
+          "countryCode": null,
+          "country": "創立國家待確認",
+          "categorySource": "https://www.pphe.com/brands/arena-campsites",
+          "categoryBasis": "依官方產品描述的編輯分類，非官方星級",
+          "categoryCheckedAt": "2026-12-14"
+        }
+      ],
+      "history": [
+        {
+          "year": 1989,
+          "type": "founding",
+          "description": "Eli Papouchado 在荷蘭 Eindhoven 投資首間飯店，開啟集團旅宿事業。",
+          "source": "https://www.pphe.com/about/company-overview/our-history"
+        },
+        {
+          "year": 2007,
+          "type": "acquisition",
+          "description": "取得 art’otel 全球品牌權利。",
+          "source": "https://www.pphe.com/about/company-overview/our-history"
+        },
+        {
+          "year": 2022,
+          "type": "partnership",
+          "description": "擴大與 Radisson Hotel Group 的長期策略合作，拓展 art’otel 及其他麗笙品牌物業。",
+          "source": "https://ar25.pphe.com/"
+        }
+      ],
+      "subgroups": [
+        {
+          "id": "LHI-SUB-PPHE-RAD",
+          "name": "Radisson Hotel Group",
+          "countryCode": "BE",
+          "relationship": "partnership",
+          "description": "Park Plaza 歐洲、中東及非洲獨家永久授權；2022年擴大合作，亦營運部分 Radisson Collection 與 Radisson RED。",
+          "brandIds": [
+            "LHI-BRD-00240",
+            "LHI-BRD-00244"
+          ],
+          "source": "https://ar25.pphe.com/"
+        },
+        {
+          "id": "LHI-SUB-PPHE-ARENA",
+          "name": "Arena Hospitality Group",
+          "countryCode": "HR",
+          "relationship": "subsidiary",
+          "description": "PPHE 為控股股東，旗下營運 Arena Hotels & Apartments、Arena Campsites；不推定100%股權。",
+          "brandIds": [
+            "LHI-BRD-00349",
+            "LHI-BRD-00350"
+          ],
+          "source": "https://www.pphe.com/brands/arena-hotels-and-apartments"
         }
       ]
     }
