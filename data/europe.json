@@ -1406,8 +1406,17 @@
   {
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "2025-11-10 正式公布簽約及2029年目標，2026-11集團再度確認開發案；確切行政區待查。",
+    "links": [
+      [
+        "Project location",
+        "https://www.euro2day.gr/en/article/2382360/sheikh-tahnoons-203m-investment-in-scarlet-beach-m"
+      ],
+      [
+        "Administrative division",
+        "https://www.geonames.org/262607/ermioni.html"
+      ]
+    ],
+    "progress": "2025-11-10 正式公布簽約及2029年目標，2026-11集團再度確認開發案；所在地已確認為 Ermioni（伯羅奔尼撒大區）。",
     "risk": "",
     "checked": "2026-12-13",
     "row": [
@@ -1420,7 +1429,7 @@
       "https://stories.hilton.com/releases/waldorf-astoria-greece-peloponnese-scarlet-bay",
       ""
     ],
-    "adminDivision1": ""
+    "adminDivision1": "伯羅奔尼撒大區"
   },
   {
     "official": true,
