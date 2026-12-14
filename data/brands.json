@@ -427,11 +427,12 @@
           "tier": "奢華",
           "category": "luxury",
           "originalSegment": "Luxury & Lifestyle",
-          "description": "萊佛士的歷史始於一八八七年新加坡開業的飯店，由薩基斯兄弟經營。品牌以歷史建築、文學文化與個人化待客為特色，從原有旗艦飯店拓展至各國城市及度假目的地，並延續各地地標旅宿的獨特識別。",
-          "source": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "description": "萊佛士（Raffles）始於1887年12月1日，亞美尼亞裔 Sarkies 兄弟在新加坡開設僅有10間客房的飯店，後來逐步成為國際旅客及文藝界人士聚集的歷史地標。新加坡旗艦以個人化管家服務、文學傳統與 Long Bar 聞名，1915年誕生的 Singapore Sling 成為飯店文化的一部分。1987年飯店獲列為新加坡國家古蹟，先後於1991年及2019年完成重要修復後重新營業。1997年品牌藉由修復及營運柬埔寨金邊 Raffles Hotel Le Royal 與暹粒 Raffles Grand Hotel d’Angkor 展開海外拓展；巴黎 Le Royal Monceau（1928年創立）則體現品牌結合當地藝術與既有歷史飯店的方式。2016年雅高收購 FRHI，將 Raffles 與 Fairmont、Swissôtel 納入旗下。值得區分的是，新加坡旗艦自2011年納入卡達 Katara Hospitality 的物業組合，品牌歸屬不等於飯店產權。今日 Raffles 延續管家文化，並依不同城市與度假目的地發展各自的建築及文化識別。",
+          "source": "https://www.raffles.com/about/",
           "aliases": [],
           "countryCode": "SG",
-          "country": "新加坡"
+          "country": "新加坡",
+          "categorySource": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2"
         },
         {
           "id": "LHI-BRD-00168",
@@ -714,7 +715,7 @@
           "tier": "奢華",
           "category": "luxury",
           "originalSegment": "Luxury",
-          "description": "貝夢德的奢華旅宿集合以威尼斯飯店事業為歷史起點，涵蓋不同國家具有個別識別的住宿據點，並延伸至鐵路及其他旅行體驗。品牌百科著重飯店及度假住宿的歷史背景，不將非住宿交通產品計入飯店開幕資訊。",
+          "description": "貝爾蒙德（Belmond）的事業源於1976年美國企業家 James Sherwood 收購威尼斯 Hotel Cipriani。1977年起他蒐集並修復歷史鐵路車廂，1982年重新推出 Venice Simplon-Orient-Express 奢華列車，將歐洲鐵路旅行與目的地住宿串聯起來。原 Orient-Express Hotels 於2014年更名為 Belmond，2019年4月17日由法國精品集團 LVMH 完成收購。品牌以保留個別旅宿名稱與地方文化、建築傳承為核心，例如佛羅倫斯 Villa San Michele 由15世紀修道院改造，開普敦 Mount Nelson 自1899年營業，巴西 Hotel das Cataratas 位於伊瓜蘇國家公園內。這些物業呈現從歷史都市地標、文化遺產到自然景觀的多樣性。與單純經營飯店的品牌不同，Belmond 將住宿、歷史列車、河輪及野生動物旅遊結合，強調旅程本身、慢旅行及在地體驗；其交通產品不列入本網站飯店開幕統計。",
           "source": "https://www.belmond.com/en/about",
           "aliases": [],
           "countryCode": null,
@@ -722,6 +723,24 @@
         }
       ],
       "history": [
+        {
+          "year": 1976,
+          "type": "founding",
+          "description": "James Sherwood 收購威尼斯 Hotel Cipriani，成為 Belmond 旅宿事業的歷史起點。",
+          "source": "https://www.belmond.com/en/stories/belmond-hotel-cipriani"
+        },
+        {
+          "year": 1982,
+          "type": "expansion",
+          "description": "Venice Simplon-Orient-Express 歷史奢華列車重新投入營運，拓展結合住宿與鐵路旅行的事業。",
+          "source": "https://www.belmond.com/en/stories/history-of-the-venice-simplon-orient-express"
+        },
+        {
+          "year": 2014,
+          "type": "rebranding",
+          "description": "Orient-Express Hotels 更名為 Belmond。",
+          "source": "https://www.belmond.com/en/hotels/north-america/caribbean/la-samanna-st-martin/faqs"
+        },
         {
           "year": 2019,
           "type": "acquisition",
@@ -3651,8 +3670,8 @@
           "tier": "奢華",
           "category": "luxury",
           "originalSegment": "Luxury",
-          "description": "半島酒店始於一九二八年開幕的香港旗艦酒店，以精緻待客及個別旅宿設計建立奢華品牌識別。旗下飯店將香港上海大酒店的服務傳統與所在城市的歷史文化結合，並依不同地點發展各自的建築及住宿特色。",
-          "source": "https://www.hshgroup.com/en/our-businesses/hotels/the-peninsula-hong-kong",
+          "description": "半島酒店（The Peninsula）源於香港上海大酒店有限公司（HSH）的旅宿事業；母集團企業歷史始於1866年，首間以 Peninsula 命名的旗艦則於1928年在香港開幕，兩者創立年份不應混淆。香港半島的 The Lobby 下午茶成為香港社交文化的一部分，專屬 Rolls-Royce 接送車隊、個人化待客及1994年擴建時增設的屋頂直升機停機坪，亦構成其旗艦服務特色。1976年馬尼拉半島開業，其後品牌拓展至紐約（1988）、北京（1989）、東京（2007）、上海（2009）及巴黎（2014），2023年再於倫敦及伊斯坦堡開業。上海半島以歷史外灘及1920年代城市美學為設計背景，巴黎半島則透過歷史建築修復結合當地文化。半島與大量依賴特許經營的連鎖飯店集團不同，母集團對不少物業具有直接或共同持股，並依各據點的文化及歷史發展個別設計，延續長期經營及香港服務傳統。",
+          "source": "https://www.peninsula.com/en/global-pages/about-us",
           "aliases": [
             "Peninsula",
             "半島酒店"
@@ -3673,6 +3692,18 @@
           "type": "brand_launch",
           "description": "首間半島酒店於香港開幕。",
           "source": "https://www.hshgroup.com/en/our-businesses/hotels/the-peninsula-hong-kong"
+        },
+        {
+          "year": 1976,
+          "type": "expansion",
+          "description": "馬尼拉半島開業，拓展香港以外的半島酒店版圖。",
+          "source": "https://www.hshgroup.com/en/about/corporate-profile"
+        },
+        {
+          "year": 2023,
+          "type": "expansion",
+          "description": "倫敦及伊斯坦堡半島酒店開業，擴充歐洲據點。",
+          "source": "https://www.hshgroup.com/en/about/corporate-profile"
         }
       ]
     },
