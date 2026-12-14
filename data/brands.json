@@ -811,7 +811,7 @@
       "zh": "",
       "country": "英國",
       "countryCode": "GB",
-      "description": "多切斯特精選酒店集團成立於2007年，將具有獨立歷史及文化背景的奢華飯店納入共同營運體系。其代表性飯店包括1931年開幕的倫敦 The Dorchester、巴黎 Le Meurice 與 Hôtel Plaza Athénée，以及洛杉磯 Hotel Bel-Air。集團的產品組合兼具歷史城市酒店、英國鄉間度假旅宿及當代高端住宿，並延伸至杜拜的酒店與品牌住宅業務。官方亦列出東京及杜拜 The Alba 的未來飯店計畫。集團重視各館自身的歷史、建築及所在地文化，而非將所有物業改為相同名稱或統一設計；品牌住宅與實際飯店開幕須分開統計。",
+      "description": "多切斯特精選酒店集團官方集團介紹載明成立於2007年，而官方開發頁將起點追溯至2006年，將具有獨立歷史及文化背景的奢華飯店納入共同營運體系。其代表性飯店包括1931年開幕的倫敦 The Dorchester、巴黎 Le Meurice 與 Hôtel Plaza Athénée，以及洛杉磯 Hotel Bel-Air。集團的產品組合兼具歷史城市酒店、英國鄉間度假旅宿及當代高端住宿，並延伸至杜拜的酒店與品牌住宅業務。官方亦列出東京及杜拜 The Alba 的未來飯店計畫。集團重視各館自身的歷史、建築及所在地文化，而非將所有物業改為相同名稱或統一設計；品牌住宅與實際飯店開幕須分開統計。",
       "source": "https://www.dorchestercollection.com/about-us",
       "brands": [
         {
@@ -820,11 +820,12 @@
           "tier": "奢華",
           "category": "luxury",
           "originalSegment": "奢華飯店集合",
-          "description": "以具有獨特歷史及文化特色的奢華飯店組成的住宿集合，旗下旅宿保留各自名稱、建築及設計識別。品牌著重個人化待客、精緻餐飲及所在地文化，並非將所有飯店改為統一名稱或標準化住宿形式。",
-          "source": "https://www.dorchestercollection.com/our-hotels",
+          "description": "Dorchester Collection 是源於英國旅宿事業的奢華飯店集合，其品牌發展於2006至2007年間形成，官方發展頁與集團介紹對起始年份記載有所不同。品牌將具有歷史與文化意義的飯店納入共同管理體系，保留每間物業原有名稱、建築及個性，而非以統一名稱或設計複製住宿體驗。核心定位為個人化待客、精緻餐飲及與目的地文化的連結，發展方向由經典歐美城市地標延伸至鄉間度假、當代城市住宿及品牌住宅。其集合式營運模式與傳統標準化連鎖品牌有所不同。",
+          "source": "https://www.dorchestercollection.com/about-us",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "categorySource": "https://www.dorchestercollection.com/our-hotels"
         }
       ],
       "history": [
@@ -1947,11 +1948,12 @@
           "tier": "奢華",
           "category": "luxury",
           "originalSegment": "Luxury & Lifestyle",
-          "description": "麗晶酒店以細緻服務、私密空間與當代設計為奢華住宿特色，旗下飯店涵蓋國際都市及自然度假目的地。品牌著重個人化接待、餐飲與住宿細節，在洲際集團體系中提供有別於大型全服務飯店的高端體驗。",
-          "source": "https://development.ihg.com/hotel-brands",
+          "description": "麗晶（Regent）由 Robert H. Burns 與日本東急集團合作，於1970年在香港建立 Regent International Hotels，以結合亞洲待客文化與西方奢華住宿理念為核心，強調個人化服務及各間飯店的獨特性。1992年被 Four Seasons 收購，1997年品牌轉入 Carlson 體系，2010年由台灣晶華國際酒店集團取得品牌事業，2018年 IHG 取得控制性權益，2020年推出重新塑造的品牌定位。現代 Regent 著重寧靜空間、精緻設計與直覺式服務，涵蓋都市及度假目的地。歷史收購關係不代表現行飯店產權或品牌歸屬。",
+          "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2018/ihg-expands-luxury-footprint",
           "aliases": [],
-          "countryCode": null,
-          "country": "創立國家待確認"
+          "countryCode": "HK",
+          "country": "香港",
+          "categorySource": "https://development.ihg.com/hotel-brands"
         },
         {
           "id": "LHI-BRD-00143",
@@ -2058,11 +2060,12 @@
           "tier": "奢華",
           "category": "luxury",
           "originalSegment": "Luxury",
-          "description": "凱賓斯基承襲德國餐飲與歐洲奢華旅宿傳統，旗下飯店包括柏林阿德龍等歷史地標，也涵蓋現代城市飯店及度假村。品牌保留各旅宿的地方特色，以細緻待客、餐飲文化與經典歐洲服務理念建立識別。",
-          "source": "https://www.keyhotels.com.cn/brands/",
+          "description": "凱賓斯基（Kempinski）的官方品牌歷史追溯至1897年的德國，承襲 Berthold Kempinski 的葡萄酒與餐飲事業及歐洲經典待客傳統。其發展由歐洲都市飯店延伸至亞洲、中東、非洲及美洲的城市酒店與度假村。品牌著重餐飲文化、個人化服務及物業自身的建築與地方特色，並以選擇性拓展維持奢華定位。旗下飯店不必採用完全一致的設計形式，而是以共同服務理念連結不同目的地。凱賓斯基亦透過 Global Hotel Alliance 參與跨品牌會員合作；聯盟關係不等於股權或母子公司關係。",
+          "source": "https://www.kempinski.com/en/about-us/our-story",
           "aliases": [],
           "countryCode": "DE",
-          "country": "德國"
+          "country": "德國",
+          "categorySource": "https://www.keyhotels.com.cn/brands/"
         },
         {
           "id": "LHI-BRD-00246",
@@ -2612,11 +2615,12 @@
           "tier": "奢華",
           "category": "luxury",
           "originalSegment": "Luxury",
-          "description": "現代麗思卡爾頓飯店公司於一九八三年成立，承襲歐洲經典旅宿的歷史與待客傳統，後由萬豪逐步收購。品牌以細緻的個人化服務及奢華住宿為核心，旗下涵蓋都市飯店、海濱度假村與其他高端住宿形式。",
-          "source": "https://www.marriott.com/brands.mi",
+          "description": "麗思卡爾頓（The Ritz-Carlton）承襲 César Ritz 在歐洲建立的奢華旅宿與餐飲服務理念，1927年波士頓飯店為美國品牌發展的重要里程碑，現代 The Ritz-Carlton Hotel Company 則於1983年成立。品牌以 Gold Standards 服務體系、員工尊重、主動理解旅客需求及一致的品質管理建立識別，並曾獲美國 Malcolm Baldrige 國家品質獎。1995及1998年萬豪分階段取得其股權，促進全球發展。旗下涵蓋都市飯店、度假村及品牌住宅，與較強調私密目的地體驗的 Ritz-Carlton Reserve 具有不同定位。歐洲歷史傳承不等於對所有 Ritz 名稱飯店的現行所有權。",
+          "source": "https://www.ritzcarlton.com/en/about-the-ritz-carlton/our-legacy//",
           "aliases": [],
           "countryCode": "US",
-          "country": "美國"
+          "country": "美國",
+          "categorySource": "https://www.marriott.com/brands.mi"
         },
         {
           "id": "LHI-BRD-00067",
@@ -2672,11 +2676,12 @@
           "tier": "奢華",
           "category": "luxury",
           "originalSegment": "Luxury",
-          "description": "瑞吉的歷史始於一九〇四年紐約瑞吉飯店，由約翰雅各阿斯特創辦。品牌延續早期紐約社交文化及精緻待客傳統，以管家服務、個人化接待與具歷史傳承的住宿儀式建立特色，後拓展至全球城市與度假目的地。",
-          "source": "https://www.marriott.com/brands.mi",
+          "description": "瑞吉（St. Regis）由 John Jacob Astor IV 於1904年在紐約開創，承襲美國鍍金時代的社交生活、精緻餐飲及個人化待客傳統。品牌以管家服務與具辨識度的住宿儀式為核心，包括下午茶、晚間儀式及調酒文化，將歷史社交傳承轉化為現代奢華旅宿體驗。其發展由紐約城市旗艦延伸至國際都市與度假目的地，在維持服務及儀式傳統的同時，容許各館依所在地文化設計不同體驗。2016年隨原 Starwood Hotels & Resorts Worldwide 納入萬豪國際，與同集團的麗思卡爾頓形成不同服務文化的奢華品牌。",
+          "source": "https://st-regis.marriott.com/culture/history-heritage/",
           "aliases": [],
           "countryCode": "US",
-          "country": "美國"
+          "country": "美國",
+          "categorySource": "https://www.marriott.com/brands.mi"
         },
         {
           "id": "LHI-BRD-00133",
@@ -2781,6 +2786,18 @@
         }
       ],
       "history": [
+        {
+          "year": 1995,
+          "type": "acquisition",
+          "description": "取得 The Ritz-Carlton Hotel Company 49%股權，拓展奢華旅宿業務。",
+          "source": "https://www.marriott.com/about/culture-and-values/history.mi"
+        },
+        {
+          "year": 1998,
+          "type": "acquisition",
+          "description": "再取得 The Ritz-Carlton Hotel Company 49%股權，當時累計約98%；非現行持股比例聲明。",
+          "source": "https://www.marriott.com/about/culture-and-values/history.mi"
+        },
         {
           "year": 2016,
           "date": "2016-09-23",
@@ -3782,13 +3799,13 @@
           "tier": "奢華",
           "category": "luxury",
           "originalSegment": "Luxury collection",
-          "description": "以具歷史及文化特色的奢華飯店組成的住宿集合，承襲奧特克家族經營歐洲旅宿的傳統。成員酒店保留各自的建築、名稱與待客文化，透過共同管理理念延續精緻住宿服務，並將其營運體系拓展至歐洲以外的目的地。",
+          "description": "Oetker Hotels 承襲德國 Oetker 家族自1920年代起投資歐洲歷史飯店的傳統，2008年正式建立共同營運體系，並逐步由家族持有物業拓展至受託管理的精選飯店。品牌以具有獨立文化與建築識別的奢華旅宿集合為定位，成員保留自身名稱、地方特色及待客傳統，不追求統一的建築形式。其選擇性拓展策略將歐洲經典旅宿的服務理念延伸至美洲、加勒比海等目的地，並涵蓋私人別墅體驗。家族持有與受託管理的物業須分別理解。",
           "source": "https://www.oetkerhotels.com/about/history/",
           "aliases": [
             "Oetker Collection"
           ],
-          "countryCode": null,
-          "country": "創立國家待確認"
+          "countryCode": "DE",
+          "country": "德國"
         }
       ],
       "history": [
