@@ -1488,21 +1488,34 @@
   {
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "品牌公布海岸度假村及品牌住宅計畫。",
-    "risk": "",
-    "checked": "2026-12-13",
+    "links": [
+      [
+        "Heritage protection appeal",
+        "https://www.europanostra.org/europa-nostra-appeal-to-the-prime-minister-of-montenegro-for-the-swift-and-adequate-protection-of-milocer-park/"
+      ],
+      [
+        "Construction update (2026-10-30)",
+        "https://en.vijesti.me/news-b/economy-d/834024/uprava-da-zaustavi-gradnju-bankada-upozorava-na-opasnost-po-preostalo-zelenilo-u-miloceru"
+      ],
+      [
+        "Municipality context",
+        "https://en.vijesti.me/news-b/economy-d/807389/Milocer-Park-will-be-under-state-protection.-The-Department-for-the-Protection-of-Cultural-Heritage-is-preparing-a-study."
+      ]
+    ],
+    "progress": "品牌列為未來海岸度假村及品牌住宅。當地媒體2026-10-30報導工程於10月5日復工；文化資產保護及第三棟住宅建設仍有爭議。",
+    "risk": "文化資產保護爭議／開幕日期未定",
+    "checked": "2026-12-14",
     "row": [
       "Janu Montenegro",
       "蒙特內哥羅",
-      "亞得里亞海沿岸",
+      "Miločer, Sveti Stefan",
       "Janu",
       "TBA",
-      "具體地點及日期待確認",
+      "開幕日期未公布",
       "https://www.janu.com/destinations/",
       ""
     ],
-    "adminDivision1": ""
+    "adminDivision1": "布德瓦市鎮"
   },
   {
     "official": true,
