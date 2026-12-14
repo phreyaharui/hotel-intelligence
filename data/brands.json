@@ -2084,7 +2084,7 @@
       "zh": "朗廷酒店集團",
       "country": "創立國家待確認",
       "countryCode": "",
-      "description": "朗廷酒店集團為香港鷹君集團旗下全資酒店管理事業。鷹君於1963年成立、1972年在香港上市，1990年重組後由百慕達註冊的 Great Eagle Holdings Limited 成為上市主體。母公司以住宅、辦公室、商場及飯店的開發、投資與管理為核心，酒店布局涵蓋亞太、北美及歐洲。The Langham 與 Cordis 為主要住宿系列，另有多倫多 Chelsea Hotel。Eaton 雖同屬鷹君體系，官方將其列為獨立品牌，朗廷僅提供部分服務，故不宜將兩者的管理關係完全等同。集團的物業投資背景與受託酒店管理業務應分別理解。",
+      "description": "朗廷酒店集團為香港鷹君集團旗下全資酒店管理事業。鷹君於1963年成立、1972年在香港上市，1990年重組後由百慕達註冊的 Great Eagle Holdings Limited 成為上市主體。母公司以住宅、辦公室、商場及飯店的開發、投資與管理為核心，酒店布局涵蓋亞太、北美及歐洲。The Langham 與 Cordis 為主要住宿系列，另有多倫多 Chelsea Hotel。Eaton 雖同屬鷹君體系，官方將其列為獨立品牌，朗廷僅提供部分服務，故不宜將兩者的管理關係完全等同。集團的物業投資背景與受託酒店管理業務應分別理解。 官方確認朗廷酒店集團為香港鷹君集團（Great Eagle Holdings）的全資子公司；飯店品牌的英國歷史起源與現行母公司所在地應分開理解。",
       "source": "https://www.langhamhospitalitygroup.com/en/about-us/parent-company/",
       "brands": [
         {
@@ -2136,6 +2136,20 @@
           "aliases": [],
           "countryCode": "HK",
           "country": "香港"
+        }
+      ],
+      "history": [
+        {
+          "year": 1865,
+          "type": "brand_launch",
+          "description": "倫敦 The Langham 開幕，為品牌歷史起點，並非現行管理公司成立日期。",
+          "source": "https://www.langhamhospitalitygroup.com/en/about-us/history-and-heritage/"
+        },
+        {
+          "year": 2022,
+          "type": "brand_launch",
+          "description": "推出精選服務品牌 Ying’nFlo。",
+          "source": "https://www.greateagle.com.hk/hotels-and-hospitality"
         }
       ]
     },
@@ -3237,6 +3251,14 @@
           "categoryBasis": "依原始品牌介紹判定住宿類型，未重新查證。",
           "country": "日本"
         }
+      ],
+      "history": [
+        {
+          "year": 1914,
+          "type": "brand_launch",
+          "description": "輕井澤首間旅館開幕，為星野旅宿事業起點。",
+          "source": "https://hoshinoresorts.com/en/careers/about-us/"
+        }
       ]
     },
     {
@@ -3489,6 +3511,14 @@
           "categoryCheckedAt": "2026-12-14",
           "country": "創立國家待確認"
         }
+      ],
+      "history": [
+        {
+          "year": 2018,
+          "type": "founding",
+          "description": "The Lux Collective 飯店管理公司成立；與持有飯店資產的 Lux Island Resorts Ltd 分開理解。",
+          "source": "https://www.theluxcollective.com/en/about-us"
+        }
       ]
     },
     {
@@ -3699,6 +3729,14 @@
           "aliases": [],
           "countryCode": null,
           "country": "創立國家待確認"
+        }
+      ],
+      "history": [
+        {
+          "year": 1991,
+          "type": "brand_launch",
+          "description": "創辦人 Christina Ong 在倫敦開設 COMO The Halkin。",
+          "source": "https://www.comohotels.com/stories/the-como-conversation?updatelang=yes"
         }
       ]
     },
@@ -3939,6 +3977,14 @@
           "countryCode": "MV",
           "country": "馬爾地夫"
         }
+      ],
+      "history": [
+        {
+          "year": 1995,
+          "type": "brand_launch",
+          "description": "馬爾地夫 Soneva Fushi 開幕，奠定品牌赤足奢華理念。",
+          "source": "https://soneva.com/about-soneva/"
+        }
       ]
     },
     {
@@ -3977,6 +4023,20 @@
           ],
           "countryCode": null,
           "country": "創立國家待確認"
+        }
+      ],
+      "history": [
+        {
+          "year": 2002,
+          "type": "founding",
+          "description": "Alan Fuerstman 創立 Montage Hotels & Resorts。",
+          "source": "https://www.montageinternational.com/"
+        },
+        {
+          "year": 2015,
+          "type": "brand_launch",
+          "description": "Alan 與 Michael Fuerstman 共同創立 Pendry 品牌。",
+          "source": "https://www.montageinternational.com/development/"
         }
       ]
     },
@@ -4751,6 +4811,14 @@
           "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
           "country": "日本"
         }
+      ],
+      "history": [
+        {
+          "year": 1890,
+          "type": "brand_launch",
+          "description": "東京帝國飯店於日比谷成立，以接待海外訪客為初期使命。",
+          "source": "https://www.imperialhotel.co.jp/en/special/brand-story"
+        }
       ]
     },
     {
@@ -4787,6 +4855,14 @@
           "countryCode": null,
           "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
           "country": "創立國家待確認"
+        }
+      ],
+      "history": [
+        {
+          "year": 1961,
+          "type": "brand_launch",
+          "description": "原 Palace Hotel 於10月1日正式開幕。",
+          "source": "https://en.palacehoteltokyo.com/hotel-overview/history/"
         }
       ]
     },
