@@ -4019,7 +4019,7 @@
         {
           "id": "LHI-BRD-00056",
           "name": "One&Only",
-          "tier": "奢華（飯店及度假村）",
+          "tier": "頂級奢華（飯店及度假村）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "One&Only 是 Kerzner International 於2002年推出的奢華度假品牌，起初將既有高端度假物業整合於共同品牌識別之下，著重國際休閒旅遊市場。品牌強調目的地的自然環境、文化及個人化服務，並以 We Create Joy 作為服務理念，透過不同物業的設計與體驗呈現地方特色。其發展由海濱度假延伸至自然度假村、都市度假及私人住宅，提供不同場景的高端休閒體驗。與同集團以大型綜合娛樂及目的地設施為重點的 Atlantis 具有不同定位，亦不宜將所有品牌住宅計為飯店。",
@@ -4027,21 +4027,25 @@
           "aliases": [],
           "countryCode": null,
           "country": "創立國家待確認",
-          "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
+          "categoryBasis": "依品牌或集團資料與具名產業來源判定本站頂級奢華編輯分類；原市場定位與STR獨立記錄，不代表個別物業星級。",
           "marketPosition": "Luxury",
           "accommodationType": "奢華度假村及城市度假飯店",
           "chainScale": "Luxury",
           "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "chainScaleAsOf": "2026-02",
           "chainScaleScope": "品牌整體",
-          "positioningSource": "https://www.oneandonlyresorts.com/",
+          "positioningSource": "https://www.kerznercommunications.com/section/our-brands/oneandonly/?lang=eng",
           "positioningSupportingSources": [
+            "https://www.kerznercommunications.com/section/our-brands/oneandonly/?lang=eng",
+            "https://www.prnewswire.com/news-releases/oneonly-resorts-reveals-new-global-brand-campaign-celebrating-exceptional-one-offs-301782894.html",
             "https://www.oneandonlyresorts.com/",
             "https://www.kerzner.com/our-brands"
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "STR名稱One & Only，Kerzner；私人住宅不算飯店。"
+          "positioningNote": "Kerzner官方品牌級介紹直接稱頂級奢華旅宿，2023品牌活動新聞稿亦明確；STR Luxury仍保留，私人住宅不算飯店。",
+          "editorialMarketTier": "Ultra Luxury",
+          "editorialMarketEvidence": "官方品牌級明示"
         },
         {
           "id": "LHI-BRD-00268",
@@ -4422,7 +4426,7 @@
         {
           "id": "LHI-BRD-00014",
           "name": "Bulgari",
-          "tier": "奢華（精品飯店）",
+          "tier": "頂級奢華（精品飯店及度假村）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "寶格麗飯店及度假村（Bulgari Hotels & Resorts）將義大利精品品牌的珠寶、工藝與設計理念延伸至奢華旅宿。2001年寶格麗與萬豪宣布成立合資事業，2004年首間飯店於米蘭開幕；2011年寶格麗精品企業納入 LVMH。旅宿品牌以義式美學、個人化款待及餐飲文化為核心，拓展至國際都市與度假目的地。萬豪的旅宿合作關係與 LVMH 對寶格麗精品企業的所有權並存，未確認現行合資股權比例，不視為萬豪全資品牌。",
@@ -4433,20 +4437,27 @@
           ],
           "countryCode": "IT",
           "country": "義大利",
-          "categorySource": "https://www.sec.gov/Archives/edgar/data/1048286/000104828626000007/mar-20251231.htm",
+          "categorySource": "https://www.bulgari.com/en-us/collection/hotel-and-resort",
           "marketPosition": "Luxury",
           "accommodationType": "奢華精品飯店及度假村",
           "chainScale": null,
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://www.sec.gov/Archives/edgar/data/1048286/000104828626000007/mar-20251231.htm",
+          "positioningSource": "https://www.bulgari.com/en-us/collection/hotel-and-resort",
           "positioningSupportingSources": [
+            "https://www.bulgari.com/en-us/collection/hotel-and-resort",
+            "https://skift.com/2024/12/09/bulgaris-contrarian-strategy-in-luxury-hotels-few-locations-no-loyalty-points/",
+            "https://www.bulgarihotels.com/en-US",
+            "https://www.hotel-development.marriott.com/brands/luxury-brands",
+            "https://www.sec.gov/Archives/edgar/data/1048286/000104828626000007/mar-20251231.htm",
             "https://www.marriott.com/brands.mi"
           ],
-          "categoryBasis": "依官方品牌介紹確認產品定位及住宿類型；本輪未取得可直接對應之獨立STR品牌級距，不以其他品牌或上位系列級距代替。",
+          "categoryBasis": "依品牌或集團資料與具名產業來源判定本站頂級奢華編輯分類；原市場定位與STR獨立記錄，不代表個別物業星級。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "萬豪2025年度10-K將Bvlgari列於Luxury；未取得獨立STR品牌級距。"
+          "positioningNote": "品牌官網以absolute luxury及ultimate luxury描述全系列；Skift於2024-12-09刊載品牌高階主管訪談，媒體將品牌描述為ultra-luxury。本站據此作編輯判定，非萬豪正式分組，萬豪仍列Luxury；未確認獨立STR。",
+          "editorialMarketTier": "Ultra Luxury",
+          "editorialMarketEvidence": "官方品牌描述與產業媒體交叉支持"
         },
         {
           "id": "LHI-BRD-00123",
@@ -5039,7 +5050,7 @@
         {
           "id": "LHI-BRD-00067",
           "name": "Ritz-Carlton Reserve",
-          "tier": "奢華（私密度假）",
+          "tier": "頂級奢華（私密旅宿）",
           "category": "luxury",
           "originalSegment": "Distinctive Luxury",
           "description": "麗思卡爾頓旗下著重私密度假體驗的奢華品牌，首間旅宿於二〇〇九年在泰國喀比開幕。各地度假村依據所在環境發展獨特的建築及住宿特色，重視自然景觀、地方文化與個人化服務，提供不同於大型都市飯店的住宿選擇。",
@@ -5053,14 +5064,19 @@
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://help.marriott.com/s/article/Article-24483",
+          "positioningSource": "https://www.prnewswire.com/news-releases/beyond-the-stay-marriott-internationals-luxury-group-envisions-a-new-era-of-luxury-defined-by-belonging-302954875.html",
           "positioningSupportingSources": [
+            "https://www.prnewswire.com/news-releases/beyond-the-stay-marriott-internationals-luxury-group-envisions-a-new-era-of-luxury-defined-by-belonging-302954875.html",
+            "https://www.ritzcarlton.com/en/Reserve/",
+            "https://help.marriott.com/s/article/Article-24483",
             "https://www.marriott.com/brands.mi"
           ],
-          "categorySource": "https://help.marriott.com/s/article/Article-24483",
-          "categoryBasis": "依官方品牌介紹確認產品定位及住宿類型；本輪未取得可直接對應之獨立STR品牌級距，不以其他品牌或上位系列級距代替。",
+          "categorySource": "https://www.prnewswire.com/news-releases/beyond-the-stay-marriott-internationals-luxury-group-envisions-a-new-era-of-luxury-defined-by-belonging-302954875.html",
+          "categoryBasis": "依品牌或集團資料與具名產業來源判定本站頂級奢華編輯分類；原市場定位與STR獨立記錄，不代表個別物業星級。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "萬豪官方列於Distinctive Luxury；未取得可單獨對應Reserve的STR級距，不直接沿用Ritz-Carlton母品牌實績。"
+          "positioningNote": "萬豪2026-12-02集團新聞稿明確以ultra-luxury形容Reserve品牌體驗；官方品牌名錄仍屬Distinctive Luxury，本站編輯分類與萬豪正式分組不同；未確認獨立STR，不沿用Ritz-Carlton。",
+          "editorialMarketTier": "Ultra Luxury",
+          "editorialMarketEvidence": "官方品牌體驗描述"
         },
         {
           "id": "LHI-BRD-00129",
@@ -7107,7 +7123,7 @@
         {
           "id": "LHI-BRD-00261",
           "name": "The Peninsula",
-          "tier": "奢華（飯店）",
+          "tier": "頂級奢華（飯店）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "半島酒店（The Peninsula）源於香港上海大酒店有限公司的旅宿事業，首間以半島命名的飯店於1928年在香港開幕。品牌延續香港的待客文化，以個人化服務、餐飲及下午茶傳統、專屬交通服務等建立奢華定位。1970年代起拓展香港以外市場，逐步進入亞洲、美國及歐洲主要城市。各館在維持服務傳統的同時，融合所在地的建築與文化。母集團對多間物業具有直接或共同持股，形成重視長期經營及資產傳承的模式，有別於主要依賴特許經營的品牌體系。",
@@ -7118,20 +7134,25 @@
           ],
           "countryCode": "HK",
           "country": "香港",
-          "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
+          "categoryBasis": "依品牌或集團資料與具名產業來源判定本站頂級奢華編輯分類；原市場定位與STR獨立記錄，不代表個別物業星級。",
           "marketPosition": "Luxury / five-star positioning",
           "accommodationType": "完整服務型奢華飯店",
           "chainScale": "Luxury",
           "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "chainScaleAsOf": "2026-02",
           "chainScaleScope": "品牌整體",
-          "positioningSource": "https://www.peninsula.com/en/global-pages/about-us",
+          "positioningSource": "https://www.hshgroup.com/en/about/corporate-profile",
           "positioningSupportingSources": [
+            "https://www.hshgroup.com/en/about/corporate-profile",
+            "https://www.hshgroup.com/en/our-businesses/hotels",
+            "https://www.hshgroup.com/en/media/press-releases/2025/the-hongkong-and-shanghai-hotels-limited-annual-results-for-the-year-ended-31-december-2024",
             "https://www.peninsula.com/en/global-pages/about-us"
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方列歷史Forbes全組合五星成績，不據此宣稱現時所有物業同一評等。"
+          "positioningNote": "母集團企業簡介明示其酒店資產為少量ultra-luxury hotels，並確認旗下半島品牌；屬企業組合層級證據，非獨立STR級距，亦非個別物業現行星級認證。",
+          "editorialMarketTier": "Ultra Luxury",
+          "editorialMarketEvidence": "母集團酒店組合描述"
         }
       ],
       "history": [
