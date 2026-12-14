@@ -14,11 +14,11 @@ function brandMarket(b){
   if(!b.positioningSource)return {key:"other",basis:"待專項查證"};
   if(b.category==="other")return {key:"other",basis:"現行定位／營運狀態待確認"};
   if(b.id==="LHI-BRD-00334")return {key:"other",basis:"營運平台，非單一住宿品牌"};
-  if(/(?:–|至|\s\/\s).*(?:Upscale|Luxury|Midscale|Economy)/i.test(p)||/^(Upscale|Upper Upscale|Midscale|Luxury)\s*\/\s*(Upscale|Upper Upscale|Midscale|Luxury)$/.test(b.chainScale||""))return {key:"other",basis:"已記錄跨級距，非未查證"};
   if(/^ultra[- ]luxury(?:（品牌官方定位）)?$/i.test(p))return {key:"ultra",basis:"品牌定位／編輯分類，非STR獨立級距"};
   if(/Mitsui Garden Hotel 整體品牌/.test(scope)||b.name==="Mitsui Garden Hotels PREMIER")return {key:b.name==="Mitsui Garden Hotels"?"upper-midscale":"upscale",basis:"系列編輯定位，非獨立STR"};
   if(b.name==="Hotel Okura")return {key:"upper-upscale",basis:"整體品牌STR參考，非獨立系列級距"};
-  if(b.chainScale){return map[b.chainScale]?{key:map[b.chainScale],basis:"STR品牌房價級距"}:{key:"other",basis:"STR跨級距，詳見原始資料"}}
+  if(b.chainScale){return map[b.chainScale]?{key:map[b.chainScale],basis:"STR品牌房價級距"}:{key:"other",basis:"已記錄STR跨級距，非未查證"}}
+  if(/(?:–|至).*(?:Upscale|Luxury|Midscale|Economy)/i.test(p))return {key:"other",basis:"已記錄官方跨級距，非未查證"};
   if(map[p])return {key:map[p],basis:"現有定位紀錄，非獨立STR"};
   if(/^(Luxury（品牌官方定位）|Luxury（東京旗艦官方定位）|Luxury \/ personalised hospitality|Luxury \/ five-star positioning|Luxury hotels|Classic Luxury|Contemporary urban luxury|Experiential luxury|Boutique and luxury)$/.test(p))return {key:"luxury",basis:"現有官方定位／編輯分類，非獨立STR"};
   if(/^(Upscale lifestyle|Upmarket lifestyle|Premium business hotel|Premium homestays)$/.test(p))return {key:"upscale",basis:"現有定位／編輯分類，非獨立STR"};
