@@ -1792,7 +1792,7 @@
       "zh": "",
       "country": "德國",
       "countryCode": "DE",
-      "description": "凱賓斯基的官方企業歷史追溯至1897年的德國柏林，品牌傳承與葡萄酒商及餐飲經營者 Berthold Kempinski 密切相關。二十世紀初期，其餐飲事業以葡萄酒及餐點服務建立特色，1990年代逐步擴展至全球市場，將歐洲旅宿傳統與各目的地的文化結合。現今營運範圍涵蓋歐洲、亞洲、中東、非洲及美洲的奢華城市酒店、度假村與私人住宅，重視個別物業的建築及歷史特色，採取選擇性拓展策略。集團亦為 Global Hotel Alliance 的創始成員之一，透過 DISCOVERY 提供跨品牌會員服務。德國品牌起源不等同現今股東國籍，會員聯盟亦非母子公司關係。",
+      "description": "凱賓斯基的官方企業歷史追溯至1897年的德國柏林，品牌傳承與葡萄酒商及餐飲經營者 Berthold Kempinski 密切相關。二十世紀初期，其餐飲事業以葡萄酒及餐點服務建立特色，1990年代逐步擴展至全球市場，將歐洲旅宿傳統與各目的地的文化結合。現今營運範圍涵蓋歐洲、亞洲、中東、非洲及美洲的奢華城市酒店、度假村與私人住宅，重視個別物業的建築及歷史特色，採取選擇性拓展策略。集團亦為 Global Hotel Alliance 的創始成員之一，透過 DISCOVERY 提供跨品牌會員服務。德國品牌起源不等同現今股東國籍，會員聯盟亦非母子公司關係。 與北京首旅集團合資成立凱燕國際，負責區域酒店管理；旗下 Bristoria 品牌亦透過該合作拓展。",
       "source": "https://www.kempinski.com/en/about-us/our-story",
       "brands": [
         {
@@ -1806,6 +1806,18 @@
           "aliases": [],
           "countryCode": "DE",
           "country": "德國"
+        },
+        {
+          "id": "LHI-BRD-00246",
+          "name": "Bristoria",
+          "tier": "高端",
+          "category": "premium",
+          "originalSegment": "Upper Upscale",
+          "description": "現有合資飯店管理體系列出的高端住宿品牌，需依官方公告及個別飯店資料確認其市場定位與經營模式。百科保留與管理企業的已知關聯，品牌歷史、服務標準及實際住宿特色仍須進一步取得具體證據後補充。 官方2024年新聞稿確認其為 Kempinski 品牌，首間酒店於同年4月在揚州開幕，由合資企業凱燕國際參與營運。",
+          "source": "https://www.keyhotels.com.cn/kempinski-and-nuo-hotels-launch-china-roadshow-to-showcase-diverse-brands-and-services/",
+          "aliases": [],
+          "countryCode": null,
+          "country": "創立國家待確認"
         }
       ]
     },
@@ -3051,33 +3063,9 @@
       "zh": "",
       "country": "中國",
       "countryCode": "CN",
-      "description": "Key International Hotels Management 為北京首旅集團與 Kempinski 共同成立的合資酒店管理企業，承接雙方自1990年代建立的中國市場合作經驗，總部位於北京，營運範圍涵蓋中國及蒙古。官方品牌目錄列有 Kempinski、諾金 NUO 與 Bristoria，另受託管理北京環球影城大酒店。諾金以中國文化及本土奢華住宿為特色，Bristoria 則著重歐式生活風格與便利服務。企業提供酒店及物業管理、開幕籌備、技術顧問與人才培訓等服務。合資公司管理的品牌不必然由其持有，官方不同頁面所列品牌數量亦有差異，完整股權比例與品牌開發狀態須另行確認。",
-      "source": "https://keyhotels.com.cn/about/",
+      "description": "Key International Hotels Management 為北京首旅集團與 Kempinski 共同成立的合資酒店管理企業，承接雙方自1990年代建立的中國市場合作經驗，總部位於北京，營運範圍涵蓋中國及蒙古。官方品牌目錄列有 Kempinski、諾金 NUO 與 Bristoria，另受託管理北京環球影城大酒店。諾金以中國文化及本土奢華住宿為特色，Bristoria 則著重歐式生活風格與便利服務。企業提供酒店及物業管理、開幕籌備、技術顧問與人才培訓等服務。合資公司管理的品牌不必然由其持有，官方不同頁面所列品牌數量亦有差異，完整股權比例與品牌開發狀態須另行確認。 合資企業於2001年6月5日成立，2018年宣布延長合資協議50年。Kempinski 與 Bristoria 的品牌卡片統一列於 Kempinski 集團，本站保留凱燕國際的管理關係介紹。",
+      "source": "https://www.keyhotels.com.cn/about/joint-venture/",
       "brands": [
-        {
-          "id": "LHI-BRD-00246",
-          "name": "Bristoria",
-          "tier": "高端",
-          "category": "premium",
-          "originalSegment": "Upper Upscale",
-          "description": "現有合資飯店管理體系列出的高端住宿品牌，需依官方公告及個別飯店資料確認其市場定位與經營模式。百科保留與管理企業的已知關聯，品牌歷史、服務標準及實際住宿特色仍須進一步取得具體證據後補充。",
-          "source": "https://www.keyhotels.com.cn/brands/",
-          "aliases": [],
-          "countryCode": null,
-          "country": "創立國家待確認"
-        },
-        {
-          "id": "LHI-BRD-00040",
-          "name": "Kempinski",
-          "tier": "奢華",
-          "category": "luxury",
-          "originalSegment": "Luxury",
-          "description": "凱賓斯基承襲德國餐飲與歐洲奢華旅宿傳統，旗下飯店包括柏林阿德龍等歷史地標，也涵蓋現代城市飯店及度假村。品牌保留各旅宿的地方特色，以細緻待客、餐飲文化與經典歐洲服務理念建立識別。",
-          "source": "https://www.keyhotels.com.cn/brands/",
-          "aliases": [],
-          "countryCode": "DE",
-          "country": "德國"
-        },
         {
           "id": "LHI-BRD-00245",
           "name": "NUO",
@@ -3375,21 +3363,9 @@
       "zh": "",
       "country": "法國",
       "countryCode": "FR",
-      "description": "法國精品集團 LVMH 於1987年由 Moët Hennessy 與 Louis Vuitton 合併成立，1989年起由 Bernard Arnault 領導。其企業模式強調旗下各 Maison 保留自身歷史及專業特色，旅宿事業列於官方其他業務類別。Cheval Blanc 自2006年發展奢華住宿，以較少客房、個人化服務及法式工藝為產品特色，2021年開設巴黎據點。集團另擁有 Belmond，本站保留其獨立營運介紹，避免重複統計品牌。LVMH Hospitality 為本站旅宿事業的整理名稱，不代表官方將所有酒店事業歸入同一法律實體。",
+      "description": "法國精品集團 LVMH 於1987年由 Moët Hennessy 與 Louis Vuitton 合併成立，1989年起由 Bernard Arnault 領導。其企業模式強調旗下各 Maison 保留自身歷史及專業特色，旅宿事業列於官方其他業務類別。Cheval Blanc 自2006年發展奢華住宿，以較少客房、個人化服務及法式工藝為產品特色，2021年開設巴黎據點。集團另擁有 Belmond，本站保留其獨立營運介紹，避免重複統計品牌。LVMH Hospitality 為本站旅宿事業的整理名稱，不代表官方將所有酒店事業歸入同一法律實體。 Belmond 品牌卡片僅保留於其獨立營運集團，避免重複收錄。",
       "source": "https://www.lvmh.com/our-maisons/other-activities/cheval-blanc",
       "brands": [
-        {
-          "id": "LHI-BRD-00013",
-          "name": "Belmond",
-          "tier": "奢華",
-          "category": "luxury",
-          "originalSegment": "Luxury",
-          "description": "貝夢德的奢華旅宿集合以威尼斯飯店事業為歷史起點，涵蓋不同國家具有個別識別的住宿據點，並延伸至鐵路及其他旅行體驗。品牌百科著重飯店及度假住宿的歷史背景，不將非住宿交通產品計入飯店開幕資訊。",
-          "source": "https://www.belmond.com/en/about",
-          "aliases": [],
-          "countryCode": null,
-          "country": "創立國家待確認"
-        },
         {
           "id": "LHI-BRD-00271",
           "name": "Cheval Blanc",
