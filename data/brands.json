@@ -1387,7 +1387,7 @@
           "name": "Aman",
           "tier": "頂級奢華（飯店及度假村）",
           "category": "luxury",
-          "originalSegment": "奢華",
+          "originalSegment": "Luxury",
           "description": "安縵（Aman）由 Adrian Zecha 開創，1988年以泰國普吉島 Amanpuri 為起點，建立小型、私密、低調的奢華度假模式。品牌強調建築融入自然地景、地方文化與安靜的住宿環境，並透過文化資產保存及跨目的地旅宿呈現不同地區的特色。2014年由自然度假目的地延伸至都市型飯店，將隱逸式住宿理念帶入國際城市；亦拓展品牌住宅與生活風格事業。其私密、寧靜的定位與同集團較強調社交互動的 Janu 有所區別。",
           "source": "https://www.aman.com/about-us",
           "aliases": [],
@@ -1408,16 +1408,20 @@
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "品牌策略合作公司Colville Walker明確描述Aman為ultra-luxury lifestyle brand，官方Aman Group現行資料佐證產品及品牌身份；此為編輯分類，非Aman官方網站明示同一級距，STR Luxury不變。",
+          "positioningNote": "品牌策略合作公司Colville Walker明確描述Aman為ultra-luxury lifestyle brand，官方Aman Group現行資料佐證產品及品牌身份；此為編輯分類，非Aman官方網站明示同一級距，STR Luxury不變。；本輪官方資料確認品牌概念；本站既有頂級奢華編輯分類獨立保留，並非官方統一星等。",
           "editorialMarketTier": "Ultra Luxury",
-          "editorialMarketEvidence": "直接參與品牌策略的合作公司明示；非官方自稱"
+          "editorialMarketEvidence": "直接參與品牌策略的合作公司明示；非官方自稱",
+          "officialSegmentSource": "https://www.aman.com/aman-group",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialDevelopmentSegment": "Private retreats / quiet luxury",
+          "officialDevelopmentSegmentSource": "https://www.aman.com/aman-group"
         },
         {
           "id": "LHI-BRD-00247",
           "name": "ATMA",
           "tier": "頂級奢華（運動及健康旅宿）",
           "category": "luxury",
-          "originalSegment": "頂級奢華",
+          "originalSegment": "Ultra Luxury",
           "description": "安縵集團新推出的頂級奢華生活風格品牌，結合運動設施、進階健康管理、營養導向餐飲及建築設計。品牌將住宿延伸至日常生活與運動表現，透過整合不同服務，為重視健康及積極生活方式的旅客提供另一種旅宿選擇。",
           "source": "https://www.aman.com/aman-group",
           "aliases": [],
@@ -1440,7 +1444,13 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningNote": "2026年11月10日官方發布；首案ATMA Miami預計2031年完工，尚無實績級距；住宅及會員俱樂部不算飯店。",
           "editorialMarketTier": "Ultra Luxury",
-          "editorialMarketEvidence": "集團官方品牌發布；尚無營運實績"
+          "editorialMarketEvidence": "集團官方品牌發布；尚無營運實績",
+          "officialSegmentSource": "https://www.aman.com/system/files/2026-11/ATMA-LAUNCH-PRESS-RELEASE.pdf#page=1",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialMarketSegment": "Ultra Luxury",
+          "officialMarketSegmentSource": "https://www.aman.com/system/files/2026-11/ATMA-LAUNCH-PRESS-RELEASE.pdf#page=1",
+          "officialDevelopmentSegment": "Performance-led wellness",
+          "officialDevelopmentSegmentSource": "https://www.aman.com/system/files/2026-11/ATMA-LAUNCH-PRESS-RELEASE.pdf#page=1"
         },
         {
           "id": "LHI-BRD-00037",
@@ -1634,7 +1644,7 @@
           "name": "Capella",
           "tier": "頂級奢華（飯店及度假村）",
           "category": "luxury",
-          "originalSegment": "奢華",
+          "originalSegment": "Luxury",
           "description": "嘉佩樂（Capella）由曾參與麗思卡爾頓發展的酒店經營者 Horst Schulze 於2005年發表，2017年納入新加坡 Pontiac Land 的旅宿事業。品牌以精緻的個人化服務及目的地文化策劃為核心，透過 Capella Culturists 為旅客安排符合個人興趣的文化探索，並以 The Living Room 作為交流及體驗活動的共同空間。其城市酒店與自然度假村皆重視在地工藝、飲食、建築及社區連結，在共同服務理念下保留個別物業的設計特色。品牌起源與今日母集團所在地須分別理解。",
           "source": "https://capellahotels.com/en",
           "aliases": [],
@@ -1657,9 +1667,13 @@
             "https://capellahotelgroup.com/"
           ],
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "2018官方品牌級描述明確稱Ultra-luxury（第3頁原圖已核對）；現行2026官方集團網站確認Capella與Patina分立。沿用頂級奢華為編輯分類，STR Luxury不變；並非2026年新發表的定位。",
+          "positioningNote": "2018官方品牌級描述明確稱Ultra-luxury（第3頁原圖已核對）；現行2026官方集團網站確認Capella與Patina分立。沿用頂級奢華為編輯分類，STR Luxury不變；並非2026年新發表的定位。；本輪官方資料確認品牌概念；本站既有頂級奢華編輯分類獨立保留，並非官方統一星等。",
           "editorialMarketTier": "Ultra Luxury",
-          "editorialMarketEvidence": "官方2018年品牌新聞稿；現行品牌身份另有佐證"
+          "editorialMarketEvidence": "官方2018年品牌新聞稿；現行品牌身份另有佐證",
+          "officialSegmentSource": "https://capellahotels.com/en",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialDevelopmentSegment": "Bespoke luxury",
+          "officialDevelopmentSegmentSource": "https://capellahotels.com/en"
         },
         {
           "id": "LHI-BRD-00060",
@@ -1720,7 +1734,7 @@
           "name": "Dorchester Collection",
           "tier": "頂級奢華（精選飯店）",
           "category": "luxury",
-          "originalSegment": "奢華飯店精選系列",
+          "originalSegment": "Luxury collection",
           "description": "Dorchester Collection 是源於英國旅宿事業的奢華飯店精選系列，其品牌發展於2006至2007年間形成，官方發展頁與集團介紹對起始年份記載有所不同。品牌將具有歷史與文化意義的飯店納入共同管理體系，保留每間物業原有名稱、建築及個性，而非以統一名稱或設計複製住宿體驗。核心定位為個人化待客、精緻餐飲及與目的地文化的連結，發展方向由經典歐美城市地標延伸至鄉間度假、當代城市住宿及品牌住宅。其精選系列的營運模式與傳統標準化連鎖品牌有所不同。",
           "source": "https://www.dorchestercollection.com/about-us",
           "aliases": [],
@@ -1740,9 +1754,11 @@
             "https://www.dorchestercollection.com/about-us"
           ],
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方領導團隊頁明確稱Dorchester Collection為ultra-luxury領域領導者；STR Luxury不變，住宅不算飯店。",
+          "positioningNote": "官方領導團隊頁明確稱Dorchester Collection為ultra-luxury領域領導者；STR Luxury不變，住宅不算飯店。；本輪官方資料確認品牌概念；本站既有頂級奢華編輯分類獨立保留，並非官方統一星等。",
           "editorialMarketTier": "Ultra Luxury",
-          "editorialMarketEvidence": "官方企業層級明示"
+          "editorialMarketEvidence": "官方企業層級明示",
+          "officialSegmentSource": "https://www.dorchestercollection.com/about-us",
+          "officialSegmentCheckedAt": "2026-12-14"
         }
       ],
       "history": [
@@ -1768,7 +1784,7 @@
           "name": "Four Seasons",
           "tier": "奢華（飯店及度假村）",
           "category": "luxury",
-          "originalSegment": "奢華",
+          "originalSegment": "Luxury",
           "description": "四季酒店（Four Seasons）由 Isadore Sharp 在加拿大創立，1961年開設首間飯店，1970年代逐步確立奢華服務方向。其核心為 Golden Rule，以期待自己被對待的方式對待客人與同事，將員工文化與個人化服務連結。1980年代逐步轉向專業飯店管理，並發展品牌住宅，藉由與物業業主合作拓展全球版圖。品牌涵蓋城市飯店、自然度假村及住宅，重視服務品質的一致性與所在地的文化設計。其管理模式對現代國際奢華旅宿產業具有重要影響，管理合約並不等於物業所有權。",
           "source": "https://www.fourseasons.com/about_four_seasons/",
           "aliases": [],
@@ -1791,7 +1807,11 @@
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方2026年品牌及成長策略仍使用Luxury；2025年執行長訪談報導指出維持單一品牌而非增設ultra-luxury子類。這不等同排除頂級市場，惟本輪無更明確全品牌級證據，暫保留Luxury。STR不含遊艇、私人飛機及純住宅。"
+          "positioningNote": "官方2026年品牌及成長策略仍使用Luxury；2025年執行長訪談報導指出維持單一品牌而非增設ultra-luxury子類。這不等同排除頂級市場，惟本輪無更明確全品牌級證據，暫保留Luxury。STR不含遊艇、私人飛機及純住宅。",
+          "officialSegmentSource": "https://www.fourseasons.com/about_four_seasons/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialMarketSegment": "Luxury",
+          "officialMarketSegmentSource": "https://www.fourseasons.com/about_four_seasons/"
         }
       ],
       "history": [
@@ -4371,7 +4391,11 @@
             "https://keyhotels.com.cn/brands/"
           ],
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方歐式奢華，與中國合資營運體系的其他品牌區分。"
+          "positioningNote": "官方歐式奢華，與中國合資營運體系的其他品牌區分。",
+          "officialSegmentSource": "https://www.keyhotels.com.cn/brands/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialMarketSegment": "Luxury",
+          "officialMarketSegmentSource": "https://www.keyhotels.com.cn/brands/"
         },
         {
           "id": "LHI-BRD-00246",
@@ -4397,7 +4421,13 @@
           ],
           "categorySource": "https://keyhotels.com.cn/brands/",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方明確Upper Upscale，未查得獨立STR列項；不套用Kempinski級距。"
+          "positioningNote": "官方明確Upper Upscale，未查得獨立STR列項；不套用Kempinski級距。",
+          "officialSegmentSource": "https://www.keyhotels.com.cn/brand/bristol-hotels/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialMarketSegment": "Upper Upscale",
+          "officialMarketSegmentSource": "https://www.keyhotels.com.cn/brand/bristol-hotels/",
+          "officialDevelopmentSegment": "Lifestyle",
+          "officialDevelopmentSegmentSource": "https://www.keyhotels.com.cn/brand/bristol-hotels/"
         }
       ],
       "history": [
@@ -4735,7 +4765,7 @@
           "name": "Mandarin Oriental",
           "tier": "頂級奢華（飯店及度假村）",
           "category": "luxury",
-          "originalSegment": "奢華",
+          "originalSegment": "Luxury",
           "description": "文華東方（Mandarin Oriental）承襲曼谷東方酒店與1963年開幕的香港文華酒店兩大傳統，1974年建立雙旗艦體系，1985年統一品牌名稱及扇形識別。品牌將亞洲待客文化與所在地的設計、工藝及餐飲結合，各館可透過不同扇形圖案呈現地方特色。其發展由亞洲都市地標延伸至全球城市飯店及度假村，餐飲、水療與個人化服務均為重要體驗。品牌重視在地文化與服務的一致性，而非要求所有物業採用相同建築風格。",
           "source": "https://www.mandarinoriental.com/en/our-company/our-history",
           "aliases": [],
@@ -4757,9 +4787,11 @@
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "Jardine Matheson 2025年年報印刷頁5（PDF第7頁）明確稱Mandarin Oriental為ultra-luxury hospitality brand，已核對頁面影像。STR Luxury不變。",
+          "positioningNote": "Jardine Matheson 2025年年報印刷頁5（PDF第7頁）明確稱Mandarin Oriental為ultra-luxury hospitality brand，已核對頁面影像。STR Luxury不變。；本輪官方資料確認品牌概念；本站既有頂級奢華編輯分類獨立保留，並非官方統一星等。",
           "editorialMarketTier": "Ultra Luxury",
-          "editorialMarketEvidence": "母集團年報品牌級明示"
+          "editorialMarketEvidence": "母集團年報品牌級明示",
+          "officialSegmentSource": "https://www.mandarinoriental.com/en/our-company/our-history",
+          "officialSegmentCheckedAt": "2026-12-14"
         }
       ],
       "history": [
@@ -6926,7 +6958,7 @@
           "name": "New World Hotels & Resorts",
           "tier": "高階高端（完整服務型飯店）",
           "category": "premium",
-          "originalSegment": "Upper-upscale",
+          "originalSegment": "Upper Upscale",
           "description": "新世界酒店及度假村隸屬瑰麗酒店集團，源於香港的酒店發展事業。品牌定位高端住宿市場，與集團旗艦奢華品牌形成區隔，主要面向亞洲城市及度假目的地的商務與休閒旅客，提供結合地方文化的住宿服務。",
           "source": "https://www.rosewoodhotelgroup.com/",
           "aliases": [],
@@ -6946,14 +6978,18 @@
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方定位與STR一致；官方搜尋索引可讀、直接頁內容有限，獨立STR有明確品牌及集團。"
+          "positioningNote": "官方定位與STR一致；官方搜尋索引可讀、直接頁內容有限，獨立STR有明確品牌及集團。",
+          "officialSegmentSource": "https://www.rosewoodhotelgroup.com/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialMarketSegment": "Upper Upscale",
+          "officialMarketSegmentSource": "https://www.rosewoodhotelgroup.com/"
         },
         {
           "id": "LHI-BRD-00069",
           "name": "Rosewood",
           "tier": "頂級奢華（飯店及度假村）",
           "category": "luxury",
-          "originalSegment": "Ultra-luxury",
+          "originalSegment": "Ultra Luxury",
           "description": "瑰麗酒店（Rosewood）於1979年在美國德州達拉斯展開品牌事業，以歷史宅邸改造的住宅式住宿奠定奢華定位。其 A Sense of Place® 理念強調各間飯店的建築、設計、地方文化及服務應反映所在地特色，而非複製一致的建築風格。品牌由歷史地標飯店拓展至現代城市住宿、自然度假村及住宅，並透過 Asaya 延伸身心健康體驗。2011年被香港新世界酒店事業收購，現屬周大福企業體系；美國品牌起源與母集團背景須分別理解。",
           "source": "https://m.rosewoodhotels.com/en/about/story",
           "aliases": [],
@@ -6975,7 +7011,11 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningNote": "官方搜尋索引可讀、直接頁內容有限；STR Luxury與官方Ultra-luxury分開。Asaya及Carlyle & Co.不屬住宿品牌。",
           "editorialMarketTier": "Ultra Luxury",
-          "editorialMarketEvidence": "集團官方既有索引證據；直接頁可讀性有限"
+          "editorialMarketEvidence": "集團官方既有索引證據；直接頁可讀性有限",
+          "officialSegmentSource": "https://www.rosewoodhotelgroup.com/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialMarketSegment": "Ultra Luxury",
+          "officialMarketSegmentSource": "https://www.rosewoodhotelgroup.com/"
         }
       ],
       "history": [
@@ -7020,7 +7060,7 @@
           "name": "EAST",
           "tier": "生活風格（都市飯店）",
           "category": "lifestyle",
-          "originalSegment": "生活風格",
+          "originalSegment": "Lifestyle",
           "description": "東隅酒店是太古酒店旗下的生活風格住宿品牌，在香港、北京及邁阿密設有據點。與集團另一個奢華住宿品牌形成區隔，透過餐飲及交流空間連結都市生活，面向在旅行中兼顧工作、休閒及社交需求的客群。",
           "source": "https://www.swirehotels.com/en/our-story/who-we-are/",
           "aliases": [
@@ -7043,14 +7083,18 @@
           ],
           "categorySource": "https://www.swirehotels.com/sc/our-story/media/press-release/sh/2024/east-hotels-debuts-a-progressive-rebrand--that-embraces-an-alternative-to-luxury/",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "太古2024-06-13品牌更新明確與傳統奢華區隔，官方現行開發頁稱生活風格飯店；EAST Residences為長住產品，不直接計入EAST Hotels級距。"
+          "positioningNote": "太古2024-06-13品牌更新明確與傳統奢華區隔，官方現行開發頁稱生活風格飯店；EAST Residences為長住產品，不直接計入EAST Hotels級距。",
+          "officialSegmentSource": "https://www.swirehotels.com/our-story/development/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialDevelopmentSegment": "Alternative to traditional luxury",
+          "officialDevelopmentSegmentSource": "https://www.swirehotels.com/our-story/development/"
         },
         {
           "id": "LHI-BRD-00084",
           "name": "Upper House",
           "tier": "奢華（設計精品飯店）",
           "category": "luxury",
-          "originalSegment": "奢華",
+          "originalSegment": "Luxury",
           "description": "居舍於二〇二五年十月正式整合原居舍系列，成為太古酒店的統一全球品牌。旗下香港、成都與上海據點各具地方文化及建築特色，以具個人風格的設計、親切接待及相對私密的住宿體驗建立品牌識別。",
           "source": "https://www.swirehotels.com/en/our-story/media/press-release/sh/2025/uh-rebrand/",
           "aliases": [
@@ -7073,7 +7117,13 @@
           ],
           "categorySource": "https://www.swirehotels.com/en/our-story/development/",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "2025統一品牌；未確認獨立STR級距；曼谷品牌住宅不計入飯店。"
+          "positioningNote": "2025統一品牌；未確認獨立STR級距；曼谷品牌住宅不計入飯店。",
+          "officialSegmentSource": "https://www.swirehotels.com/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialMarketSegment": "Luxury",
+          "officialMarketSegmentSource": "https://www.swirehotels.com/",
+          "officialDevelopmentSegment": "Personalised hospitality",
+          "officialDevelopmentSegmentSource": "https://www.swirehotels.com/"
         }
       ],
       "history": [
@@ -7615,7 +7665,13 @@
           ],
           "categorySource": "https://keyhotels.com.cn/brands/",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方定位中國本土奢華五星品牌；不套用Kempinski級距。"
+          "positioningNote": "官方定位中國本土奢華五星品牌；不套用Kempinski級距。",
+          "officialSegmentSource": "https://www.keyhotels.com.cn/brands/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialMarketSegment": "Luxury",
+          "officialMarketSegmentSource": "https://www.keyhotels.com.cn/brands/",
+          "officialStarPositioning": "官方定位：五星級（非各地統一認證）",
+          "officialStarPositioningSource": "https://www.keyhotels.com.cn/brands/"
         }
       ],
       "history": [
@@ -7862,7 +7918,7 @@
           "name": "The Peninsula",
           "tier": "頂級奢華（飯店）",
           "category": "luxury",
-          "originalSegment": "Luxury",
+          "originalSegment": "Ultra Luxury",
           "description": "半島酒店（The Peninsula）源於香港上海大酒店有限公司的旅宿事業，首間以半島命名的飯店於1928年在香港開幕。品牌延續香港的待客文化，以個人化服務、餐飲及下午茶傳統、專屬交通服務等建立奢華定位。1970年代起拓展香港以外市場，逐步進入亞洲、美國及歐洲主要城市。各館在維持服務傳統的同時，融合所在地的建築與文化。母集團對多間物業具有直接或共同持股，形成重視長期經營及資產傳承的模式，有別於主要依賴特許經營的品牌體系。",
           "source": "https://www.peninsula.com/en/global-pages/about-us",
           "aliases": [
@@ -7889,7 +7945,11 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningNote": "母集團企業簡介明示其酒店資產為少量ultra-luxury hotels，並確認旗下半島品牌；屬企業組合層級證據，非獨立STR級距，亦非個別物業現行星級認證。",
           "editorialMarketTier": "Ultra Luxury",
-          "editorialMarketEvidence": "母集團酒店組合描述"
+          "editorialMarketEvidence": "母集團酒店組合描述",
+          "officialSegmentSource": "https://www.hshgroup.com/en/about/corporate-profile",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialMarketSegment": "Ultra Luxury",
+          "officialMarketSegmentSource": "https://www.hshgroup.com/en/about/corporate-profile"
         }
       ],
       "history": [
@@ -7933,7 +7993,7 @@
           "name": "Oetker Hotels",
           "tier": "頂級奢華（精選飯店）",
           "category": "luxury",
-          "originalSegment": "Luxury collection",
+          "originalSegment": "Masterpiece hotels",
           "description": "Oetker Hotels 承襲德國 Oetker 家族自1920年代起投資歐洲歷史飯店的傳統，2008年正式建立共同營運體系，並逐步由家族持有物業拓展至受託管理的精選飯店。品牌以具有獨立文化與建築識別的奢華旅宿精選系列為定位，成員保留自身名稱、地方特色及待客傳統，不追求統一的建築形式。其選擇性拓展策略將歐洲經典旅宿的服務理念延伸至美洲、加勒比海等目的地，並涵蓋私人別墅體驗。家族持有與受託管理的物業須分別理解。",
           "source": "https://www.oetkerhotels.com/about/history/",
           "aliases": [
@@ -7956,9 +8016,11 @@
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "品牌官網頁面標題明示Ultra-Luxury，正文及企業資料確認為Masterpiece Hotels精選系列。STR Luxury不變；不將私人別墅自動計為飯店。",
+          "positioningNote": "品牌官網頁面標題明示Ultra-Luxury，正文及企業資料確認為Masterpiece Hotels精選系列。STR Luxury不變；不將私人別墅自動計為飯店。；本輪官方資料確認品牌概念；本站既有頂級奢華編輯分類獨立保留，並非官方統一星等。",
           "editorialMarketTier": "Ultra Luxury",
-          "editorialMarketEvidence": "官方品牌網站標題及集團組合資料"
+          "editorialMarketEvidence": "官方品牌網站標題及集團組合資料",
+          "officialSegmentSource": "https://www.oetkerhotels.com/about/history/",
+          "officialSegmentCheckedAt": "2026-12-14"
         }
       ],
       "history": [
@@ -8008,9 +8070,11 @@
           "categorySource": "https://www.prnewswire.co.uk/news-releases/maybourne-owners-agree-new-ownership-structure-for-ultra-luxury-hospitality-group-302856767.html",
           "categoryCheckedAt": "2026-12-14",
           "categoryBasis": "品牌／企業層級定位證據支持本站頂級奢華編輯分類；既有市場定位、STR及原分組保留，不等同個別飯店評級。",
-          "positioningNote": "2026-08-21由Constellation Hotels發布股權調整公告，明確稱Maybourne為ultra-luxury hospitality company；直接品牌策略合作公司FutureBrand亦明示。無獨立STR級距；營運公司及各館資產權分開。",
+          "positioningNote": "2026-08-21由Constellation Hotels發布股權調整公告，明確稱Maybourne為ultra-luxury hospitality company；直接品牌策略合作公司FutureBrand亦明示。無獨立STR級距；營運公司及各館資產權分開。；本輪官方資料確認品牌概念；本站既有頂級奢華編輯分類獨立保留，並非官方統一星等。",
           "editorialMarketTier": "Ultra Luxury",
-          "editorialMarketEvidence": "股東公告與品牌策略合作公司明示"
+          "editorialMarketEvidence": "股東公告與品牌策略合作公司明示",
+          "officialSegmentSource": "https://www.maybourne.com/en/about-us",
+          "officialSegmentCheckedAt": "2026-12-14"
         }
       ],
       "history": [
@@ -8108,7 +8172,13 @@
             "https://www.comohotels.com/about"
           ],
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "STR COMO整體為Luxury，未確認Metropolitan獨立列項，不轉移整體級距。"
+          "positioningNote": "STR COMO整體為Luxury，未確認Metropolitan獨立列項，不轉移整體級距。",
+          "officialSegmentSource": "https://www.comohotels.com/about",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialMarketSegment": "Luxury",
+          "officialMarketSegmentSource": "https://www.comohotels.com/about",
+          "officialDevelopmentSegment": "Contemporary urban hotels",
+          "officialDevelopmentSegmentSource": "https://www.comohotels.com/about"
         },
         {
           "id": "LHI-BRD-00266",
@@ -8134,7 +8204,13 @@
             "https://www.comohotels.com/about"
           ],
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "STR COMO整體為Luxury，未確認Uma獨立列項。"
+          "positioningNote": "STR COMO整體為Luxury，未確認Uma獨立列項。",
+          "officialSegmentSource": "https://www.comohotels.com/about",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialMarketSegment": "Luxury",
+          "officialMarketSegmentSource": "https://www.comohotels.com/about",
+          "officialDevelopmentSegment": "Rural experiential hotels",
+          "officialDevelopmentSegmentSource": "https://www.comohotels.com/about"
         }
       ],
       "history": [
@@ -8184,7 +8260,11 @@
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "上市營運公司EIH明確將Oberoi定位Luxury，Trident另列五星品牌；部分Oberoi據點被描述為頂級奢華，尚不延伸至全品牌。STR Luxury保留。"
+          "positioningNote": "上市營運公司EIH明確將Oberoi定位Luxury，Trident另列五星品牌；部分Oberoi據點被描述為頂級奢華，尚不延伸至全品牌。STR Luxury保留。",
+          "officialSegmentSource": "https://www.oberoihotels.com/en/about-us/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialMarketSegment": "Luxury",
+          "officialMarketSegmentSource": "https://www.oberoihotels.com/en/about-us/"
         },
         {
           "id": "LHI-BRD-00269",
@@ -8212,7 +8292,11 @@
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方稱五星品牌；STR按房價為Upper Upscale，本站分類依STR，非個別星級重新認證。"
+          "positioningNote": "官方稱五星品牌；STR按房價為Upper Upscale，本站分類依STR，非個別星級重新認證。",
+          "officialSegmentSource": "https://www.oberoihotels.com/en/about-us/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialStarPositioning": "官方定位：五星級（非各地統一認證）",
+          "officialStarPositioningSource": "https://www.oberoihotels.com/en/about-us/"
         }
       ],
       "history": [
@@ -8260,9 +8344,13 @@
           "categorySource": "https://www.iltm.com/latin-america/en-gb/exhibitor-directory/exhibitor-details.cheval%20blanc.org-ede6b840-8d88-4da8-9cca-14059a40d9c8.html",
           "categoryCheckedAt": "2026-12-14",
           "categoryBasis": "ILTM品牌參展介紹及LVMH Hotel Management產業資料明確稱Ultra-luxury；以品牌級證據列為本站頂級奢華編輯分類，非獨立STR級距。",
-          "positioningNote": "ILTM參展品牌介紹明確使用ultra-luxury hospitality，LVMH Hotel Management產業介紹交叉支持；LVMH及品牌官網確認品牌及住宿體系。仍未確認獨立STR級距。",
+          "positioningNote": "ILTM參展品牌介紹明確使用ultra-luxury hospitality，LVMH Hotel Management產業介紹交叉支持；LVMH及品牌官網確認品牌及住宿體系。仍未確認獨立STR級距。；本輪官方資料確認品牌概念；本站既有頂級奢華編輯分類獨立保留，並非官方統一星等。",
           "editorialMarketTier": "Ultra Luxury",
-          "editorialMarketEvidence": "ILTM參展介紹與集團產業資料交叉佐證"
+          "editorialMarketEvidence": "ILTM參展介紹與集團產業資料交叉佐證",
+          "officialSegmentSource": "https://www.chevalblanc.com/en/careers/jobs/1101084/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialDevelopmentSegment": "Personalised Maisons",
+          "officialDevelopmentSegmentSource": "https://www.chevalblanc.com/en/careers/jobs/1101084/"
         }
       ],
       "history": [
@@ -8605,7 +8693,7 @@
           "name": "Montage",
           "tier": "頂級奢華（飯店及度假村）",
           "category": "luxury",
-          "originalSegment": "Ultra-luxury",
+          "originalSegment": "Ultra Luxury",
           "description": "蒙太奇是集團定位頂級奢華的酒店及度假村品牌，另發展同名高端住宅業務。品牌與集團旗下當代奢華定位的彭德里共同構成住宿系列，本站只收錄符合旅宿資格的飯店及度假村，不將純住宅案計入開幕情報。",
           "source": "https://www.montage.com/press-room/montage-international-receives-investment-from-luxor-capital-group-goldman-sachs-blackrock/",
           "aliases": [
@@ -8628,7 +8716,11 @@
           "categoryBasis": "CoStar STR 2026年2月品牌級距；官方定位及住宿型態分開記錄，非飯店星級。",
           "positioningNote": "母集團明確稱Ultra-luxury；STR Montage為Luxury。住宅及高爾夫俱樂部不算飯店。",
           "editorialMarketTier": "Ultra Luxury",
-          "editorialMarketEvidence": "母集團官方品牌對照"
+          "editorialMarketEvidence": "母集團官方品牌對照",
+          "officialSegmentSource": "https://www.montageinternational.com/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialMarketSegment": "Ultra Luxury",
+          "officialMarketSegmentSource": "https://www.montageinternational.com/"
         },
         {
           "id": "LHI-BRD-00061",
@@ -8656,7 +8748,11 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
           "categoryBasis": "CoStar STR 2026年2月品牌級距；官方定位及住宿型態分開記錄，非飯店星級。",
-          "positioningNote": "母集團明確區分Pendry Luxury和Montage Ultra-luxury；STR兩者同為Luxury。"
+          "positioningNote": "母集團明確區分Pendry Luxury和Montage Ultra-luxury；STR兩者同為Luxury。",
+          "officialSegmentSource": "https://www.montageinternational.com/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialMarketSegment": "Luxury",
+          "officialMarketSegmentSource": "https://www.montageinternational.com/"
         }
       ],
       "history": [
@@ -9777,7 +9873,11 @@
           "categorySource": "https://www.evokcollection.com/press/evok-collection-press-kit/",
           "categoryCheckedAt": "2026-12-14",
           "categoryBasis": "官方產品資料核對，未建立獨立STR級距；品牌定位依官方文字或保留編輯判定。",
-          "positioningNote": "官方Evok奢華品牌組合及現有五星彩館資料；不推定個別物業星級或獨立STR級距。"
+          "positioningNote": "官方Evok奢華品牌組合及現有五星彩館資料；不推定個別物業星級或獨立STR級距。",
+          "officialSegmentSource": "https://www.evokcollection.com/press/evok-collection-press-kit/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialDevelopmentSegment": "Lifestyle",
+          "officialDevelopmentSegmentSource": "https://www.evokcollection.com/press/evok-collection-press-kit/"
         },
         {
           "id": "LHI-BRD-00319",
@@ -9804,7 +9904,11 @@
           "categorySource": "https://www.evokcollection.com/nolinski-hotels/",
           "categoryCheckedAt": "2026-12-14",
           "categoryBasis": "官方產品資料核對，未建立獨立STR級距；品牌定位依官方文字或保留編輯判定。",
-          "positioningNote": "官方品牌低調奢華定位。"
+          "positioningNote": "官方品牌低調奢華定位。",
+          "officialSegmentSource": "https://www.evokcollection.com/nolinski-hotels/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialDevelopmentSegment": "Intimate design-led hotels",
+          "officialDevelopmentSegmentSource": "https://www.evokcollection.com/nolinski-hotels/"
         }
       ],
       "history": [
@@ -11137,14 +11241,18 @@
           "categorySource": "https://aspen.com/articles/nell-hotels-the-nell-new-york/",
           "categoryCheckedAt": "2026-12-14",
           "categoryBasis": "官方產品資料核對；未建立獨立STR級距，依官方文字或保留／調整編輯判定；證據限制見備註。",
-          "positioningNote": "官方明確Luxury；品牌發布與飯店開幕分開，未確認獨立STR。"
+          "positioningNote": "官方明確Luxury；品牌發布與飯店開幕分開，未確認獨立STR。",
+          "officialSegmentSource": "https://aspen.com/articles/nell-hotels-the-nell-new-york/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialMarketSegment": "Luxury",
+          "officialMarketSegmentSource": "https://aspen.com/articles/nell-hotels-the-nell-new-york/"
         },
         {
           "id": "LHI-BRD-00333",
           "name": "Limelight Hotels",
           "tier": "生活風格（市場級距待確認）",
           "category": "lifestyle",
-          "originalSegment": "Hotel portfolio",
+          "originalSegment": "Lifestyle",
           "description": "Aspen Hospitality 旗下生活風格酒店品牌，結合戶外活動、社交公共空間及休閒住宿，官方組合涵蓋山區與都市據點，並規劃拓展至美國東岸。",
           "source": "https://aspenhospitality.co/",
           "aliases": [],
@@ -11164,7 +11272,11 @@
           ],
           "categorySource": "https://www.prnewswire.com/news-releases/aspen-snowmass-celebrates-80-years-as-it-welcomes-another-exciting-winter-season-302923551.html",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "Aspen Snowmass 2026年企業公告將Aspen與Snowmass兩館描述為accessible luxury；非整個Limelight品牌級距。母集團品牌頁支持都市及山區生活風格，暫保留待確認。"
+          "positioningNote": "Aspen Snowmass 2026年企業公告將Aspen與Snowmass兩館描述為accessible luxury；非整個Limelight品牌級距。母集團品牌頁支持都市及山區生活風格，暫保留待確認。；官方集團稱組合涵蓋upscale及luxury；Aspen與Snowmass個別物業描述為accessible luxury，不能外推為整個品牌級距。",
+          "officialSegmentSource": "https://aspenhospitality.co/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialDevelopmentSegment": "Relaxed contemporary hospitality",
+          "officialDevelopmentSegmentSource": "https://aspenhospitality.co/"
         }
       ],
       "history": [
@@ -11873,7 +11985,9 @@
             "https://www.pphe.com/about/company-overview/company-information",
             "https://ar25.pphe.com/"
           ],
-          "positioningNote": "官方明確為PPHE控股Arena Hospitality Group旗下飯店及自助式公寓系列；不將自助式公寓當作酒店式公寓，不推定整體級距。"
+          "positioningNote": "官方明確為PPHE控股Arena Hospitality Group旗下飯店及自助式公寓系列；不將自助式公寓當作酒店式公寓，不推定整體級距。",
+          "officialSegmentSource": "https://www.pphe.com/brands/arena-hotels-and-apartments",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00350",
@@ -11900,7 +12014,9 @@
             "https://www.pphe.com/brands/arena-campsites",
             "https://www.pphe.com/about/company-overview/company-information"
           ],
-          "positioningNote": "官方各露營地型態不同，個別豪華露營及四星營地不等同全系列奢華酒店；不自動納入飯店開幕追蹤。"
+          "positioningNote": "官方各露營地型態不同，個別豪華露營及四星營地不等同全系列奢華酒店；不自動納入飯店開幕追蹤。",
+          "officialSegmentSource": "https://www.pphe.com/brands/arena-campsites",
+          "officialSegmentCheckedAt": "2026-12-14"
         }
       ],
       "history": [
