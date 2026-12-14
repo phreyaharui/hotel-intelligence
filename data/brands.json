@@ -1815,8 +1815,8 @@
       "zh": "",
       "country": "創立國家待確認",
       "countryCode": "",
-      "description": "自一九九三年發展的國際度假旅宿營運企業，旗下包含超奢華度假品牌、大型目的地度假村、健康生活住宿及特色旅宿集合。集團依不同旅行需求規劃住宿體驗，並透過各品牌的獨立定位拓展國際休閒市場。 One&Only面向重視私密與目的地體驗的奢華旅客，Atlantis側重大型休閒目的地與豐富娛樂設施，SIRO則以運動及恢復體驗切入住宿市場。Rare Finds著重具有獨特環境或文化背景的旅宿。這些品牌之間的差異反映集團以旅行目的而非單純價格區分產品的策略。",
-      "source": "https://www.kerzner.com/our-brands",
+      "description": "Kerzner International 自1993年起發展國際度假旅宿事業，官方定位為獨立的奢華度假村及私人住宅開發與營運企業。Atlantis 以大型目的地度假設施為特色，One&Only 涵蓋自然度假、城市住宿與私人住宅；SIRO 著重運動及健康體驗，Rare Finds 則以個別目的地的自然與文化特色建立住宿識別。集團官方品牌目錄亦列有 Mazagan。這種產品組合使企業同時涵蓋大型休閒度假與較私密的奢華旅宿，而非以單一服務模式拓展市場。其開發、營運及私人住宅事業須分別理解，官方未明確揭露的股權比例不予推定。",
+      "source": "https://www.kerzner.com/who-we-are",
       "brands": [
         {
           "id": "LHI-BRD-00009",
@@ -1875,8 +1875,8 @@
       "zh": "朗廷酒店集團",
       "country": "創立國家待確認",
       "countryCode": "",
-      "description": "朗廷酒店集團承襲倫敦朗廷飯店的歷史傳統，現為鷹君集團旗下國際旅宿營運體系。旗下品牌涵蓋奢華、五星級、生活風格及精選服務型住宿，透過各品牌不同的服務理念與設計識別回應多元旅行需求。 The Langham延續經典奢華待客傳統，Cordis提供較當代的高端飯店體驗，Eaton與Ying’nFlo則分別探索文化社群及較輕量的生活風格住宿。此品牌組合讓集團能以不同服務形式及設計語言，對應城市商務、文化旅行與休閒停留的需求。",
-      "source": "https://www.langhamhospitalitygroup.com/en/brands/",
+      "description": "朗廷酒店集團為香港鷹君集團旗下全資酒店管理事業。鷹君於1963年成立、1972年在香港上市，1990年重組後由百慕達註冊的 Great Eagle Holdings Limited 成為上市主體。母公司以住宅、辦公室、商場及飯店的開發、投資與管理為核心，酒店布局涵蓋亞太、北美及歐洲。The Langham 與 Cordis 為主要住宿系列，另有多倫多 Chelsea Hotel。Eaton 雖同屬鷹君體系，官方將其列為獨立品牌，朗廷僅提供部分服務，故不宜將兩者的管理關係完全等同。集團的物業投資背景與受託酒店管理業務應分別理解。",
+      "source": "https://www.langhamhospitalitygroup.com/en/about-us/parent-company/",
       "brands": [
         {
           "id": "LHI-BRD-00257",
@@ -3354,8 +3354,8 @@
       "zh": "",
       "country": "阿拉伯聯合大公國",
       "countryCode": "AE",
-      "description": "卓美亞於一九九七年成立，二〇〇四年加入杜拜控股企業，旗下住宿涵蓋海濱度假村、城市飯店及高端住宅相關業務。其發展由中東向其他國際目的地延伸，並以各地旅宿的建築與服務建立住宿特色。 集團由中東高端旅宿市場發展，以具有辨識度的建築、餐飲與度假設施呈現不同目的地的住宿特色。城市旅宿與海濱度假村各有不同的服務重點，國際拓展則延續核心品牌的待客理念，而不要求各館呈現完全相同的空間風格。",
-      "source": "https://www.jumeirah.com/",
+      "description": "卓美亞於1997年在杜拜成立，1999年開幕的 Jumeirah Burj Al Arab 成為其代表性旗艦，2004年加入 Dubai Holding。集團以阿拉伯待客文化為服務理念，從阿聯拓展至歐洲及亞洲，住宿產品涵蓋海濱度假村、城市奢華飯店及高端住宅。代表性海外據點包括馬爾地夫 Olhahali Island、義大利 Capri Palace 與倫敦 Carlton Tower。除飯店營運外，集團亦發展餐飲、健康休閒及 Jumeirah One 會員服務；Jumeirah Living 則提供高端服務式住宅。飯店、住宅與其他生活風格業務應依實際產品性質分開統計。",
+      "source": "https://www.jumeirah.com/jumeirah-group/about-jumeirah",
       "brands": [
         {
           "id": "LHI-BRD-00272",
@@ -3377,8 +3377,8 @@
       "zh": "",
       "country": "新加坡",
       "countryCode": "SG",
-      "description": "香格里拉集團以亞洲待客文化為核心發展國際旅宿，官方品牌體系包含香格里拉、香格里拉臻選、嘉里、旅之及商貿酒店五個系列。各系列依不同住宿需求形成定位，涵蓋奢華度假、都市商務與生活風格市場。 Shangri-La及Shangri-La Signatures著重不同形式的高端住宿，Kerry Hotels結合商務、休閒與社交需求，JEN及Traders則面向不同城市旅行客群。多品牌布局讓集團的亞洲待客理念可以依旅行預算、目的地和住宿情境作出調整。",
-      "source": "https://www.shangri-la.com/",
+      "description": "香格里拉集團由郭鶴年創辦，1971年於新加坡開設首間飯店，現總部位於香港。企業從單一住宿事業逐步發展為結合飯店、不動產投資、餐飲、健康及生活休閒設施的綜合旅宿體系，營運據點涵蓋亞洲及其他國際城市。集團以亞洲待客文化為服務基礎，並將各地飲食、傳統及當代設計融入住宿產品。創辦人所倡導的員工照顧與社區關懷亦是官方企業文化的重要部分。其飯店與複合式不動產開發業務相互連結，但商業物業、餐飲及休閒設施並不等同獨立飯店品牌。",
+      "source": "https://www.shangri-la.com/group/cn/our-story/about-shangri-la",
       "brands": [
         {
           "id": "LHI-BRD-00275",
