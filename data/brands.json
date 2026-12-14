@@ -1971,7 +1971,7 @@
       "zh": "",
       "country": "美國",
       "countryCode": "US",
-      "description": "萬豪國際的歷史始於1927年華盛頓特區的餐飲事業，1993年分拆成立現今的 Marriott International，總部位於美國馬里蘭州貝塞斯達。集團以飯店管理及特許經營為主要擴張模式，透過1990年代投資麗思卡爾頓及2016年收購喜達屋，大幅擴充全球品牌版圖。奢華系列涵蓋 The Ritz-Carlton、St. Regis、EDITION 等不同服務風格，高端市場則有 Marriott、Sheraton、Westin 等品牌，另以 Courtyard、Moxy 及長住系列服務不同客群。2019年推出 Marriott Bonvoy，整合原有三套會員制度，形成跨品牌訂房及會員生態。集團管理或授權品牌並不代表直接持有各飯店不動產。",
+      "description": "萬豪國際的歷史始於1927年華盛頓特區的餐飲事業，1993年分拆成立現今的 Marriott International，總部位於美國馬里蘭州貝塞斯達。集團以飯店管理及特許經營為主要擴張模式，透過1990年代投資麗思卡爾頓及2016年收購喜達屋，大幅擴充全球品牌版圖。奢華系列涵蓋 The Ritz-Carlton、St. Regis、EDITION 等不同服務風格，高端市場則有 Marriott、Sheraton、Westin 等品牌，另以 Courtyard、Moxy 及長住系列服務不同客群。2019年推出 Marriott Bonvoy，整合原有三套會員制度，形成跨品牌訂房及會員生態。集團管理或授權品牌並不代表直接持有各飯店不動產。 2026年與義大利 Lefay 創辦家族成立合資企業；MGM Collection 屬長期授權合作，Homes & Villas 則為私人住宅短租平台，兩者不等同自有酒店品牌。",
       "source": "https://www.marriott.com/brands.mi",
       "brands": [
         {
@@ -2249,8 +2249,8 @@
           "tier": "特殊住宿類型",
           "category": "special",
           "originalSegment": "Collections",
-          "description": "萬豪旅享家戶外住宿集合以接近自然環境的旅宿為主，將傳統飯店以外的戶外住宿形式納入品牌網絡。各據點依自然景觀與住宿設施提供不同體驗，本站仍依個別旅宿的奢華定位及開幕證據判斷是否納入追蹤。",
-          "source": "https://www.marriott.com/brands.mi",
+          "description": "萬豪旅享家戶外住宿集合以接近自然環境的旅宿為主，將傳統飯店以外的戶外住宿形式納入品牌網絡。各據點依自然景觀與住宿設施提供不同體驗，本站仍依個別旅宿的奢華定位及開幕證據判斷是否納入追蹤。 旗下包括萬豪收購後重新推出的 Postcard Cabins，以及透過長期授權合作加入的 Trailborn；後者並非萬豪全資品牌。",
+          "source": "https://www.hotel-development.marriott.com/ResourceFiles/2026-fdd-document/2026-city-express-fdd-3-31-2026.pdf",
           "aliases": [],
           "countryCode": null,
           "categoryBasis": "官方資料支持產品類型；本站編輯分類，非星級。",
@@ -2439,6 +2439,32 @@
           "aliases": [],
           "countryCode": "US",
           "country": "美國"
+        },
+        {
+          "id": "LHI-BRD-00335",
+          "name": "Lefay",
+          "description": "由 Leali 家族於2006年創立的義大利奢華健康療癒品牌，以自然環境、整合式水療及身心健康療程為核心。2026年6月家族與萬豪成立合資企業，並規劃整合會員服務，非全資收購。",
+          "source": "https://help.marriott.com/s/article/Lefay-and-Marriott-Bonvoy",
+          "country": "義大利",
+          "countryCode": "IT",
+          "category": "luxury",
+          "tier": "奢華",
+          "originalSegment": "",
+          "aliases": [],
+          "categoryBasis": "本站編輯分類，非官方星級。"
+        },
+        {
+          "id": "LHI-BRD-00336",
+          "name": "Postcard Cabins",
+          "description": "美國戶外小屋住宿品牌，萬豪於2024年收購 Getaway Outposts 品牌後重新推出，現為 Outdoor Collection 旗下子品牌，以自然環境中的獨立小屋提供短期休閒住宿。",
+          "source": "https://www.hotel-development.marriott.com/ResourceFiles/2026-fdd-document/2026-city-express-fdd-3-31-2026.pdf",
+          "country": "美國",
+          "countryCode": "US",
+          "category": "special",
+          "tier": "特殊住宿類型",
+          "originalSegment": "",
+          "aliases": [],
+          "categoryBasis": "本站編輯分類，非官方星級。"
         }
       ]
     },
