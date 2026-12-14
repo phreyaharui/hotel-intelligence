@@ -836,7 +836,7 @@
       "zh": "",
       "country": "香港",
       "countryCode": "HK",
-      "description": "Harilela Group 於1959年成立，為香港 Harilela 家族全資持有的私人企業。1961年收購香港 Imperial Hotel，開始拓展飯店投資及管理事業，後續布局亞洲、歐洲及北美。集團與 IHG、Hyatt、Artyzen 及 ONYX 等酒店企業建立合作關係，並推出自有品牌 The Hari，先於倫敦 Belgravia 發展，2020年底開設香港據點。旗下新加坡子公司亦經營樟宜機場過境住宿及相關服務。其特色在於結合飯店資產投資、自有品牌與第三方品牌合作；合作企業旗下的品牌並不因此成為 Harilela 自有品牌。",
+      "description": "Harilela Group 於1959年成立，為香港 Harilela 家族全資持有的私人企業。1961年收購香港 Imperial Hotel，開始拓展飯店投資及管理事業，後續布局亞洲、歐洲及北美。集團與 IHG、Hyatt、Artyzen 及 ONYX 等酒店企業建立合作關係，並推出自有品牌 The Hari，先於倫敦 Belgravia 發展，2020年底開設香港據點。旗下新加坡子公司亦經營樟宜機場過境住宿及相關服務。其特色在於結合飯店資產投資、自有品牌與第三方品牌合作；合作企業旗下的品牌並不因此成為 Harilela 自有品牌。 2026年8月與 IHG 宣布三間 The Hari 飯店的 Vignette Collection 特許經營合作，品牌仍保留獨立識別，並非 IHG 收購。",
       "source": "https://www.harilela.com/about-us/company-information/",
       "brands": [
         {
@@ -853,6 +853,26 @@
           "categoryBasis": "官方自稱五星奢華精品飯店。；本站編輯分類，非官方星級。",
           "categoryCheckedAt": "2026-12-14",
           "country": "創立國家待確認"
+        }
+      ],
+      "history": [
+        {
+          "year": 1959,
+          "type": "founding",
+          "description": "香港 Harilela 家族企業成立。",
+          "source": "https://www.harilela.com/about-us/company-information/"
+        },
+        {
+          "year": 2016,
+          "type": "brand_launch",
+          "description": "The Hari London 開幕，集團開始自有品牌飯店管理。",
+          "source": "https://www.kcl.ac.uk/people/aron-harilela"
+        },
+        {
+          "year": 2026,
+          "type": "partnership",
+          "description": "8月17日宣布與 IHG 簽訂三館特許經營協議，倫敦、香港及預定2027年轉換的新加坡 The Hari 加入 Vignette Collection；非品牌收購。",
+          "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-and-harilela-group-announce-the-haris-three-hotels-will-join-luxury-collection-brand-vignette-collection"
         }
       ]
     },
@@ -2717,6 +2737,20 @@
           "countryCode": null,
           "country": "創立國家待確認"
         }
+      ],
+      "history": [
+        {
+          "year": 2011,
+          "type": "brand_launch",
+          "description": "5月20日 Maxx Royal Belek Golf Resort 開幕。",
+          "source": "https://www.maxxroyal.com/media/3etejys0/sustanability-report-140126-en.pdf#page=38"
+        },
+        {
+          "year": 2024,
+          "type": "expansion",
+          "description": "5月17日 Maxx Royal Bodrum Resort 開幕。",
+          "source": "https://www.maxxroyal.com/media/3etejys0/sustanability-report-140126-en.pdf#page=38"
+        }
       ]
     },
     {
@@ -2910,6 +2944,14 @@
           "aliases": [],
           "countryCode": "US",
           "country": "美國"
+        }
+      ],
+      "history": [
+        {
+          "year": 2013,
+          "type": "brand_launch",
+          "description": "與 Caesars Entertainment 合作開設首間 Nobu Hotel at Caesars Palace。",
+          "source": "https://www.nobuhotels.com/10th-anniversary/"
         }
       ]
     },
@@ -3556,6 +3598,20 @@
           "aliases": [],
           "countryCode": "JP",
           "country": "日本"
+        }
+      ],
+      "history": [
+        {
+          "year": 1998,
+          "type": "founding",
+          "description": "10月19日成立婚禮服務企業。",
+          "source": "https://www.tgn.co.jp/company/index.html"
+        },
+        {
+          "year": 2016,
+          "type": "brand_launch",
+          "description": "12月成立 TRUNK 株式會社，開始飯店事業。",
+          "source": "https://www.tgn.co.jp/company/index.html"
         }
       ]
     },
@@ -4888,6 +4944,14 @@
           "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
           "country": "創立國家待確認"
         }
+      ],
+      "history": [
+        {
+          "year": 1992,
+          "type": "founding",
+          "description": "Adrian Zecha 創立 GHM。",
+          "source": "https://www.ghmhotels.com/en/ghm30/"
+        }
       ]
     },
     {
@@ -4910,6 +4974,14 @@
           "aliases": [],
           "countryCode": "TH",
           "country": "泰國"
+        }
+      ],
+      "history": [
+        {
+          "year": 1991,
+          "type": "brand_launch",
+          "description": "The Sukhothai Bangkok 正式開幕。",
+          "source": "https://scadmin.hkri.com/en/About-HKRI/History-and-Milestones"
         }
       ]
     },
@@ -4984,6 +5056,14 @@
           "aliases": [],
           "countryCode": null,
           "country": "創立國家待確認"
+        }
+      ],
+      "history": [
+        {
+          "year": 2008,
+          "type": "brand_launch",
+          "description": "推出 Address Hotels + Resorts 品牌。",
+          "source": "https://properties.emaar.com/wp-content/uploads/2021/04/2008-annual-report.pdf#page=7"
         }
       ]
     },
@@ -5268,6 +5348,20 @@
             "LHI-BRD-00338"
           ],
           "source": "https://www.mitsuifudosan.co.jp/english/corporate/news/2026/0713_01/"
+        }
+      ],
+      "history": [
+        {
+          "year": 2019,
+          "type": "brand_launch",
+          "description": "9月30日宣布 HOTEL THE MITSUI KYOTO 正式名稱，營運公司為三井不動產全資子公司。",
+          "source": "https://www.mitsuifudosan.co.jp/english/corporate/news/2019/0930/"
+        },
+        {
+          "year": 2020,
+          "type": "brand_launch",
+          "description": "11月3日 HOTEL THE MITSUI KYOTO 開幕。",
+          "source": "https://www.hotelthemitsui.com/en/kyoto/about/"
         }
       ]
     }
