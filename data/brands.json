@@ -5998,7 +5998,7 @@
       "zh": "三井不動產集團",
       "country": "日本",
       "countryCode": "JP",
-      "description": "三井不動產為日本不動產開發及營運企業，旗下飯店及度假村事業透過不同管理公司營運。Mitsui Fudosan Resort Management 負責頂級奢華旅宿體系，HOTEL THE MITSUI 為集團自主發展的品牌，2020年於京都推出首間飯店，2026年擴展至箱根。集團亦參與國際飯店品牌開發及營運，相關合作不等同於持有該國際品牌。",
+      "description": "三井不動產為日本不動產開發及營運企業，旗下飯店及度假村事業透過不同管理公司營運。Mitsui Fudosan Resort Management 負責頂級奢華旅宿體系，HOTEL THE MITSUI 為集團自主發展的品牌，2020年於京都推出首間飯店，2026年擴展至箱根。集團亦參與國際飯店品牌開發及營運，相關合作不等同於持有該國際品牌。 旗下 Mitsui Fudosan Hotel Management 另營運 Mitsui Garden Hotels、THE CELESTINE HOTELS 及 sequence；Mitsui Garden Hotels PREMIER 為品牌級別。其他營運公司亦負責 Halekulani Okinawa、AMANEMU、HAIMURUBUSHI、Toba Hotel International、NEMU RESORT 等個別物業。國際品牌合作及單館識別不重複計為三井自有連鎖品牌。",
       "source": "https://www.mitsuifudosan.co.jp/english/business/organization/hotelresort/",
       "brands": [
         {
@@ -6012,6 +6012,51 @@
           "countryCode": "JP",
           "country": "日本",
           "categoryBasis": "三井不動產官方定位為集團最高級奢華飯店品牌。"
+        },
+        {
+          "id": "LHI-BRD-00351",
+          "name": "Mitsui Garden Hotels",
+          "tier": "高端",
+          "category": "premium",
+          "originalSegment": "依官方品牌及產品介紹",
+          "description": "三井花園酒店於1984年開始營運，現以 Stay in the Garden 為品牌理念，結合城市便利性、各地文化與舒適的住宿空間，面向商務及休閒客群。PREMIER 為旗下較高階的產品級別，並非另一間營運公司，本站暫不重複計為獨立品牌。",
+          "source": "https://www.mitsuifudosan.co.jp/english/corporate/news/2022/1121_01/",
+          "aliases": [],
+          "countryCode": "JP",
+          "country": "日本",
+          "categorySource": "https://www.mitsuifudosan.co.jp/english/corporate/news/2022/1121_01/",
+          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
+          "categoryCheckedAt": "2026-12-14"
+        },
+        {
+          "id": "LHI-BRD-00352",
+          "name": "THE CELESTINE HOTELS",
+          "tier": "高端",
+          "category": "premium",
+          "originalSegment": "依官方品牌及產品介紹",
+          "description": "三井不動產旗下以住宿本身成為旅行目的為方向的酒店品牌，重視安靜舒適的空間、細緻接待及所在城市文化。與偏廣泛商務休閒市場的三井花園酒店有所區隔，著重具地方識別的高階住宿體驗。",
+          "source": "https://www.mitsuifudosan.co.jp/english/business/organization/hotelresort/",
+          "aliases": [],
+          "countryCode": "JP",
+          "country": "日本",
+          "categorySource": "https://www.mitsuifudosan.co.jp/english/business/organization/hotelresort/",
+          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
+          "categoryCheckedAt": "2026-12-14"
+        },
+        {
+          "id": "LHI-BRD-00353",
+          "name": "sequence",
+          "tier": "生活風格",
+          "category": "lifestyle",
+          "originalSegment": "依官方品牌及產品介紹",
+          "description": "三井不動產於2020年推出的生活風格品牌，以 SMART、OPEN、CULTURE 為概念，透過彈性住宿方式、數位服務、共享空間與街區交流，讓旅客依自身步調安排城市生活。與集團傳統都市住宿及頂級奢華品牌形成不同定位。",
+          "source": "https://www.mitsuifudosan.co.jp/english/business/organization/hotelresort/",
+          "aliases": [],
+          "countryCode": "JP",
+          "country": "日本",
+          "categorySource": "https://www.mitsuifudosan.co.jp/english/business/organization/hotelresort/",
+          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
+          "categoryCheckedAt": "2026-12-14"
         }
       ],
       "subgroups": [
@@ -6025,9 +6070,42 @@
             "LHI-BRD-00338"
           ],
           "source": "https://www.mitsuifudosan.co.jp/english/corporate/news/2026/0713_01/"
+        },
+        {
+          "id": "LHI-SUB-MITSUI-HOTEL",
+          "name": "Mitsui Fudosan Hotel Management",
+          "relationship": "subsidiary",
+          "description": "負責三個自主住宿品牌的營運。",
+          "brandIds": [
+            "LHI-BRD-00351",
+            "LHI-BRD-00352",
+            "LHI-BRD-00353"
+          ],
+          "source": "https://www.mitsuifudosan.co.jp/english/business/organization/hotelresort/",
+          "countryCode": "JP"
+        },
+        {
+          "id": "LHI-SUB-MITSUI-INTL",
+          "name": "國際品牌與度假物業營運",
+          "relationship": "partnership",
+          "description": "官方列出 Halekulani Okinawa、Four Seasons Hotel Tokyo at Otemachi、Bulgari Hotel Tokyo、AMANEMU 等合作物業；Shima Resort Management 營運 AMANEMU。Haimurubushi 及 Ise-Shima Resort Management 營運其他度假物業。這些不等同三井擁有國際品牌權利。京都 HOTEL THE MITSUI 與 Luxury Collection 的關係亦屬單館合作。",
+          "brandIds": [
+            "LHI-BRD-00005",
+            "LHI-BRD-00031",
+            "LHI-BRD-00014",
+            "LHI-BRD-00046"
+          ],
+          "source": "https://www.mitsuifudosan.co.jp/english/business/organization/hotelresort/",
+          "countryCode": "JP"
         }
       ],
       "history": [
+        {
+          "year": 1984,
+          "type": "brand_launch",
+          "description": "首間 Mitsui Garden Hotel 開業，建立住宿型飯店事業。",
+          "source": "https://www.mitsuifudosan.co.jp/english/corporate/news/2022/1121_01/"
+        },
         {
           "year": 2019,
           "type": "brand_launch",
@@ -6039,6 +6117,12 @@
           "type": "brand_launch",
           "description": "11月3日 HOTEL THE MITSUI KYOTO 開幕。",
           "source": "https://www.hotelthemitsui.com/en/kyoto/about/"
+        },
+        {
+          "year": 2020,
+          "type": "brand_launch",
+          "description": "推出 sequence 生活風格飯店品牌。",
+          "source": "https://www.mitsuifudosan.co.jp/english/business/organization/hotelresort/"
         }
       ]
     },
@@ -6379,6 +6463,499 @@
             "LHI-BRD-00350"
           ],
           "source": "https://www.pphe.com/brands/arena-hotels-and-apartments"
+        }
+      ]
+    },
+    {
+      "id": "LHI-GRP-00075",
+      "name": "Seibu Prince Hotels Worldwide",
+      "zh": "西武王子酒店集團",
+      "country": "日本",
+      "countryCode": "JP",
+      "description": "西武王子為西武集團的飯店及休閒事業核心營運公司，透過日本國內 Prince 系列、海外營運公司及精選生活風格品牌拓展多層級住宿市場。2017年取得澳洲 StayWell Holdings 事業，2025年9月收購 Ace Group International 股權，使其成為子公司。官方企業介紹與最新訂房品牌頁的系列範圍略有差異；本指南保留 Policy 的待確認記載，另列會員制 Prince Vacation Club，個別獨立飯店與 Villa Prince 篩選項不重複計為連鎖品牌。單館加入 Marriott Luxury Collection 或 Autograph Collection 及其他國際品牌合作不代表西武擁有這些品牌。",
+      "source": "https://www.princehotels.com/blog/about-us/",
+      "brands": [
+        {
+          "id": "LHI-BRD-00354",
+          "name": "The Prince",
+          "tier": "奢華",
+          "category": "luxury",
+          "originalSegment": "依官方品牌及產品介紹",
+          "description": "西武王子旗艦品牌，以精緻的日式款待、完整服務與高階休閒住宿為特色，涵蓋重要城市及自然度假據點。旗下各館仍具個別設計與服務特色，與 Grand Prince Hotel、Prince Hotel 的定位分開呈現。",
+          "source": "https://www.seibuprince.com/brands",
+          "aliases": [],
+          "countryCode": "JP",
+          "country": "日本",
+          "categorySource": "https://www.seibuprince.com/brands",
+          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
+          "categoryCheckedAt": "2026-12-14"
+        },
+        {
+          "id": "LHI-BRD-00355",
+          "name": "Grand Prince Hotel",
+          "tier": "高端",
+          "category": "premium",
+          "originalSegment": "依官方品牌及產品介紹",
+          "description": "西武王子旗下高端完整服務型品牌，重視寬敞住宿空間、餐飲、宴會及商務活動，面向都市休閒、會議及家庭旅行需求。其產品特色是兼具舒適住宿及多用途公共設施，不同於旗艦奢華及精簡服務系列。",
+          "source": "https://www.seibuprince.com/brands",
+          "aliases": [],
+          "countryCode": "JP",
+          "country": "日本",
+          "categorySource": "https://www.seibuprince.com/brands",
+          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
+          "categoryCheckedAt": "2026-12-14"
+        },
+        {
+          "id": "LHI-BRD-00356",
+          "name": "Prince Hotel",
+          "tier": "高端",
+          "category": "premium",
+          "originalSegment": "依官方品牌及產品介紹",
+          "description": "西武王子的核心住宿品牌，源自日本飯店及休閒事業的發展，涵蓋都市飯店、山岳及海濱度假據點。品牌將日本款待傳統與各目的地的自然及文化特色結合，服務商務、休閒和家庭旅行等不同客群。",
+          "source": "https://www.seibuprince.com/brands",
+          "aliases": [],
+          "countryCode": "JP",
+          "country": "日本",
+          "categorySource": "https://www.seibuprince.com/brands",
+          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
+          "categoryCheckedAt": "2026-12-14"
+        },
+        {
+          "id": "LHI-BRD-00357",
+          "name": "Prince Smart Inn",
+          "tier": "中階",
+          "category": "midscale",
+          "originalSegment": "依官方品牌及產品介紹",
+          "description": "以智慧化、簡便與實用住宿為定位的西武王子品牌，透過數位化服務、精簡設施及便利的都市據點滿足短期旅客需求。與集團完整服務飯店分開定位，著重基本住宿品質與入住流程效率。",
+          "source": "https://www.seibuprince.com/brands",
+          "aliases": [],
+          "countryCode": "JP",
+          "country": "日本",
+          "categorySource": "https://www.seibuprince.com/brands",
+          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
+          "categoryCheckedAt": "2026-12-14"
+        },
+        {
+          "id": "LHI-BRD-00358",
+          "name": "The Prince Akatoki",
+          "tier": "奢華",
+          "category": "luxury",
+          "originalSegment": "依官方品牌及產品介紹",
+          "description": "以日本待客文化為靈感的國際奢華品牌，透過寧靜空間、精緻服務及日本美學，讓旅客在海外城市亦能體驗日式款待。由西武王子海外營運體系發展，與日本境內 The Prince 旗艦品牌具不同產品識別。",
+          "source": "https://www.seibuprince.com/brands",
+          "aliases": [],
+          "countryCode": null,
+          "country": "創立國家待確認",
+          "categorySource": "https://www.seibuprince.com/brands",
+          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
+          "categoryCheckedAt": "2026-12-14"
+        },
+        {
+          "id": "LHI-BRD-00359",
+          "name": "Park Regis by Prince",
+          "tier": "高端",
+          "category": "premium",
+          "originalSegment": "依官方品牌及產品介紹",
+          "description": "西武王子海外高端品牌，以精緻而容易親近的完整服務體驗為方向，結合當代設計、傳統酒店服務及便利地點。與 Park Regis 並列於官方品牌網絡，保留不同的產品識別。",
+          "source": "https://www.seibuprince.com/brands",
+          "aliases": [],
+          "countryCode": null,
+          "country": "創立國家待確認",
+          "categorySource": "https://www.seibuprince.com/brands",
+          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
+          "categoryCheckedAt": "2026-12-14"
+        },
+        {
+          "id": "LHI-BRD-00360",
+          "name": "Park Regis",
+          "tier": "高端",
+          "category": "premium",
+          "originalSegment": "依官方品牌及產品介紹",
+          "description": "由西武王子海外營運體系發展的高端住宿品牌，以便利的都市地點、實用設施及完整住宿服務為特色，面向商務及觀光旅客。其品牌定位與同體系的中階 Leisure Inn 及生活風格 Park Proxi 分開。",
+          "source": "https://www.seibuprince.com/brands",
+          "aliases": [],
+          "countryCode": null,
+          "country": "創立國家待確認",
+          "categorySource": "https://www.seibuprince.com/brands",
+          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
+          "categoryCheckedAt": "2026-12-14"
+        },
+        {
+          "id": "LHI-BRD-00361",
+          "name": "Park Proxi",
+          "tier": "生活風格",
+          "category": "lifestyle",
+          "originalSegment": "依官方品牌及產品介紹",
+          "description": "以機能設計、彈性空間、現代科技及街區互動為方向的生活風格住宿品牌，透過在地商家與居民的連結，使飯店成為旅客探索目的地的出發點，而非複製統一的度假村設計。",
+          "source": "https://www.seibuprince.com/brands",
+          "aliases": [],
+          "countryCode": null,
+          "country": "創立國家待確認",
+          "categorySource": "https://www.seibuprince.com/brands",
+          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
+          "categoryCheckedAt": "2026-12-14"
+        },
+        {
+          "id": "LHI-BRD-00362",
+          "name": "Leisure Inn",
+          "tier": "中階",
+          "category": "midscale",
+          "originalSegment": "依官方品牌及產品介紹",
+          "description": "西武王子海外營運體系旗下中階住宿品牌，以便利地點、舒適客房、實用設施及具合理價格的服務為特色，服務商務及休閒市場。品牌重視容易理解的住宿體驗與日常需求，不以奢華設施為主要定位。",
+          "source": "https://www.seibuprince.com/brands",
+          "aliases": [],
+          "countryCode": null,
+          "country": "創立國家待確認",
+          "categorySource": "https://www.seibuprince.com/brands",
+          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
+          "categoryCheckedAt": "2026-12-14"
+        },
+        {
+          "id": "LHI-BRD-00363",
+          "name": "Ace Hotel",
+          "tier": "生活風格",
+          "category": "lifestyle",
+          "originalSegment": "依官方品牌及產品介紹",
+          "description": "Ace Hotel 於1999年在美國西雅圖創立，透過藝術、音樂、設計及公共空間與所在街區建立連結，形成精品生活風格住宿識別。2025年9月西武王子取得其營運企業 Ace Group International 的股權，使其成為集團子公司；品牌仍維持自身識別，目前官網明示不參與 Seibu Prince Global Rewards。",
+          "source": "https://www.princehotels.co.jp/press/250916_01/",
+          "aliases": [],
+          "countryCode": "US",
+          "country": "美國",
+          "categorySource": "https://www.princehotels.co.jp/press/250916_01/",
+          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
+          "categoryCheckedAt": "2026-12-14"
+        },
+        {
+          "id": "LHI-BRD-00364",
+          "name": "Prince Vacation Club",
+          "tier": "特殊住宿類型",
+          "category": "special",
+          "originalSegment": "依官方品牌及產品介紹",
+          "description": "西武王子旗下會員制度假酒店計畫，以定期度假及會員住宿權益為核心，與一般飯店自由預訂及品牌授權模式有所不同。其會員據點及住宿權利不直接視為新增奢華飯店，仍依個別物業的實際產品及開幕證據判斷。",
+          "source": "https://www.seibuprince.com/brands",
+          "aliases": [],
+          "countryCode": "JP",
+          "country": "日本",
+          "categorySource": "https://www.seibuprince.com/brands",
+          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
+          "categoryCheckedAt": "2026-12-14"
+        },
+        {
+          "id": "LHI-BRD-00365",
+          "name": "Policy",
+          "tier": "定位待確認",
+          "category": "other",
+          "originalSegment": "依官方品牌及產品介紹",
+          "description": "西武王子官方公司介紹仍列 Policy 為海外營運體系品牌，但目前品牌訂房總覽未明確呈現其可預訂物業。保留官方企業品牌記載，實際營運狀態、品牌定位及創立地待進一步查證，不據此判定已有營業飯店或品牌已停止發展。",
+          "source": "https://www.princehotels.com/blog/about-us/",
+          "aliases": [],
+          "countryCode": null,
+          "country": "創立國家待確認",
+          "categorySource": "https://www.princehotels.com/blog/about-us/",
+          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
+          "categoryCheckedAt": "2026-12-14"
+        }
+      ],
+      "history": [
+        {
+          "year": 2017,
+          "type": "acquisition",
+          "description": "取得澳洲 StayWell Holdings 事業，建立海外營運基礎。",
+          "source": "https://www.princehotels.co.jp/press/250916_01/"
+        },
+        {
+          "year": 2025,
+          "type": "acquisition",
+          "description": "9月取得 Ace Group International 股權，成為西武王子子公司。",
+          "source": "https://www.princehotels.co.jp/press/251002_03/"
+        }
+      ],
+      "subgroups": [
+        {
+          "id": "LHI-SUB-SEIBU-AP",
+          "name": "Seibu Prince Hotels Worldwide Asia Pacific",
+          "relationship": "subsidiary",
+          "description": "原 StayWell Holdings，負責海外品牌拓展；Policy 仍列於公司介紹，現行實際營運待確認。",
+          "brandIds": [
+            "LHI-BRD-00358",
+            "LHI-BRD-00359",
+            "LHI-BRD-00360",
+            "LHI-BRD-00361",
+            "LHI-BRD-00362",
+            "LHI-BRD-00365"
+          ],
+          "source": "https://www.princehotels.co.jp/press/251002_03/",
+          "countryCode": "AU"
+        },
+        {
+          "id": "LHI-SUB-SEIBU-ACE",
+          "name": "Ace Group International",
+          "relationship": "subsidiary",
+          "description": "2025年9月納入集團，保留獨立品牌識別；不推定持股100%。",
+          "brandIds": [
+            "LHI-BRD-00363"
+          ],
+          "source": "https://www.princehotels.co.jp/press/251002_03/",
+          "countryCode": "US"
+        },
+        {
+          "id": "LHI-SUB-SEIBU-MARRIOTT",
+          "name": "Marriott 單館品牌合作",
+          "relationship": "partnership",
+          "description": "The Prince Gallery Tokyo Kioicho 加入 Luxury Collection，The Prince Sakura Tower Tokyo 加入 Autograph Collection；均不代表西武持有萬豪品牌權利。",
+          "brandIds": [
+            "LHI-BRD-00046",
+            "LHI-BRD-00136"
+          ],
+          "source": "https://www.princehotels.com/brand/the-prince/",
+          "countryCode": "US"
+        }
+      ]
+    },
+    {
+      "id": "LHI-GRP-00076",
+      "name": "Tokyu Hotels & Resorts",
+      "zh": "東急酒店及度假村",
+      "country": "日本",
+      "countryCode": "JP",
+      "description": "東急酒店事業源於1960年銀座東急酒店開業，2023年東急集團重整酒店及度假村營運體系，形成東急酒店及度假村公司。品牌涵蓋完整服務型都市酒店、度假住宿、中階旅宿、生活風格與酒店式公寓、會員制住宿。The Capitol Hotel Tokyu 為旗艦單館，BELLUSTAR TOKYO、HOTEL GROOVE SHINJUKU、THE HOTEL HIGASHIYAMA 等屬具個別識別的酒店，不另計為連鎖品牌。部分物業與 Pan Pacific Hotels Group 合作。2026年宣布加入 Global Hotel Alliance，會員計畫預定2027年4月先行、9月正式整合；不屬企業收購。東急不動產及其他同名企業的資產與營運關係另行判斷。",
+      "source": "https://www.tokyuhotels.co.jp/en/company/corporate/index.html",
+      "brands": [
+        {
+          "id": "LHI-BRD-00366",
+          "name": "Tokyu Hotel",
+          "tier": "高端",
+          "category": "premium",
+          "originalSegment": "依官方品牌及產品介紹",
+          "description": "東急酒店旗下完整服務型品牌，承襲日本都市酒店與接待事業的傳統，透過餐飲、宴會及住宿服務回應商務與休閒需求。與東急 REI 的精簡住宿、Excel Hotel Tokyu 的便利都市定位分開呈現，並保留各地物業特色。",
+          "source": "https://www.tokyuhotels.co.jp/hotel/index.html",
+          "aliases": [],
+          "countryCode": "JP",
+          "country": "日本",
+          "categorySource": "https://www.tokyuhotels.co.jp/hotel/index.html",
+          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
+          "categoryCheckedAt": "2026-12-14"
+        },
+        {
+          "id": "LHI-BRD-00367",
+          "name": "Tokyu Resort Hotel",
+          "tier": "高端",
+          "category": "premium",
+          "originalSegment": "依官方品牌及產品介紹",
+          "description": "東急酒店旗下度假住宿系列，以自然景觀、休閒活動及地方飲食文化為核心，將住宿與各目的地的季節性體驗相互結合。品牌著重度假需求與舒適服務，實際設施依個別山岳、海濱及其他度假物業而異。",
+          "source": "https://www.tokyuhotels.co.jp/hotel/index.html",
+          "aliases": [],
+          "countryCode": "JP",
+          "country": "日本",
+          "categorySource": "https://www.tokyuhotels.co.jp/hotel/index.html",
+          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
+          "categoryCheckedAt": "2026-12-14"
+        },
+        {
+          "id": "LHI-BRD-00368",
+          "name": "Excel Hotel Tokyu",
+          "tier": "高端",
+          "category": "premium",
+          "originalSegment": "依官方品牌及產品介紹",
+          "description": "東急旗下以都市便利性及舒適完整住宿為主的品牌，透過交通便捷的據點、實用客房及餐飲服務滿足商務、休閒及轉乘旅客。品牌介於旗艦型高端飯店與更精簡的住宿系列之間，保留各館所在區域特色。",
+          "source": "https://www.tokyuhotels.co.jp/hotel/index.html",
+          "aliases": [],
+          "countryCode": "JP",
+          "country": "日本",
+          "categorySource": "https://www.tokyuhotels.co.jp/hotel/index.html",
+          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
+          "categoryCheckedAt": "2026-12-14"
+        },
+        {
+          "id": "LHI-BRD-00369",
+          "name": "Tokyu REI Hotel",
+          "tier": "中階",
+          "category": "midscale",
+          "originalSegment": "依官方品牌及產品介紹",
+          "description": "東急酒店旗下著重日常住宿及實用服務的品牌，以交通便利、舒適客房及友善接待回應都市商務和休閒需求。其產品定位與集團旗艦酒店及自然度假系列不同，強調基本服務的可靠性與住宿效率。",
+          "source": "https://www.tokyuhotels.co.jp/hotel/index.html",
+          "aliases": [],
+          "countryCode": "JP",
+          "country": "日本",
+          "categorySource": "https://www.tokyuhotels.co.jp/hotel/index.html",
+          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
+          "categoryCheckedAt": "2026-12-14"
+        },
+        {
+          "id": "LHI-BRD-00370",
+          "name": "STREAM HOTEL",
+          "tier": "生活風格",
+          "category": "lifestyle",
+          "originalSegment": "依官方品牌及產品介紹",
+          "description": "東急酒店於2023年公布的生活風格品牌方向，以城市流動、地方文化與人際交流為主題，透過具設計特色的住宿和公共空間連結所在街區。屬可拓展的系列品牌，與集團單館型 Distinctive Selection 物業分開理解。",
+          "source": "https://www.tokyuhotels.co.jp/hotel/index.html",
+          "aliases": [],
+          "countryCode": "JP",
+          "country": "日本",
+          "categorySource": "https://www.tokyuhotels.co.jp/hotel/index.html",
+          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
+          "categoryCheckedAt": "2026-12-14"
+        },
+        {
+          "id": "LHI-BRD-00371",
+          "name": "STORYLINE",
+          "tier": "特殊住宿類型",
+          "category": "special",
+          "originalSegment": "依官方品牌及產品介紹",
+          "description": "東急酒店旗下酒店式公寓品牌，以彈性居住空間、度假體驗及較長停留需求為方向，將住宅式使用便利性與住宿服務結合。可預訂旅宿與住宅銷售或會籍產品須分開判斷，不因品牌列入百科而自動納入奢華開幕清單。",
+          "source": "https://www.tokyuhotels.co.jp/hotel/index.html",
+          "aliases": [],
+          "countryCode": "JP",
+          "country": "日本",
+          "categorySource": "https://www.tokyuhotels.co.jp/hotel/index.html",
+          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
+          "categoryCheckedAt": "2026-12-14"
+        },
+        {
+          "id": "LHI-BRD-00372",
+          "name": "Tokyu Vacations",
+          "tier": "特殊住宿類型",
+          "category": "special",
+          "originalSegment": "依官方品牌及產品介紹",
+          "description": "東急的會員制停留型度假住宿系列，透過會員權益與不同目的地的住宿空間提供定期休閒體驗。其經營模式與一般飯店訂房有所不同，個別度假住宅及會員據點不直接計為新建飯店，也不屬已公布的東急 GHA 會員整合範圍。",
+          "source": "https://www.tokyuhotels.co.jp/information/139092/index.html",
+          "aliases": [],
+          "countryCode": "JP",
+          "country": "日本",
+          "categorySource": "https://www.tokyuhotels.co.jp/information/139092/index.html",
+          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
+          "categoryCheckedAt": "2026-12-14"
+        }
+      ],
+      "history": [
+        {
+          "year": 1960,
+          "type": "brand_launch",
+          "description": "銀座東急酒店開業，為東急酒店事業的歷史起點。",
+          "source": "https://www.tokyuhotels.co.jp/en/company/corporate/index.html"
+        },
+        {
+          "year": 2023,
+          "type": "restructuring",
+          "description": "酒店及度假村子公司重整，建立現行營運體系。",
+          "source": "https://www.tokyuhotels.co.jp/en/company/corporate/index.html"
+        },
+        {
+          "year": 2026,
+          "type": "partnership",
+          "description": "宣布加入 GHA，TOKYU HOTELS DISCOVERY 預定2027年4月先行、9月正式啟動。",
+          "source": "https://www.tokyuhotels.co.jp/information/139092/index.html"
+        }
+      ],
+      "subgroups": [
+        {
+          "id": "LHI-SUB-TOKYU-GHA",
+          "name": "Global Hotel Alliance",
+          "relationship": "partnership",
+          "description": "2027年分階段接入會員計畫；東急 Vacations 及部分合作飯店不在計畫範圍。",
+          "brandIds": [
+            "LHI-BRD-00366",
+            "LHI-BRD-00367",
+            "LHI-BRD-00368",
+            "LHI-BRD-00369",
+            "LHI-BRD-00370",
+            "LHI-BRD-00371"
+          ],
+          "source": "https://www.tokyuhotels.co.jp/information/139092/index.html",
+          "countryCode": null
+        },
+        {
+          "id": "LHI-SUB-TOKYU-PANPACIFIC",
+          "name": "Pan Pacific Hotels Group 單館合作",
+          "relationship": "partnership",
+          "description": "BELLUSTAR TOKYO 與 THE HOTEL HIGASHIYAMA 為 Pan Pacific 合作飯店，HOTEL GROOVE SHINJUKU 為 PARKROYAL 合作飯店；其會員權益屬 Pan Pacific DISCOVERY，非東急擁有相關國際品牌。",
+          "brandIds": [],
+          "source": "https://www.tokyuhotels.co.jp/information/139092/index.html",
+          "countryCode": "SG"
+        }
+      ]
+    },
+    {
+      "id": "LHI-GRP-00077",
+      "name": "Mori Trust Group",
+      "zh": "森信託集團",
+      "country": "日本",
+      "countryCode": "JP",
+      "description": "森信託為日本不動產開發企業，集團歷史追溯至1951年，1973年創辦法人會員制度假事業及酒店營運公司，後續發展自有 Laforet Hotels & Resorts 與翠 SUI。2000年代起透過國際飯店品牌引進及合作提升城市複合開發及度假物業價值，涵蓋 EDITION、Luxury Collection、Marriott、Conrad、Shangri-La 等合作據點。自有品牌、飯店資產、國際管理或授權合約必須分別理解。森信託與森大廈（Mori Building）為不同企業，不因共同歷史背景而合併計算。",
+      "source": "https://www.mori-trust.co.jp/business/hotel/",
+      "brands": [
+        {
+          "id": "LHI-BRD-00373",
+          "name": "Laforet Hotels & Resorts",
+          "tier": "高端",
+          "category": "premium",
+          "originalSegment": "依官方品牌及產品介紹",
+          "description": "森信託旗下自有度假住宿品牌，承襲1973年創辦的法人會員制度假事業，將休閒住宿、自然環境及地方體驗相結合。旗下度假村面向企業會員、家庭及一般旅客等不同需求，與國際品牌合作營運的飯店分開識別。",
+          "source": "https://www.mori-trust.co.jp/business/hotel/",
+          "aliases": [],
+          "countryCode": "JP",
+          "country": "日本",
+          "categorySource": "https://www.mori-trust.co.jp/business/hotel/",
+          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
+          "categoryCheckedAt": "2026-12-14"
+        },
+        {
+          "id": "LHI-BRD-00374",
+          "name": "SUI",
+          "tier": "奢華",
+          "category": "luxury",
+          "originalSegment": "依官方品牌及產品介紹",
+          "description": "翠 SUI 為森信託自主建立的奢華旅宿品牌，於2017年正式公布，以日本各地的自然、獨特文化及療癒體驗為核心，重視在地美學與精緻款待。部分物業以 SUI 與 Marriott Luxury Collection 雙品牌方式發展，合作不代表森信託持有萬豪品牌。",
+          "source": "https://www.mori-trust.co.jp/business/hotel/list/",
+          "aliases": [],
+          "countryCode": "JP",
+          "country": "日本",
+          "categorySource": "https://www.mori-trust.co.jp/business/hotel/list/",
+          "categoryBasis": "本站依官方產品定位編輯分類，非星級認定",
+          "categoryCheckedAt": "2026-12-14"
+        }
+      ],
+      "history": [
+        {
+          "year": 1973,
+          "type": "founding",
+          "description": "成立酒店營運事業並創辦法人會員制 Laforet Club。",
+          "source": "https://www.mori-trust.co.jp/corporate/chronicle/"
+        },
+        {
+          "year": 2017,
+          "type": "brand_launch",
+          "description": "宣布建立翠 SUI 酒店品牌，並以雙品牌方式發展部分奢華物業。",
+          "source": "https://www.mori-trust.co.jp/business/hotel/list/"
+        }
+      ],
+      "subgroups": [
+        {
+          "id": "LHI-SUB-MORITRUST-HOTELS",
+          "name": "Mori Trust Hotels & Resorts",
+          "relationship": "subsidiary",
+          "description": "集團核心酒店營運企業，負責自有品牌及國際合作飯店。",
+          "brandIds": [
+            "LHI-BRD-00373",
+            "LHI-BRD-00374"
+          ],
+          "source": "https://www.mori-trust.co.jp/business/hotel/",
+          "countryCode": "JP"
+        },
+        {
+          "id": "LHI-SUB-MORITRUST-INTL",
+          "name": "國際飯店品牌合作",
+          "relationship": "partnership",
+          "description": "官方列有 EDITION、Luxury Collection、Marriott、Conrad、Shangri-La 等合作物業；各館權利及產權獨立判斷。",
+          "brandIds": [
+            "LHI-BRD-00025",
+            "LHI-BRD-00046",
+            "LHI-BRD-00112",
+            "LHI-BRD-00022",
+            "LHI-BRD-00273"
+          ],
+          "source": "https://www.mori-trust.co.jp/business/hotel/list/",
+          "countryCode": "JP"
         }
       ]
     }
