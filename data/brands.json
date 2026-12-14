@@ -760,7 +760,7 @@
         {
           "id": "LHI-BRD-00155",
           "name": "Orient Express",
-          "tier": "奢華（奢華旅宿）",
+          "tier": "頂級奢華（奢華旅宿）",
           "category": "luxury",
           "originalSegment": "Luxury & Lifestyle",
           "description": "東方快車承襲十九世紀歐洲跨國鐵路旅行的歷史，現代品牌將其旅行文化延伸至奢華飯店，透過歷史宮殿修復、藝術及工藝設計重新呈現經典旅程的文化意象。本站僅追蹤其住宿項目，不收錄列車與遊艇開幕情報。",
@@ -774,15 +774,19 @@
           "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "chainScaleAsOf": "2026-02",
           "chainScaleScope": "品牌整體",
-          "positioningSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "positioningSource": "https://press.accor.com/raffles-and-orient-express-strengthen-top-tier-team-with-significant-leadership-appointments/?lang=eng",
           "positioningSupportingSources": [
-            "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf",
-            "https://group.accor.com/en/brands-and-experiences/our-hotel-brands"
+            "https://press.accor.com/raffles-and-orient-express-strengthen-top-tier-team-with-significant-leadership-appointments/?lang=eng",
+            "https://group.accor.com/en/brands-and-experiences/our-hotel-brands",
+            "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+            "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf"
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
-          "categoryBasis": "CoStar STR 2026年2月品牌級距，主要依全球平均每日房價；官方產品定位及住宿類型獨立記錄。非個別飯店星級或服務評等。",
+          "categoryBasis": "本站頂級奢華編輯分類依品牌級官方或具名主管資料；STR、原市場定位及住宿型態獨立保留。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "雅高2023年公告明示兩品牌屬ultra-luxury；本站僅計飯店及住宿，不計列車或遊艇；STR Luxury保留。",
+          "editorialMarketTier": "Ultra Luxury",
+          "editorialMarketEvidence": "官方母集團品牌級明示"
         },
         {
           "id": "LHI-BRD-00167",
@@ -868,7 +872,7 @@
         {
           "id": "LHI-BRD-00063",
           "name": "Raffles",
-          "tier": "奢華（完整服務型）",
+          "tier": "頂級奢華（完整服務型）",
           "category": "luxury",
           "originalSegment": "Luxury & Lifestyle",
           "description": "萊佛士（Raffles）始於1887年的新加坡，由 Sarkies 兄弟開創，逐步形成結合歷史建築、文學文化與個人化管家服務的奢華待客傳統。1990年代由新加坡拓展至其他亞洲目的地，後續延伸至歐洲及全球城市與度假市場。品牌重視所在地的藝術、文化及旅宿歷史，既經營歷史地標，也發展具有地方特色的新建飯店，而非要求各館複製旗艦的建築風格。2016年隨 FRHI 納入雅高集團。",
@@ -883,14 +887,20 @@
           "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "chainScaleAsOf": "2026-02",
           "chainScaleScope": "品牌整體",
-          "positioningSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "positioningSource": "https://press.accor.com/raffles-and-orient-express-strengthen-top-tier-team-with-significant-leadership-appointments/?lang=eng",
           "positioningSupportingSources": [
+            "https://press.accor.com/raffles-and-orient-express-strengthen-top-tier-team-with-significant-leadership-appointments/?lang=eng",
+            "https://www.raffles.com/about",
+            "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/raffles",
+            "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
             "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf",
             "https://group.accor.com/en/brands-and-experiences/our-hotel-brands"
           ],
-          "categoryBasis": "CoStar STR 2026年2月品牌級距，主要依全球平均每日房價；官方產品定位及住宿類型獨立記錄。非個別飯店星級或服務評等。",
+          "categoryBasis": "本站頂級奢華編輯分類依品牌級官方或具名主管資料；STR、原市場定位及住宿型態獨立保留。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "雅高2023年領導團隊公告明示Raffles與Orient Express均為ultra-luxury品牌，品牌歷史頁亦支持。STR Luxury保留。",
+          "editorialMarketTier": "Ultra Luxury",
+          "editorialMarketEvidence": "官方母集團品牌級明示"
         },
         {
           "id": "LHI-BRD-00168",
@@ -1414,7 +1424,7 @@
         {
           "id": "LHI-BRD-00010",
           "name": "Auberge",
-          "tier": "奢華（精選飯店及度假村）",
+          "tier": "頂級奢華（精選飯店及度假村）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "奧貝格旗下匯集各具特色的奢華飯店與度假旅宿，二〇二五年更新品牌名稱以呈現其從度假住宿延伸至城市文化旅宿的發展。各館保有個別名稱與所在地特色，旅客可依不同目的地選擇住宿體驗。",
@@ -1425,20 +1435,25 @@
           ],
           "countryCode": null,
           "country": "創立國家待確認",
-          "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
+          "categoryBasis": "本站頂級奢華編輯分類依品牌級官方或具名主管資料；STR、原市場定位及住宿型態獨立保留。",
           "marketPosition": "Luxury",
           "accommodationType": "保留各館個性的奢華飯店及度假村",
           "chainScale": "Luxury",
           "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "chainScaleAsOf": "2026-02",
           "chainScaleScope": "品牌整體",
-          "positioningSource": "https://auberge.com/faqs/",
+          "positioningSource": "https://ny.itsfound.com/p/on-brand",
           "positioningSupportingSources": [
+            "https://ny.itsfound.com/p/on-brand",
+            "https://auberge.com/press/introducing-auberge-collection/",
+            "https://tophotel.news/auberge-resorts-nabs-former-four-seasons-global-president/",
             "https://auberge.com/faqs/"
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "STR名稱Auberge Collection，僅飯店品牌範圍。"
+          "positioningNote": "2025-03-07品牌資深副總裁Callie Stanton訪談明示整體旅宿組合為ultra-luxury；2025-09-29品牌更名公告使用Luxury，保留原市場定位，本站另列頂級奢華。STR Luxury限飯店組合。",
+          "editorialMarketTier": "Ultra Luxury",
+          "editorialMarketEvidence": "品牌主管具名訪談及產業媒體"
         }
       ],
       "history": [
@@ -1480,11 +1495,14 @@
           "chainScaleScope": "Belmond Hotels（僅飯店）",
           "positioningSource": "https://www.belmond.com/en/about",
           "positioningSupportingSources": [
-            "https://www.belmond.com/en/about"
+            "https://www.belmond.com/en/about",
+            "https://www.lvmh.com/en/our-maisons/other-activities/belmond",
+            "https://www.belmond.com/en/hotels",
+            "https://www.luxuryhospitalitylibrary.com/brands/belmond/"
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "STR Belmond Hotels僅指飯店，不包含列車與河輪。"
+          "positioningNote": "LVMH官方以Slow Luxury描述品牌，Belmond官方列奢華飯店、列車與河輪；第三方分類為頂級奢華，但本輪尚未取得足夠品牌級一手明示。保留Luxury；STR僅限Belmond Hotels，不包含列車或河輪。"
         }
       ],
       "history": [
@@ -1652,7 +1670,7 @@
       "zh": "",
       "country": "加拿大",
       "countryCode": "CA",
-      "description": "四季酒店由加拿大建築背景的 Isadore Sharp 於1960年創立，1961年在多倫多開設首間汽車旅館。1970年代藉倫敦飯店確立奢華服務方向，1980年代逐步由持有及營運飯店轉向專業管理，並拓展結合住宅的開發案。2007年完成私有化，2022年 Cascade Investment 取得多數股權；依2026年官方公告，其他股東包括 Kingdom Holding Company 及創辦人透過 Triples Holdings 持有的權益。集團以個人化服務及相互尊重的企業文化為核心，業務涵蓋城市酒店、度假村與品牌住宅，透過與物業業主合作拓展市場。品牌管理權與飯店資產所有權並不相同。",
+      "description": "四季酒店由加拿大建築背景的 Isadore Sharp 於1960年創立，1961年在多倫多開設首間汽車旅館。1970年代藉倫敦飯店確立奢華服務方向，1980年代逐步由持有及營運飯店轉向專業管理，並拓展結合住宅的開發案。2007年完成私有化，2022年 Cascade Investment 取得多數股權；依2026年官方公告，其他股東包括 Kingdom Holding Company 及創辦人透過 Triples Holdings 持有的權益。集團以個人化服務及相互尊重的企業文化為核心，業務涵蓋城市酒店、度假村與品牌住宅，透過與物業業主合作拓展市場。品牌管理權與飯店資產所有權並不相同。2026年12月8日，Kingdom Holding再出售4.275%股權予Cascade關聯企業，其持股降至20.1%（依12月9日公告轉述及財經報導；交易所原頁待直接複核）。",
       "source": "https://www.fourseasons.com/about_four_seasons/four_seasons_history/",
       "brands": [
         {
@@ -1678,11 +1696,12 @@
             "https://www.fourseasons.com/about_four_seasons/",
             "https://press.fourseasons.com/news-releases/2026/strategic-growth-and-expansion/",
             "https://www.semafor.com/article/11/21/2025/a-man-for-four-seasons-alejandro-reynals-intentional-growth-plan",
-            "https://umbrex.com/resources/global-hotel-brand-guide/four-seasons/"
+            "https://umbrex.com/resources/global-hotel-brand-guide/four-seasons/",
+            "https://www.prnewswire.com/news-releases/four-seasons-marks-65-years-with-a-clear-vision-for-long-term-growth-302671448.html"
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方2026年成長策略與企業資料維持Luxury；業界資料同時提及luxury與ultra-luxury，尚不足以按現行標準確認全品牌單一頂級奢華定位。暫保留Luxury，非服務水準判定；STR不含遊艇、私人飛機或純住宅。"
+          "positioningNote": "官方2026年品牌及成長策略仍使用Luxury；2025年執行長訪談報導指出維持單一品牌而非增設ultra-luxury子類。這不等同排除頂級市場，惟本輪無更明確全品牌級證據，暫保留Luxury。STR不含遊艇、私人飛機及純住宅。"
         }
       ],
       "history": [
@@ -1710,6 +1729,17 @@
           "type": "acquisition",
           "description": "Cascade Investment 關聯企業完成收購額外23.75%股權，交易後持股71.25%；Kingdom Holding 關聯企業保留23.75%。此為交易當時比例。",
           "source": "https://kingdomhotels.com/investor-relations/kingdom-holding-companys-affiliate-completes-sale-of-23-75-ownership-in-four-seasons-hotels-and-resorts-to-its-long-time-strategic-partner-an-affiliate-of-cascade-investment/"
+        },
+        {
+          "year": 2026,
+          "date": "2026-12-08",
+          "type": "divestiture",
+          "description": "Kingdom Holding旗下公司完成向Cascade Investment關聯企業出售Four Seasons Holdings 4.275%股權，現金對價約4.696億美元，Kingdom持股由24.375%降至20.1%。交易於12月8日簽署並完成，12月9日公告。此為營運公司股權交易，非飯店資產或品牌轉換；交易所原公告目前無法直接讀取，依公告轉述與金融時報交叉確認。",
+          "source": "https://english.ajel.sa/business/auz6ogkcz",
+          "supportingSources": [
+            "https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news/issuer-announcements/issuer-announcements-details/?anCat=1&anId=99691&cs=4280&locale=en",
+            "https://www.ft.com/content/20e9977d-65ca-4691-962a-cb6efdfae8c1"
+          ]
         }
       ]
     },
@@ -7465,11 +7495,14 @@
           "chainScaleScope": "品牌整體",
           "positioningSource": "https://www.oberoihotels.com/en/about-us/",
           "positioningSupportingSources": [
-            "https://www.oberoihotels.com/en/about-us/"
+            "https://www.oberoihotels.com/en/about-us/",
+            "https://www.eihltd.com/about/",
+            "https://www.oberoihotels.com/our-story/",
+            "https://umbrex.com/resources/global-hotel-brand-guide/oberoi-hotels-resorts/"
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "與同集團Trident分開。"
+          "positioningNote": "上市營運公司EIH明確將Oberoi定位Luxury，Trident另列五星品牌；部分Oberoi據點被描述為頂級奢華，尚不延伸至全品牌。STR Luxury保留。"
         },
         {
           "id": "LHI-BRD-00269",
@@ -8870,12 +8903,16 @@
           "chainScaleScope": null,
           "positioningSource": "https://lovgroup.com/en/hotel/",
           "positioningSupportingSources": [
-            "https://lovgroup.com/en/hotel/"
+            "https://lovgroup.com/en/hotel/",
+            "https://airelles.com/en",
+            "https://airelles.com/en/iconic-destinations",
+            "https://airelles.com/en/legal-information-and-credits",
+            "https://www.luxuryhospitalitylibrary.com/brands/airelles/"
           ],
           "categorySource": "https://lovgroup.com/en/hotel/",
           "categoryCheckedAt": "2026-12-14",
           "categoryBasis": "官方產品資料核對，未建立獨立STR級距；品牌定位依官方文字或保留編輯判定。",
-          "positioningNote": "官方強調奢華與環境責任；不推定獨立STR級距。"
+          "positioningNote": "官方以奢華精選旅宿、Palace及五星物業定位；第三方分類頂級奢華，但個別法國Palace稱號不等於全品牌市場等級。本輪保留Luxury，未確認獨立STR。"
         }
       ],
       "history": [
@@ -9226,12 +9263,14 @@
           "chainScaleScope": null,
           "positioningSource": "https://www.michelreybierhospitality.com/",
           "positioningSupportingSources": [
-            "https://www.michelreybierhospitality.com/"
+            "https://www.michelreybierhospitality.com/",
+            "https://www.lareserve.com/",
+            "https://lvxvry.ca/library/lhl-023-la-reserve-hotels.html"
           ],
           "categorySource": "https://www.michelreybierhospitality.com/",
           "categoryCheckedAt": "2026-12-14",
           "categoryBasis": "官方產品資料核對；未建立獨立STR級距，依官方文字或保留／調整編輯判定；證據限制見備註。",
-          "positioningNote": "集團官網呈現奢華定位及La Réserve各館，私人宅邸與酒店分列；不涵蓋集團所有其他品牌。"
+          "positioningNote": "官網確認四間同名飯店與私宅產品；第三方資料列頂級奢華，尚欠品牌級一手明示。保留Luxury，不涵蓋Michel Reybier其他品牌及純住宅。"
         }
       ],
       "history": [
