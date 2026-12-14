@@ -320,13 +320,16 @@
         {
           "id": "LHI-BRD-00186",
           "name": "NEQTA",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "中階",
+          "category": "midscale",
           "originalSegment": "Premium, Midscale & Economy",
           "description": "雅高現有品牌資料列出的住宿品牌，需進一步釐清其與地方營運企業的合作方式及市場定位。百科保留品牌識別與既有目錄來源，待取得正式品牌歷史及實際飯店服務資料後，再補充可供旅客參考的客觀介紹。",
           "source": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categorySource": "https://www.labbrand.com/news/lab-news/labbrand-facilitated-development-of-new-hotel-brand-neqta-for-frhi-golden-land-group.html",
+          "categoryBasis": "品牌共同創建方描述中國生活風格商務旅宿；中階為本站暫定，另參考Skift中高階定位。；本站編輯分類，非官方星級。",
+          "categoryCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00182",
@@ -677,13 +680,16 @@
         {
           "id": "LHI-BRD-00077",
           "name": "The Hari",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "奢華",
+          "category": "luxury",
           "originalSegment": "",
           "description": "哈里酒店是哈里萊拉集團的住宿系列，二〇二六年八月公布三間飯店加入洲際旗下雋選集合的合作協議。各館實際加入時間與品牌安排仍須依個別官方公告確認，不將簽約日期視為所有飯店已完成品牌轉換。",
           "source": "https://www.harilela.com/about-us/company-information/",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categorySource": "https://www.thehari.com/london/",
+          "categoryBasis": "官方自稱五星奢華精品飯店。；本站編輯分類，非官方星級。",
+          "categoryCheckedAt": "2026-12-14"
         }
       ]
     },
@@ -1074,13 +1080,16 @@
         {
           "id": "LHI-BRD-00216",
           "name": "Destination by Hyatt",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "高端",
+          "category": "premium",
           "originalSegment": "Classics",
           "description": "以具地方特色的獨立飯店及度假旅宿為核心的凱悅住宿集合，成員保留自身歷史、名稱及目的地識別。旗下住宿可能包含都市精品飯店、自然度假村或其他旅宿形式，實際設施及營運關係須依各館資料判定。",
           "source": "https://newsroom.hyatt.com/EssentialsGrowth2026",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categorySource": "https://newsroom.hyatt.com/Destination-by-Hyatt-brand-information",
+          "categoryBasis": "官方定位橫跨高端至奢華，本站採高端分類。；本站編輯分類，非官方星級。",
+          "categoryCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00200",
@@ -2735,13 +2744,16 @@
         {
           "id": "LHI-BRD-00239",
           "name": "Radisson Individuals",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "高端",
+          "category": "premium",
           "originalSegment": "",
           "description": "麗笙旗下供具獨立識別的飯店加入共同住宿網絡的集合品牌，各館可以保留自身名稱、設計及地方文化特色。透過品牌行銷與住宿服務標準建立合作關係，不代表每間成員飯店皆由麗笙直接持有或屬於新建旅宿。",
           "source": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categorySource": "https://www.radissonhotels.com/en-us/corporate/media/press-releases/Radisson-Individuals-brand-celebrates-100th-property-milestone-and-now-offers-even-more-opportunities-for-guests-and-owners",
+          "categoryBasis": "官方橫跨中高階至高端，本站採高端分類。；本站編輯分類，非官方星級。",
+          "categoryCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00238",
@@ -2836,24 +2848,30 @@
         {
           "id": "LHI-BRD-00251",
           "name": "SOCIO",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "生活風格",
+          "category": "lifestyle",
           "originalSegment": "",
-          "description": "現有集團品牌資料列出的住宿概念，品牌名稱及營運體系已納入候選百科資料。其正式發表歷史、實際旅宿形式與目標客群仍須官方品牌說明確認，不能單憑名稱推定住宿價格、星級、設計特色或開幕追蹤資格。",
+          "description": "The Lux Collective旗下都市商務與生活風格住宿品牌，以城市文化、社交交流及彈性工作休閒需求為核心。首館規劃於模里西斯Tribeca Central，品牌亦公布阿曼據點；個別飯店開幕日期依正式公告確認。",
           "source": "https://www.sociohotels.com/",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categorySource": "https://tribecacentral.com/stay.html",
+          "categoryBasis": "首館開發方明確定位為都市商務與生活風格飯店。；本站編輯分類，非官方星級。",
+          "categoryCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00250",
           "name": "Tamassa",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "特殊住宿類型",
+          "category": "special",
           "originalSegment": "",
           "description": "以輕鬆活潑的海島度假體驗為特色的住宿品牌，主要面向家庭、朋友及一般休閒旅客。度假村透過自然景觀、餐飲與共享活動空間提供住宿選擇，與集團著重私密及個人化服務的奢華品牌形成不同度假定位。",
           "source": "https://www.tamassaresort.com/",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categorySource": "https://www.tamassaresorts.com/en/mauritius/hotel/bel-ombre",
+          "categoryBasis": "官方提供全包式度假產品。；本站編輯分類，非官方星級。",
+          "categoryCheckedAt": "2026-12-14"
         }
       ]
     },
@@ -2869,13 +2887,16 @@
         {
           "id": "LHI-BRD-00260",
           "name": "GENTLE",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "生活風格",
+          "category": "lifestyle",
           "originalSegment": "",
-          "description": "日本旅宿企業發展的新住宿品牌，與既有精品飯店事業共同構成集團住宿體系。品牌的個別開發案仍需依正式公告確認設計、服務與市場定位，百科先保留其品牌背景及營運關聯，不因品牌新設而自動收錄所有開幕案。",
+          "description": "日本T&G在TRUNK之後推出的生活風格酒店品牌，以感官探索與安靜休憩之間的平衡為住宿設計核心。首館THE GENTLE KAMAKURA於2026年12月8日開放預訂，官方預定2027年2月28日試營運、4月17日正式開幕。",
           "source": "https://www.tgn.co.jp/news/post/582/",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categorySource": "https://www.tgn.co.jp/news/post/603/",
+          "categoryBasis": "官方2026年12月8日新聞稿明確稱生活風格酒店。；本站編輯分類，非官方星級。",
+          "categoryCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00083",
@@ -3305,24 +3326,30 @@
         {
           "id": "LHI-BRD-00317",
           "name": "Clarks",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "特殊住宿類型",
+          "category": "special",
           "originalSegment": "",
           "description": "印度酒店公司與克拉克斯集團建立策略合作，將合作酒店逐步接入其銷售及分銷網絡。印度酒店公司的開發資料亦列出克拉克斯名稱；此項合作涉及品牌及通路整合，但不應據此推定所有酒店均由印度酒店公司持有。",
           "source": "https://www.tata.com/business/the-indian-hotels-company-taj-group",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categorySource": "https://www.ihcltata.com/press-room/ihcl-enters-into-sales-marketing-and-distribution-agreement-for-the-storied-clarks-brand",
+          "categoryBasis": "合作與分銷集合；不推定全系列統一價格帶。；本站編輯分類，非官方星級。",
+          "categoryCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00314",
           "name": "Gateway",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "高端",
+          "category": "premium",
           "originalSegment": "Full service",
           "description": "印度酒店公司旗下全服務住宿系列，著重旅客前往各地目的地的住宿需求，並已列入企業重新發展的品牌組合。與集團精選服務及旗艦奢華系列有所區別，個別飯店的具體設施與價格定位依各據點確認。",
           "source": "https://www.tata.com/business/the-indian-hotels-company-taj-group",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categorySource": "https://www.ihcltata.com/press-room/ihcl-hounoured-for-customer-centricity-and-service-excellence-at-the-state-of-cx-india-2026",
+          "categoryBasis": "官方完整服務型，本站暫列高端，非官方價格級別。；本站編輯分類，非官方星級。",
+          "categoryCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00282",
@@ -3338,13 +3365,16 @@
         {
           "id": "LHI-BRD-00280",
           "name": "SeleQtions",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "高端",
+          "category": "premium",
           "originalSegment": "Named collection",
           "description": "印度酒店公司旗下保留個別飯店名稱的住宿集合，透過共同品牌網絡呈現不同旅宿的獨立識別。此系列與泰姬及其他標準品牌分別定位，個別成員的建築歷史、文化背景與服務設施仍依各館官方資料介紹。",
           "source": "https://www.tata.com/business/the-indian-hotels-company-taj-group",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categorySource": "https://www.ihcltata.com/our-brands?jarvisId=5e368405-25f9-4039-9534-df6888c63340",
+          "categoryBasis": "具個別特色的高端集合，本站編輯分類。；本站編輯分類，非官方星級。",
+          "categoryCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00279",
@@ -3804,13 +3834,16 @@
         {
           "id": "LHI-BRD-00320",
           "name": "SH Collection",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "特殊住宿類型",
+          "category": "special",
           "originalSegment": "",
           "description": "星伍德酒店旗下保留個別旅宿特色的酒店集合，各館透過自身設計及文化背景建立住宿識別，並由共同酒店營運體系提供支持。此集合與集團其他具統一品牌理念的住宿系列分開介紹，不將成員名稱視為獨立連鎖品牌。",
           "source": "https://www.starwoodhotels.com/our-company/our-brands",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categorySource": "https://www.starwoodhotels.com/sh-collection",
+          "categoryBasis": "涵蓋多樣獨立旅宿，未強制單一價格級別。；本站編輯分類，非官方星級。",
+          "categoryCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00301",
@@ -3963,13 +3996,16 @@
         {
           "id": "LHI-BRD-00324",
           "name": "Palace Hotels + Resorts",
-          "tier": "定位待確認",
-          "category": "other",
+          "tier": "奢華",
+          "category": "luxury",
           "originalSegment": "Hotel portfolio",
           "description": "伊瑪爾官方列出的住宿系列，以所在地文化及環境作為旅宿體驗的重要設計背景，現有阿聯據點。此品牌與日本皇宮酒店並非相同住宿體系，百科分別保留永久識別及集團關係，避免因名稱相近而誤合併。",
           "source": "https://www.emaarhospitality.com/en/hotels-and-resorts/",
           "aliases": [],
-          "countryCode": null
+          "countryCode": null,
+          "categorySource": "https://www.addresshotels.com/en/palace-hotels/",
+          "categoryBasis": "官方描述奢華及個人化服務。；本站編輯分類，非官方星級。",
+          "categoryCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00325",
