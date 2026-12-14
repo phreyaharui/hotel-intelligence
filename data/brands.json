@@ -1843,7 +1843,11 @@
           ],
           "categorySource": "https://stories.hilton.com/releases/hilton-introduces-apartment-collection-by-hilton",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方2026年發布新住宿類別，11月國際簽約公告確認可供短住或長住，未定義單一市場級距；不將住宅所有權與住宿服務混計。"
+          "positioningNote": "官方2026年發布新住宿類別，11月國際簽約公告確認可供短住或長住，未定義單一市場級距；不將住宅所有權與住宿服務混計。",
+          "officialSegmentSource": "https://www.hilton.com/en/brands/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialDevelopmentSegment": "Extended stay / apartments",
+          "officialDevelopmentSegmentSource": "https://www.hilton.com/en/p/extended-stay/"
         },
         {
           "id": "LHI-BRD-00092",
@@ -1870,7 +1874,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距；依全球品牌平均每日房價分類，非個別飯店星級或服務等級。住宿類型依官方品牌資料。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.hilton.com/en/brands/",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00022",
@@ -1897,7 +1903,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距；依全球品牌平均每日房價分類，非個別飯店星級或服務等級。住宿類型依官方品牌資料。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.hilton.com/en/brands/",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00099",
@@ -1924,7 +1932,9 @@
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.hilton.com/en/brands/",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00098",
@@ -1951,7 +1961,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距；依全球品牌平均每日房價分類，非個別飯店星級或服務等級。住宿類型依官方品牌資料。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.hilton.com/en/brands/",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00103",
@@ -1972,7 +1984,11 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningSupportingSources": [
             "https://ir.hilton.com/_assets/_1b8c7eb4404e1b898e80b7925c80837e/hilton/db/3577/34740/pdf/HLT_Investor_Presentation_-_November_2026.pdf#page=4"
-          ]
+          ],
+          "officialSegmentSource": "https://www.hilton.com/en/brands/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialDevelopmentSegment": "Upscale / all-suite",
+          "officialDevelopmentSegmentSource": "https://www.hilton.com/en/brands/"
         },
         {
           "id": "LHI-BRD-00093",
@@ -1999,7 +2015,11 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距；依全球品牌平均每日房價分類，非個別飯店星級或服務等級。住宿類型依官方品牌資料。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.hilton.com/en/brands/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialDevelopmentSegment": "Upper upscale lifestyle",
+          "officialDevelopmentSegmentSource": "https://stories.hilton.com/releases/hilton-launches-undergraduate-by-hilton"
         },
         {
           "id": "LHI-BRD-00108",
@@ -2026,7 +2046,11 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距；依全球品牌平均每日房價分類，非個別飯店星級或服務等級。住宿類型依官方品牌資料。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.hilton.com/en/brands/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialDevelopmentSegment": "Upper midscale",
+          "officialDevelopmentSegmentSource": "https://stories.hilton.com/hampton-by-hilton-fact-sheet"
         },
         {
           "id": "LHI-BRD-00107",
@@ -2053,7 +2077,11 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距；依全球品牌平均每日房價分類，非個別飯店星級或服務等級。住宿類型依官方品牌資料。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.hilton.com/en/brands/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialDevelopmentSegment": "Upscale",
+          "officialDevelopmentSegmentSource": "https://www.hilton.com/en/brands/"
         },
         {
           "id": "LHI-BRD-00111",
@@ -2080,7 +2108,11 @@
             "https://ir.hilton.com/sec-filings/all-sec-filings/content/0001585689-26-000007/hlt-20251231.htm"
           ],
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "STR 此列對應 Hilton Grand Vacations，不代表旗下所有度假會籍系列具有相同級距；獨立營運與授權關係不變。"
+          "positioningNote": "STR 此列對應 Hilton Grand Vacations，不代表旗下所有度假會籍系列具有相同級距；獨立營運與授權關係不變。；HGV為獨立上市企業及希爾頓度假所有權授權合作方，非希爾頓子公司。",
+          "officialSegmentSource": "https://www.hilton.com/en/brands/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialDevelopmentSegment": "Vacation ownership / upscale suites",
+          "officialDevelopmentSegmentSource": "https://www.hilton.com/en/brands/"
         },
         {
           "id": "LHI-BRD-00097",
@@ -2107,7 +2139,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距；依全球品牌平均每日房價分類，非個別飯店星級或服務等級。住宿類型依官方品牌資料。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.hilton.com/en/brands/",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00105",
@@ -2134,7 +2168,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距；依全球品牌平均每日房價分類，非個別飯店星級或服務等級。住宿類型依官方品牌資料。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.hilton.com/en/brands/",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00104",
@@ -2161,7 +2197,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距；依全球品牌平均每日房價分類，非個別飯店星級或服務等級。住宿類型依官方品牌資料。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.hilton.com/en/brands/",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00106",
@@ -2188,7 +2226,11 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距；依全球品牌平均每日房價分類，非個別飯店星級或服務等級。住宿類型依官方品牌資料。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.hilton.com/en/brands/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialDevelopmentSegment": "Lower midscale / long-stay",
+          "officialDevelopmentSegmentSource": "https://stories.hilton.com/emea/growth-development/livsmart-studios-by-hilton"
         },
         {
           "id": "LHI-BRD-00047",
@@ -2217,7 +2259,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距；依全球品牌平均每日房價分類，非個別飯店星級或服務等級。住宿類型依官方品牌資料。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.hilton.com/en/brands/",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00095",
@@ -2244,7 +2288,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距；依全球品牌平均每日房價分類，非個別飯店星級或服務等級。住宿類型依官方品牌資料。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.hilton.com/en/brands/",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00053",
@@ -2271,7 +2317,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距；依全球品牌平均每日房價分類，非個別飯店星級或服務等級。住宿類型依官方品牌資料。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.hilton.com/en/brands/",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00101",
@@ -2298,7 +2346,9 @@
             "https://ir.hilton.com/sec-filings/all-sec-filings/content/0001585689-26-000007/hlt-20251231.htm"
           ],
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.hilton.com/en/brands/",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00072",
@@ -2319,7 +2369,9 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningSupportingSources": [
             "https://ir.hilton.com/sec-filings/all-sec-filings/content/0001585689-25-000008/hlt-20241231.htm"
-          ]
+          ],
+          "officialSegmentSource": "https://www.hilton.com/en/brands/",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00110",
@@ -2345,7 +2397,11 @@
           "positioningSupportingSources": [
             "https://stories.hilton.com/brands/spark-by-hilton"
           ],
-          "positioningNote": "品牌官方自稱 Premium Economy，但STR基準列Midscale。導航按STR市場級距歸中階，保留官方原稱，不互相覆蓋。"
+          "positioningNote": "品牌官方自稱 Premium Economy，但STR基準列Midscale。導航按STR市場級距歸中階，保留官方原稱，不互相覆蓋。；官方Premium Economy屬經濟型定位；STR Midscale為獨立房價級距，不推算星等。",
+          "officialSegmentSource": "https://www.hilton.com/en/brands/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialDevelopmentSegment": "Premium economy",
+          "officialDevelopmentSegmentSource": "https://stories.hilton.com/releases/spark-by-hilton-announced"
         },
         {
           "id": "LHI-BRD-00100",
@@ -2372,7 +2428,9 @@
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.hilton.com/en/brands/",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00094",
@@ -2399,7 +2457,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距；依全球品牌平均每日房價分類，非個別飯店星級或服務等級。住宿類型依官方品牌資料。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.hilton.com/en/brands/",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00109",
@@ -2426,7 +2486,11 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距；依全球品牌平均每日房價分類，非個別飯店星級或服務等級。住宿類型依官方品牌資料。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.hilton.com/en/brands/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialDevelopmentSegment": "Midscale",
+          "officialDevelopmentSegmentSource": "https://stories.hilton.com/releases/tru-by-hilton-introduces-meaningful-prototype-changes-expands-global-reach-with-over-300-open-hotels"
         },
         {
           "id": "LHI-BRD-00096",
@@ -2452,7 +2516,11 @@
           "categorySource": "https://stories.hilton.com/releases/hilton-launches-undergraduate-by-hilton",
           "categoryBasis": "依官方品牌介紹確認產品定位及住宿類型；本輪未取得可直接對應之獨立STR品牌級距，不以其他品牌或上位系列級距代替。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方2026年發布公告明確指出 Upper Midscale；2027年預計首館開幕，尚無獨立STR實績級距。Graduate 為 Upper Upscale，兩者不可混用。"
+          "positioningNote": "官方2026年發布公告明確指出 Upper Midscale；2027年預計首館開幕，尚無獨立STR實績級距。Graduate 為 Upper Upscale，兩者不可混用。",
+          "officialSegmentSource": "https://www.hilton.com/en/brands/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialDevelopmentSegment": "Upper midscale lifestyle",
+          "officialDevelopmentSegmentSource": "https://stories.hilton.com/releases/hilton-launches-undergraduate-by-hilton"
         },
         {
           "id": "LHI-BRD-00090",
@@ -2479,7 +2547,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距；依全球品牌平均每日房價分類，非個別飯店星級或服務等級。住宿類型依官方品牌資料。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.hilton.com/en/brands/",
+          "officialSegmentCheckedAt": "2026-12-14"
         }
       ],
       "history": [
