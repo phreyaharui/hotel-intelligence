@@ -1820,21 +1820,24 @@
           "source": "https://www.hilton.com/en/brands/",
           "aliases": [],
           "countryCode": null,
-          "categoryBasis": "依官方品牌介紹確認產品定位及住宿類型；本輪未取得可直接對應之獨立STR品牌級距，不以其他品牌或上位系列級距代替。",
+          "categoryBasis": "官方品牌、企業資料及住宿型態複查；未確認獨立STR級距。",
           "country": "創立國家待確認",
-          "marketPosition": null,
+          "marketPosition": "Furnished apartments",
           "accommodationType": "酒店式公寓及長住住宿",
           "chainScale": null,
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://stories.hilton.com/releases/apartment-collection-by-hilton-announces-first-international-signings",
+          "positioningSource": "https://stories.hilton.com/releases/hilton-introduces-apartment-collection-by-hilton",
           "positioningSupportingSources": [
+            "https://stories.hilton.com/releases/hilton-introduces-apartment-collection-by-hilton",
+            "https://stories.hilton.com/apartment-collection-by-hilton-fact-sheet",
+            "https://stories.hilton.com/releases/apartment-collection-by-hilton-announces-first-international-signings",
             "https://www.hilton.com/en/brands/"
           ],
-          "categorySource": "https://stories.hilton.com/releases/apartment-collection-by-hilton-announces-first-international-signings",
+          "categorySource": "https://stories.hilton.com/releases/hilton-introduces-apartment-collection-by-hilton",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方明確列為公寓式長住品牌，亦可提供短期住宿；確切STR級距未取得。"
+          "positioningNote": "官方2026年發布新住宿類別，11月國際簽約公告確認可供短住或長住，未定義單一市場級距；不將住宅所有權與住宿服務混計。"
         },
         {
           "id": "LHI-BRD-00092",
@@ -2612,7 +2615,7 @@
           "source": "https://investors.hyatt.com/news/investor-news/news-details/2024/Hyatt-and-Grupo-Piero-Finalize-Strategic-Joint-Venture-Adding-the-Bahia-Principe-Hotels--Resorts-Brand-to-Hyatts-Existing-All-Inclusive-Portfolio/default.aspx",
           "aliases": [],
           "countryCode": "ES",
-          "categoryBasis": "官方產品定位或住宿類型有證據；未取得與現行品牌直接對應的獨立STR級距，不以舊品牌、母品牌或事業群級距代替。",
+          "categoryBasis": "官方品牌、企業資料及住宿型態複查；未確認獨立STR級距。",
           "categorySource": "https://newsroom.hyatt.com/2026-march-25-bahiaprincipejoinsworldofhyatt",
           "country": "西班牙",
           "marketPosition": "Inclusive Collection",
@@ -2623,12 +2626,12 @@
           "chainScaleScope": null,
           "positioningSource": "https://newsroom.hyatt.com/2026-march-25-bahiaprincipejoinsworldofhyatt",
           "positioningSupportingSources": [
-            "https://www.hyatt.com/bahia-principe/en-US",
             "https://newsroom.hyatt.com/2026-march-25-bahiaprincipejoinsworldofhyatt",
+            "https://www.hyatt.com/bahia-principe/en-US",
             "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales"
           ],
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "2026年3月重整為 Explore（家庭及團體）與 Escape（成人）。STR僅有舊 Grand Bahia Principe 及 Luxury Bahia Principe，皆Luxury；不可直接套用至現行母品牌或新系列。"
+          "positioningNote": "2026-03-25凱悅官方確認與Piñero合資企業持有品牌並管理旗下物業，Explore為家庭與團體、Escape為成人限定；不可沿用舊Grand或Luxury Bahia Principe之STR級距。"
         },
         {
           "id": "LHI-BRD-00202",
@@ -2987,30 +2990,33 @@
         {
           "id": "LHI-BRD-00218",
           "name": "Hyatt Vacation Club",
-          "tier": "度假會籍",
-          "category": "special",
+          "tier": "高階高端（分時度假住宿）",
+          "category": "premium",
           "originalSegment": "Classics",
           "description": "以度假會籍及休閒住宿為核心的旅宿體系，提供適合家庭及較長停留的套房、公寓或別墅式住宿。其會員安排與一般飯店訂房模式可能不同，百科著重介紹度假住宿形式，不將所有會員據點視為新建飯店。 官方條款及隱私政策確認由 HV Global Group 與 WHV Resort Group 分別營運，屬 Marriott Vacations Worldwide 的間接子公司；保留凱悅品牌網絡及授權關係，不視為凱悅直接持有的度假營運公司。",
           "source": "https://newsroom.hyatt.com/EssentialsGrowth2026",
           "aliases": [],
           "countryCode": null,
-          "categoryBasis": "官方產品定位或住宿類型有證據；未取得與現行品牌直接對應的獨立STR級距，不以舊品牌、母品牌或事業群級距代替。",
-          "categorySource": "https://www.hyattvacationclub.com/privacy-policy",
+          "categoryBasis": "官方品牌、企業資料及住宿型態複查；未確認獨立STR級距。",
+          "categorySource": "https://ir.marriottvacationsworldwide.com/static-files/94f148f1-c4d8-41b2-af0d-b4fbdcf38516#page=12",
           "country": "創立國家待確認",
-          "marketPosition": "Classics Portfolio",
+          "marketPosition": "Upper Upscale",
           "accommodationType": "分時度假及會員住宿",
           "chainScale": null,
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://www.hyattvacationclub.com/privacy-policy",
+          "positioningSource": "https://ir.marriottvacationsworldwide.com/static-files/94f148f1-c4d8-41b2-af0d-b4fbdcf38516#page=12",
           "positioningSupportingSources": [
-            "https://www.hyattvacationclub.com/terms-of-use",
+            "https://ir.marriottvacationsworldwide.com/static-files/94f148f1-c4d8-41b2-af0d-b4fbdcf38516#page=12",
+            "https://www.marriottvacationsworldwide.com/our-company/vacation-ownership/",
+            "https://www.sec.gov/Archives/edgar/data/1524358/000152435826000010/vac-20251231.htm",
             "https://www.hyattvacationclub.com/privacy-policy",
+            "https://www.hyattvacationclub.com/terms-of-use",
             "https://newsroom.hyatt.com/2026-june-10-secretsawaytogether"
           ],
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方隱私政策確認獨立營運企業為 Marriott Vacations Worldwide 間接子公司；非 Hyatt Hotels Corporation 的直接營運品牌。未找到獨立STR列。"
+          "positioningNote": "實際營運商Marriott Vacations Worldwide 2025年年報印刷頁8/PDF第12頁原圖明確列Upper Upscale，屬授權度假會籍產品定位，非獨立STR或一般飯店等級。與Hyatt Hotels Corporation商標授權及會員計畫關係分開。"
         },
         {
           "id": "LHI-BRD-00211",
@@ -3781,13 +3787,16 @@
           "country": "創立國家待確認",
           "marketPosition": "Upscale–Upper Upscale",
           "accommodationType": "精選飯店系列",
-          "positioningSource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
-          "categorySource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
-          "categoryBasis": "依IHG 2026年12月投資人簡報品牌級距圖（同年5月簡報第42頁已核對原圖）；本站分類與住宿類型分開記錄，非個別飯店星級。 官方發表明確定位於 Upscale 至 Upper Upscale。",
+          "positioningSource": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-unveils-new-premium-collection-brand-noted-collection",
+          "categorySource": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-unveils-new-premium-collection-brand-noted-collection",
+          "categoryBasis": "官方品牌、企業資料及住宿型態複查；未確認獨立STR級距。",
           "categoryCheckedAt": "2026-12-14",
           "positioningSupportingSources": [
-            "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-unveils-new-premium-collection-brand-noted-collection"
-          ]
+            "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-unveils-new-premium-collection-brand-noted-collection",
+            "https://www.ihgplc.com/en/news-and-media/news-releases/2026/first-noted-collection-by-ihg-hotel-signed-in-the-uk-after-the-premium-brands-launch",
+            "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23"
+          ],
+          "positioningNote": "IHG官方品牌發布及首間英國簽約公告均明確界定為Upscale至Upper Upscale，屬已知跨級距，非證據不足；與Luxury的Vignette Collection區隔。"
         },
         {
           "id": "LHI-BRD-00064",
@@ -4977,7 +4986,7 @@
           "source": "https://www.prnewswire.com/news-releases/marriott-international-explores-the-outdoors-with-postcard-cabins-and-trailborn-302330128.html",
           "aliases": [],
           "countryCode": null,
-          "categoryBasis": "CoStar STR 2026年2月品牌基準（依品牌平均房價分類），非官方星級或每間飯店評等；網站按級距與住宿型態編輯分類。",
+          "categoryBasis": "保留既有STR紀錄；官方品牌及產品來源複查。",
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "country": "創立國家待確認",
           "marketPosition": "Upscale–Upper Upscale",
@@ -4986,12 +4995,16 @@
           "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "chainScaleAsOf": "2026-02",
           "chainScaleScope": "STR分列該系列的兩個市場級距，不代表每間木屋",
-          "positioningSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "positioningSource": "https://www.marriott.com/brands/outdoor-collection.mi",
           "categoryCheckedAt": "2026-12-14",
           "positioningSupportingSources": [
+            "https://www.marriott.com/brands/outdoor-collection.mi",
+            "https://www.marriott.com/brands/outdoor-collection/faqs.mi",
+            "https://help.marriott.com/s/article/Article-38409",
+            "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
             "https://www.marriott.com/brands.mi"
           ],
-          "positioningNote": "STR 分列 Upscale 與 Upper Upscale 兩筆系列紀錄；個別品牌及物業另核。"
+          "positioningNote": "保留既有STR跨級距紀錄；萬豪官方FAQ說明Postcard Cabins及部分Trailborn物業參與，不能視為所有Trailborn住宿均在組合內，亦不套用上位系列級距至個別品牌。"
         },
         {
           "id": "LHI-BRD-00126",
@@ -5443,20 +5456,22 @@
           "tier": "特色住宿（木屋）",
           "originalSegment": "",
           "aliases": [],
-          "categoryBasis": "依官方品牌介紹確認產品定位及住宿類型；本輪未取得可直接對應之獨立STR品牌級距，不以其他品牌或上位系列級距代替。",
-          "marketPosition": null,
+          "categoryBasis": "官方品牌、企業資料及住宿型態複查；未確認獨立STR級距。",
+          "marketPosition": "Design-forward cabins",
           "accommodationType": "自然環境獨立木屋住宿",
           "chainScale": null,
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://www.marriott.com/brands/outdoor-collection/faqs.mi",
+          "positioningSource": "https://www.marriott.com/brands/outdoor-collection/postcard-cabins.mi",
           "positioningSupportingSources": [
+            "https://www.marriott.com/brands/outdoor-collection/postcard-cabins.mi",
+            "https://www.marriott.com/brands/outdoor-collection/faqs.mi",
             "https://www.marriott.com/brands.mi"
           ],
-          "categorySource": "https://www.marriott.com/brands/outdoor-collection/faqs.mi",
+          "categorySource": "https://www.marriott.com/brands/outdoor-collection/postcard-cabins.mi",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方確認為Outdoor Collection旗下木屋品牌；未取得獨立STR級距，不使用上位系列級距替代。"
+          "positioningNote": "萬豪官方品牌頁確認私人設計木屋及自然旅宿，無獨立級距，不沿用Outdoor Collection房價級距。"
         },
         {
           "id": "LHI-BRD-00348",
@@ -5470,9 +5485,9 @@
           "countryCode": "US",
           "country": "美國",
           "categorySource": "https://www.marriott.com/brands/outdoor-collection/faqs.mi",
-          "categoryBasis": "依官方品牌介紹確認產品定位及住宿類型；本輪未取得可直接對應之獨立STR品牌級距，不以其他品牌或上位系列級距代替。",
+          "categoryBasis": "官方品牌、企業資料及住宿型態複查；未確認獨立STR級距。",
           "categoryCheckedAt": "2026-12-14",
-          "marketPosition": null,
+          "marketPosition": "Outdoor boutique hospitality",
           "accommodationType": "設計導向戶外精品飯店及度假村",
           "chainScale": null,
           "chainScaleSource": null,
@@ -5480,9 +5495,12 @@
           "chainScaleScope": null,
           "positioningSource": "https://www.marriott.com/brands/outdoor-collection/faqs.mi",
           "positioningSupportingSources": [
+            "https://www.marriott.com/brands/outdoor-collection/faqs.mi",
+            "https://www.marriott.com/brands/outdoor-collection.mi",
+            "https://help.marriott.com/s/article/Article-38409",
             "https://www.marriott.com/brands.mi"
           ],
-          "positioningNote": "官方確認精品戶外旅宿定位；未取得獨立STR級距，不將Outdoor Collection的Upscale及Upper Upscale紀錄直接套用。"
+          "positioningNote": "萬豪官方FAQ及品牌目錄確認戶外旅宿，且僅部分Trailborn物業參加Outdoor Collection；無獨立級距。"
         }
       ],
       "history": [
@@ -5735,7 +5753,7 @@
           "aliases": [],
           "countryCode": null,
           "country": "創立國家待確認",
-          "categoryBasis": "官方品牌／住宿產品資料已核對；本輪未建立獨立STR級距，依官方定位或保留原編輯分類，不推定價格帶。",
+          "categoryBasis": "官方品牌、企業資料及住宿型態複查；未確認獨立STR級距。",
           "marketPosition": "Upper Upscale–entry-level Luxury (official Premium)",
           "accommodationType": "文化與餐飲導向精選飯店",
           "chainScale": null,
@@ -5744,13 +5762,14 @@
           "chainScaleScope": null,
           "positioningSource": "https://www.minorhotels.com/en/development/colbert-collection",
           "positioningSupportingSources": [
-            "https://www.minorhotels.com/en/brands",
             "https://www.minorhotels.com/en/development/colbert-collection",
+            "https://media.minorhotels.com/en-GLO/263589-minor-hotels-introduces-colbert-collection-a-new-global-brand-celebrating-culture-culinary-expression-and-connection/",
+            "https://www.minorhotels.com/en/brands",
             "https://media.minorhotels.com/en-GLO/265757-minor-hotels-opens-the-first-colbert-collection-hotel-with-porta-rossa-in-florence/"
           ],
           "categorySource": "https://www.minorhotels.com/en/development/colbert-collection",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方開發資料明確涵蓋Upper Upscale至入門Luxury；2026年首間Porta Rossa Hotel Firenze已開幕。跨級距為明確官方定位，不是STR獨立級距。"
+          "positioningNote": "Minor官方開發指南再次確認跨Upper Upscale至入門Luxury；正式Premium定位，保留跨級距，不強制分級。"
         },
         {
           "id": "LHI-BRD-00026",
@@ -6403,21 +6422,22 @@
           ],
           "countryCode": "HK",
           "country": "香港",
-          "categoryBasis": "官方品牌／住宿產品定位資料已核對；獨立STR級距本輪未確認，依官方定位或保留原編輯分類，不推定價格帶或星級。",
+          "categoryBasis": "官方品牌、企業資料及住宿型態複查；未確認獨立STR級距。",
           "marketPosition": "Alternative to traditional luxury / lifestyle",
           "accommodationType": "都市生活風格飯店",
           "chainScale": null,
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://www.swirehotels.com/en/brand/east-hotels/",
+          "positioningSource": "https://www.swirehotels.com/sc/our-story/media/press-release/sh/2024/east-hotels-debuts-a-progressive-rebrand--that-embraces-an-alternative-to-luxury/",
           "positioningSupportingSources": [
-            "https://www.swirehotels.com/en/brand/east-hotels/",
-            "https://www.swirehotels.com/sc/our-story/media/press-release/sh/2024/east-hotels-debuts-a-progressive-rebrand--that-embraces-an-alternative-to-luxury/"
+            "https://www.swirehotels.com/sc/our-story/media/press-release/sh/2024/east-hotels-debuts-a-progressive-rebrand--that-embraces-an-alternative-to-luxury/",
+            "https://www.swirehotels.com/our-story/development/",
+            "https://www.swirehotels.com/en/brand/east-hotels/"
           ],
-          "categorySource": "https://www.swirehotels.com/en/brand/east-hotels/",
+          "categorySource": "https://www.swirehotels.com/sc/our-story/media/press-release/sh/2024/east-hotels-debuts-a-progressive-rebrand--that-embraces-an-alternative-to-luxury/",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方明確與傳統奢華區隔；未確認獨立STR級距。"
+          "positioningNote": "太古2024-06-13品牌更新明確與傳統奢華區隔，官方現行開發頁稱生活風格飯店；EAST Residences為長住產品，不直接計入EAST Hotels級距。"
         },
         {
           "id": "LHI-BRD-00084",
@@ -7118,7 +7138,7 @@
           "aliases": [],
           "countryCode": null,
           "categorySource": "https://www.tgn.co.jp/news/post/603/",
-          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "categoryBasis": "官方品牌、企業資料及住宿型態複查；未確認獨立STR級距。",
           "categoryCheckedAt": "2026-12-14",
           "country": "創立國家待確認",
           "marketPosition": "Lifestyle",
@@ -7129,9 +7149,10 @@
           "chainScaleScope": null,
           "positioningSource": "https://www.tgn.co.jp/news/post/603/",
           "positioningSupportingSources": [
-            "https://www.tgn.co.jp/news/post/603/"
+            "https://www.tgn.co.jp/news/post/603/",
+            "https://www.tgn.co.jp/news/post/582/"
           ],
-          "positioningNote": "2027年2月28日試營運、4月17日正式開幕；未開幕品牌不推定STR實績級距。"
+          "positioningNote": "2026-12-08正式開放予約，2027-02-28試營運、2027-04-17正式開幕；先前2027年3月概略公告由新日期取代，尚無營運實績，不推定房價級距。"
         },
         {
           "id": "LHI-BRD-00083",
@@ -7144,7 +7165,7 @@
           "aliases": [],
           "countryCode": "JP",
           "country": "日本",
-          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，不推定價格帶或星級。",
+          "categoryBasis": "官方品牌、企業資料及住宿型態複查；未確認獨立STR級距。",
           "marketPosition": "Boutique lifestyle",
           "accommodationType": "設計導向生活風格精品飯店",
           "chainScale": null,
@@ -7158,7 +7179,7 @@
           ],
           "categorySource": "https://www.trunk-base.com/en/about/",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方明確強調精品設計及生活風格；不以個別物業的奢華評價推定整個品牌價格級距。"
+          "positioningNote": "官方以高生活風格敏感度的客群及獨特價值描述品牌，尚無單一市場級距；不因個別物業星級或獎項推定全系列。"
         }
       ],
       "history": [
@@ -8490,15 +8511,16 @@
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://app.lottehotel.com/global/en/about-lottehotel/history",
+          "positioningSource": "https://www.lottehotel.com/global/en/brands/about/breev",
           "positioningSupportingSources": [
+            "https://www.lottehotel.com/global/en/brands/about/breev",
             "https://app.lottehotel.com/global/en/about-lottehotel/history",
             "https://app.lottehotel.com/global/en/contact-information"
           ],
-          "categorySource": "https://app.lottehotel.com/global/en/about-lottehotel/history",
-          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "categorySource": "https://www.lottehotel.com/global/en/brands/about/breev",
+          "categoryBasis": "官方品牌、企業資料及住宿型態複查；未確認獨立STR級距。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "官方品牌專頁及企業沿革確認都市生活風格定位，尚未取得單一市場級距。"
         },
         {
           "id": "LHI-BRD-00291",
@@ -8591,7 +8613,7 @@
           "source": "https://app.lottehotel.com/global/en/about-lottehotel/history",
           "aliases": [],
           "countryCode": null,
-          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "categoryBasis": "官方品牌、企業資料及住宿型態複查；未確認獨立STR級距。",
           "country": "創立國家待確認",
           "marketPosition": "Resort",
           "accommodationType": "度假村及別墅住宿",
@@ -8599,14 +8621,15 @@
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://app.lottehotel.com/global/en/contact-information",
+          "positioningSource": "https://app.lottehotel.com/global/en/brands/about/lotte-resort",
           "positioningSupportingSources": [
+            "https://app.lottehotel.com/global/en/brands/about/lotte-resort",
             "https://app.lottehotel.com/global/en/contact-information",
             "https://app.lottehotel.com/global/en/about-lottehotel/history"
           ],
-          "categorySource": "https://app.lottehotel.com/global/en/contact-information",
+          "categorySource": "https://app.lottehotel.com/global/en/brands/about/lotte-resort",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "官方品牌頁列休閒、文化與度假設施，部分據點具飯店與condo住宿；頁面影像標題的Luxury不等於整個混合產品組合的獨立市場級距。"
         },
         {
           "id": "LHI-BRD-00289",
@@ -9141,28 +9164,31 @@
         {
           "id": "LHI-BRD-00331",
           "name": "Moon Palace Resorts",
-          "tier": "全包式度假（級距待確認）",
-          "category": "premium",
+          "tier": "奢華（家庭全包式度假村）",
+          "category": "luxury",
           "originalSegment": "Hotel portfolio",
           "description": "以家庭友善全包式度假村為核心，提供多樣餐飲、娛樂與休閒設施，住宿組合涵蓋墨西哥及牙買加等加勒比海目的地，亦服務團體旅客。",
           "source": "https://www.thepalacecompany.com/press-room/the-palace-company",
           "aliases": [],
           "country": "墨西哥",
           "countryCode": "MX",
-          "categoryBasis": "官方產品資料核對；未建立獨立STR級距，依官方文字或保留／調整編輯判定；證據限制見備註。",
-          "marketPosition": "Family-friendly all-inclusive",
+          "categoryBasis": "官方品牌、企業資料及住宿型態複查；未確認獨立STR級距。",
+          "marketPosition": "Luxury",
           "accommodationType": "家庭導向全包式度假村",
           "chainScale": null,
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://www.thepalacecompany.com/press-room/palazzo-firenze-new-design",
+          "positioningSource": "https://www.moonpalace.com/",
           "positioningSupportingSources": [
+            "https://www.moonpalace.com/",
+            "https://www.moonpalace.com/all-inclusive",
+            "https://www.moonpalace.com/press-room/meetings-today-award",
             "https://www.thepalacecompany.com/press-room/palazzo-firenze-new-design"
           ],
-          "categorySource": "https://www.thepalacecompany.com/press-room/palazzo-firenze-new-design",
+          "categorySource": "https://www.moonpalace.com/",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方明確家庭導向，未找到獨立STR；不沿用Palace Resorts級距。"
+          "positioningNote": "品牌官網明確描述全系列all-inclusive luxury；母公司另強調家庭導向，本站列編輯奢華，非獨立STR，不沿用Palace Resorts實績。"
         },
         {
           "id": "LHI-BRD-00332",
@@ -9383,8 +9409,8 @@
           "source": "https://www.starwoodhotels.com/our-company/our-brands",
           "aliases": [],
           "countryCode": null,
-          "categorySource": "https://www.starwoodhotels.com/our-company/our-brands",
-          "categoryBasis": "官方品牌／住宿產品資料已核對；本輪未建立獨立STR級距，依官方定位或保留原編輯分類，不推定價格帶。",
+          "categorySource": "https://www.starwoodhotels.com/sh-collection",
+          "categoryBasis": "官方品牌、企業資料及住宿型態複查；未確認獨立STR級距。",
           "categoryCheckedAt": "2026-12-14",
           "country": "創立國家待確認",
           "marketPosition": "Eclectic collection",
@@ -9393,11 +9419,12 @@
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://www.starwoodhotels.com/our-company/our-brands",
+          "positioningSource": "https://www.starwoodhotels.com/sh-collection",
           "positioningSupportingSources": [
+            "https://www.starwoodhotels.com/sh-collection",
             "https://www.starwoodhotels.com/our-company/our-brands"
           ],
-          "positioningNote": "官方為多樣物業系列，不推定所有物業同一級距。"
+          "positioningNote": "官方描述多樣獨特物業，整體集團涵蓋奢華及生活風格；SH Collection未明定單一級距，不將Hacienda Beach Club Residences當作一般飯店。"
         },
         {
           "id": "LHI-BRD-00301",
@@ -10180,12 +10207,14 @@
           "chainScaleScope": null,
           "positioningSource": "https://vestigecollection.com/about-us-vestige-collection/",
           "positioningSupportingSources": [
-            "https://vestigecollection.com/about-us-vestige-collection/"
+            "https://vestigecollection.com/about-us-vestige-collection/",
+            "https://vestigecollection.com/collection/",
+            "https://vestigecollection.com/"
           ],
           "categorySource": "https://vestigecollection.com/about-us-vestige-collection/",
           "categoryCheckedAt": "2026-12-14",
-          "categoryBasis": "官方產品資料核對；未建立獨立STR級距，依官方文字或保留／調整編輯判定；證據限制見備註。",
-          "positioningNote": "官方證明精品住宿組合及私人宅邸區別；未確認單一市場級距，保留原分類為歷史參考。"
+          "categoryBasis": "官方品牌、企業資料及住宿型態複查；未確認獨立STR級距。",
+          "positioningNote": "官方確認歷史建築及家族修復背景，住宿組合包含飯店、私人宅邸及活動場地；個別Son Vell奢華描述不推及整個系列。"
         }
       ],
       "history": [
@@ -10209,7 +10238,7 @@
         {
           "id": "LHI-BRD-00044",
           "name": "Les Sources",
-          "tier": "葡萄園特色旅宿（市場級距待確認）",
+          "tier": "奢華（葡萄園精品旅宿）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "以法國葡萄酒產區為核心的精選住宿系列，包括波爾多與羅亞爾河谷等地的特色酒店。各館結合葡萄園環境、地方餐飲與身心休閒體驗，透過不同產區的文化與歷史呈現住宿特色，適合重視地方飲食及自然景觀的旅客。",
@@ -10217,20 +10246,22 @@
           "aliases": [],
           "countryCode": null,
           "country": "創立國家待確認",
-          "marketPosition": "Vineyard hospitality",
+          "marketPosition": "Luxury",
           "accommodationType": "葡萄園特色旅宿及精品飯店",
           "chainScale": null,
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://www.sources-hotels.com/en/",
+          "positioningSource": "https://www.sources-hotels.com/en/history/",
           "positioningSupportingSources": [
+            "https://www.sources-hotels.com/en/history/",
+            "https://www.sources-hotels.com/en/destinations/",
             "https://www.sources-hotels.com/en/"
           ],
-          "categorySource": "https://www.sources-hotels.com/en/",
+          "categorySource": "https://www.sources-hotels.com/en/history/",
           "categoryCheckedAt": "2026-12-14",
-          "categoryBasis": "官方產品資料核對；未建立獨立STR級距，依官方文字或保留／調整編輯判定；證據限制見備註。",
-          "positioningNote": "官方確認葡萄園旅宿組合；未建立單一品牌市場級距。"
+          "categoryBasis": "官方品牌、企業資料及住宿型態複查；未確認獨立STR級距。",
+          "positioningNote": "官方歷史頁明確描述整個葡萄園酒店系列之五星體驗及低調奢華理念，本站列編輯奢華，非獨立STR。2026年3月Vougeot已開幕；2028年Isenbourg為未來計畫，物業資料另行核對。"
         }
       ],
       "history": [
@@ -10780,7 +10811,7 @@
           "countryCode": null,
           "country": "創立國家待確認",
           "categorySource": "https://news.groupbanyan.com/228244-angsana-introduces-heritage-collection-hacienda-xcanatun-and-riads-marrakech/",
-          "categoryBasis": "官方品牌／住宿產品資料已核對；本輪未建立獨立STR級距，依官方定位或保留原編輯分類，不推定價格帶。",
+          "categoryBasis": "官方品牌、企業資料及住宿型態複查；未確認獨立STR級距。",
           "categoryCheckedAt": "2026-12-14",
           "marketPosition": "Heritage collection",
           "accommodationType": "歷史建築及文化精品旅宿",
@@ -10792,7 +10823,7 @@
           "positioningSupportingSources": [
             "https://news.groupbanyan.com/228244-angsana-introduces-heritage-collection-hacienda-xcanatun-and-riads-marrakech/"
           ],
-          "positioningNote": "Angsana延伸系列；不沿用母品牌STR，保留原分類。"
+          "positioningNote": "2023-07-20官方明確稱Angsana品牌延伸系列；Hacienda Xcanatun被稱奢華都市度假旅宿，但不可延伸至全部成員或繼承Angsana STR。"
         },
         {
           "id": "LHI-BRD-00347",
@@ -10805,8 +10836,8 @@
           "aliases": [],
           "countryCode": "ZA",
           "country": "南非",
-          "categorySource": "https://www.groupbanyan.com/hotels-and-resorts",
-          "categoryBasis": "官方品牌／住宿產品資料已核對；本輪未建立獨立STR級距，依官方定位或保留原編輯分類，不推定價格帶。",
+          "categorySource": "https://news.groupbanyan.com/271182-banyan-group-announces-acquisition-of-newmark-hotels-reserves-adding-26-hotels-lodges-and-reserves-across-seven-african-countries/",
+          "categoryBasis": "官方品牌、企業資料及住宿型態複查；未確認獨立STR級距。",
           "categoryCheckedAt": "2026-12-14",
           "marketPosition": "Mixed collection",
           "accommodationType": "城市飯店、自然旅宿及野生動物保護區住宿",
@@ -10814,11 +10845,14 @@
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://www.groupbanyan.com/hotels-and-resorts",
+          "positioningSource": "https://news.groupbanyan.com/271182-banyan-group-announces-acquisition-of-newmark-hotels-reserves-adding-26-hotels-lodges-and-reserves-across-seven-african-countries/",
           "positioningSupportingSources": [
+            "https://news.groupbanyan.com/271182-banyan-group-announces-acquisition-of-newmark-hotels-reserves-adding-26-hotels-lodges-and-reserves-across-seven-african-countries/",
+            "https://links.sgx.com/FileOpen/Newmark%20-%20Announcement%20of%20completion%20of%20Tranche%201_Final.ashx?App=Announcement&FileID=904490",
+            "https://www.groupbanyan.com/sites/btg/files/2026-09/30-26_SGX_17%20Sep%202026_Acquisition%20of%20Shares%20in%20Newmark%20Hotels%20Proprietary%20Limited_full%20set.pdf",
             "https://www.groupbanyan.com/hotels-and-resorts"
           ],
-          "positioningNote": "不推定整個Newmark旗下物業同一級距；收購進度與所有權另行驗證。"
+          "positioningNote": "集團公告確認Newmark以精選系列加入Banyan，原品牌及管理團隊保留。2026-09-17交易所公告首階段完成，取得70%股權；剩餘30%尚未確認交割。旗下都市飯店、自然旅宿及保護區不具單一市場級距；非26間資產直接收購或品牌轉換。交易所完成公告文字可讀但原圖截取失敗，交易條款PDF原圖已核對。"
         }
       ],
       "history": [
@@ -10936,7 +10970,7 @@
           "countryCode": null,
           "country": "創立國家待確認",
           "categorySource": "https://www.pphe.com/brands/arena-hotels-and-apartments",
-          "categoryBasis": "官方產品資料核對；未建立獨立STR級距，依官方文字或保留／調整編輯判定；證據限制見備註。",
+          "categoryBasis": "官方品牌、企業資料及住宿型態複查；未確認獨立STR級距。",
           "categoryCheckedAt": "2026-12-14",
           "marketPosition": "Mixed hotels and self-catering apartments",
           "accommodationType": "海濱度假飯店及自助式公寓",
@@ -10946,9 +10980,11 @@
           "chainScaleScope": null,
           "positioningSource": "https://www.pphe.com/brands/arena-hotels-and-apartments",
           "positioningSupportingSources": [
-            "https://www.pphe.com/brands/arena-hotels-and-apartments"
+            "https://www.pphe.com/brands/arena-hotels-and-apartments",
+            "https://www.pphe.com/about/company-overview/company-information",
+            "https://ar25.pphe.com/"
           ],
-          "positioningNote": "官方明確為飯店與自助式公寓組合；自助式公寓不等同有酒店服務的酒店式公寓。"
+          "positioningNote": "官方明確為PPHE控股Arena Hospitality Group旗下飯店及自助式公寓系列；不將自助式公寓當作酒店式公寓，不推定整體級距。"
         },
         {
           "id": "LHI-BRD-00350",
@@ -10962,7 +10998,7 @@
           "countryCode": null,
           "country": "創立國家待確認",
           "categorySource": "https://www.pphe.com/brands/arena-campsites",
-          "categoryBasis": "官方產品資料核對；未建立獨立STR級距，依官方文字或保留／調整編輯判定；證據限制見備註。",
+          "categoryBasis": "官方品牌、企業資料及住宿型態複查；未確認獨立STR級距。",
           "categoryCheckedAt": "2026-12-14",
           "marketPosition": "Camping and glamping",
           "accommodationType": "戶外露營及豪華露營特色旅宿",
@@ -10972,9 +11008,10 @@
           "chainScaleScope": null,
           "positioningSource": "https://www.pphe.com/brands/arena-campsites",
           "positioningSupportingSources": [
-            "https://www.pphe.com/brands/arena-campsites"
+            "https://www.pphe.com/brands/arena-campsites",
+            "https://www.pphe.com/about/company-overview/company-information"
           ],
-          "positioningNote": "官方各營地產品不同，個別豪華露營與四星營地不代表全系列為奢華飯店。"
+          "positioningNote": "官方各露營地型態不同，個別豪華露營及四星營地不等同全系列奢華酒店；不自動納入飯店開幕追蹤。"
         }
       ],
       "history": [
