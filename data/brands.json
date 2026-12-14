@@ -1288,39 +1288,84 @@
         {
           "id": "LHI-BRD-00005",
           "name": "Aman",
-          "tier": "奢華",
+          "tier": "奢華（飯店及度假村）",
           "category": "luxury",
           "originalSegment": "奢華",
           "description": "安縵（Aman）由 Adrian Zecha 開創，1988年以泰國普吉島 Amanpuri 為起點，建立小型、私密、低調的奢華度假模式。品牌強調建築融入自然地景、地方文化與安靜的住宿環境，並透過文化資產保存及跨目的地旅宿呈現不同地區的特色。2014年由自然度假目的地延伸至都市型飯店，將隱逸式住宿理念帶入國際城市；亦拓展品牌住宅與生活風格事業。其私密、寧靜的定位與同集團較強調社交互動的 Janu 有所區別。",
           "source": "https://www.aman.com/about-us",
           "aliases": [],
           "countryCode": "TH",
-          "country": "泰國"
+          "country": "泰國",
+          "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
+          "marketPosition": "Luxury",
+          "accommodationType": "奢華飯店及度假村",
+          "chainScale": "Luxury",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.aman.com/about-us",
+          "positioningSupportingSources": [
+            "https://www.aman.com/about-us",
+            "https://www.aman.com/aman-group"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "STR Aman / Aman Group；不延伸至姊妹品牌或住宅。"
         },
         {
           "id": "LHI-BRD-00247",
           "name": "ATMA",
-          "tier": "奢華",
+          "tier": "超奢華（運動及健康旅宿）",
           "category": "luxury",
           "originalSegment": "超奢華",
           "description": "安縵集團新推出的超奢華生活風格品牌，結合運動設施、進階健康管理、營養導向餐飲及建築設計。品牌將住宿延伸至日常生活與運動表現，透過整合不同服務，為重視健康及積極生活方式的旅客提供另一種旅宿選擇。",
           "source": "https://www.aman.com/aman-group",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "categoryBasis": "官方品牌／住宿產品定位資料已核對；獨立STR級距本輪未確認，依官方定位或保留原編輯分類，不推定價格帶或星級。",
+          "marketPosition": "Ultra-luxury",
+          "accommodationType": "運動及健康導向飯店與品牌住宅",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.aman.com/system/files/2026-11/ATMA-LAUNCH-PRESS-RELEASE.pdf",
+          "positioningSupportingSources": [
+            "https://www.aman.com/system/files/2026-11/ATMA-LAUNCH-PRESS-RELEASE.pdf",
+            "https://www.atma.com/",
+            "https://www.aman.com/aman-group"
+          ],
+          "categorySource": "https://www.aman.com/system/files/2026-11/ATMA-LAUNCH-PRESS-RELEASE.pdf",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "2026年11月10日官方發布；首案ATMA Miami預計2031年完工，尚無實績級距；住宅及會員俱樂部不算飯店。"
         },
         {
           "id": "LHI-BRD-00037",
           "name": "Janu",
-          "tier": "奢華",
+          "tier": "奢華（生活風格飯店）",
           "category": "luxury",
           "originalSegment": "",
           "description": "安縵集團於二〇二〇年推出的姊妹品牌，名稱源自梵文中靈魂的概念。與安縵著重安靜私密的住宿方式相比，品牌更強調人際交流、共享體驗與身心平衡，結合飯店、住宅及生活風格服務發展不同的奢華旅宿模式。",
           "source": "https://www.aman.com/aman-group",
           "aliases": [],
           "countryCode": null,
-          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
-          "country": "創立國家待確認"
+          "categoryBasis": "官方品牌／住宿產品定位資料已核對；獨立STR級距本輪未確認，依官方定位或保留原編輯分類，不推定價格帶或星級。",
+          "country": "創立國家待確認",
+          "marketPosition": "Luxury",
+          "accommodationType": "社交及身心健康導向奢華飯店與度假村",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.janu.com/",
+          "positioningSupportingSources": [
+            "https://www.janu.com/",
+            "https://www.aman.com/aman-group"
+          ],
+          "categorySource": "https://www.janu.com/",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "不沿用Aman的STR級距。"
         }
       ],
       "history": [
@@ -1363,7 +1408,7 @@
         {
           "id": "LHI-BRD-00010",
           "name": "Auberge",
-          "tier": "奢華",
+          "tier": "奢華（精選飯店及度假村）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "奧貝格旗下匯集各具特色的奢華飯店與度假旅宿，二〇二五年更新品牌名稱以呈現其從度假住宿延伸至城市文化旅宿的發展。各館保有個別名稱與所在地特色，旅客可依不同目的地選擇住宿體驗。",
@@ -1373,7 +1418,21 @@
             "Auberge Collection"
           ],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
+          "marketPosition": "Luxury",
+          "accommodationType": "保留各館個性的奢華飯店及度假村",
+          "chainScale": "Luxury",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://auberge.com/faqs/",
+          "positioningSupportingSources": [
+            "https://auberge.com/faqs/"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "STR名稱Auberge Collection，僅飯店品牌範圍。"
         }
       ],
       "history": [
@@ -1398,14 +1457,28 @@
         {
           "id": "LHI-BRD-00013",
           "name": "Belmond",
-          "tier": "奢華",
+          "tier": "奢華（精選旅宿）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "貝爾蒙德（Belmond）的事業始於1976年 James Sherwood 收購威尼斯 Hotel Cipriani，1980年代將歷史鐵路旅行與奢華住宿結合，2014年由 Orient-Express Hotels 更名為 Belmond，2019年納入 LVMH 集團。品牌強調慢旅行、地方文化與歷史建築傳承，保留旗下旅宿的個別名稱與識別，並透過歷史列車、河輪及自然旅遊串聯住宿與目的地體驗。其特色在於旅程整體的文化及體驗價值，不僅是飯店設施或服務；交通產品與飯店開幕追蹤分開統計。",
           "source": "https://www.belmond.com/en/about",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
+          "marketPosition": "Luxury",
+          "accommodationType": "歷史飯店、度假村及自然旅宿",
+          "chainScale": "Luxury",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "Belmond Hotels（僅飯店）",
+          "positioningSource": "https://www.belmond.com/en/about",
+          "positioningSupportingSources": [
+            "https://www.belmond.com/en/about"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "STR Belmond Hotels僅指飯店，不包含列車與河輪。"
         }
       ],
       "history": [
@@ -1447,7 +1520,7 @@
         {
           "id": "LHI-BRD-00015",
           "name": "Capella",
-          "tier": "奢華",
+          "tier": "奢華（飯店及度假村）",
           "category": "luxury",
           "originalSegment": "奢華",
           "description": "嘉佩樂（Capella）由曾參與麗思卡爾頓發展的酒店經營者 Horst Schulze 於2005年發表，2017年納入新加坡 Pontiac Land 的旅宿事業。品牌以精緻的個人化服務及目的地文化策劃為核心，透過 Capella Culturists 為旅客安排符合個人興趣的文化探索，並以 The Living Room 作為交流及體驗活動的共同空間。其城市酒店與自然度假村皆重視在地工藝、飲食、建築及社區連結，在共同服務理念下保留個別物業的設計特色。品牌起源與今日母集團所在地須分別理解。",
@@ -1455,20 +1528,48 @@
           "aliases": [],
           "countryCode": "US",
           "country": "美國",
-          "categorySource": "https://www.capellahotels.com/"
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
+          "marketPosition": "Luxury",
+          "accommodationType": "個人化服務及地方文化導向奢華飯店",
+          "chainScale": "Luxury",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://capellahotels.com/en",
+          "positioningSupportingSources": [
+            "https://capellahotels.com/en",
+            "https://capellahotelgroup.com/"
+          ],
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "獨立STR品牌級距，不轉移至Patina。"
         },
         {
           "id": "LHI-BRD-00060",
           "name": "Patina",
-          "tier": "奢華",
+          "tier": "奢華（生活風格飯店）",
           "category": "luxury",
           "originalSegment": "",
           "description": "柏典是嘉佩樂酒店集團旗下的當代奢華生活風格品牌，以藝術、創意交流及自然環境為住宿體驗的重要元素。品牌從馬爾地夫度假村拓展至大阪城市飯店，透過地方藝術合作、餐飲及空間設計呈現不同的旅宿特色。",
           "source": "https://patinahotels.com/",
           "aliases": [],
           "countryCode": null,
-          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
-          "country": "創立國家待確認"
+          "categoryBasis": "官方品牌／住宿產品定位資料已核對；獨立STR級距本輪未確認，依官方定位或保留原編輯分類，不推定價格帶或星級。",
+          "country": "創立國家待確認",
+          "marketPosition": "Luxury",
+          "accommodationType": "當代設計及文化導向奢華飯店與度假村",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://patinahotels.com/",
+          "positioningSupportingSources": [
+            "https://patinahotels.com/",
+            "https://capellahotelgroup.com/"
+          ],
+          "categorySource": "https://patinahotels.com/",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "官方奢華定位明確，未確認獨立STR級距。"
         }
       ],
       "history": [
@@ -1498,7 +1599,7 @@
         {
           "id": "LHI-BRD-00024",
           "name": "Dorchester Collection",
-          "tier": "奢華",
+          "tier": "奢華（精選飯店）",
           "category": "luxury",
           "originalSegment": "奢華飯店精選系列",
           "description": "Dorchester Collection 是源於英國旅宿事業的奢華飯店精選系列，其品牌發展於2006至2007年間形成，官方發展頁與集團介紹對起始年份記載有所不同。品牌將具有歷史與文化意義的飯店納入共同管理體系，保留每間物業原有名稱、建築及個性，而非以統一名稱或設計複製住宿體驗。核心定位為個人化待客、精緻餐飲及與目的地文化的連結，發展方向由經典歐美城市地標延伸至鄉間度假、當代城市住宿及品牌住宅。其精選系列的營運模式與傳統標準化連鎖品牌有所不同。",
@@ -1506,7 +1607,20 @@
           "aliases": [],
           "countryCode": null,
           "country": "創立國家待確認",
-          "categorySource": "https://www.dorchestercollection.com/our-hotels"
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
+          "marketPosition": "Luxury",
+          "accommodationType": "保留個別名稱的奢華飯店系列",
+          "chainScale": "Luxury",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.dorchestercollection.com/about-us",
+          "positioningSupportingSources": [
+            "https://www.dorchestercollection.com/about-us"
+          ],
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "不把品牌住宅計入飯店。"
         }
       ],
       "history": [
@@ -1530,14 +1644,28 @@
         {
           "id": "LHI-BRD-00031",
           "name": "Four Seasons",
-          "tier": "奢華",
+          "tier": "奢華（飯店及度假村）",
           "category": "luxury",
           "originalSegment": "奢華",
           "description": "四季酒店（Four Seasons）由 Isadore Sharp 在加拿大創立，1961年開設首間飯店，1970年代逐步確立奢華服務方向。其核心為 Golden Rule，以期待自己被對待的方式對待客人與同事，將員工文化與個人化服務連結。1980年代逐步轉向專業飯店管理，並發展品牌住宅，藉由與物業業主合作拓展全球版圖。品牌涵蓋城市飯店、自然度假村及住宅，重視服務品質的一致性與所在地的文化設計。其管理模式對現代國際奢華旅宿產業具有重要影響，管理合約並不等於物業所有權。",
           "source": "https://www.fourseasons.com/about_four_seasons/",
           "aliases": [],
           "countryCode": "CA",
-          "country": "加拿大"
+          "country": "加拿大",
+          "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
+          "marketPosition": "Luxury",
+          "accommodationType": "完整服務型奢華飯店及度假村",
+          "chainScale": "Luxury",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.fourseasons.com/about_four_seasons/",
+          "positioningSupportingSources": [
+            "https://www.fourseasons.com/about_four_seasons/"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "品牌級距不含遊艇、私人飛機或純住宅。"
         }
       ],
       "history": [
@@ -3820,51 +3948,110 @@
         {
           "id": "LHI-BRD-00009",
           "name": "Atlantis",
-          "tier": "奢華",
+          "tier": "奢華（大型綜合度假村）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "以大型目的地度假村為主要住宿形式的品牌，旗下在杜拜及中國等地發展結合旅宿與休閒娛樂的設施。住宿體驗著重完整的度假目的地安排，透過不同規模的飯店及娛樂活動服務家庭與一般休閒旅行客群。",
           "source": "https://www.kerzner.com/our-brands",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "categoryBasis": "官方品牌／住宿產品定位資料已核對；獨立STR級距本輪未確認，依官方定位或保留原編輯分類，不推定價格帶或星級。",
+          "marketPosition": "Luxury",
+          "accommodationType": "娛樂及休閒導向大型目的地度假村",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.atlantis.com/",
+          "positioningSupportingSources": [
+            "https://www.atlantis.com/",
+            "https://www.kerzner.com/our-brands"
+          ],
+          "categorySource": "https://www.atlantis.com/",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "不同物業及The Royal系列不可視為同一星級；未確認獨立STR級距。"
         },
         {
           "id": "LHI-BRD-00056",
           "name": "One&Only",
-          "tier": "奢華",
+          "tier": "奢華（飯店及度假村）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "One&Only 是 Kerzner International 於2002年推出的奢華度假品牌，起初將既有高端度假物業整合於共同品牌識別之下，著重國際休閒旅遊市場。品牌強調目的地的自然環境、文化及個人化服務，並以 We Create Joy 作為服務理念，透過不同物業的設計與體驗呈現地方特色。其發展由海濱度假延伸至自然度假村、都市度假及私人住宅，提供不同場景的高端休閒體驗。與同集團以大型綜合娛樂及目的地設施為重點的 Atlantis 具有不同定位，亦不宜將所有品牌住宅計為飯店。",
           "source": "https://www.kerzner.com/our-brands",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
+          "marketPosition": "Luxury",
+          "accommodationType": "奢華度假村及城市度假飯店",
+          "chainScale": "Luxury",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.oneandonlyresorts.com/",
+          "positioningSupportingSources": [
+            "https://www.oneandonlyresorts.com/",
+            "https://www.kerzner.com/our-brands"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "STR名稱One & Only，Kerzner；私人住宅不算飯店。"
         },
         {
           "id": "LHI-BRD-00268",
           "name": "Rare Finds",
-          "tier": "奢華",
+          "tier": "奢華（精品度假旅宿）",
           "category": "luxury",
           "originalSegment": "Luxury collection",
           "description": "以具獨特地方文化的旅宿組成的精選住宿系列，著重各個目的地自身的故事及體驗。旗下飯店依所在環境發展不同文化與娛樂特色，透過共同營運體系呈現個別旅宿識別，並與集團其他度假及健康住宿品牌形成區隔。",
           "source": "https://www.kerzner.com/our-brands",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "categoryBasis": "官方品牌／住宿產品定位資料已核對；獨立STR級距本輪未確認，依官方定位或保留原編輯分類，不推定價格帶或星級。",
+          "marketPosition": "Boutique and luxury",
+          "accommodationType": "地方文化導向精品及奢華度假村",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.rarefindsresorts.com/",
+          "positioningSupportingSources": [
+            "https://www.rarefindsresorts.com/",
+            "https://www.kerzner.com/our-brands"
+          ],
+          "categorySource": "https://www.rarefindsresorts.com/",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "官方涵蓋精品及奢華旅宿，保留原編輯分類，不推定所有據點星級。"
         },
         {
           "id": "LHI-BRD-00267",
           "name": "SIRO",
-          "tier": "生活風格",
+          "tier": "生活風格（運動及健康飯店）",
           "category": "lifestyle",
           "originalSegment": "Wellness",
           "description": "以健康生活為核心的住宿品牌，主要面向在旅行期間重視運動及身心狀態的現代旅客。品牌將健康與住宿體驗結合，與集團以私密奢華度假或大型娛樂度假為特色的其他住宿系列形成不同的市場定位及旅行選擇。",
           "source": "https://www.kerzner.com/our-brands",
           "aliases": [],
           "countryCode": null,
-          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
-          "country": "創立國家待確認"
+          "categoryBasis": "官方品牌／住宿產品定位資料已核對；獨立STR級距本輪未確認，依官方定位或保留原編輯分類，不推定價格帶或星級。",
+          "country": "創立國家待確認",
+          "marketPosition": "Fitness and recovery lifestyle",
+          "accommodationType": "運動、健身及恢復導向飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.sirohotels.com/journal/about",
+          "positioningSupportingSources": [
+            "https://www.sirohotels.com/journal/about",
+            "https://www.kerzner.com/our-brands"
+          ],
+          "categorySource": "https://www.sirohotels.com/journal/about",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "集團置於奢華旅宿組合；品牌本身以運動恢復為主，無獨立STR實績確認；保留生活風格分類。"
         }
       ],
       "history": [
@@ -3895,31 +4082,60 @@
         {
           "id": "LHI-BRD-00257",
           "name": "Cordis",
-          "tier": "奢華",
+          "tier": "奢華（STR；官方高端）",
           "category": "luxury",
           "originalSegment": "五星級",
           "description": "二〇一五年於香港創立的五星級飯店品牌，名稱取自拉丁文中代表心的詞語。品牌強調與所在地社區的連結及親切服務，除都市飯店外亦拓展度假村，並透過地方藝術及永續相關計畫發展不同旅宿體驗。",
           "source": "https://www.langhamhospitalitygroup.com/en/brands/",
           "aliases": [],
           "countryCode": "HK",
-          "country": "香港"
+          "country": "香港",
+          "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
+          "marketPosition": "Upscale",
+          "accommodationType": "完整服務型飯店及度假村",
+          "chainScale": "Luxury",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.langhamhospitalitygroup.com/en/media/latest-news/city-of-the-future-to-welcome-cordis-and-yingnflo/",
+          "positioningSupportingSources": [
+            "https://www.langhamhospitalitygroup.com/en/media/latest-news/city-of-the-future-to-welcome-cordis-and-yingnflo/",
+            "https://www.langhamhospitalitygroup.com/en/brands/"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "官方Upscale且稱五星系列；STR Luxury按房價，本站沿用既有STR級距分類並明示差異，非旗艦The Langham同等服務認證。"
         },
         {
           "id": "LHI-BRD-00258",
           "name": "Eaton",
-          "tier": "生活風格",
-          "category": "lifestyle",
+          "tier": "高端（生活風格飯店）",
+          "category": "premium",
           "originalSegment": "生活風格",
           "description": "以文化交流及社會參與為核心的生活風格旅宿品牌，將住宿與藝術、社區活動及身心健康概念結合。相較於傳統奢華飯店的服務模式，品牌更注重公共空間所形成的交流機會，目前在香港及華盛頓設有旅宿。",
           "source": "https://www.langhamhospitalitygroup.com/en/brands/",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
+          "marketPosition": "Culture and wellness lifestyle",
+          "accommodationType": "文化、社區及身心健康導向生活風格飯店",
+          "chainScale": "Upscale",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.langhamhospitalitygroup.com/en/brands/",
+          "positioningSupportingSources": [
+            "https://www.langhamhospitalitygroup.com/en/brands/"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "STR Eaton / Great Eagle，從生活風格類調整至高端類，保留生活風格型態。"
         },
         {
           "id": "LHI-BRD-00078",
           "name": "The Langham",
-          "tier": "奢華",
+          "tier": "奢華（旗艦飯店）",
           "category": "luxury",
           "originalSegment": "奢華",
           "description": "品牌歷史可追溯至一八六五年開幕的倫敦朗廷飯店，現為朗廷酒店集團的旗艦奢華品牌。以英式待客傳統為基礎，結合精緻服務及各地城市特色，在國際主要門戶城市發展飯店與度假住宿。",
@@ -3928,19 +4144,48 @@
             "Langham"
           ],
           "countryCode": "GB",
-          "country": "英國"
+          "country": "英國",
+          "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
+          "marketPosition": "Luxury",
+          "accommodationType": "完整服務型奢華飯店及度假村",
+          "chainScale": "Luxury",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.langhamhospitalitygroup.com/en/brands/",
+          "positioningSupportingSources": [
+            "https://www.langhamhospitalitygroup.com/en/brands/"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "STR Langham / Great Eagle；與Cordis官方市場定位有別。"
         },
         {
           "id": "LHI-BRD-00259",
           "name": "Ying’nFlo",
-          "tier": "中階",
+          "tier": "中高階（精選服務型飯店）",
           "category": "midscale",
           "originalSegment": "精選服務",
           "description": "朗廷集團於二〇二二年推出的精選服務飯店品牌，首間概念飯店位於香港灣仔。以較簡化的飯店服務及輕鬆的住宿方式回應不同旅行需求，並在香港之外拓展中國內地市場，與集團旗艦奢華品牌形成區隔。",
           "source": "https://www.langhamhospitalitygroup.com/en/brands/",
           "aliases": [],
           "countryCode": "HK",
-          "country": "香港"
+          "country": "香港",
+          "categoryBasis": "官方品牌／住宿產品定位資料已核對；獨立STR級距本輪未確認，依官方定位或保留原編輯分類，不推定價格帶或星級。",
+          "marketPosition": "Upper Midscale",
+          "accommodationType": "精選服務型生活風格飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.langhamhospitalitygroup.com/en/media/latest-news/city-of-the-future-to-welcome-cordis-and-yingnflo/",
+          "positioningSupportingSources": [
+            "https://www.langhamhospitalitygroup.com/en/media/latest-news/city-of-the-future-to-welcome-cordis-and-yingnflo/",
+            "https://www.langhamhospitalitygroup.com/en/brands/yingnflo/"
+          ],
+          "categorySource": "https://www.langhamhospitalitygroup.com/en/media/latest-news/city-of-the-future-to-welcome-cordis-and-yingnflo/",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "官方明確Upper Midscale；獨立STR級距未確認。"
         }
       ],
       "history": [
@@ -3970,14 +4215,28 @@
         {
           "id": "LHI-BRD-00048",
           "name": "Mandarin Oriental",
-          "tier": "奢華",
+          "tier": "奢華（飯店及度假村）",
           "category": "luxury",
           "originalSegment": "奢華",
           "description": "文華東方（Mandarin Oriental）承襲曼谷東方酒店與1963年開幕的香港文華酒店兩大傳統，1974年建立雙旗艦體系，1985年統一品牌名稱及扇形識別。品牌將亞洲待客文化與所在地的設計、工藝及餐飲結合，各館可透過不同扇形圖案呈現地方特色。其發展由亞洲都市地標延伸至全球城市飯店及度假村，餐飲、水療與個人化服務均為重要體驗。品牌重視在地文化與服務的一致性，而非要求所有物業採用相同建築風格。",
           "source": "https://www.mandarinoriental.com/en/our-company/our-history",
           "aliases": [],
           "countryCode": "HK",
-          "country": "香港"
+          "country": "香港",
+          "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
+          "marketPosition": "Luxury",
+          "accommodationType": "完整服務型奢華飯店及度假村",
+          "chainScale": "Luxury",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.mandarinoriental.com/en/our-company/our-history",
+          "positioningSupportingSources": [
+            "https://www.mandarinoriental.com/en/our-company/our-history"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "STR Mandarin Oriental，非個別物業認證。"
         }
       ],
       "history": [
@@ -5725,26 +5984,56 @@
         {
           "id": "LHI-BRD-00248",
           "name": "New World Hotels & Resorts",
-          "tier": "高端",
+          "tier": "高階高端（完整服務型飯店）",
           "category": "premium",
           "originalSegment": "Upper-upscale",
           "description": "新世界酒店及度假村隸屬瑰麗酒店集團，源於香港的酒店發展事業。品牌定位高端住宿市場，與集團旗艦奢華品牌形成區隔，主要面向亞洲城市及度假目的地的商務與休閒旅客，提供結合地方文化的住宿服務。",
           "source": "https://www.rosewoodhotelgroup.com/",
           "aliases": [],
           "countryCode": "HK",
-          "country": "香港"
+          "country": "香港",
+          "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
+          "marketPosition": "Upper Upscale",
+          "accommodationType": "完整服務型都市飯店及度假村",
+          "chainScale": "Upper Upscale",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.rosewoodhotelgroup.com/",
+          "positioningSupportingSources": [
+            "https://www.rosewoodhotelgroup.com/",
+            "https://rosewoodhotelgroup.com/en-us/"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "官方定位與STR一致；官方搜尋索引可讀、直接頁內容有限，獨立STR有明確品牌及集團。"
         },
         {
           "id": "LHI-BRD-00069",
           "name": "Rosewood",
-          "tier": "奢華",
+          "tier": "超奢華（飯店及度假村）",
           "category": "luxury",
           "originalSegment": "Ultra-luxury",
           "description": "瑰麗酒店（Rosewood）於1979年在美國德州達拉斯展開品牌事業，以歷史宅邸改造的住宅式住宿奠定奢華定位。其 A Sense of Place® 理念強調各間飯店的建築、設計、地方文化及服務應反映所在地特色，而非複製一致的建築風格。品牌由歷史地標飯店拓展至現代城市住宿、自然度假村及住宅，並透過 Asaya 延伸身心健康體驗。2011年被香港新世界酒店事業收購，現屬周大福企業體系；美國品牌起源與母集團背景須分別理解。",
           "source": "https://m.rosewoodhotels.com/en/about/story",
           "aliases": [],
           "countryCode": "US",
-          "country": "美國"
+          "country": "美國",
+          "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
+          "marketPosition": "Ultra-luxury",
+          "accommodationType": "奢華飯店及度假村",
+          "chainScale": "Luxury",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.rosewoodhotelgroup.com/",
+          "positioningSupportingSources": [
+            "https://www.rosewoodhotelgroup.com/",
+            "https://rosewoodhotelgroup.com/en-us/"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "官方搜尋索引可讀、直接頁內容有限；STR Luxury與官方Ultra-luxury分開。Asaya及Carlyle & Co.不屬住宿品牌。"
         }
       ],
       "history": [
@@ -5787,7 +6076,7 @@
         {
           "id": "LHI-BRD-00270",
           "name": "EAST",
-          "tier": "生活風格",
+          "tier": "生活風格（都市飯店）",
           "category": "lifestyle",
           "originalSegment": "生活風格",
           "description": "東隅酒店是太古酒店旗下的生活風格住宿品牌，在香港、北京及邁阿密設有據點。與集團另一個奢華住宿品牌形成區隔，透過餐飲及交流空間連結都市生活，面向在旅行中兼顧工作、休閒及社交需求的客群。",
@@ -5796,12 +6085,27 @@
             "東隅"
           ],
           "countryCode": "HK",
-          "country": "香港"
+          "country": "香港",
+          "categoryBasis": "官方品牌／住宿產品定位資料已核對；獨立STR級距本輪未確認，依官方定位或保留原編輯分類，不推定價格帶或星級。",
+          "marketPosition": "Alternative to traditional luxury / lifestyle",
+          "accommodationType": "都市生活風格飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.swirehotels.com/en/brand/east-hotels/",
+          "positioningSupportingSources": [
+            "https://www.swirehotels.com/en/brand/east-hotels/",
+            "https://www.swirehotels.com/sc/our-story/media/press-release/sh/2024/east-hotels-debuts-a-progressive-rebrand--that-embraces-an-alternative-to-luxury/"
+          ],
+          "categorySource": "https://www.swirehotels.com/en/brand/east-hotels/",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "官方明確與傳統奢華區隔；未確認獨立STR級距。"
         },
         {
           "id": "LHI-BRD-00084",
           "name": "Upper House",
-          "tier": "奢華",
+          "tier": "奢華（設計精品飯店）",
           "category": "luxury",
           "originalSegment": "奢華",
           "description": "居舍於二〇二五年十月正式整合原居舍系列，成為太古酒店的統一全球品牌。旗下香港、成都與上海據點各具地方文化及建築特色，以具個人風格的設計、親切接待及相對私密的住宿體驗建立品牌識別。",
@@ -5811,7 +6115,22 @@
             "居舍"
           ],
           "countryCode": "HK",
-          "country": "香港"
+          "country": "香港",
+          "categoryBasis": "官方品牌／住宿產品定位資料已核對；獨立STR級距本輪未確認，依官方定位或保留原編輯分類，不推定價格帶或星級。",
+          "marketPosition": "Luxury / personalised hospitality",
+          "accommodationType": "設計導向奢華精品飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.swirehotels.com/en/our-story/development/",
+          "positioningSupportingSources": [
+            "https://www.swirehotels.com/en/our-story/development/",
+            "https://www.swirehotels.com/en/Our-Story/Media/Press-Release/SH/2025/UH-Rebrand/"
+          ],
+          "categorySource": "https://www.swirehotels.com/en/our-story/development/",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "2025統一品牌；未確認獨立STR級距；曼谷品牌住宅不計入飯店。"
         }
       ],
       "history": [
