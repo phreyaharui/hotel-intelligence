@@ -4423,7 +4423,7 @@
           "name": "Atlantis",
           "tier": "奢華（大型綜合度假村）",
           "category": "luxury",
-          "originalSegment": "Luxury",
+          "originalSegment": "Luxury resorts",
           "description": "以大型目的地度假村為主要住宿形式的品牌，旗下在杜拜及中國等地發展結合旅宿與休閒娛樂的設施。住宿體驗著重完整的度假目的地安排，透過不同規模的飯店及娛樂活動服務家庭與一般休閒旅行客群。",
           "source": "https://www.kerzner.com/our-brands",
           "aliases": [],
@@ -4443,14 +4443,18 @@
           ],
           "categorySource": "https://www.atlantis.com/",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "不同物業及The Royal系列不可視為同一星級；未確認獨立STR級距。"
+          "positioningNote": "不同物業及The Royal系列不可視為同一星級；未確認獨立STR級距。",
+          "officialSegmentSource": "https://www.kerzner.com/our-brands",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialDevelopmentSegment": "大型目的地度假村",
+          "officialDevelopmentSegmentSource": "https://www.kerzner.com/our-brands"
         },
         {
           "id": "LHI-BRD-00056",
           "name": "One&Only",
           "tier": "頂級奢華（飯店及度假村）",
           "category": "luxury",
-          "originalSegment": "Luxury",
+          "originalSegment": "Luxury resorts",
           "description": "One&Only 是 Kerzner International 於2002年推出的奢華度假品牌，起初將既有高端度假物業整合於共同品牌識別之下，著重國際休閒旅遊市場。品牌強調目的地的自然環境、文化及個人化服務，並以 We Create Joy 作為服務理念，透過不同物業的設計與體驗呈現地方特色。其發展由海濱度假延伸至自然度假村、都市度假及私人住宅，提供不同場景的高端休閒體驗。與同集團以大型綜合娛樂及目的地設施為重點的 Atlantis 具有不同定位，亦不宜將所有品牌住宅計為飯店。",
           "source": "https://www.kerzner.com/our-brands",
           "aliases": [],
@@ -4472,9 +4476,13 @@
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "Kerzner官方品牌級介紹直接稱頂級奢華旅宿，2023品牌活動新聞稿亦明確；STR Luxury仍保留，私人住宅不算飯店。",
+          "positioningNote": "Kerzner官方品牌級介紹直接稱頂級奢華旅宿，2023品牌活動新聞稿亦明確；STR Luxury仍保留，私人住宅不算飯店。；保留既有本站頂級奢華編輯定位；本輪集團品牌頁未單獨明列其統一市場級距，不覆蓋為Luxury。",
           "editorialMarketTier": "Ultra Luxury",
-          "editorialMarketEvidence": "官方品牌級明示"
+          "editorialMarketEvidence": "官方品牌級明示",
+          "officialSegmentSource": "https://www.kerzner.com/our-brands",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialDevelopmentSegment": "私密奢華度假旅宿",
+          "officialDevelopmentSegmentSource": "https://www.kerzner.com/our-brands"
         },
         {
           "id": "LHI-BRD-00268",
@@ -4501,7 +4509,11 @@
           ],
           "categorySource": "https://www.rarefindsresorts.com/",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方涵蓋精品及奢華旅宿，保留原編輯分類，不推定所有據點星級。"
+          "positioningNote": "官方涵蓋精品及奢華旅宿，保留原編輯分類，不推定所有據點星級。",
+          "officialSegmentSource": "https://www.kerzner.com/our-brands",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialDevelopmentSegment": "特色目的地旅宿",
+          "officialDevelopmentSegmentSource": "https://www.kerzner.com/our-brands"
         },
         {
           "id": "LHI-BRD-00267",
@@ -4529,7 +4541,11 @@
           ],
           "categorySource": "https://www.kerznercommunications.com/kerzner-international-set-to-expand-global-presence-of-siro-brand-with-announcement-of-siro-roppongi-tokyo/?lang=eng",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方2025年東京開發公告將SIRO與集團其他Luxury／Ultra Luxury度假品牌區隔，主打健康及運動恢復；官方網站標題使用Luxury Fitness & Wellness Hotels，仍不足以確定單一細分級距。"
+          "positioningNote": "官方2025年東京開發公告將SIRO與集團其他Luxury／Ultra Luxury度假品牌區隔，主打健康及運動恢復；官方網站標題使用Luxury Fitness & Wellness Hotels，仍不足以確定單一細分級距。",
+          "officialSegmentSource": "https://www.kerzner.com/our-brands",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialDevelopmentSegment": "運動及健康旅宿",
+          "officialDevelopmentSegmentSource": "https://www.kerzner.com/our-brands"
         }
       ],
       "history": [
@@ -4562,7 +4578,7 @@
           "name": "Cordis",
           "tier": "奢華（STR；官方高端）",
           "category": "luxury",
-          "originalSegment": "五星級",
+          "originalSegment": "Upscale",
           "description": "二〇一五年於香港創立的五星級飯店品牌，名稱取自拉丁文中代表心的詞語。品牌強調與所在地社區的連結及親切服務，除都市飯店外亦拓展度假村，並透過地方藝術及永續相關計畫發展不同旅宿體驗。",
           "source": "https://www.langhamhospitalitygroup.com/en/brands/",
           "aliases": [],
@@ -4582,14 +4598,22 @@
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方Upscale且稱五星系列；STR Luxury按房價，本站沿用既有STR級距分類並明示差異，非旗艦The Langham同等服務認證。"
+          "positioningNote": "官方Upscale且稱五星系列；STR Luxury按房價，本站沿用既有STR級距分類並明示差異，非旗艦The Langham同等服務認證。；官方開發定位Upscale、官方品牌介紹五星級、STR Luxury，各自獨立。",
+          "officialSegmentSource": "https://www.langhamhospitalitygroup.com/en/media/latest-news/city-of-the-future-to-welcome-cordis-and-yingnflo/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialMarketSegment": "Upscale",
+          "officialMarketSegmentSource": "https://www.langhamhospitalitygroup.com/en/media/latest-news/city-of-the-future-to-welcome-cordis-and-yingnflo/",
+          "officialDevelopmentSegment": "完整服務型",
+          "officialDevelopmentSegmentSource": "https://www.langhamhospitalitygroup.com/en/media/latest-news/city-of-the-future-to-welcome-cordis-and-yingnflo/",
+          "officialStarPositioning": "官方定位：五星級（非各地統一認證）",
+          "officialStarPositioningSource": "https://www.langhamhospitalitygroup.com/en/brands/"
         },
         {
           "id": "LHI-BRD-00258",
           "name": "Eaton",
           "tier": "高端（生活風格飯店）",
           "category": "premium",
-          "originalSegment": "生活風格",
+          "originalSegment": "Lifestyle",
           "description": "以文化交流及社會參與為核心的生活風格旅宿品牌，將住宿與藝術、社區活動及身心健康概念結合。相較於傳統奢華飯店的服務模式，品牌更注重公共空間所形成的交流機會，目前在香港及華盛頓設有旅宿。",
           "source": "https://www.langhamhospitalitygroup.com/en/brands/",
           "aliases": [],
@@ -4608,14 +4632,18 @@
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "STR Eaton / Great Eagle，從生活風格類調整至高端類，保留生活風格型態。"
+          "positioningNote": "STR Eaton / Great Eagle，從生活風格類調整至高端類，保留生活風格型態。",
+          "officialSegmentSource": "https://www.langhamhospitalitygroup.com/en/brands/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialDevelopmentSegment": "文化及健康生活風格",
+          "officialDevelopmentSegmentSource": "https://www.langhamhospitalitygroup.com/en/brands/"
         },
         {
           "id": "LHI-BRD-00078",
           "name": "The Langham",
           "tier": "奢華（旗艦飯店）",
           "category": "luxury",
-          "originalSegment": "奢華",
+          "originalSegment": "Luxury",
           "description": "品牌歷史可追溯至一八六五年開幕的倫敦朗廷飯店，現為朗廷酒店集團的旗艦奢華品牌。以英式待客傳統為基礎，結合精緻服務及各地城市特色，在國際主要門戶城市發展飯店與度假住宿。",
           "source": "https://www.langhamhospitalitygroup.com/en/brands/",
           "aliases": [
@@ -4636,14 +4664,20 @@
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "STR Langham / Great Eagle；與Cordis官方市場定位有別。"
+          "positioningNote": "STR Langham / Great Eagle；與Cordis官方市場定位有別。",
+          "officialSegmentSource": "https://www.langhamhospitalitygroup.com/en/brands/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialMarketSegment": "Luxury",
+          "officialMarketSegmentSource": "https://www.langhamhospitalitygroup.com/en/brands/",
+          "officialDevelopmentSegment": "旗艦品牌",
+          "officialDevelopmentSegmentSource": "https://www.langhamhospitalitygroup.com/en/brands/"
         },
         {
           "id": "LHI-BRD-00259",
           "name": "Ying’nFlo",
           "tier": "中高階（精選服務型飯店）",
           "category": "midscale",
-          "originalSegment": "精選服務",
+          "originalSegment": "Select service",
           "description": "朗廷集團於二〇二二年推出的精選服務飯店品牌，首間概念飯店位於香港灣仔。以較簡化的飯店服務及輕鬆的住宿方式回應不同旅行需求，並在香港之外拓展中國內地市場，與集團旗艦奢華品牌形成區隔。",
           "source": "https://www.langhamhospitalitygroup.com/en/brands/",
           "aliases": [],
@@ -4663,7 +4697,13 @@
           ],
           "categorySource": "https://www.langhamhospitalitygroup.com/en/media/latest-news/city-of-the-future-to-welcome-cordis-and-yingnflo/",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方明確Upper Midscale；獨立STR級距未確認。"
+          "positioningNote": "官方明確Upper Midscale；獨立STR級距未確認。",
+          "officialSegmentSource": "https://www.langhamhospitalitygroup.com/en/media/latest-news/city-of-the-future-to-welcome-cordis-and-yingnflo/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialMarketSegment": "Upper Midscale",
+          "officialMarketSegmentSource": "https://www.langhamhospitalitygroup.com/en/media/latest-news/city-of-the-future-to-welcome-cordis-and-yingnflo/",
+          "officialDevelopmentSegment": "精選服務型",
+          "officialDevelopmentSegmentSource": "https://www.langhamhospitalitygroup.com/en/media/latest-news/city-of-the-future-to-welcome-cordis-and-yingnflo/"
         }
       ],
       "history": [
@@ -8329,7 +8369,7 @@
           "name": "JEN",
           "tier": "高端（生活風格飯店）",
           "category": "premium",
-          "originalSegment": "生活風格",
+          "originalSegment": "Lifestyle",
           "description": "旅之酒店是香格里拉旗下以都市生活及設計為特色的住宿品牌，主要在亞洲交通與商務樞紐城市發展。品牌透過科技輔助、彈性空間與全天候便利服務，回應旅客探索城市及自主安排旅行節奏的需求。",
           "source": "https://www.shangri-la.com/group/cn/our-story/about-shangri-la",
           "aliases": [
@@ -8350,14 +8390,18 @@
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "STR Hotel Jen / Shangri-La；不推定各館均為同一星級。"
+          "positioningNote": "STR Hotel Jen / Shangri-La；不推定各館均為同一星級。",
+          "officialSegmentSource": "https://www.shangri-la.com/brand/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialDevelopmentSegment": "設計及生活風格",
+          "officialDevelopmentSegmentSource": "https://www.shangri-la.com/brand/"
         },
         {
           "id": "LHI-BRD-00274",
           "name": "Kerry Hotels",
           "tier": "高端（完整服務型飯店）",
           "category": "premium",
-          "originalSegment": "高端",
+          "originalSegment": "Lifestyle",
           "description": "嘉里酒店於二〇一一年在上海與北京推出首批據點，著重飯店與所在地社區之間的連結。作為香格里拉集團的住宿系列之一，品牌面向都市商務及休閒客群，將住宿與地方生活及公共交流的理念相互結合。",
           "source": "https://www.shangri-la.com/group/cn/our-story/about-shangri-la",
           "aliases": [
@@ -8379,14 +8423,20 @@
           ],
           "categorySource": "https://www.shangri-la.com/gtld/kerry/en/index.htm",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方明確五星級品牌，以社區及生活風格為特色；五星不等於STR Luxury或Upper Upscale，細分級距待確認。"
+          "positioningNote": "官方明確五星級品牌，以社區及生活風格為特色；五星不等於STR Luxury或Upper Upscale，細分級距待確認。",
+          "officialSegmentSource": "https://www.shangri-la.com/brand/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialDevelopmentSegment": "在地生活風格",
+          "officialDevelopmentSegmentSource": "https://www.shangri-la.com/brand/",
+          "officialStarPositioning": "官方定位：五星級（非各地統一認證）",
+          "officialStarPositioningSource": "https://www.shangri-la.com/gtld/kerry/en/index.htm"
         },
         {
           "id": "LHI-BRD-00273",
           "name": "Shangri-La",
           "tier": "奢華（飯店及度假村）",
           "category": "luxury",
-          "originalSegment": "奢華",
+          "originalSegment": "Luxury",
           "description": "香格里拉是集團核心奢華住宿品牌，以亞洲待客文化及服務理念為特色，旗下涵蓋城市酒店與度假村。品牌面向國際商務和休閒旅客，透過各地住宿據點呈現不同目的地文化及高端住宿體驗。",
           "source": "https://www.shangri-la.com/group/cn/our-story/about-shangri-la",
           "aliases": [
@@ -8407,14 +8457,22 @@
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方住宿產品與市場定位分開記錄。"
+          "positioningNote": "官方住宿產品與市場定位分開記錄。",
+          "officialSegmentSource": "https://www.shangri-la.com/brand/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialMarketSegment": "Luxury",
+          "officialMarketSegmentSource": "https://www.shangri-la.com/brand/",
+          "officialDevelopmentSegment": "完整服務型",
+          "officialDevelopmentSegmentSource": "https://www.shangri-la.com/brand/",
+          "officialStarPositioning": "官方定位：五星級（非各地統一認證）",
+          "officialStarPositioningSource": "https://www.shangri-la.com/brand/"
         },
         {
           "id": "LHI-BRD-00307",
           "name": "Shangri-La Signatures",
           "tier": "頂級奢華（精品飯店）",
           "category": "luxury",
-          "originalSegment": "奢華",
+          "originalSegment": "Ultra Luxury",
           "description": "香格里拉於二〇二五年推出的頂級奢華住宿品牌，首間酒店為杭州西湖畔的水知心居。品牌著重亞洲待客文化與地方傳統，透過個人專屬管家安排文化體驗，並以細緻且個人化的服務呈現目的地特色。",
           "source": "https://www.shangri-la.com/group/cn/our-story/about-shangri-la",
           "aliases": [],
@@ -8435,14 +8493,20 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningNote": "獨立系列，不沿用Shangri-La的STR級距。",
           "editorialMarketTier": "Ultra Luxury",
-          "editorialMarketEvidence": "集團官方品牌系列既有定位紀錄"
+          "editorialMarketEvidence": "集團官方品牌系列既有定位紀錄",
+          "officialSegmentSource": "https://www.shangri-la.com/brand/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialMarketSegment": "Ultra Luxury",
+          "officialMarketSegmentSource": "https://www.shangri-la.com/brand/",
+          "officialDevelopmentSegment": "精品飯店",
+          "officialDevelopmentSegmentSource": "https://www.shangri-la.com/brand/"
         },
         {
           "id": "LHI-BRD-00276",
           "name": "Traders",
           "tier": "高端（商務及觀光飯店）",
           "category": "premium",
-          "originalSegment": "商務住宿",
+          "originalSegment": "Business",
           "description": "商貿酒店為香格里拉集團旗下著重實用性的住宿品牌，據點分布於亞洲及中東的商務中心。主要面向商務及休閒旅行需求，與集團旗艦奢華住宿形成市場區隔，提供以日常旅行便利性為核心的住宿選擇。",
           "source": "https://www.shangri-la.com/group/cn/our-story/about-shangri-la",
           "aliases": [
@@ -8463,7 +8527,11 @@
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "STR Traders Hotel；官方強調實用，不等於中階。"
+          "positioningNote": "STR Traders Hotel；官方強調實用，不等於中階。",
+          "officialSegmentSource": "https://www.shangri-la.com/brand/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialDevelopmentSegment": "機能型商務及休閒住宿",
+          "officialDevelopmentSegmentSource": "https://www.shangri-la.com/brand/"
         }
       ],
       "history": [
@@ -9073,7 +9141,13 @@
           "categorySource": "https://www.shillahotels.com/en/shillahotels/hub/footer/inquires/hotelDevelopment.do",
           "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方開發指南明確標示Upper-Upscale、Full Service；獨立STR級距仍未確認。與The Shilla旗艦奢華及Shilla Stay高端精選服務區別。"
+          "positioningNote": "官方開發指南明確標示Upper-Upscale、Full Service；獨立STR級距仍未確認。與The Shilla旗艦奢華及Shilla Stay高端精選服務區別。",
+          "officialSegmentSource": "https://www.shillahotels.com/en/shillahotels/hub/footer/inquires/hotelDevelopment.do",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialMarketSegment": "Upper Upscale",
+          "officialMarketSegmentSource": "https://www.shillahotels.com/en/shillahotels/hub/footer/inquires/hotelDevelopment.do",
+          "officialDevelopmentSegment": "完整服務型",
+          "officialDevelopmentSegmentSource": "https://www.shillahotels.com/en/shillahotels/hub/footer/inquires/hotelDevelopment.do"
         },
         {
           "id": "LHI-BRD-00287",
@@ -9102,7 +9176,13 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月級距（全球品牌平均每日房價）；住宿類型依官方資料，非個別飯店星級。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": " 新羅官方開發指南明確標示Upscale、Select Service；保留既有STR紀錄（如有）。"
+          "positioningNote": " 新羅官方開發指南明確標示Upscale、Select Service；保留既有STR紀錄（如有）。",
+          "officialSegmentSource": "https://www.shillahotels.com/en/shillahotels/hub/footer/inquires/hotelDevelopment.do",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialMarketSegment": "Upscale",
+          "officialMarketSegmentSource": "https://www.shillahotels.com/en/shillahotels/hub/footer/inquires/hotelDevelopment.do",
+          "officialDevelopmentSegment": "精選服務型",
+          "officialDevelopmentSegmentSource": "https://www.shillahotels.com/en/shillahotels/hub/footer/inquires/hotelDevelopment.do"
         },
         {
           "id": "LHI-BRD-00286",
@@ -9128,7 +9208,13 @@
           "categorySource": "https://www.shillahotels.com/en/shillahotels/hub/brand/index.do",
           "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.shillahotels.com/en/shillahotels/hub/footer/inquires/hotelDevelopment.do",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialMarketSegment": "Luxury",
+          "officialMarketSegmentSource": "https://www.shillahotels.com/en/shillahotels/hub/footer/inquires/hotelDevelopment.do",
+          "officialDevelopmentSegment": "完整服務型",
+          "officialDevelopmentSegmentSource": "https://www.shillahotels.com/en/shillahotels/hub/footer/inquires/hotelDevelopment.do"
         }
       ],
       "history": [
@@ -9808,14 +9894,20 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
           "categoryBasis": "CoStar STR 2026年2月品牌級距；官方定位及住宿型態分開記錄，非飯店星級。",
-          "positioningNote": "STR Baglioni / The Palace Company Europe；歐洲飯店不概括為全包式。"
+          "positioningNote": "STR Baglioni / The Palace Company Europe；歐洲飯店不概括為全包式。",
+          "officialSegmentSource": "https://www.thepalacecompany.com/press-room/the-palace-company",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialMarketSegment": "Luxury",
+          "officialMarketSegmentSource": "https://www.thepalacecompany.com/press-room/the-palace-company",
+          "officialDevelopmentSegment": "歐式飯店及度假村",
+          "officialDevelopmentSegmentSource": "https://www.thepalacecompany.com/press-room/the-palace-company"
         },
         {
           "id": "LHI-BRD-00330",
           "name": "Palace Resorts",
           "tier": "奢華（全包式度假村）",
           "category": "luxury",
-          "originalSegment": "Hotel portfolio",
+          "originalSegment": "Luxury all-inclusive",
           "description": "以墨西哥加勒比海全包式度假住宿為核心，旗下物業提供餐飲、休閒及娛樂設施，並依不同據點服務家庭或成人旅客。品牌與 Moon Palace Resorts 分列。",
           "source": "https://www.thepalacecompany.com/press-room/the-palace-company",
           "aliases": [],
@@ -9834,14 +9926,20 @@
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "STR Palace Resort / Palace Resorts；排除無關同名Palace Hotels，不延伸至Moon Palace或Le Blanc。"
+          "positioningNote": "STR Palace Resort / Palace Resorts；排除無關同名Palace Hotels，不延伸至Moon Palace或Le Blanc。",
+          "officialSegmentSource": "https://www.thepalacecompany.com/press-room/the-palace-company",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialMarketSegment": "Luxury",
+          "officialMarketSegmentSource": "https://www.thepalacecompany.com/press-room/the-palace-company",
+          "officialDevelopmentSegment": "全包式度假村",
+          "officialDevelopmentSegmentSource": "https://www.thepalacecompany.com/press-room/the-palace-company"
         },
         {
           "id": "LHI-BRD-00331",
           "name": "Moon Palace Resorts",
           "tier": "奢華（家庭全包式度假村）",
           "category": "luxury",
-          "originalSegment": "Hotel portfolio",
+          "originalSegment": "Family all-inclusive",
           "description": "以家庭友善全包式度假村為核心，提供多樣餐飲、娛樂與休閒設施，住宿組合涵蓋墨西哥及牙買加等加勒比海目的地，亦服務團體旅客。",
           "source": "https://www.thepalacecompany.com/press-room/the-palace-company",
           "aliases": [],
@@ -9863,14 +9961,18 @@
           ],
           "categorySource": "https://www.moonpalace.com/",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "品牌官網明確描述全系列all-inclusive luxury；母公司另強調家庭導向，本站列編輯奢華，非獨立STR，不沿用Palace Resorts實績。"
+          "positioningNote": "品牌官網明確描述全系列all-inclusive luxury；母公司另強調家庭導向，本站列編輯奢華，非獨立STR，不沿用Palace Resorts實績。",
+          "officialSegmentSource": "https://www.thepalacecompany.com/press-room/the-palace-company",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialDevelopmentSegment": "家庭全包式度假村",
+          "officialDevelopmentSegmentSource": "https://www.thepalacecompany.com/press-room/the-palace-company"
         },
         {
           "id": "LHI-BRD-00332",
           "name": "Le Blanc Spa Resorts",
           "tier": "奢華（成人限定全包式度假村）",
           "category": "luxury",
-          "originalSegment": "Hotel portfolio",
+          "originalSegment": "Adults-only all-inclusive",
           "description": "成人限定的奢華全包式度假品牌，重視水療、餐飲及個人化服務，官方住宿組合包括墨西哥坎昆與洛斯卡沃斯，與家庭導向品牌分列。",
           "source": "https://www.thepalacecompany.com/press-room/the-palace-company",
           "aliases": [],
@@ -9889,7 +9991,11 @@
           ],
           "categorySource": "https://www.thepalacecompany.com/press-room/palazzo-firenze-new-design",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方稱成人限定Five Diamond度假村，奢華為編輯定位；鑽石評級不是STR，未找到獨立列項。"
+          "positioningNote": "官方稱成人限定Five Diamond度假村，奢華為編輯定位；鑽石評級不是STR，未找到獨立列項。；集團新聞稿描述Five Diamond，非五星級，不寫入星等欄位。",
+          "officialSegmentSource": "https://www.thepalacecompany.com/press-room/the-palace-company",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialDevelopmentSegment": "成人限定全包式水療度假村",
+          "officialDevelopmentSegmentSource": "https://www.thepalacecompany.com/press-room/the-palace-company"
         }
       ],
       "history": [
@@ -10396,7 +10502,13 @@
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "STR列名Address / Emaar；不包含純住宅。"
+          "positioningNote": "STR列名Address / Emaar；不包含純住宅。",
+          "officialSegmentSource": "https://www.emaarhospitality.com/en/hotels-and-resorts/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialMarketSegment": "Luxury",
+          "officialMarketSegmentSource": "https://www.emaarhospitality.com/en/hotels-and-resorts/",
+          "officialDevelopmentSegment": "高級奢華",
+          "officialDevelopmentSegmentSource": "https://www.emaarhospitality.com/en/hotels-and-resorts/"
         },
         {
           "id": "LHI-BRD-00323",
@@ -10423,14 +10535,18 @@
             "https://www.armanihotels.com/en"
           ],
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "品牌官網明確使用Luxury，獨立STR級距未確認。與Emaar的營運合作不代表Emaar持有Armani商標，所有權另核。"
+          "positioningNote": "品牌官網明確使用Luxury，獨立STR級距未確認。與Emaar的營運合作不代表Emaar持有Armani商標，所有權另核。",
+          "officialSegmentSource": "https://www.emaarhospitality.com/en/hotels-and-resorts/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialDevelopmentSegment": "設計及時尚旅宿",
+          "officialDevelopmentSegmentSource": "https://www.emaarhospitality.com/en/hotels-and-resorts/"
         },
         {
           "id": "LHI-BRD-00324",
           "name": "Palace Hotels + Resorts",
           "tier": "奢華（文化特色飯店）",
           "category": "luxury",
-          "originalSegment": "Hotel portfolio",
+          "originalSegment": "Cultural hospitality",
           "description": "伊瑪爾官方列出的住宿系列，以所在地文化及環境作為旅宿體驗的重要設計背景，現有阿聯據點。此品牌與日本皇宮酒店並非相同住宿體系，百科分別保留永久識別及集團關係，避免因名稱相近而誤合併。",
           "source": "https://www.emaarhospitality.com/en/hotels-and-resorts/",
           "aliases": [],
@@ -10449,7 +10565,11 @@
           "positioningSupportingSources": [
             "https://www.emaarhospitality.com/en/hotels-and-resorts/"
           ],
-          "positioningNote": "Emaar官方品牌目錄說明地方文化特色；並未給出與Address或Vida相同的級距標示，不以同名STR Palace Resort替代。"
+          "positioningNote": "Emaar官方品牌目錄說明地方文化特色；並未給出與Address或Vida相同的級距標示，不以同名STR Palace Resort替代。",
+          "officialSegmentSource": "https://www.emaarhospitality.com/en/hotels-and-resorts/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialDevelopmentSegment": "在地文化特色旅宿",
+          "officialDevelopmentSegmentSource": "https://www.emaarhospitality.com/en/hotels-and-resorts/"
         },
         {
           "id": "LHI-BRD-00325",
@@ -10475,7 +10595,13 @@
             "https://www.rovehotels.com/en/development/"
           ],
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "STR Rove / Rove Hospitality LLC；現行開發官網區分飯店與品牌住宅，不將Rove Home純住宅計入。"
+          "positioningNote": "STR Rove / Rove Hospitality LLC；現行開發官網區分飯店與品牌住宅，不將Rove Home純住宅計入。",
+          "officialSegmentSource": "https://ma.emaar.com/en/press-release-listing/emaar-hospitality-group-marks-historic-milestone-of-50-operational-and-upcoming-hotel-projects/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialMarketSegment": "Midscale",
+          "officialMarketSegmentSource": "https://ma.emaar.com/en/press-release-listing/emaar-hospitality-group-marks-historic-milestone-of-50-operational-and-upcoming-hotel-projects/",
+          "officialDevelopmentSegment": "當代生活風格",
+          "officialDevelopmentSegmentSource": "https://ma.emaar.com/en/press-release-listing/emaar-hospitality-group-marks-historic-milestone-of-50-operational-and-upcoming-hotel-projects/"
         },
         {
           "id": "LHI-BRD-00322",
@@ -10501,7 +10627,13 @@
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方Upscale與STR Upper Upscale並存。"
+          "positioningNote": "官方Upscale與STR Upper Upscale並存。",
+          "officialSegmentSource": "https://www.emaarhospitality.com/en/hotels-and-resorts/",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialMarketSegment": "Upscale",
+          "officialMarketSegmentSource": "https://www.emaarhospitality.com/en/hotels-and-resorts/",
+          "officialDevelopmentSegment": "生活風格",
+          "officialDevelopmentSegmentSource": "https://www.emaarhospitality.com/en/hotels-and-resorts/"
         }
       ],
       "history": [
