@@ -4415,7 +4415,9 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningSupportingSources": [
             "https://www.hotel-development.marriott.com/brands/select-brands"
-          ]
+          ],
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00124",
@@ -4440,7 +4442,9 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningSupportingSources": [
             "https://www.hotel-development.marriott.com/brands/select-brands"
-          ]
+          ],
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00134",
@@ -4465,7 +4469,9 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningSupportingSources": [
             "https://www.marriott.com/brands.mi"
-          ]
+          ],
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00136",
@@ -4490,7 +4496,9 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningSupportingSources": [
             "https://www.marriott.com/brands.mi"
-          ]
+          ],
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00014",
@@ -4526,7 +4534,9 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningNote": "品牌官網以absolute luxury及ultimate luxury描述全系列；Skift於2024-12-09刊載品牌高階主管訪談，媒體將品牌描述為ultra-luxury。本站據此作編輯判定，非萬豪正式分組，萬豪仍列Luxury；未確認獨立STR。",
           "editorialMarketTier": "Ultra Luxury",
-          "editorialMarketEvidence": "官方品牌描述與產業媒體交叉支持"
+          "editorialMarketEvidence": "官方品牌描述與產業媒體交叉支持",
+          "officialSegmentSource": "https://www.hotel-development.marriott.com/brands/luxury-brands",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00123",
@@ -4551,7 +4561,9 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningSupportingSources": [
             "https://www.hotel-development.marriott.com/brands/select-brands"
-          ]
+          ],
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00127",
@@ -4576,7 +4588,11 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningSupportingSources": [
             "https://www.hotel-development.marriott.com/brands/midscale"
-          ]
+          ],
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialDevelopmentSegment": "Midscale",
+          "officialDevelopmentSegmentSource": "https://www.hotel-development.marriott.com/brands/midscale"
         },
         {
           "id": "LHI-BRD-00118",
@@ -4601,7 +4617,9 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningSupportingSources": [
             "https://www.hotel-development.marriott.com/brands/select-brands"
-          ]
+          ],
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00114",
@@ -4629,7 +4647,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距；依全球品牌平均每日房價分類，非個別飯店星級或服務等級。住宿類型依官方品牌資料。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "萬豪官方列為 Premium，STR為Upscale，兩種分類口徑並存。"
+          "positioningNote": "萬豪官方列為 Premium，STR為Upscale，兩種分類口徑並存。",
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00137",
@@ -4656,14 +4676,16 @@
             "https://design-hotels.marriott.com/about-us/hotel-selection-process/"
           ],
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "萬豪現行品牌目錄列於Collections而非Luxury；成員各自獨立，部分參與Bonvoy，不宣稱統一級距。"
+          "positioningNote": "萬豪現行品牌目錄列於Collections而非Luxury；成員各自獨立，部分參與Bonvoy，不宣稱統一級距。",
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00025",
           "name": "EDITION",
           "tier": "奢華（生活風格）",
           "category": "luxury",
-          "originalSegment": "Distinctive Luxury",
+          "originalSegment": "Luxury",
           "description": "由萬豪國際與精品飯店發展先驅伊恩施拉格共同構思，以當代設計及個別飯店的空間識別重新詮釋奢華住宿。品牌結合地方文化、餐飲及娛樂空間，讓各間飯店呈現不同的城市氣質，而非採用完全一致的裝潢模式。",
           "source": "https://www.marriott.com/brands.mi",
           "aliases": [],
@@ -4684,7 +4706,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距；依全球品牌平均每日房價分類，非個別飯店星級或服務等級。住宿類型依官方品牌資料。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00132",
@@ -4712,7 +4736,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距；依全球品牌平均每日房價分類，非個別飯店星級或服務等級。住宿類型依官方品牌資料。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00121",
@@ -4737,7 +4763,9 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningSupportingSources": [
             "https://www.hotel-development.marriott.com/global-expansion-of-fairfield-hotels"
-          ]
+          ],
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00119",
@@ -4762,7 +4790,9 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningSupportingSources": [
             "https://www.hotel-development.marriott.com/brands/select-brands"
-          ]
+          ],
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00128",
@@ -4787,7 +4817,11 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningSupportingSources": [
             "https://www.hotel-development.marriott.com/brands/midscale"
-          ]
+          ],
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialDevelopmentSegment": "Midscale",
+          "officialDevelopmentSegmentSource": "https://www.hotel-development.marriott.com/brands/midscale"
         },
         {
           "id": "LHI-BRD-00117",
@@ -4815,7 +4849,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距；依全球品牌平均每日房價分類，非個別飯店星級或服務等級。住宿類型依官方品牌資料。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00038",
@@ -4843,7 +4879,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距；依全球品牌平均每日房價分類，非個別飯店星級或服務等級。住宿類型依官方品牌資料。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00043",
@@ -4871,14 +4909,16 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距；依全球品牌平均每日房價分類，非個別飯店星級或服務等級。住宿類型依官方品牌資料。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00046",
           "name": "Luxury Collection",
           "tier": "奢華（精選系列）",
           "category": "luxury",
-          "originalSegment": "Distinctive Luxury",
+          "originalSegment": "Luxury",
           "description": "豪華精選的歷史可追溯至一九〇六年於義大利威尼斯創立的飯店體系，一九九四年發展為現代品牌。旗下匯集具有獨特歷史、地方文化及建築特色的奢華飯店，各館保留個別識別，藉住宿體驗呈現不同目的地的文化傳承。",
           "source": "https://www.marriott.com/brands.mi",
           "aliases": [],
@@ -4899,7 +4939,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距；依全球品牌平均每日房價分類，非個別飯店星級或服務等級。住宿類型依官方品牌資料。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00135",
@@ -4927,7 +4969,11 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距；依全球品牌平均每日房價分類，非個別飯店星級或服務等級。住宿類型依官方品牌資料。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialStarPositioning": "官方定位：五星級公寓（非各地統一認證）",
+          "officialStarPositioningSource": "https://www.marriott.com/brands.mi"
         },
         {
           "id": "LHI-BRD-00112",
@@ -4955,7 +5001,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距；依全球品牌平均每日房價分類，非個別飯店星級或服務等級。住宿類型依官方品牌資料。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00125",
@@ -4980,7 +5028,9 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningSupportingSources": [
             "https://www.hotel-development.marriott.com/brands/select-brands"
-          ]
+          ],
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00139",
@@ -5010,7 +5060,9 @@
             "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
             "https://www.marriott.com/brands.mi"
           ],
-          "positioningNote": "保留既有STR跨級距紀錄；萬豪官方FAQ說明Postcard Cabins及部分Trailborn物業參與，不能視為所有Trailborn住宿均在組合內，亦不套用上位系列級距至個別品牌。"
+          "positioningNote": "保留既有STR跨級距紀錄；萬豪官方FAQ說明Postcard Cabins及部分Trailborn物業參與，不能視為所有Trailborn住宿均在組合內，亦不套用上位系列級距至個別品牌。",
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00126",
@@ -5035,7 +5087,9 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningSupportingSources": [
             "https://www.hotel-development.marriott.com/brands/select-brands"
-          ]
+          ],
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00116",
@@ -5063,7 +5117,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距；依全球品牌平均每日房價分類，非個別飯店星級或服務等級。住宿類型依官方品牌資料。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00130",
@@ -5091,7 +5147,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距；依全球品牌平均每日房價分類，非個別飯店星級或服務等級。住宿類型依官方品牌資料。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00066",
@@ -5119,14 +5177,16 @@
           ],
           "categoryBasis": "CoStar STR 2026年2月品牌級距；依全球品牌平均每日房價分類，非個別飯店星級或服務等級。住宿類型依官方品牌資料。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00067",
           "name": "Ritz-Carlton Reserve",
           "tier": "頂級奢華（私密旅宿）",
           "category": "luxury",
-          "originalSegment": "Distinctive Luxury",
+          "originalSegment": "Luxury",
           "description": "麗思卡爾頓旗下著重私密度假體驗的奢華品牌，首間旅宿於二〇〇九年在泰國喀比開幕。各地度假村依據所在環境發展獨特的建築及住宿特色，重視自然景觀、地方文化與個人化服務，提供不同於大型都市飯店的住宿選擇。",
           "source": "https://www.marriott.com/brands.mi",
           "aliases": [],
@@ -5150,7 +5210,9 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningNote": "萬豪2026-12-02集團新聞稿明確以ultra-luxury形容Reserve品牌體驗；官方品牌名錄仍屬Distinctive Luxury，本站編輯分類與萬豪正式分組不同；未確認獨立STR，不沿用Ritz-Carlton。",
           "editorialMarketTier": "Ultra Luxury",
-          "editorialMarketEvidence": "官方品牌體驗描述"
+          "editorialMarketEvidence": "官方品牌體驗描述",
+          "officialSegmentSource": "https://www.marriott.com/luxury",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00129",
@@ -5176,7 +5238,11 @@
           "positioningSupportingSources": [
             "https://www.hotel-development.marriott.com/brands/midscale"
           ],
-          "positioningNote": "官方開發定位涵蓋 Midscale 至 Upscale；STR 2026-02基準為 Upper Midscale，不應將所有成員固定為中階。"
+          "positioningNote": "官方開發定位涵蓋 Midscale 至 Upscale；STR 2026-02基準為 Upper Midscale，不應將所有成員固定為中階。",
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialDevelopmentSegment": "Midscale / Upscale",
+          "officialDevelopmentSegmentSource": "https://www.hotel-development.marriott.com/brands/midscale"
         },
         {
           "id": "LHI-BRD-00070",
@@ -5204,7 +5270,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距；依全球品牌平均每日房價分類，非個別飯店星級或服務等級。住宿類型依官方品牌資料。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00120",
@@ -5229,7 +5297,9 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningSupportingSources": [
             "https://www.hotel-development.marriott.com/brands/select-brands"
-          ]
+          ],
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00075",
@@ -5257,7 +5327,9 @@
           ],
           "categoryBasis": "CoStar STR 2026年2月品牌級距；依全球品牌平均每日房價分類，非個別飯店星級或服務等級。住宿類型依官方品牌資料。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00133",
@@ -5285,7 +5357,11 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距；依全球品牌平均每日房價分類，非個別飯店星級或服務等級。住宿類型依官方品牌資料。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "officialDevelopmentSegment": "Midscale",
+          "officialDevelopmentSegmentSource": "https://www.hotel-development.marriott.com/brands/midscale"
         },
         {
           "id": "LHI-BRD-00113",
@@ -5312,7 +5388,9 @@
           ],
           "categoryBasis": "依官方品牌介紹確認產品定位及住宿類型；本輪未取得可直接對應之獨立STR品牌級距，不以其他品牌或上位系列級距代替。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "萬豪現行品牌目錄列Premium，屬多品牌度假會籍組合；既有各子品牌獨立STR Upper Upscale不能套用至整體。"
+          "positioningNote": "萬豪現行品牌目錄列Premium，屬多品牌度假會籍組合；既有各子品牌獨立STR Upper Upscale不能套用至整體。",
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00131",
@@ -5340,7 +5418,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距；依全球品牌平均每日房價分類，非個別飯店星級或服務等級。住宿類型依官方品牌資料。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00138",
@@ -5365,14 +5445,16 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningSupportingSources": [
             "https://www.marriott.com/brands.mi"
-          ]
+          ],
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00089",
           "name": "W Hotels",
           "tier": "奢華（生活風格）",
           "category": "luxury",
-          "originalSegment": "Distinctive Luxury",
+          "originalSegment": "Luxury",
           "description": "源於紐約都市社交文化的奢華生活風格品牌，以鮮明的設計語言及富有活力的公共空間區別於傳統奢華飯店。旗下飯店透過餐飲、音樂、社交活動與地方文化建立特色，讓住宿成為探索當代城市生活的一部分。",
           "source": "https://www.marriott.com/brands.mi",
           "aliases": [
@@ -5395,7 +5477,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距；依全球品牌平均每日房價分類，非個別飯店星級或服務等級。住宿類型依官方品牌資料。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00115",
@@ -5423,7 +5507,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距；依全球品牌平均每日房價分類，非個別飯店星級或服務等級。住宿類型依官方品牌資料。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00335",
@@ -5434,7 +5520,7 @@
           "countryCode": "IT",
           "category": "luxury",
           "tier": "奢華（養生度假）",
-          "originalSegment": "Luxury wellness",
+          "originalSegment": "Luxury",
           "aliases": [],
           "categoryBasis": "依官方品牌介紹確認產品定位及住宿類型；本輪未取得可直接對應之獨立STR品牌級距，不以其他品牌或上位系列級距代替。",
           "marketPosition": "Luxury",
@@ -5450,7 +5536,7 @@
           "categorySource": "https://help.marriott.com/s/article/Lefay-and-Marriott-Bonvoy",
           "categoryCheckedAt": "2026-12-14",
           "positioningNote": "官方明確定位奢華養生；未取得獨立STR級距。；官方明稱奢華養生品牌。",
-          "officialSegmentSource": "https://help.marriott.com/s/article/Lefay-and-Marriott-Bonvoy",
+          "officialSegmentSource": "https://www.marriott.com/brands.mi",
           "officialSegmentCheckedAt": "2026-12-14"
         },
         {
@@ -5462,7 +5548,7 @@
           "countryCode": "US",
           "category": "special",
           "tier": "特色住宿（木屋）",
-          "originalSegment": "Outdoor Collection / private cabins",
+          "originalSegment": "Outdoor Collection / sub-brand",
           "aliases": [],
           "categoryBasis": "官方品牌、企業資料及住宿型態複查；未確認獨立STR級距。",
           "marketPosition": "Design-forward cabins",
@@ -5480,7 +5566,7 @@
           "categorySource": "https://www.marriott.com/brands/outdoor-collection/postcard-cabins.mi",
           "categoryCheckedAt": "2026-12-14",
           "positioningNote": "萬豪官方品牌頁確認私人設計木屋及自然旅宿，無獨立級距，不沿用Outdoor Collection房價級距。；官方戶外住宿系列下的私人木屋；非房價級距。",
-          "officialSegmentSource": "https://www.marriott.com/brands/outdoor-collection/postcard-cabins.mi",
+          "officialSegmentSource": "https://www.marriott.com/brands/outdoor-collection.mi",
           "officialSegmentCheckedAt": "2026-12-14"
         },
         {
@@ -5488,7 +5574,7 @@
           "name": "Trailborn",
           "tier": "生活風格（戶外旅宿）",
           "category": "lifestyle",
-          "originalSegment": "Outdoor hospitality",
+          "originalSegment": "Outdoor Collection / sub-brand",
           "description": "Trailborn 以美國自然目的地及戶外探索為主軸，將具設計特色的住宿與在地活動結合，服務希望接近國家公園及山海景觀的旅客。2024年與萬豪簽訂長期合作協議，部分據點納入 Outdoor Collection by Marriott Bonvoy；此為合作關係而非萬豪收購 Trailborn。本站仍依個別飯店定位及開幕證據判斷是否納入追蹤。",
           "source": "https://www.prnewswire.com/news-releases/marriott-international-explores-the-outdoors-with-postcard-cabins-and-trailborn-302330128.html",
           "aliases": [],
@@ -5510,7 +5596,9 @@
             "https://help.marriott.com/s/article/Article-38409",
             "https://www.marriott.com/brands.mi"
           ],
-          "positioningNote": "萬豪官方FAQ及品牌目錄確認戶外旅宿，且僅部分Trailborn物業參加Outdoor Collection；無獨立級距。"
+          "positioningNote": "萬豪官方FAQ及品牌目錄確認戶外旅宿，且僅部分Trailborn物業參加Outdoor Collection；無獨立級距。",
+          "officialSegmentSource": "https://www.marriott.com/brands/outdoor-collection.mi",
+          "officialSegmentCheckedAt": "2026-12-14"
         }
       ],
       "history": [
