@@ -5998,7 +5998,7 @@
       "zh": "三井不動產集團",
       "country": "日本",
       "countryCode": "JP",
-      "description": "三井不動產為日本不動產開發及營運企業，旗下飯店及度假村事業透過不同管理公司營運。Mitsui Fudosan Resort Management 負責頂級奢華旅宿體系，HOTEL THE MITSUI 為集團自主發展的品牌，2020年於京都推出首間飯店，2026年擴展至箱根。集團亦參與國際飯店品牌開發及營運，相關合作不等同於持有該國際品牌。 旗下 Mitsui Fudosan Hotel Management 另營運 Mitsui Garden Hotels、THE CELESTINE HOTELS 及 sequence；Mitsui Garden Hotels PREMIER 為品牌級別。其他營運公司亦負責 Halekulani Okinawa、AMANEMU、HAIMURUBUSHI、Toba Hotel International、NEMU RESORT 等個別物業。國際品牌合作及單館識別不重複計為三井自有連鎖品牌。",
+      "description": "三井不動產為日本不動產開發及營運企業，旗下飯店及度假村事業透過不同管理公司營運。Mitsui Fudosan Resort Management 負責頂級奢華旅宿體系，HOTEL THE MITSUI 為集團自主發展的品牌，2020年於京都推出首間飯店，2026年擴展至箱根。集團亦參與國際飯店品牌開發及營運，相關合作不等同於持有該國際品牌。 旗下 Mitsui Fudosan Hotel Management 另營運 Mitsui Garden Hotels、THE CELESTINE HOTELS 及 sequence；Mitsui Garden Hotels 旗下的一般系列與 PREMIER 高階系列在本指南分列，但仍為同一母品牌。其他營運公司亦負責 Halekulani Okinawa、AMANEMU、HAIMURUBUSHI、Toba Hotel International、NEMU RESORT 等個別物業。國際品牌合作及單館識別不重複計為三井自有連鎖品牌。",
       "source": "https://www.mitsuifudosan.co.jp/english/business/organization/hotelresort/",
       "brands": [
         {
@@ -6016,16 +6016,33 @@
         {
           "id": "LHI-BRD-00351",
           "name": "Mitsui Garden Hotels",
-          "tier": "高端（住宿主體型）",
-          "category": "premium",
-          "originalSegment": "Lodging-focused / Upscale to Upper Upscale",
-          "description": "三井花園酒店於1984年開始營運，原以日本都市商務住宿為主要市場，官方長期定位為中高階住宿主體型飯店（upper-middle-class lodging-focused hotel）。2022年以 Stay in the Garden 重新塑造品牌，擴展休閒、休養及長住需求。三井不動產2026年整合報告指出，其品牌認知正由 Upscale 提升至 Upper Upscale。PREMIER 為旗下較高階產品級別，非獨立品牌。整體仍屬住宿主體型商務及觀光飯店，不等同奢華度假或完整服務型酒店。",
+          "tier": "中階（中高階商務／觀光）",
+          "category": "midscale",
+          "originalSegment": "Upper-middle-class lodging-focused hotel / standard series",
+          "description": "三井花園酒店於1984年開始營運，原以日本都市商務住宿為主要市場，2022年以 Stay in the Garden 重新塑造品牌，延伸至觀光、休養及長住需求。一般系列著重交通便利、舒適客房、實用設施與地方特色，屬中高階住宿主體型飯店。本指南將一般系列與旗下較高階的 PREMIER 系列分列，以反映產品差異；整體品牌近年的升級策略不代表所有一般系列飯店均達到 PREMIER 定位。",
           "source": "https://www.mitsuifudosan.co.jp/english/corporate/news/2022/1121_01/",
           "aliases": [],
           "countryCode": "JP",
           "country": "日本",
-          "categorySource": "https://www.mitsuifudosan.co.jp/english/corporate/ir/library/integratedreport/pdf/IR2026_en_04.pdf#page=11",
-          "categoryBasis": "2019及2022年官方定位為 upper-middle-class lodging-focused hotel；2026年整合報告依STR分類指出品牌認知由 upscale 提升至 upper upscale。本站暫維持 premium，另標住宿主體型，非官方星級。",
+          "categorySource": "https://www.mitsuifudosan.co.jp/english/corporate/news/2022/1121_01/",
+          "categoryBasis": "官方歷史定位為 upper-middle-class lodging-focused hotel；依標準系列與 PREMIER 級別差異，本站將一般系列編為中階（中高階商務／觀光），屬編輯分類而非官方 STR 或星級認定。整體品牌認知升級資料保留於研究紀錄。",
+          "categoryCheckedAt": "2026-12-14"
+        },
+        {
+          "id": "LHI-BRD-00375",
+          "name": "Mitsui Garden Hotels PREMIER",
+          "tier": "高端（住宿主體型）",
+          "category": "premium",
+          "originalSegment": "PREMIER Series / premium class",
+          "description": "Mitsui Garden Hotels PREMIER 為三井花園酒店旗下較高階的住宿系列，與一般系列共用品牌及營運體系，但更著重空間質感、設計、景觀與住宿體驗。各館依所在地及實際條件提供不同客房、餐飲與休憩設施，並非每館都有相同設備。官方以 PREMIER Series 或 premium-class hotels 稱呼此級別，本指南獨立呈現其市場定位，不視為另一間營運公司或獨立母品牌。",
+          "source": "https://www.mitsuifudosan.co.jp/english/corporate/news/2024/0201/",
+          "aliases": [
+            "Mitsui Garden Hotel PREMIER"
+          ],
+          "countryCode": "JP",
+          "country": "日本",
+          "categorySource": "https://www.mitsuifudosan.co.jp/english/corporate/news/2022/1121_01/",
+          "categoryBasis": "2022年官方公告稱 PREMIER 為 premium-class hotels；2024年官方稱 PREMIER Series。本站獨立列為高端延伸系列，非官方星級。",
           "categoryCheckedAt": "2026-12-14"
         },
         {
@@ -6075,11 +6092,12 @@
           "id": "LHI-SUB-MITSUI-HOTEL",
           "name": "Mitsui Fudosan Hotel Management",
           "relationship": "subsidiary",
-          "description": "負責三個自主住宿品牌的營運。",
+          "description": "負責三個自主住宿品牌的營運；Mitsui Garden Hotels 一般系列及 PREMIER 高階系列分列呈現，並非第四個獨立母品牌。",
           "brandIds": [
             "LHI-BRD-00351",
             "LHI-BRD-00352",
-            "LHI-BRD-00353"
+            "LHI-BRD-00353",
+            "LHI-BRD-00375"
           ],
           "source": "https://www.mitsuifudosan.co.jp/english/business/organization/hotelresort/",
           "countryCode": "JP"
