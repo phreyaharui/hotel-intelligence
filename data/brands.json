@@ -553,6 +553,45 @@
           "countryCode": "GB",
           "categoryBasis": "本站編輯分類，非官方星級。"
         }
+      ],
+      "history": [
+        {
+          "year": 2018,
+          "type": "acquisition",
+          "description": "收購 Mantra、Mövenpick 與 21c Museum Hotels。",
+          "source": "https://group.accor.com/en/group/our-history"
+        },
+        {
+          "year": 2021,
+          "type": "joint_venture",
+          "description": "與 Ennismore 完成合資整合，成立獨立營運體系。",
+          "source": "https://group.accor.com/api/accorhotels/PressRelease/GetFile/?id=09c1acef-f37d-4347-8e18-502c47e60d33"
+        }
+      ],
+      "subgroups": [
+        {
+          "id": "LHI-SUB-ENNISMORE",
+          "name": "Ennismore",
+          "countryCode": "GB",
+          "relationship": "joint_venture",
+          "description": "2011年創立，2021年與雅高合資整合。以下依2026年7月官方品牌手冊列示，非逐一股權認定。",
+          "brandIds": [
+            "LHI-BRD-00160",
+            "LHI-BRD-00161",
+            "LHI-BRD-00162",
+            "LHI-BRD-00337",
+            "LHI-BRD-00163",
+            "LHI-BRD-00164",
+            "LHI-BRD-00165",
+            "LHI-BRD-00166",
+            "LHI-BRD-00167",
+            "LHI-BRD-00168",
+            "LHI-BRD-00169",
+            "LHI-BRD-00170",
+            "LHI-BRD-00171"
+          ],
+          "source": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf"
+        }
       ]
     },
     {
@@ -4271,6 +4310,15 @@
           "countryCode": null,
           "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
           "country": "創立國家待確認"
+        }
+      ],
+      "history": [
+        {
+          "year": 2025,
+          "date": "2025-03-05",
+          "type": "rebranding",
+          "description": "SH Hotels & Resorts 更名為 Starwood Hotels，重新啟用喜達屋名稱，並非原萬豪旗下喜達屋分拆。",
+          "source": "https://www.starwoodhotels.com/press-release/sh-hotels-resorts-becomes-starwood-hotels-marking-decade-transformation-and-growth"
         }
       ]
     },
