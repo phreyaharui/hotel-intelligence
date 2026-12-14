@@ -1,0 +1,18 @@
+import {readFileSync} from 'node:fs';
+import assert from 'node:assert/strict';
+const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
+const keys=['taiwan','japan','korea','asia','europe','mea','americas','oceania'];
+const stats=keys.map(key=>{const rows=JSON.parse(read('data/'+key+'.json'));assert(Array.isArray(rows));return {key,rows,active:rows.filter(x=>!x.outOfScope)}});
+const rows=stats.flatMap(x=>x.rows),active=stats.flatMap(x=>x.active);
+const validUrl=x=>typeof x==='string'&&/^https?:\/\/[^\s]+$/i.test(x);
+const unique=(xs,label)=>assert.equal(new Set(xs).size,xs.length,label);
+for(const h of rows){assert(Array.isArray(h.row)&&h.row.length===8,'Invalid hotel row');assert(h.row[0]&&h.row[1]&&h.row[3]&&validUrl(h.row[6]),'Missing hotel fields: '+h.row[0]);assert(/^\d{4}-\d{2}-\d{2}$/.test(h.checked),'Invalid checked date: '+h.row[0]);assert(typeof h.official==='boolean');if(h.row[7]==='品牌轉換')assert(h.formerName,'Missing former name: '+h.row[0]);}
+unique(rows.map(h=>h.row[1]+'|'+h.row[0].trim().toLowerCase()),'Duplicate hotel');
+const data=JSON.parse(read('data/brands.json')),brands=data.groups.flatMap(g=>g.brands),ids=new Set(brands.map(b=>b.id));
+unique(data.groups.map(g=>g.id),'Duplicate group ID');unique(brands.map(b=>b.id),'Duplicate brand ID');
+for(const g of data.groups){assert(g.history?.length,'Missing history: '+g.name);for(const h of g.history)assert(h.year&&h.description&&validUrl(h.source),'Invalid history: '+g.name);for(const s of g.subgroups||[])for(const id of s.brandIds||[])assert(ids.has(id),'Missing brand reference: '+id);}
+const app=read('app.js'),declared=JSON.parse(app.match(/groups=(\[[^\n]*?\]), cache=new Map/)[1]);
+for(const s of stats){const g=declared.find(x=>x.key===s.key);assert(g,'Missing region '+s.key);assert.equal(g.count,s.active.length,'Count mismatch '+s.key);assert.equal(g.official,s.active.filter(h=>h.official).length,'Official count mismatch '+s.key);}
+const markets=new Set(active.map(h=>h.row[1])).size;assert.equal(Number(app.match(/\['有資料市場',(\d+)\]/)[1]),markets,'Market count mismatch');
+const index=read('index.html'),guide=read('brands.html');assert(!index.includes('const fallback='),'Stale embedded guide');assert(index.includes('brands.html'),'Missing guide navigation');assert(guide.includes('brands.js'),'Missing guide script');
+console.log(JSON.stringify({active:active.length,archived:rows.length-active.length,official:active.filter(h=>h.official).length,markets,groups:data.groups.length,brands:brands.length,history:data.groups.flatMap(g=>g.history).length,alliances:data.alliances.length,missingAdmin:active.filter(h=>!h.adminDivision1).length},null,2));
