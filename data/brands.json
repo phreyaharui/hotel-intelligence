@@ -788,6 +788,14 @@
           "countryCode": null,
           "country": "創立國家待確認"
         }
+      ],
+      "history": [
+        {
+          "year": 2006,
+          "type": "rebranding",
+          "description": "Dorchester Group 改用 Dorchester Collection 名稱，以反映各館獨立特色；歷史業界報導亦指出其與 Brunei Investment Agency 的關係，現行持股比例未確認。",
+          "source": "https://www.marketingweek.com/draft-fcb-secures-2-1m-luxury-hotel-group-brief/"
+        }
       ]
     },
     {
@@ -3127,6 +3135,20 @@
           "countryCode": "HK",
           "country": "香港"
         }
+      ],
+      "history": [
+        {
+          "year": 2008,
+          "type": "founding",
+          "description": "太古地產推出 Swire Hotels 酒店營運事業。",
+          "source": "https://www.swireproperties.com/en/about-us/swire-hotels/"
+        },
+        {
+          "year": 2022,
+          "type": "partnership",
+          "description": "當時的 The House Collective 加入 The Set Collection 成為首批合作夥伴之一，並保留品牌與日常管理獨立性；此為歷史合作紀錄。",
+          "source": "https://www.swirehotels.com/en/our-story/media/press-release/sh/2022/the-house-collective-joins-with-luxury-hospitality-group-the-set-collection-as-inaugural-partner/"
+        }
       ]
     },
     {
@@ -3717,6 +3739,14 @@
           "countryCode": null,
           "country": "創立國家待確認"
         }
+      ],
+      "history": [
+        {
+          "year": 1934,
+          "type": "founding",
+          "description": "Mohan Singh Oberoi 創立集團。",
+          "source": "https://www.eihltd.com/about/the-oberoi-group/"
+        }
       ]
     },
     {
@@ -3783,6 +3813,20 @@
           "aliases": [],
           "countryCode": null,
           "country": "創立國家待確認"
+        }
+      ],
+      "history": [
+        {
+          "year": 1997,
+          "type": "founding",
+          "description": "成立奢華飯店營運事業。",
+          "source": "https://www.jumeirah.com/pt/jumeirah-group/about-jumeirah/our-brand-story"
+        },
+        {
+          "year": 2004,
+          "type": "integration",
+          "description": "加入 Dubai Holding。",
+          "source": "https://www.dubaiholding.com/en/media-hub/press-releases/285-luxury-hospitality-group-jumeirah-international-joins-dubai-holding"
         }
       ]
     },
@@ -4091,6 +4135,20 @@
           "countryCode": null,
           "country": "創立國家待確認"
         }
+      ],
+      "history": [
+        {
+          "year": 1903,
+          "type": "brand_launch",
+          "description": "孟買 Taj Mahal Palace 開幕，為集團首間飯店。",
+          "source": "https://www.tata.com/business/the-indian-hotels-company-taj-group"
+        },
+        {
+          "year": 2019,
+          "type": "brand_launch",
+          "description": "推出 SeleQtions 品牌，初期包含12間飯店。",
+          "source": "https://www.ihcltata.com/legacy"
+        }
       ]
     },
     {
@@ -4113,6 +4171,20 @@
           "aliases": [],
           "countryCode": "IN",
           "country": "印度"
+        }
+      ],
+      "history": [
+        {
+          "year": 2019,
+          "type": "acquisition",
+          "description": "Brookfield 於10月16日完成四間飯店資產、酒店營運業務及相關子公司股權交易，非原上市公司整體收購。",
+          "source": "https://www.theleela.com/press-room/hotel-leelaventure-limited-completes-sale-transaction-brookfield"
+        },
+        {
+          "year": 2025,
+          "type": "ipo",
+          "description": "Brookfield 官方確認 The Leela 於6月完成首次公開募股。",
+          "source": "https://www.brookfield.com/zh-hant/node/307"
         }
       ]
     },
@@ -4160,6 +4232,14 @@
           "aliases": [],
           "countryCode": null,
           "country": "創立國家待確認"
+        }
+      ],
+      "history": [
+        {
+          "year": 1979,
+          "type": "brand_launch",
+          "description": "首爾新羅酒店於3月8日開幕。",
+          "source": "https://www.shillahotels.com/en/theshilla/seoul/introduction/about.do"
         }
       ]
     },
@@ -4257,6 +4337,20 @@
           "aliases": [],
           "countryCode": null,
           "country": "創立國家待確認"
+        }
+      ],
+      "history": [
+        {
+          "year": 1973,
+          "type": "founding",
+          "description": "Hotel Lotte 在韓國成立。",
+          "source": "https://lottehotelsjapan.jp/en/company/"
+        },
+        {
+          "year": 1979,
+          "type": "brand_launch",
+          "description": "首爾樂天酒店開幕。",
+          "source": "https://app.lottehotel.com/global/en/about-lottehotel/history"
         }
       ]
     },
