@@ -7980,7 +7980,7 @@
       "zh": "",
       "country": "印度",
       "countryCode": "IN",
-      "description": "印度酒店公司（IHCL）由塔塔集團創辦人 Jamsetji Tata 創立，1899年完成公司設立，1903年在孟買開設首間 Taj Mahal Palace。1970年代拓展宮殿飯店及海濱度假市場，1982年進入倫敦，後續布局斯里蘭卡、馬爾地夫及其他海外目的地。公司於印度孟買及國家證券交易所上市，旗下產品橫跨 Taj 奢華酒店、Claridges Collection 精品奢華旅宿、SeleQtions 特色酒店、Vivanta 高端住宿、Gateway 完整服務型酒店與 Ginger 精簡型住宿，另涵蓋 Brij、Atmantan 及 Tree of Life 等體驗與健康度假事業。多品牌架構服務不同市場，並非所有品牌均屬本站奢華開幕追蹤範圍。",
+      "description": "印度酒店公司（IHCL）由塔塔集團創辦人 Jamsetji Tata 創立，1899年完成公司設立，1903年在孟買開設首間 Taj Mahal Palace。1970年代拓展宮殿飯店及海濱度假市場，1982年進入倫敦，後續布局斯里蘭卡、馬爾地夫及其他海外目的地。公司於印度孟買及國家證券交易所上市，旗下產品橫跨 Taj 奢華酒店、Claridges Collection 精品奢華旅宿、SeleQtions 特色酒店、Vivanta 高端住宿、Gateway 完整服務型酒店與 Ginger 精簡型住宿，另涵蓋 Brij、Atmantan 及 Tree of Life 等體驗與健康度假事業。多品牌架構服務不同市場，並非所有品牌均屬本站奢華開幕追蹤範圍。依FY2026全年業績，Atmantan及Brij Hospitality的多數股權收購已完成；Clarks另為品牌行銷及分銷合作。",
       "source": "https://ir.ihcltata.com/news/ihcl-announces-financial-results-for-q4-and-full-year-fy-2025-26/",
       "brands": [
         {
@@ -8012,54 +8012,61 @@
         {
           "id": "LHI-BRD-00313",
           "name": "Atmantan",
-          "tier": "健康度假旅宿",
-          "category": "special",
+          "tier": "奢華（健康度假旅宿）",
+          "category": "luxury",
           "originalSegment": "Wellness",
           "description": "印度酒店公司列入品牌組合的整合式健康度假事業，重點在於住宿與健康休養體驗相結合。其定位不同於一般都市商務酒店，本站將具住宿功能的度假設施與純健康服務區分，具體開幕資格須依個別資料確認。",
           "source": "https://www.tata.com/business/the-indian-hotels-company-taj-group",
           "aliases": [],
           "countryCode": null,
-          "categoryBasis": "官方品牌／住宿產品資料已核對；本輪未建立獨立STR級距，依官方定位或保留原編輯分類，不推定價格帶。",
-          "categorySource": "https://www.ihcltata.com/press-room/ihcl-hotels-recognised-at-the-conde-nast-traveller-readers-travel-awards-2026",
+          "categoryBasis": "官方品牌／企業資料複查；具明確依據者採本站編輯市場分類，未確認獨立STR級距。",
+          "categorySource": "https://ir.ihcltata.com/news/ihcl-accelerates-portfolio-expansion-reaches-628-hotels-marks-a-year-of-inorganic-sustained-organic-growth-with-373-in-operations-and-a-pipeline-of-255-hotels/",
           "country": "創立國家待確認",
-          "marketPosition": "Integrated wellness",
+          "marketPosition": "Luxury",
           "accommodationType": "整合式健康度假旅宿",
           "chainScale": null,
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://www.ihcltata.com/press-room/ihcl-hotels-recognised-at-the-conde-nast-traveller-readers-travel-awards-2026",
+          "positioningSource": "https://ir.ihcltata.com/news/ihcl-accelerates-portfolio-expansion-reaches-628-hotels-marks-a-year-of-inorganic-sustained-organic-growth-with-373-in-operations-and-a-pipeline-of-255-hotels/",
           "positioningSupportingSources": [
+            "https://ir.ihcltata.com/news/ihcl-accelerates-portfolio-expansion-reaches-628-hotels-marks-a-year-of-inorganic-sustained-organic-growth-with-373-in-operations-and-a-pipeline-of-255-hotels/",
+            "https://ir.ihcltata.com/news/ihcl-announces-financial-results-for-q4-and-full-year-fy-2025-26/",
+            "https://ir.ihcltata.com/IHCL%20Global%20Earnings%20Presentations%20Q2FY27.pdf#page=24",
             "https://www.ihcltata.com/press-room/ihcl-hotels-recognised-at-the-conde-nast-traveller-readers-travel-awards-2026"
           ],
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方住宿產品與市場定位分開記錄。"
+          "positioningNote": "IHCL 2026官方擴張公告將取得Atmantan控制權列入加強Luxury市場的措施，本站據此列奢華編輯分類，非獨立STR。FY2026全年業績確認已完成多數股權收購，FY2027 Q2簡報第24頁原圖確認列為新收購業務。"
         },
         {
           "id": "LHI-BRD-00312",
           "name": "Brij",
-          "tier": "特色度假旅宿",
-          "category": "special",
+          "tier": "奢華（精品度假旅宿）",
+          "category": "luxury",
           "originalSegment": "Experiential leisure",
           "description": "印度酒店公司品牌體系中的體驗導向休閒住宿系列，以旅行體驗作為區別於一般商務酒店的市場定位。集團將此系列列入傳統住宿事業，旗下各館的目的地活動及實際服務仍須依個別旅宿官方資料確認。",
           "source": "https://www.tata.com/business/the-indian-hotels-company-taj-group",
           "aliases": [],
           "countryCode": null,
-          "categoryBasis": "官方品牌／住宿產品資料已核對；本輪未建立獨立STR級距，依官方定位或保留原編輯分類，不推定價格帶。",
-          "categorySource": "https://www.ihcltata.com/press-room/ihcl-hotels-recognised-at-the-conde-nast-traveller-readers-travel-awards-2026",
+          "categoryBasis": "官方品牌／企業資料複查；具明確依據者採本站編輯市場分類，未確認獨立STR級距。",
+          "categorySource": "https://ir.ihcltata.com/news/ihcl-accelerates-portfolio-expansion-reaches-628-hotels-marks-a-year-of-inorganic-sustained-organic-growth-with-373-in-operations-and-a-pipeline-of-255-hotels/",
           "country": "創立國家待確認",
-          "marketPosition": "Experiential leisure",
-          "accommodationType": "地方體驗導向度假旅宿",
+          "marketPosition": "Luxury",
+          "accommodationType": "地方體驗導向精品度假旅宿",
           "chainScale": null,
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://www.ihcltata.com/press-room/ihcl-hotels-recognised-at-the-conde-nast-traveller-readers-travel-awards-2026",
+          "positioningSource": "https://ir.ihcltata.com/news/ihcl-accelerates-portfolio-expansion-reaches-628-hotels-marks-a-year-of-inorganic-sustained-organic-growth-with-373-in-operations-and-a-pipeline-of-255-hotels/",
           "positioningSupportingSources": [
+            "https://ir.ihcltata.com/news/ihcl-accelerates-portfolio-expansion-reaches-628-hotels-marks-a-year-of-inorganic-sustained-organic-growth-with-373-in-operations-and-a-pipeline-of-255-hotels/",
+            "https://ir.ihcltata.com/news/ihcl-announces-financial-results-for-q4-and-full-year-fy-2025-26/",
+            "https://ir.ihcltata.com/IHCL%20Global%20Earnings%20Presentations%20Q2FY27.pdf#page=24",
+            "https://ir.ihcltata.com/news/ihcl-to-acquire-controlling-stake-in-brij-hotels-strengthens-leadership-in-india-s-leisure-tourism/",
             "https://www.ihcltata.com/press-room/ihcl-hotels-recognised-at-the-conde-nast-traveller-readers-travel-awards-2026"
           ],
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "不由特色住宿推定價格帶。"
+          "positioningNote": "IHCL 2026官方擴張公告將Brij收購列入加強Luxury市場的措施；FY2026全年業績確認多數股權收購完成。本站列奢華編輯分類，非獨立STR，亦非各館統一星級。"
         },
         {
           "id": "LHI-BRD-00311",
@@ -8098,7 +8105,7 @@
           "aliases": [],
           "countryCode": "IN",
           "categorySource": "https://www.ihcltata.com/press-room/ihcl-enters-into-sales-marketing-and-distribution-agreement-for-the-storied-clarks-brand",
-          "categoryBasis": "官方品牌／住宿產品資料已核對；本輪未建立獨立STR級距，依官方定位或保留原編輯分類，不推定價格帶。",
+          "categoryBasis": "官方品牌／企業資料複查；具明確依據者採本站編輯市場分類，未確認獨立STR級距。",
           "categoryCheckedAt": "2026-12-14",
           "country": "印度",
           "marketPosition": "Heritage retreats",
@@ -8109,9 +8116,10 @@
           "chainScaleScope": null,
           "positioningSource": "https://www.ihcltata.com/press-room/ihcl-enters-into-sales-marketing-and-distribution-agreement-for-the-storied-clarks-brand",
           "positioningSupportingSources": [
-            "https://www.ihcltata.com/press-room/ihcl-enters-into-sales-marketing-and-distribution-agreement-for-the-storied-clarks-brand"
+            "https://www.ihcltata.com/press-room/ihcl-enters-into-sales-marketing-and-distribution-agreement-for-the-storied-clarks-brand",
+            "https://www.ihcltata.com/press-room/ihcl-announces-financial-results-for-q2-h1-fy-2025-26"
           ],
-          "positioningNote": "行銷及分銷合作，不視為IHCL直接持有；部分物業由SeleQtions行銷。"
+          "positioningNote": "IHCL與Clarks品牌為行銷及分銷合作；Brij收購不代表Clarks全品牌被收購。FY2026 Q2已有部分物業接入分銷，未確認獨立市場級距。"
         },
         {
           "id": "LHI-BRD-00314",
@@ -8282,6 +8290,12 @@
           "type": "brand_launch",
           "description": "推出 SeleQtions 品牌，初期包含12間飯店。",
           "source": "https://www.ihcltata.com/legacy"
+        },
+        {
+          "year": 2026,
+          "type": "acquisition",
+          "description": "FY2026全年業績確認已完成 Atmantan 與 Brij Hospitality 多數股權收購，擴大健康與精品休閒旅宿布局。Clarks 品牌則維持另行記錄的行銷及分銷合作；不將 Brij 收購推定為 Clarks 整體收購。",
+          "source": "https://ir.ihcltata.com/news/ihcl-announces-financial-results-for-q4-and-full-year-fy-2025-26/"
         }
       ],
       "subgroups": [
@@ -10385,7 +10399,7 @@
         {
           "id": "LHI-BRD-00352",
           "name": "THE CELESTINE HOTELS",
-          "tier": "高端（精品飯店，編輯分類）",
+          "tier": "高端（住宿主體型，編輯分類）",
           "category": "premium",
           "originalSegment": "依官方品牌及產品介紹",
           "description": "三井不動產旗下以住宿本身成為旅行目的為方向的酒店品牌，重視安靜舒適的空間、細緻接待及所在城市文化。與偏廣泛商務休閒市場的三井花園酒店有所區隔，著重具地方識別的高階住宿體驗。",
@@ -10393,21 +10407,24 @@
           "aliases": [],
           "countryCode": "JP",
           "country": "日本",
-          "categorySource": "https://www.mitsuifudosan.co.jp/english/corporate/news/2022/1121_02/",
-          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "categorySource": "https://www.mitsuifudosan.co.jp/english/corporate/news/2022/1019/",
+          "categoryBasis": "官方品牌／企業資料複查；具明確依據者採本站編輯市場分類，未確認獨立STR級距。",
           "categoryCheckedAt": "2026-12-14",
-          "marketPosition": "Destination-type lodging-focused hotel",
-          "accommodationType": "以住宿體驗為目的的精品飯店",
+          "marketPosition": "Upscale",
+          "accommodationType": "高階住宿主體型精品飯店",
           "chainScale": null,
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://www.mitsuifudosan.co.jp/english/corporate/news/2022/1121_02/",
+          "positioningSource": "https://www.mitsuifudosan.co.jp/english/corporate/news/2022/1019/",
           "positioningSupportingSources": [
+            "https://www.mitsuifudosan.co.jp/english/corporate/news/2022/1019/",
+            "https://www.mitsuifudosan.co.jp/english/corporate/news/2026/0713_01/",
+            "https://www.mitsuifudosan.co.jp/english/corporate/news/2020/0128_01/",
             "https://www.mitsuifudosan.co.jp/english/corporate/news/2022/1121_02/",
             "https://www.mitsuifudosan.co.jp/english/corporate/news/2026/0304_02/"
           ],
-          "positioningNote": "官方強調住宿本身即旅行目的；獨立STR級距未確認。"
+          "positioningNote": "2022官方明確稱high-class lodging-focused hotel，與一般Mitsui Garden的upper-middle class區隔；本站編輯對應Upscale，非官方使用STR英文級距。2026年7月公告仍確認住宿主體型業務，非奢華度假事業。2026整合報告圖表截圖無法取得，未將其集團整體示意圖當作個別品牌級距。"
         },
         {
           "id": "LHI-BRD-00353",
@@ -10420,8 +10437,8 @@
           "aliases": [],
           "countryCode": "JP",
           "country": "日本",
-          "categorySource": "https://www.mitsuifudosan.co.jp/english/corporate/news/2022/1121_02/",
-          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "categorySource": "https://www.mitsuifudosan.co.jp/english/corporate/news/2026/0713_01/",
+          "categoryBasis": "官方品牌／企業資料複查；具明確依據者採本站編輯市場分類，未確認獨立STR級距。",
           "categoryCheckedAt": "2026-12-14",
           "marketPosition": "Lifestyle",
           "accommodationType": "生活風格住宿主體型飯店",
@@ -10429,12 +10446,13 @@
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://www.mitsuifudosan.co.jp/english/corporate/news/2022/1121_02/",
+          "positioningSource": "https://www.mitsuifudosan.co.jp/english/corporate/news/2026/0713_01/",
           "positioningSupportingSources": [
+            "https://www.mitsuifudosan.co.jp/english/corporate/news/2026/0713_01/",
             "https://www.mitsuifudosan.co.jp/english/corporate/news/2022/1121_02/",
             "https://www.mitsuifudosan.co.jp/english/corporate/news/2026/0304_02/"
           ],
-          "positioningNote": ""
+          "positioningNote": "2026年7月官方仍列次世代生活風格及住宿主體型業務，未指定獨立市場級距。"
         }
       ],
       "subgroups": [
@@ -11104,20 +11122,22 @@
           "aliases": [],
           "countryCode": "JP",
           "country": "日本",
-          "categorySource": "https://www.seibuprince.com/zh-hant/brands",
-          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "categorySource": "https://www.seibuprince.com/brands?updatelang=yes",
+          "categoryBasis": "官方品牌／企業資料複查；具明確依據者採本站編輯市場分類，未確認獨立STR級距。",
           "categoryCheckedAt": "2026-12-14",
           "marketPosition": "Functionality and convenience",
-          "accommodationType": "智慧化精簡服務型飯店",
+          "accommodationType": "智慧化精簡住宿及住宿主體型飯店",
           "chainScale": null,
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://www.seibuprince.com/zh-hant/brands",
+          "positioningSource": "https://www.seibuprince.com/brands?updatelang=yes",
           "positioningSupportingSources": [
+            "https://www.seibuprince.com/brands?updatelang=yes",
+            "https://www.seibuprince.com/company/history",
             "https://www.seibuprince.com/zh-hant/brands"
           ],
-          "positioningNote": "官方功能性與便利性定位已核；獨立市場級距未確認。"
+          "positioningNote": "官方品牌介紹強調機能與便利；公司沿革稱次世代住宿專門飯店，尚不足以認定Midscale或Economy。"
         },
         {
           "id": "LHI-BRD-00358",
@@ -11149,7 +11169,7 @@
         {
           "id": "LHI-BRD-00359",
           "name": "Park Regis by Prince",
-          "tier": "高端（精品飯店，編輯分類）",
+          "tier": "高端（飯店）",
           "category": "premium",
           "originalSegment": "依官方品牌及產品介紹",
           "description": "西武王子海外高端品牌，以精緻而容易親近的完整服務體驗為方向，結合當代設計、傳統酒店服務及便利地點。與 Park Regis 並列於官方品牌網絡，保留不同的產品識別。",
@@ -11157,20 +11177,21 @@
           "aliases": [],
           "countryCode": null,
           "country": "創立國家待確認",
-          "categorySource": "https://www.seibuprince.com/zh-hant/brands",
-          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "categorySource": "https://www.seibuprince.com/brands?updatelang=yes",
+          "categoryBasis": "官方品牌／企業資料複查；具明確依據者採本站編輯市場分類，未確認獨立STR級距。",
           "categoryCheckedAt": "2026-12-14",
-          "marketPosition": "Boutique hotel",
-          "accommodationType": "高端精品飯店",
+          "marketPosition": "Upscale",
+          "accommodationType": "設計導向高端飯店",
           "chainScale": null,
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://www.seibuprince.com/zh-hant/brands",
+          "positioningSource": "https://www.seibuprince.com/brands?updatelang=yes",
           "positioningSupportingSources": [
+            "https://www.seibuprince.com/brands?updatelang=yes",
             "https://www.seibuprince.com/zh-hant/brands"
           ],
-          "positioningNote": "不能沿用Park Regis的STR Upper Midscale。"
+          "positioningNote": "官方品牌頁明確稱classic upscale hotel experience；不沿用Park Regis的STR Upper Midscale，獨立STR未確認。"
         },
         {
           "id": "LHI-BRD-00360",
@@ -11205,20 +11226,21 @@
           "aliases": [],
           "countryCode": null,
           "country": "創立國家待確認",
-          "categorySource": "https://www.seibuprince.com/zh-hant/brands",
-          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "categorySource": "https://www.seibuprince.com/brands?updatelang=yes",
+          "categoryBasis": "官方品牌／企業資料複查；具明確依據者採本站編輯市場分類，未確認獨立STR級距。",
           "categoryCheckedAt": "2026-12-14",
-          "marketPosition": null,
+          "marketPosition": "Functional modern hotel",
           "accommodationType": "生活風格商務及觀光飯店",
           "chainScale": null,
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://www.seibuprince.com/zh-hant/brands",
+          "positioningSource": "https://www.seibuprince.com/brands?updatelang=yes",
           "positioningSupportingSources": [
+            "https://www.seibuprince.com/brands?updatelang=yes",
             "https://www.seibuprince.com/zh-hant/brands"
           ],
-          "positioningNote": ""
+          "positioningNote": "官方強調機能設計、彈性使用及科技，服務移動中的旅客；未確認單一市場級距。"
         },
         {
           "id": "LHI-BRD-00362",
@@ -11280,8 +11302,8 @@
           "aliases": [],
           "countryCode": "JP",
           "country": "日本",
-          "categorySource": "https://www.seibuprince.com/zh-hant/brands",
-          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "categorySource": "https://www.seibuprince.com/brands?updatelang=yes",
+          "categoryBasis": "官方品牌／企業資料複查；具明確依據者採本站編輯市場分類，未確認獨立STR級距。",
           "categoryCheckedAt": "2026-12-14",
           "marketPosition": "Membership resort",
           "accommodationType": "會員制度假住宿",
@@ -11289,11 +11311,13 @@
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://www.seibuprince.com/zh-hant/brands",
+          "positioningSource": "https://www.seibuprince.com/brands?updatelang=yes",
           "positioningSupportingSources": [
+            "https://www.seibuprince.com/brands?updatelang=yes",
+            "https://www.seibuprince.com/company/history",
             "https://www.seibuprince.com/zh-hant/brands"
           ],
-          "positioningNote": ""
+          "positioningNote": "官方明確為會員專屬度假飯店計畫，2019年已有會員飯店開業；不與一般可自由預訂飯店混計，未指定單一房價級距。"
         },
         {
           "id": "LHI-BRD-00365",
@@ -11307,7 +11331,7 @@
           "countryCode": null,
           "country": "創立國家待確認",
           "categorySource": "https://www.princehotels.com/blog/about-us/",
-          "categoryBasis": "現行官方品牌歸屬已核；歷史定位僅有索引線索，現行市場級距待確認。",
+          "categoryBasis": "官方品牌／企業資料複查；具明確依據者採本站編輯市場分類，未確認獨立STR級距。",
           "categoryCheckedAt": "2026-12-14",
           "marketPosition": "Lifestyle（歷史定位，待複核）",
           "accommodationType": "生活風格飯店（歷史規劃）",
@@ -11318,10 +11342,11 @@
           "positioningSource": "https://www.princehotels.com/blog/about-us/",
           "positioningSupportingSources": [
             "https://www.princehotels.com/blog/about-us/",
+            "https://www.princehotels.com/zh-hant/about-us/",
             "https://www.staywellgroup.com/wp-content/uploads/2022/12/Staywell-Corporate-Overview_Online.pdf",
             "https://www.seibuprince.com/terms"
           ],
-          "positioningNote": "StayWell 2022企業簡介搜尋索引列為Lifestyle；PDF直接開啟及截圖失敗，故僅作歷史索引線索。現行官方公司介紹仍列品牌，現行定位、開業據點及營運狀態未確認；保留待確認分類。"
+          "positioningNote": "現行西武王子公司簡介仍列Policy為StayWell海外品牌；現行品牌頁未提供足以確認其營運據點與級距的證據。2022歷史索引仍僅作線索，保留未確認。"
         }
       ],
       "history": [
@@ -11427,7 +11452,7 @@
           "countryCode": "JP",
           "country": "日本",
           "categorySource": "https://www.tokyuhotels.co.jp/en/company/pressrelease/139088/index.html",
-          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "categoryBasis": "官方品牌／企業資料複查；具明確依據者採本站編輯市場分類，未確認獨立STR級距。",
           "categoryCheckedAt": "2026-12-14",
           "marketPosition": "Resort hotel",
           "accommodationType": "度假飯店",
@@ -11437,9 +11462,10 @@
           "chainScaleScope": null,
           "positioningSource": "https://www.tokyuhotels.co.jp/en/company/pressrelease/139088/index.html",
           "positioningSupportingSources": [
-            "https://www.tokyuhotels.co.jp/en/company/pressrelease/139088/index.html"
+            "https://www.tokyuhotels.co.jp/en/company/pressrelease/139088/index.html",
+            "https://www.tokyuhotels.co.jp/en/information/139092/index.html"
           ],
-          "positioningNote": ""
+          "positioningNote": "2026官方公司架構確認東急度假飯店屬Tokyu Brand Hotels；2027年9月預計加入TOKYU HOTELS DISCOVERY，會員計畫不代表市場級距。"
         },
         {
           "id": "LHI-BRD-00368",
@@ -11504,20 +11530,21 @@
           "aliases": [],
           "countryCode": "JP",
           "country": "日本",
-          "categorySource": "https://www.tokyuhotels.co.jp/en/company/pressrelease/139088/index.html",
-          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "categorySource": "https://www-new.tokyuhotels.co.jp/en/company/pressrelease/122156/index.html",
+          "categoryBasis": "官方品牌／企業資料複查；具明確依據者採本站編輯市場分類，未確認獨立STR級距。",
           "categoryCheckedAt": "2026-12-14",
           "marketPosition": "Distinctive Selection",
-          "accommodationType": "都市生活風格飯店",
+          "accommodationType": "都市生活風格飯店；設計導向",
           "chainScale": null,
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://www.tokyuhotels.co.jp/en/company/pressrelease/139088/index.html",
+          "positioningSource": "https://www-new.tokyuhotels.co.jp/en/company/pressrelease/122156/index.html",
           "positioningSupportingSources": [
+            "https://www-new.tokyuhotels.co.jp/en/company/pressrelease/122156/index.html",
             "https://www.tokyuhotels.co.jp/en/company/pressrelease/139088/index.html"
           ],
-          "positioningNote": ""
+          "positioningNote": "2024官方品牌設計公告列Distinctive Selection；2026會員公告確認預定2027年4月加入DISCOVERY，未指定級距。"
         },
         {
           "id": "LHI-BRD-00371",
@@ -11531,7 +11558,7 @@
           "countryCode": "JP",
           "country": "日本",
           "categorySource": "https://www.tokyuhotels.co.jp/en/company/pressrelease/107425/index.html",
-          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "categoryBasis": "官方品牌／企業資料複查；具明確依據者採本站編輯市場分類，未確認獨立STR級距。",
           "categoryCheckedAt": "2026-12-14",
           "marketPosition": "Hotel condominium",
           "accommodationType": "公寓式度假飯店",
@@ -11544,7 +11571,7 @@
             "https://www.tokyuhotels.co.jp/en/company/pressrelease/107425/index.html",
             "https://www.tokyuhotels.co.jp/en/company/pressrelease/139088/index.html"
           ],
-          "positioningNote": "官方定義為hotel-condominium式可預訂旅宿，與純住宅銷售及品牌住宅分開。"
+          "positioningNote": "官方明確定義可提供住宿的hotel-condominium，首館2024年4月11日開幕；非純品牌住宅，未確認單一市場級距。"
         },
         {
           "id": "LHI-BRD-00372",
@@ -11557,8 +11584,8 @@
           "aliases": [],
           "countryCode": "JP",
           "country": "日本",
-          "categorySource": "https://www.tokyuhotels.co.jp/en/company/pressrelease/139088/index.html",
-          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "categorySource": "https://www.tokyuhotels.co.jp/en/company/pressrelease/118001/index.html",
+          "categoryBasis": "官方品牌／企業資料複查；具明確依據者採本站編輯市場分類，未確認獨立STR級距。",
           "categoryCheckedAt": "2026-12-14",
           "marketPosition": "Membership-type resort",
           "accommodationType": "會員制度假住宿",
@@ -11566,11 +11593,12 @@
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://www.tokyuhotels.co.jp/en/company/pressrelease/139088/index.html",
+          "positioningSource": "https://www.tokyuhotels.co.jp/en/company/pressrelease/118001/index.html",
           "positioningSupportingSources": [
+            "https://www.tokyuhotels.co.jp/en/company/pressrelease/118001/index.html",
             "https://www.tokyuhotels.co.jp/en/company/pressrelease/139088/index.html"
           ],
-          "positioningNote": ""
+          "positioningNote": "官方描述具完整廚房與居住空間的會員制度假住宿；2026公告確認不列入TOKYU HOTELS DISCOVERY適用範圍。不自動認定一般酒店式公寓或開幕追蹤資格。"
         }
       ],
       "history": [
@@ -11641,8 +11669,8 @@
           "aliases": [],
           "countryCode": "JP",
           "country": "日本",
-          "categorySource": "https://www.mori-trust.co.jp/business/hotel/list/",
-          "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
+          "categorySource": "https://mori-trust.co.jp/english/business/hotel/laforet/",
+          "categoryBasis": "官方品牌／企業資料複查；具明確依據者採本站編輯市場分類，未確認獨立STR級距。",
           "categoryCheckedAt": "2026-12-14",
           "marketPosition": "Resort",
           "accommodationType": "度假飯店及溫泉旅宿",
@@ -11650,11 +11678,13 @@
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://www.mori-trust.co.jp/business/hotel/list/",
+          "positioningSource": "https://mori-trust.co.jp/english/business/hotel/laforet/",
           "positioningSupportingSources": [
+            "https://mori-trust.co.jp/english/business/hotel/laforet/",
+            "https://www.mori-trust.co.jp/english/business/hotel/list/",
             "https://www.mori-trust.co.jp/business/hotel/list/"
           ],
-          "positioningNote": ""
+          "positioningNote": "森信託官方確認為自有品牌，與同集團營運的國際第三方品牌區分。Laforet Club與品牌住宿不直接等同同一會籍限定產品；未確認單一市場級距。"
         },
         {
           "id": "LHI-BRD-00374",
