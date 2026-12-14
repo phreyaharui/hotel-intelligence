@@ -18,6 +18,7 @@ Release candidate, not a final release.
 - [x] Replace two reported missing primary links (Regent Kyoto and Accor/Ennismore; commits 0c89f16b and 7d0a6d8f).
 - [x] Second source audit 49229903136 completed: 325 reachable, 79 access/network issues (403:59, 429:6, 500:4, network:10), zero HTTP 404/410. Access issues remain maintenance items; HTTP success alone does not establish factual accuracy.
 - [ ] Incremental access-content review: 25 of the original 79 access/network URLs have been reviewed via web retrieval on 2026-12-14 (10 first-batch content findings, 10 second-batch direct page findings, 5 indexed-only findings still requiring direct-access review); 54 remain untouched. This does not change the original runner HTTP results. See SOURCE-REVIEW-2026-12-14.md.
+- [ ] Brand positioning audit: 353 entries structurally reviewed; 33 targeted profiles calibrated or re-confirmed with source-specific evidence (including all 20 existing IHG entries, six Accor lifestyle entries, three Hilton entries, two Hyatt entries and two Mitsui entries). Market position and accommodation type recorded separately for these entries. Remaining 320 entries not fully re-verified in this pass. See BRAND-POSITIONING-AUDIT-2026-12-14.md. Individual hotel eligibility remains separately evaluated.
 - [ ] Create final v1.0.0 tag and release.
 
 Run `node scripts/validate-data.mjs` before each release. Do not treat an inaccessible or blocked source as proof of cancellation. Opening dates are subject to change.
