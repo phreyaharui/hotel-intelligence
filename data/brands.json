@@ -4491,6 +4491,20 @@
           "countryCode": "AT",
           "country": "奧地利"
         }
+      ],
+      "history": [
+        {
+          "year": 1876,
+          "type": "brand_launch",
+          "description": "Eduard Sacher 於維也納開設首間 Hotel Sacher。",
+          "source": "https://www.sacher.com/en/world-of-sacher/sacher-history/"
+        },
+        {
+          "year": 1892,
+          "type": "leadership",
+          "description": "Eduard 去世後由 Anna Sacher 接掌飯店營運。",
+          "source": "https://www.sacher.com/en/world-of-sacher/sacher-family/"
+        }
       ]
     },
     {
@@ -4532,6 +4546,20 @@
           "countryCode": "QA",
           "categoryBasis": "本站編輯分類，非官方星級。"
         }
+      ],
+      "history": [
+        {
+          "year": 1970,
+          "type": "founding",
+          "description": "卡達政府成立 Qatar National Hotels Limited，為現今集團的企業歷史起點。",
+          "source": "https://www.katarahospitality.com/about/"
+        },
+        {
+          "year": 2012,
+          "type": "rebranding",
+          "description": "Qatar National Hotels 更名為 Katara Hospitality。",
+          "source": "https://www.katarahospitality.com/news/launch-of-katara-hospitality-heralds-new-era-for-qatars-expanding-tourism-sector/"
+        }
       ]
     },
     {
@@ -4554,6 +4582,14 @@
           "aliases": [],
           "countryCode": "GB",
           "country": "英國"
+        }
+      ],
+      "history": [
+        {
+          "year": 1985,
+          "type": "founding",
+          "description": "Tim 與 Kit Kemp 開設倫敦 Dorset Square Hotel，為 Firmdale 飯店事業起點。",
+          "source": "https://www.firmdalehotels.com/the-firmdale-journal/celebrating-40-years-of-firmdale"
         }
       ]
     },
@@ -4578,6 +4614,14 @@
           "countryCode": "GB",
           "country": "英國"
         }
+      ],
+      "history": [
+        {
+          "year": 1984,
+          "type": "brand_launch",
+          "description": "首間 Red Carnation 飯店 The Chesterfield Mayfair 於倫敦開幕。",
+          "source": "https://redcarnationhotels.com/our-hotels"
+        }
       ]
     },
     {
@@ -4600,6 +4644,20 @@
           "aliases": [],
           "countryCode": "FR",
           "country": "法國"
+        }
+      ],
+      "history": [
+        {
+          "year": 1988,
+          "type": "brand_launch",
+          "description": "首間 Airelles 飯店於 Courchevel 開幕。",
+          "source": "https://lovgroup.com/en/hotel/"
+        },
+        {
+          "year": 2007,
+          "type": "expansion",
+          "description": "Stéphane Courbit 開始推動 Airelles 發展及目的地拓展。",
+          "source": "https://lovgroup.com/en/"
         }
       ]
     },
@@ -4636,6 +4694,14 @@
           "countryCode": null,
           "country": "創立國家待確認"
         }
+      ],
+      "history": [
+        {
+          "year": 2014,
+          "type": "founding",
+          "description": "Evok Collection 成立，現行住宿品牌包括 Brach 與 Nolinski，另有特色單館 Cour des Vosges。",
+          "source": "https://www.evokcollection.com/press/evok-collection-press-kit/"
+        }
       ]
     },
     {
@@ -4659,6 +4725,14 @@
           "countryCode": "FR",
           "country": "法國"
         }
+      ],
+      "history": [
+        {
+          "year": 2018,
+          "type": "brand_launch",
+          "description": "Crillon le Brave 開幕，為官方家族飯店組合所列最早據點。",
+          "source": "https://www.maisonspariente.com/pariente-family-luxury-hotels-maisons-pariente/"
+        }
       ]
     },
     {
@@ -4667,7 +4741,7 @@
       "zh": "",
       "country": "墨西哥",
       "countryCode": "MX",
-      "description": "墨西哥 The Palace Company 源於 Palace Resorts 的全包式度假村事業，2022年11月取得義大利 Baglioni 控股公司75%股權，2023年10月完成全資收購，2024年1月宣布以 The Palace Company 統整四大品牌。Palace Resorts 主打加勒比海全包式住宿，Moon Palace Resorts 著重家庭度假，Le Blanc Spa Resorts 提供成人限定高端療癒體驗，Baglioni 則延續義大利城市酒店與度假村傳統，並拓展至馬爾地夫。集團透過收購將原有墨西哥及加勒比海事業延伸至歐洲與亞洲；品牌起源與母公司國籍分別記錄。",
+      "description": "墨西哥 The Palace Company 源於 Palace Resorts 的全包式度假村事業，2022年11月取得義大利 Baglioni 控股公司75%股權，2023年10月完成全資收購，2024年1月宣布以 The Palace Company 統整四大品牌。Palace Resorts 主打加勒比海全包式住宿，Moon Palace Resorts 著重家庭度假，Le Blanc Spa Resorts 提供成人限定高端療癒體驗，Baglioni 則延續義大利城市酒店與度假村傳統，並拓展至馬爾地夫。集團透過收購將原有墨西哥及加勒比海事業延伸至歐洲與亞洲；品牌起源與母公司國籍分別記錄。 2022年宣布收購義大利 Baglioni Hotels & Resorts，2023年成為其唯一股東，2024年改用 The Palace Company 集團架構；品牌創立國與母集團所在地分開記錄。",
       "source": "https://www.thepalacecompany.com/press-room/the-palace-company",
       "brands": [
         {
@@ -4720,6 +4794,32 @@
           "country": "墨西哥",
           "countryCode": "MX",
           "categoryBasis": "本站編輯分類，非官方星級。"
+        }
+      ],
+      "history": [
+        {
+          "year": 1984,
+          "type": "brand_launch",
+          "description": "首間 Beach Palace 於坎昆開幕。",
+          "source": "https://www.thepalacecompany.com/about-us/our-history"
+        },
+        {
+          "year": 2022,
+          "type": "acquisition",
+          "description": "11月11日宣布收購 Baglioni Hotels & Resorts。",
+          "source": "https://www.palaceresorts.com/press-room/palace-resorts-acquires-baglioni-hotels-and-resorts"
+        },
+        {
+          "year": 2023,
+          "type": "acquisition",
+          "description": "成為 Baglioni Hotels & Resorts 唯一股東。",
+          "source": "https://www.palaceresorts.com/press-room/palace-resorts-sole-shareholder-baglioni-hotels-resorts"
+        },
+        {
+          "year": 2024,
+          "type": "rebranding",
+          "description": "1月9日宣布 Palace Resorts 集團架構轉型為 The Palace Company，保留 Palace Resorts 住宿品牌。",
+          "source": "https://www.thepalacecompany.com/press-room/the-palace-company"
         }
       ]
     },
