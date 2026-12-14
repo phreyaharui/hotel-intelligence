@@ -4140,14 +4140,15 @@
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://www.sirohotels.com/journal/about",
+          "positioningSource": "https://www.kerznercommunications.com/kerzner-international-set-to-expand-global-presence-of-siro-brand-with-announcement-of-siro-roppongi-tokyo/?lang=eng",
           "positioningSupportingSources": [
+            "https://www.kerznercommunications.com/kerzner-international-set-to-expand-global-presence-of-siro-brand-with-announcement-of-siro-roppongi-tokyo/?lang=eng",
             "https://www.sirohotels.com/journal/about",
             "https://www.kerzner.com/our-brands"
           ],
-          "categorySource": "https://www.sirohotels.com/journal/about",
+          "categorySource": "https://www.kerznercommunications.com/kerzner-international-set-to-expand-global-presence-of-siro-brand-with-announcement-of-siro-roppongi-tokyo/?lang=eng",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "集團置於奢華旅宿組合；品牌本身以運動恢復為主，無獨立STR實績確認；保留生活風格分類。"
+          "positioningNote": "官方2025年東京開發公告將SIRO與集團其他Luxury／Ultra Luxury度假品牌區隔，主打健康及運動恢復；官方網站標題使用Luxury Fitness & Wellness Hotels，仍不足以確定單一細分級距。"
         }
       ],
       "history": [
@@ -4627,19 +4628,20 @@
           "countryCode": null,
           "categoryBasis": "依官方品牌介紹確認產品定位及住宿類型；本輪未取得可直接對應之獨立STR品牌級距，不以其他品牌或上位系列級距代替。",
           "country": "創立國家待確認",
-          "categorySource": "https://design-hotels.marriott.com/about-us/hotel-selection-process/",
-          "marketPosition": null,
+          "categorySource": "https://www.marriott.com/brands.mi",
+          "marketPosition": "Independent design collection",
           "accommodationType": "獨立設計飯店精選系列",
           "chainScale": null,
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://design-hotels.marriott.com/about-us/hotel-selection-process/",
+          "positioningSource": "https://www.marriott.com/brands.mi",
           "positioningSupportingSources": [
-            "https://www.marriott.com/brands.mi"
+            "https://www.marriott.com/brands.mi",
+            "https://design-hotels.marriott.com/about-us/hotel-selection-process/"
           ],
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方強調獨立設計旅宿，只有部分成員參與Marriott Bonvoy；未確認統一市場級距。"
+          "positioningNote": "萬豪現行品牌目錄列於Collections而非Luxury；成員各自獨立，部分參與Bonvoy，不宣稱統一級距。"
         },
         {
           "id": "LHI-BRD-00025",
@@ -5277,20 +5279,21 @@
           "aliases": [],
           "countryCode": null,
           "country": "創立國家待確認",
-          "categorySource": "https://www.sec.gov/Archives/edgar/data/1048286/000104828626000007/mar-20251231.htm",
-          "marketPosition": null,
+          "categorySource": "https://www.marriott.com/brands.mi",
+          "marketPosition": "Premium (portfolio)",
           "accommodationType": "分時度假及會員住宿",
           "chainScale": null,
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://www.sec.gov/Archives/edgar/data/1048286/000104828626000007/mar-20251231.htm",
+          "positioningSource": "https://www.marriott.com/brands.mi",
           "positioningSupportingSources": [
-            "https://www.marriott.com/brands.mi"
+            "https://www.marriott.com/brands.mi",
+            "https://www.sec.gov/Archives/edgar/data/1048286/000104828626000007/mar-20251231.htm"
           ],
           "categoryBasis": "依官方品牌介紹確認產品定位及住宿類型；本輪未取得可直接對應之獨立STR品牌級距，不以其他品牌或上位系列級距代替。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "此為涵蓋多個品牌的度假會籍體系；STR的Marriott Vacation Club、Sheraton Vacation Club、Westin Vacation Club各有獨立Upper Upscale紀錄，不能套用為整個體系的單一級距。"
+          "positioningNote": "萬豪現行品牌目錄列Premium，屬多品牌度假會籍組合；既有各子品牌獨立STR Upper Upscale不能套用至整體。"
         },
         {
           "id": "LHI-BRD-00131",
@@ -6139,7 +6142,7 @@
         {
           "id": "LHI-BRD-00328",
           "name": "Grand Nikko",
-          "tier": "高端（完整服務型，編輯分類）",
+          "tier": "日航高階系列（細分級距待確認）",
           "category": "premium",
           "originalSegment": "Nikko Hotels International",
           "description": "日航酒店國際連鎖旗下獨立品牌，官方住宿目錄包括東京台場、東京灣舞濱及淡路島等據點，涵蓋都市及度假住宿。",
@@ -6148,19 +6151,20 @@
           "countryCode": "JP",
           "country": "日本",
           "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
-          "marketPosition": null,
+          "marketPosition": "Upper brand of Nikko Hotels International",
           "accommodationType": "完整服務型飯店及度假住宿",
           "chainScale": null,
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://okura.com/our-brands/",
+          "positioningSource": "https://okura.com/japan/tokyo/grand-nikko-tokyo-daiba/",
           "positioningSupportingSources": [
+            "https://okura.com/japan/tokyo/grand-nikko-tokyo-daiba/",
             "https://okura.com/our-brands/"
           ],
-          "categorySource": "https://okura.com/our-brands/",
+          "categorySource": "https://okura.com/japan/tokyo/grand-nikko-tokyo-daiba/",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "大倉日航官方物業介紹明確說明Grand Nikko是Nikko Hotels International高階品牌；僅有相對定位，不等同獨立STR級距。"
         },
         {
           "id": "LHI-BRD-00284",
@@ -6488,13 +6492,14 @@
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://hoshinoresorts.com/en/aboutus/",
+          "positioningSource": "https://hoshinoresorts.com/en/brands/",
           "positioningSupportingSources": [
+            "https://hoshinoresorts.com/en/brands/",
             "https://hoshinoresorts.com/en/aboutus/"
           ],
-          "categorySource": "https://hoshinoresorts.com/en/aboutus/",
+          "categorySource": "https://hoshinoresorts.com/en/brands/",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "星野官方品牌目錄及公司簡介確認為朋友結伴的休閒住宿；不是正式市場級距，不能依單一最低房價認定。"
         },
         {
           "id": "LHI-BRD-00034",
@@ -6566,13 +6571,14 @@
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://hoshinoresorts.com/en/aboutus/",
+          "positioningSource": "https://hoshinoresorts.com/en/news/04/2025/171487/",
           "positioningSupportingSources": [
+            "https://hoshinoresorts.com/en/news/04/2025/171487/",
             "https://hoshinoresorts.com/en/aboutus/"
           ],
-          "categorySource": "https://hoshinoresorts.com/en/aboutus/",
+          "categorySource": "https://hoshinoresorts.com/en/news/04/2025/171487/",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "2025年品牌發布確認山岳住宿及便利登山體驗；未提供國際通用市場級距。"
         },
         {
           "id": "LHI-BRD-00254",
@@ -6619,13 +6625,14 @@
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://hoshinoresorts.com/en/brands/",
+          "positioningSource": "https://hoshinoresorts.com/en/brands/risonare/",
           "positioningSupportingSources": [
+            "https://hoshinoresorts.com/en/brands/risonare/",
             "https://hoshinoresorts.com/en/brands/"
           ],
-          "categorySource": "https://hoshinoresorts.com/en/brands/",
+          "categorySource": "https://hoshinoresorts.com/en/brands/risonare/",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方度假型態已核對；未確認獨立STR級距。"
+          "positioningNote": "官方確認地方飲食與活動導向度假品牌，並非單一價格帶；未找到獨立STR級距。"
         }
       ],
       "history": [
@@ -7003,7 +7010,7 @@
         {
           "id": "LHI-BRD-00249",
           "name": "SALT",
-          "tier": "生活風格（地方文化旅宿）",
+          "tier": "永續生活風格（市場級距待確認）",
           "category": "lifestyle",
           "originalSegment": "",
           "description": "以地方文化、社區交流及較具個人特色的度假住宿為主題的旅宿品牌，與模里西斯旅宿市場具有關聯。品牌著重地方餐飲、設計及生活體驗，讓旅客透過住宿接觸目的地居民與文化，實際服務內容依各館而異。",
@@ -7012,71 +7019,74 @@
           "countryCode": null,
           "categoryBasis": "官方品牌／住宿產品資料已核對；本輪未建立獨立STR級距，依官方定位或保留原編輯分類，不推定價格帶。",
           "country": "創立國家待確認",
-          "marketPosition": "Local culture / sustainability",
+          "marketPosition": "Eco-conscious lifestyle",
           "accommodationType": "地方文化及永續導向精品旅宿",
           "chainScale": null,
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://www.theluxcollective.com/en/development/our-hotel-brands",
+          "positioningSource": "https://www.theluxcollective.com/media/1483/tlc_annual-report_2025.pdf#page=19",
           "positioningSupportingSources": [
+            "https://www.theluxcollective.com/media/1483/tlc_annual-report_2025.pdf#page=19",
             "https://www.theluxcollective.com/en/development/our-hotel-brands"
           ],
-          "categorySource": "https://www.theluxcollective.com/en/development/our-hotel-brands",
+          "categorySource": "https://www.theluxcollective.com/media/1483/tlc_annual-report_2025.pdf#page=19",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方產品描述，保留原分類；不套用LUX*級距。"
+          "positioningNote": "2025年年報明確定位永續生活風格，未定義市場級距；不沿用LUX* Luxury。"
         },
         {
           "id": "LHI-BRD-00251",
           "name": "SOCIO",
-          "tier": "生活風格（都市飯店）",
-          "category": "lifestyle",
+          "tier": "高端生活風格（細分級距待確認）",
+          "category": "premium",
           "originalSegment": "",
           "description": "The Lux Collective旗下都市商務與生活風格住宿品牌，以城市文化、社交交流及彈性工作休閒需求為核心。首館規劃於模里西斯Tribeca Central，品牌亦公布阿曼據點；個別飯店開幕日期依正式公告確認。",
           "source": "https://www.sociohotels.com/",
           "aliases": [],
           "countryCode": "MU",
-          "categorySource": "https://www.theluxcollective.com/en/development/our-hotel-brands",
+          "categorySource": "https://www.theluxcollective.com/media/1483/tlc_annual-report_2025.pdf#page=19",
           "categoryBasis": "官方品牌／住宿產品資料已核對；本輪未建立獨立STR級距，依官方定位或保留原編輯分類，不推定價格帶。",
           "categoryCheckedAt": "2026-12-14",
           "country": "模里西斯",
-          "marketPosition": "Social urban lifestyle",
-          "accommodationType": "社交、工作及休閒導向都市飯店",
+          "marketPosition": "Premium lifestyle",
+          "accommodationType": "都市生活風格飯店；社交、工作及休閒導向",
           "chainScale": null,
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://www.theluxcollective.com/en/development/our-hotel-brands",
+          "positioningSource": "https://www.theluxcollective.com/media/1483/tlc_annual-report_2025.pdf#page=19",
           "positioningSupportingSources": [
+            "https://www.theluxcollective.com/media/1483/tlc_annual-report_2025.pdf#page=19",
             "https://www.theluxcollective.com/en/development/our-hotel-brands"
           ],
-          "positioningNote": "官方產品描述，不推定獨立房價級距。"
+          "positioningNote": "2025年年報印刷頁34–35、PDF第19頁原圖確認官方Premium lifestyle；細分房價級距尚未確認。"
         },
         {
           "id": "LHI-BRD-00250",
           "name": "Tamassa",
-          "tier": "特色度假住宿（家庭及社交）",
-          "category": "special",
+          "tier": "高端（官方Premium；細分級距待確認）",
+          "category": "premium",
           "originalSegment": "",
           "description": "以輕鬆活潑的海島度假體驗為特色的住宿品牌，主要面向家庭、朋友及一般休閒旅客。度假村透過自然景觀、餐飲與共享活動空間提供住宿選擇，與集團著重私密及個人化服務的奢華品牌形成不同度假定位。",
           "source": "https://www.tamassaresort.com/",
           "aliases": [],
           "countryCode": null,
-          "categorySource": "https://www.theluxcollective.com/en/development/our-hotel-brands",
+          "categorySource": "https://www.theluxcollective.com/media/1483/tlc_annual-report_2025.pdf#page=19",
           "categoryBasis": "官方品牌／住宿產品資料已核對；本輪未建立獨立STR級距，依官方定位或保留原編輯分類，不推定價格帶。",
           "categoryCheckedAt": "2026-12-14",
           "country": "創立國家待確認",
-          "marketPosition": "Inclusive resort",
-          "accommodationType": "家庭及社交導向度假村",
+          "marketPosition": "Premium",
+          "accommodationType": "家庭及社交導向全包式度假村",
           "chainScale": null,
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://www.theluxcollective.com/en/development/our-hotel-brands",
+          "positioningSource": "https://www.theluxcollective.com/media/1483/tlc_annual-report_2025.pdf#page=19",
           "positioningSupportingSources": [
+            "https://www.theluxcollective.com/media/1483/tlc_annual-report_2025.pdf#page=19",
             "https://www.theluxcollective.com/en/development/our-hotel-brands"
           ],
-          "positioningNote": "保留特色住宿類，未確認獨立房價級距。"
+          "positioningNote": "2025年年報印刷頁34–35、PDF第19頁原圖確認官方Premium；不將Premium直接等同STR Upscale或Upper Upscale。全包式型態由既有官方品牌資料支持。"
         }
       ],
       "history": [
@@ -7724,19 +7734,20 @@
           "countryCode": null,
           "country": "創立國家待確認",
           "categoryBasis": "官方品牌／住宿產品資料已核對；本輪未建立獨立STR級距，依官方定位或保留原編輯分類，不推定價格帶。",
-          "marketPosition": "Luxurious stay / lifestyle",
+          "marketPosition": "Five-star lifestyle positioning",
           "accommodationType": "社區導向完整服務型飯店",
           "chainScale": null,
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://www.shangri-la.com/brand/",
+          "positioningSource": "https://www.shangri-la.com/gtld/kerry/en/index.htm",
           "positioningSupportingSources": [
+            "https://www.shangri-la.com/gtld/kerry/en/index.htm",
             "https://www.shangri-la.com/brand/"
           ],
-          "categorySource": "https://www.shangri-la.com/brand/",
+          "categorySource": "https://www.shangri-la.com/gtld/kerry/en/index.htm",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方亦稱五星品牌；未核實獨立STR，不直接推定奢華市場級距，保留原分類。"
+          "positioningNote": "官方明確五星級品牌，以社區及生活風格為特色；五星不等於STR Luxury或Upper Upscale，細分級距待確認。"
         },
         {
           "id": "LHI-BRD-00273",
@@ -8350,28 +8361,29 @@
         {
           "id": "LHI-BRD-00288",
           "name": "Shilla Monogram",
-          "tier": "生活風格（級距待確認）",
-          "category": "lifestyle",
+          "tier": "高階高端（生活風格／完整服務型）",
+          "category": "premium",
           "originalSegment": "Lifestyle",
           "description": "新羅莫諾格蘭是集團以地方文化與生活風格為重點的住宿品牌，將新羅的待客傳統與各目的地特色結合。透過個別旅宿的空間及服務呈現所在地文化，與集團旗艦高端住宿及精選商務住宿系列形成區隔。",
           "source": "https://www.shillahotels.com/en/shillahotels/hub/footer/inquires/hotelDevelopment.do",
           "aliases": [],
           "countryCode": null,
           "country": "創立國家待確認",
-          "marketPosition": "Lifestyle",
-          "accommodationType": "生活風格精品飯店及度假住宿",
+          "marketPosition": "Upper Upscale",
+          "accommodationType": "生活風格精品飯店及度假住宿；完整服務型",
           "chainScale": null,
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://www.shillahotels.com/en/shillahotels/hub/brand/index.do",
+          "positioningSource": "https://www.shillahotels.com/en/shillahotels/hub/footer/inquires/hotelDevelopment.do",
           "positioningSupportingSources": [
+            "https://www.shillahotels.com/en/shillahotels/hub/footer/inquires/hotelDevelopment.do",
             "https://www.shillahotels.com/en/shillahotels/hub/brand/index.do"
           ],
-          "categorySource": "https://www.shillahotels.com/en/shillahotels/hub/brand/index.do",
+          "categorySource": "https://www.shillahotels.com/en/shillahotels/hub/footer/inquires/hotelDevelopment.do",
           "categoryBasis": "官方品牌／住宿產品資料已核對；獨立STR級距本輪未確認，保留原編輯分類或依明確官方定位調整，不推定價格帶。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": "官方開發指南明確標示Upper-Upscale、Full Service；獨立STR級距仍未確認。與The Shilla旗艦奢華及Shilla Stay高端精選服務區別。"
         },
         {
           "id": "LHI-BRD-00287",
@@ -8384,21 +8396,23 @@
           "aliases": [],
           "countryCode": null,
           "country": "創立國家待確認",
-          "marketPosition": "Premium business hotel",
-          "accommodationType": "商務及觀光飯店",
+          "marketPosition": "Upscale",
+          "accommodationType": "精選服務型商務及觀光飯店",
           "chainScale": "Upscale",
           "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "chainScaleAsOf": "2026-02",
           "chainScaleScope": "品牌整體",
           "positioningSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "positioningSupportingSources": [
+            "https://www.shillahotels.com/en/shillahotels/hub/footer/inquires/hotelDevelopment.do",
             "https://www.shillahotels.com/en/shillahotels/hub/brand/index.do",
-            "https://www.shillahotels.com/en/shillastay/ihotewoo/introduction/about.do"
+            "https://www.shillahotels.com/en/shillastay/ihotewoo/introduction/about.do",
+            "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales"
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月級距（全球品牌平均每日房價）；住宿類型依官方資料，非個別飯店星級。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": ""
+          "positioningNote": " 新羅官方開發指南明確標示Upscale、Select Service；保留既有STR紀錄（如有）。"
         },
         {
           "id": "LHI-BRD-00286",
@@ -9395,7 +9409,7 @@
           ],
           "categorySource": "https://www.starwoodhotels.com/our-company/our-brands",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方強調童趣及設計，未找到獨立STR列項，不套用1 Hotels級距。"
+          "positioningNote": "現行Starwood品牌目錄及2025更名公告分開描述Baccarat Luxury與Treehouse生活風格；母集團奢華旅宿願景非各品牌獨立級距。"
         }
       ],
       "history": [
@@ -9703,7 +9717,7 @@
           "positioningSupportingSources": [
             "https://www.emaarhospitality.com/en/hotels-and-resorts/"
           ],
-          "positioningNote": "官方未提供精確房價級距，保留原編輯分類；STR同名Palace Hotels屬不同集團，不套用。"
+          "positioningNote": "Emaar官方品牌目錄說明地方文化特色；並未給出與Address或Vida相同的級距標示，不以同名STR Palace Resort替代。"
         },
         {
           "id": "LHI-BRD-00325",
@@ -10263,19 +10277,20 @@
           "country": "美國",
           "countryCode": "US",
           "categoryBasis": "官方產品資料核對；未建立獨立STR級距，依官方文字或保留／調整編輯判定；證據限制見備註。",
-          "marketPosition": "Lifestyle",
+          "marketPosition": "Accessible luxury (selected properties); lifestyle brand",
           "accommodationType": "都市及山區生活風格飯店",
           "chainScale": null,
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://aspenhospitality.co/",
+          "positioningSource": "https://www.prnewswire.com/news-releases/aspen-snowmass-celebrates-80-years-as-it-welcomes-another-exciting-winter-season-302923551.html",
           "positioningSupportingSources": [
+            "https://www.prnewswire.com/news-releases/aspen-snowmass-celebrates-80-years-as-it-welcomes-another-exciting-winter-season-302923551.html",
             "https://aspenhospitality.co/"
           ],
-          "categorySource": "https://aspenhospitality.co/",
+          "categorySource": "https://www.prnewswire.com/news-releases/aspen-snowmass-celebrates-80-years-as-it-welcomes-another-exciting-winter-season-302923551.html",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "母集團組合涵蓋upscale及luxury，未將集團級距套用至Limelight。"
+          "positioningNote": "Aspen Snowmass 2026年企業公告將Aspen與Snowmass兩館描述為accessible luxury；非整個Limelight品牌級距。母集團品牌頁支持都市及山區生活風格，暫保留待確認。"
         }
       ],
       "history": [
