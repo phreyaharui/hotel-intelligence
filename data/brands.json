@@ -1289,7 +1289,7 @@
         {
           "id": "LHI-BRD-00005",
           "name": "Aman",
-          "tier": "超奢華（飯店及度假村）",
+          "tier": "頂級奢華（飯店及度假村）",
           "category": "luxury",
           "originalSegment": "奢華",
           "description": "安縵（Aman）由 Adrian Zecha 開創，1988年以泰國普吉島 Amanpuri 為起點，建立小型、私密、低調的奢華度假模式。品牌強調建築融入自然地景、地方文化與安靜的住宿環境，並透過文化資產保存及跨目的地旅宿呈現不同地區的特色。2014年由自然度假目的地延伸至都市型飯店，將隱逸式住宿理念帶入國際城市；亦拓展品牌住宅與生活風格事業。其私密、寧靜的定位與同集團較強調社交互動的 Janu 有所區別。",
@@ -1317,10 +1317,10 @@
         {
           "id": "LHI-BRD-00247",
           "name": "ATMA",
-          "tier": "超奢華（運動及健康旅宿）",
+          "tier": "頂級奢華（運動及健康旅宿）",
           "category": "luxury",
-          "originalSegment": "超奢華",
-          "description": "安縵集團新推出的超奢華生活風格品牌，結合運動設施、進階健康管理、營養導向餐飲及建築設計。品牌將住宿延伸至日常生活與運動表現，透過整合不同服務，為重視健康及積極生活方式的旅客提供另一種旅宿選擇。",
+          "originalSegment": "頂級奢華",
+          "description": "安縵集團新推出的頂級奢華生活風格品牌，結合運動設施、進階健康管理、營養導向餐飲及建築設計。品牌將住宿延伸至日常生活與運動表現，透過整合不同服務，為重視健康及積極生活方式的旅客提供另一種旅宿選擇。",
           "source": "https://www.aman.com/aman-group",
           "aliases": [],
           "countryCode": null,
@@ -1522,7 +1522,7 @@
         {
           "id": "LHI-BRD-00015",
           "name": "Capella",
-          "tier": "超奢華（飯店及度假村）",
+          "tier": "頂級奢華（飯店及度假村）",
           "category": "luxury",
           "originalSegment": "奢華",
           "description": "嘉佩樂（Capella）由曾參與麗思卡爾頓發展的酒店經營者 Horst Schulze 於2005年發表，2017年納入新加坡 Pontiac Land 的旅宿事業。品牌以精緻的個人化服務及目的地文化策劃為核心，透過 Capella Culturists 為旅客安排符合個人興趣的文化探索，並以 The Living Room 作為交流及體驗活動的共同空間。其城市酒店與自然度假村皆重視在地工藝、飲食、建築及社區連結，在共同服務理念下保留個別物業的設計特色。品牌起源與今日母集團所在地須分別理解。",
@@ -1533,7 +1533,7 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
           "marketPosition": "Ultra-luxury",
-          "accommodationType": "個人化服務及地方文化導向超奢華飯店及度假村",
+          "accommodationType": "個人化服務及地方文化導向頂級奢華飯店及度假村",
           "chainScale": "Luxury",
           "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "chainScaleAsOf": "2026-02",
@@ -1547,7 +1547,7 @@
             "https://capellahotelgroup.com/"
           ],
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "2018官方品牌級描述明確稱Ultra-luxury（第3頁原圖已核對）；現行2026官方集團網站確認Capella與Patina分立。沿用超奢華為編輯分類，STR Luxury不變；並非2026年新發表的定位。"
+          "positioningNote": "2018官方品牌級描述明確稱Ultra-luxury（第3頁原圖已核對）；現行2026官方集團網站確認Capella與Patina分立。沿用頂級奢華為編輯分類，STR Luxury不變；並非2026年新發表的定位。"
         },
         {
           "id": "LHI-BRD-00060",
@@ -6253,7 +6253,7 @@
         {
           "id": "LHI-BRD-00069",
           "name": "Rosewood",
-          "tier": "超奢華（飯店及度假村）",
+          "tier": "頂級奢華（飯店及度假村）",
           "category": "luxury",
           "originalSegment": "Ultra-luxury",
           "description": "瑰麗酒店（Rosewood）於1979年在美國德州達拉斯展開品牌事業，以歷史宅邸改造的住宅式住宿奠定奢華定位。其 A Sense of Place® 理念強調各間飯店的建築、設計、地方文化及服務應反映所在地特色，而非複製一致的建築風格。品牌由歷史地標飯店拓展至現代城市住宿、自然度假村及住宅，並透過 Asaya 延伸身心健康體驗。2011年被香港新世界酒店事業收購，現屬周大福企業體系；美國品牌起源與母集團背景須分別理解。",
@@ -7460,7 +7460,7 @@
         {
           "id": "LHI-BRD-00271",
           "name": "Cheval Blanc",
-          "tier": "奢華（精選飯店系列）",
+          "tier": "頂級奢華（精選飯店系列）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "白馬酒店為路威酩軒旗下奢華住宿品牌，著重法式工藝、創意設計及具私密感的住宿環境。旗下旅宿涵蓋巴黎、山岳及海島目的地，透過餐飲、水療與細緻的個人化接待呈現各地文化與品牌服務理念。",
@@ -7468,20 +7468,23 @@
           "aliases": [],
           "countryCode": null,
           "country": "創立國家待確認",
-          "marketPosition": "Luxury",
+          "marketPosition": "Ultra-luxury",
           "accommodationType": "個人化款待導向奢華精選飯店系列及度假村",
           "chainScale": null,
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://www.lvmh.com/en/our-maisons/other-activities/cheval-blanc",
+          "positioningSource": "https://www.iltm.com/latin-america/en-gb/exhibitor-directory/exhibitor-details.cheval%20blanc.org-ede6b840-8d88-4da8-9cca-14059a40d9c8.html",
           "positioningSupportingSources": [
-            "https://www.lvmh.com/en/our-maisons/other-activities/cheval-blanc"
+            "https://www.iltm.com/latin-america/en-gb/exhibitor-directory/exhibitor-details.cheval%20blanc.org-ede6b840-8d88-4da8-9cca-14059a40d9c8.html",
+            "https://www.chevalblanc.com/en/all-about/",
+            "https://www.lvmh.com/en/our-maisons/other-activities/cheval-blanc",
+            "https://www.hospitalitynet.org/organization/17025235/lvmh-hotel-management"
           ],
-          "categorySource": "https://www.lvmh.com/en/our-maisons/other-activities/cheval-blanc",
+          "categorySource": "https://www.iltm.com/latin-america/en-gb/exhibitor-directory/exhibitor-details.cheval%20blanc.org-ede6b840-8d88-4da8-9cca-14059a40d9c8.html",
           "categoryCheckedAt": "2026-12-14",
-          "categoryBasis": "官方產品資料核對，未建立獨立STR級距；品牌定位依官方文字或保留編輯判定。",
-          "positioningNote": "官方Maison資料支持產品型態與個人化服務；奢華為保留的編輯定位，未確認獨立STR；不擅自升為超奢華。"
+          "categoryBasis": "ILTM品牌參展介紹及LVMH Hotel Management產業資料明確稱Ultra-luxury；以品牌級證據列為本站頂級奢華編輯分類，非獨立STR級距。",
+          "positioningNote": "ILTM參展品牌介紹明確使用ultra-luxury hospitality，LVMH Hotel Management產業介紹交叉支持；LVMH及品牌官網確認品牌及住宿體系。仍未確認獨立STR級距。"
         }
       ],
       "history": [
@@ -7670,7 +7673,7 @@
         {
           "id": "LHI-BRD-00307",
           "name": "Shangri-La Signatures",
-          "tier": "超奢華（精品飯店）",
+          "tier": "頂級奢華（精品飯店）",
           "category": "luxury",
           "originalSegment": "奢華",
           "description": "香格里拉於二〇二五年推出的頂級奢華住宿品牌，首間酒店為杭州西湖畔的水知心居。品牌著重亞洲待客文化與地方傳統，透過個人專屬管家安排文化體驗，並以細緻且個人化的服務呈現目的地特色。",
@@ -7743,7 +7746,7 @@
         {
           "id": "LHI-BRD-00277",
           "name": "Soneva",
-          "tier": "超奢華（自然度假旅宿）",
+          "tier": "頂級奢華（自然度假旅宿）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "Soneva 由 Sonu 與 Eva Shivdasani 創辦，1995年以馬爾地夫度假村為起點，建立 Barefoot Luxury（赤足奢華）理念，將自在生活、自然環境與環境責任置於繁複的奢華形式之前。品牌重視低干擾的海島體驗、個人化服務及生態保護，並將資源循環、海洋保育和社區參與納入旅宿理念。2026年將原有定位演進為 Bare Luxury（純粹奢華），更著重簡化不必要的形式與真實的人際及自然連結。Soneva 與 Six Senses 具有共同創辦背景，但如今為不同經營體系，不應混為同一品牌或母子公司。",
@@ -7765,7 +7768,7 @@
           "categorySource": "https://soneva.com/press-release/new-global-headquarters/",
           "categoryCheckedAt": "2026-12-14",
           "categoryBasis": "官方產品資料核對，未建立獨立STR級距；品牌定位依官方文字或保留編輯判定。",
-          "positioningNote": "2025年9月12日官方企業新聞稿稱Soneva Group為ultra luxury hospitality領域企業，同文確認Soneva度假品牌；編輯分類為超奢華，無獨立STR確認。"
+          "positioningNote": "2025年9月12日官方企業新聞稿稱Soneva Group為ultra luxury hospitality領域企業，同文確認Soneva度假品牌；編輯分類為頂級奢華，無獨立STR確認。"
         }
       ],
       "history": [
@@ -7789,10 +7792,10 @@
         {
           "id": "LHI-BRD-00278",
           "name": "Montage",
-          "tier": "超奢華（飯店及度假村）",
+          "tier": "頂級奢華（飯店及度假村）",
           "category": "luxury",
           "originalSegment": "Ultra-luxury",
-          "description": "蒙太奇是集團定位超奢華的酒店及度假村品牌，另發展同名高端住宅業務。品牌與集團旗下當代奢華定位的彭德里共同構成住宿系列，本站只收錄符合旅宿資格的飯店及度假村，不將純住宅案計入開幕情報。",
+          "description": "蒙太奇是集團定位頂級奢華的酒店及度假村品牌，另發展同名高端住宅業務。品牌與集團旗下當代奢華定位的彭德里共同構成住宿系列，本站只收錄符合旅宿資格的飯店及度假村，不將純住宅案計入開幕情報。",
           "source": "https://www.montage.com/press-room/montage-international-receives-investment-from-luxor-capital-group-goldman-sachs-blackrock/",
           "aliases": [
             "Montage Hotels & Resorts"
@@ -7800,7 +7803,7 @@
           "countryCode": null,
           "country": "創立國家待確認",
           "marketPosition": "Ultra-luxury",
-          "accommodationType": "超奢華飯店及度假村",
+          "accommodationType": "頂級奢華飯店及度假村",
           "chainScale": "Luxury",
           "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "chainScaleAsOf": "2026-02",
@@ -7820,7 +7823,7 @@
           "tier": "奢華（生活風格飯店）",
           "category": "luxury",
           "originalSegment": "Luxury",
-          "description": "彭德里是蒙太奇國際旗下的當代奢華酒店及度假村品牌，與集團超奢華住宿系列形成不同定位。旗下亦有品牌住宅業務，百科以住宿品牌與營運體系為介紹重點，純住宅與實際提供住宿服務的旅宿分別管理。",
+          "description": "彭德里是蒙太奇國際旗下的當代奢華酒店及度假村品牌，與集團頂級奢華住宿系列形成不同定位。旗下亦有品牌住宅業務，百科以住宿品牌與營運體系為介紹重點，純住宅與實際提供住宿服務的旅宿分別管理。",
           "source": "https://www.montage.com/press-room/montage-international-receives-investment-from-luxor-capital-group-goldman-sachs-blackrock/",
           "aliases": [
             "Pendry Hotels & Resorts"
