@@ -328,7 +328,17 @@
       "directoryEligible": true,
       "profileVerificationStatus": "PENDING",
       "profileReviewNote": "Expanded editorial draft; independent source review required.",
-      "profileExpansionNote": "Expanded from existing catalog history, portfolio and editorial interpretation; external sources not newly verified."
+      "profileExpansionNote": "Expanded from existing catalog history, portfolio and editorial interpretation; external sources not newly verified.",
+      "originCountry": "GB",
+      "originLabelBasis": "本次檢索資料支持旅宿事業起點",
+      "originSources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dorchester_Collection",
+          "title": "Origin research",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-14"
+        }
+      ]
     },
     {
       "id": "LHI-GRP-00008",
@@ -828,9 +838,10 @@
       "lastVerified": "2026-12-13",
       "profileVerificationStatus": "VERIFIED",
       "directoryEligible": true,
-      "originCountry": null,
+      "originCountry": "TR",
       "originSources": [],
-      "profileExpansionNote": "Expanded from existing catalog history, portfolio and editorial interpretation; external sources not newly verified."
+      "profileExpansionNote": "Expanded from existing catalog history, portfolio and editorial interpretation; external sources not newly verified.",
+      "originLabelBasis": "依既有集團歷史及地域背景暫列，待獨立複核"
     },
     {
       "id": "LHI-GRP-00019",
@@ -901,9 +912,10 @@
       "lastVerified": "2026-12-13",
       "profileVerificationStatus": "VERIFIED",
       "directoryEligible": true,
-      "originCountry": null,
+      "originCountry": "US",
       "originSources": [],
-      "profileExpansionNote": "Expanded from existing catalog history, portfolio and editorial interpretation; external sources not newly verified."
+      "profileExpansionNote": "Expanded from existing catalog history, portfolio and editorial interpretation; external sources not newly verified.",
+      "originLabelBasis": "依既有集團歷史及地域背景暫列，待獨立複核"
     },
     {
       "id": "LHI-GRP-00021",
@@ -1222,7 +1234,9 @@
       "lastVerified": "2026-12-13",
       "profileVerificationStatus": "PENDING",
       "profileReviewNote": "Expanded editorial draft; independent source review required.",
-      "profileExpansionNote": "Expanded from existing catalog history, portfolio and editorial interpretation; external sources not newly verified."
+      "profileExpansionNote": "Expanded from existing catalog history, portfolio and editorial interpretation; external sources not newly verified.",
+      "originCountry": "CN",
+      "originLabelBasis": "依既有集團歷史及地域背景暫列，待獨立複核"
     },
     {
       "id": "LHI-GRP-00029",
@@ -1254,7 +1268,17 @@
       "lastVerified": "2026-12-13",
       "profileVerificationStatus": "PENDING",
       "profileReviewNote": "Expanded editorial draft; independent source review required.",
-      "profileExpansionNote": "Expanded from existing catalog history, portfolio and editorial interpretation; external sources not newly verified."
+      "profileExpansionNote": "Expanded from existing catalog history, portfolio and editorial interpretation; external sources not newly verified.",
+      "originCountry": "MU",
+      "originLabelBasis": "本次檢索資料支持旅宿事業起點",
+      "originSources": [
+        {
+          "url": "https://www.luxuryhospitalitylibrary.com/brands/lux-resorts-and-hotels/",
+          "title": "Origin research",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-14"
+        }
+      ]
     },
     {
       "id": "LHI-GRP-00030",
@@ -1291,7 +1315,9 @@
       "lastVerified": "2026-12-13",
       "profileVerificationStatus": "PENDING",
       "profileReviewNote": "Expanded editorial draft; independent source review required.",
-      "profileExpansionNote": "Expanded from existing catalog history, portfolio and editorial interpretation; external sources not newly verified."
+      "profileExpansionNote": "Expanded from existing catalog history, portfolio and editorial interpretation; external sources not newly verified.",
+      "originCountry": "JP",
+      "originLabelBasis": "依既有集團歷史及地域背景暫列，待獨立複核"
     },
     {
       "id": "LHI-GRP-00031",
@@ -1636,7 +1662,7 @@
       "directoryEligible": true,
       "profile": "法國奢侈品集團的旅宿事業以貝夢德及白馬酒店呈現不同奢華住宿理念，兩者皆保有獨立識別。白馬著重法式工藝及個人化接待，貝夢德則包含具歷史特色的酒店與其他旅行產品，本站分開管理住宿及非住宿業務。 其旅宿布局延伸自奢侈品事業對工藝、文化及個別體驗的重視。Cheval Blanc與Belmond並非採用相同的飯店樣式：前者著重當代法式奢華待客，後者保留歷史旅宿及旅行產品的自身身份。這種差異化策略讓兩個系列各自維持市場辨識度。",
       "profileVerificationStatus": "VERIFIED",
-      "originCountry": null,
+      "originCountry": "FR",
       "originSources": [],
       "proposedOriginCountry": null,
       "officialWebsite": "https://www.lvmh.com/",
@@ -1660,7 +1686,8 @@
       "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
       "foundingYear": null,
       "lastVerified": "2026-12-13",
-      "profileExpansionNote": "Expanded from existing catalog history, portfolio and editorial interpretation; external sources not newly verified."
+      "profileExpansionNote": "Expanded from existing catalog history, portfolio and editorial interpretation; external sources not newly verified.",
+      "originLabelBasis": "依既有集團歷史及地域背景暫列，待獨立複核"
     },
     {
       "id": "LHI-GRP-00038",
@@ -2447,7 +2474,7 @@
       "directoryEligible": true,
       "profile": "羅密歐酒店集合以義大利那不勒斯、羅馬及馬薩盧布倫塞等目的地為發展重點，將藝術、建築與精緻餐飲結合於高端住宿。旗下五星級旅宿各有不同設計背景，透過地方文化及當代創作呈現個別住宿特色。 其旅宿策略將飯店視為建築與藝術的展示空間，並讓餐飲及地方文化成為住宿體驗的重要部分。不同義大利目的地的據點依各自歷史與設計背景形成個性，使旅客在住宿之外也能感受當代創作與地方生活。",
       "profileVerificationStatus": "VERIFIED",
-      "originCountry": null,
+      "originCountry": "IT",
       "originSources": [],
       "proposedOriginCountry": "IT",
       "officialWebsite": "https://www.theromeocollection.com/",
@@ -2477,7 +2504,8 @@
       "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
       "foundingYear": null,
       "lastVerified": "2026-12-13",
-      "profileExpansionNote": "Expanded from existing catalog history, portfolio and editorial interpretation; external sources not newly verified."
+      "profileExpansionNote": "Expanded from existing catalog history, portfolio and editorial interpretation; external sources not newly verified.",
+      "originLabelBasis": "依既有集團歷史及地域背景暫列，待獨立複核"
     },
     {
       "id": "LHI-GRP-00055",
@@ -2608,7 +2636,7 @@
       "directoryEligible": true,
       "profile": "日本皇宮酒店公司官方列有皇宮酒店及禪提斯兩個住宿品牌，營運不同類型與風格的旅宿。其住宿體系包括東京及大阪等據點，透過不同品牌的服務及設計定位，讓商務與休閒旅客選擇適合的住宿體驗。 Palace Hotel著重高端都市住宿及細緻待客，Zentis則透過當代設計與較輕鬆的生活方式呈現不同住宿選擇。雙品牌布局讓集團在維持經典旅宿服務的同時，也能回應重視設計與城市探索的客群。",
       "profileVerificationStatus": "VERIFIED",
-      "originCountry": null,
+      "originCountry": "JP",
       "originSources": [],
       "proposedOriginCountry": "JP",
       "officialWebsite": "https://www.palacehotel.co.jp/",
@@ -2625,7 +2653,8 @@
       ],
       "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
       "lastVerified": "2026-12-13",
-      "profileExpansionNote": "Expanded from existing catalog history, portfolio and editorial interpretation; external sources not newly verified."
+      "profileExpansionNote": "Expanded from existing catalog history, portfolio and editorial interpretation; external sources not newly verified.",
+      "originLabelBasis": "依既有集團歷史及地域背景暫列，待獨立複核"
     },
     {
       "id": "LHI-GRP-00059",
@@ -2668,7 +2697,7 @@
       "directoryEligible": true,
       "profile": "素可泰酒店及度假村官方列有曼谷及上海兩間酒店，上海據點於二〇一八年開幕，由該酒店體系管理。兩間旅宿依各自城市文化及建築環境呈現不同風格，從曼谷經典設計延伸至上海當代簡潔的住宿理念。 曼谷與上海兩處旅宿分別呈現不同城市背景下的設計語言，並以共同的高端待客理念維持品牌連續性。這種發展方式著重個別據點與所在地的關係，讓住宿體驗不必完全複製原始飯店的風格。",
       "profileVerificationStatus": "VERIFIED",
-      "originCountry": null,
+      "originCountry": "TH",
       "originSources": [],
       "proposedOriginCountry": null,
       "officialWebsite": "https://www.sukhothai.com/",
@@ -2691,7 +2720,8 @@
       ],
       "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
       "lastVerified": "2026-12-13",
-      "profileExpansionNote": "Expanded from existing catalog history, portfolio and editorial interpretation; external sources not newly verified."
+      "profileExpansionNote": "Expanded from existing catalog history, portfolio and editorial interpretation; external sources not newly verified.",
+      "originLabelBasis": "依既有集團歷史及地域背景暫列，待獨立複核"
     },
     {
       "id": "LHI-GRP-00061",
@@ -2703,7 +2733,7 @@
       "directoryEligible": true,
       "profile": "伊瑪爾旅宿集團為伊瑪爾地產的旅宿事業體系，官方目錄包含奢華及生活風格住宿、餐旅合作品牌與服務式住宅等項目。旗下不同品牌各具市場定位，合資、管理及合作關係須分開記錄，純住宅不列入飯店開幕統計。 Address、Vida及Palace等住宿系列提供不同形式的高端城市與休閒旅宿，Armani及Rove則涉及不同品牌合作或營運安排。與地產事業相連的背景，使住宿、服務式住宅及其他物業形式並存，因此理解其品牌組合時須區分實際住宿產品與住宅開發。",
       "profileVerificationStatus": "VERIFIED",
-      "originCountry": null,
+      "originCountry": "AE",
       "originSources": [],
       "proposedOriginCountry": "AE",
       "officialWebsite": "https://www.emaarhospitality.com/",
@@ -2726,7 +2756,8 @@
       ],
       "profileReviewNote": "Candidate; independently verify current corporate identity and historical claims.",
       "lastVerified": "2026-12-13",
-      "profileExpansionNote": "Expanded from existing catalog history, portfolio and editorial interpretation; external sources not newly verified."
+      "profileExpansionNote": "Expanded from existing catalog history, portfolio and editorial interpretation; external sources not newly verified.",
+      "originLabelBasis": "依既有集團歷史及地域背景暫列，待獨立複核"
     },
     {
       "id": "LHI-GRP-00062",
@@ -3066,8 +3097,15 @@
       "verificationStatus": "VERIFIED",
       "profileVerificationStatus": "VERIFIED",
       "directoryEligible": true,
-      "originCountry": null,
-      "originSources": [],
+      "originCountry": "FR",
+      "originSources": [
+        {
+          "url": "https://www.sources-hotels.com/en/history/",
+          "title": "Origin research",
+          "inspection": "SEARCH_EXCERPT",
+          "checkedAt": "2026-12-14"
+        }
+      ],
       "foundingYear": null,
       "sources": [
         {
@@ -3085,7 +3123,8 @@
       ],
       "lastVerified": "2026-12-13",
       "officialWebsite": "https://www.sources-hotels.com/en/",
-      "profileExpansionNote": "Expanded from existing catalog history, portfolio and editorial interpretation; external sources not newly verified."
+      "profileExpansionNote": "Expanded from existing catalog history, portfolio and editorial interpretation; external sources not newly verified.",
+      "originLabelBasis": "本次檢索資料支持旅宿事業起點"
     },
     {
       "id": "LHI-GRP-00071",
@@ -3352,12 +3391,13 @@
       "openingCoverage": "TRACKED",
       "directoryEligible": true,
       "profileVerificationStatus": "PENDING",
-      "originCountry": null,
+      "originCountry": "TH",
       "originSources": [],
       "proposedOriginCountry": "TH",
       "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
       "editorialCategory": "luxury",
-      "editorialCategoryLabel": "奢華"
+      "editorialCategoryLabel": "奢華",
+      "originLabelBasis": "依既有品牌歷史所述起點暫列，待獨立複核"
     },
     {
       "id": "LHI-BRD-00007",
@@ -4712,14 +4752,15 @@
       "segment": "Premium",
       "openingCoverage": "PENDING",
       "profileVerificationStatus": "PENDING",
-      "originCountry": null,
+      "originCountry": "FR",
       "originSources": [],
       "proposedOriginCountry": "FR",
       "proposedOrigin": "法國巴黎",
       "proposedFoundingYear": 1972,
       "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Brand history, origin and specific claims require independent source review before publication.",
       "editorialCategory": "premium",
-      "editorialCategoryLabel": "高端"
+      "editorialCategoryLabel": "高端",
+      "originLabelBasis": "依既有品牌歷史所述起點暫列，待獨立複核"
     },
     {
       "id": "LHI-BRD-00044",
@@ -5038,12 +5079,13 @@
       "lastVerified": "2026-12-13",
       "profileVerificationStatus": "VERIFIED",
       "directoryEligible": true,
-      "originCountry": null,
+      "originCountry": "US",
       "originSources": [],
       "segment": "Luxury",
       "openingCoverage": "PENDING",
       "editorialCategory": "luxury",
-      "editorialCategoryLabel": "奢華"
+      "editorialCategoryLabel": "奢華",
+      "originLabelBasis": "依既有品牌歷史所述起點暫列，待獨立複核"
     },
     {
       "id": "LHI-BRD-00053",
@@ -5070,12 +5112,13 @@
       "segment": "Luxurious getaways",
       "openingCoverage": "TRACKED",
       "profileVerificationStatus": "PENDING",
-      "originCountry": null,
+      "originCountry": "US",
       "originSources": [],
       "proposedOriginCountry": "US",
       "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required.",
       "editorialCategory": "luxury",
-      "editorialCategoryLabel": "奢華"
+      "editorialCategoryLabel": "奢華",
+      "originLabelBasis": "依既有品牌歷史所述起點暫列，待獨立複核"
     },
     {
       "id": "LHI-BRD-00054",
@@ -6119,12 +6162,13 @@
       "openingCoverage": "PENDING",
       "directoryEligible": true,
       "profileVerificationStatus": "PENDING",
-      "originCountry": null,
+      "originCountry": "JP",
       "originSources": [],
       "proposedOriginCountry": "JP",
       "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles.",
       "editorialCategory": "lifestyle",
-      "editorialCategoryLabel": "生活風格"
+      "editorialCategoryLabel": "生活風格",
+      "originLabelBasis": "依既有品牌歷史所述起點暫列，待獨立複核"
     },
     {
       "id": "LHI-BRD-00084",
@@ -6397,12 +6441,13 @@
       "segment": "Luxury & Lifestyle",
       "openingCoverage": "PENDING",
       "profileVerificationStatus": "PENDING",
-      "originCountry": null,
+      "originCountry": "US",
       "originSources": [],
       "proposedOriginCountry": "US",
       "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
       "editorialCategory": "luxury",
-      "editorialCategoryLabel": "奢華"
+      "editorialCategoryLabel": "奢華",
+      "originLabelBasis": "依既有品牌歷史所述起點暫列，待獨立複核"
     },
     {
       "id": "LHI-BRD-00092",
@@ -6589,12 +6634,13 @@
       ],
       "lastVerified": "2026-12-13",
       "profileVerificationStatus": "PENDING",
-      "originCountry": null,
+      "originCountry": "US",
       "originSources": [],
       "proposedOriginCountry": "US",
       "profileReviewNote": "Editorial draft; existing portfolio evidence verifies membership, not every descriptive or historical claim. Independent review required.",
       "editorialCategory": "premium",
-      "editorialCategoryLabel": "高端"
+      "editorialCategoryLabel": "高端",
+      "originLabelBasis": "依既有品牌歷史所述起點暫列，待獨立複核"
     },
     {
       "id": "LHI-BRD-00098",
@@ -7466,13 +7512,14 @@
       ],
       "lastVerified": "2026-12-13",
       "profileVerificationStatus": "PENDING",
-      "originCountry": null,
+      "originCountry": "ES",
       "originSources": [],
       "proposedOriginCountry": "ES",
       "proposedFoundingYear": 1998,
       "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Historical details and origin require independent verification before release.",
       "editorialCategory": "midscale",
-      "editorialCategoryLabel": "中階"
+      "editorialCategoryLabel": "中階",
+      "originLabelBasis": "依既有品牌歷史所述起點暫列，待獨立複核"
     },
     {
       "id": "LHI-BRD-00123",
@@ -7574,12 +7621,13 @@
       ],
       "lastVerified": "2026-12-13",
       "profileVerificationStatus": "VERIFIED",
-      "originCountry": null,
+      "originCountry": "IT",
       "originSources": [],
       "profileReviewNote": "Rewritten against retrieved corporate history and brand positioning; unsupported founding-country or date claims omitted.",
       "profileVerifiedAt": "2026-12-13",
       "editorialCategory": "midscale",
-      "editorialCategoryLabel": "中階"
+      "editorialCategoryLabel": "中階",
+      "originLabelBasis": "依既有品牌歷史所述起點暫列，待獨立複核"
     },
     {
       "id": "LHI-BRD-00126",
@@ -7606,13 +7654,14 @@
       ],
       "lastVerified": "2026-12-13",
       "profileVerificationStatus": "PENDING",
-      "originCountry": null,
+      "originCountry": "ZA",
       "originSources": [],
       "proposedOriginCountry": "ZA",
       "proposedFoundingYear": 1984,
       "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Historical details and origin require independent verification before release.",
       "editorialCategory": "midscale",
-      "editorialCategoryLabel": "中階"
+      "editorialCategoryLabel": "中階",
+      "originLabelBasis": "依既有品牌歷史所述起點暫列，待獨立複核"
     },
     {
       "id": "LHI-BRD-00127",
@@ -7639,13 +7688,14 @@
       ],
       "lastVerified": "2026-12-13",
       "profileVerificationStatus": "PENDING",
-      "originCountry": null,
+      "originCountry": "MX",
       "originSources": [],
       "proposedOriginCountry": "MX",
       "proposedFoundingYear": 2002,
       "profileReviewNote": "Draft editorial profile; existing official portfolio establishes membership only. Historical details and origin require independent verification before release.",
       "editorialCategory": "midscale",
-      "editorialCategoryLabel": "中階"
+      "editorialCategoryLabel": "中階",
+      "originLabelBasis": "依既有品牌歷史所述起點暫列，待獨立複核"
     },
     {
       "id": "LHI-BRD-00128",
@@ -8345,12 +8395,13 @@
       ],
       "lastVerified": "2026-12-13",
       "profileVerificationStatus": "PENDING",
-      "originCountry": null,
+      "originCountry": "US",
       "originSources": [],
       "proposedOriginCountry": "US",
       "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
       "editorialCategory": "midscale",
-      "editorialCategoryLabel": "中階"
+      "editorialCategoryLabel": "中階",
+      "originLabelBasis": "依既有品牌歷史所述起點暫列，待獨立複核"
     },
     {
       "id": "LHI-BRD-00148",
@@ -8615,10 +8666,11 @@
         }
       ],
       "lastVerified": "2026-12-13",
-      "originCountry": null,
+      "originCountry": "FR",
       "originSources": [],
       "editorialCategory": "luxury",
-      "editorialCategoryLabel": "奢華"
+      "editorialCategoryLabel": "奢華",
+      "originLabelBasis": "依既有品牌歷史所述起點暫列，待獨立複核"
     },
     {
       "id": "LHI-BRD-00156",
@@ -9184,10 +9236,11 @@
         }
       ],
       "lastVerified": "2026-12-13",
-      "originCountry": null,
+      "originCountry": "US",
       "originSources": [],
       "editorialCategory": "luxury",
-      "editorialCategoryLabel": "奢華"
+      "editorialCategoryLabel": "奢華",
+      "originLabelBasis": "依既有品牌歷史所述起點暫列，待獨立複核"
     },
     {
       "id": "LHI-BRD-00167",
@@ -10792,12 +10845,13 @@
       ],
       "lastVerified": "2026-12-13",
       "profileVerificationStatus": "PENDING",
-      "originCountry": null,
+      "originCountry": "US",
       "originSources": [],
       "proposedOriginCountry": "US",
       "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
       "editorialCategory": "lifestyle",
-      "editorialCategoryLabel": "生活風格"
+      "editorialCategoryLabel": "生活風格",
+      "originLabelBasis": "依既有品牌歷史所述起點暫列，待獨立複核"
     },
     {
       "id": "LHI-BRD-00199",
@@ -10952,12 +11006,13 @@
       ],
       "lastVerified": "2026-12-13",
       "profileVerificationStatus": "PENDING",
-      "originCountry": null,
+      "originCountry": "US",
       "originSources": [],
       "proposedOriginCountry": "US",
       "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
       "editorialCategory": "lifestyle",
-      "editorialCategoryLabel": "生活風格"
+      "editorialCategoryLabel": "生活風格",
+      "originLabelBasis": "依既有品牌歷史所述起點暫列，待獨立複核"
     },
     {
       "id": "LHI-BRD-00204",
@@ -10984,12 +11039,13 @@
       ],
       "lastVerified": "2026-12-13",
       "profileVerificationStatus": "PENDING",
-      "originCountry": null,
+      "originCountry": "US",
       "originSources": [],
       "proposedOriginCountry": "US",
       "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
       "editorialCategory": "lifestyle",
-      "editorialCategoryLabel": "生活風格"
+      "editorialCategoryLabel": "生活風格",
+      "originLabelBasis": "依既有品牌歷史所述起點暫列，待獨立複核"
     },
     {
       "id": "LHI-BRD-00205",
@@ -11016,12 +11072,13 @@
       ],
       "lastVerified": "2026-12-13",
       "profileVerificationStatus": "PENDING",
-      "originCountry": null,
+      "originCountry": "DE",
       "originSources": [],
       "proposedOriginCountry": "DE",
       "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
       "editorialCategory": "lifestyle",
-      "editorialCategoryLabel": "生活風格"
+      "editorialCategoryLabel": "生活風格",
+      "originLabelBasis": "依既有品牌歷史所述起點暫列，待獨立複核"
     },
     {
       "id": "LHI-BRD-00206",
@@ -11251,14 +11308,15 @@
       ],
       "lastVerified": "2026-12-13",
       "profileVerificationStatus": "PENDING",
-      "originCountry": null,
+      "originCountry": "ES",
       "originSources": [],
       "proposedOriginCountry": "ES",
       "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
       "editorialCategory": "special",
       "editorialCategoryLabel": "特殊住宿類型",
       "editorialCategoryBasis": "官方資料支持產品類型；本站編輯分類，非星級。",
-      "editorialCategorySource": "https://newsroom.hyatt.com/2026-january-27-hyattinclusivecollectionleadershipappointment"
+      "editorialCategorySource": "https://newsroom.hyatt.com/2026-january-27-hyattinclusivecollectionleadershipappointment",
+      "originLabelBasis": "依既有品牌歷史所述起點暫列，待獨立複核"
     },
     {
       "id": "LHI-BRD-00213",
@@ -11285,14 +11343,15 @@
       ],
       "lastVerified": "2026-12-13",
       "profileVerificationStatus": "PENDING",
-      "originCountry": null,
+      "originCountry": "ES",
       "originSources": [],
       "proposedOriginCountry": "ES",
       "profileReviewNote": "Editorial draft. Independently verify positioning, historical origin and individual descriptive claims before publication.",
       "editorialCategory": "special",
       "editorialCategoryLabel": "特殊住宿類型",
       "editorialCategoryBasis": "官方資料支持產品類型；本站編輯分類，非星級。",
-      "editorialCategorySource": "https://newsroom.hyatt.com/2026-january-27-hyattinclusivecollectionleadershipappointment"
+      "editorialCategorySource": "https://newsroom.hyatt.com/2026-january-27-hyattinclusivecollectionleadershipappointment",
+      "originLabelBasis": "依既有品牌歷史所述起點暫列，待獨立複核"
     },
     {
       "id": "LHI-BRD-00214",
@@ -11743,12 +11802,13 @@
       "verificationStatus": "VERIFIED",
       "lastVerified": "2026-12-13",
       "profileVerificationStatus": "PENDING",
-      "originCountry": null,
+      "originCountry": "PT",
       "originSources": [],
       "proposedOriginCountry": "PT",
       "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
       "editorialCategory": "luxury",
-      "editorialCategoryLabel": "奢華"
+      "editorialCategoryLabel": "奢華",
+      "originLabelBasis": "依既有品牌歷史所述起點暫列，待獨立複核"
     },
     {
       "id": "LHI-BRD-00228",
@@ -11903,12 +11963,13 @@
       "verificationStatus": "VERIFIED",
       "lastVerified": "2026-12-13",
       "profileVerificationStatus": "PENDING",
-      "originCountry": null,
+      "originCountry": "ES",
       "originSources": [],
       "proposedOriginCountry": "ES",
       "profileReviewNote": "Editorial draft; verify origin, history and specific positioning with independent sources before publication.",
       "editorialCategory": "midscale",
-      "editorialCategoryLabel": "中階"
+      "editorialCategoryLabel": "中階",
+      "originLabelBasis": "依既有品牌歷史所述起點暫列，待獨立複核"
     },
     {
       "id": "LHI-BRD-00233",
@@ -12224,13 +12285,14 @@
       "verificationStatus": "VERIFIED",
       "lastVerified": "2026-12-13",
       "profileVerificationStatus": "PENDING",
-      "originCountry": null,
+      "originCountry": "US",
       "originSources": [],
       "proposedOriginCountry": "US",
       "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles.",
       "editorialCategory": "midscale",
       "editorialCategoryLabel": "中階",
-      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
+      "originLabelBasis": "依既有品牌歷史所述起點暫列，待獨立複核"
     },
     {
       "id": "LHI-BRD-00243",
@@ -12256,13 +12318,14 @@
       "verificationStatus": "VERIFIED",
       "lastVerified": "2026-12-13",
       "profileVerificationStatus": "PENDING",
-      "originCountry": null,
+      "originCountry": "DE",
       "originSources": [],
       "proposedOriginCountry": "DE",
       "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles.",
       "editorialCategory": "economy",
       "editorialCategoryLabel": "經濟",
-      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
+      "originLabelBasis": "依既有品牌歷史所述起點暫列，待獨立複核"
     },
     {
       "id": "LHI-BRD-00244",
@@ -12574,7 +12637,7 @@
       "verificationStatus": "VERIFIED",
       "lastVerified": "2026-12-13",
       "profileVerificationStatus": "PENDING",
-      "originCountry": null,
+      "originCountry": "MU",
       "originSources": [],
       "proposedOriginCountry": null,
       "profileReviewNote": "Editorial draft; evidence review required. Descriptions of unresolved brands are research notes, not complete publishable profiles.",
@@ -12582,7 +12645,8 @@
       "editorialCategoryLabel": "生活風格",
       "editorialCategoryBasis": "首館開發方明確定位為都市商務與生活風格飯店。；本站編輯分類，非官方星級。",
       "editorialCategorySource": "https://tribecacentral.com/stay.html",
-      "editorialCategoryCheckedAt": "2026-12-14"
+      "editorialCategoryCheckedAt": "2026-12-14",
+      "originLabelBasis": "依既有品牌歷史所述起點暫列，待獨立複核"
     },
     {
       "id": "LHI-BRD-00252",
@@ -14698,7 +14762,7 @@
       "verificationStatus": "VERIFIED",
       "directoryEligible": true,
       "profile": "帝國酒店的品牌歷史可追溯至一八九〇年東京飯店的創立，當時以接待海外訪客為重要任務。住宿事業其後拓展至不同日本目的地，旗下各館延續待客傳統與自身地方歷史，呈現日本近代飯店文化的發展。",
-      "originCountry": null,
+      "originCountry": "JP",
       "originSources": [],
       "sources": [
         {
@@ -14722,7 +14786,8 @@
       "lastVerified": "2026-12-13",
       "editorialCategory": "luxury",
       "editorialCategoryLabel": "奢華",
-      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。"
+      "editorialCategoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
+      "originLabelBasis": "依既有品牌歷史所述起點暫列，待獨立複核"
     },
     {
       "id": "LHI-BRD-00303",
