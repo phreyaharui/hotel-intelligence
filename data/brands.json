@@ -11093,7 +11093,7 @@
           "name": "The Prince",
           "tier": "奢華（旗艦飯店）",
           "category": "luxury",
-          "originalSegment": "依官方品牌及產品介紹",
+          "originalSegment": "Flagship brand",
           "description": "西武王子旗艦品牌，以精緻的日式款待、完整服務與高階休閒住宿為特色，涵蓋重要城市及自然度假據點。旗下各館仍具個別設計與服務特色，與 Grand Prince Hotel、Prince Hotel 的定位分開呈現。",
           "source": "https://www.seibuprince.com/brands",
           "aliases": [],
@@ -11112,7 +11112,9 @@
           "positioningSupportingSources": [
             "https://www.seibuprince.com/zh-hant/brands"
           ],
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.seibuprince.com/brands",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00355",
@@ -11199,7 +11201,7 @@
           "name": "The Prince Akatoki",
           "tier": "奢華（精品都市飯店）",
           "category": "luxury",
-          "originalSegment": "依官方品牌及產品介紹",
+          "originalSegment": "Luxury",
           "description": "以日本待客文化為靈感的國際奢華品牌，透過寧靜空間、精緻服務及日本美學，讓旅客在海外城市亦能體驗日式款待。由西武王子海外營運體系發展，與日本境內 The Prince 旗艦品牌具不同產品識別。",
           "source": "https://www.seibuprince.com/brands",
           "aliases": [],
@@ -11219,14 +11221,16 @@
             "https://www.seibuprince.com/brands/the-prince-akatoki",
             "https://www.princehotels.com/blog/about-us/"
           ],
-          "positioningNote": "官方明確定位奢華；首間倫敦飯店的五星不等於品牌整體星級。創立國家暫不變更。"
+          "positioningNote": "官方明確定位奢華；首間倫敦飯店的五星不等於品牌整體星級。創立國家暫不變更。",
+          "officialSegmentSource": "https://www.seibuprince.com/brands",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00359",
           "name": "Park Regis by Prince",
           "tier": "高端（飯店）",
           "category": "premium",
-          "originalSegment": "依官方品牌及產品介紹",
+          "originalSegment": "Upscale",
           "description": "西武王子海外高端品牌，以精緻而容易親近的完整服務體驗為方向，結合當代設計、傳統酒店服務及便利地點。與 Park Regis 並列於官方品牌網絡，保留不同的產品識別。",
           "source": "https://www.seibuprince.com/brands",
           "aliases": [],
@@ -11246,14 +11250,16 @@
             "https://www.seibuprince.com/brands?updatelang=yes",
             "https://www.seibuprince.com/zh-hant/brands"
           ],
-          "positioningNote": "官方品牌頁明確稱classic upscale hotel experience；不沿用Park Regis的STR Upper Midscale，獨立STR未確認。"
+          "positioningNote": "官方品牌頁明確稱classic upscale hotel experience；不沿用Park Regis的STR Upper Midscale，獨立STR未確認。",
+          "officialSegmentSource": "https://www.seibuprince.com/brands",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00360",
           "name": "Park Regis",
           "tier": "中高階（商務／觀光）",
           "category": "midscale",
-          "originalSegment": "依官方品牌及產品介紹",
+          "originalSegment": "Upscale",
           "description": "由西武王子海外營運體系發展的高端住宿品牌，以便利的都市地點、實用設施及完整住宿服務為特色，面向商務及觀光旅客。其品牌定位與同體系的中階 Leisure Inn 及生活風格 Park Proxi 分開。",
           "source": "https://www.seibuprince.com/brands",
           "aliases": [],
@@ -11268,7 +11274,10 @@
           "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "chainScaleAsOf": "2026-02",
           "chainScaleScope": "品牌整體",
-          "positioningSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales"
+          "positioningSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "officialSegmentSource": "https://www.seibuprince.com/brands",
+          "officialSegmentCheckedAt": "2026-12-14",
+          "positioningNote": "西武官方品牌頁明定 Upscale；STR 2026-02 為 Upper Midscale，兩者獨立呈現。"
         },
         {
           "id": "LHI-BRD-00361",
@@ -11302,7 +11311,7 @@
           "name": "Leisure Inn",
           "tier": "中階（商務及觀光）",
           "category": "midscale",
-          "originalSegment": "依官方品牌及產品介紹",
+          "originalSegment": "Midscale",
           "description": "西武王子海外營運體系旗下中階住宿品牌，以便利地點、舒適客房、實用設施及具合理價格的服務為特色，服務商務及休閒市場。品牌重視容易理解的住宿體驗與日常需求，不以奢華設施為主要定位。",
           "source": "https://www.seibuprince.com/brands",
           "aliases": [],
@@ -11321,14 +11330,16 @@
           "positioningSupportingSources": [
             "https://www.seibuprince.com/zh-hant/brands"
           ],
-          "positioningNote": ""
+          "positioningNote": "",
+          "officialSegmentSource": "https://www.seibuprince.com/brands",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00363",
           "name": "Ace Hotel",
           "tier": "高階高端（生活風格）",
           "category": "premium",
-          "originalSegment": "依官方品牌及產品介紹",
+          "originalSegment": "Distinctive Brand / Boutique lifestyle",
           "description": "Ace Hotel 於1999年在美國西雅圖創立，透過藝術、音樂、設計及公共空間與所在街區建立連結，形成精品生活風格住宿識別。2025年9月西武王子取得其營運企業 Ace Group International 的股權，使其成為集團子公司；品牌仍維持自身識別，目前官網明示不參與 Seibu Prince Global Rewards。",
           "source": "https://www.princehotels.co.jp/press/250916_01/",
           "aliases": [],
@@ -11344,14 +11355,16 @@
           "chainScaleAsOf": "2026-02",
           "chainScaleScope": "品牌整體",
           "positioningSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
-          "positioningNote": "STR舊有母公司欄仍列Ace Hotel Group；集團關係沿用已查證的西武收購資料，不用STR更新所有權。"
+          "positioningNote": "STR舊有母公司欄仍列Ace Hotel Group；集團關係沿用已查證的西武收購資料，不用STR更新所有權。",
+          "officialSegmentSource": "https://www.seibuprince.com/brands",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00364",
           "name": "Prince Vacation Club",
           "tier": "度假會籍",
           "category": "special",
-          "originalSegment": "依官方品牌及產品介紹",
+          "originalSegment": "Members-only resort hotel program",
           "description": "西武王子旗下會員制度假酒店計畫，以定期度假及會員住宿權益為核心，與一般飯店自由預訂及品牌授權模式有所不同。其會員據點及住宿權利不直接視為新增奢華飯店，仍依個別物業的實際產品及開幕證據判斷。",
           "source": "https://www.seibuprince.com/brands",
           "aliases": [],
@@ -11372,7 +11385,9 @@
             "https://www.seibuprince.com/company/history",
             "https://www.seibuprince.com/zh-hant/brands"
           ],
-          "positioningNote": "官方明確為會員專屬度假飯店計畫，2019年已有會員飯店開業；不與一般可自由預訂飯店混計，未指定單一房價級距。"
+          "positioningNote": "官方明確為會員專屬度假飯店計畫，2019年已有會員飯店開業；不與一般可自由預訂飯店混計，未指定單一房價級距。",
+          "officialSegmentSource": "https://www.seibuprince.com/brands",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00365",
