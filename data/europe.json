@@ -590,8 +590,8 @@
       "Cebreros",
       "Six Senses",
       "2027",
-      "春季 · 61間（原媒體資料）",
-      "https://www.sixsenses.com/en/corporate/media-center/press-releases/2026/new-openings-in-2027/",
+      "春季 · 61間",
+      "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-prepares-for-a-landmark-year-of-regent-and-six-senses-openings",
       ""
     ],
     "official": true,
@@ -600,11 +600,15 @@
       [
         "Previous source",
         "https://jameshenri.com/hotels/openings/"
+      ],
+      [
+        "Previous source",
+        "https://www.sixsenses.com/en/corporate/media-center/press-releases/2026/new-openings-in-2027/"
       ]
     ],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-14",
     "adminDivision1": "卡斯提亞-雷昂自治區"
   },
   {
@@ -1021,16 +1025,21 @@
       "米蘭",
       "Six Senses",
       "2027",
-      "未定",
-      "https://www.sixsenses.com/en/new-openings/milan/",
+      "夏季 · 68間",
+      "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-prepares-for-a-landmark-year-of-regent-and-six-senses-openings",
       "新飯店"
     ],
     "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "Previous source",
+        "https://www.sixsenses.com/en/new-openings/milan/"
+      ]
+    ],
     "progress": "2026-12 集團開幕清單確認2027年",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-14",
     "adminDivision1": "倫巴底大區"
   },
   {
