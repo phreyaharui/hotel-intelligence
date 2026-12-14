@@ -5,17 +5,26 @@
       "韓國",
       "首爾龍山",
       "Rosewood",
-      "2027",
-      "約250間",
+      "TBA",
+      "約250間；官方來源分別標2027及2028",
       "https://www.rosewoodhotels.com/sc/seoul",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
-    "risk": "",
-    "checked": "2026-12-12",
+    "links": [
+      [
+        "Official English announcement",
+        "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/rosewood-seoul-to-bring-a-new-urban-landmark-to-the-dynamic-city/"
+      ],
+      [
+        "Project hotel page",
+        "https://official.parksideyongsan.kr/en/hotel"
+      ]
+    ],
+    "progress": "品牌中文飯店頁搜尋索引列2027；英文官方新聞稿目前列2028。開發項目飯店介紹仍列為 Future Opening，暫不選定單一開幕年份。",
+    "risk": "官方開幕年份不一致（2027／2028）",
+    "checked": "2026-12-14",
     "adminDivision1": "首爾特別市"
   },
   {
