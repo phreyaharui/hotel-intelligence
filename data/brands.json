@@ -2792,8 +2792,8 @@
       "zh": "",
       "country": "香港",
       "countryCode": "HK",
-      "description": "太古酒店於2008年成立，為香港太古地產旗下酒店事業，首間物業為北京 The Opposite House，其後開設香港 The Upper House 及 EAST Hong Kong。母公司太古地產於1972年成立，業務涵蓋商場、辦公室、住宅及飯店投資開發。太古酒店現以 Upper House（居舍）與 EAST（東隅）兩個品牌營運，前者由 The House Collective 整合而來，著重個別建築設計及私密住宿體驗；後者以城市生活風格及商務住宿為核心，據點延伸至美國邁阿密。集團亦於2013年成立餐飲管理事業，並拓展品牌住宅。母公司的物業投資與酒店品牌管理應分別理解。",
-      "source": "https://www.swireproperties.com/en/about-us/swire-hotels/",
+      "description": "太古酒店於2008年成立，為香港太古地產旗下酒店事業，首間物業為北京 The Opposite House，其後開設香港 The Upper House 及 EAST Hong Kong。母公司太古地產於1972年成立，業務涵蓋商場、辦公室、住宅及飯店投資開發。太古酒店現以 Upper House（居舍）與 EAST（東隅）兩個品牌營運，前者由 The House Collective 整合而來，著重個別建築設計及私密住宿體驗；後者以城市生活風格及商務住宿為核心，據點延伸至美國邁阿密。集團亦於2013年成立餐飲管理事業，並拓展品牌住宅。母公司的物業投資與酒店品牌管理應分別理解。 2025年10月15日官方宣布統一 Upper House 品牌，現行官方目錄僅列 Upper House 與 EAST。",
+      "source": "https://www.swirehotels.com/en/our-story/who-we-are/",
       "brands": [
         {
           "id": "LHI-BRD-00270",
@@ -2806,8 +2806,8 @@
           "aliases": [
             "東隅"
           ],
-          "countryCode": null,
-          "country": "創立國家待確認"
+          "countryCode": "HK",
+          "country": "香港"
         },
         {
           "id": "LHI-BRD-00084",
@@ -2816,13 +2816,13 @@
           "category": "luxury",
           "originalSegment": "奢華",
           "description": "居舍於二〇二五年十月正式整合原居舍系列，成為太古酒店的統一全球品牌。旗下香港、成都與上海據點各具地方文化及建築特色，以具個人風格的設計、親切接待及相對私密的住宿體驗建立品牌識別。",
-          "source": "https://www.swirehotels.com/en/our-story/who-we-are/",
+          "source": "https://www.swirehotels.com/en/our-story/media/press-release/sh/2025/uh-rebrand/",
           "aliases": [
             "The House Collective",
             "居舍"
           ],
-          "countryCode": null,
-          "country": "創立國家待確認"
+          "countryCode": "HK",
+          "country": "香港"
         }
       ]
     },
@@ -3958,12 +3958,12 @@
     },
     {
       "id": "LHI-GRP-00049",
-      "name": "Red Carnation Hotel Collection",
+      "name": "Red Carnation Hotels Group",
       "zh": "",
       "country": "英國",
       "countryCode": "GB",
-      "description": "Red Carnation Hotels 源自 Beatrice 與 Stanley Tollman 的南非旅宿經營背景，由 Beatrice 創立品牌，名稱取自 Stanley 習慣佩戴的紅色康乃馨。住宿組合涵蓋英國城市酒店、愛爾蘭歷史城堡及南非自然度假旅宿，重視個別建築與地方文化，並將家族飲食傳統融入餐飲服務。官方現列 Victoria Tollman 為總裁、Brett Tollman 為董事長。依英國公開企業財務文件，2025年4月10日完成集團架構調整，最終母公司為註冊於根西島的 Red Carnation Hotels Group Limited；此前的 The Travel Corporation 已出售予第三方，不宜沿用舊有母公司關係。",
-      "source": "https://redcarnationhotels.com/our-story",
+      "description": "Red Carnation Hotels 源自 Beatrice 與 Stanley Tollman 的南非旅宿經營背景，由 Beatrice 創立品牌，名稱取自 Stanley 習慣佩戴的紅色康乃馨。住宿組合涵蓋英國城市酒店、愛爾蘭歷史城堡及南非自然度假旅宿，重視個別建築與地方文化，並將家族飲食傳統融入餐飲服務。官方現列 Victoria Tollman 為總裁、Brett Tollman 為董事長。依英國公開企業財務文件，2025年4月10日完成集團架構調整，最終母公司為註冊於根西島的 Red Carnation Hotels Group Limited；此前的 The Travel Corporation 已出售予第三方，不宜沿用舊有母公司關係。 英國公司財務文件列 Victoria Ella Tollman 與 Brett Tollman 為最終受益人；根西島為母公司註冊地，不等同品牌起源。",
+      "source": "https://redcarnationhotels.com/legal",
       "brands": [
         {
           "id": "LHI-BRD-00296",
@@ -4174,8 +4174,8 @@
       "zh": "",
       "country": "創立國家待確認",
       "countryCode": "",
-      "description": "由 Barry Sternlicht 創辦的 SH Hotels & Resorts 於2025年3月5日、企業成立十週年之際更名為 Starwood Hotels，重新啟用其過往建立的酒店企業名稱，但並非原喜達屋酒店集團重新獨立。2015年推出以自然設計及永續經營為核心的1 Hotels，另發展以水晶工藝美學為特色的 Baccarat Hotels，以及強調童趣與社交體驗的 Treehouse Hotels。2025年更名公告披露三大品牌在四大洲共有逾40個已營運或開發中項目。集團現行官網另列 SH Collection，應與三大品牌分別核對。企業名稱的歷史傳承不代表承接原喜達屋旗下所有品牌。",
-      "source": "https://www.starwoodhotels.com/press-release/sh-hotels-resorts-becomes-starwood-hotels-marking-decade-transformation-and-growth",
+      "description": "由 Barry Sternlicht 創辦的 SH Hotels & Resorts 於2025年3月5日、企業成立十週年之際更名為 Starwood Hotels，重新啟用其過往建立的酒店企業名稱，但並非原喜達屋酒店集團重新獨立。2015年推出以自然設計及永續經營為核心的1 Hotels，另發展以水晶工藝美學為特色的 Baccarat Hotels，以及強調童趣與社交體驗的 Treehouse Hotels。2025年更名公告披露三大品牌在四大洲共有逾40個已營運或開發中項目。集團現行官網確認 SH Collection 為第四個旅宿系列，與三個統一品牌並列，保留個別物業識別。企業名稱的歷史傳承不代表承接原喜達屋旗下所有品牌。",
+      "source": "https://www.starwoodhotels.com/our-company/our-brands",
       "brands": [
         {
           "id": "LHI-BRD-00001",
@@ -4192,13 +4192,15 @@
         },
         {
           "id": "LHI-BRD-00011",
-          "name": "Baccarat",
+          "name": "Baccarat Hotels",
           "tier": "奢華",
           "category": "luxury",
           "originalSegment": "",
           "description": "承襲法國巴卡拉水晶工藝的奢華住宿品牌，以精緻設計及細節服務呈現其住宿理念。旗下旅宿將水晶品牌的文化識別延伸至酒店體驗，與集團其他自然環境及生活風格住宿系列分別建立自身定位。",
           "source": "https://www.starwoodhotels.com/our-company/our-brands",
-          "aliases": [],
+          "aliases": [
+            "Baccarat"
+          ],
           "countryCode": null,
           "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
           "country": "創立國家待確認"
@@ -4489,12 +4491,12 @@
     },
     {
       "id": "LHI-GRP-00065",
-      "name": "Corinthia Hotels",
+      "name": "Corinthia Group (IHI)",
       "zh": "",
       "country": "馬爾他",
       "countryCode": "MT",
-      "description": "Corinthia 源自馬爾他 Pisani 家族於1962年開展的餐飲事業，創辦人 Alfred Pisani 於1968年開設首間 Corinthia 酒店，奠定今日 Corinthia Palace 的基礎。集團逐步由地中海拓展至倫敦、紐約、羅馬等國際城市，結合大型奢華酒店的設施與精品酒店的個人化服務。官方開發文件指出 International Hotel Investments plc（IHI）從事酒店、度假村、住宅及相關不動產投資與營運，亦尋求第三方酒店管理合作。其企業策略兼顧歷史建築保存、奢華住宿及不動產開發，個別酒店的管理權與資產所有權須分別確認。",
-      "source": "https://www.corinthia.com/en-gb/our-story/",
+      "description": "Corinthia 源自馬爾他 Pisani 家族於1962年開展的餐飲事業，創辦人 Alfred Pisani 於1968年開設首間 Corinthia 酒店，奠定今日 Corinthia Palace 的基礎。集團逐步由地中海拓展至倫敦、紐約、羅馬等國際城市，結合大型奢華酒店的設施與精品酒店的個人化服務。官方開發文件指出 International Hotel Investments plc（IHI）從事酒店、度假村、住宅及相關不動產投資與營運，亦尋求第三方酒店管理合作。其企業策略兼顧歷史建築保存、奢華住宿及不動產開發，個別酒店的管理權與資產所有權須分別確認。 官方確認 IHI 為控股公司，持有品牌及營運公司 Corinthia Hotels Limited；Corinthia Group 為集團對外識別。IHI 上層股東另有 CPHCL 等企業，並非最終單一母公司。",
+      "source": "https://corinthiagroup.com/about/",
       "brands": [
         {
           "id": "LHI-BRD-00023",
