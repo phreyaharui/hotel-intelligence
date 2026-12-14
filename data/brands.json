@@ -99,11 +99,12 @@
           "tier": "奢華",
           "category": "luxury",
           "originalSegment": "Luxury & Lifestyle",
-          "description": "由阿根廷創業者艾倫創立的旅宿概念，首間飯店於二〇〇四年在布宜諾斯艾利斯開幕，將舊港區建築改造成融合藝術、表演、餐飲與住宿的空間。品牌其後拓展至邁阿密等地，並與雅高建立策略合作。 雅高2026年開發文件將其列為合作品牌。",
-          "source": "https://group.accor.com/files/accor-luxury-lifestyle-development-presentation.pdf",
+          "description": "Faena 由 Alan Faena 與 Len Blavatnik 於2000年創立，將藝術、文化活動、設計及住宅與奢華旅宿結合，以具地方特色的文化生活街區為發展方向。2021年 Faena Group 與雅高宣布全球策略合作，由新合作事業管理既有及共同開發的飯店項目。品牌仍列於雅高2026年官方品牌網絡，但該合作公告不等於雅高全資收購 Faena Group，未公開的股權比例不予推定。",
+          "source": "https://press.accor.com/faena-eng/?lang=eng",
           "aliases": [],
           "countryCode": "AR",
-          "country": "阿根廷"
+          "country": "阿根廷",
+          "categorySource": "https://group.accor.com/files/accor-luxury-lifestyle-development-presentation.pdf"
         },
         {
           "id": "LHI-BRD-00029",
@@ -367,11 +368,12 @@
           "tier": "奢華",
           "category": "luxury",
           "originalSegment": "Luxury & Lifestyle",
-          "description": "品牌以墨西哥圖盧姆的原始住宿據點為起點，強調自然環境與人際交流。度假村透過地方文化、身心休養及共享活動發展住宿體驗，並拓展至沙漠與其他自然目的地，二〇二四年與生活風格營運平台建立策略合作。",
-          "source": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
+          "description": "Our Habitas 以墨西哥圖盧姆的原始住宿據點為起點，強調自然環境、人際交流、音樂、藝術與身心休養。2024年與 Ennismore 建立策略合作，由後者負責品牌管理及拓展；雅高2026年官方仍列其於 Ennismore 網絡。英國登記法人 Habitas Group Ltd 自2026年4月10日進入管理程序（administration），後續品牌資產及營運關係須另行查證。此法人狀態不代表所有 Our Habitas 飯店停止營業或開發案取消。",
+          "source": "https://ennismore.com/stories/ennismore-welcomes-our-habitas-to-its-global-collective-of-lifestyle-brands/",
           "aliases": [],
           "countryCode": "MX",
-          "country": "墨西哥"
+          "country": "墨西哥",
+          "categorySource": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2"
         },
         {
           "id": "LHI-BRD-00179",
@@ -556,6 +558,19 @@
           "type": "joint_venture",
           "description": "與 Ennismore 完成合資整合，成立獨立營運體系。",
           "source": "https://press.accor.com/ennismore-2-2/?lang=eng"
+        },
+        {
+          "year": 2021,
+          "type": "partnership",
+          "description": "與 Faena Group 宣布全球策略合作，拓展 Faena 旅宿及文化生活區。",
+          "source": "https://press.accor.com/faena-eng/?lang=eng"
+        },
+        {
+          "year": 2024,
+          "date": "2024-06-20",
+          "type": "partnership",
+          "description": "Ennismore 宣布與 Our Habitas 建立管理及品牌拓展合作；後續公司狀態另行追蹤。",
+          "source": "https://ennismore.com/stories/ennismore-welcomes-our-habitas-to-its-global-collective-of-lifestyle-brands/"
         }
       ],
       "subgroups": [
@@ -593,6 +608,28 @@
             "LHI-BRD-00012"
           ],
           "source": "https://press.accor.com/banyan-tree-and-accorhotels-announce-strategic-partnership/?lang=eng"
+        },
+        {
+          "id": "LHI-SUB-ACCOR-FAENA",
+          "name": "Faena Group",
+          "countryCode": "AR",
+          "relationship": "partnership",
+          "description": "2021年宣布全球策略合作，管理既有及共同開發項目；不推定雅高已全資收購 Faena Group。",
+          "brandIds": [
+            "LHI-BRD-00159"
+          ],
+          "source": "https://press.accor.com/faena-eng/?lang=eng"
+        },
+        {
+          "id": "LHI-SUB-ACCOR-HABITAS",
+          "name": "Our Habitas／Ennismore",
+          "countryCode": "GB",
+          "relationship": "partnership",
+          "description": "2024年宣布管理及品牌拓展合作；Habitas Group Ltd 自2026年4月10日進入管理程序，現行資產及營運權利待核。保留在官方品牌網絡並追蹤風險。",
+          "brandIds": [
+            "LHI-BRD-00167"
+          ],
+          "source": "https://find-and-update.company-information.service.gov.uk/company/12599804/insolvency"
         }
       ]
     },
@@ -1059,12 +1096,13 @@
           "tier": "特殊住宿類型",
           "category": "special",
           "originalSegment": "Vacation membership",
-          "description": "以度假所有權及會員住宿為核心的旅宿體系，主要提供度假公寓、套房及相關休閒設施。住宿安排與一般飯店訂房可能有所差異，品牌百科著重說明其經營模式與度假特色，不將所有會員據點自動視為新建飯店。",
-          "source": "https://www.hilton.com/en/brands/",
+          "description": "Hilton Grand Vacations 以分時度假所有權與會員住宿為核心，提供度假公寓、套房及相關休閒體驗。2017年 Hilton Grand Vacations Inc. 自希爾頓分拆成為獨立上市企業，透過長期商標及智慧財產授權營運希爾頓品牌度假業務。2025年仍有正式授權協議修訂紀錄。列於希爾頓品牌網絡是商標及合作體系關係，並非希爾頓直接持有該獨立營運公司。會員度假據點不自動列入新飯店追蹤。",
+          "source": "https://www.sec.gov/Archives/edgar/data/1674168/000167416826000017/exhibit102bfirstamendmentt.htm",
           "aliases": [],
           "countryCode": null,
           "categoryBasis": "依原始品牌介紹判定住宿類型，未重新查證。",
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "categorySource": "https://www.hilton.com/en/brands/"
         },
         {
           "id": "LHI-BRD-00097",
@@ -1254,6 +1292,19 @@
       ],
       "history": [
         {
+          "year": 2017,
+          "date": "2017-01-03",
+          "type": "restructuring",
+          "description": "Hilton Grand Vacations 完成分拆，成為獨立上市公司；保留長期品牌授權關係。",
+          "source": "https://corporate.hgv.com/news/news-details/2017/Hilton-Grand-Vacations-Debuts-as-Public-Company/default.aspx"
+        },
+        {
+          "year": 2024,
+          "type": "acquisition",
+          "description": "Graduate 品牌加入希爾頓，品牌交易不代表收購所有飯店物業。",
+          "source": "https://stories.hilton.com/2024-annual-report"
+        },
+        {
           "year": 2024,
           "date": "2024-02-07",
           "type": "partnership",
@@ -1266,12 +1317,19 @@
           "type": "acquisition",
           "description": "宣布已取得 Sydell Group 多數控制權，拓展 NoMad 品牌。",
           "source": "https://stories.hilton.com/apac/releases/hilton-acquires-majority-controlling-interest-in-sydell-group-to-expand-nomad-hotels-brand-worldwide"
-        },
+        }
+      ],
+      "subgroups": [
         {
-          "year": 2024,
-          "type": "acquisition",
-          "description": "Graduate 品牌加入希爾頓，品牌交易不代表收購所有飯店物業。",
-          "source": "https://stories.hilton.com/2024-annual-report"
+          "id": "LHI-SUB-HILTON-HGV",
+          "name": "Hilton Grand Vacations Inc.",
+          "countryCode": "US",
+          "relationship": "partnership",
+          "description": "2017年分拆為獨立上市企業，透過商標及智慧財產授權營運度假所有權業務，2025年授權協議仍有修訂紀錄；非希爾頓旗下營運子公司。",
+          "brandIds": [
+            "LHI-BRD-00111"
+          ],
+          "source": "https://www.sec.gov/Archives/edgar/data/1674168/000167416826000017/exhibit102bfirstamendmentt.htm"
         }
       ]
     },
@@ -1328,8 +1386,8 @@
           "tier": "特殊住宿類型",
           "category": "special",
           "originalSegment": "Inclusive Collection",
-          "description": "起源於西班牙旅遊企業體系的度假住宿品牌，在加勒比海及其他休閒目的地發展全包式旅宿。旗下飯店依客群需求提供家庭、成人及不同度假體驗，將住宿、餐飲與休閒設施整合，實際分類依各館資訊確認。",
-          "source": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "description": "Bahia Principe Hotels & Resorts 源自西班牙 Grupo Piñero 旅遊事業，主要在加勒比海及其他休閒目的地經營全包式度假住宿。2024年12月27日，凱悅與 Grupo Piñero 完成各持50%股權的合資交易，由合資公司持有 Bahia Principe 品牌並管理其飯店；交易時相關度假村資產仍屬 Grupo Piñero。2026年3月參與據點加入 World of Hyatt。品牌屬凱悅合資營運網絡，並非凱悅全資收購全部品牌或度假物業。",
+          "source": "https://investors.hyatt.com/news/investor-news/news-details/2024/Hyatt-and-Grupo-Piero-Finalize-Strategic-Joint-Venture-Adding-the-Bahia-Principe-Hotels--Resorts-Brand-to-Hyatts-Existing-All-Inclusive-Portfolio/default.aspx",
           "aliases": [],
           "countryCode": "ES",
           "categoryBasis": "官方資料支持產品類型；本站編輯分類，非星級。",
@@ -1719,11 +1777,12 @@
           "tier": "中階",
           "category": "midscale",
           "originalSegment": "Essentials",
-          "description": "凱悅與中國旅宿企業合作發展的逸扉住宿品牌，主要回應當地城市商務及休閒市場需求。透過實用客房、現代設計與科技輔助服務，提供兼顧工作與休息的住宿選擇，並依地方旅客需求調整公共空間及餐飲配置。",
-          "source": "https://newsroom.hyatt.com/EssentialsGrowth2026",
+          "description": "逸扉（UrCove）由凱悅與中國首旅如家（BTG Homeinns）於2019年透過策略合資推出，2020年首批飯店開業，面向中國中高階商務及休閒住宿市場。品牌結合現代實用設計、便利服務與在地需求。依凱悅2025年度申報，品牌由凱悅關聯企業與第三方共同成立的未納入合併報表之合資事業持有；列入凱悅 Essentials 產品組合不代表凱悅全資持有。",
+          "source": "https://www.sec.gov/Archives/edgar/data/1468174/000146817426000007/h-20251231.htm",
           "aliases": [],
-          "countryCode": null,
-          "country": "創立國家待確認"
+          "countryCode": "CN",
+          "country": "中國大陸",
+          "categorySource": "https://newsroom.hyatt.com/EssentialsGrowth2026"
         },
         {
           "id": "LHI-BRD-00206",
@@ -1749,6 +1808,13 @@
           "source": "https://newsroom.hyatt.com/113018-Hyatt-Completes-Acquisition-of-Two-Roads-Hospitality"
         },
         {
+          "year": 2019,
+          "date": "2019-02-26",
+          "type": "joint_venture",
+          "description": "與首旅如家關聯企業建立合資事業，當年6月公布 UrCove 品牌。",
+          "source": "https://newsroom.hyatt.com/hyatt-homeinns-enter-into-strategic-joint-venture"
+        },
+        {
           "year": 2021,
           "date": "2021-11-01",
           "type": "acquisition",
@@ -1760,6 +1826,37 @@
           "type": "acquisition",
           "description": "完成收購 Standard International，包括 The Standard 與 Bunkhouse Hotels 品牌。",
           "source": "https://investors.hyatt.com/news/investor-news/news-details/2024/Hyatt-Completes-Acquisition-of-Standard-International-and-Its-Iconic-Hotel-Brands-The-Standard-and-Bunkhouse-Hotels/default.aspx"
+        },
+        {
+          "year": 2024,
+          "date": "2024-12-27",
+          "type": "joint_venture",
+          "description": "與 Grupo Piñero 完成50／50合資交易，由合資公司持有 Bahia Principe 品牌及營運管理權。",
+          "source": "https://investors.hyatt.com/news/investor-news/news-details/2024/Hyatt-and-Grupo-Piero-Finalize-Strategic-Joint-Venture-Adding-the-Bahia-Principe-Hotels--Resorts-Brand-to-Hyatts-Existing-All-Inclusive-Portfolio/default.aspx"
+        }
+      ],
+      "subgroups": [
+        {
+          "id": "LHI-SUB-HYATT-PINERO",
+          "name": "Grupo Piñero／Bahia Principe 合資事業",
+          "countryCode": "ES",
+          "relationship": "joint_venture",
+          "description": "2024年12月27日完成50／50合資交易，由合資公司持有品牌及管理度假村。交易時飯店資產仍屬 Grupo Piñero；2026年參與據點加入會員網絡。",
+          "brandIds": [
+            "LHI-BRD-00212"
+          ],
+          "source": "https://investors.hyatt.com/news/investor-news/news-details/2024/Hyatt-and-Grupo-Piero-Finalize-Strategic-Joint-Venture-Adding-the-Bahia-Principe-Hotels--Resorts-Brand-to-Hyatts-Existing-All-Inclusive-Portfolio/default.aspx"
+        },
+        {
+          "id": "LHI-SUB-HYATT-URCOVE",
+          "name": "BTG Homeinns／UrCove 合資事業",
+          "countryCode": "CN",
+          "relationship": "joint_venture",
+          "description": "2019年共同推出逸扉品牌，凱悅2025年年報列為未合併之合資事業，非凱悅全資品牌。",
+          "brandIds": [
+            "LHI-BRD-00226"
+          ],
+          "source": "https://www.sec.gov/Archives/edgar/data/1468174/000146817426000007/h-20251231.htm"
         }
       ]
     },
@@ -1864,12 +1961,13 @@
           "tier": "特殊住宿類型",
           "category": "special",
           "originalSegment": "Suites",
-          "description": "以度假會籍及家庭休閒住宿為核心的旅宿體系，提供公寓、套房或別墅式住宿以及相關度假設施。會員安排及住宿預訂方式與一般假日酒店可能不同，百科保留其經營特色，但不自動將會籍據點納入新飯店追蹤。",
-          "source": "https://development.ihg.com/hotel-brands",
+          "description": "Holiday Inn Club Vacations 於2008年由 IHG 與 Orange Lake Resorts 建立獨家授權及行銷合作而推出，以家庭休閒及分時度假所有權為核心。2019年續訂協議，授予 Orange Lake Resorts 至2119年的全球獨家相關權利。營運公司 Holiday Inn Club Vacations Incorporated 獨立於 IHG，旗下度假村及會員計畫亦由其獨立營運。保留在 IHG 品牌網絡是商標授權關係，非 IHG 子公司或一般 Holiday Inn 飯店。",
+          "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2019/ihg-and-orange-lake-resorts-extend-holiday-inn-club-vacations-brand-strategic-alliance",
           "aliases": [],
           "countryCode": null,
           "categoryBasis": "依原始品牌介紹判定住宿類型，未重新查證。",
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "categorySource": "https://development.ihg.com/hotel-brands"
         },
         {
           "id": "LHI-BRD-00148",
@@ -2020,6 +2118,13 @@
       ],
       "history": [
         {
+          "year": 2008,
+          "date": "2008-09-24",
+          "type": "partnership",
+          "description": "與 Orange Lake Resorts 建立獨家授權及行銷協議，推出 Holiday Inn Club Vacations。",
+          "source": "https://www.ihgplc.com/news-and-media/news-releases/2008/ihg-and-the-family-of-orange-lake-resorts-announce-strategic-alliance-to-create-a-new-timeshare-bran"
+        },
+        {
           "year": 2015,
           "date": "2015-01-16",
           "type": "acquisition",
@@ -2039,11 +2144,30 @@
           "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2019/ihg-further-expands-luxury-footprint-with-acquisition-of-six-senses-hotels-resorts-spas"
         },
         {
+          "year": 2019,
+          "type": "partnership",
+          "description": "與 Orange Lake Resorts 延長度假所有權品牌授權至2119年，不代表收購營運企業。",
+          "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2019/ihg-and-orange-lake-resorts-extend-holiday-inn-club-vacations-brand-strategic-alliance"
+        },
+        {
           "year": 2025,
           "date": "2025-02-18",
           "type": "acquisition",
           "description": "宣布收購 Ruby 品牌及相關智慧財產權，非收購全部飯店資產。",
           "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-acquires-ruby-its-20th-brand-and-targets-global-expansion"
+        }
+      ],
+      "subgroups": [
+        {
+          "id": "LHI-SUB-IHG-HICV",
+          "name": "Holiday Inn Club Vacations Incorporated",
+          "countryCode": "US",
+          "relationship": "partnership",
+          "description": "原 Orange Lake Resorts 營運體系，2008年建立獨家授權合作，2019年延長至2119年；獨立營運公司，不是 IHG 子公司。",
+          "brandIds": [
+            "LHI-BRD-00151"
+          ],
+          "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2019/ihg-and-orange-lake-resorts-extend-holiday-inn-club-vacations-brand-strategic-alliance"
         }
       ]
     },
