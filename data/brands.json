@@ -1361,7 +1361,7 @@
           "name": "Janu",
           "tier": "奢華（生活風格飯店）",
           "category": "luxury",
-          "originalSegment": "",
+          "originalSegment": "Luxury",
           "description": "安縵集團於二〇二〇年推出的姊妹品牌，名稱源自梵文中靈魂的概念。與安縵著重安靜私密的住宿方式相比，品牌更強調人際交流、共享體驗與身心平衡，結合飯店、住宅及生活風格服務發展不同的奢華旅宿模式。",
           "source": "https://www.aman.com/aman-group",
           "aliases": [],
@@ -1381,7 +1381,9 @@
           ],
           "categorySource": "https://www.janu.com/",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "不沿用Aman的STR級距。"
+          "positioningNote": "不沿用Aman的STR級距。；官方明稱奢華飯店及私人住宅品牌。",
+          "officialSegmentSource": "https://www.janu.com/",
+          "officialSegmentCheckedAt": "2026-12-14"
         }
       ],
       "history": [
@@ -1578,7 +1580,7 @@
           "name": "Patina",
           "tier": "奢華（生活風格飯店）",
           "category": "luxury",
-          "originalSegment": "",
+          "originalSegment": "Transformative luxury",
           "description": "柏典是嘉佩樂酒店集團旗下的當代奢華生活風格品牌，以藝術、創意交流及自然環境為住宿體驗的重要元素。品牌從馬爾地夫度假村拓展至大阪城市飯店，透過地方藝術合作、餐飲及空間設計呈現不同的旅宿特色。",
           "source": "https://patinahotels.com/",
           "aliases": [],
@@ -1598,7 +1600,9 @@
           ],
           "categorySource": "https://patinahotels.com/",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方奢華定位明確，未確認獨立STR級距。"
+          "positioningNote": "官方奢華定位明確，未確認獨立STR級距。；官方明稱奢華體驗品牌。",
+          "officialSegmentSource": "https://patinahotels.com/our-brand",
+          "officialSegmentCheckedAt": "2026-12-14"
         }
       ],
       "history": [
@@ -1757,7 +1761,7 @@
           "name": "The Hari",
           "tier": "奢華（精品飯店）",
           "category": "luxury",
-          "originalSegment": "",
+          "originalSegment": "Luxury boutique hotels",
           "description": "哈里酒店是哈里萊拉集團的住宿系列，二〇二六年八月公布三間飯店加入洲際旗下雋選系列的合作協議。各館實際加入時間與品牌安排仍須依個別官方公告確認，不將簽約日期視為所有飯店已完成品牌轉換。",
           "source": "https://www.harilela.com/about-us/company-information/",
           "aliases": [],
@@ -1777,7 +1781,9 @@
             "https://www.thehari.com/london/about/",
             "https://www.thehari.com/hong-kong/"
           ],
-          "positioningNote": "倫敦及香港兩館官方定位奢華；非品牌獨立STR級距。"
+          "positioningNote": "倫敦及香港兩館官方定位奢華；非品牌獨立STR級距。；品牌官網及倫敦館資料支持奢華精品定位；個別飯店五星不等於品牌統一星等。",
+          "officialSegmentSource": "https://www.thehari.com/",
+          "officialSegmentCheckedAt": "2026-12-14"
         }
       ],
       "history": [
@@ -5428,7 +5434,7 @@
           "countryCode": "IT",
           "category": "luxury",
           "tier": "奢華（養生度假）",
-          "originalSegment": "",
+          "originalSegment": "Luxury wellness",
           "aliases": [],
           "categoryBasis": "依官方品牌介紹確認產品定位及住宿類型；本輪未取得可直接對應之獨立STR品牌級距，不以其他品牌或上位系列級距代替。",
           "marketPosition": "Luxury",
@@ -5443,7 +5449,9 @@
           ],
           "categorySource": "https://help.marriott.com/s/article/Lefay-and-Marriott-Bonvoy",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方明確定位奢華養生；未取得獨立STR級距。"
+          "positioningNote": "官方明確定位奢華養生；未取得獨立STR級距。；官方明稱奢華養生品牌。",
+          "officialSegmentSource": "https://help.marriott.com/s/article/Lefay-and-Marriott-Bonvoy",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00336",
@@ -5454,7 +5462,7 @@
           "countryCode": "US",
           "category": "special",
           "tier": "特色住宿（木屋）",
-          "originalSegment": "",
+          "originalSegment": "Outdoor Collection / private cabins",
           "aliases": [],
           "categoryBasis": "官方品牌、企業資料及住宿型態複查；未確認獨立STR級距。",
           "marketPosition": "Design-forward cabins",
@@ -5471,7 +5479,9 @@
           ],
           "categorySource": "https://www.marriott.com/brands/outdoor-collection/postcard-cabins.mi",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "萬豪官方品牌頁確認私人設計木屋及自然旅宿，無獨立級距，不沿用Outdoor Collection房價級距。"
+          "positioningNote": "萬豪官方品牌頁確認私人設計木屋及自然旅宿，無獨立級距，不沿用Outdoor Collection房價級距。；官方戶外住宿系列下的私人木屋；非房價級距。",
+          "officialSegmentSource": "https://www.marriott.com/brands/outdoor-collection/postcard-cabins.mi",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00348",
@@ -7158,7 +7168,7 @@
           "name": "GENTLE",
           "tier": "生活風格（級距待確認）",
           "category": "lifestyle",
-          "originalSegment": "",
+          "originalSegment": "Lifestyle hotel",
           "description": "日本T&G在TRUNK之後推出的生活風格酒店品牌，以感官探索與安靜休憩之間的平衡為住宿設計核心。首館THE GENTLE KAMAKURA於2026年12月8日開放預訂，官方預定2027年2月28日試營運、4月17日正式開幕。",
           "source": "https://www.tgn.co.jp/news/post/582/",
           "aliases": [],
@@ -7178,7 +7188,9 @@
             "https://www.tgn.co.jp/news/post/603/",
             "https://www.tgn.co.jp/news/post/582/"
           ],
-          "positioningNote": "2026-12-08正式開放予約，2027-02-28試營運、2027-04-17正式開幕；先前2027年3月概略公告由新日期取代，尚無營運實績，不推定房價級距。"
+          "positioningNote": "2026-12-08正式開放予約，2027-02-28試營運、2027-04-17正式開幕；先前2027年3月概略公告由新日期取代，尚無營運實績，不推定房價級距。；2026-12-08官方公告明稱生活風格飯店，未明訂價格帶。",
+          "officialSegmentSource": "https://www.tgn.co.jp/news/post/603/",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00083",
@@ -9511,7 +9523,7 @@
           "name": "Imperial Hotel",
           "tier": "奢華（完整服務型）",
           "category": "luxury",
-          "originalSegment": "",
+          "originalSegment": "Luxury hotels",
           "description": "帝國酒店的品牌歷史可追溯至一八九〇年東京飯店的創立，當時以接待海外訪客為重要任務。住宿事業其後拓展至不同日本目的地，旗下各館延續待客傳統與自身地方歷史，呈現日本近代飯店文化的發展。",
           "source": "https://www.imperialhotel.co.jp/en/special/brand-story",
           "aliases": [],
@@ -9530,7 +9542,9 @@
           ],
           "categorySource": "https://www.imperialhotel.co.jp/en",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "STR同名 Imperial Hotel 列屬其他營運企業，不能套用至日本帝國酒店。"
+          "positioningNote": "STR同名 Imperial Hotel 列屬其他營運企業，不能套用至日本帝國酒店。；官方英文網站明稱日本奢華飯店；不推定統一星級。",
+          "officialSegmentSource": "https://www.imperialhotel.co.jp/en",
+          "officialSegmentCheckedAt": "2026-12-14"
         }
       ],
       "history": [
@@ -9556,7 +9570,7 @@
           "name": "Palace Hotel",
           "tier": "奢華（旗艦定位）",
           "category": "luxury",
-          "originalSegment": "",
+          "originalSegment": "Luxury (Tokyo flagship)",
           "description": "皇宮酒店是日本皇宮酒店公司旗下的住宿系列，以東京皇宮酒店等據點呈現品牌的住宿識別。與同集團禪提斯品牌分開營運及定位，個別旅宿的餐飲、設計與服務內容依各館官方資料介紹，不以企業名稱推定所有成員星級。",
           "source": "https://www.palacehotel.co.jp/",
           "aliases": [],
@@ -9575,14 +9589,16 @@
           ],
           "categorySource": "https://en.palacehoteltokyo.com/hotel-overview/",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方證據為東京旗艦，不宣稱所有Palace Hotel據點皆為奢華或五星。"
+          "positioningNote": "官方證據為東京旗艦，不宣稱所有Palace Hotel據點皆為奢華或五星。；證據限東京旗艦定位；不外推其他成員。",
+          "officialSegmentSource": "https://en.palacehoteltokyo.com/hotel-overview/",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00321",
           "name": "Zentis",
           "tier": "高端（生活風格飯店）",
           "category": "premium",
-          "originalSegment": "",
+          "originalSegment": "Upscale lifestyle / select-service",
           "description": "日本皇宮酒店集團旗下高端生活風格品牌，首間 Zentis Osaka 於2020年在大阪開幕。以設計、地方文化與精選服務型住宿為核心，透過公共空間及餐飲提供具個性的城市旅宿體驗，與皇宮酒店旗艦奢華產品形成區隔。",
           "source": "https://www.palacehotel.co.jp/",
           "aliases": [],
@@ -9602,7 +9618,9 @@
           ],
           "categorySource": "https://zentishotels.com/en/osaka/archive/202306274578/",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方明確稱為Upscale Lifestyle，並定位精選服務型；日本大阪為首間飯店。"
+          "positioningNote": "官方明確稱為Upscale Lifestyle，並定位精選服務型；日本大阪為首間飯店。；集團新聞稿稱Upscale Lifestyle，品牌2020年開幕公告稱select-service。",
+          "officialSegmentSource": "https://www.palacehotel.co.jp/english/press/",
+          "officialSegmentCheckedAt": "2026-12-14"
         }
       ],
       "history": [
@@ -9628,7 +9646,7 @@
           "name": "Chedi",
           "tier": "奢華（飯店及度假村）",
           "category": "luxury",
-          "originalSegment": "",
+          "originalSegment": "Understated luxury",
           "description": "澈笛品牌於一九九五年以普吉島首間飯店建立住宿識別，強調寧靜環境與亞洲設計理念，並依不同目的地的文化與自然條件呈現各館特色。品牌其後拓展至亞洲以外市場，延續相對私密的高端住宿體驗。",
           "source": "https://www.ghmhotels.com/en/about-ghm/company-profile/",
           "aliases": [],
@@ -9648,7 +9666,9 @@
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "STR The Chedi / Chedi Hospitality；舊GHM連結不可直接取得，現行品牌官網可查；集團更名及沿革另行核對。"
+          "positioningNote": "STR The Chedi / Chedi Hospitality；舊GHM連結不可直接取得，現行品牌官網可查；集團更名及沿革另行核對。；官方明稱品牌低調奢華；現行企業名稱Chedi Hospitality及2026-12-13新品牌Chedi Origins另案核對。",
+          "officialSegmentSource": "https://chedihospitality.com/chedi-hospitality-appoints-tristan-delmas-as-general-manager-of-chedi-wadi-safar/",
+          "officialSegmentCheckedAt": "2026-12-14"
         }
       ],
       "history": [
@@ -9900,7 +9920,7 @@
           "name": "Singita",
           "tier": "奢華（自然與野生動物旅宿）",
           "category": "luxury",
-          "originalSegment": "",
+          "originalSegment": "Luxury ecotourism and conservation",
           "description": "辛吉塔以非洲自然環境中的奢華旅宿為核心，自一九九三年首間旅宿開幕以來，將住宿服務與自然保育及社區發展理念結合。旗下山林旅宿與私人別墅依不同地點提供自然探索體驗，並保有各自住宿識別。",
           "source": "https://singita.com/about/",
           "aliases": [],
@@ -9919,7 +9939,9 @@
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "STR Singita / Singita Management Company；營地、旅宿與私人別墅按個別產品區分。"
+          "positioningNote": "STR Singita / Singita Management Company；營地、旅宿與私人別墅按個別產品區分。；官方明稱生態旅遊及保育品牌，結合奢華旅遊。",
+          "officialSegmentSource": "https://singita.com/about/",
+          "officialSegmentCheckedAt": "2026-12-14"
         }
       ],
       "history": [
@@ -9945,7 +9967,7 @@
           "name": "&Beyond",
           "tier": "奢華（自然特色旅宿）",
           "category": "luxury",
-          "originalSegment": "",
+          "originalSegment": "Luxury lodges and camps",
           "description": "以自然旅行及高端山林旅宿為核心的住宿系列，源自一九九一年成立的旅遊企業，將野生動物探索及地方保育理念融入旅程。其住宿設施與一般客製行程所使用的合作飯店須區分，個別營運關係依官方資料確認。",
           "source": "https://www.andbeyond.com/our-dream/",
           "aliases": [],
@@ -9964,7 +9986,9 @@
           ],
           "categorySource": "https://www.andbeyond.com/our-lodges/",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方搜尋索引列自有住宿及遊艇，直接頁僅回傳iframe；屬部分可讀證據，奢華為編輯定位，不計合作酒店或遊艇。"
+          "positioningNote": "官方搜尋索引列自有住宿及遊艇，直接頁僅回傳iframe；屬部分可讀證據，奢華為編輯定位，不計合作酒店或遊艇。；官方自有住宿組合定位；不含合作飯店或遊艇。",
+          "officialSegmentSource": "https://www.andbeyond.com/our-lodges/",
+          "officialSegmentCheckedAt": "2026-12-14"
         }
       ],
       "history": [
@@ -9990,7 +10014,7 @@
           "name": "Wilderness",
           "tier": "奢華（自然特色旅宿）",
           "category": "luxury",
-          "originalSegment": "",
+          "originalSegment": "Luxury safari camps",
           "description": "荒野住宿系列承襲一九八三年波札那自然旅行事業的歷史，透過不同自然保護區的營地及山林旅宿提供高端度假體驗。各營地依所在地景觀與野生動物環境發展個別特色，並結合企業自然保育理念。",
           "source": "https://www.wildernessdestinations.com/about/our-story",
           "aliases": [],
@@ -10009,7 +10033,9 @@
           ],
           "categorySource": "https://www.wildernessdestinations.com/about/our-story",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官網營地組合與奢華自然旅行定位；未確認獨立STR。"
+          "positioningNote": "官網營地組合與奢華自然旅行定位；未確認獨立STR。；官方明列奢華自然營地，保育為核心。",
+          "officialSegmentSource": "https://www.wildernessdestinations.com/camps",
+          "officialSegmentCheckedAt": "2026-12-14"
         }
       ],
       "history": [
@@ -10983,7 +11009,7 @@
           "name": "art’otel",
           "tier": "高階高端（藝術生活風格飯店）",
           "category": "premium",
-          "originalSegment": "",
+          "originalSegment": "Premium arts and lifestyle",
           "description": "art’otel 是以藝術、建築與個別創作理念為核心的生活風格住宿品牌，2007年由 PPHE Hotel Group 取得全球品牌權利，官方明確列為 PPHE 全資自有品牌。各館以專屬藝術家及藝術導向的空間設計呈現地方特色。PPHE 與 Radisson Hotel Group 於2022年延伸策略合作，共同發展 art’otel 並連結麗笙訂房及會員網絡；合作不等於麗笙收購該品牌。",
           "source": "https://www.pphe.com/brands/artotel",
           "aliases": [],
@@ -11002,7 +11028,9 @@
             "https://www.pphe.com/brands/artotel"
           ],
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "STR art'otel / PPHE Hotel Group；官方稱premium lifestyle，個別五星物業不等同品牌統一星級。"
+          "positioningNote": "STR art'otel / PPHE Hotel Group；官方稱premium lifestyle，個別五星物業不等同品牌統一星級。；官方明稱藝術及高端生活風格酒店；不推定統一星級。",
+          "officialSegmentSource": "https://www.pphe.com/brands/artotel",
+          "officialSegmentCheckedAt": "2026-12-14"
         },
         {
           "id": "LHI-BRD-00349",
