@@ -1312,7 +1312,9 @@
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "品牌策略合作公司Colville Walker明確描述Aman為ultra-luxury lifestyle brand，官方Aman Group現行資料佐證產品及品牌身份；此為編輯分類，非Aman官方網站明示同一級距，STR Luxury不變。"
+          "positioningNote": "品牌策略合作公司Colville Walker明確描述Aman為ultra-luxury lifestyle brand，官方Aman Group現行資料佐證產品及品牌身份；此為編輯分類，非Aman官方網站明示同一級距，STR Luxury不變。",
+          "editorialMarketTier": "Ultra Luxury",
+          "editorialMarketEvidence": "直接參與品牌策略的合作公司明示；非官方自稱"
         },
         {
           "id": "LHI-BRD-00247",
@@ -1340,7 +1342,9 @@
           ],
           "categorySource": "https://www.aman.com/system/files/2026-11/ATMA-LAUNCH-PRESS-RELEASE.pdf",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "2026年11月10日官方發布；首案ATMA Miami預計2031年完工，尚無實績級距；住宅及會員俱樂部不算飯店。"
+          "positioningNote": "2026年11月10日官方發布；首案ATMA Miami預計2031年完工，尚無實績級距；住宅及會員俱樂部不算飯店。",
+          "editorialMarketTier": "Ultra Luxury",
+          "editorialMarketEvidence": "集團官方品牌發布；尚無營運實績"
         },
         {
           "id": "LHI-BRD-00037",
@@ -1547,7 +1551,9 @@
             "https://capellahotelgroup.com/"
           ],
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "2018官方品牌級描述明確稱Ultra-luxury（第3頁原圖已核對）；現行2026官方集團網站確認Capella與Patina分立。沿用頂級奢華為編輯分類，STR Luxury不變；並非2026年新發表的定位。"
+          "positioningNote": "2018官方品牌級描述明確稱Ultra-luxury（第3頁原圖已核對）；現行2026官方集團網站確認Capella與Patina分立。沿用頂級奢華為編輯分類，STR Luxury不變；並非2026年新發表的定位。",
+          "editorialMarketTier": "Ultra Luxury",
+          "editorialMarketEvidence": "官方2018年品牌新聞稿；現行品牌身份另有佐證"
         },
         {
           "id": "LHI-BRD-00060",
@@ -1604,7 +1610,7 @@
         {
           "id": "LHI-BRD-00024",
           "name": "Dorchester Collection",
-          "tier": "奢華（精選飯店）",
+          "tier": "頂級奢華（精選飯店）",
           "category": "luxury",
           "originalSegment": "奢華飯店精選系列",
           "description": "Dorchester Collection 是源於英國旅宿事業的奢華飯店精選系列，其品牌發展於2006至2007年間形成，官方發展頁與集團介紹對起始年份記載有所不同。品牌將具有歷史與文化意義的飯店納入共同管理體系，保留每間物業原有名稱、建築及個性，而非以統一名稱或設計複製住宿體驗。核心定位為個人化待客、精緻餐飲及與目的地文化的連結，發展方向由經典歐美城市地標延伸至鄉間度假、當代城市住宿及品牌住宅。其精選系列的營運模式與傳統標準化連鎖品牌有所不同。",
@@ -1613,19 +1619,22 @@
           "countryCode": null,
           "country": "創立國家待確認",
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
-          "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
+          "categoryBasis": "品牌／企業層級定位證據支持本站頂級奢華編輯分類；既有市場定位、STR及原分組保留，不等同個別飯店評級。",
           "marketPosition": "Luxury",
           "accommodationType": "保留個別名稱的奢華飯店系列",
           "chainScale": "Luxury",
           "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "chainScaleAsOf": "2026-02",
           "chainScaleScope": "品牌整體",
-          "positioningSource": "https://www.dorchestercollection.com/about-us",
+          "positioningSource": "https://www.dorchestercollection.com/leadership",
           "positioningSupportingSources": [
+            "https://www.dorchestercollection.com/leadership",
             "https://www.dorchestercollection.com/about-us"
           ],
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "不把品牌住宅計入飯店。"
+          "positioningNote": "官方領導團隊頁明確稱Dorchester Collection為ultra-luxury領域領導者；STR Luxury不變，住宅不算飯店。",
+          "editorialMarketTier": "Ultra Luxury",
+          "editorialMarketEvidence": "官方企業層級明示"
         }
       ],
       "history": [
@@ -1666,11 +1675,14 @@
           "chainScaleScope": "品牌整體",
           "positioningSource": "https://www.fourseasons.com/about_four_seasons/",
           "positioningSupportingSources": [
-            "https://www.fourseasons.com/about_four_seasons/"
+            "https://www.fourseasons.com/about_four_seasons/",
+            "https://press.fourseasons.com/news-releases/2026/strategic-growth-and-expansion/",
+            "https://www.semafor.com/article/11/21/2025/a-man-for-four-seasons-alejandro-reynals-intentional-growth-plan",
+            "https://umbrex.com/resources/global-hotel-brand-guide/four-seasons/"
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "品牌級距不含遊艇、私人飛機或純住宅。"
+          "positioningNote": "官方2026年成長策略與企業資料維持Luxury；業界資料同時提及luxury與ultra-luxury，尚不足以按現行標準確認全品牌單一頂級奢華定位。暫保留Luxury，非服務水準判定；STR不含遊艇、私人飛機或純住宅。"
         }
       ],
       "history": [
@@ -3077,7 +3089,9 @@
           "categorySource": "https://newsroom.hyatt.com/052423-Hyatt-Further-Elevates-Luxury-All-Inclusive-Offerings-with-New-Impression-by-Secrets-Brand",
           "categoryBasis": "官方產品定位或住宿類型有證據；未取得與現行品牌直接對應的獨立STR級距，不以舊品牌、母品牌或事業群級距代替。",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方發表描述為頂級奢華全包式品牌；未有獨立STR列，不沿用Secrets實績級距。"
+          "positioningNote": "官方發表描述為頂級奢華全包式品牌；未有獨立STR列，不沿用Secrets實績級距。",
+          "editorialMarketTier": "Ultra Luxury",
+          "editorialMarketEvidence": "凱悅官方品牌發布"
         },
         {
           "id": "LHI-BRD-00203",
@@ -3761,7 +3775,9 @@
           "accommodationType": "完整服務型奢華酒店／度假村",
           "positioningSource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
           "categoryBasis": "依IHG 2026年12月投資人簡報品牌級距圖（同年5月簡報第42頁已核對原圖）；本站分類與住宿類型分開記錄，非個別飯店星級。",
-          "categoryCheckedAt": "2026-12-14"
+          "categoryCheckedAt": "2026-12-14",
+          "editorialMarketTier": "Ultra Luxury",
+          "editorialMarketEvidence": "IHG投資人簡報既有定位紀錄"
         },
         {
           "id": "LHI-BRD-00143",
@@ -3797,7 +3813,9 @@
           "accommodationType": "養生度假／城市酒店",
           "positioningSource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
           "categoryBasis": "依IHG 2026年12月投資人簡報品牌級距圖（同年5月簡報第42頁已核對原圖）；本站分類與住宿類型分開記錄，非個別飯店星級。",
-          "categoryCheckedAt": "2026-12-14"
+          "categoryCheckedAt": "2026-12-14",
+          "editorialMarketTier": "Ultra Luxury",
+          "editorialMarketEvidence": "IHG投資人簡報既有定位紀錄"
         },
         {
           "id": "LHI-BRD-00152",
@@ -4263,7 +4281,7 @@
         {
           "id": "LHI-BRD-00048",
           "name": "Mandarin Oriental",
-          "tier": "奢華（飯店及度假村）",
+          "tier": "頂級奢華（飯店及度假村）",
           "category": "luxury",
           "originalSegment": "奢華",
           "description": "文華東方（Mandarin Oriental）承襲曼谷東方酒店與1963年開幕的香港文華酒店兩大傳統，1974年建立雙旗艦體系，1985年統一品牌名稱及扇形識別。品牌將亞洲待客文化與所在地的設計、工藝及餐飲結合，各館可透過不同扇形圖案呈現地方特色。其發展由亞洲都市地標延伸至全球城市飯店及度假村，餐飲、水療與個人化服務均為重要體驗。品牌重視在地文化與服務的一致性，而非要求所有物業採用相同建築風格。",
@@ -4271,20 +4289,25 @@
           "aliases": [],
           "countryCode": "HK",
           "country": "香港",
-          "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
+          "categoryBasis": "品牌／企業層級定位證據支持本站頂級奢華編輯分類；既有市場定位、STR及原分組保留，不等同個別飯店評級。",
           "marketPosition": "Luxury",
           "accommodationType": "完整服務型奢華飯店及度假村",
           "chainScale": "Luxury",
           "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "chainScaleAsOf": "2026-02",
           "chainScaleScope": "品牌整體",
-          "positioningSource": "https://www.mandarinoriental.com/en/our-company/our-history",
+          "positioningSource": "https://www.jardines.com/content/dam/jardines/corporate/documents/investors/reports---presentations/2025/JM-AR2025-Locked.pdf#page=7",
           "positioningSupportingSources": [
+            "https://www.jardines.com/content/dam/jardines/corporate/documents/investors/reports---presentations/2025/JM-AR2025-Locked.pdf#page=7",
+            "https://www.mandarinoriental.com/en/our-company",
+            "https://press.mandarinoriental.com/group-strategy/?lang=eng",
             "https://www.mandarinoriental.com/en/our-company/our-history"
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "STR Mandarin Oriental，非個別物業認證。"
+          "positioningNote": "Jardine Matheson 2025年年報印刷頁5（PDF第7頁）明確稱Mandarin Oriental為ultra-luxury hospitality brand，已核對頁面影像。STR Luxury不變。",
+          "editorialMarketTier": "Ultra Luxury",
+          "editorialMarketEvidence": "母集團年報品牌級明示"
         }
       ],
       "history": [
@@ -6291,7 +6314,9 @@
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "官方搜尋索引可讀、直接頁內容有限；STR Luxury與官方Ultra-luxury分開。Asaya及Carlyle & Co.不屬住宿品牌。"
+          "positioningNote": "官方搜尋索引可讀、直接頁內容有限；STR Luxury與官方Ultra-luxury分開。Asaya及Carlyle & Co.不屬住宿品牌。",
+          "editorialMarketTier": "Ultra Luxury",
+          "editorialMarketEvidence": "集團官方既有索引證據；直接頁可讀性有限"
         }
       ],
       "history": [
@@ -7194,7 +7219,7 @@
         {
           "id": "LHI-BRD-00262",
           "name": "Oetker Hotels",
-          "tier": "奢華（精選飯店）",
+          "tier": "頂級奢華（精選飯店）",
           "category": "luxury",
           "originalSegment": "Luxury collection",
           "description": "Oetker Hotels 承襲德國 Oetker 家族自1920年代起投資歐洲歷史飯店的傳統，2008年正式建立共同營運體系，並逐步由家族持有物業拓展至受託管理的精選飯店。品牌以具有獨立文化與建築識別的奢華旅宿精選系列為定位，成員保留自身名稱、地方特色及待客傳統，不追求統一的建築形式。其選擇性拓展策略將歐洲經典旅宿的服務理念延伸至美洲、加勒比海等目的地，並涵蓋私人別墅體驗。家族持有與受託管理的物業須分別理解。",
@@ -7204,20 +7229,24 @@
           ],
           "countryCode": "DE",
           "country": "德國",
-          "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
+          "categoryBasis": "品牌／企業層級定位證據支持本站頂級奢華編輯分類；既有市場定位、STR及原分組保留，不等同個別飯店評級。",
           "marketPosition": "Masterpiece hotels",
           "accommodationType": "保留各館個性之奢華飯店系列",
           "chainScale": "Luxury",
           "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "chainScaleAsOf": "2026-02",
           "chainScaleScope": "品牌整體",
-          "positioningSource": "https://www.oetkerhotels.com/about/history/",
+          "positioningSource": "https://www.oetkerhotels.com/?lang=en_US",
           "positioningSupportingSources": [
-            "https://www.oetkerhotels.com/about/history/"
+            "https://www.oetkerhotels.com/?lang=en_US",
+            "https://www.oetkerhotels.com/about/history/",
+            "https://oetker-collection.com/en/business-divisions/masterpiece-hotels/"
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "STR Oetker Hotels；非每間飯店獨立星級認定。"
+          "positioningNote": "品牌官網頁面標題明示Ultra-Luxury，正文及企業資料確認為Masterpiece Hotels精選系列。STR Luxury不變；不將私人別墅自動計為飯店。",
+          "editorialMarketTier": "Ultra Luxury",
+          "editorialMarketEvidence": "官方品牌網站標題及集團組合資料"
         }
       ],
       "history": [
@@ -7235,13 +7264,13 @@
       "zh": "",
       "country": "英國",
       "countryCode": "GB",
-      "description": "Maybourne 的旅宿歷史源自倫敦多間獨立發展的經典飯店：Claridge’s 於1856年正式採用現名，The Connaught 的前身於1815年開幕，The Berkeley 則於1897年由咖啡館歷史發展為飯店。集團在2020年以 The Maybourne Beverly Hills 進入北美，2021年拓展至法國蔚藍海岸，2024年開設倫敦 The Emory 及健康會員會所 Surrenne。2025年宣布巴黎 Saint-Germain 新案，規劃101間客房及23戶品牌住宅，預定2027年開幕。集團以各館獨立設計、餐飲與服務特色建立住宿組合，並將歷史建築保存與當代旅宿產品相結合；會員會所及住宅不等同飯店品牌。",
+      "description": "Maybourne 的旅宿歷史源自倫敦多間獨立發展的經典飯店：Claridge’s 於1856年正式採用現名，The Connaught 的前身於1815年開幕，The Berkeley 則於1897年由咖啡館歷史發展為飯店。集團在2020年以 The Maybourne Beverly Hills 進入北美，2021年拓展至法國蔚藍海岸，2024年開設倫敦 The Emory 及健康會員會所 Surrenne。2025年宣布巴黎 Saint-Germain 新案，規劃101間客房及23戶品牌住宅，預定2027年開幕。集團以各館獨立設計、餐飲與服務特色建立住宿組合，並將歷史建築保存與當代旅宿產品相結合；會員會所及住宅不等同飯店品牌。2026年7月9日生效的股權安排使 Regis Maybourne 成為營運公司唯一股東；部分飯店及開發案仍由 Constellation 持有，並在約定期間延續 Maybourne 管理，資產權與品牌營運分開記錄。",
       "source": "https://www.maybourne.com/en/about-us/history",
       "brands": [
         {
           "id": "LHI-BRD-00263",
           "name": "Maybourne",
-          "tier": "奢華（精選飯店系列）",
+          "tier": "頂級奢華（精選飯店系列）",
           "category": "luxury",
           "originalSegment": "Luxury collection",
           "description": "梅博恩酒店精選系列以各館的個別歷史及文化識別為住宿特色，旗下既有倫敦經典地標飯店，也有現代城市與海濱旅宿。品牌透過設計、餐飲及個人化接待呈現不同目的地的風格，並不要求所有飯店採用統一名稱。",
@@ -7257,15 +7286,19 @@
           "chainScaleSource": null,
           "chainScaleAsOf": null,
           "chainScaleScope": null,
-          "positioningSource": "https://www.maybourne.com/en/hotels",
+          "positioningSource": "https://www.prnewswire.co.uk/news-releases/maybourne-owners-agree-new-ownership-structure-for-ultra-luxury-hospitality-group-302856767.html",
           "positioningSupportingSources": [
-            "https://www.maybourne.com/en/hotels",
-            "https://www.maybourne.com/en/about-us"
+            "https://www.prnewswire.co.uk/news-releases/maybourne-owners-agree-new-ownership-structure-for-ultra-luxury-hospitality-group-302856767.html",
+            "https://www.futurebrand.com/work/maybourne/",
+            "https://www.maybourne.com/en/about-us",
+            "https://www.maybourne.com/en/hotels"
           ],
-          "categorySource": "https://www.maybourne.com/en/hotels",
+          "categorySource": "https://www.prnewswire.co.uk/news-releases/maybourne-owners-agree-new-ownership-structure-for-ultra-luxury-hospitality-group-302856767.html",
           "categoryCheckedAt": "2026-12-14",
-          "categoryBasis": "官方產品資料核對，未建立獨立STR級距；品牌定位依官方文字或保留編輯判定。",
-          "positioningNote": "集團精選系列，非統一物業名稱；未核得獨立STR列項。"
+          "categoryBasis": "品牌／企業層級定位證據支持本站頂級奢華編輯分類；既有市場定位、STR及原分組保留，不等同個別飯店評級。",
+          "positioningNote": "2026-08-21由Constellation Hotels發布股權調整公告，明確稱Maybourne為ultra-luxury hospitality company；直接品牌策略合作公司FutureBrand亦明示。無獨立STR級距；營運公司及各館資產權分開。",
+          "editorialMarketTier": "Ultra Luxury",
+          "editorialMarketEvidence": "股東公告與品牌策略合作公司明示"
         }
       ],
       "history": [
@@ -7274,6 +7307,13 @@
           "type": "founding",
           "description": "Maybourne Hotel Group 成立，整合 Claridge’s、The Berkeley 與 The Connaught。",
           "source": "https://www.maybourne.com/en/about-us/history"
+        },
+        {
+          "year": 2026,
+          "date": "2026-07-09",
+          "type": "restructuring",
+          "description": "股東調整營運公司與飯店管理架構，Regis Maybourne (UK) Ltd 成為 Maybourne 唯一股東。原有飯店資產所有權維持不變，Constellation 持有的 The Connaught、The Emory、The Berkeley 及巴黎、馬拉喀什開發案仍依約由 Maybourne 管理一段期間。公告於2026年8月21日發布，協議於7月9日生效。",
+          "source": "https://www.prnewswire.co.uk/news-releases/maybourne-owners-agree-new-ownership-structure-for-ultra-luxury-hospitality-group-302856767.html"
         }
       ]
     },
@@ -7505,7 +7545,9 @@
           "categorySource": "https://www.iltm.com/latin-america/en-gb/exhibitor-directory/exhibitor-details.cheval%20blanc.org-ede6b840-8d88-4da8-9cca-14059a40d9c8.html",
           "categoryCheckedAt": "2026-12-14",
           "categoryBasis": "ILTM品牌參展介紹及LVMH Hotel Management產業資料明確稱Ultra-luxury；以品牌級證據列為本站頂級奢華編輯分類，非獨立STR級距。",
-          "positioningNote": "ILTM參展品牌介紹明確使用ultra-luxury hospitality，LVMH Hotel Management產業介紹交叉支持；LVMH及品牌官網確認品牌及住宿體系。仍未確認獨立STR級距。"
+          "positioningNote": "ILTM參展品牌介紹明確使用ultra-luxury hospitality，LVMH Hotel Management產業介紹交叉支持；LVMH及品牌官網確認品牌及住宿體系。仍未確認獨立STR級距。",
+          "editorialMarketTier": "Ultra Luxury",
+          "editorialMarketEvidence": "ILTM參展介紹與集團產業資料交叉佐證"
         }
       ],
       "history": [
@@ -7715,7 +7757,9 @@
           ],
           "categorySource": "https://www.shangri-la.com/brand/",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "獨立系列，不沿用Shangri-La的STR級距。"
+          "positioningNote": "獨立系列，不沿用Shangri-La的STR級距。",
+          "editorialMarketTier": "Ultra Luxury",
+          "editorialMarketEvidence": "集團官方品牌系列既有定位紀錄"
         },
         {
           "id": "LHI-BRD-00276",
@@ -7789,7 +7833,9 @@
           "categorySource": "https://soneva.com/press-release/new-global-headquarters/",
           "categoryCheckedAt": "2026-12-14",
           "categoryBasis": "官方產品資料核對，未建立獨立STR級距；品牌定位依官方文字或保留編輯判定。",
-          "positioningNote": "2025年9月12日官方企業新聞稿稱Soneva Group為ultra luxury hospitality領域企業，同文確認Soneva度假品牌；編輯分類為頂級奢華，無獨立STR確認。"
+          "positioningNote": "2025年9月12日官方企業新聞稿稱Soneva Group為ultra luxury hospitality領域企業，同文確認Soneva度假品牌；編輯分類為頂級奢華，無獨立STR確認。",
+          "editorialMarketTier": "Ultra Luxury",
+          "editorialMarketEvidence": "集團官方2025年企業新聞稿"
         }
       ],
       "history": [
@@ -7836,7 +7882,9 @@
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
           "categoryBasis": "CoStar STR 2026年2月品牌級距；官方定位及住宿型態分開記錄，非飯店星級。",
-          "positioningNote": "母集團明確稱Ultra-luxury；STR Montage為Luxury。住宅及高爾夫俱樂部不算飯店。"
+          "positioningNote": "母集團明確稱Ultra-luxury；STR Montage為Luxury。住宅及高爾夫俱樂部不算飯店。",
+          "editorialMarketTier": "Ultra Luxury",
+          "editorialMarketEvidence": "母集團官方品牌對照"
         },
         {
           "id": "LHI-BRD-00061",
