@@ -2635,12 +2635,12 @@
     },
     {
       "id": "LHI-GRP-00021",
-      "name": "Okura Nikko Hotels",
-      "zh": "",
+      "name": "Hotel Okura Group",
+      "zh": "大倉酒店集團",
       "country": "日本",
       "countryCode": "JP",
-      "description": "大倉日航的官方住宿網絡包含大倉、日航及日航城市酒店等系列，並列有高端日航及生活風格日航住宿據點。各系列在日本及海外發展不同旅宿，另有合作飯店，合作名單不能直接解讀為自有品牌或資產。 Okura延續日本高端飯店的待客傳統，Nikko Hotels International兼顧國際城市與商務住宿，Hotel JAL City則較重視都市交通便利及實用性。三個系列形成不同住宿選擇，讓日本式服務理念能在各種旅行預算及停留情境中呈現。",
-      "source": "https://www.okura-nikko.com/",
+      "description": "大倉酒店集團的前身大成觀光株式會社於1958年成立，1962年開設東京旗艦飯店，1971年拓展至阿姆斯特丹。2010年取得JAL Hotels當時79.6%股權，2013年整合會員計畫One Harmony，2015年將酒店營運部門整合至子公司Okura Nikko Hotel Management。2019年重建後的The Okura Tokyo開幕。依官方品牌架構，大倉系列包含Okura Heritage、Okura Prestige及Hotel Okura；日航系列包含Grand Nikko、Hotel Nikko及Nikko Style，另有Hotel JAL City，共三大系列七個品牌。母公司亦從事資產管理及開發顧問業務，酒店管理與物業所有權須分別理解。",
+      "source": "https://okura.com/ja/about-us/corporate-overview/",
       "brands": [
         {
           "id": "LHI-BRD-00285",
