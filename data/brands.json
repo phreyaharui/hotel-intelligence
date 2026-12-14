@@ -640,6 +640,21 @@
           "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
           "country": "創立國家待確認"
         }
+      ],
+      "history": [
+        {
+          "year": 2014,
+          "type": "acquisition",
+          "description": "Vlad Doronin 取得 Aman，並開始領導集團。",
+          "source": "https://www.aman.com/leadership"
+        },
+        {
+          "year": 2015,
+          "date": "2015-08-11",
+          "type": "restructuring",
+          "description": "Pontwelly Holding Company 透過企業重組取得當時 Aman 酒店業務全部所有權；不代表現時股權比例。",
+          "source": "https://www.vladislavdoronin.com/news-about-vladislav-doronin/press-release-doronin-takes-full-control-of-aman/"
+        }
       ]
     },
     {
@@ -1951,6 +1966,14 @@
           "countryCode": null,
           "country": "創立國家待確認"
         }
+      ],
+      "history": [
+        {
+          "year": 1897,
+          "type": "founding",
+          "description": "官方品牌歷史追溯至德國柏林的餐飲及葡萄酒事業；非現今法人設立日期。",
+          "source": "https://www.kempinski.com/en/about-us/our-story"
+        }
       ]
     },
     {
@@ -2010,6 +2033,14 @@
           "countryCode": null,
           "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
           "country": "創立國家待確認"
+        }
+      ],
+      "history": [
+        {
+          "year": 1993,
+          "type": "founding",
+          "description": "依官方企業沿革，Kerzner 自1993年起發展國際旅宿業務。",
+          "source": "https://www.kerzner.com/who-we-are"
         }
       ]
     },
@@ -2080,7 +2111,7 @@
       "zh": "",
       "country": "香港",
       "countryCode": "HK",
-      "description": "文華東方酒店集團的歷史源自1963年開幕的香港 The Mandarin，1974年取得曼谷 The Oriental 的部分股權，兩間旗艦飯店的名稱結合成今日品牌，並以扇形圖案建立識別。1987年進入美國舊金山市場，1990年代購入倫敦旗艦飯店，2000年收購 Rafael 酒店集團，擴大跨洲營運版圖。集團隸屬怡和集團，業務涵蓋奢華酒店、度假村、品牌住宅及私人度假宅邸。其住宿設計結合亞洲服務傳統與所在地文化，餐飲及休閒設施亦是產品的重要組成。集團同時涉及資產持有及酒店營運，個別物業的股權與管理關係須分別理解。",
+      "description": "文華東方酒店集團的歷史源自1963年開幕的香港 The Mandarin，1974年取得曼谷 The Oriental 的部分股權，兩間旗艦飯店的名稱結合成今日品牌，並以扇形圖案建立識別。1987年進入美國舊金山市場，1990年代購入倫敦旗艦飯店，2000年收購 Rafael 酒店集團，擴大跨洲營運版圖。2026年1月怡和旗下 Jardine Strategic 完成剩餘股權收購，集團成為其全資持有企業，業務涵蓋奢華酒店、度假村、品牌住宅及私人度假宅邸。其住宿設計結合亞洲服務傳統與所在地文化，餐飲及休閒設施亦是產品的重要組成。集團同時涉及資產持有及酒店營運，個別物業的股權與管理關係須分別理解。",
       "source": "https://www.mandarinoriental.com/en/our-company/our-history",
       "brands": [
         {
@@ -2094,6 +2125,14 @@
           "aliases": [],
           "countryCode": "HK",
           "country": "香港"
+        }
+      ],
+      "history": [
+        {
+          "year": 2026,
+          "type": "acquisition",
+          "description": "怡和旗下 Jardine Strategic 完成剩餘11.96%股權收購，文華東方成為其全資持有企業。",
+          "source": "https://www.investegate.co.uk/announcement/rns/mandarin-oriental-international-bermuda---mdob/completion-of-acquisition-by-jardine-strategic/9366095"
         }
       ]
     },
@@ -3007,6 +3046,21 @@
           "countryCode": "US",
           "country": "美國"
         }
+      ],
+      "history": [
+        {
+          "year": 2011,
+          "date": "2011-07-29",
+          "type": "acquisition",
+          "description": "New World Hospitality 完成收購美國 Rosewood Hotels & Resorts。",
+          "source": "https://www.prnewswire.com/news-releases/new-world-hospitality-completes-purchase-of-rosewood-hotels--resorts-126433278.html"
+        },
+        {
+          "year": 2013,
+          "type": "rebranding",
+          "description": "New World Hospitality 更名為 Rosewood Hotel Group。",
+          "source": "https://www.ttgasia.com/2013/05/30/new-world-hospitality-changes-name-to-rosewood-hotel-group/"
+        }
       ]
     },
     {
@@ -3744,6 +3798,14 @@
           "countryCode": null,
           "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
           "country": "創立國家待確認"
+        }
+      ],
+      "history": [
+        {
+          "year": 1971,
+          "type": "founding",
+          "description": "首間香格里拉飯店於新加坡開幕，為集團旅宿事業起點。",
+          "source": "https://www.kuokgroup.com/businesses/shangri-la"
         }
       ]
     },
