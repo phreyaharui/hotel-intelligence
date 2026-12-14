@@ -2,10 +2,10 @@
 
 Release candidate, not a final release.
 
-- 344 in-scope hotels in 65 markets; 266 official-source records.
+- 344 in-scope hotels in 65 markets; 267 official-source records.
 - 69 groups, 316 brands, 106 history entries, 8 alliances.
 - Two out-of-scope records retained separately.
-- 15 first-level administrative divisions remain unconfirmed.
+- 11 first-level administrative divisions remain unfilled (including markets without directly comparable first-level administrative divisions).
 
 ## Release gates
 - [x] Data integrity and headline count checks (simulated against repository data).
