@@ -3904,7 +3904,7 @@
         {
           "id": "LHI-BRD-00040",
           "name": "Kempinski",
-          "tier": "奢華",
+          "tier": "奢華（飯店及度假村）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "凱賓斯基（Kempinski）的官方品牌歷史追溯至1897年的德國，承襲 Berthold Kempinski 的葡萄酒與餐飲事業及歐洲經典待客傳統。其發展由歐洲都市飯店延伸至亞洲、中東、非洲及美洲的城市酒店與度假村。品牌著重餐飲文化、個人化服務及物業自身的建築與地方特色，並以選擇性拓展維持奢華定位。旗下飯店不必採用完全一致的設計形式，而是以共同服務理念連結不同目的地。凱賓斯基亦透過 Global Hotel Alliance 參與跨品牌會員合作；聯盟關係不等於股權或母子公司關係。",
@@ -3912,19 +3912,46 @@
           "aliases": [],
           "countryCode": "DE",
           "country": "德國",
-          "categorySource": "https://www.keyhotels.com.cn/brands/"
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
+          "marketPosition": "Luxury",
+          "accommodationType": "完整服務型飯店及度假村",
+          "chainScale": "Luxury",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://keyhotels.com.cn/brands/",
+          "positioningSupportingSources": [
+            "https://keyhotels.com.cn/brands/"
+          ],
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "官方歐式奢華，與中國合資營運體系的其他品牌區分。"
         },
         {
           "id": "LHI-BRD-00246",
           "name": "Bristoria",
-          "tier": "高端",
+          "tier": "高階高端（生活風格飯店）",
           "category": "premium",
           "originalSegment": "Upper Upscale",
           "description": "現有合資飯店管理體系列出的高端住宿品牌，需依官方公告及個別飯店資料確認其市場定位與經營模式。百科保留與管理企業的已知關聯，品牌歷史、服務標準及實際住宿特色仍須進一步取得具體證據後補充。 官方2024年新聞稿確認其為 Kempinski 品牌，首間酒店於同年4月在揚州開幕，由合資企業凱燕國際參與營運。",
           "source": "https://www.keyhotels.com.cn/kempinski-and-nuo-hotels-launch-china-roadshow-to-showcase-diverse-brands-and-services/",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "categoryBasis": "官方品牌／住宿產品資料已核對；本輪未建立獨立STR級距，依官方定位或保留原編輯分類，不推定價格帶。",
+          "marketPosition": "Upper Upscale",
+          "accommodationType": "歐式生活風格商務及觀光飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://keyhotels.com.cn/brands/",
+          "positioningSupportingSources": [
+            "https://keyhotels.com.cn/brands/"
+          ],
+          "categorySource": "https://keyhotels.com.cn/brands/",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "官方明確Upper Upscale，未查得獨立STR列項；不套用Kempinski級距。"
         }
       ],
       "history": [
@@ -5884,14 +5911,28 @@
         {
           "id": "LHI-BRD-00052",
           "name": "Nobu",
-          "tier": "奢華",
+          "tier": "奢華（餐飲及設計飯店）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "以松久信幸的餐飲事業為基礎發展的高端住宿品牌，首間酒店位於拉斯維加斯，後拓展至不同城市與度假目的地。品牌將餐飲、設計及地方文化融入住宿體驗，各館保留個別特色，與純餐廳業務分別記錄。",
           "source": "https://www.nobuhotels.com/our-story/",
           "aliases": [],
           "countryCode": "US",
-          "country": "美國"
+          "country": "美國",
+          "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
+          "marketPosition": "Lifestyle hospitality",
+          "accommodationType": "餐飲及設計導向飯店",
+          "chainScale": "Luxury",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.nobuhotels.com/our-story/",
+          "positioningSupportingSources": [
+            "https://www.nobuhotels.com/our-story/"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "STR Nobu Hotels；餐廳及純住宅不計入飯店。"
         }
       ],
       "history": [
@@ -6781,14 +6822,28 @@
         {
           "id": "LHI-BRD-00245",
           "name": "NUO",
-          "tier": "奢華",
+          "tier": "奢華（中式飯店）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "諾金以中國文化及當代奢華住宿為核心，透過建築、藝術、餐飲與待客方式呈現地方歷史特色。品牌與首旅及凱賓斯基合作營運體系相關，旗下飯店結合都市商務與休閒住宿需求，並保留具地方識別的設計理念。",
           "source": "https://www.keyhotels.com.cn/brands/",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "categoryBasis": "官方品牌／住宿產品資料已核對；本輪未建立獨立STR級距，依官方定位或保留原編輯分類，不推定價格帶。",
+          "marketPosition": "Luxury / five-star positioning",
+          "accommodationType": "中式文化導向飯店及度假村",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://keyhotels.com.cn/brands/",
+          "positioningSupportingSources": [
+            "https://keyhotels.com.cn/brands/"
+          ],
+          "categorySource": "https://keyhotels.com.cn/brands/",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "官方定位中國本土奢華五星品牌；不套用Kempinski級距。"
         }
       ],
       "history": [
@@ -6818,57 +6873,106 @@
         {
           "id": "LHI-BRD-00045",
           "name": "LUX*",
-          "tier": "奢華",
+          "tier": "奢華（飯店及度假村）",
           "category": "luxury",
           "originalSegment": "奢華",
           "description": "以海島度假及高端休閒住宿為核心的旅宿品牌，承襲模里西斯度假飯店市場的發展背景。住宿體驗結合自然環境、餐飲、水療及文化活動，透過較自在的服務理念提供有別於傳統正式奢華飯店的度假選擇。",
           "source": "https://www.luxresorts.com/",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
+          "marketPosition": "Luxury",
+          "accommodationType": "體驗導向度假村及飯店",
+          "chainScale": "Luxury",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.theluxcollective.com/",
+          "positioningSupportingSources": [
+            "https://www.theluxcollective.com/"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "STR LUX* / The Lux Collective；與其他同集團品牌分開。"
         },
         {
           "id": "LHI-BRD-00249",
           "name": "SALT",
-          "tier": "生活風格",
+          "tier": "生活風格（地方文化旅宿）",
           "category": "lifestyle",
           "originalSegment": "",
           "description": "以地方文化、社區交流及較具個人特色的度假住宿為主題的旅宿品牌，與模里西斯旅宿市場具有關聯。品牌著重地方餐飲、設計及生活體驗，讓旅客透過住宿接觸目的地居民與文化，實際服務內容依各館而異。",
           "source": "https://www.saltresorts.com/",
           "aliases": [],
           "countryCode": null,
-          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
-          "country": "創立國家待確認"
+          "categoryBasis": "官方品牌／住宿產品資料已核對；本輪未建立獨立STR級距，依官方定位或保留原編輯分類，不推定價格帶。",
+          "country": "創立國家待確認",
+          "marketPosition": "Local culture / sustainability",
+          "accommodationType": "地方文化及永續導向精品旅宿",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.theluxcollective.com/en/development/our-hotel-brands",
+          "positioningSupportingSources": [
+            "https://www.theluxcollective.com/en/development/our-hotel-brands"
+          ],
+          "categorySource": "https://www.theluxcollective.com/en/development/our-hotel-brands",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "官方產品描述，保留原分類；不套用LUX*級距。"
         },
         {
           "id": "LHI-BRD-00251",
           "name": "SOCIO",
-          "tier": "生活風格",
+          "tier": "生活風格（都市飯店）",
           "category": "lifestyle",
           "originalSegment": "",
           "description": "The Lux Collective旗下都市商務與生活風格住宿品牌，以城市文化、社交交流及彈性工作休閒需求為核心。首館規劃於模里西斯Tribeca Central，品牌亦公布阿曼據點；個別飯店開幕日期依正式公告確認。",
           "source": "https://www.sociohotels.com/",
           "aliases": [],
           "countryCode": "MU",
-          "categorySource": "https://tribecacentral.com/stay.html",
-          "categoryBasis": "首館開發方明確定位為都市商務與生活風格飯店。；本站編輯分類，非官方星級。",
+          "categorySource": "https://www.theluxcollective.com/en/development/our-hotel-brands",
+          "categoryBasis": "官方品牌／住宿產品資料已核對；本輪未建立獨立STR級距，依官方定位或保留原編輯分類，不推定價格帶。",
           "categoryCheckedAt": "2026-12-14",
-          "country": "模里西斯"
+          "country": "模里西斯",
+          "marketPosition": "Social urban lifestyle",
+          "accommodationType": "社交、工作及休閒導向都市飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.theluxcollective.com/en/development/our-hotel-brands",
+          "positioningSupportingSources": [
+            "https://www.theluxcollective.com/en/development/our-hotel-brands"
+          ],
+          "positioningNote": "官方產品描述，不推定獨立房價級距。"
         },
         {
           "id": "LHI-BRD-00250",
           "name": "Tamassa",
-          "tier": "特殊住宿類型",
+          "tier": "特色度假住宿（家庭及社交）",
           "category": "special",
           "originalSegment": "",
           "description": "以輕鬆活潑的海島度假體驗為特色的住宿品牌，主要面向家庭、朋友及一般休閒旅客。度假村透過自然景觀、餐飲與共享活動空間提供住宿選擇，與集團著重私密及個人化服務的奢華品牌形成不同度假定位。",
           "source": "https://www.tamassaresort.com/",
           "aliases": [],
           "countryCode": null,
-          "categorySource": "https://www.tamassaresorts.com/en/mauritius/hotel/bel-ombre",
-          "categoryBasis": "官方提供全包式度假產品。；本站編輯分類，非官方星級。",
+          "categorySource": "https://www.theluxcollective.com/en/development/our-hotel-brands",
+          "categoryBasis": "官方品牌／住宿產品資料已核對；本輪未建立獨立STR級距，依官方定位或保留原編輯分類，不推定價格帶。",
           "categoryCheckedAt": "2026-12-14",
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Inclusive resort",
+          "accommodationType": "家庭及社交導向度假村",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.theluxcollective.com/en/development/our-hotel-brands",
+          "positioningSupportingSources": [
+            "https://www.theluxcollective.com/en/development/our-hotel-brands"
+          ],
+          "positioningNote": "保留特色住宿類，未確認獨立房價級距。"
         }
       ],
       "history": [
@@ -6970,7 +7074,7 @@
         {
           "id": "LHI-BRD-00261",
           "name": "The Peninsula",
-          "tier": "奢華",
+          "tier": "奢華（飯店）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "半島酒店（The Peninsula）源於香港上海大酒店有限公司的旅宿事業，首間以半島命名的飯店於1928年在香港開幕。品牌延續香港的待客文化，以個人化服務、餐飲及下午茶傳統、專屬交通服務等建立奢華定位。1970年代起拓展香港以外市場，逐步進入亞洲、美國及歐洲主要城市。各館在維持服務傳統的同時，融合所在地的建築與文化。母集團對多間物業具有直接或共同持股，形成重視長期經營及資產傳承的模式，有別於主要依賴特許經營的品牌體系。",
@@ -6980,7 +7084,21 @@
             "半島酒店"
           ],
           "countryCode": "HK",
-          "country": "香港"
+          "country": "香港",
+          "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
+          "marketPosition": "Luxury / five-star positioning",
+          "accommodationType": "完整服務型奢華飯店",
+          "chainScale": "Luxury",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.peninsula.com/en/global-pages/about-us",
+          "positioningSupportingSources": [
+            "https://www.peninsula.com/en/global-pages/about-us"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "官方列歷史Forbes全組合五星成績，不據此宣稱現時所有物業同一評等。"
         }
       ],
       "history": [
@@ -7022,7 +7140,7 @@
         {
           "id": "LHI-BRD-00262",
           "name": "Oetker Hotels",
-          "tier": "奢華",
+          "tier": "奢華（精選飯店）",
           "category": "luxury",
           "originalSegment": "Luxury collection",
           "description": "Oetker Hotels 承襲德國 Oetker 家族自1920年代起投資歐洲歷史飯店的傳統，2008年正式建立共同營運體系，並逐步由家族持有物業拓展至受託管理的精選飯店。品牌以具有獨立文化與建築識別的奢華旅宿精選系列為定位，成員保留自身名稱、地方特色及待客傳統，不追求統一的建築形式。其選擇性拓展策略將歐洲經典旅宿的服務理念延伸至美洲、加勒比海等目的地，並涵蓋私人別墅體驗。家族持有與受託管理的物業須分別理解。",
@@ -7031,7 +7149,21 @@
             "Oetker Collection"
           ],
           "countryCode": "DE",
-          "country": "德國"
+          "country": "德國",
+          "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
+          "marketPosition": "Masterpiece hotels",
+          "accommodationType": "保留各館個性之奢華飯店系列",
+          "chainScale": "Luxury",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.oetkerhotels.com/about/history/",
+          "positioningSupportingSources": [
+            "https://www.oetkerhotels.com/about/history/"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "STR Oetker Hotels；非每間飯店獨立星級認定。"
         }
       ],
       "history": [
@@ -7120,7 +7252,7 @@
         {
           "id": "LHI-BRD-00265",
           "name": "COMO Metropolitan",
-          "tier": "奢華",
+          "tier": "奢華（都市設計飯店）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "COMO Metropolitan 是 Christina Ong 創辦的 COMO 旅宿事業旗下都市精品品牌，其設計理念源自1990年代於倫敦 Park Lane 開設的 Metropolitan。品牌以當代設計、自在而精緻的服務及城市文化為主軸，將具有鮮明風格的餐飲空間與寧靜客房結合，面向重視時尚、創意與都市探索的旅客。透過集團 COMO Shambhala 養生服務將身心健康融入都市住宿，形成不同於傳統大型商務飯店的產品定位。其與以自然探索及戶外體驗為重點的 COMO Uma 同屬 COMO Group，但各有獨立品牌識別。",
@@ -7128,12 +7260,25 @@
           "aliases": [],
           "countryCode": null,
           "country": "創立國家待確認",
-          "categorySource": "https://www.comogroup.com/hotels-resorts/"
+          "categorySource": "https://www.comohotels.com/about",
+          "categoryBasis": "官方品牌／住宿產品資料已核對；本輪未建立獨立STR級距，依官方定位或保留原編輯分類，不推定價格帶。",
+          "marketPosition": "Contemporary urban luxury",
+          "accommodationType": "都市設計及生活風格飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.comohotels.com/about",
+          "positioningSupportingSources": [
+            "https://www.comohotels.com/about"
+          ],
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "STR COMO整體為Luxury，未確認Metropolitan獨立列項，不轉移整體級距。"
         },
         {
           "id": "LHI-BRD-00266",
           "name": "COMO Uma",
-          "tier": "奢華",
+          "tier": "奢華（自然及文化度假旅宿）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "COMO Uma 為新加坡 COMO Group 旗下著重目的地探索的精品度假品牌，與以都市住宿及當代生活風格為重點的 COMO Metropolitan 形成不同定位。Uma 系列主要選擇自然及鄉村環境，透過小型旅宿、戶外活動、地方文化及精神探索，讓住宿成為深入目的地的起點。品牌亦結合 COMO Shambhala 的個人化養生體驗，將運動、飲食、休養與旅行行程相互連結。其特色並非單純提供水療設施，而是以地方環境及文化為基礎，安排兼具探索與身心平衡的旅程。",
@@ -7141,7 +7286,20 @@
           "aliases": [],
           "countryCode": null,
           "country": "創立國家待確認",
-          "categorySource": "https://www.comogroup.com/hotels-resorts/"
+          "categorySource": "https://www.comohotels.com/about",
+          "categoryBasis": "官方品牌／住宿產品資料已核對；本輪未建立獨立STR級距，依官方定位或保留原編輯分類，不推定價格帶。",
+          "marketPosition": "Experiential luxury",
+          "accommodationType": "自然及文化體驗導向小型度假旅宿",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.comohotels.com/about",
+          "positioningSupportingSources": [
+            "https://www.comohotels.com/about"
+          ],
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "STR COMO整體為Luxury，未確認Uma獨立列項。"
         }
       ],
       "history": [
@@ -7165,7 +7323,7 @@
         {
           "id": "LHI-BRD-00054",
           "name": "Oberoi",
-          "tier": "奢華",
+          "tier": "奢華（飯店及度假村）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "歐貝羅伊為集團旗下的奢華住宿品牌，透過不同國家與目的地的飯店提供高端旅宿體驗。品牌著重精緻服務及個別飯店特色，與集團旗下定位五星級的三叉戟酒店形成區隔，讓旅客依住宿需求選擇不同品牌系列。",
@@ -7174,13 +7332,27 @@
             "Oberoi Hotels & Resorts"
           ],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
+          "marketPosition": "Luxury",
+          "accommodationType": "完整服務型飯店及度假村",
+          "chainScale": "Luxury",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.oberoihotels.com/en/about-us/",
+          "positioningSupportingSources": [
+            "https://www.oberoihotels.com/en/about-us/"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "與同集團Trident分開。"
         },
         {
           "id": "LHI-BRD-00269",
           "name": "Trident",
-          "tier": "奢華",
-          "category": "luxury",
+          "tier": "高階高端（官方五星級）",
+          "category": "premium",
           "originalSegment": "Five-star",
           "description": "三叉戟是歐貝羅伊集團旗下定位五星級的住宿品牌，與集團旗艦奢華品牌共同構成其住宿營運體系。品牌面向需要高品質住宿的商務及休閒旅行客群，各館的實際設施、服務與住宿特色依個別飯店官方資料確認。",
           "source": "https://www.oberoihotels.com/en/about-us/",
@@ -7188,7 +7360,21 @@
             "Trident Hotels"
           ],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
+          "marketPosition": "Five-star positioning",
+          "accommodationType": "完整服務型都市飯店及度假住宿",
+          "chainScale": "Upper Upscale",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.oberoihotels.com/en/about-us/",
+          "positioningSupportingSources": [
+            "https://www.oberoihotels.com/en/about-us/"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "官方稱五星品牌；STR按房價為Upper Upscale，本站分類依STR，非個別星級重新認證。"
         }
       ],
       "history": [
@@ -7273,14 +7459,28 @@
         {
           "id": "LHI-BRD-00272",
           "name": "Jumeirah",
-          "tier": "奢華",
+          "tier": "奢華（飯店及度假村）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "卓美亞以杜拜地標飯店及奢華度假旅宿建立國際品牌識別，一九九九年開幕的帆船酒店是其重要歷史節點。品牌涵蓋城市及海濱住宿，透過不同旅宿的建築、餐飲與服務呈現各地特色，純住宅業務另行區分。",
           "source": "https://www.jumeirah.com/pt/Jumeirah-Group/About-Jumeirah/Our-Brand-Story",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
+          "marketPosition": "Luxury",
+          "accommodationType": "完整服務型飯店及度假村",
+          "chainScale": "Luxury",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://mediahub.jumeirah.com/section/about-jumeirah/?lang=eng",
+          "positioningSupportingSources": [
+            "https://mediahub.jumeirah.com/section/about-jumeirah/?lang=eng"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "官方全球奢華旅宿定位；不將品牌住宅計入飯店。"
         }
       ],
       "history": [
@@ -8639,20 +8839,33 @@
         {
           "id": "LHI-BRD-00001",
           "name": "1 Hotels",
-          "tier": "奢華",
+          "tier": "奢華（生活風格飯店）",
           "category": "luxury",
           "originalSegment": "",
           "description": "以自然環境與永續理念為核心的住宿品牌，透過設計及旅宿營運呈現與自然的連結。其住宿系列為星伍德酒店旗下不同理念之一，與集團水晶工藝導向的奢華酒店及生活風格品牌形成不同的市場識別。",
           "source": "https://www.starwoodhotels.com/our-company/our-brands",
           "aliases": [],
           "countryCode": null,
-          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
-          "country": "創立國家待確認"
+          "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
+          "country": "創立國家待確認",
+          "marketPosition": "Nature-inspired lifestyle",
+          "accommodationType": "自然及永續設計導向生活風格飯店",
+          "chainScale": "Luxury",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.starwoodhotels.com/our-company/our-brands",
+          "positioningSupportingSources": [
+            "https://www.starwoodhotels.com/our-company/our-brands"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "STR列名1 Hotel / Starwood Hotels；現行Starwood與原被萬豪收購的Starwood體系不同。"
         },
         {
           "id": "LHI-BRD-00011",
           "name": "Baccarat Hotels",
-          "tier": "奢華",
+          "tier": "奢華（精品飯店）",
           "category": "luxury",
           "originalSegment": "",
           "description": "承襲法國巴卡拉水晶工藝的奢華住宿品牌，以精緻設計及細節服務呈現其住宿理念。旗下旅宿將水晶品牌的文化識別延伸至酒店體驗，與集團其他自然環境及生活風格住宿系列分別建立自身定位。",
@@ -8661,36 +8874,73 @@
             "Baccarat"
           ],
           "countryCode": null,
-          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
-          "country": "創立國家待確認"
+          "categoryBasis": "官方品牌／住宿產品資料已核對；本輪未建立獨立STR級距，依官方定位或保留原編輯分類，不推定價格帶。",
+          "country": "創立國家待確認",
+          "marketPosition": "Luxury",
+          "accommodationType": "奢華設計精品飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.starwoodhotels.com/our-company/our-brands",
+          "positioningSupportingSources": [
+            "https://www.starwoodhotels.com/our-company/our-brands"
+          ],
+          "categorySource": "https://www.starwoodhotels.com/our-company/our-brands",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "官方明確奢華；未找到獨立STR列項。"
         },
         {
           "id": "LHI-BRD-00320",
           "name": "SH Collection",
-          "tier": "特殊住宿類型",
+          "tier": "特色飯店系列",
           "category": "special",
           "originalSegment": "",
           "description": "星伍德酒店旗下保留個別旅宿特色的酒店精選系列，各館透過自身設計及文化背景建立住宿識別，並由共同酒店營運體系提供支持。此系列與集團其他具統一品牌理念的住宿系列分開介紹，不將成員名稱視為獨立連鎖品牌。",
           "source": "https://www.starwoodhotels.com/our-company/our-brands",
           "aliases": [],
           "countryCode": null,
-          "categorySource": "https://www.starwoodhotels.com/sh-collection",
-          "categoryBasis": "涵蓋多樣獨立旅宿，未強制單一價格級別。；本站編輯分類，非官方星級。",
+          "categorySource": "https://www.starwoodhotels.com/our-company/our-brands",
+          "categoryBasis": "官方品牌／住宿產品資料已核對；本輪未建立獨立STR級距，依官方定位或保留原編輯分類，不推定價格帶。",
           "categoryCheckedAt": "2026-12-14",
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Eclectic collection",
+          "accommodationType": "保留物業特色的精選住宿系列",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.starwoodhotels.com/our-company/our-brands",
+          "positioningSupportingSources": [
+            "https://www.starwoodhotels.com/our-company/our-brands"
+          ],
+          "positioningNote": "官方為多樣物業系列，不推定所有物業同一級距。"
         },
         {
           "id": "LHI-BRD-00301",
           "name": "Treehouse Hotels",
-          "tier": "生活風格",
+          "tier": "生活風格（設計飯店）",
           "category": "lifestyle",
           "originalSegment": "",
           "description": "星伍德酒店旗下以自在氛圍及生活風格為特色的住宿品牌，與集團其他奢華及自然環境導向的住宿系列共同構成多元旅宿體系。品牌著重不同於傳統正式酒店的住宿風格，各館設計與設施依官方資料確認。",
           "source": "https://www.starwoodhotels.com/our-company/our-brands",
           "aliases": [],
           "countryCode": null,
-          "categoryBasis": "本站編輯分類，依既有品牌介紹及產品定位判定；非官方星級，未重新查證外部來源。",
-          "country": "創立國家待確認"
+          "categoryBasis": "官方品牌／住宿產品資料已核對；本輪未建立獨立STR級距，依官方定位或保留原編輯分類，不推定價格帶。",
+          "country": "創立國家待確認",
+          "marketPosition": "Playful lifestyle",
+          "accommodationType": "設計及休閒導向生活風格飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.starwoodhotels.com/our-company/our-brands",
+          "positioningSupportingSources": [
+            "https://www.starwoodhotels.com/our-company/our-brands"
+          ],
+          "categorySource": "https://www.starwoodhotels.com/our-company/our-brands",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "官方強調童趣及設計，未找到獨立STR列項，不套用1 Hotels級距。"
         }
       ],
       "history": [
@@ -8895,19 +9145,33 @@
         {
           "id": "LHI-BRD-00002",
           "name": "Address",
-          "tier": "奢華",
+          "tier": "奢華（飯店及度假村）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "伊瑪爾旗下高端奢華住宿品牌，在阿聯、巴林、沙烏地阿拉伯及其他市場發展城市酒店和度假旅宿。品牌透過建築、餐飲與住宿設施服務商務及休閒旅客，與集團生活風格及中階住宿系列形成不同定位。",
           "source": "https://www.emaarhospitality.com/en/hotels-and-resorts/",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
+          "marketPosition": "Super premium / luxury",
+          "accommodationType": "完整服務型飯店及度假村",
+          "chainScale": "Luxury",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.emaarhospitality.com/en/hotels-and-resorts/",
+          "positioningSupportingSources": [
+            "https://www.emaarhospitality.com/en/hotels-and-resorts/"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "STR列名Address / Emaar；不包含純住宅。"
         },
         {
           "id": "LHI-BRD-00323",
           "name": "Armani Hotels & Resorts",
-          "tier": "奢華",
+          "tier": "奢華（設計飯店）",
           "category": "luxury",
           "originalSegment": "Luxury",
           "description": "Armani Hotels & Resorts 將 Giorgio Armani 的義大利時尚美學延伸至奢華住宿，強調簡潔設計、細節工藝及個人化待客。依 Emaar 官方資料，此旅宿事業由 Emaar 與 Giorgio Armani 合資發展，並非單純將 Armani 視為 Emaar 全資自有品牌。其國際都市據點的管理、物業所有權及精品企業股權應分別理解，未披露的合資比例不予推定。",
@@ -8915,27 +9179,51 @@
           "aliases": [],
           "countryCode": null,
           "country": "創立國家待確認",
-          "categorySource": "https://www.emaarhospitality.com/en/hotels-and-resorts/"
+          "categorySource": "https://www.emaarhospitality.com/en/hotels-and-resorts/",
+          "categoryBasis": "官方品牌／住宿產品資料已核對；本輪未建立獨立STR級距，依官方定位或保留原編輯分類，不推定價格帶。",
+          "marketPosition": "Design-led hospitality",
+          "accommodationType": "設計導向奢華飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.emaarhospitality.com/en/hotels-and-resorts/",
+          "positioningSupportingSources": [
+            "https://www.emaarhospitality.com/en/hotels-and-resorts/"
+          ],
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "官方列入Emaar營運組合；品牌所有權未重新查證，不據此推定Emaar持有Armani商標。"
         },
         {
           "id": "LHI-BRD-00324",
           "name": "Palace Hotels + Resorts",
-          "tier": "奢華",
+          "tier": "奢華（文化特色飯店）",
           "category": "luxury",
           "originalSegment": "Hotel portfolio",
           "description": "伊瑪爾官方列出的住宿系列，以所在地文化及環境作為旅宿體驗的重要設計背景，現有阿聯據點。此品牌與日本皇宮酒店並非相同住宿體系，百科分別保留永久識別及集團關係，避免因名稱相近而誤合併。",
           "source": "https://www.emaarhospitality.com/en/hotels-and-resorts/",
           "aliases": [],
           "countryCode": null,
-          "categorySource": "https://www.addresshotels.com/en/palace-hotels/",
-          "categoryBasis": "官方描述奢華及個人化服務。；本站編輯分類，非官方星級。",
+          "categorySource": "https://www.emaarhospitality.com/en/hotels-and-resorts/",
+          "categoryBasis": "官方品牌／住宿產品資料已核對；本輪未建立獨立STR級距，依官方定位或保留原編輯分類，不推定價格帶。",
           "categoryCheckedAt": "2026-12-14",
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "marketPosition": "Local culture / hospitality",
+          "accommodationType": "地方文化導向飯店及度假村",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.emaarhospitality.com/en/hotels-and-resorts/",
+          "positioningSupportingSources": [
+            "https://www.emaarhospitality.com/en/hotels-and-resorts/"
+          ],
+          "positioningNote": "官方未提供精確房價級距，保留原編輯分類；STR同名Palace Hotels屬不同集團，不套用。"
         },
         {
           "id": "LHI-BRD-00325",
           "name": "Rove Hotels",
-          "tier": "中階",
+          "tier": "中高階（生活風格飯店）",
           "category": "midscale",
           "originalSegment": "Midscale",
           "description": "Rove Hotels 是 Emaar Properties 與 Meraas 共同發展的中階生活風格旅宿品牌，2016年首間飯店於杜拜開幕。品牌以當代設計、便利交通、實用空間及自在社交為重點，服務都市探索及商務休閒旅客，並延伸至其他目的地與住宅產品。其合資關係與 Emaar 的直屬品牌不同，具體物業及住宅業務不等於新建奢華飯店。",
@@ -8943,19 +9231,46 @@
           "aliases": [],
           "countryCode": "AE",
           "country": "阿聯酋",
-          "categorySource": "https://www.emaarhospitality.com/en/hotels-and-resorts/"
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
+          "marketPosition": "Lifestyle",
+          "accommodationType": "都市生活風格飯店",
+          "chainScale": "Upper Midscale",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.rovehotels.com/en/development/",
+          "positioningSupportingSources": [
+            "https://www.rovehotels.com/en/development/"
+          ],
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "STR Rove / Rove Hospitality LLC；現行開發官網區分飯店與品牌住宅，不將Rove Home純住宅計入。"
         },
         {
           "id": "LHI-BRD-00322",
           "name": "Vida Hotels & Resorts",
-          "tier": "高端",
+          "tier": "高階高端（生活風格飯店）",
           "category": "premium",
           "originalSegment": "Upscale lifestyle",
           "description": "伊瑪爾旗下高端生活風格住宿品牌，官方目錄列有阿聯及巴林等地的住宿據點。品牌著重具創意的休憩與交流環境，面向都市商務及休閒旅客，與集團奢華及中階住宿系列採取不同市場定位。",
           "source": "https://www.emaarhospitality.com/en/hotels-and-resorts/",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
+          "marketPosition": "Upscale lifestyle",
+          "accommodationType": "生活風格飯店及度假村",
+          "chainScale": "Upper Upscale",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.emaarhospitality.com/en/hotels-and-resorts/",
+          "positioningSupportingSources": [
+            "https://www.emaarhospitality.com/en/hotels-and-resorts/"
+          ],
+          "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "categoryCheckedAt": "2026-12-14",
+          "positioningNote": "官方Upscale與STR Upper Upscale並存。"
         }
       ],
       "history": [
