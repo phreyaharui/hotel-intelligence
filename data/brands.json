@@ -75,11 +75,12 @@
           "tier": "奢華",
           "category": "luxury",
           "originalSegment": "Luxury & Lifestyle",
-          "description": "悅榕庄始於一九九四年泰國普吉島的度假村，將自然環境、別墅住宿及身心休養結合，並重視社區參與與環境保護。品牌由新加坡旅宿集團發展，與雅高建立策略合作關係，並非因加入雅高體系而成為法國起源品牌。 雅高官方全球分布資料明確將其列為分銷及會員合作品牌，非雅高直接持有。",
-          "source": "https://group.accor.com/en/group/global-presence-map",
+          "description": "悅榕庄（Banyan Tree）由 Ho Kwon Ping 與 Claire Chiang 開創的旅宿事業發展而來，1994年首間度假村於泰國普吉島開幕。品牌以 Sanctuary for the Senses 為核心，將私密別墅、自然地景、身心休養及亞洲水療傳統融入住宿體驗，重視地方文化、環境修復與社區參與。其定位由熱帶海濱度假延伸至其他自然與城市目的地，透過設計及服務呈現各館的環境特色。Banyan Tree 是獨立 Banyan Group 的旗艦品牌，與雅高自2016年建立策略合作；列於雅高分銷及會員合作體系並不代表由雅高直接持有。",
+          "source": "https://www.banyantree.com/our-brand-story",
           "aliases": [],
           "countryCode": "TH",
-          "country": "泰國"
+          "country": "泰國",
+          "categorySource": "https://group.accor.com/en/group/global-presence-map"
         },
         {
           "id": "LHI-BRD-00194",
@@ -776,11 +777,12 @@
           "tier": "奢華",
           "category": "luxury",
           "originalSegment": "奢華",
-          "description": "嘉佩樂由霍斯特舒爾茲於二〇〇五年發表，早期在歐洲及其他地區拓展飯店，後成為新加坡企業旗下奢華品牌。住宿體驗著重目的地文化、個人化服務及地方飲食傳承，旗下飯店依不同地點的歷史與自然環境發展設計特色。",
-          "source": "https://www.capellahotels.com/",
+          "description": "嘉佩樂（Capella）由曾參與麗思卡爾頓發展的酒店經營者 Horst Schulze 於2005年發表，2017年納入新加坡 Pontiac Land 的旅宿事業。品牌以精緻的個人化服務及目的地文化策劃為核心，透過 Capella Culturists 為旅客安排符合個人興趣的文化探索，並以 The Living Room 作為交流及體驗活動的共同空間。其城市酒店與自然度假村皆重視在地工藝、飲食、建築及社區連結，在共同服務理念下保留個別物業的設計特色。品牌起源與今日母集團所在地須分別理解。",
+          "source": "https://capellahotels.com/en",
           "aliases": [],
           "countryCode": "US",
-          "country": "美國"
+          "country": "美國",
+          "categorySource": "https://www.capellahotels.com/"
         },
         {
           "id": "LHI-BRD-00060",
@@ -797,6 +799,12 @@
         }
       ],
       "history": [
+        {
+          "year": 2005,
+          "type": "brand_launch",
+          "description": "Horst Schulze 旗下 West Paces Hotel Group 發表 Capella Hotels & Resorts 奢華品牌。",
+          "source": "https://www.hospitalitynet.org/news/4024841/capella-hotels-resorts-legendary-hotelier-horst-schulze-creates-a-unique-luxury-experience-as-the-west-paces-hotel-group-unveils-its-second-new-brand"
+        },
         {
           "year": 2017,
           "type": "acquisition",
@@ -1973,11 +1981,12 @@
           "tier": "奢華",
           "category": "luxury",
           "originalSegment": "Luxury & Lifestyle",
-          "description": "六善以自然環境、身心健康及永續理念為住宿核心，透過度假村設計、水療與地方文化活動呈現各地特色。品牌由自然度假旅宿逐步拓展至城市飯店，著重住宿體驗與所在地環境及社區之間的關係。",
-          "source": "https://development.ihg.com/hotel-brands",
+          "description": "六善（Six Senses）的旅宿理念始於1995年，將身心健康、環境責任與目的地體驗視為奢華住宿的核心，2019年納入 IHG 集團。品牌透過整合式養生方案連結水療、睡眠、運動及生活習慣，並於2017年推出 Earth Lab，讓旅客了解減少資源消耗、在地生產及生態保護等措施。其發展由自然度假村延伸至城市酒店、專門養生旅宿及品牌住宅，在不同住宿場景維持健康與永續理念。養生體驗不等同醫療服務，各項環境成果亦應依實際物業及公開資料判斷。",
+          "source": "https://www.sixsenses.com/en/about-us/history",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "categorySource": "https://development.ihg.com/hotel-brands"
         },
         {
           "id": "LHI-BRD-00152",
@@ -2116,7 +2125,7 @@
           "tier": "奢華",
           "category": "luxury",
           "originalSegment": "Luxury",
-          "description": "以具獨特自然環境的超奢華度假村及私人住宅為主要特色，透過個別旅宿的設計、地方文化及細緻服務呈現目的地風貌。品牌在多個國際休閒市場發展高端住宿，著重有別於大型標準化連鎖的個人化度假體驗。",
+          "description": "One&Only 是 Kerzner International 於2002年推出的奢華度假品牌，起初將既有高端度假物業整合於共同品牌識別之下，著重國際休閒旅遊市場。品牌強調目的地的自然環境、文化及個人化服務，並以 We Create Joy 作為服務理念，透過不同物業的設計與體驗呈現地方特色。其發展由海濱度假延伸至自然度假村、都市度假及私人住宅，提供不同場景的高端休閒體驗。與同集團以大型綜合娛樂及目的地設施為重點的 Atlantis 具有不同定位，亦不宜將所有品牌住宅計為飯店。",
           "source": "https://www.kerzner.com/our-brands",
           "aliases": [],
           "countryCode": null,
@@ -2154,6 +2163,13 @@
           "type": "founding",
           "description": "依官方企業沿革，Kerzner 自1993年起發展國際旅宿業務。",
           "source": "https://www.kerzner.com/who-we-are"
+        },
+        {
+          "year": 2002,
+          "date": "2002-12-04",
+          "type": "brand_launch",
+          "description": "宣布以 One&Only 名稱營運及行銷既有高端度假飯店，建立獨立奢華度假品牌。",
+          "source": "https://www.sec.gov/Archives/edgar/data/914444/000091444402000074/pressrelease.htm"
         }
       ]
     },
@@ -3897,11 +3913,12 @@
           "tier": "奢華",
           "category": "luxury",
           "originalSegment": "Luxury",
-          "description": "科莫旗下的都市精品住宿品牌，承襲倫敦公園巷飯店的當代設計理念，以兼具舒適與現代感的空間呈現城市生活。住宿體驗重視設計及自在的接待氛圍，面向偏好時尚、創意文化與都市探索的高端旅行客群。",
-          "source": "https://www.comogroup.com/hotels-resorts/",
+          "description": "COMO Metropolitan 是 Christina Ong 創辦的 COMO 旅宿事業旗下都市精品品牌，其設計理念源自1990年代於倫敦 Park Lane 開設的 Metropolitan。品牌以當代設計、自在而精緻的服務及城市文化為主軸，將具有鮮明風格的餐飲空間與寧靜客房結合，面向重視時尚、創意與都市探索的旅客。透過集團 COMO Shambhala 養生服務將身心健康融入都市住宿，形成不同於傳統大型商務飯店的產品定位。其與以自然探索及戶外體驗為重點的 COMO Uma 同屬 COMO Group，但各有獨立品牌識別。",
+          "source": "https://www.comohotels.com/about",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "categorySource": "https://www.comogroup.com/hotels-resorts/"
         },
         {
           "id": "LHI-BRD-00266",
@@ -3909,11 +3926,12 @@
           "tier": "奢華",
           "category": "luxury",
           "originalSegment": "Luxury",
-          "description": "科莫旗下著重探索與冒險體驗的度假旅宿品牌，以自然環境及目的地特色作為住宿安排的重要基礎。不同於集團的都市精品住宿系列，此品牌以休閒旅程及探索活動為重點，讓旅客透過旅宿深入接觸所在地的自然風貌。",
-          "source": "https://www.comogroup.com/hotels-resorts/",
+          "description": "COMO Uma 為新加坡 COMO Group 旗下著重目的地探索的精品度假品牌，與以都市住宿及當代生活風格為重點的 COMO Metropolitan 形成不同定位。Uma 系列主要選擇自然及鄉村環境，透過小型旅宿、戶外活動、地方文化及精神探索，讓住宿成為深入目的地的起點。品牌亦結合 COMO Shambhala 的個人化養生體驗，將運動、飲食、休養與旅行行程相互連結。其特色並非單純提供水療設施，而是以地方環境及文化為基礎，安排兼具探索與身心平衡的旅程。",
+          "source": "https://www.comohotels.com/about",
           "aliases": [],
           "countryCode": null,
-          "country": "創立國家待確認"
+          "country": "創立國家待確認",
+          "categorySource": "https://www.comogroup.com/hotels-resorts/"
         }
       ],
       "history": [
@@ -4156,7 +4174,7 @@
           "tier": "奢華",
           "category": "luxury",
           "originalSegment": "Luxury",
-          "description": "索尼娃的歷史起於一九九五年開幕的馬爾地夫度假村，品牌強調自然環境、自在生活與去除不必要的繁複形式。旗下住宿包括不同海島度假據點，以各自環境特色呈現休閒體驗，並將關懷自然的理念融入旅宿定位。",
+          "description": "Soneva 由 Sonu 與 Eva Shivdasani 創辦，1995年以馬爾地夫度假村為起點，建立 Barefoot Luxury（赤足奢華）理念，將自在生活、自然環境與環境責任置於繁複的奢華形式之前。品牌重視低干擾的海島體驗、個人化服務及生態保護，並將資源循環、海洋保育和社區參與納入旅宿理念。2026年將原有定位演進為 Bare Luxury（純粹奢華），更著重簡化不必要的形式與真實的人際及自然連結。Soneva 與 Six Senses 具有共同創辦背景，但如今為不同經營體系，不應混為同一品牌或母子公司。",
           "source": "https://soneva.com/about-soneva/",
           "aliases": [],
           "countryCode": "MV",
