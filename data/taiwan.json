@@ -15,7 +15,7 @@
     "links": [],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-16",
     "adminDivision1": "臺北市"
   },
   {
@@ -34,7 +34,7 @@
     "links": [],
     "progress": "",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "臺南市"
   },
   {
@@ -187,17 +187,17 @@
       "台灣",
       "屏東墾丁",
       "Capella",
-      "TBA",
-      "2027或之後",
-      "https://saostay.com/hotel-openings/country/taiwan",
+      "2029",
+      "預計開幕 · 月份未定",
+      "https://capellahotels.com/en",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
     "links": [],
-    "progress": "",
+    "progress": "嘉佩樂官網列出墾丁預計於 2029 年開幕",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-16",
     "adminDivision1": "屏東縣"
   },
   {
@@ -225,17 +225,22 @@
       "台灣",
       "花蓮",
       "Vignette Collection",
-      "TBA",
-      "品牌轉換，日期未定",
-      "https://www.ihg.com/vignettecollection/hotels/us/en/hualien/hunbo/hoteldetail",
+      "2027",
+      "1月1日 · 品牌轉換",
+      "https://www.farglory-hotel.com.tw/news-detail/VC2027/",
       "品牌轉換"
     ],
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "IHG",
+        "https://www.ihg.com/vignettecollection/hotels/us/en/hualien/hunbo/hoteldetail"
+      ]
+    ],
+    "progress": "飯店公告自 2027 年元旦起以洲至奢選品牌迎賓",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "花蓮縣",
     "formerName": "Farglory Hotel Hualien"
   }
