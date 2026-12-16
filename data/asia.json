@@ -6,16 +6,16 @@
       "上海",
       "Four Seasons",
       "2028",
-      "未定",
+      "月份待定",
       "https://www.fourseasons.com/newopenings/",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [],
-    "progress": "",
+    "progress": "四季在新開幕清單列出上海新館，目標為 2028 年。",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-16",
     "adminDivision1": "上海市"
   },
   {
@@ -25,26 +25,27 @@
       "吉隆坡",
       "Conrad",
       "TBA",
-      "官方資料分別列2026年底及2027 Q1",
-      "https://stories.hilton.com/releases/hilton-luxury-sets-the-stage-for-2027",
+      "2026 年底或 2027 年首季",
+      "https://www.hilton.com/en/hotels/kulskci-conrad-kuala-lumpur/",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [
       [
-        "Previous source",
-        "https://hospitalityasiamedia.com/news/hilton-luxury-outlines-2027-hotel-openings-across-asia"
+        "希爾頓開幕清單",
+        "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027"
       ],
       [
-        "Conflicting official opening timing",
+        "希爾頓餐飲公告",
         "https://stories.hilton.com/apac/releases/conrad-kuala-lumpur-dining-and-social-experiences"
       ]
     ],
-    "progress": "",
+    "progress": "希爾頓單館頁與餐飲公告指向 2026 年底，集團開幕清單則列 2027 年首季。",
     "risk": "",
-    "checked": "2026-12-13",
-    "adminDivision1": "吉隆坡聯邦直轄區"
+    "checked": "2026-12-16",
+    "adminDivision1": "吉隆坡聯邦直轄區",
+    "bookingStatus": "官網列出自 2026 年 12 月 28 日起接受預訂。"
   },
   {
     "row": [
@@ -54,20 +55,20 @@
       "Conrad",
       "2027",
       "年底",
-      "https://stories.hilton.com/releases/new-hilton-openings-in-2027",
+      "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [
       [
-        "Previous source",
-        "https://hospitalityasiamedia.com/news/hilton-luxury-outlines-2027-hotel-openings-across-asia"
+        "東南亞發展公告",
+        "https://stories.hilton.com/apac/releases/hilton-to-add-nearly-4000-new-luxury-and-lifestyle-keys-across-south-east-asia"
       ]
     ],
-    "progress": "",
+    "progress": "希爾頓 2027 年開幕清單列 208 間，早期東南亞發展公告則列 250 間。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "安江省"
   },
   {
@@ -77,16 +78,16 @@
       "齋浦爾",
       "Signia Hilton",
       "2027",
-      "Q4",
+      "第 4 季 · 289 間",
       "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [],
-    "progress": "",
+    "progress": "希爾頓公布齋浦爾新館預計於 2027 年第 4 季迎賓。",
     "risk": "",
-    "checked": "2026-12-11",
+    "checked": "2026-12-16",
     "adminDivision1": "拉賈斯坦邦"
   },
   {
@@ -96,21 +97,16 @@
       "中環",
       "Andaz",
       "2027",
-      "未定",
+      "125 間",
       "https://newsroom.hyatt.com/102725-Hyatt-Announces-Plans-for-First-Andaz-Hotel-in-Hong-Kong",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://thenewgrand.com/most-anticipated/2027/"
-      ]
-    ],
-    "progress": "",
+    "links": [],
+    "progress": "凱悅與發展商簽訂管理合約，香港首間安達仕將進駐中環威靈頓街 118 號 Central Crossing。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "中西區"
   },
   {
@@ -120,21 +116,16 @@
       "杭州",
       "Mandarin Oriental",
       "2027",
-      "春季 · 194間",
+      "春季 · 194 間",
       "https://www.mandarinoriental.com/en/hangzhou/wulin",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://thenewgrand.com/most-anticipated/2027/"
-      ]
-    ],
-    "progress": "",
+    "links": [],
+    "progress": "杭州武林文華東方官網公布 2027 年春季開幕計畫。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "浙江省"
   },
   {
@@ -144,7 +135,7 @@
       "蘇州",
       "Mandarin Oriental",
       "2027",
-      "目標年待更新確認",
+      "146 間",
       "https://press.mandarinoriental.com/mo-suzhou",
       ""
     ],
@@ -152,13 +143,13 @@
     "profile": "",
     "links": [
       [
-        "Previous source",
-        "https://thenewgrand.com/most-anticipated/2027/"
+        "集團徵才公告",
+        "https://careers.mandarinoriental.com/jobs/external-expression-of-interest-suzhou-suzhou-china-jiangsu-china"
       ]
     ],
-    "progress": "",
+    "progress": "文華東方在金雞湖畔籌備新館，集團徵才頁列出 2027 年開幕計畫。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "江蘇省"
   },
   {
@@ -167,22 +158,26 @@
       "馬來西亞",
       "吉隆坡",
       "Langham",
-      "2027",
-      "原目標年，官網未列日期",
-      "https://www.langhamhotels.com/en/hotels/destination-listing",
+      "TBA",
+      "開幕年待定",
+      "https://www.langhamhotels.com/en/hotels/destination-listing/",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [
       [
-        "Previous source",
-        "https://thenewgrand.com/most-anticipated/2027/"
+        "朗廷簽約公告",
+        "https://www.langhamhospitalitygroup.com/en/media/latest-news/the-langham-set-for-towering-kuala-lumpur-debut/"
+      ],
+      [
+        "集團近期展店計畫",
+        "https://www.langhamhospitalitygroup.com/sc/media/latest-news/nils-arne-schroeder-named-chief-operating-officer-of-langham-hospitality-group/"
       ]
     ],
-    "progress": "",
+    "progress": "朗廷 2024 年簽約時列出 2027 年。集團近期僅提及馬來西亞等市場在 2027 至 2028 年展店，單館新時程待定。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "吉隆坡聯邦直轄區"
   },
   {
@@ -192,21 +187,16 @@
       "曼谷",
       "Conrad",
       "2027",
-      "Q1（原資料）",
-      "https://stories.hilton.com/releases/new-hilton-openings-in-2027",
+      "第 1 季 · 300 間",
+      "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://hospitalityasiamedia.com/news/hilton-luxury-outlines-2027-hotel-openings-across-asia"
-      ]
-    ],
-    "progress": "",
+    "links": [],
+    "progress": "希爾頓已將素坤逸新館列入 2027 年首季開幕名單。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "曼谷"
   },
   {
@@ -216,16 +206,16 @@
       "烏布",
       "Kempinski",
       "2027",
-      "未定",
-      "https://thenewgrand.com/most-anticipated/2027/",
+      "160 間客房與別墅",
+      "https://www.kempinski.com/en/press-room/kempinski-signs-management-agreement-for-luxurious-hilltop-hideaway-on-the-emerald-slopes-of-ubud",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
     "links": [],
-    "progress": "",
+    "progress": "凱賓斯基已簽署烏布山區新度假村管理合約，目標 2027 年開幕。",
     "risk": "",
-    "checked": "2026-12-11",
+    "checked": "2026-12-16",
     "adminDivision1": "峇里省"
   },
   {
@@ -235,16 +225,21 @@
       "新加坡",
       "Aman",
       "TBA",
-      "大樓預計2028完工；飯店開幕未公布",
+      "飯店開幕年待定",
       "https://www.aman.com/resorts/aman-singapore",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "開發商年報",
+        "https://investor.perennialholdings.com/misc/ar2025/"
+      ]
+    ],
+    "progress": "開發商預計 The Skywaters 在 2028 年完工，安縵尚未公布飯店迎賓日期。",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-16",
     "adminDivision1": ""
   },
   {
@@ -254,7 +249,7 @@
       "新加坡",
       "W Hotels",
       "2028",
-      "年底 · 360間（開發商最新資料）",
+      "季度及房數待確認",
       "https://www.ioiproperties.com.sg/portfolio/w-singapore-marina-view",
       ""
     ],
@@ -262,13 +257,13 @@
     "profile": "",
     "links": [
       [
-        "Previous source",
-        "https://investor.cdlht.com/newsroom/20261029_074215_J85_GEHKOONGEK6D29XE.2.pdf#page=19"
+        "萬豪開幕清單",
+        "https://www.marriott.com/en-us/marriott-brands/portfolio/openings.mi"
       ]
     ],
-    "progress": "",
+    "progress": "萬豪列 2028 年第 2 季、350 間。開發商 IOI 列同年年底、360 間。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": ""
   },
   {
@@ -278,21 +273,16 @@
       "富國島",
       "LUX*",
       "2028",
-      "未定",
+      "月份待定",
       "https://www.luxresorts.com/en/vietnam/hotel/luxnamphuquoc",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://theluxuryofattention.com/luxury-hotel-openings/"
-      ]
-    ],
-    "progress": "",
+    "links": [],
+    "progress": "LUX* 官網將富國島度假村列入 2028 年開幕名單。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "安江省"
   },
   {
@@ -302,21 +292,16 @@
       "吉隆坡",
       "Regent",
       "2027",
-      "未定",
+      "夏季 · 258 間",
       "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-prepares-for-a-landmark-year-of-regent-and-six-senses-openings",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://theluxuryofattention.com/luxury-hotel-openings/"
-      ]
-    ],
-    "progress": "",
+    "links": [],
+    "progress": "洲際酒店集團在 2026 年 12 月公布吉隆坡麗晶的開幕季節與房數。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "吉隆坡聯邦直轄區"
   },
   {
@@ -326,21 +311,16 @@
       "蘭卡威",
       "Mandarin Oriental",
       "2030",
-      "目標年",
+      "月份待定",
       "https://press.mandarinoriental.com/langkawi/?lang=eng",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://theluxuryofattention.com/luxury-hotel-openings/"
-      ]
-    ],
-    "progress": "",
+    "links": [],
+    "progress": "文華東方於 2026 年 12 月公布蘭卡威度假村開發計畫，目標 2030 年開幕。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "吉打州"
   },
   {
@@ -350,21 +330,16 @@
       "Raa Atoll",
       "Bulgari",
       "2027",
-      "官方目標年",
-      "https://www.bulgarihotels.com/en_US/shanghai/whats-on/article/shanghai/at-the-hotel/Bvlgari-Hotels---Resorts-announces-plans-for-newest-gem-in-the-collection?articleTopic=Bvlgari",
+      "54 棟別墅",
+      "https://www.bulgarihotels.com/en-US/ranfushi",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://theluxuryofattention.com/luxury-hotel-openings/"
-      ]
-    ],
-    "progress": "",
+    "links": [],
+    "progress": "寶格麗單館頁列出 2027 年開幕，規劃 33 棟沙灘別墅、20 棟水上別墅及 1 棟私人島嶼別墅。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "Raa Atoll"
   },
   {
@@ -374,21 +349,21 @@
       "Vaavu Atoll",
       "Aman",
       "2028",
-      "未定",
-      "https://www.aman.com/residences/amanolu",
+      "52 棟度假別墅",
+      "https://www.aman.com/resorts/amanolu",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [
       [
-        "Previous source",
-        "https://theluxuryofattention.com/luxury-hotel-openings/"
+        "品牌住宅",
+        "https://www.aman.com/residences/amanolu"
       ]
     ],
-    "progress": "官方住宅銷售已開始，預計2028年開幕；飯店訂房尚待確認",
+    "progress": "安縵列出的開幕目標為 2028 年。另有 16 棟品牌住宅，與度假別墅分開計算。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "Vaavu Atoll"
   },
   {
@@ -398,21 +373,16 @@
       "South Malé Atoll",
       "Atlantis",
       "2029",
-      "官方目標年",
+      "兩座島嶼 · 493 間",
       "https://www.kerznercommunications.com/kerzner-international-and-assets-group-announce-atlantis-the-royal-in-the-maldives-a-unique-new-icon-in-hospitality/?from=kerzner&lang=eng",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://theluxuryofattention.com/luxury-hotel-openings/"
-      ]
-    ],
-    "progress": "",
+    "links": [],
+    "progress": "Kerzner 公布雙島開發計畫，規劃 270 間客房與 223 棟別墅及宅邸。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "Kaafu Atoll"
   },
   {
@@ -422,21 +392,16 @@
       "胡志明市",
       "Kempinski",
       "2027",
-      "媒體目標年，官方日期待確認",
+      "100 間",
       "https://www.kempinski.com/en/development/upcoming-openings/kempinski-saigon-river",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://thenewgrand.com/hotels/"
-      ]
-    ],
-    "progress": "",
+    "links": [],
+    "progress": "凱賓斯基開發頁列出 2027 年開幕計畫，飯店由隈研吾設計。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "胡志明市"
   },
   {
@@ -446,21 +411,16 @@
       "峇里島",
       "Anantara",
       "2028",
-      "216間客房、套房及住宅（合計）",
+      "月份待定",
       "https://www.anantara.com/en/dragon-seseh-bali",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
-      ]
-    ],
-    "progress": "官網開幕專頁明列2028年，並公布客房、套房及住宅合計216個單位；確切日期尚未公布。",
+    "links": [],
+    "progress": "安納塔拉公布 2028 年開幕。開發案共 216 個單位，包含客房、套房與住宅。",
     "risk": "",
-    "checked": "2026-12-14",
+    "checked": "2026-12-16",
     "adminDivision1": "峇里省"
   },
   {
@@ -470,21 +430,21 @@
       "曼谷",
       "Nobu",
       "2028",
-      "媒體目標年，官方未列日期",
-      "https://www.nobuhotels.com/hotel-collection/",
-      ""
+      "開發商目標年",
+      "https://www.nobuhotels.com/hotel-collection/bangkok/",
+      "歷史建築改建"
     ],
     "official": true,
     "profile": "",
     "links": [
       [
-        "Previous source",
-        "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf"
+        "AWC 年報",
+        "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=100"
       ]
     ],
-    "progress": "",
+    "progress": "AWC 規劃整合 OP Place、Swan Hotel 與 OP Garden，設置約 160 至 180 間客房。開發案尚待內部核准。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "曼谷"
   },
   {
@@ -494,21 +454,16 @@
       "峴港",
       "Nobu",
       "TBA",
-      "未定",
+      "200 間",
       "https://www.nobuhotels.com/hotel-collection/nobu-hotel-danang/",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
-      ]
-    ],
-    "progress": "",
+    "links": [],
+    "progress": "Nobu 已公布峴港新館規劃，另有 271 戶品牌住宅，開幕日待定。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "峴港市"
   },
   {
@@ -518,7 +473,7 @@
       "South Malé Atoll",
       "Baccarat",
       "TBA",
-      "2024官方公告原目標2027，最新日期待確認",
+      "開幕年待定",
       "https://www.baccarathotels.com/hotels-residences",
       ""
     ],
@@ -526,41 +481,32 @@
     "profile": "",
     "links": [
       [
-        "Previous source",
-        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
-      ],
-      [
-        "Original signing announcement",
+        "原始簽約公告",
         "https://www.prnewswire.com/news-releases/baccarat-hotel--residences-maldives-set-to-open-in-2027-302090740.html"
       ]
     ],
-    "progress": "",
+    "progress": "2024 年簽約公告原訂 2027 年。品牌現行名錄介紹五島開發案，尚未列出日期。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "Kaafu Atoll"
   },
   {
     "row": [
       "Rosewood Ranfaru",
       "馬爾地夫",
-      "Ranfaru",
+      "South Malé Atoll",
       "Rosewood",
       "2027",
-      "原官方目標年，最新日期待確認",
-      "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/rosewood-hotels-and-resorts-to-debut-in-the-maldives-with-rosewood/",
+      "120 棟別墅",
+      "https://www.rosewoodhotels.com/en/ranfaru",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
-      ]
-    ],
-    "progress": "",
+    "links": [],
+    "progress": "瑰麗單館頁列明南馬列環礁度假村預計於 2027 年開幕。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "Kaafu Atoll"
   },
   {
@@ -570,21 +516,16 @@
       "未定",
       "Janu",
       "TBA",
-      "具體環礁及日期未公布",
+      "環礁及開幕年待定",
       "https://www.janu.com/destinations/",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
-      ]
-    ],
-    "progress": "",
+    "links": [],
+    "progress": "Janu 已將馬爾地夫列入未來目的地，尚未公布確切島嶼與開幕日。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": ""
   },
   {
@@ -594,21 +535,16 @@
       "Laamu Atoll",
       "Nobu",
       "TBA",
-      "未定",
-      "https://www.nobuhotels.com/hotel-collection/",
+      "56 棟別墅",
+      "https://www.nobuhotels.com/hotel-collection/maldives/",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
-      ]
-    ],
-    "progress": "",
+    "links": [],
+    "progress": "Nobu 公布 Munyafushi 島規劃，含 26 棟沙灘別墅與 30 棟水上別墅，另有 10 戶私人住宅。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "Laamu Atoll"
   },
   {
@@ -617,22 +553,22 @@
       "馬爾地夫",
       "Kaafu Atoll",
       "Maxx Royal",
-      "2027",
-      "Q4 · 產業媒體預估",
-      "https://embed-rech-01.dialog.cm/orcamediagroup/docs/travel_trade_maldives",
+      "TBA",
+      "開幕年待定",
+      "https://www.maxxroyal.com/",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
     "links": [
       [
-        "Previous source",
-        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+        "媒體預估",
+        "https://www.mvhotels.travel/maldives/new-resort-openings/maxx"
       ]
     ],
-    "progress": "",
+    "progress": "Maxx Royal 官網已列為籌備中。旅遊媒體預估 2027 年秋季，品牌尚未公告日期。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "Kaafu Atoll"
   },
   {
@@ -642,21 +578,16 @@
       "西安",
       "Four Seasons",
       "TBA",
-      "早期官方目標2026，最新年份待確認",
+      "開幕年待定",
       "https://press.fourseasons.com/news-releases/2022/new-four-seasons-in-xian/",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
-      ]
-    ],
-    "progress": "",
+    "links": [],
+    "progress": "四季原公告規劃 250 間，目標 2026 年開幕，尚待更新時程。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "陝西省"
   },
   {
@@ -666,21 +597,16 @@
       "成都",
       "Mandarin Oriental",
       "TBA",
-      "最新開幕日期待確認",
+      "267 間",
       "https://press.mandarinoriental.com/mandarin-oriental-increases-footprint-in-china-with-a-luxury-hotel-in-new-business-district-of-chengdu/?lang=eng",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
-      ]
-    ],
-    "progress": "",
+    "links": [],
+    "progress": "文華東方公布成都天府新區開發計畫，尚待確認最新開幕日期。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "四川省"
   },
   {
@@ -690,21 +616,16 @@
       "三亞",
       "Patina",
       "2029",
-      "未定",
+      "月份待定",
       "https://patinahotels.com/destinations",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
-      ]
-    ],
-    "progress": "",
+    "links": [],
+    "progress": "Patina 在目的地清單列出三亞新館，目標於 2029 年開幕。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "海南省"
   },
   {
@@ -714,7 +635,7 @@
       "上海",
       "Rosewood",
       "TBA",
-      "最新開幕日期待確認",
+      "200 間",
       "https://www.rosewoodhotels.com/en/shanghai",
       ""
     ],
@@ -722,13 +643,13 @@
     "profile": "",
     "links": [
       [
-        "Previous source",
-        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+        "瑰麗品牌資料",
+        "https://www.rosewoodhotels.com/content/dam/rosewoodhotels/brand/en/document/250107_RHR_Factsheet%20EN%20%281%29.pdf#page=4"
       ]
     ],
-    "progress": "",
+    "progress": "瑰麗 2025 年資料曾列 2028 年開幕，單館頁尚未公布日期。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "上海市"
   },
   {
@@ -737,22 +658,22 @@
       "中國大陸",
       "深圳",
       "Capella",
-      "2027",
-      "早期品牌公告目標年，最新日期待確認",
-      "https://www.linkedin.com/posts/capellahotels_announcement-of-capella-shenzhen-activity-7100041377043947520-d1YF",
+      "2029",
+      "品牌最新目標年",
+      "https://capellahotels.com/en",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [
       [
-        "Previous source",
-        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+        "早期品牌公告",
+        "https://www.linkedin.com/posts/capellahotels_announcement-of-capella-shenzhen-activity-7100041377043947520-d1YF"
       ]
     ],
-    "progress": "",
+    "progress": "嘉佩樂官網已將深圳新館的開幕目標從 2027 年調整為 2029 年。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "廣東省"
   },
   {
@@ -762,41 +683,39 @@
       "三亞",
       "Regent",
       "2027",
-      "未定",
+      "春季 · 317 間",
       "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-prepares-for-a-landmark-year-of-regent-and-six-senses-openings",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
-      ]
-    ],
-    "progress": "",
+    "links": [],
+    "progress": "洲際酒店集團於 2026 年 12 月公布海棠灣麗晶預計在 2027 年春季迎賓。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "海南省"
   },
   {
     "row": [
-      "The Shanghai EDITION Chang Feng Park",
+      "The Shanghai EDITION, Changfeng Park",
       "中國大陸",
       "上海",
       "EDITION",
       "TBA",
-      "2027或之後",
-      "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+      "278 間",
+      "https://www.prnasia.com/story/469646-1.shtml",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
     "links": [],
-    "progress": "",
+    "progress": "萬豪於 2024 年宣布上海第二間 EDITION 落腳長風公園，原訂 2026 年開幕，後續日期待定。",
     "risk": "",
-    "checked": "2026-12-12",
-    "adminDivision1": "上海市"
+    "checked": "2026-12-16",
+    "adminDivision1": "上海市",
+    "previousNames": [
+      "The Shanghai EDITION Chang Feng Park"
+    ]
   },
   {
     "row": [
@@ -805,21 +724,16 @@
       "廈門",
       "Langham",
       "TBA",
-      "未定",
-      "https://www.langhamhotels.com/en/hotels/destination-listing",
+      "開幕年待定",
+      "https://www.langhamhotels.com/en/hotels/destination-listing/",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
-      ]
-    ],
-    "progress": "",
+    "links": [],
+    "progress": "朗廷官網列出廈門海上世界新館，尚未公布開幕日期。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "福建省"
   },
   {
@@ -829,16 +743,21 @@
       "成都",
       "Langham",
       "TBA",
-      "2027或之後",
+      "館址及開幕年待確認",
       "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
       ""
     ],
     "official": false,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "朗廷據點清單",
+        "https://www.langhamhotels.com/en/hotels/destination-listing/"
+      ]
+    ],
+    "progress": "旅遊媒體曾列成都朗廷，品牌未來據點清單尚未列名。待查管理合約與實際館址。",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-16",
     "adminDivision1": "四川省"
   },
   {
@@ -848,21 +767,16 @@
       "南京",
       "Langham",
       "TBA",
-      "未定",
-      "https://www.langhamhotels.com/en/hotels/destination-listing",
+      "開幕年待定",
+      "https://www.langhamhotels.com/en/hotels/destination-listing/",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
-      ]
-    ],
-    "progress": "",
+    "links": [],
+    "progress": "朗廷官網列出南京新館，尚未公布開幕日期。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "江蘇省"
   },
   {
@@ -872,21 +786,16 @@
       "佛山",
       "Langham",
       "TBA",
-      "未定",
-      "https://www.langhamhotels.com/en/hotels/destination-listing",
+      "開幕年待定",
+      "https://www.langhamhotels.com/en/hotels/destination-listing/",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
-      ]
-    ],
-    "progress": "",
+    "links": [],
+    "progress": "朗廷官網列出佛山新館，尚未公布開幕日期。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "廣東省"
   },
   {
@@ -895,22 +804,22 @@
       "中國大陸",
       "千島湖",
       "Anantara",
-      "2028",
-      "未定",
-      "https://media.minorhotels.com/en-GLO/assets/categories/5491/",
+      "TBA",
+      "2027 或 2028 年",
+      "https://www.minorhotels.com/en/upcoming-openings",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [
       [
-        "Previous source",
-        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+        "集團媒體資料庫",
+        "https://media.minorhotels.com/en-GLO/assets/categories/5491/"
       ]
     ],
-    "progress": "",
+    "progress": "Minor Hotels 開幕清單列 2027 年，集團媒體資料庫則列 2028 年，尚待單館確認。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "浙江省"
   },
   {
@@ -919,22 +828,22 @@
       "中國大陸",
       "三亞",
       "Anantara",
-      "2028",
-      "未定",
-      "https://media.minorhotels.com/en-GLO/assets/categories/5491/",
+      "TBA",
+      "2027 或 2028 年",
+      "https://www.minorhotels.com/en/upcoming-openings",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [
       [
-        "Previous source",
-        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
+        "集團媒體資料庫",
+        "https://media.minorhotels.com/en-GLO/assets/categories/5491/"
       ]
     ],
-    "progress": "",
+    "progress": "Minor Hotels 開幕清單列 2027 年，集團媒體資料庫則列 2028 年，尚待單館確認。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "海南省"
   },
   {
@@ -944,21 +853,21 @@
       "深圳",
       "Upper House",
       "2027",
-      "目標年",
-      "https://www.swireproperties.com/en/portfolio/future-developments/other-future-developments/",
+      "品牌目標年",
+      "https://www.upperhouse.com/en/our-new-houses/",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [
       [
-        "Previous source",
-        "https://www.thenewstays.com/journal/new-hotels-asia-2027/"
+        "太古地產",
+        "https://www.swireproperties.com/en/portfolio/future-developments/other-future-developments/"
       ]
     ],
-    "progress": "",
+    "progress": "Upper House 官網將深圳館列入 2027 年開幕計畫。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "廣東省"
   },
   {
@@ -967,23 +876,28 @@
       "越南",
       "河內",
       "Four Seasons",
-      "2027",
-      "媒體目標年，官方日期待確認",
-      "https://press.fourseasons.com/news-releases/2025/strategic-growth-and-expansion/",
+      "2026",
+      "原址已於 8 月 8 日以其他品牌開業",
+      "https://thetheodorehanoi.com/best-time-to-visit-hanoi/",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [
       [
-        "Previous source",
-        "https://www.thenewstays.com/journal/new-hotels-asia-2027/"
+        "原址與品牌沿革",
+        "https://cafef.vn/chu-nhan-thuc-su-cua-melia-metropole-daewoo-nhung-khach-san-5-sao-noi-tieng-nhat-ha-noi-la-ai-188260923090212883.chn"
+      ],
+      [
+        "四季早期公告",
+        "https://press.fourseasons.com/news-releases/2025/strategic-growth-and-expansion/"
       ]
     ],
-    "progress": "",
+    "progress": "還劍湖畔 22–32 Lê Thái Tổ 的原四季規劃案已由 The Theodore Hanoi 於 2026 年 8 月 8 日開業。保留原案以供查詢。",
     "risk": "",
-    "checked": "2026-12-13",
-    "adminDivision1": "河內市"
+    "checked": "2026-12-16",
+    "adminDivision1": "河內市",
+    "outOfScope": true
   },
   {
     "row": [
@@ -992,7 +906,7 @@
       "峴港",
       "Mandarin Oriental",
       "2027",
-      "媒體目標年，官方日期待確認",
+      "集團徵才公告目標年",
       "https://press.mandarinoriental.com/mandarin-oriental-announces-luxury-resort-and-residences-project-in-da-nang-vietnam/?lang=eng",
       ""
     ],
@@ -1000,17 +914,17 @@
     "profile": "",
     "links": [
       [
-        "Previous source",
-        "https://www.thenewstays.com/journal/new-hotels-asia-2027/"
+        "開幕籌備職缺",
+        "https://careers.mandarinoriental.com/jobs/executive-chef-da-nang-vietnam-da-nang-vietnam"
       ],
       [
-        "2026 development update",
+        "品牌住宅近況",
         "https://press.mandarinoriental.com/riviera-maya-groundbreaking/?lang=eng"
       ]
     ],
-    "progress": "2026-11-24 集團新聞稿仍列峴港品牌住宅計畫，飯店開幕時間待確認",
+    "progress": "文華東方開幕籌備團隊以 2027 年為目標，徵才頁列約 60 棟度假別墅及約 80 戶品牌住宅。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "峴港市"
   },
   {
@@ -1019,22 +933,17 @@
       "印尼",
       "峇里島",
       "Mandarin Oriental",
-      "2027",
-      "原目標年，最新日期待確認",
+      "TBA",
+      "開幕年待定",
       "https://press.mandarinoriental.com/mandarin-oriental-to-open-a-luxury-resort-and-branded-residences-in-bali",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://www.thenewstays.com/journal/new-hotels-asia-2027/"
-      ]
-    ],
-    "progress": "",
+    "links": [],
+    "progress": "2024 年簽約公告原訂 2027 年開幕，規劃 110 間套房及別墅、68 戶品牌住宅，近期時程待確認。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "峇里省"
   },
   {
@@ -1043,22 +952,17 @@
       "印尼",
       "峇里島",
       "Waldorf Astoria",
-      "2029",
-      "官方估計",
-      "https://stories.hilton.com/releases/hilton-to-add-nearly-4000-new-luxury-and-lifestyle-keys-across-south-east-asia",
+      "TBA",
+      "2027 或 2029 年",
+      "https://stories.hilton.com/apac/releases/hilton-to-add-nearly-4000-new-luxury-and-lifestyle-keys-across-south-east-asia",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://www.thenewstays.com/journal/new-hotels-asia-2027/"
-      ]
-    ],
-    "progress": "",
+    "links": [],
+    "progress": "希爾頓同一份公告的概述列 2027 年，單館段落則列 2029 年初，規劃 71 棟別墅及 68 間套房。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "峇里省"
   },
   {
@@ -1068,21 +972,21 @@
       "Ranthambore",
       "Raffles",
       "2027",
-      "63棟別墅 · 年份待確認",
-      "https://press.accor.com/accor-will-bring-luxury-hospitality-to-both-city-and-country-in-the-culturally-rich-region-of-rajasthan/?lang=eng",
+      "63 棟別墅",
+      "https://www.raffles.com/opening-soon/",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [
       [
-        "Previous source",
-        "https://www.thenewstays.com/journal/new-hotels-asia-2027/"
+        "雅高開發公告",
+        "https://press.accor.com/accor-will-bring-luxury-hospitality-to-both-city-and-country-in-the-culturally-rich-region-of-rajasthan/?lang=eng"
       ]
     ],
-    "progress": "",
+    "progress": "萊佛士官網將此度假村列入 2027 年開幕名單，雅高早期公告預估年中迎賓。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "拉賈斯坦邦"
   },
   {
@@ -1092,21 +996,16 @@
       "河內",
       "Waldorf Astoria",
       "2027",
-      "187間 · 官方估計",
+      "187 間",
       "https://stories.hilton.com/apac/releases/hilton-to-add-nearly-4000-new-luxury-and-lifestyle-keys-across-south-east-asia",
       "品牌轉換"
     ],
     "official": true,
     "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://theluxuryofattention.com/luxury-hotel-openings/"
-      ]
-    ],
-    "progress": "",
+    "links": [],
+    "progress": "原 Hilton Hanoi Opera 改裝為華爾道夫，希爾頓預計於 2027 年重新迎賓。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "河內市",
     "formerName": "Hilton Hanoi Opera"
   },
@@ -1117,21 +1016,16 @@
       "普吉島",
       "JW Marriott",
       "2028",
-      "Q1 · 165間",
+      "第 1 季 · 165 間",
       "https://www.marriott.com/en-us/marriott-brands/portfolio/openings.mi",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://www.marriott.com/en-us/marriott-brands/portfolio/openings"
-      ]
-    ],
-    "progress": "",
+    "links": [],
+    "progress": "萬豪新開幕名錄列出普吉島查龍灣度假村的預計開幕季度及房數。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "普吉府"
   },
   {
@@ -1139,23 +1033,18 @@
       "W Phu Quoc",
       "越南",
       "富國島",
-      "W",
+      "W Hotels",
       "2027",
-      "Q3 · 526間",
+      "第 3 季 · 526 間",
       "https://www.marriott.com/en-us/marriott-brands/portfolio/openings.mi",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://www.marriott.com/en-us/marriott-brands/portfolio/openings"
-      ]
-    ],
-    "progress": "",
+    "links": [],
+    "progress": "萬豪預計於 2027 年第 3 季在富國島開設 W 飯店。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "安江省"
   },
   {
@@ -1165,21 +1054,16 @@
       "Kaafu Atoll",
       "Corinthia",
       "2028",
-      "主島73間",
+      "主島 73 間",
       "https://www.corinthia.com/en-gb/maldives/",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://saostay.com/hotel-openings/region/asia"
-      ]
-    ],
-    "progress": "",
+    "links": [],
+    "progress": "Corinthia 公布 2028 年雙島開發計畫，73 間的數量只涵蓋較大的島嶼。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "Kaafu Atoll"
   },
   {
@@ -1189,21 +1073,16 @@
       "寧波",
       "Rosewood",
       "TBA",
-      "最新開幕日期待確認",
+      "開幕年待定",
       "https://www.rosewoodhotels.com/en/ningbo",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://saostay.com/hotel-openings/region/asia"
-      ]
-    ],
-    "progress": "",
+    "links": [],
+    "progress": "瑰麗已設置寧波單館頁，尚未公布開幕日期。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "浙江省"
   },
   {
@@ -1213,25 +1092,21 @@
       "加爾各答",
       "Oberoi",
       "2028",
-      "9月 · 翻新重開",
-      "https://www.bazaarwatch.com/announcement/49826/eih-limited-closure-of-operations",
+      "9 月 · 翻修重開",
+      "https://bazaarwatch.com/announcement/50322/eih-ltd-as-attached",
       "翻修重開"
     ],
     "official": true,
     "profile": "",
     "links": [
       [
-        "Previous source",
-        "https://saostay.com/hotel-openings/region/asia"
-      ],
-      [
-        "Hotel restoration notice",
+        "飯店整修公告",
         "https://www.oberoihotels.com/hotels-in-kolkata/policies/"
       ]
     ],
-    "progress": "2026-08-06 企業法定公告：工程範圍擴大，重開延至2028年9月",
+    "progress": "EIH 公告指出修復工程範圍擴大，預計延至 2028 年 9 月重新營業。",
     "risk": "DELAYED",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "西孟加拉邦"
   },
   {
@@ -1241,16 +1116,21 @@
       "曼谷",
       "Ritz-Carlton",
       "2028",
-      "官方目標；原訂2027",
+      "開發商目標年",
       "https://www.assetworldcorp-th.com/en/newsroom/news-activities/931/awc-commences-first-piling-for-the-ritz-carlton-bangkok-the-riverside-preserving-and-transforming-the-lhong-1919-riverside-heritage-destination-and-song-wat-into-a-world-class-destination",
       "新建／歷史建築活化"
     ],
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "AWC 年報",
+        "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=102"
+      ]
+    ],
+    "progress": "AWC 已公布 LHONG 1919 河岸案的打樁工程，預計 2028 年開幕。與 One Bangkok 及 Asiatique 是三處不同基地。",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-16",
     "adminDivision1": "曼谷"
   },
   {
@@ -1260,42 +1140,58 @@
       "普吉島",
       "Ritz-Carlton",
       "2027",
-      "預計",
-      "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
+      "開發商換牌目標年",
+      "https://www.assetworldcorp-th.com/en/newsroom/news-activities/590/awc-signs-agreement-with-marriott-international-to-launch-the-ritz-carlton-phuket-creating-a-new-benchmark-in-luxury-hospitality-on-the-island",
       "品牌轉換"
     ],
-    "official": false,
+    "official": true,
     "profile": "",
     "links": [
       [
-        "AWC brand conversion update",
+        "AWC 換牌時程",
         "https://hub.optiwise.io/storage/8/presentation/2026/20260514-awc-oppday-1q2026.pdf#page=26"
       ]
     ],
-    "progress": "",
+    "progress": "AWC 與萬豪簽約將原威斯汀改為麗思卡爾頓。開發商 2026 年第 1 季簡報將換牌列在 2027 年。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "普吉府",
     "formerName": "The Westin Siray Bay Resort & Spa, Phuket"
   },
   {
     "row": [
-      "The Hotel Plaza Athénée Bangkok",
+      "Plaza Athénée Nobu Hotel and Spa Bangkok",
       "泰國",
       "曼谷",
       "Plaza Athénée",
-      "2028",
-      "預計",
-      "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
-      ""
+      "TBA",
+      "2027 或 2028 年",
+      "https://www.nobuhotels.com/hotel-collection/plaza-athenee-nobu-hotel-bangkok/",
+      "歷史建築活化"
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "AWC 年報",
+        "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=100"
+      ],
+      [
+        "Globlex 研究報告",
+        "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf#page=2"
+      ],
+      [
+        "AWC 開發簡報",
+        "https://hub.optiwise.io/storage/8/presentation/2026/20260514-awc-oppday-1q2026.pdf#page=23"
+      ]
+    ],
+    "progress": "Nobu 與 AWC 合作修復 East Asiatic Company 舊址。AWC 年報列 2027 年，Globlex 估計 2028 年，仍待核對後者所指的館址。",
     "risk": "",
-    "checked": "2026-12-12",
-    "adminDivision1": "曼谷"
+    "checked": "2026-12-16",
+    "adminDivision1": "曼谷",
+    "previousNames": [
+      "The Hotel Plaza Athénée Bangkok"
+    ]
   },
   {
     "row": [
@@ -1304,16 +1200,21 @@
       "曼谷",
       "Okura",
       "2028",
-      "預計",
-      "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
+      "約 230 間",
+      "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=103",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "大倉日航簽約公告",
+        "https://d3g2yh83to8qa2.cloudfront.net/wp-content/uploads/1/2025/01/07144645/Press-Release-Okura-Resort-Chiang-Mai-and-The-Okura-Prestige-Sukhumvit-Bangkok-EN.pdf"
+      ]
+    ],
+    "progress": "大倉日航將管理素坤逸路 38 巷、通羅站旁的新館，AWC 預計 2028 年開幕。",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-16",
     "adminDivision1": "曼谷"
   },
   {
@@ -1323,16 +1224,21 @@
       "清邁",
       "Okura",
       "2029",
-      "預計",
-      "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
+      "約 220 間",
+      "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=103",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "大倉日航簽約公告",
+        "https://d3g2yh83to8qa2.cloudfront.net/wp-content/uploads/1/2025/01/07144645/Press-Release-Okura-Resort-Chiang-Mai-and-The-Okura-Prestige-Sukhumvit-Bangkok-EN.pdf"
+      ]
+    ],
+    "progress": "原簽約時以 2028 年為目標，AWC 年報預計清邁度假村於 2029 年全面營運。",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-16",
     "adminDivision1": "清邁府"
   },
   {
@@ -1341,17 +1247,22 @@
       "泰國",
       "芭達雅",
       "Banyan Tree",
-      "2030",
-      "預計",
-      "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf",
+      "TBA",
+      "2029 或 2030 年",
+      "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=101",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "Globlex 研究報告",
+        "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf#page=2"
+      ]
+    ],
+    "progress": "AWC 與悅榕集團已簽管理合約，規劃約 80 間。開發商年報預估 2029 年，Globlex 估計 2030 年。",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-16",
     "adminDivision1": "春武里府"
   },
   {
@@ -1360,8 +1271,8 @@
       "泰國",
       "曼谷",
       "InterContinental",
-      "2030",
-      "媒體目標年，官方日期待確認",
+      "TBA",
+      "街區目標 2030 年 · 300 間",
       "https://www.assetworldcorp-th.com/en/newsroom/news-activities/1145/awc-and-ihg-hotels-and-resorts-sign-management-agreement-for-ruby-in-bangkok-bringing-the-first-ruby-hotel-in-thailand-and-asia-pacific",
       ""
     ],
@@ -1369,13 +1280,17 @@
     "profile": "",
     "links": [
       [
-        "Previous source",
-        "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf"
+        "AWC 街區規劃",
+        "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=100"
+      ],
+      [
+        "Globlex 研究報告",
+        "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf#page=2"
       ]
     ],
-    "progress": "2026-11 開發商AWC再次確認已簽訂管理合約",
+    "progress": "AWC 與 IHG 已簽約。洲際與金普頓同屬 Woeng Nakornkasem Yaowaraj 開發案。街區預計 2030 年開幕，單館日期待定。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "曼谷"
   },
   {
@@ -1385,16 +1300,16 @@
       "曼谷",
       "Luxury Collection",
       "2027",
-      "Q3 · 122間",
-      "https://www.marriott.com/marriott-brands/portfolio/openings",
+      "第 3 季 · 122 間",
+      "https://www.marriott.com/en-us/marriott-brands/portfolio/openings.mi",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [],
-    "progress": "",
+    "progress": "萬豪公布 Pathom House 預計於 2027 年第 3 季以豪華精選品牌開幕。",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-16",
     "adminDivision1": "曼谷"
   },
   {
@@ -1404,16 +1319,16 @@
       "峇里島",
       "Luxury Collection",
       "2027",
-      "未定",
+      "月份待定",
       "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [],
-    "progress": "",
+    "progress": "萬豪於 2026 年 12 月將金巴蘭的 KARV 列入 2027 年開幕名單。",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-16",
     "adminDivision1": "峇里省"
   },
   {
@@ -1423,16 +1338,21 @@
       "烏布",
       "JW Marriott",
       "2027",
-      "未定",
-      "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
+      "第 2 季 · 102 間",
+      "https://www.marriott.com/en-us/marriott-brands/portfolio/openings.mi",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "亞太新館公告",
+        "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html"
+      ]
+    ],
+    "progress": "萬豪已公布烏布 JW 萬豪預計開幕季度與房數。",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-16",
     "adminDivision1": "峇里省"
   },
   {
@@ -1442,7 +1362,7 @@
       "新加坡",
       "Vignette Collection",
       "2027",
-      "春季 · 326間（飯店官網）",
+      "春季 · 326 間",
       "https://www.thehari.com/singapore/the-hari-singapore-to-open-in-2027/",
       "品牌轉換"
     ],
@@ -1450,17 +1370,13 @@
     "profile": "",
     "links": [
       [
-        "Previous source",
-        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
-      ],
-      [
-        "IHG franchise announcement",
+        "IHG 合作公告",
         "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-and-harilela-group-announce-the-haris-three-hotels-will-join-luxury-collection-brand-vignette-collection"
       ]
     ],
-    "progress": "",
+    "progress": "The Hari 公布烏節路原假日酒店的改裝計畫，預計於 2027 年春季以新品牌迎賓。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "",
     "formerName": "Holiday Inn Singapore Orchard City Centre"
   },
@@ -1471,22 +1387,23 @@
       "峇里島 Taro",
       "Casa Tuya",
       "2027",
-      "7月 · 12棟別墅",
-      "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen",
+      "7 月 · 12 棟別墅",
+      "https://www.prnewswire.com/news-releases/casa-tuya-joins-relais--chateaux-ahead-of-july-2027-opening-in-bali-302963964.html",
       "獨立度假村"
     ],
-    "official": false,
-    "profile": "Relais & Châteaux 2026年12月新成員名單所列的獨立旅宿；規模與開幕日期見報導。業主、經營歷史及正式星級尚待查證。",
+    "official": true,
+    "profile": "Casa Tuya 由設計師兼攝影師 Christopher Katke 創立。度假村位於烏布北方的 Taro 村，十二棟獨立別墅採用峇里島傳統建築元素，各有私人泳池。",
     "links": [
       [
-        "情報來源",
-        "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen"
+        "聯盟新成員公告",
+        "https://www.relaischateaux.com/us/about/press-room/relais-and-chateaux-welcomes-16-new-members/"
       ]
     ],
-    "progress": "2026-12 產業媒體引述 Relais & Châteaux 公布之開幕月份",
+    "progress": "旅宿方已公布開幕月份，並宣布加入 Relais & Châteaux。",
     "risk": "",
-    "checked": "2026-12-13",
-    "adminDivision1": "峇里省"
+    "checked": "2026-12-16",
+    "adminDivision1": "峇里省",
+    "bookingStatus": "已開放預訂。"
   },
   {
     "row": [
@@ -1495,21 +1412,16 @@
       "拉達克 Nubra Valley",
       "Rignas",
       "2027",
-      "4月 · 16間",
-      "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen",
+      "4 月 · 16 間",
+      "https://www.relaischateaux.com/us/about/press-room/relais-and-chateaux-welcomes-16-new-members/",
       "獨立旅宿"
     ],
-    "official": false,
-    "profile": "Relais & Châteaux 2026年12月新成員名單所列的獨立旅宿；規模與開幕日期見報導。業主、經營歷史及正式星級尚待查證。",
-    "links": [
-      [
-        "情報來源",
-        "https://larevuedeshotels.com/en/relais-chateaux-welcomes-16-new-properties-korean-hanok-kyoto-onsen"
-      ]
-    ],
-    "progress": "2026-12 產業媒體引述 Relais & Châteaux 公布之開幕月份",
+    "official": true,
+    "profile": "Rignas 位於印度拉達克的努布拉河谷。旅宿沿山勢興建，運用在地石材與木料，客房設有面向山谷的大窗與私人陽台。",
+    "links": [],
+    "progress": "Relais & Châteaux 公布新成員名單，列明預定開幕月份及客房數。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "拉達克聯邦直轄區"
   },
   {
@@ -1519,16 +1431,21 @@
       "西安",
       "Upper House",
       "2028",
-      "目標年",
-      "https://www.swireproperties.com/en/portfolio/future-developments/other-future-developments/",
+      "品牌目標年",
+      "https://www.upperhouse.com/en/our-new-houses/",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "官方已列入未來開發計畫",
+    "links": [
+      [
+        "太古地產",
+        "https://www.swireproperties.com/en/portfolio/future-developments/other-future-developments/"
+      ]
+    ],
+    "progress": "Upper House 官網將西安館列入 2028 年開幕計畫。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "陝西省"
   },
   {
@@ -1538,16 +1455,16 @@
       "成都",
       "Regent",
       "2029",
-      "目標年",
+      "第 3 季",
       "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-expands-its-upper-luxury-presence-in-greater-china-with-the-signing-of-regent-chengdu",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [],
-    "progress": "官方已列入未來開發計畫",
+    "progress": "洲際酒店集團公布成都麗晶簽約，預計於 2029 年第 3 季開幕。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "四川省"
   },
   {
@@ -1557,16 +1474,16 @@
       "深圳",
       "Regent",
       "TBA",
-      "未定",
+      "開幕年待定",
       "https://www.ihgplc.com/en/news-and-media/news-releases/2022/ihg-partners-with-szba-ucd-to-bring-luxury-hotel-brand-regent-to-shenzhen-bay-area",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [],
-    "progress": "官方已列入未來開發計畫",
+    "progress": "洲際酒店集團於 2022 年簽約時曾以 2028 年為目標，後續時程待確認。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "廣東省"
   },
   {
@@ -1576,16 +1493,16 @@
       "杭州",
       "Rosewood",
       "TBA",
-      "140間",
+      "140 間",
       "https://www.rosewoodhotels.com/en/hangzhou",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [],
-    "progress": "官方已列入未來開發計畫",
+    "progress": "瑰麗官網列出杭州館規劃，140 間客房中含 17 間套房，開幕年待定。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "浙江省"
   },
   {
@@ -1595,16 +1512,16 @@
       "濟南",
       "Langham",
       "TBA",
-      "未定",
-      "https://www.langhamhotels.com/en/hotels/destination-listing",
+      "開幕年待定",
+      "https://www.langhamhotels.com/en/hotels/destination-listing/",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [],
-    "progress": "官方已列入未來開發計畫",
+    "progress": "朗廷官網列出濟南新館，尚未公布開幕日期。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "山東省"
   },
   {
@@ -1614,16 +1531,16 @@
       "寧波",
       "Langham",
       "TBA",
-      "未定",
-      "https://www.langhamhotels.com/en/hotels/destination-listing",
+      "開幕年待定",
+      "https://www.langhamhotels.com/en/hotels/destination-listing/",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [],
-    "progress": "官方已列入未來開發計畫",
+    "progress": "朗廷官網列出寧波新館，尚未公布開幕日期。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "浙江省"
   },
   {
@@ -1632,18 +1549,24 @@
       "泰國",
       "曼谷",
       "Langham",
-      "TBA",
-      "未定",
-      "https://www.langhamhotels.com/en/hotels/destination-listing",
+      "2026",
+      "12 月 20 日起可預訂入住",
+      "https://www.langhamhospitalitygroup.com/en/media/latest-news/taking-reservations-the-langham-custom-house-bangkok/",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "官方已列入未來開發計畫",
+    "links": [
+      [
+        "朗廷據點清單",
+        "https://www.langhamhotels.com/en/hotels/destination-listing/"
+      ]
+    ],
+    "progress": "朗廷開放預訂 2026 年 12 月 20 日起的住宿，共 75 間。實際開業日待確認。",
     "risk": "",
-    "checked": "2026-12-13",
-    "adminDivision1": "曼谷"
+    "checked": "2026-12-16",
+    "adminDivision1": "曼谷",
+    "outOfScope": true
   },
   {
     "row": [
@@ -1652,17 +1575,391 @@
       "日惹",
       "InterContinental",
       "2028",
-      "年底 · 246間",
+      "年底 · 246 間",
       "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-expands-luxury-and-lifestyle-portfolio-in-indonesia-with-signing-of-intercontinental-yogyakarta",
       "品牌轉換"
     ],
     "official": true,
     "profile": "既有度假村經全面翻修後加入洲際品牌。",
     "links": [],
-    "progress": "2026-12-09 IHG公布管理合約及翻修計畫",
+    "progress": "IHG 已簽署管理合約。度假村整修期間沿用原名，預計 2028 年底以洲際品牌重新開業。",
     "risk": "",
-    "checked": "2026-12-14",
+    "checked": "2026-12-16",
     "adminDivision1": "日惹特區",
     "formerName": "Mustika Yogyakarta Resort & Spa"
+  },
+  {
+    "row": [
+      "The Rawai Phuket, LXR Hotels & Resorts",
+      "泰國",
+      "普吉島",
+      "LXR Hotels & Resorts",
+      "2029",
+      "275 間",
+      "https://stories.hilton.com/apac/releases/hilton-to-add-nearly-4000-new-luxury-and-lifestyle-keys-across-south-east-asia",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "希爾頓東南亞發展公告列出普吉島南端的海濱度假村，預計 2029 年開幕。",
+    "risk": "",
+    "checked": "2026-12-16",
+    "adminDivision1": "普吉府"
+  },
+  {
+    "row": [
+      "JW Marriott Hotel Bangkok Ratchadapisek",
+      "泰國",
+      "曼谷",
+      "JW Marriott",
+      "2028",
+      "開發商換牌目標年",
+      "https://www.assetworldcorp-th.com/en/newsroom/news-activities/918/awc-and-marriott-international-to-launch-bangkok-s-first-and-largest-recreation-led-leisure-mice-destination-with-jw-marriott-at-jubilee-prestige-tower",
+      "品牌轉換"
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "換牌時程",
+        "https://hub.optiwise.io/storage/8/presentation/2026/20260514-awc-oppday-1q2026.pdf#page=26"
+      ],
+      [
+        "現行館名",
+        "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=86"
+      ]
+    ],
+    "progress": "AWC 與萬豪已簽約。飯店目前以 Jubilee Prestige 營運，開發商預計於 2028 年轉為 JW 萬豪。",
+    "risk": "",
+    "checked": "2026-12-16",
+    "adminDivision1": "曼谷",
+    "formerName": "Jubilee Prestige Hotel Ratchadapisek"
+  },
+  {
+    "row": [
+      "Kimpton Hua Hin Resort and Beach Club",
+      "泰國",
+      "華欣",
+      "Kimpton",
+      "2028",
+      "第 3 季 · 約 120 間",
+      "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=101",
+      "品牌轉換"
+    ],
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "原海濱度假村將改為金普頓。AWC 因鄰近王宮調整設計及工期，預計 2028 年第 3 季營運。",
+    "risk": "",
+    "checked": "2026-12-16",
+    "adminDivision1": "巴蜀府",
+    "formerName": "The Imperial Beach Resort Hotel"
+  },
+  {
+    "row": [
+      "Kimpton Bangkok Chinatown",
+      "泰國",
+      "曼谷",
+      "Kimpton",
+      "TBA",
+      "街區目標 2030 年 · 逾 110 間",
+      "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=100",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "管理合約近況",
+        "https://www.assetworldcorp-th.com/en/newsroom/news-activities/1145/awc-and-ihg-hotels-and-resorts-sign-management-agreement-for-ruby-in-bangkok-bringing-the-first-ruby-hotel-in-thailand-and-asia-pacific"
+      ],
+      [
+        "Globlex 研究報告",
+        "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf#page=2"
+      ]
+    ],
+    "progress": "AWC 與 IHG 已簽約。洲際與金普頓同屬 Woeng Nakornkasem Yaowaraj 開發案。街區預計 2030 年開幕，單館日期待定。",
+    "risk": "",
+    "checked": "2026-12-16",
+    "adminDivision1": "曼谷"
+  },
+  {
+    "row": [
+      "Kimpton Phang Nga Natai Beach",
+      "泰國",
+      "納泰海灘",
+      "Kimpton",
+      "2028",
+      "150 間",
+      "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-brings-kimpton-to-phang-nga-expanding-luxury-and-lifestyle-footprint-in-thailand",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "IHG 宣布金普頓進駐泰國攀牙府，海濱度假村規劃客房、套房與別墅。",
+    "risk": "",
+    "checked": "2026-12-16",
+    "adminDivision1": "攀牙府"
+  },
+  {
+    "row": [
+      "Kimpton Pattaya",
+      "泰國",
+      "芭達雅",
+      "Kimpton",
+      "TBA",
+      "開幕年待定",
+      "https://www.ihg.com/kimptonhotels/content/us/en/stay/asia-destinations.html",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "AWC 簽約公告",
+        "https://www.assetworldcorp-th.com/en/newsroom/news-activities/596/awc-and-ihg-sign-hotel-management-agreement-for-kimpton-pattaya-as-part-of-the-aquatique-to-strengthen-pattaya-as-a-global-beachfront-destination"
+      ]
+    ],
+    "progress": "品牌仍列為籌備中。2023 年簽約公告原訂 2028 年，尚待開發商更新單館時程。",
+    "risk": "",
+    "checked": "2026-12-16",
+    "adminDivision1": "春武里府"
+  },
+  {
+    "row": [
+      "InterContinental Chiang Rai Golden Triangle Resort",
+      "泰國",
+      "金三角",
+      "InterContinental",
+      "TBA",
+      "約 64 棟別墅",
+      "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=102",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "IHG 簽約公告",
+        "https://www.ihgplc.com/en/news-and-media/news-releases/2023/ihg-and-awc-grow-partnership-to-create-luxury-destination-resort-experiences-in-chiang-rai"
+      ]
+    ],
+    "progress": "AWC 在原度假村基地規劃兩館，洲際採蘭納建築形式。原訂 2025 年的時程待更新。",
+    "risk": "",
+    "checked": "2026-12-16",
+    "adminDivision1": "清萊府"
+  },
+  {
+    "row": [
+      "Kimpton Chiang Rai Golden Triangle",
+      "泰國",
+      "金三角",
+      "Kimpton",
+      "TBA",
+      "約 68 間套房",
+      "https://www.ihgplc.com/en/news-and-media/news-releases/2023/ihg-and-awc-grow-partnership-to-create-luxury-destination-resort-experiences-in-chiang-rai",
+      "品牌轉換"
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "AWC 年報",
+        "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=102"
+      ]
+    ],
+    "progress": "IHG 宣布由既有度假村改裝為金普頓。AWC 年報仍列為開發中，開幕日期待定。",
+    "risk": "",
+    "checked": "2026-12-16",
+    "adminDivision1": "清萊府",
+    "formerName": "The Imperial Golden Triangle Resort"
+  },
+  {
+    "row": [
+      "River Garden, Bangkok (proposed Plaza Athénée)",
+      "泰國",
+      "曼谷",
+      "Plaza Athénée",
+      "2028",
+      "暫名 · 146 間",
+      "https://www.assetworldcorp-th.com/en/newsroom/news-activities/1119/awc-expands-awc-riverside-journey-with-thb-29-billion-new-luxury-destination-in-one-of-the-most-prime-locations-along-the-chao-phraya-river",
+      "既有建物改建"
+    ],
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "AWC 規劃將 River Garden 改建為 18 層的奢華飯店，擬採 Plaza Athénée 品牌，最終館名待定。",
+    "risk": "",
+    "checked": "2026-12-16",
+    "adminDivision1": "曼谷"
+  },
+  {
+    "row": [
+      "LXR Hotels & Resorts, Da Nang",
+      "越南",
+      "峴港",
+      "LXR Hotels & Resorts",
+      "2028",
+      "暫名 · 80 間",
+      "https://stories.hilton.com/apac/releases/hilton-to-add-nearly-4000-new-luxury-and-lifestyle-keys-across-south-east-asia",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "希爾頓宣布在峴港韓江的 Đảo Xanh 島規劃越南首間 LXR，預計 2028 年開幕。",
+    "risk": "",
+    "checked": "2026-12-16",
+    "adminDivision1": "峴港市"
+  },
+  {
+    "row": [
+      "Conrad Hoi An",
+      "越南",
+      "會安",
+      "Conrad",
+      "2030",
+      "120 間",
+      "https://stories.hilton.com/apac/releases/hilton-to-add-nearly-4000-new-luxury-and-lifestyle-keys-across-south-east-asia",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "希爾頓預計 2030 年於會安附近海岸開設康萊德度假村。",
+    "risk": "",
+    "checked": "2026-12-16",
+    "adminDivision1": "峴港市"
+  },
+  {
+    "row": [
+      "LUX* On The Bund, Shanghai",
+      "中國大陸",
+      "上海",
+      "LUX*",
+      "2027",
+      "月份待定",
+      "https://www.luxresorts.com/about-us",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "LUX* 公布上海外灘新館，預計於 2027 年開幕。",
+    "risk": "",
+    "checked": "2026-12-16",
+    "adminDivision1": "上海市"
+  },
+  {
+    "row": [
+      "LUX* Shaoguan, Guangdong",
+      "中國大陸",
+      "韶關",
+      "LUX*",
+      "2028",
+      "月份待定",
+      "https://www.luxresorts.com/about-us",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "LUX* 規劃在廣東韶關南華寺與曹溪附近開設新館，目標於 2028 年開幕。",
+    "risk": "",
+    "checked": "2026-12-16",
+    "adminDivision1": "廣東省"
+  },
+  {
+    "row": [
+      "LUX* Guangzhou",
+      "中國大陸",
+      "廣州",
+      "LUX*",
+      "2028",
+      "月份待定",
+      "https://www.luxresorts.com/about-us",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "廣州雙塔開發案分別設置城市度假村與品牌住宅，飯店目標為 2028 年開幕。",
+    "risk": "",
+    "checked": "2026-12-16",
+    "adminDivision1": "廣東省"
+  },
+  {
+    "row": [
+      "LUX* Mount Tiantai",
+      "中國大陸",
+      "天台山",
+      "LUX*",
+      "2028",
+      "月份待定",
+      "https://www.luxresorts.com/about-us",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "地點資料",
+        "https://farrluxurytravel.com/hotels/lux-mount-tiantai/"
+      ]
+    ],
+    "progress": "LUX* 已將天台山新館列入 2028 年開幕名單。",
+    "risk": "",
+    "checked": "2026-12-16",
+    "adminDivision1": "浙江省"
+  },
+  {
+    "row": [
+      "Sofitel Legend Wuxi",
+      "中國大陸",
+      "無錫",
+      "Sofitel Legend",
+      "2028",
+      "67 間",
+      "https://assets.group.accor.com/yrj0orc8tx24/2jHqLiFwwLrtkawBl5FNpm/879eb960b3b929179547fdc4a46f1284/Sofitel_Development_Brochure.pdf#page=15",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "雅高中國發展公告",
+        "https://press.accor.com/accor-accelerates-ambitions-in-china-a-key-engine-for-growth-and-travel-innovation/?lang=eng"
+      ]
+    ],
+    "progress": "雅高在 2026 年第 1 季品牌開發手冊中公布無錫館的房數與目標開幕年。",
+    "risk": "",
+    "checked": "2026-12-16",
+    "adminDivision1": "江蘇省"
+  },
+  {
+    "row": [
+      "Sofitel Legend Sukh Bagh Jaipur",
+      "印度",
+      "齋浦爾",
+      "Sofitel Legend",
+      "2029",
+      "301 間",
+      "https://assets.group.accor.com/yrj0orc8tx24/2jHqLiFwwLrtkawBl5FNpm/879eb960b3b929179547fdc4a46f1284/Sofitel_Development_Brochure.pdf#page=15",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "原簽約公告",
+        "https://press.accor.com/accor-will-bring-luxury-hospitality-to-both-city-and-country-in-the-culturally-rich-region-of-rajasthan/?lang=eng"
+      ]
+    ],
+    "progress": "雅高簽約時預計 2028 年底開幕，2026 年第 1 季開發手冊已將目標改為 2029 年。",
+    "risk": "",
+    "checked": "2026-12-16",
+    "adminDivision1": "拉賈斯坦邦"
   }
 ]
