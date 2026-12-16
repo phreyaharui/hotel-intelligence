@@ -5,7 +5,7 @@ const src=fs.readFileSync('brands.js','utf8');
 const ctx=vm.createContext({document,Option:class{},fetch:async()=>({ok:true,json:async()=>JSON.parse(fs.readFileSync('data/brands.json','utf8'))})});
 vm.runInContext(src,ctx);
 setImmediate(()=>{
- const {groups,categories,brandMarket,brandDetails,render,verifiedSegments}=vm.runInContext('({groups,categories,brandMarket,brandDetails,render,verifiedSegments})',ctx);
+ const {groups,categories,brandMarket,brandDetails,render,verifiedSegments,profiles}=vm.runInContext('({groups,categories,brandMarket,brandDetails,render,verifiedSegments,profiles})',ctx);
  const all=groups.flatMap(g=>g.brands);
  assert(all.length>0);
  let total=0;
@@ -33,7 +33,7 @@ setImmediate(()=>{
   const b=all.find(x=>x.name===name);assert.equal(brandMarket(b).key,key,name);
   els.brandSearch.value=name;render();assert(els.brandResults.innerHTML.includes(':brand:'+b.id+'"'),name);
  }
- for(const name of ['Andaz','Destination by Hyatt','The Unbound Collection by Hyatt','Thompson Hotels','Noted Collection','Series by Marriott','Colbert Collection','NH','Park Inn by Radisson','Park Plaza','Radisson RED','Homm']){
+ for(const name of ['Apartments by Marriott Bonvoy','Andaz','Destination by Hyatt','The Unbound Collection by Hyatt','Thompson Hotels','Noted Collection','Series by Marriott','Colbert Collection','NH','Park Inn by Radisson','Park Plaza','Radisson RED','Homm']){
   const b=all.find(x=>x.name===name);
   assert.equal(brandMarket(b).key,'multi',name);
   assert.match(brandDetails(b,'test'),/品牌市場定位<\/strong><span>[^<]+至[^<]+（官方定位）/,name);
@@ -43,5 +43,16 @@ setImmediate(()=>{
   assert(html.includes('未換算級距'),b.name);
   assert(!html.includes('未換算級距（本站編輯分類）'),b.name);
  }
+ for(const [id,[name,label,url,kind]] of Object.entries(profiles)){
+  const b=all.find(x=>x.id===id);
+  assert.equal(b?.name,name);
+  const card=brandDetails(b,'test');
+  assert(card.includes(label)&&card.includes(url),name);
+  assert.equal(brandMarket(b).key,({rank:'portfolio',type:'other',club:'club',luxury:'luxury'})[kind],name);
+  if(kind==='luxury')assert(card.includes('本站編輯分類'),name);
+  els.brandSearch.value=label;render();
+  assert(els.brandResults.innerHTML.includes(':brand:'+id+'"'),name);
+ }
+ assert.equal(brandMarket(all.find(b=>b.name==='Rixos')).key,'luxury');
  console.log('Passed:',all.length,'records,',total,'filterable');
 });
