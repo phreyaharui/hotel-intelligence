@@ -13,9 +13,9 @@
     "official": true,
     "profile": "",
     "links": [],
-    "progress": "",
+    "progress": "四季將麥地那館列為年中開幕，館址鄰近先知清真寺與 Rawdah 入口。",
     "risk": "",
-    "checked": "2026-12-11",
+    "checked": "2026-12-16",
     "adminDivision1": "麥地那省"
   },
   {
@@ -32,9 +32,9 @@
     "official": true,
     "profile": "",
     "links": [],
-    "progress": "",
+    "progress": "四季在吉達濱海大道的飯店與私人住宅共同開發，開幕名錄列 2027 年底。住宅未另計。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "麥加省"
   },
   {
@@ -44,16 +44,21 @@
       "Diriyah",
       "Four Seasons",
       "2028",
-      "未定",
+      "品牌目標",
       "https://www.fourseasons.com/newopenings/",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "德拉伊耶開發公司",
+        "https://www.diriyahcompany.sa/en/hospitality"
+      ]
+    ],
+    "progress": "四季開幕名錄列 2028 年。開發商將這間飯店列入德拉伊耶的文化街區計畫。",
     "risk": "",
-    "checked": "2026-12-11",
+    "checked": "2026-12-16",
     "adminDivision1": "利雅德省"
   },
   {
@@ -63,16 +68,16 @@
       "Sindalah",
       "Four Seasons",
       "2028",
-      "未定",
+      "品牌目標",
       "https://www.fourseasons.com/newopenings/",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [],
-    "progress": "",
+    "progress": "四季仍將 Sindalah 島度假村列於 2028 年，尚待單館公布實際迎賓日。",
     "risk": "",
-    "checked": "2026-12-11",
+    "checked": "2026-12-16",
     "adminDivision1": "塔布克省"
   },
   {
@@ -82,17 +87,38 @@
       "Ajman",
       "Four Seasons",
       "2028",
-      "未定",
+      "換牌重開",
       "https://www.fourseasons.com/newopenings/",
-      ""
+      "品牌轉換"
     ],
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
-    "risk": "",
-    "checked": "2026-12-11",
-    "adminDivision1": "阿治曼酋長國"
+    "links": [
+      [
+        "業主與前身",
+        "https://alzorahcity.com/storage/334/Al-Zorah-Beach-Resort%2C-Krystel-Irani%27s-Appointment-%28EN%29%5B43%5D-%282%29.pdf#page=2"
+      ],
+      [
+        "四季原簽約公告",
+        "https://press.fourseasons.com/content/fourseasons_pressroom/printView.html?pageToPrint=%2Fcontent%2Ffourseasons_pressroom%2Fen%2Fnews%2Fcorporate%2F2025%2Fnew_four_seasons_in__349271810"
+      ],
+      [
+        "Oberoi 原館公告",
+        "https://www.oberoihotels.com/media-press-releases/the-oberoi-group-announces-the-opening-of-the-oberoi-beach-resort-al-zorah/"
+      ],
+      [
+        "中間館名",
+        "https://me.eventfaqs.com/former-oberoi-beach-resort-reopens-as-al-zorah-beach-resort-in-ajman/"
+      ]
+    ],
+    "progress": "前身 The Oberoi Beach Resort, Al Zorah，後以 Al Zorah Beach Resort 營運。四季已把原訂 2026 年的重開目標改至 2028 年。",
+    "risk": "DELAYED",
+    "checked": "2026-12-16",
+    "adminDivision1": "阿治曼酋長國",
+    "formerName": "Al Zorah Beach Resort",
+    "previousNames": [
+      "The Oberoi Beach Resort, Al Zorah"
+    ]
   },
   {
     "row": [
@@ -101,16 +127,16 @@
       "Ras Al Khaimah",
       "Four Seasons",
       "2030",
-      "未定",
+      "品牌目標",
       "https://www.fourseasons.com/newopenings/",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [],
-    "progress": "",
+    "progress": "四季在 Mina 開發臨海度假村與私人住宅，僅計入飯店，品牌列 2030 年。",
     "risk": "",
-    "checked": "2026-12-11",
+    "checked": "2026-12-16",
     "adminDivision1": "哈伊馬角酋長國"
   },
   {
@@ -120,21 +146,16 @@
       "吉達",
       "Regent",
       "2027",
-      "冬季 · 182間",
+      "冬季 · 182 間",
       "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-prepares-for-a-landmark-year-of-regent-and-six-senses-openings",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://thenewgrand.com/most-anticipated/2027/"
-      ]
-    ],
-    "progress": "2026-12-01 IHG確認2027開幕計畫",
+    "links": [],
+    "progress": "IHG 12 月 1 日公告確認吉達濱海大道的麗晶酒店，182 間客房中含 5 間頂樓套房。",
     "risk": "",
-    "checked": "2026-12-14",
+    "checked": "2026-12-16",
     "adminDivision1": "麥加省"
   },
   {
@@ -144,16 +165,21 @@
       "Diriyah",
       "1 Hotels",
       "2027",
-      "未定",
-      "https://thenewgrand.com/most-anticipated/2027/",
+      "品牌目標",
+      "https://www.1hotels.com/sprouting-soon",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "開發工程公告",
+        "https://www.diriyahcompany.sa/en/news/diriyah-company-launches-future-focused-media-and-innovation-district"
+      ]
+    ],
+    "progress": "1 Hotels 開發名錄列 2027 年。開發商公布 325 間客房及品牌首度進駐當地的計畫。",
     "risk": "",
-    "checked": "2026-12-11",
+    "checked": "2026-12-16",
     "adminDivision1": "利雅德省"
   },
   {
@@ -162,42 +188,50 @@
       "沙烏地阿拉伯",
       "Diriyah",
       "Address",
-      "2028",
-      "未定",
-      "https://www.diriyah.sa/en/news/plethora-of-world-renowned-hotels-come-to-diriyah",
+      "TBA",
+      "年份待確認",
+      "https://www.diriyahcompany.sa/en/hospitality",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [
       [
-        "Previous source",
+        "早期報導",
         "https://thenewgrand.com/most-anticipated/2028/"
       ]
     ],
-    "progress": "開發商確認品牌簽約；原開幕目標年仍待重新確認",
+    "progress": "開發商列入北部文化區，尚未列明開幕年。原 2028 年為媒體預估。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "利雅德省"
   },
   {
     "row": [
-      "Baccarat Hotel Dubai",
+      "Baccarat Hotel & Residences Dubai",
       "阿聯酋",
       "杜拜",
       "Baccarat",
-      "TBA",
-      "未定",
-      "https://www.privata.travel/privatalist/the-openings-list-2026-2028",
+      "2027",
+      "開發商目標",
+      "https://www.h-h.ae/development/baccarat-hotel-residences",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "品牌名錄",
+        "https://www.baccarathotels.com/hotels-residences"
+      ]
+    ],
+    "progress": "H&H 將杜拜市中心的 Baccarat 飯店與住宅案列於 2027 年，飯店品牌已公布目的地。",
     "risk": "",
-    "checked": "2026-12-11",
-    "adminDivision1": "杜拜酋長國"
+    "checked": "2026-12-16",
+    "adminDivision1": "杜拜酋長國",
+    "previousNames": [
+      "Baccarat Hotel Dubai"
+    ]
   },
   {
     "row": [
@@ -206,21 +240,25 @@
       "Diriyah",
       "Rosewood",
       "TBA",
-      "未定",
-      "https://www.diriyah.sa/en/news/plethora-of-world-renowned-hotels-come-to-diriyah",
+      "最新時程待確認",
+      "https://www.rosewoodhotels.com/content/dam/rosewoodhotels/brand/en/document/250107_RHR_Factsheet%20EN%20%281%29.pdf#page=4",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [
       [
-        "Previous source",
-        "https://www.privata.travel/privatalist/the-openings-list-2026-2028"
+        "開發商動土消息",
+        "https://www.diriyahcompany.sa/en/news/diriyah-luxury-hotels"
+      ],
+      [
+        "德拉伊耶開發公司",
+        "https://www.diriyahcompany.sa/en/hospitality"
       ]
     ],
-    "progress": "開發商確認品牌簽約；原開幕目標年仍待重新確認",
+    "progress": "瑰麗 2025 年資料表曾列 2027 年。德拉伊耶簽約資料可證明計畫，近期名錄未能核實年份。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "利雅德省"
   },
   {
@@ -229,17 +267,22 @@
       "沙烏地阿拉伯",
       "Diriyah",
       "Six Senses",
-      "2027",
-      "年底",
-      "https://theluxuryofattention.com/luxury-hotel-openings/",
+      "2028",
+      "品牌現行目標",
+      "https://www.sixsenses.com/en/new-openings/wadi-safar/",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "德拉伊耶開發公司",
+        "https://www.diriyahcompany.sa/en/hospitality"
+      ]
+    ],
+    "progress": "六善單館內文及新館名錄均列 2028 年，舊頁面標題仍留有 2027 年。",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-16",
     "adminDivision1": "利雅德省"
   },
   {
@@ -248,42 +291,50 @@
       "沙烏地阿拉伯",
       "Wadi Safar",
       "Aman",
-      "2027",
-      "未定",
-      "https://theluxuryofattention.com/luxury-hotel-openings/",
-      ""
-    ],
-    "official": false,
-    "profile": "",
-    "links": [],
-    "progress": "",
-    "risk": "",
-    "checked": "2026-12-12",
-    "adminDivision1": "利雅德省"
-  },
-  {
-    "row": [
-      "Baccarat Hotel & Residences Diriyah",
-      "沙烏地阿拉伯",
-      "Diriyah",
-      "Baccarat",
-      "2027",
-      "未定",
-      "https://www.diriyah.sa/en/news/plethora-of-world-renowned-hotels-come-to-diriyah",
+      "TBA",
+      "年份待確認",
+      "https://www.aman.com/resorts/amansamar",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [
       [
-        "Previous source",
-        "https://theluxuryofattention.com/luxury-hotel-openings/"
+        "德拉伊耶開發公司",
+        "https://www.diriyahcompany.sa/en/hospitality"
       ]
     ],
-    "progress": "開發商確認品牌簽約；原開幕目標年仍待重新確認",
+    "progress": "安縵與開發商已公布 Wadi Safar 的度假村及品牌住宅，單館頁尚未列明開幕年。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "利雅德省"
+  },
+  {
+    "row": [
+      "Baccarat Hotel Diriyah",
+      "沙烏地阿拉伯",
+      "Diriyah",
+      "Baccarat",
+      "TBA",
+      "年份待確認",
+      "https://www.baccarathotels.com/hotels-residences",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "德拉伊耶開發公司",
+        "https://www.diriyahcompany.sa/en/hospitality"
+      ]
+    ],
+    "progress": "品牌將德拉伊耶列為即將開幕，開發商確認館址在 Diriyah Square，未列開幕日。",
+    "risk": "",
+    "checked": "2026-12-16",
+    "adminDivision1": "利雅德省",
+    "previousNames": [
+      "Baccarat Hotel & Residences Diriyah"
+    ]
   },
   {
     "row": [
@@ -291,32 +342,32 @@
       "沙烏地阿拉伯",
       "Diriyah",
       "Capella",
-      "2027",
-      "未定",
-      "https://www.diriyah.sa/en/news/plethora-of-world-renowned-hotels-come-to-diriyah",
+      "TBA",
+      "年份待確認",
+      "https://capellahotels.com/en/capella-diriyah",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [
       [
-        "Previous source",
-        "https://theluxuryofattention.com/luxury-hotel-openings/"
+        "德拉伊耶開發公司",
+        "https://www.diriyahcompany.sa/en/hospitality"
       ]
     ],
-    "progress": "開發商確認品牌簽約；原開幕目標年仍待重新確認",
+    "progress": "嘉佩樂已公開單館計畫，開發商列在北部文化區，尚未公布可採用的開幕年。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "利雅德省"
   },
   {
     "row": [
-      "Corinthia Diriyah Gate",
+      "Corinthia Diriyah",
       "沙烏地阿拉伯",
       "Diriyah",
       "Corinthia",
       "2027",
-      "未定",
+      "品牌目標",
       "https://www.corinthia.com/en-gb/development/our-portfolio/",
       ""
     ],
@@ -324,14 +375,17 @@
     "profile": "",
     "links": [
       [
-        "Previous source",
-        "https://theluxuryofattention.com/luxury-hotel-openings/"
+        "德拉伊耶開發公司",
+        "https://www.diriyahcompany.sa/en/hospitality"
       ]
     ],
-    "progress": "品牌現行開發名單確認2027年，位於Diriyah Gate",
+    "progress": "Corinthia 開發名錄將利雅德案列在 2027 年，開發商確認位在德拉伊耶。",
     "risk": "",
-    "checked": "2026-12-13",
-    "adminDivision1": "利雅德省"
+    "checked": "2026-12-16",
+    "adminDivision1": "利雅德省",
+    "previousNames": [
+      "Corinthia Diriyah Gate"
+    ]
   },
   {
     "row": [
@@ -339,22 +393,26 @@
       "沙烏地阿拉伯",
       "Trojena",
       "Chedi",
-      "2028",
-      "未定",
-      "https://theluxuryofattention.com/luxury-hotel-openings/",
+      "2030",
+      "133 間 · 另有 34 戶住宅",
+      "https://www.chedihotels.com/destinations/",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
     "links": [
+      [
+        "品牌原公告",
+        "https://www.ghmhotels.com/en/news/neom-hotel-development-selects-ghm-as-its-second-partner-with-the-signing-of-the-chedi-trojena/"
+      ],
       [
         "區域工程合約更新",
         "https://www.webuildgroup.com/en/media/press-releases/update-trojena-contract-saudi-arabia-neom/"
       ]
     ],
-    "progress": "2026-03 NEOM終止部分Trojena大型工程合約，飯店個別進度及原2028目標待確認",
+    "progress": "Chedi 最新名錄列 2030 年。Trojena 部分工程合約已終止，但尚無此館被取消的公告。",
     "risk": "UNKNOWN",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "塔布克省"
   },
   {
@@ -364,16 +422,16 @@
       "Soudah",
       "Chedi",
       "2030",
-      "未定",
-      "https://theluxuryofattention.com/luxury-hotel-openings/",
+      "76 間",
+      "https://www.chedihotels.com/destinations/",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
     "links": [],
-    "progress": "",
+    "progress": "Chedi 品牌名錄將阿西爾省 Soudah Peaks 的飯店列在 2030 年，共 76 間。",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-16",
     "adminDivision1": "阿西爾省"
   },
   {
@@ -383,21 +441,25 @@
       "Wadi Safar",
       "Oberoi",
       "2027",
-      "Q1（媒體預估）",
-      "https://www.oberoihotels.com/hotels-in-wadisafar-sukoonvilas-resort/",
+      "第 1 季",
+      "https://www.oberoihotels.com/media-press-releases/oberoi-hotels-resorts-presents-a-first-glimpse-of-the-oberoi-sukoonvilas-wadi-safar/",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [
       [
-        "Previous source",
-        "https://thenewgrand.com/hotels/"
+        "品牌單館頁",
+        "https://www.oberoihotels.com/hotels-in-wadisafar-sukoonvilas-resort/"
+      ],
+      [
+        "德拉伊耶開發公司",
+        "https://www.diriyahcompany.sa/en/hospitality"
       ]
     ],
-    "progress": "",
+    "progress": "Oberoi 於 2026 年 9 月 28 日公告，目標在 2027 年第 1 季迎賓，預計為 Wadi Safar 首家開幕的飯店。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "利雅德省"
   },
   {
@@ -407,21 +469,16 @@
       "Jaumur",
       "Andaz",
       "2027",
-      "未定",
+      "225 間 · 原簽約目標",
       "https://newsroom.hyatt.com/2024-09-30-Hyatt-Announces-Plans-for-Two-Hotels-in-Magna%2C-NEOMs-Luxury-Coastal-Destination",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://thenewgrand.com/hotels/"
-      ]
-    ],
-    "progress": "2024正式簽約；NEOM整體調整後，原2027目標待確認",
+    "links": [],
+    "progress": "凱悅 2024 年簽約公告將 Jaumur 的兩館列為 2027 年開幕，合計 350 間。尚未查到更新的單館時程。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "塔布克省"
   },
   {
@@ -431,7 +488,7 @@
       "AMAALA",
       "Clinique La Prairie",
       "2027",
-      "未定",
+      "開發商目標",
       "https://www.redseaglobal.com/en/portfolio/amaala/",
       ""
     ],
@@ -439,13 +496,17 @@
     "profile": "",
     "links": [
       [
-        "Previous source",
-        "https://thenewgrand.com/hotels/"
+        "品牌計畫",
+        "https://cliniquelaprairie.com/about-clp/blog/announcing-clinique-la-prairie-health-resort-amaala/"
+      ],
+      [
+        "度假村介紹",
+        "https://www.amaala.com/en/resorts/clinique-la-prairie-health-resort-amaala"
       ]
     ],
-    "progress": "開發商確認2027年開幕",
+    "progress": "開發商已區分 AMAALA 各飯店的開業日期。Clinique La Prairie 仍列 2027 年。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "塔布克省"
   },
   {
@@ -455,21 +516,16 @@
       "Madinaty",
       "Four Seasons",
       "2027",
-      "未定",
+      "品牌目標",
       "https://www.fourseasons.com/newopenings/",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://thenewgrand.com/hotels/"
-      ]
-    ],
-    "progress": "",
+    "links": [],
+    "progress": "四季將 Madinaty 新館列為 2027 年開幕，飯店及同案私人住宅合計一案。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "開羅省"
   },
   {
@@ -479,21 +535,16 @@
       "Luxor",
       "Four Seasons",
       "2027",
-      "未定",
+      "品牌目標",
       "https://www.fourseasons.com/newopenings/",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://thenewgrand.com/hotels/"
-      ]
-    ],
-    "progress": "",
+    "links": [],
+    "progress": "新館位於盧克索，可眺望尼羅河及帝王谷，與 Winter Palace 的翻修換牌案分開追蹤。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "盧克索省"
   },
   {
@@ -503,18 +554,23 @@
       "Luxor",
       "Mandarin Oriental",
       "2027",
-      "7月",
+      "7 月 · 修復重開",
       "https://press.mandarinoriental.com/mo-luxor-aswan-nile-cruise/?lang=eng",
       "品牌轉換"
     ],
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "雅高原館名錄",
+        "https://sofitel.accor.com/content/dam/brands/sof/global-marketing/brand-identity/offers-2026/inspired-escapes/2601_mkt_0058.pdf#page=3"
+      ]
+    ],
+    "progress": "文華東方計畫完成 Winter Palace 全館修復後，於 2027 年 7 月重新開業。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "盧克索省",
-    "formerName": "Winter Palace Luxor"
+    "formerName": "Sofitel Winter Palace Luxor"
   },
   {
     "row": [
@@ -523,18 +579,23 @@
       "Aswan",
       "Mandarin Oriental",
       "2027",
-      "7月全面翻修完成",
+      "7 月 · 全館翻修目標",
       "https://press.mandarinoriental.com/mo-luxor-aswan-nile-cruise/?lang=eng",
       "品牌轉換"
     ],
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "官方宣布2026年5月接手管理，歷史主樓維持營運，Nile Wing 翻修",
+    "links": [
+      [
+        "雅高原館名錄",
+        "https://sofitel.accor.com/content/dam/brands/sof/global-marketing/brand-identity/offers-2026/inspired-escapes/2601_mkt_0058.pdf#page=3"
+      ]
+    ],
+    "progress": "文華東方自 2026 年 5 月接手管理。歷史主樓在 Nile Wing 翻修期間繼續接客，2027 年 7 月指全館完成翻修。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "阿斯旺省",
-    "formerName": "Old Cataract Aswan"
+    "formerName": "Sofitel Legend Old Cataract Aswan"
   },
   {
     "row": [
@@ -543,21 +604,16 @@
       "Jaumur",
       "Park Hyatt",
       "2027",
-      "未定",
+      "125 間 · 原簽約目標",
       "https://newsroom.hyatt.com/2024-09-30-Hyatt-Announces-Plans-for-Two-Hotels-in-Magna%2C-NEOMs-Luxury-Coastal-Destination",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://thenewgrand.com/hotels/"
-      ]
-    ],
-    "progress": "2024正式簽約；NEOM整體調整後，原2027目標待確認",
+    "links": [],
+    "progress": "凱悅 2024 年簽約公告將 Jaumur 的兩館列為 2027 年開幕，合計 350 間。尚未查到更新的單館時程。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "塔布克省"
   },
   {
@@ -567,16 +623,21 @@
       "Muscat",
       "Okura",
       "2027",
-      "未定",
-      "https://thenewgrand.com/hotels/",
+      "150 間 · 原簽約目標",
+      "https://okura.com/press/20221205-the-okura-resort-muscat-to-open-in-2027/",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "大倉集團新聞室",
+        "https://okura.com/press-room/press-release/"
+      ]
+    ],
+    "progress": "大倉於 2022 年 12 月公布面向 Al Mouj Golf 的度假飯店計畫，原訂 2027 年，後續施工與迎賓日期待更新。",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-16",
     "adminDivision1": "馬斯喀特省"
   },
   {
@@ -586,21 +647,16 @@
       "Khaudum National Park",
       "Vestige Collection",
       "2027",
-      "3月15日 · 6間套房",
-      "https://jameshenri.com/hotels/openings/",
-      "Luxury Lodge"
+      "3 月 15 日 · 6 間套房",
+      "https://vestigecollection.com/xaudum/",
+      "奢華野生動物旅宿"
     ],
-    "official": false,
+    "official": true,
     "profile": "Vestige Collection 旗下小型自然度假旅宿，位於卡拉哈里沙丘地區；正式星級及業主待查證。",
-    "links": [
-      [
-        "情報來源",
-        "https://jameshenri.com/hotels/openings/"
-      ]
-    ],
-    "progress": "",
+    "links": [],
+    "progress": "Vestige 公布在 Khaudum 國家公園設置六間套房的野生動物旅宿，官網列明迎賓日期。",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-16",
     "adminDivision1": "東卡萬戈區"
   },
   {
@@ -618,17 +674,17 @@
     "profile": "",
     "links": [
       [
-        "Project architect",
+        "建築團隊",
         "https://www.moma.design/projects/four-seasons-zanzibar"
       ],
       [
-        "Administrative division",
+        "行政區",
         "https://gadm.org/maps/TZA/zanzibarsouthandcentral/kati_3.html"
       ]
     ],
-    "progress": "",
+    "progress": "四季將桑給巴爾東岸度假村列於 2027 年底，為品牌在坦尚尼亞的第二處據點。",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-16",
     "adminDivision1": "桑給巴爾中南區"
   },
   {
@@ -638,16 +694,21 @@
       "Diriyah",
       "Raffles",
       "2027",
-      "未定",
+      "品牌目標",
       "https://www.raffles.com/opening-soon/",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "德拉伊耶開發公司",
+        "https://www.diriyahcompany.sa/en/hospitality"
+      ]
+    ],
+    "progress": "萊佛士開幕名錄列 2027 年，開發商亦將此館列入下一批開幕名單。",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-16",
     "adminDivision1": "利雅德省"
   },
   {
@@ -655,18 +716,18 @@
       "Casa Alba Casablanca",
       "摩洛哥",
       "卡薩布蘭卡",
-      "LXR Hotels & Resorts",
+      "LXR",
       "2027",
-      "未定",
+      "品牌目標",
       "https://stories.hilton.com/emea/releases/hilton-luxury-sets-the-stage-for-2027",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [],
-    "progress": "",
+    "progress": "希爾頓將在卡薩布蘭卡 Triangle d’Or 街區引進 LXR。原址為 Les Arènes de Casablanca，並非舊飯店換牌。",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-16",
     "adminDivision1": "卡薩布蘭卡-塞塔特大區"
   },
   {
@@ -718,24 +779,32 @@
     "row": [
       "Musesenji River Camp",
       "尚比亞",
-      "Musesenji River",
+      "Lower Zambezi National Park",
       "Musesenji River Camp",
       "2027",
-      "4月1日 · 媒體預估",
-      "https://www.cntraveler.com/story/safari-openings-of-2027",
+      "4 月 1 日 · 5 頂帳篷",
+      "https://wetu.com/iBrochure/en/Information/444177/musesenji_river_camp/Why-Stay-Here",
       "精品野生動物營地"
     ],
     "official": false,
-    "profile": "",
+    "profile": "營地坐落在贊比西河與 Musesenji 河交會的半島，設有五頂奢華帳篷。旅客可由嚮導陪同，安排步行、搭船或乘車觀察野生動物。",
     "links": [
       [
-        "Additional timing source",
-        "https://anemoialuxurytravel.com/new-safari-lodges-2027/"
+        "業者提供的營地資料",
+        "https://www.expertafrica.com/zambia/lower-zambezi-national-park/musesenji-river-camp/info-from-owner"
+      ],
+      [
+        "旅遊媒體",
+        "https://www.cntraveler.com/story/safari-openings-of-2027"
+      ],
+      [
+        "開幕月份",
+        "https://www.swissafrican.com/en/zambia/camps/musesenji-river-camp/"
       ]
     ],
-    "progress": "",
+    "progress": "業者在旅遊平台刊載的資料指向下贊比西國家公園內兩河交會處。開幕日取自營地簡介，尚待直營網站確認。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "路沙卡省"
   },
   {
@@ -744,56 +813,74 @@
       "莫三比克",
       "Gorongosa",
       "Gorongosa Expedition Camp",
-      "2027",
-      "5月 · 媒體預估",
-      "https://www.cntraveler.com/story/safari-openings-of-2027",
+      "2026",
+      "已有 2026 年營期",
+      "https://gorongosasafaris.com/expedition-camp/",
       "野生動物營地"
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "營期資料",
+        "https://classic-portfolio.com/wp-content/uploads/GORONGOSA-SAFARIS-Activities-Experiences.pdf#page=7"
+      ],
+      [
+        "媒體原列日期",
+        "https://www.cntraveler.com/story/safari-openings-of-2027"
+      ]
+    ],
+    "progress": "營運方已列出 2026 年的包場探險營期，合作方另列 2027 年季節性營期。未找到足以分列全新旅宿的資料。",
     "risk": "",
-    "checked": "2026-12-13",
-    "adminDivision1": "索法拉省"
+    "checked": "2026-12-16",
+    "adminDivision1": "索法拉省",
+    "outOfScope": true
   },
   {
     "row": [
       "Shompole",
       "肯亞",
       "Shompole",
-      "Shompole",
+      "Great Plains",
       "2027",
-      "6月 · 媒體預估",
-      "https://www.cntraveler.com/story/safari-openings-of-2027",
-      "重新開幕"
+      "6 月 1 日 · 翻修重開",
+      "https://greatplainsconservation.com/shompole/",
+      "翻修重開"
     ],
-    "official": false,
+    "official": true,
     "profile": "",
     "links": [],
-    "progress": "",
+    "progress": "Great Plains 現行單館頁列明 2027 年 6 月 1 日，早期聖誕節目標已更新。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "卡賈多郡"
   },
   {
     "row": [
-      "Ngorongoro Explorer Lodge",
+      "Ngorongoro Explorer by Elewana",
       "坦尚尼亞",
       "Ngorongoro",
       "Elewana Collection",
       "2027",
-      "6月",
-      "https://www.hospitalitynet.org/africa/announcements/pipeline",
+      "6 月",
+      "https://media.minorhotels.com/en-GLO/271005-elewana-to-open-second-explorer-property-overlooking-the-ngorongoro-crater-in-june-2027/",
       "奢華旅宿"
     ],
-    "official": false,
+    "official": true,
     "profile": "Elewana Collection 專營東非精品野生動物旅宿。",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "集團年度開幕計畫",
+        "https://media.minorhotels.com/en-GLO/274283-new-minor-hotels-openings-in-2027/"
+      ]
+    ],
+    "progress": "Minor Hotels 於 2026 年 9 月公告，位於恩戈羅恩戈羅火山口東緣的旅宿預計 2027 年 6 月開業。",
     "risk": "",
-    "checked": "2026-12-12",
-    "adminDivision1": "阿魯沙區"
+    "checked": "2026-12-16",
+    "adminDivision1": "阿魯沙區",
+    "previousNames": [
+      "Ngorongoro Explorer Lodge"
+    ]
   },
   {
     "row": [
@@ -802,16 +889,21 @@
       "Diriyah",
       "Langham",
       "TBA",
-      "未定",
+      "年份待確認",
       "https://www.langhamhotels.com/en/hotels/destination-listing",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "官方已列入未來開發計畫",
+    "links": [
+      [
+        "德拉伊耶開發公司",
+        "https://www.diriyahcompany.sa/en/hospitality"
+      ]
+    ],
+    "progress": "朗廷名錄已列 Diriyah。開發商指向歌劇院附近的館址，尚未公布開幕年。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "利雅德省"
   },
   {
@@ -821,17 +913,22 @@
       "Wadi Safar",
       "Chedi",
       "2027",
-      "未定",
+      "品牌目標",
       "https://www.chedihotels.com/wadi-safar/",
       ""
     ],
     "adminDivision1": "利雅德省",
     "official": true,
-    "progress": "",
+    "progress": "品牌單館頁列 2027 年，開發商將此館與 Wadi Safar 的其他度假飯店分案列示。",
     "risk": "",
     "profile": "",
-    "links": [],
-    "checked": "2026-12-13"
+    "links": [
+      [
+        "德拉伊耶開發公司",
+        "https://www.diriyahcompany.sa/en/hospitality"
+      ]
+    ],
+    "checked": "2026-12-16"
   },
   {
     "row": [
@@ -840,17 +937,22 @@
       "杜拜",
       "Dorchester Collection",
       "2028",
-      "未定",
+      "品牌目標",
       "https://media.dorchestercollection.com/the-alba/?lang=eng",
       ""
     ],
     "adminDivision1": "杜拜酋長國",
     "official": true,
-    "progress": "",
+    "progress": "多徹斯特精選將杜拜 The Alba 飯店列為 2028 年開幕，分開計算的住宅不列入旅宿數。",
     "risk": "",
     "profile": "",
-    "links": [],
-    "checked": "2026-12-13"
+    "links": [
+      [
+        "集團介紹",
+        "https://www.dorchestercollection.com/dubai/the-alba"
+      ]
+    ],
+    "checked": "2026-12-16"
   },
   {
     "row": [
@@ -859,17 +961,17 @@
       "杜拜",
       "Rosewood",
       "2029",
-      "195間",
+      "195 間",
       "https://www.rosewoodhotels.com/en/dubai",
       ""
     ],
     "adminDivision1": "杜拜酋長國",
     "official": true,
-    "progress": "",
+    "progress": "瑰麗將在 Peninsula Dubai 設置 195 間客房，獨立住宅大樓與海濱別墅不另計為飯店。",
     "risk": "",
     "profile": "",
     "links": [],
-    "checked": "2026-12-13"
+    "checked": "2026-12-16"
   },
   {
     "row": [
@@ -878,17 +980,22 @@
       "Al Marjan Island",
       "Wynn",
       "2027",
-      "9月",
+      "9 月",
       "https://investors.wynnresorts.com/node/21671/html",
       ""
     ],
     "adminDivision1": "哈伊馬角酋長國",
     "official": true,
-    "progress": "2026第三季財報更新開幕目標",
+    "progress": "Wynn 2026 年第 3 季財報將開幕目標列為 2027 年 9 月，同島的 Janu 是另一件開發案。",
     "risk": "",
     "profile": "",
-    "links": [],
-    "checked": "2026-12-13"
+    "links": [
+      [
+        "投資人簡報",
+        "https://investors.wynnresorts.com/static-files/1f5a74d9-073a-4eda-9959-a4ac8a41cf45#page=16"
+      ]
+    ],
+    "checked": "2026-12-16"
   },
   {
     "row": [
@@ -896,18 +1003,23 @@
       "阿聯酋",
       "Al Marjan Island",
       "Janu",
-      "2029",
-      "未定",
+      "TBA",
+      "品牌列 2028 年，業主列 2029 年",
       "https://investors.wynnresorts.com/node/21671/html",
       ""
     ],
     "adminDivision1": "哈伊馬角酋長國",
     "official": true,
-    "progress": "2026第三季財報目標2029；先前財報為2028",
-    "risk": "DELAYED",
+    "progress": "Janu 官網仍列 2028 年，Wynn 的 2026 年第 3 季財報則列 2029 年，保留兩個來源等待一致時程。",
+    "risk": "",
     "profile": "",
-    "links": [],
-    "checked": "2026-12-13"
+    "links": [
+      [
+        "Janu 品牌名錄",
+        "https://www.janu.com/destinations/"
+      ]
+    ],
+    "checked": "2026-12-16"
   },
   {
     "row": [
@@ -915,18 +1027,24 @@
       "阿聯酋",
       "阿布達比",
       "Bulgari",
-      "2030",
-      "未定",
-      "https://www.bulgarihotels.com/en_US/dubai/whats-on/article/dubai/at-the-resort/New-Bvlgari-Resort-set-to-open-in-Abu-Dhabi-in-2030?articleTopic=Celebration",
+      "2031",
+      "品牌新目標 · 範圍外",
+      "https://www.bulgarihotels.com/en-US/abu-dhabi",
       ""
     ],
     "adminDivision1": "阿布達比酋長國",
     "official": true,
-    "progress": "",
+    "progress": "寶格麗阿布達比單館頁已列 2031 年，早期公告的 2030 年目標不再計入。",
     "risk": "",
     "profile": "",
-    "links": [],
-    "checked": "2026-12-13"
+    "links": [
+      [
+        "最初公告",
+        "https://www.bulgarihotels.com/en_US/dubai/whats-on/article/dubai/at-the-resort/New-Bvlgari-Resort-set-to-open-in-Abu-Dhabi-in-2030"
+      ]
+    ],
+    "checked": "2026-12-16",
+    "outOfScope": true
   },
   {
     "row": [
@@ -935,17 +1053,26 @@
       "Gewan Island",
       "Corinthia",
       "2027",
-      "未定",
-      "https://www.corinthia.com/",
+      "年初 · 品牌公告",
+      "https://www.corinthia.com/en-gb/latest-news/mohammed-wazir-to-lead-corinthia-gewan-island-qatar/",
       ""
     ],
     "adminDivision1": "杜哈市",
     "official": true,
-    "progress": "",
+    "progress": "Corinthia 的總經理任命公告列 2027 年初，品牌首頁亦列 2027 年。組合名錄尚有較早的 2026 年時程。",
     "risk": "",
     "profile": "",
-    "links": [],
-    "checked": "2026-12-13"
+    "links": [
+      [
+        "品牌首頁",
+        "https://www.corinthia.com/"
+      ],
+      [
+        "舊開發名錄",
+        "https://www.corinthia.com/en-gb/development/our-portfolio/"
+      ]
+    ],
+    "checked": "2026-12-16"
   },
   {
     "row": [
@@ -954,17 +1081,22 @@
       "沙迦",
       "Anantara",
       "2027",
-      "未定",
-      "https://www.minorhotels.com/en/upcoming-openings",
+      "110 間",
+      "https://www.anantara.com/en/sharjah",
       ""
     ],
     "adminDivision1": "沙迦酋長國",
     "official": true,
-    "progress": "",
+    "progress": "安納塔拉沙迦海濱度假村的單館頁及集團開幕名錄均列 2027 年，規劃 110 間客房與套房。",
     "risk": "",
     "profile": "",
-    "links": [],
-    "checked": "2026-12-13"
+    "links": [
+      [
+        "集團開幕名錄",
+        "https://www.minorhotels.com/en/upcoming-openings"
+      ]
+    ],
+    "checked": "2026-12-16"
   },
   {
     "row": [
@@ -973,17 +1105,22 @@
       "Bandar Al Khairan",
       "Anantara",
       "2027",
-      "未定",
-      "https://www.minorhotels.com/en/upcoming-openings",
+      "121 間住宿單位",
+      "https://www.anantara.com/en/bandar-al-khairan",
       ""
     ],
     "adminDivision1": "馬斯喀特省",
     "official": true,
-    "progress": "",
+    "progress": "品牌單館頁列 2027 年，住宿包括客房、度假屋及別墅。",
     "risk": "",
     "profile": "",
-    "links": [],
-    "checked": "2026-12-13"
+    "links": [
+      [
+        "集團開幕名錄",
+        "https://www.minorhotels.com/en/upcoming-openings"
+      ]
+    ],
+    "checked": "2026-12-16"
   },
   {
     "row": [
@@ -992,30 +1129,34 @@
       "桑給巴爾",
       "Anantara",
       "2027",
-      "未定",
-      "https://www.minorhotels.com/en/upcoming-openings",
+      "229 間住宿單位 · 單館目標",
+      "https://www.anantara.com/en/zanzibar",
       ""
     ],
     "adminDivision1": "桑給巴爾北區",
     "official": true,
-    "progress": "",
+    "progress": "單館頁與集團開幕名錄列 2027 年，媒體資料庫另標 2028 年。229 間包含套房、公寓與別墅。",
     "risk": "",
     "profile": "",
     "links": [
       [
-        "Official resort",
-        "https://www.anantara.com/en/zanzibar"
+        "集團名錄",
+        "https://www.minorhotels.com/en/upcoming-openings"
       ],
       [
-        "Project location",
+        "不同年份的媒體資料",
+        "https://media.minorhotels.com/en-GLO/assets/categories/5491/"
+      ],
+      [
+        "館址",
         "https://anantarazanzibar.com/faq-2/"
       ],
       [
-        "Administrative division",
+        "行政區",
         "https://www.geonames.org/7284275"
       ]
     ],
-    "checked": "2026-12-13"
+    "checked": "2026-12-16"
   },
   {
     "row": [
@@ -1024,17 +1165,22 @@
       "Trojena",
       "Anantara",
       "2030",
-      "官方目標年",
+      "集團目標",
       "https://www.minorhotels.com/en/upcoming-openings",
       ""
     ],
     "adminDivision1": "塔布克省",
     "official": true,
-    "progress": "2026-03區域部分工程合約終止；飯店個別工程進度待確認",
+    "progress": "Minor Hotels 名錄列 2030 年。Trojena 部分區域工程合約終止，仍待確認是否影響這間湖畔度假村。",
     "risk": "",
     "profile": "",
-    "links": [],
-    "checked": "2026-12-13"
+    "links": [
+      [
+        "區域工程合約更新",
+        "https://www.webuildgroup.com/en/media/press-releases/update-trojena-contract-saudi-arabia-neom/"
+      ]
+    ],
+    "checked": "2026-12-16"
   },
   {
     "row": [
@@ -1043,17 +1189,22 @@
       "杜拜",
       "Aman",
       "2029",
-      "產業媒體目標年，官方未列日期",
+      "開發商目標",
       "https://www.aman.com/resorts/aman-dubai",
       ""
     ],
     "adminDivision1": "杜拜酋長國",
     "official": true,
-    "progress": "",
+    "progress": "開發商 H&H 將杜拜半島 Aman 飯店、會所及住宅列入 2029 年計畫，酒店開放預訂日期待確認。",
     "risk": "",
     "profile": "",
-    "links": [],
-    "checked": "2026-12-13"
+    "links": [
+      [
+        "開發商年度計畫",
+        "https://www.h-h.ae/development/aman-dubai-hotel-residences"
+      ]
+    ],
+    "checked": "2026-12-16"
   },
   {
     "row": [
@@ -1062,17 +1213,17 @@
       "AlUla",
       "Aman",
       "TBA",
-      "未定",
+      "年份待確認",
       "https://www.aman.com/new-developments",
       ""
     ],
     "adminDivision1": "麥地那省",
     "official": true,
-    "progress": "",
+    "progress": "安縵仍將 AlUla 列於未來計畫中，未公布開幕日期，與同區 Janu 分案列示。",
     "risk": "",
     "profile": "",
     "links": [],
-    "checked": "2026-12-13"
+    "checked": "2026-12-16"
   },
   {
     "row": [
@@ -1081,17 +1232,22 @@
       "Karingani Game Reserve",
       "Aman",
       "TBA",
-      "未定",
+      "30 棟獨立客舍",
       "https://www.aman.com/resorts/aman-karingani",
       ""
     ],
     "adminDivision1": "",
     "official": true,
-    "progress": "官方確認新建Safari度假村",
+    "progress": "安縵將在莫三比克南部 Karingani 保護區設置 30 棟一至兩房客舍。確切行政區與開幕時間待確認。",
     "risk": "",
     "profile": "",
-    "links": [],
-    "checked": "2026-12-13"
+    "links": [
+      [
+        "保護區公告",
+        "https://karingani.com/wp-content/uploads/2025/11/2025.03.17-Press-Release-KGR-Aman-FINAL9351.pdf#page=2"
+      ]
+    ],
+    "checked": "2026-12-16"
   },
   {
     "row": [
@@ -1100,17 +1256,22 @@
       "杜拜",
       "Janu",
       "2029",
-      "媒體目標年",
+      "品牌目標",
       "https://www.janu.com/destinations/",
       ""
     ],
     "adminDivision1": "杜拜酋長國",
     "official": true,
-    "progress": "",
+    "progress": "Janu 在品牌名錄上將杜拜國際金融中心的旗艦計畫列於 2029 年。",
     "risk": "",
     "profile": "",
-    "links": [],
-    "checked": "2026-12-13"
+    "links": [
+      [
+        "單館頁",
+        "https://www.janu.com/janu-dubai/"
+      ]
+    ],
+    "checked": "2026-12-16"
   },
   {
     "row": [
@@ -1119,17 +1280,17 @@
       "AlUla",
       "Janu",
       "TBA",
-      "未定",
+      "年份待確認",
       "https://www.janu.com/destinations/",
       ""
     ],
     "adminDivision1": "麥地那省",
     "official": true,
-    "progress": "",
+    "progress": "Janu 名錄已列 AlUla 的岩壁度假村，尚未標示開幕年份。",
     "risk": "",
     "profile": "",
     "links": [],
-    "checked": "2026-12-13"
+    "checked": "2026-12-16"
   },
   {
     "row": [
@@ -1138,17 +1299,22 @@
       "Diriyah",
       "Janu",
       "TBA",
-      "未定",
+      "年份待確認",
       "https://www.janu.com/destinations/",
       ""
     ],
     "adminDivision1": "利雅德省",
     "official": true,
-    "progress": "",
+    "progress": "Janu 確認館址鄰近 At-Turaif 歷史街區，開發商也已列入計畫，年份待確認。",
     "risk": "",
     "profile": "",
-    "links": [],
-    "checked": "2026-12-13"
+    "links": [
+      [
+        "德拉伊耶開發公司",
+        "https://www.diriyahcompany.sa/en/hospitality"
+      ]
+    ],
+    "checked": "2026-12-16"
   },
   {
     "row": [
@@ -1157,17 +1323,17 @@
       "貝魯特",
       "Four Seasons",
       "2027",
-      "夏季",
+      "夏季 · 翻修重開",
       "https://www.fourseasons.com/newopenings/",
       "翻修重開"
     ],
     "adminDivision1": "貝魯特省",
     "official": true,
-    "progress": "官方列2027夏季重開",
+    "progress": "四季將既有的貝魯特館列為 2027 年夏季重新開業，沿用原品牌。",
     "risk": "",
     "profile": "",
     "links": [],
-    "checked": "2026-12-13"
+    "checked": "2026-12-16"
   },
   {
     "row": [
@@ -1176,17 +1342,22 @@
       "Muscat",
       "Four Seasons",
       "TBA",
-      "未定",
-      "https://press.fourseasons.com/news-releases/2026/ramadan-at-four-seasons/",
+      "200 間",
+      "https://omran.om/en/projects/four-seasons-resort-and-private-residences-muscat",
       ""
     ],
     "adminDivision1": "馬斯喀特省",
     "official": true,
-    "progress": "",
+    "progress": "OMRAN 公布 Al Bustan 海濱的四季計畫，包括 200 間客房與 100 戶私人住宅。暫無單館開幕年。",
     "risk": "",
     "profile": "",
-    "links": [],
-    "checked": "2026-12-13"
+    "links": [
+      [
+        "四季開發計畫",
+        "https://press.fourseasons.com/news-releases/2026/ramadan-at-four-seasons/"
+      ]
+    ],
+    "checked": "2026-12-16"
   },
   {
     "row": [
@@ -1195,17 +1366,22 @@
       "Hobatere Concession",
       "Wilderness",
       "2027",
-      "6月",
+      "6 月 · 8 間套房",
       "https://www.wildernessdestinations.com/journal/your-guide-to-africa/2026-with-wilderness",
       "奢華野生動物旅宿"
     ],
     "adminDivision1": "庫內內區",
     "official": true,
-    "progress": "品牌年終回顧確認2027年6月開幕",
+    "progress": "Wilderness 年度回顧列 6 月迎賓，八間套房位於 Etosha 國家公園西側的 Hobatere 私人特許區。",
     "risk": "",
     "profile": "",
-    "links": [],
-    "checked": "2026-12-13"
+    "links": [
+      [
+        "品牌營地頁",
+        "https://www.wildernessdestinations.com/africa/namibia/etosha/wilderness-etosha"
+      ]
+    ],
+    "checked": "2026-12-16"
   },
   {
     "row": [
@@ -1214,17 +1390,22 @@
       "Diriyah",
       "Armani",
       "TBA",
-      "未定",
-      "https://www.diriyah.sa/en/news/plethora-of-world-renowned-hotels-come-to-diriyah",
+      "年份待確認",
+      "https://www.armanihotels.com/wp-content/uploads/2026/01/Armani-Hotels-and-Resorts_Development_2026.pdf#page=39",
       ""
     ],
     "adminDivision1": "利雅德省",
     "official": true,
-    "progress": "開發商確認品牌，最新開幕年份待確認",
+    "progress": "Armani 與開發商均已公布這間位於 Diriyah Square 的飯店，尚未確認開幕年。",
     "risk": "",
     "profile": "",
-    "links": [],
-    "checked": "2026-12-13"
+    "links": [
+      [
+        "德拉伊耶開發公司",
+        "https://www.diriyahcompany.sa/en/hospitality"
+      ]
+    ],
+    "checked": "2026-12-16"
   },
   {
     "row": [
@@ -1233,17 +1414,22 @@
       "Diriyah",
       "Ritz-Carlton",
       "TBA",
-      "未定",
-      "https://www.diriyah.sa/en/news/plethora-of-world-renowned-hotels-come-to-diriyah",
+      "年份待確認",
+      "https://www.diriyahcompany.sa/en/hospitality",
       ""
     ],
     "adminDivision1": "利雅德省",
     "official": true,
-    "progress": "開發商確認品牌，最新開幕年份待確認",
+    "progress": "北部文化區的飯店已列入開發商名錄。飯店與同品牌住宅不重複計數。",
     "risk": "",
     "profile": "",
-    "links": [],
-    "checked": "2026-12-13"
+    "links": [
+      [
+        "街區配置圖",
+        "https://www.diriyahcompany.sa/floor-plans/en/TRCR_Landscape_brochure_DigitalEnglish_SP.pdf#page=17"
+      ]
+    ],
+    "checked": "2026-12-16"
   },
   {
     "row": [
@@ -1252,17 +1438,22 @@
       "Diriyah",
       "Orient Express",
       "TBA",
-      "未定",
-      "https://www.diriyah.sa/en/news/plethora-of-world-renowned-hotels-come-to-diriyah",
+      "年份待確認",
+      "https://www.diriyahcompany.sa/en/hospitality",
       ""
     ],
     "adminDivision1": "利雅德省",
     "official": true,
-    "progress": "開發商確認品牌，最新開幕年份待確認",
+    "progress": "開發商將東方快車飯店列在 Diriyah Square。此案為陸上飯店，開幕年待定。",
     "risk": "",
     "profile": "",
-    "links": [],
-    "checked": "2026-12-13"
+    "links": [
+      [
+        "街區配置圖",
+        "https://www.diriyahcompany.sa/floor-plans/en/TRCR_Landscape_brochure_DigitalEnglish_SP.pdf#page=17"
+      ]
+    ],
+    "checked": "2026-12-16"
   },
   {
     "row": [
@@ -1271,17 +1462,22 @@
       "Diriyah",
       "Park Hyatt",
       "TBA",
-      "未定",
-      "https://www.diriyah.sa/en/news/plethora-of-world-renowned-hotels-come-to-diriyah",
+      "年份待確認",
+      "https://www.diriyahcompany.sa/en/hospitality",
       ""
     ],
     "adminDivision1": "利雅德省",
     "official": true,
-    "progress": "開發商確認品牌，最新開幕年份待確認",
+    "progress": "凱悅開發名錄與開發商都列出 Park Hyatt Diriyah。當地另有 Hyatt Place 計畫，兩者分屬不同品牌。",
     "risk": "",
     "profile": "",
-    "links": [],
-    "checked": "2026-12-13"
+    "links": [
+      [
+        "凱悅開發名錄",
+        "https://www.hyatt.com/development/explore-hotels/"
+      ]
+    ],
+    "checked": "2026-12-16"
   },
   {
     "row": [
@@ -1290,74 +1486,98 @@
       "Diriyah",
       "Fauchon",
       "TBA",
-      "未定",
-      "https://www.diriyah.sa/en/news/plethora-of-world-renowned-hotels-come-to-diriyah",
+      "施工中 · 年份待確認",
+      "https://www.fauchonhospitality.com/wp-content/uploads/2026/05/Fauchon-L-Hotel-Diriyah-Property.pdf#page=1",
       ""
     ],
     "adminDivision1": "利雅德省",
     "official": true,
-    "progress": "開發商確認品牌，最新開幕年份待確認",
+    "progress": "Fauchon 的單館頁標示施工中，開發商確認館址位於 Diriyah Square。",
     "risk": "",
     "profile": "",
-    "links": [],
-    "checked": "2026-12-13"
+    "links": [
+      [
+        "德拉伊耶開發公司",
+        "https://www.diriyahcompany.sa/en/hospitality"
+      ]
+    ],
+    "checked": "2026-12-16"
   },
   {
     "row": [
-      "LXR Diriyah",
+      "Wadi Hanifah, LXR Hotels & Resorts",
       "沙烏地阿拉伯",
-      "Diriyah",
-      "LXR Hotels & Resorts",
+      "Wadi Hanifah",
+      "LXR",
       "TBA",
-      "未定",
-      "https://www.diriyah.sa/en/news/plethora-of-world-renowned-hotels-come-to-diriyah",
+      "80 間 · 開幕年待更新",
+      "https://stories.hilton.com/releases/hilton-plans-to-more-than-quadruple-its-presence-in-saudi-arabia",
       ""
     ],
     "adminDivision1": "利雅德省",
     "official": true,
-    "progress": "開發商確認品牌，最新開幕年份待確認",
+    "progress": "希爾頓公布的名稱為 Wadi Hanifah, LXR Hotels & Resorts，原訂 2026 年。未找到更新的單館開幕年，保留原暫名供查詢。",
     "risk": "",
     "profile": "",
-    "links": [],
-    "checked": "2026-12-13"
+    "links": [
+      [
+        "開發商早期品牌名單",
+        "https://www.diriyahcompany.sa/en/news/the-historic-destination-of-diriyah-in-saudi-arabia-announces-the-first-of-its-global-hotel-portfolio"
+      ]
+    ],
+    "checked": "2026-12-16",
+    "previousNames": [
+      "LXR Diriyah"
+    ]
   },
   {
     "row": [
       "Mapula Lodge",
       "波札那",
       "Okavango Delta",
-      "Mapula Lodge",
+      "Desert & Delta Safaris",
       "2027",
-      "3月1日（媒體預估）",
-      "https://anemoialuxurytravel.com/new-safari-lodges-2027/",
+      "3 月 1 日 · 翻修重開",
+      "https://desertdelta.com/camps/mapula/",
       "翻修重開"
     ],
     "adminDivision1": "西北區",
-    "official": false,
-    "progress": "產業旅遊報導列重建後開幕",
+    "official": true,
+    "progress": "Desert & Delta Safaris 公布在奧卡萬戈三角洲北部重開 Mapula，官網已開放預訂。",
     "risk": "",
     "profile": "",
-    "links": [],
-    "checked": "2026-12-13"
+    "links": [
+      [
+        "重建報導",
+        "https://exploreafrica.com.au/news/mapula-lodge-returns-to-the-okavango-on-1-march-2027"
+      ]
+    ],
+    "checked": "2026-12-16",
+    "bookingStatus": "業者已開放預訂。"
   },
   {
     "row": [
       "Mokolwane Plains",
       "波札那",
       "Okavango Delta",
-      "Mokolwane Plains",
+      "Natural Selection",
       "2027",
-      "7月（媒體預估）",
-      "https://anemoialuxurytravel.com/new-safari-lodges-2027/",
+      "7 月",
+      "https://naturalselection.travel/camps/mokolwane-plains/",
       "奢華野生動物旅宿"
     ],
     "adminDivision1": "西北區",
-    "official": false,
-    "progress": "",
+    "official": true,
+    "progress": "Natural Selection 官網確認開幕月份。Mokolwane Plains 與原 Mokolwane 營地同在一個特許區，分別營運。",
     "risk": "",
     "profile": "",
-    "links": [],
-    "checked": "2026-12-13"
+    "links": [
+      [
+        "營運方開幕方案",
+        "https://naturalselection.travel/special-offer/mokolwane-plains-opening-offer/"
+      ]
+    ],
+    "checked": "2026-12-16"
   },
   {
     "row": [
@@ -1365,42 +1585,43 @@
       "南非",
       "Sabi Sand",
       "Virgin Limited Edition",
-      "2027",
-      "1月分階段重開，4月全面重開（媒體）",
-      "https://anemoialuxurytravel.com/new-safari-lodges-2027/",
+      "2026",
+      "12 月 16 日 · Safari Lodge",
+      "https://www.virginlimitededition.com/ulusaba",
       "翻修重開"
     ],
     "adminDivision1": "普馬蘭加省",
-    "official": false,
-    "progress": "",
+    "official": true,
+    "progress": "營運方現行頁面將 Safari Lodge 的重開日提前至 2026 年 12 月 16 日。2027 年 4 月的重開案為同區 Rock Lodge。",
     "risk": "",
     "profile": "",
-    "links": [],
-    "checked": "2026-12-13"
+    "links": [
+      [
+        "早期時程",
+        "https://www.virginlimitededition.com/ulusaba/faqs/"
+      ]
+    ],
+    "checked": "2026-12-16",
+    "outOfScope": true
   },
   {
     "row": [
       "Achikunda Luxury Camp",
       "尚比亞",
       "South Luangwa National Park",
-      "Achikunda Luxury Camp",
+      "Shearzone Safaris",
       "2027",
-      "營運商官網確認",
+      "8 頂雙人帳篷及 2 頂家庭帳篷",
       "https://shearzonesafaris.com/property/achikunda-luxury-camp/",
       "奢華野生動物旅宿"
     ],
     "adminDivision1": "",
     "official": true,
-    "progress": "營運商官網確認預計2027年開幕，設8頂雙人豪華帳篷及2頂家庭帳篷；所在地為 South Luangwa National Park，確切第一層行政區尚待確認。",
+    "progress": "Shearzone Safaris 確認在南盧安瓜國家公園開設新營地。單一營地所屬的第一層行政區尚待確認。",
     "risk": "",
     "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://www.privatetourscapetown.com/blog/luxury-safari-lodges-opening-africa-2027"
-      ]
-    ],
-    "checked": "2026-12-14"
+    "links": [],
+    "checked": "2026-12-16"
   },
   {
     "row": [
@@ -1408,18 +1629,27 @@
       "波札那",
       "Mababe",
       "LUX*",
-      "2027",
-      "年初（媒體預估）",
-      "https://theluxuryofattention.com/luxury-hotel-openings/",
+      "2028",
+      "第 4 季",
+      "https://press.theluxcollective.com/en/press-releases/theluxcollective-next-chapter-of-global-growth",
       "奢華野生動物旅宿"
     ],
     "adminDivision1": "西北區",
-    "official": false,
-    "progress": "",
-    "risk": "",
+    "official": true,
+    "progress": "集團最新開發公告與品牌名錄均列 2028 年，取代先前 2027 年第 1 季的預估。旅宿設於 Mababe。",
+    "risk": "DELAYED",
     "profile": "",
-    "links": [],
-    "checked": "2026-12-13"
+    "links": [
+      [
+        "品牌名錄",
+        "https://www.luxresorts.com/about-us"
+      ],
+      [
+        "原簽約目標",
+        "https://press.theluxcollective.com/en/press-releases/theluxcollective-unveils-visionary-global-expansion"
+      ]
+    ],
+    "checked": "2026-12-16"
   },
   {
     "row": [
@@ -1428,17 +1658,22 @@
       "Riyadh",
       "Regent",
       "2027",
-      "1月（2024年官方目標，最新日期待確認）",
+      "250 間 · 原簽約目標",
       "https://www.ihgplc.com/en/news-and-media/news-releases/2024/regent-and-intercontinental-hotels-to-open-in-the-king-abdullah-financial-district-kafd",
       ""
     ],
     "adminDivision1": "利雅德省",
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "官方簽約公告確認開發計畫，最新工程進度待確認",
+    "links": [
+      [
+        "KAFD 簽約資料",
+        "https://www.kafd.sa/en/media-centre/regent-and-intercontinental-hotels-to-open-in-the-king-abdullah-financial-district-kafd"
+      ]
+    ],
+    "progress": "IHG 與 KAFD 在 2024 年公布的開幕目標為 2027 年 1 月。未找到更新的單館公告，僅保留原訂年份。",
     "risk": "",
-    "checked": "2026-12-13"
+    "checked": "2026-12-16"
   },
   {
     "row": [
@@ -1447,17 +1682,22 @@
       "Riyadh",
       "InterContinental",
       "2027",
-      "1月（2024年官方目標，最新日期待確認）",
+      "400 間 · 原簽約目標",
       "https://www.ihgplc.com/en/news-and-media/news-releases/2024/regent-and-intercontinental-hotels-to-open-in-the-king-abdullah-financial-district-kafd",
       ""
     ],
     "adminDivision1": "利雅德省",
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "官方簽約公告確認開發計畫，最新工程進度待確認",
+    "links": [
+      [
+        "KAFD 簽約資料",
+        "https://www.kafd.sa/en/media-centre/regent-and-intercontinental-hotels-to-open-in-the-king-abdullah-financial-district-kafd"
+      ]
+    ],
+    "progress": "IHG 與 KAFD 在 2024 年公布的開幕目標為 2027 年 1 月。未找到更新的單館公告，僅保留原訂年份。",
     "risk": "",
-    "checked": "2026-12-13"
+    "checked": "2026-12-16"
   },
   {
     "row": [
@@ -1465,18 +1705,23 @@
       "埃及",
       "Giza",
       "Sofitel Legend",
-      "2027",
-      "年底（官方簽約目標）",
-      "https://press.accor.com/accor-and-adtic-announce-the-signing-of-sofitel-legend-pyramids-giza-in-egypt-just-steps-away-from-the-grand-egyptian-museum/?lang=eng",
+      "2028",
+      "集團開發手冊 · 302 間",
+      "https://assets.group.accor.com/yrj0orc8tx24/2jHqLiFwwLrtkawBl5FNpm/879eb960b3b929179547fdc4a46f1284/Sofitel_Development_Brochure.pdf#page=15",
       ""
     ],
     "adminDivision1": "吉薩省",
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "官方簽約公告確認開發計畫，最新工程進度待確認",
+    "links": [
+      [
+        "雅高原簽約公告",
+        "https://press.accor.com/accor-and-adtic-announce-the-signing-of-sofitel-legend-pyramids-giza-in-egypt-just-steps-away-from-the-grand-egyptian-museum/?lang=eng"
+      ]
+    ],
+    "progress": "雅高的新開發手冊將金字塔館列在 2028 年，規模改為 302 間。原簽約公告為 2027 年底、303 間。",
     "risk": "",
-    "checked": "2026-12-13"
+    "checked": "2026-12-16"
   },
   {
     "row": [
@@ -1485,16 +1730,21 @@
       "Walvis Bay",
       "Gondwana Collection Namibia",
       "2027",
-      "12月",
+      "12 月 · 21 間套房及 3 間頂樓套房",
       "https://gondwana-collection.com/news/groundbreaking-of-the-admiral-hotel-walvis-bay",
       ""
     ],
     "official": true,
     "profile": "Gondwana Collection Namibia 為納米比亞在地旅宿營運品牌；此案定位為海濱奢華飯店，設計靈感來自遊艇。",
-    "links": [],
-    "progress": "官方公告已舉行動土儀式，目標2027年12月開幕。",
+    "links": [
+      [
+        "施工進度",
+        "https://gondwana-collection.com/news/full-steam-ahead-for-the-admiral-in-walvis-bay"
+      ]
+    ],
+    "progress": "Gondwana 已公布鯨灣港潟湖畔新館動土及施工進度，開幕與完工目標均為 2027 年 12 月。",
     "risk": "",
-    "checked": "2026-12-14",
+    "checked": "2026-12-16",
     "adminDivision1": "埃龍戈區"
   },
   {
@@ -1504,16 +1754,512 @@
       "Lake Kivumba",
       "Elewana Collection",
       "2027",
-      "Q4 · 11間套房",
+      "第 4 季 · 11 間套房",
       "https://media.minorhotels.com/en-GLO/274283-new-minor-hotels-openings-in-2027/",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "Minor Hotels 官方2027開幕名單確認，為品牌首間盧安達旅宿。",
+    "links": [
+      [
+        "單館公告",
+        "https://media.minorhotels.com/en-GLO/275554-elewana-to-open-first-rwanda-property-in-2027/"
+      ]
+    ],
+    "progress": "Minor Hotels 年度開幕計畫列出面向 Kivumba 湖的 Elewana 營地，將安排阿卡蓋拉國家公園的野生動物觀察活動。",
     "risk": "",
-    "checked": "2026-12-14",
+    "checked": "2026-12-16",
     "adminDivision1": "東部省"
+  },
+  {
+    "row": [
+      "Pendry Diriyah",
+      "沙烏地阿拉伯",
+      "Diriyah",
+      "Pendry",
+      "TBA",
+      "開發中 · 年份待確認",
+      "https://www.diriyahcompany.sa/en/hospitality",
+      "新飯店"
+    ],
+    "official": true,
+    "adminDivision1": "利雅德省",
+    "profile": "",
+    "progress": "開發商公布位於 Central District 的 Pendry 飯店計畫，仍待品牌確認時程。",
+    "links": [
+      [
+        "簽約資料",
+        "https://www.diriyahcompany.sa/en/masterplan/diriyah-masterplan/central-district"
+      ]
+    ],
+    "checked": "2026-12-16",
+    "risk": ""
+  },
+  {
+    "row": [
+      "Waldorf Astoria Riyadh Diriyah",
+      "沙烏地阿拉伯",
+      "Diriyah",
+      "Waldorf Astoria",
+      "2028",
+      "200 間 · 簽約目標",
+      "https://www.diriyahcompany.sa/en/hospitality",
+      "新飯店"
+    ],
+    "official": true,
+    "adminDivision1": "利雅德省",
+    "profile": "",
+    "progress": "希爾頓簽約公告規劃 200 間客房，開發商仍列為開發中。",
+    "links": [
+      [
+        "希爾頓簽約公告",
+        "https://stories.hilton.com/releases/hilton-plans-to-more-than-quadruple-its-presence-in-saudi-arabia"
+      ]
+    ],
+    "checked": "2026-12-16",
+    "risk": ""
+  },
+  {
+    "row": [
+      "Anantara Diriyah Hotel",
+      "沙烏地阿拉伯",
+      "Diriyah",
+      "Anantara",
+      "TBA",
+      "開發中 · 年份待確認",
+      "https://www.diriyahcompany.sa/en/hospitality",
+      "新飯店"
+    ],
+    "official": true,
+    "adminDivision1": "利雅德省",
+    "profile": "",
+    "progress": "開發商已將飯店列入 Sarhiya District 的計畫，以納吉德地區建築為設計靈感。",
+    "links": [
+      [
+        "簽約資料",
+        "https://www.diriyahcompany.sa/en/news/diriyah-gate-development-authority-signs-16-new-global-hotel-brands-to-its-hospitality-portfolio"
+      ]
+    ],
+    "checked": "2026-12-16",
+    "risk": ""
+  },
+  {
+    "row": [
+      "The Diriyah EDITION",
+      "沙烏地阿拉伯",
+      "Diriyah",
+      "EDITION",
+      "TBA",
+      "開發中 · 年份待確認",
+      "https://www.diriyahcompany.sa/en/hospitality",
+      "新飯店"
+    ],
+    "official": true,
+    "adminDivision1": "利雅德省",
+    "profile": "",
+    "progress": "德拉伊耶開發商已確認萬豪 EDITION 品牌進駐 Central District。",
+    "links": [
+      [
+        "簽約資料",
+        "https://www.diriyahcompany.sa/en/news/diriyah-gate-development-authority-signs-16-new-global-hotel-brands-to-its-hospitality-portfolio"
+      ]
+    ],
+    "checked": "2026-12-16",
+    "risk": ""
+  },
+  {
+    "row": [
+      "Taj Diriyah",
+      "沙烏地阿拉伯",
+      "Diriyah",
+      "Taj",
+      "TBA",
+      "開發中 · 年份待確認",
+      "https://www.diriyahcompany.sa/en/hospitality",
+      "新飯店"
+    ],
+    "official": true,
+    "adminDivision1": "利雅德省",
+    "profile": "",
+    "progress": "印度酒店公司與德拉伊耶開發局簽署 Taj 品牌合約，正式開幕日期待公布。",
+    "links": [
+      [
+        "簽約資料",
+        "https://www.ihcltata.com/press-room/ihcl-signs-its-250th-hotel-in-the-kingdom-of-saudi-arebia"
+      ]
+    ],
+    "checked": "2026-12-16",
+    "risk": ""
+  },
+  {
+    "row": [
+      "Faena Wadi Safar",
+      "沙烏地阿拉伯",
+      "Wadi Safar",
+      "Faena",
+      "TBA",
+      "開發中 · 年份待確認",
+      "https://www.diriyahcompany.sa/en/hospitality",
+      "新飯店"
+    ],
+    "official": true,
+    "adminDivision1": "利雅德省",
+    "profile": "",
+    "progress": "開發商已公布 Faena 的 Wadi Safar 飯店計畫，將結合藝術、文化與住宿。",
+    "links": [
+      [
+        "簽約資料",
+        "https://www.diriyahcompany.sa/en/news/diriyah-gate-development-authority-signs-16-new-global-hotel-brands-to-its-hospitality-portfolio"
+      ]
+    ],
+    "checked": "2026-12-16",
+    "risk": ""
+  },
+  {
+    "row": [
+      "Montage Wadi Safar",
+      "沙烏地阿拉伯",
+      "Wadi Safar",
+      "Montage",
+      "TBA",
+      "開發中 · 年份待確認",
+      "https://www.diriyahcompany.sa/en/hospitality",
+      "新飯店"
+    ],
+    "official": true,
+    "adminDivision1": "利雅德省",
+    "profile": "",
+    "progress": "Montage 與同區 Faena、安縵和六善各有獨立開發案，確切開幕日尚待確認。",
+    "links": [
+      [
+        "簽約資料",
+        "https://www.diriyahcompany.sa/en/news/diriyah-gate-development-authority-signs-16-new-global-hotel-brands-to-its-hospitality-portfolio"
+      ]
+    ],
+    "checked": "2026-12-16",
+    "risk": ""
+  },
+  {
+    "row": [
+      "Corinthia Dubai",
+      "阿聯酋",
+      "杜拜",
+      "Corinthia",
+      "2030",
+      "品牌目標",
+      "https://www.corinthia.com/en-gb/dubai/",
+      "新飯店"
+    ],
+    "official": true,
+    "adminDivision1": "杜拜酋長國",
+    "profile": "",
+    "progress": "Corinthia 開發名錄列 2030 年，館址位於 Sheikh Zayed Road 的雙塔開發案。",
+    "links": [
+      [
+        "品牌開幕名錄",
+        "https://www.corinthia.com/en-gb/development/our-portfolio/"
+      ]
+    ],
+    "checked": "2026-12-16",
+    "risk": ""
+  },
+  {
+    "row": [
+      "Chedi Ras Al Hadd",
+      "阿曼",
+      "Ras Al Hadd",
+      "Chedi",
+      "2027",
+      "250 間",
+      "https://www.chedihotels.com/destinations/",
+      "新飯店"
+    ],
+    "official": true,
+    "adminDivision1": "南東部省",
+    "profile": "",
+    "progress": "品牌列 2027 年，OMRAN 亦公布這處阿曼東岸度假村的開發資料。",
+    "links": [
+      [
+        "阿曼開發商",
+        "https://omran.om/en/projects/the-chedi-ras-al-hadd"
+      ],
+      [
+        "行政區",
+        "https://mht.gov.om/Documents/Ar/download%20center/%D8%A7%D8%B3%D9%85%D8%A7%D8%A1%20%D8%A7%D9%84%D9%85%D9%86%D8%B4%D8%A3%D8%AA%20%D8%A7%D9%84%D9%81%D9%86%D8%AF%D9%82%D9%8A%D8%A9%20%D9%88%D8%B9%D8%AF%D8%AF%20%D8%A7%D9%84%D8%BA%D8%B1%D9%81%20%D8%AD%D8%AA%D9%89%20%D9%86%D9%87%D8%A7%D9%8A%D8%A9%20%D9%85%D8%A7%D8%B1%D8%B32024%D9%85.pdf#page=7"
+      ]
+    ],
+    "checked": "2026-12-16",
+    "risk": ""
+  },
+  {
+    "row": [
+      "Tivoli Bilaj Al Jazayer Bahrain Resort",
+      "巴林",
+      "Bilaj Al Jazayer",
+      "Tivoli",
+      "2027",
+      "第 3 季 · 100 間",
+      "https://www.tivolihotels.com/en/tivoli-bilaj-al-jazayer-bahrain",
+      "新飯店"
+    ],
+    "official": true,
+    "adminDivision1": "南部省",
+    "profile": "",
+    "progress": "單館及 Minor 年度公告均列 2027 年，年度公告進一步列第 3 季。同區 Avani 與住宅分開計算。",
+    "links": [
+      [
+        "集團最新開幕計畫",
+        "https://media.minorhotels.com/en-GLO/274283-new-minor-hotels-openings-in-2027/"
+      ],
+      [
+        "舊名錄",
+        "https://www.minorhotels.com/en/upcoming-openings"
+      ]
+    ],
+    "checked": "2026-12-16",
+    "risk": ""
+  },
+  {
+    "row": [
+      "Six Senses Tel Aviv",
+      "以色列",
+      "特拉維夫",
+      "Six Senses",
+      "2027",
+      "秋季 · 140 間",
+      "https://www.sixsenses.com/en/new-openings/tel-aviv",
+      "歷史建築改建"
+    ],
+    "official": true,
+    "adminDivision1": "特拉維夫區",
+    "profile": "",
+    "progress": "IHG 列秋季開幕，Rothschild Boulevard 的 140 間飯店客房與 55 戶品牌住宅分開計算。",
+    "links": [
+      [
+        "IHG 年度公告",
+        "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-prepares-for-a-landmark-year-of-regent-and-six-senses-openings"
+      ]
+    ],
+    "checked": "2026-12-16",
+    "risk": ""
+  },
+  {
+    "row": [
+      "LUX* Al Bridi",
+      "阿聯酋",
+      "Al Bridi",
+      "LUX*",
+      "2028",
+      "第 1 季 · 35 頂帳篷",
+      "https://press.theluxcollective.com/en/press-releases/theluxcollective-next-chapter-of-global-growth",
+      "奢華露營"
+    ],
+    "official": true,
+    "adminDivision1": "沙迦酋長國",
+    "profile": "",
+    "progress": "沙丘間的奢華帳篷度假村。集團 12 月 8 日公告列 2028 年第 1 季，單館頁仍留有 2027 年。",
+    "links": [
+      [
+        "品牌單館頁",
+        "https://www.luxresorts.com/en/uae/hotel/luxalbridi"
+      ]
+    ],
+    "checked": "2026-12-16",
+    "risk": "DELAYED"
+  },
+  {
+    "row": [
+      "LUX* Khorfakkan",
+      "阿聯酋",
+      "Khorfakkan",
+      "LUX*",
+      "2028",
+      "第 1 季 · 45 間",
+      "https://press.theluxcollective.com/en/press-releases/theluxcollective-next-chapter-of-global-growth",
+      "新飯店"
+    ],
+    "official": true,
+    "adminDivision1": "沙迦酋長國",
+    "profile": "",
+    "progress": "面向阿曼灣的海灘度假村。集團 12 月 8 日公告列 2028 年第 1 季，單館頁仍留有 2027 年。",
+    "links": [
+      [
+        "品牌單館頁",
+        "https://www.luxresorts.com/en/uae/hotel/luxkhorfakkan"
+      ]
+    ],
+    "checked": "2026-12-16",
+    "risk": "DELAYED"
+  },
+  {
+    "row": [
+      "Ulusaba Rock Lodge",
+      "南非",
+      "Sabi Sand",
+      "Virgin Limited Edition",
+      "2027",
+      "4 月 · 翻修重開",
+      "https://www.virginlimitededition.com/ulusaba",
+      "翻修重開"
+    ],
+    "official": true,
+    "adminDivision1": "普馬蘭加省",
+    "profile": "",
+    "progress": "Virgin Limited Edition 分兩期重開 Ulusaba，Safari Lodge 目標為 2026 年 12 月，Rock Lodge 為 2027 年 4 月。",
+    "links": [
+      [
+        "園區改建公告",
+        "https://www.virginlimitededition.com/ulusaba/faqs/"
+      ]
+    ],
+    "checked": "2026-12-16",
+    "risk": ""
+  },
+  {
+    "row": [
+      "andBeyond Xaranna Okavango Delta Lodge",
+      "波札那",
+      "Okavango Delta",
+      "andBeyond",
+      "2027",
+      "8 月 · 9 間套房",
+      "https://www.andbeyond.com/lodge-editorial/xaranna-okavango-delta-lodge/",
+      "翻修重開"
+    ],
+    "official": true,
+    "adminDivision1": "西北區",
+    "profile": "",
+    "progress": "營運方確認將於 2027 年 8 月重新開放。9 間套房中包含一間家庭套房。",
+    "links": [
+      [
+        "套房規劃",
+        "https://www.andbeyond.com/lodge-editorial/xaranna-okavango-delta-lodge/accommodation/"
+      ]
+    ],
+    "checked": "2026-12-16",
+    "risk": ""
+  },
+  {
+    "row": [
+      "LUX* Xinii Victoria Falls",
+      "辛巴威",
+      "Victoria Falls",
+      "LUX*",
+      "2028",
+      "第 4 季 · 首期 12 棟",
+      "https://press.theluxcollective.com/press-releases/theluxcollective-next-chapter-of-global-growth",
+      "奢華野生動物旅宿"
+    ],
+    "official": true,
+    "adminDivision1": "北馬塔貝萊蘭省",
+    "profile": "",
+    "progress": "度假村位於贊比西河畔，距維多利亞瀑布約 35 公里。集團公告列 2028 年第 4 季。",
+    "links": [
+      [
+        "簽約資訊",
+        "https://press.theluxcollective.com/press-releases/theluxcollective-globalexpansion-newsignings-worldwidepipeline"
+      ],
+      [
+        "品牌名錄",
+        "https://www.luxresorts.com/about-us"
+      ]
+    ],
+    "checked": "2026-12-16",
+    "risk": ""
+  },
+  {
+    "row": [
+      "LUX* Serengeti Ormarrei",
+      "坦尚尼亞",
+      "Serengeti · Togoro",
+      "LUX*",
+      "2028",
+      "第 1 季 · 集團目標",
+      "https://press.theluxcollective.com/press-releases/theluxcollective-next-chapter-of-global-growth",
+      "奢華野生動物旅宿"
+    ],
+    "official": true,
+    "adminDivision1": "馬拉區",
+    "profile": "",
+    "progress": "集團與 Ormarrei Camps and Lodges 在 2026 年 11 月簽約，地點在塞倫蓋提東北部的 Togoro。",
+    "links": [],
+    "checked": "2026-12-16",
+    "risk": ""
+  },
+  {
+    "row": [
+      "LUX* Akagera",
+      "盧安達",
+      "Akagera",
+      "LUX*",
+      "TBA",
+      "26 間 · 奢華帳篷",
+      "https://press.theluxcollective.com/press-releases/theluxcollective-next-chapter-of-global-growth",
+      "奢華野生動物旅宿"
+    ],
+    "official": true,
+    "adminDivision1": "東部省",
+    "profile": "",
+    "progress": "集團確認新建案，與已在 2026 年開業的 SALT of Akagera 分別營運。",
+    "links": [
+      [
+        "已開業的兩館",
+        "https://press.theluxcollective.com/press-releases/theluxcollective-launches-luxlakekivu-saltofakagera"
+      ]
+    ],
+    "checked": "2026-12-16",
+    "risk": ""
+  },
+  {
+    "row": [
+      "LUX* Volcanoes",
+      "盧安達",
+      "Volcanoes National Park",
+      "LUX*",
+      "TBA",
+      "26 棟生態旅宿",
+      "https://press.theluxcollective.com/press-releases/theluxcollective-next-chapter-of-global-growth",
+      "奢華野生動物旅宿"
+    ],
+    "official": true,
+    "adminDivision1": "",
+    "profile": "",
+    "progress": "可遠眺維龍加火山群，提供雨林健行體驗。國家公園周邊的精確館址尚待確認。",
+    "links": [
+      [
+        "集團計畫",
+        "https://press.theluxcollective.com/en/press-releases/theluxcollective-enters-rwanda"
+      ]
+    ],
+    "checked": "2026-12-16",
+    "risk": ""
+  },
+  {
+    "row": [
+      "LUX* Nyungwe",
+      "盧安達",
+      "Nyungwe National Park",
+      "LUX*",
+      "TBA",
+      "樹屋式套房",
+      "https://press.theluxcollective.com/press-releases/theluxcollective-next-chapter-of-global-growth",
+      "奢華野生動物旅宿"
+    ],
+    "official": true,
+    "adminDivision1": "",
+    "profile": "",
+    "progress": "規劃於雨林環境中設置高架套房。國家公園橫跨數省，待館址確認後再指定行政區。",
+    "links": [
+      [
+        "集團計畫",
+        "https://press.theluxcollective.com/en/press-releases/theluxcollective-enters-rwanda"
+      ],
+      [
+        "公園範圍",
+        "https://www.environment.gov.rw/fileadmin/user_upload/Moe/Publications/Ministerial_Orders_and_Instructions/Pariki_y_Igihugu_Akagera__Nyungwe__Ibirunga_na_Gishwati-Mukura.pdf#page=7"
+      ]
+    ],
+    "checked": "2026-12-16",
+    "risk": ""
   }
 ]
