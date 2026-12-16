@@ -39,13 +39,17 @@
       [
         "希爾頓餐飲公告",
         "https://stories.hilton.com/apac/releases/conrad-kuala-lumpur-dining-and-social-experiences"
+      ],
+      [
+        "希爾頓 2026 年第 4 季清單",
+        "https://stories.hilton.com/releases/where-hilton-is-opening-and-renovating-this-season-2026-q4"
       ]
     ],
-    "progress": "希爾頓單館頁與餐飲公告指向 2026 年底，集團開幕清單則列 2027 年首季。",
+    "progress": "希爾頓第 4 季清單預告 2026 年 12 月開幕，隔年新館清單則列 2027 年第 1 季。正式開幕日待確認。",
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "吉隆坡聯邦直轄區",
-    "bookingStatus": "官網列出自 2026 年 12 月 28 日起接受預訂。"
+    "bookingStatus": "官網可預訂 2026 年 12 月 28 日起的住宿。"
   },
   {
     "row": [
@@ -440,6 +444,10 @@
       [
         "AWC 年報",
         "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=100"
+      ],
+      [
+        "AWC 兩館開發時程",
+        "https://hub.optiwise.io/storage/8/presentation/2026/20260514-awc-oppday-1q2026.pdf#page=23"
       ]
     ],
     "progress": "AWC 規劃整合 OP Place、Swan Hotel 與 OP Garden，設置約 160 至 180 間客房。開發案尚待內部核准。",
@@ -454,14 +462,23 @@
       "峴港",
       "Nobu",
       "TBA",
-      "200 間",
+      "開幕年待定",
       "https://www.nobuhotels.com/hotel-collection/nobu-hotel-danang/",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "Nobu 已公布峴港新館規劃，另有 271 戶品牌住宅，開幕日待定。",
+    "links": [
+      [
+        "開發案工程進度",
+        "https://nobudanang.vn/vi/"
+      ],
+      [
+        "越南市場供給預估",
+        "https://www.phs.vn/tin-tuc/can-gio-vung-tau-ho-tram-ruc-rich-them-hang-ngan-phong-khach-san/6439202"
+      ]
+    ],
+    "progress": "Nobu 公布的規劃為 200 間客房、271 戶住宅。當地市場報告另列 186 間，房量及正式開幕日待確認。",
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "峴港市"
@@ -822,7 +839,7 @@
       "千島湖",
       "Anantara",
       "TBA",
-      "2027 或 2028 年",
+      "2027 或 2028 年 · 160 間",
       "https://www.minorhotels.com/en/upcoming-openings",
       ""
     ],
@@ -832,21 +849,25 @@
       [
         "集團媒體資料庫",
         "https://media.minorhotels.com/en-GLO/assets/categories/5491/"
+      ],
+      [
+        "Minor Hotels 簽約公告",
+        "https://media.minorhotels.com/en-GLO/247240-minor-hotels-continues-china-expansion-with-anantara-thousand-island-lake-resort/"
       ]
     ],
-    "progress": "Minor Hotels 開幕清單列 2027 年，集團媒體資料庫則列 2028 年，尚待單館確認。",
+    "progress": "Minor Hotels 簽約時預計 2027 年 10 月開幕。集團開幕清單仍列 2027 年，媒體資料庫則列 2028 年。",
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "浙江省"
   },
   {
     "row": [
-      "Anantara Clear Water Bay Sanya",
+      "Anantara Clear Water Bay Sanya Resort",
       "中國大陸",
-      "三亞",
+      "陵水清水灣",
       "Anantara",
       "TBA",
-      "2027 或 2028 年",
+      "2027 或 2028 年 · 90 間",
       "https://www.minorhotels.com/en/upcoming-openings",
       ""
     ],
@@ -856,12 +877,24 @@
       [
         "集團媒體資料庫",
         "https://media.minorhotels.com/en-GLO/assets/categories/5491/"
+      ],
+      [
+        "Minor Hotels 簽約公告",
+        "https://media.minorhotels.com/en-GLO/249444-minor-hotels-strengthens-china-portfolio-with-anantara-clear-water-bay-sanya-resort/"
+      ],
+      [
+        "鳳悅美諾選址公告",
+        "https://www.prnasia.com/story/487396-1.shtml"
       ]
     ],
-    "progress": "Minor Hotels 開幕清單列 2027 年，集團媒體資料庫則列 2028 年，尚待單館確認。",
+    "progress": "館名沿用三亞，實際位於海南陵水黎族自治縣，距三亞市中心約 35 公里。集團開幕清單列 2027 年，媒體資料庫列 2028 年。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "海南省"
+    "adminDivision1": "海南省",
+    "previousNames": [
+      "Anantara Clear Water Bay Sanya",
+      "三亞清水灣安納塔拉度假酒店"
+    ]
   },
   {
     "row": [
@@ -976,7 +1009,12 @@
     ],
     "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "希爾頓峇里島簽約公告",
+        "https://stories.hilton.com/apac/releases/waldorf-astoria-sets-the-stage-for-unforgettable-luxury-in-bali"
+      ]
+    ],
     "progress": "希爾頓同一份公告的概述列 2027 年，單館段落則列 2029 年初，規劃 71 棟別墅及 68 間套房。",
     "risk": "",
     "checked": "2026-12-16",
@@ -1194,7 +1232,7 @@
         "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=100"
       ],
       [
-        "Globlex 研究報告",
+        "Globlex 時程預估",
         "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf#page=2"
       ],
       [
@@ -1202,7 +1240,7 @@
         "https://hub.optiwise.io/storage/8/presentation/2026/20260514-awc-oppday-1q2026.pdf#page=23"
       ]
     ],
-    "progress": "Nobu 與 AWC 合作修復 East Asiatic Company 舊址。AWC 年報列 2027 年，Globlex 估計 2028 年，仍待核對後者所指的館址。",
+    "progress": "Nobu 與 AWC 規劃修復 East Asiatic Company 舊址。開發商列 2027 年，另有研究報告列 2028 年，但未明示館址。",
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "曼谷",
@@ -2104,5 +2142,114 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "上海市"
+  },
+  {
+    "row": [
+      "ME by Meliá Bangkok Sukhumvit 24",
+      "泰國",
+      "曼谷",
+      "ME by Meliá",
+      "2027",
+      "第 4 季換牌 · 暫名",
+      "https://www.assetworldcorp-th.com/en/newsroom/news-activities/1133/awc-and-meli%C3%A1-hotels-international-scale-strategic-partnership-to-expand-luxury-and-lifestyle-portfolio-with-over-3000-keys-across-destinations",
+      "品牌轉換"
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "集團換牌公告",
+        "https://www.hospitalitynet.org/announcement/41015388/melia-hotels-international-to-bring-me-by-melia-to-asia-with-the-kasem-house-bangkok-hotel"
+      ],
+      [
+        "過渡期飯店官網",
+        "https://www.melia.com/en/hotels/thailand/bangkok/hotel-the-kasem-house-bangkok-5735"
+      ],
+      [
+        "歷任品牌",
+        "https://asiahotelier.com/news/melia-replaces-hilton-awc-sukhumvit-bangkok/"
+      ],
+      [
+        "兩館換牌時程",
+        "https://www.ttgasia.com/2026/11/18/melia-to-debut-me-brand-in-asia-with-bangkok-hotel/"
+      ]
+    ],
+    "progress": "此館原為 Hilton Sukhumvit Bangkok，2026 年 11 月由Meliá 集團接手。素坤逸 24 巷的 280 間客房預計於 2027 年底換上 ME 品牌。",
+    "risk": "",
+    "checked": "2026-12-16",
+    "adminDivision1": "曼谷",
+    "formerName": "The Kasem House Bangkok Hotel Affiliated by Meliá",
+    "previousNames": [
+      "Hilton Sukhumvit Bangkok"
+    ]
+  },
+  {
+    "row": [
+      "Meliá Bangkok Sukhumvit 26",
+      "泰國",
+      "曼谷",
+      "Meliá Hotels & Resorts",
+      "2027",
+      "第 4 季換牌 · 暫名",
+      "https://www.assetworldcorp-th.com/en/newsroom/news-activities/1133/awc-and-meli%C3%A1-hotels-international-scale-strategic-partnership-to-expand-luxury-and-lifestyle-portfolio-with-over-3000-keys-across-destinations",
+      "品牌轉換"
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "集團換牌公告",
+        "https://www.hospitalitynet.org/announcement/41015389/melia-hotels-international-adds-the-hotel-bangkok-sukhumvit-26-to-melia-hotels-resorts-portfolio"
+      ],
+      [
+        "過渡期飯店官網",
+        "https://www.melia.com/en/hotels/thailand/bangkok/hotel-bangkok-sukhumvit-26-5737"
+      ],
+      [
+        "歷任品牌",
+        "https://asiahotelier.com/news/melia-replaces-hilton-awc-sukhumvit-bangkok/"
+      ],
+      [
+        "兩館換牌時程",
+        "https://www.ttgasia.com/2026/11/18/melia-to-debut-me-brand-in-asia-with-bangkok-hotel/"
+      ]
+    ],
+    "progress": "素坤逸 26 巷的 177 間客房原由希爾頓逸林營運。Meliá 集團於 2026 年 11 月接手，預計於 2027 年底正式掛上 Meliá 品牌。",
+    "risk": "",
+    "checked": "2026-12-16",
+    "adminDivision1": "曼谷",
+    "formerName": "The Hotel Bangkok Sukhumvit 26 Affiliated by Meliá",
+    "previousNames": [
+      "DoubleTree by Hilton Sukhumvit Bangkok"
+    ]
+  },
+  {
+    "row": [
+      "Koh Samui Marriott Resort & Spa",
+      "泰國",
+      "蘇美島",
+      "Marriott Hotels",
+      "2028",
+      "開發商換牌目標年",
+      "https://www.assetworldcorp-th.com/en/newsroom/news-activities/1041/awc-partners-with-marriott-international-to-develop-the-ritz-carlton-at-aquatique-in-pattaya-and-marriott-hotel-in-koh-samui-reinforcing-a-long-standing-strategic-partnership-in-sustainable-tourism-across-two-of-thailand-s-key-beach-destinations",
+      "品牌轉換"
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "AWC 換牌時程",
+        "https://hub.optiwise.io/storage/8/presentation/2026/20260514-awc-oppday-1q2026.pdf#page=26"
+      ],
+      [
+        "現行飯店官網",
+        "https://www.marriott.com/en-us/hotels/usmss-sheraton-samui-resort/overview/"
+      ]
+    ],
+    "progress": "查汶海灘南側的 Sheraton Samui Resort 將改掛萬豪品牌。業主規劃增設附私人泳池的海濱別墅。",
+    "risk": "",
+    "checked": "2026-12-16",
+    "adminDivision1": "素叻他尼府",
+    "formerName": "Sheraton Samui Resort"
   }
 ]

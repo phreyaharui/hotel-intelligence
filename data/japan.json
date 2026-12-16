@@ -486,8 +486,8 @@
       "日本",
       "東京澀谷",
       "TRUNK",
-      "TBA",
-      "暫名 · 年份待確認",
+      "2028",
+      "暫名 · 125 間",
       "https://www.trunk-base.com/development/",
       ""
     ],
@@ -495,38 +495,45 @@
     "profile": "",
     "links": [
       [
-        "母集團開發計畫",
-        "https://www.tgn.co.jp/development/development/"
+        "T&G 第 3 季開幕計畫",
+        "https://tdnet-pdf.kabutan.jp/20261111/140120261111573328.pdf#page=22"
+      ],
+      [
+        "T&G 開幕與竣工時程",
+        "https://pdf.irpocket.com/C4331/xoA3/tx0r/A30D/MJ0X.pdf#page=16"
       ]
     ],
-    "progress": "TRUNK 官網列道玄坂二丁目南地區的新館預計 2028 年開幕，母集團開發頁仍列 2027 年。先保留兩個時程。",
+    "progress": "澀谷道玄坂二丁目的新館預計於 2027 年竣工，2028 年開幕。",
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "東京都"
   },
   {
     "row": [
-      "TRUNK(HOTEL) KOBE",
+      "GRAND GENTLE KOBE",
       "日本",
       "神戶三宮",
-      "TRUNK",
+      "GENTLE",
       "2028",
-      "暫名 · 月份待定",
-      "https://www.trunk-base.com/development/",
+      "春季 · 63 間",
+      "https://www.tgn.co.jp/news/post/587/",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [
       [
-        "母集團開發計畫",
-        "https://www.tgn.co.jp/development/development/"
+        "T&G 第 3 季開幕計畫",
+        "https://tdnet-pdf.kabutan.jp/20261111/140120261111573328.pdf#page=22"
       ]
     ],
-    "progress": "TRUNK 規劃在神戶三宮雲井通五丁目再開發大樓高樓層開設奢華精品飯店。品牌及母集團均列 2028 年。",
+    "progress": "GENTLE 旗下首間 GRAND GENTLE 將進駐直通神戶三宮站的雙塔一期大樓，設有頂樓無邊際泳池，可眺望六甲山與瀨戶內海。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "兵庫縣"
+    "adminDivision1": "兵庫縣",
+    "previousNames": [
+      "TRUNK(HOTEL) KOBE"
+    ]
   },
   {
     "row": [
@@ -647,5 +654,52 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "北海道"
+  },
+  {
+    "row": [
+      "THE GENTLE OSAKA KITAHAMA",
+      "日本",
+      "大阪北濱",
+      "GENTLE",
+      "2030",
+      "暫名 · 約 40 間",
+      "https://www.tgn.co.jp/news/post/593/",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "T&G 將在大阪北濱營運這間都市奢華飯店，規劃頂樓泳池與酒吧，客房平均約 40 平方公尺。",
+    "risk": "",
+    "checked": "2026-12-16",
+    "adminDivision1": "大阪府"
+  },
+  {
+    "row": [
+      "T&G Hotel Project, Tokyo Minato",
+      "日本",
+      "東京港區",
+      "品牌待公布",
+      "2030",
+      "開發案暫稱",
+      "https://www.tgn.co.jp/news/post/591/",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "開發商公告",
+        "https://columbiaworks.jp/news/20261111/11252/"
+      ],
+      [
+        "T&G 第 3 季開幕計畫",
+        "https://tdnet-pdf.kabutan.jp/20261111/140120261111573328.pdf#page=22"
+      ]
+    ],
+    "progress": "Columbia Works 與 T&G 已簽訂奢華飯店委託營運協議。T&G 預計 2030 年開幕，尚未公布品牌與館名。",
+    "risk": "",
+    "checked": "2026-12-16",
+    "adminDivision1": "東京都"
   }
 ]
