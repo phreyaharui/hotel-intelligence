@@ -6,25 +6,25 @@
       "首爾龍山",
       "Rosewood",
       "TBA",
-      "約250間；官方來源分別標2027及2028",
-      "https://www.rosewoodhotels.com/sc/seoul",
+      "約250間 · 年份待確認",
+      "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/rosewood-seoul-to-bring-a-new-urban-landmark-to-the-dynamic-city/",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [
       [
-        "Official English announcement",
-        "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/rosewood-seoul-to-bring-a-new-urban-landmark-to-the-dynamic-city/"
+        "瑰麗中文公告",
+        "https://www.rosewoodhotels.com/sc/media/press/2023/rosewood-seoul-to-bring-a-new-urban-landmark-to-the-dynamic-city-opening-in-2027.html"
       ],
       [
-        "Project hotel page",
+        "開發案介紹",
         "https://official.parksideyongsan.kr/en/hotel"
       ]
     ],
-    "progress": "品牌中文飯店頁搜尋索引列2027；英文官方新聞稿目前列2028。開發項目飯店介紹仍列為 Future Opening，暫不選定單一開幕年份。",
-    "risk": "官方開幕年份不一致（2027／2028）",
-    "checked": "2026-12-14",
+    "progress": "瑰麗英文新聞稿列 2028 年，中文公告仍列 2027 年。兩個版本均指龍山同一間飯店。",
+    "risk": "年份待確認",
+    "checked": "2026-12-16",
     "adminDivision1": "首爾特別市"
   },
   {
@@ -40,10 +40,15 @@
     ],
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "首爾站北側位置報導",
+        "https://biz.chosun.com/en/en-retail/2026/11/20/QDZHTNQKNZEZFB5WXM6SXCGATU/"
+      ]
+    ],
+    "progress": "文華東方已宣布在首爾開設 128 間客房與套房的精品酒店，目標於 2030 年迎賓。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "首爾特別市"
   },
   {
@@ -53,17 +58,27 @@
       "首爾",
       "Janu",
       "TBA",
-      "名稱及開發計畫待官方重新確認",
+      "城市待核實",
       "https://biz.chosun.com/en/en-retail/2025/11/26/GPZTNGBX3RCLLDCZYHNBFJJ5QA/",
       ""
     ],
     "official": false,
     "profile": "",
-    "links": [],
-    "progress": "2025-11-26 媒體報導仍在評估首爾開幕；最終地址及品牌待確認",
+    "links": [
+      [
+        "Janu 目的地名錄",
+        "https://www.janu.com/destinations/"
+      ],
+      [
+        "新世界開發公告",
+        "https://www.shinsegaegroupnewsroom.com/shinsegae-property-to-build-aman-seoul/"
+      ]
+    ],
+    "progress": "Janu 僅公布韓國。早期報導提及的清潭洞原址現由新世界與安縵公布 Aman Seoul，另設 Janu 首爾館的資訊尚待證實。",
     "risk": "",
-    "checked": "2026-12-13",
-    "adminDivision1": "首爾特別市"
+    "checked": "2026-12-16",
+    "adminDivision1": "首爾特別市",
+    "outOfScope": true
   },
   {
     "row": [
@@ -71,18 +86,28 @@
       "韓國",
       "濟州涯月",
       "Janu",
-      "2027",
-      "下半年 · 計畫階段",
+      "TBA",
+      "城市待核實",
       "https://consensus.hankyung.com/analysis/downpdf?report_idx=654455#page=3",
       ""
     ],
     "official": false,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "Janu 目的地名錄",
+        "https://www.janu.com/destinations/"
+      ],
+      [
+        "涯月開發報導",
+        "https://www.corebeat.co.kr/article/591"
+      ]
+    ],
+    "progress": "研究報告列有濟州涯月案。Janu 官網僅列韓國，未確認地點或開幕年。保留此案供追查。",
     "risk": "",
-    "checked": "2026-12-12",
-    "adminDivision1": "濟州特別自治道"
+    "checked": "2026-12-16",
+    "adminDivision1": "濟州特別自治道",
+    "outOfScope": true
   },
   {
     "row": [
@@ -91,8 +116,8 @@
       "首爾中區",
       "Paradise",
       "2028",
-      "189間全套房",
-      "https://kind.krx.co.kr/external/2025/10/21/000050/20251021000081/10601.htm",
+      "月份待定",
+      "https://kind.krx.co.kr/external/2025/10/15/000351/20251015000985/10002.htm",
       ""
     ],
     "official": true,
@@ -107,9 +132,9 @@
         "https://baumcm.co.kr/eng/project/project_view.php?page=1&prdcode=2510150021"
       ]
     ],
-    "progress": "2025-10-21 韓國證券交易所企業公告確認2028年開幕目標；工程管理公司確認興建中",
+    "progress": "Paradise 公告與工程管理公司均列 2028 年開幕，位於首爾獎忠洞舊總部。研究報告預估 189 間套房。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "首爾特別市"
   },
   {
@@ -119,16 +144,25 @@
       "首爾龍山",
       "Sheraton",
       "2029",
-      "265間 · 五星定位",
-      "https://consensus.hankyung.com/analysis/downpdf?report_idx=654455#page=3",
+      "報導目標 · 265間",
+      "https://www.etnews.com/20241210000239",
       ""
     ],
     "official": false,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "簽約現場",
+        "https://www.newsis.com/view/NISI20241127_0020609298"
+      ],
+      [
+        "五星級飯店研究",
+        "https://consensus.hankyung.com/analysis/downpdf?report_idx=654455#page=3"
+      ]
+    ],
+    "progress": "韓媒報導 SYS Holdings 與萬豪簽署委託經營合約，規劃在龍山電子商場開設 265 間客房的喜來登。",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-16",
     "adminDivision1": "首爾特別市"
   },
   {
@@ -137,17 +171,26 @@
       "韓國",
       "首爾清潭洞",
       "Aman",
-      "2030",
-      "媒體目標年，官方未公布日期",
+      "TBA",
+      "開幕年待定",
       "https://www.aman.com/aman-seoul",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "新世界開發公告",
+        "https://www.shinsegaegroupnewsroom.com/shinsegae-property-to-build-aman-seoul/"
+      ],
+      [
+        "時程報導",
+        "https://sentv.co.kr/article/view/sentv202609280109"
+      ]
+    ],
+    "progress": "安縵與新世界確認首爾清潭洞案包含飯店、私人住宅與會員俱樂部。媒體提及 2030 年，品牌尚未公布開幕年。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "首爾特別市"
   },
   {
@@ -158,40 +201,49 @@
       "The Plaza",
       "2029",
       "全面翻新重開",
-      "https://www.hoteltheplaza.com/jp/",
+      "https://www.hoteltheplaza.com/",
       "翻新重開"
     ],
     "official": true,
     "profile": "",
     "links": [
       [
-        "Previous opening-date source",
-        "https://www.sentv.co.kr/article/view/sentv202609280109?d=pc"
+        "翻修報導",
+        "https://biz.chosun.com/en/en-retail/2026/11/20/QDZHTNQKNZEZFB5WXM6SXCGATU/"
       ]
     ],
-    "progress": "2026-09-30 停業，官方目標2029年翻修重開",
+    "progress": "飯店公告自 2026 年 9 月 30 日起暫停營業，目標於 2029 年完成整修後重新開幕。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "首爾特別市"
   },
   {
     "row": [
-      "Capella Seoul",
+      "Capella Residences Seoul",
       "韓國",
       "首爾瑞草",
-      "Capella",
-      "2028",
-      "目標年 · 待官方查證",
-      "https://www.standardabroad.com/city/seoul/articles/where-to-stay-in-seoul",
+      "Capella Residences",
+      "TBA",
+      "品牌住宅 · 不列飯店",
+      "https://capellahotels.com/en/seoul-residences",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "品牌名錄",
+        "https://capellahotels.com/en"
+      ]
+    ],
+    "progress": "官網介紹為 Capella Residences Seoul。住宅完工與交屋時程不列為飯店開幕。",
     "risk": "",
-    "checked": "2026-12-12",
-    "adminDivision1": "首爾特別市"
+    "checked": "2026-12-16",
+    "adminDivision1": "首爾特別市",
+    "previousNames": [
+      "Capella Seoul"
+    ],
+    "outOfScope": true
   },
   {
     "row": [
@@ -199,18 +251,24 @@
       "韓國",
       "首爾",
       "Ritz-Carlton",
-      "TBA",
-      "品牌及日期待官方查證",
-      "https://www.standardabroad.com/city/seoul/articles/where-to-stay-in-seoul",
+      "2031",
+      "報導目標 · 超出追蹤年份",
+      "https://www.edaily.co.kr/News/Read?newsId=02161526642138416",
       ""
     ],
     "official": false,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "開發報導",
+        "https://biz.sbs.co.kr/amp/article/20000229879"
+      ]
+    ],
+    "progress": "原千禧希爾頓用地 IOTA Seoul 案，麗思卡爾頓獲選為優先議約對象。2031 年是開發目標，最終合約待確認。",
     "risk": "",
-    "checked": "2026-12-12",
-    "adminDivision1": "首爾特別市"
+    "checked": "2026-12-16",
+    "adminDivision1": "首爾特別市",
+    "outOfScope": true
   },
   {
     "row": [
@@ -218,8 +276,8 @@
       "韓國",
       "平澤",
       "InterContinental",
-      "2027",
-      "244間 · 年份待官方確認",
+      "TBA",
+      "新日期待公布",
       "https://www.ihgplc.com/news-and-media/news-releases/2022/intercontinental-hotels-and-resorts-to-pioneer-luxury-hospitality-in-pyeongtaek",
       ""
     ],
@@ -227,13 +285,13 @@
     "profile": "",
     "links": [
       [
-        "Previous opening-date source",
-        "https://file.alphasquare.co.kr/media/pdfs/market-report/%EA%B8%B0%ED%83%80%EC%9D%B4%EB%AF%B820260115%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C.#page=10"
+        "2026 年工程進度",
+        "https://m.newspic.kr/view.html?cp=l1NnR32T&nid=2026091716531261906&pn=695"
       ]
     ],
-    "progress": "IHG 早期官方簽約公告確認；2027目標年仍待最新官方確認",
-    "risk": "",
-    "checked": "2026-12-13",
+    "progress": "IHG 舊公告預計 2025 年開幕、設 244 間客房。2026 年 9 月韓媒報導仍在洽談施工合約，規劃調整為 260 間。",
+    "risk": "DELAYED",
+    "checked": "2026-12-16",
     "adminDivision1": "京畿道"
   },
   {
@@ -242,30 +300,59 @@
       "韓國",
       "麗水",
       "JW Marriott",
-      "2029",
-      "2029完工目標 · 261間（媒體資料）",
-      "https://www.demographics.gfez.go.kr/kor/index.do",
+      "TBA",
+      "規劃261間 · 開幕年待定",
+      "https://www.cms.gfez.go.kr/kor/index.do",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [
       [
-        "Previous source",
-        "https://chanveler.github.io/industry-notes/%EC%97%AC%ED%96%89/05_%EC%97%AC%ED%96%89_%ED%98%B8%ED%85%94%EA%B3%BC%EB%A0%8C%ED%84%B0%EC%B9%B4"
+        "動工進度",
+        "https://biz.heraldcorp.com/article/10965878"
       ],
       [
-        "Developer announcement reported by Yonhap",
+        "簽約與客房規劃",
         "https://www.yna.co.kr/view/AKR20260320043100008"
       ],
       [
-        "Latest construction update",
-        "https://biz.heraldcorp.com/article/10965878"
+        "工程時程",
+        "https://www.yna.co.kr/view/AKR20260212074200054"
       ]
     ],
-    "progress": "2026-12 主管機關公布預計2027年3月動工；2029年完工目標，開幕日期待確認",
+    "progress": "光陽灣圈經濟自由區廳預計 2027 年 3 月動工。2029 年底是完工目標，尚待公布飯店開幕日。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "全羅南道"
+  },
+  {
+    "row": [
+      "Banyan Tree Busan Haeundae",
+      "韓國",
+      "釜山機張郡",
+      "Banyan Tree",
+      "TBA",
+      "會員試住 · 正式開幕待定",
+      "https://www.banyantree.com/south-korea/busan",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "官方訂房說明",
+        "https://www.banyantree.com/banyan-tree-busan-haeundae-booking-form"
+      ],
+      [
+        "會員試住報導",
+        "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261216.22010004979&kid=0200"
+      ]
+    ],
+    "progress": "2026 年 12 月 15 日起開放指定會員試住。品牌官網仍列即將開幕，尚待確認全面對外營業日期。",
+    "risk": "",
+    "checked": "2026-12-16",
+    "adminDivision1": "釜山廣域市",
+    "bookingStatus": "官網提供預訂需求表，尚未開放線上即時訂房。"
   }
 ]

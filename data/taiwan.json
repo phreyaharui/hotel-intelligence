@@ -3,17 +3,17 @@
     "row": [
       "Four Seasons Hotel Taipei",
       "台灣",
-      "台北",
+      "台北信義區",
       "Four Seasons",
       "2028",
-      "未定",
+      "月份待定",
       "https://www.fourseasons.com/newopenings/",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [],
-    "progress": "",
+    "progress": "四季官網列出 2028 年開幕，飯店位於台北 101 對面。",
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "臺北市"
@@ -25,17 +25,32 @@
       "台南",
       "Signia Hilton",
       "2027",
-      "上半年 · 344間",
-      "https://stories.hilton.com/apac/releases/hilton-luxury-sets-the-stage-for-2027",
-      ""
+      "5月 · 344間",
+      "https://www.hilton.com/zh-hant/hotels/tnnsasa-signia-tainan/",
+      "品牌轉換"
     ],
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "希爾頓開幕計畫",
+        "https://stories.hilton.com/apac/releases/hilton-luxury-sets-the-stage-for-2027"
+      ],
+      [
+        "台南市政府",
+        "https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8779687"
+      ],
+      [
+        "前身飯店",
+        "https://www.taipeitimes.com/News/biz/archives/2020/05/01/2003735579"
+      ]
+    ],
+    "progress": "原台南大億麗緻酒店全面翻修後換牌。希爾頓飯店頁預計 2027 年 5 月開幕。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "臺南市"
+    "adminDivision1": "臺南市",
+    "formerName": "Tayih Landis Hotel Tainan",
+    "bookingStatus": "尚未開放訂房"
   },
   {
     "row": [
@@ -43,22 +58,26 @@
       "台灣",
       "台北信義區",
       "Park Hyatt",
-      "2027",
-      "目標年，178間客房 · 年份待官方確認",
-      "https://www.acnnewswire.com/press-release/english/41025/taipei-sky-tower-unveils-taipei%27s-latest-mixed-use-development",
+      "TBA",
+      "開幕年待定",
+      "https://www.theskytaipei.com/project",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [
       [
-        "Previous opening-date source",
-        "https://www.tatlerasia.com/lifestyle/travel/taipei-xinyi-4-new-hotels-zh-hant"
+        "凱悅開發名單",
+        "https://www.hyatt.com/development/explore-hotels/"
+      ],
+      [
+        "時程報導",
+        "https://www.harpersbazaar.com/tw/life/trips/g74459792/2027-new-hotels-opening-in-taiwan/"
       ]
     ],
-    "progress": "2018-01-23 開發商正式公布品牌合作；2027目標年仍待最新官方確認",
+    "progress": "台北天空塔規劃將柏悅設於 16 至 28 樓。凱悅列為開發中，尚未公布新的開幕日期。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "臺北市"
   },
   {
@@ -67,104 +86,36 @@
       "台灣",
       "台北信義區",
       "Andaz",
-      "2027",
-      "目標年，243間客房 · 年份待官方確認",
-      "https://www.hyatt.com/development/explore-hotels",
+      "TBA",
+      "開幕年待定",
+      "https://www.theskytaipei.com/project",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [
       [
-        "Previous opening-date source",
-        "https://www.tatlerasia.com/lifestyle/travel/taipei-xinyi-4-new-hotels-zh-hant"
+        "凱悅開發名單",
+        "https://www.hyatt.com/development/explore-hotels/"
+      ],
+      [
+        "時程報導",
+        "https://www.harpersbazaar.com/tw/life/trips/g74459792/2027-new-hotels-opening-in-taiwan/"
       ]
     ],
-    "progress": "Hyatt 官方開發名單確認；2027目標年仍待官方確認",
+    "progress": "台北天空塔規劃將安達仕設於 30 至 49 樓。凱悅列為開發中，尚未公布新的開幕日期。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "臺北市"
   },
   {
     "row": [
-      "Andaz Taichung",
+      "Andaz Taichung CBD",
       "台灣",
-      "台中",
+      "台中西屯區",
       "Andaz",
       "2027",
-      "目標年 · 年份待官方確認",
-      "https://www.economic.taichung.gov.tw/16103/16153/16163/16181/2880637/2880660/2880928",
-      ""
-    ],
-    "official": true,
-    "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://www.harpersbazaar.com/tw/life/trips/g74459792/2027-new-hotels-opening-in-taiwan/"
-      ]
-    ],
-    "progress": "臺中市經發局確認品牌開發計畫；2027開幕年份仍待官方確認",
-    "risk": "",
-    "checked": "2026-12-13",
-    "adminDivision1": "臺中市"
-  },
-  {
-    "row": [
-      "JW Marriott Taichung",
-      "台灣",
-      "台中",
-      "JW Marriott",
-      "2027",
-      "目標年 · 年份待官方確認",
-      "https://www.economic.taichung.gov.tw/16103/16153/16163/16181/2880637/2880660/2880928",
-      ""
-    ],
-    "official": true,
-    "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://www.harpersbazaar.com/tw/life/trips/g74459792/2027-new-hotels-opening-in-taiwan/"
-      ]
-    ],
-    "progress": "臺中市經發局確認品牌開發計畫；2027開幕年份仍待官方確認",
-    "risk": "",
-    "checked": "2026-12-13",
-    "adminDivision1": "臺中市"
-  },
-  {
-    "row": [
-      "Kempinski Taichung",
-      "台灣",
-      "台中",
-      "Kempinski",
-      "2027",
-      "目標年 · 年份待官方確認",
-      "https://www.economic.taichung.gov.tw/16103/16153/16163/16181/2880637/2880660/2880928",
-      ""
-    ],
-    "official": true,
-    "profile": "",
-    "links": [
-      [
-        "Previous source",
-        "https://www.harpersbazaar.com/tw/life/trips/g74459792/2027-new-hotels-opening-in-taiwan/"
-      ]
-    ],
-    "progress": "臺中市經發局確認D-ONE第一大天地凱賓斯基酒店計畫；2027開幕年份仍待官方確認",
-    "risk": "",
-    "checked": "2026-12-13",
-    "adminDivision1": "臺中市"
-  },
-  {
-    "row": [
-      "Hyatt Regency Kaohsiung",
-      "台灣",
-      "高雄",
-      "Hyatt Regency",
-      "2027",
-      "未定 · 年份待官方確認",
+      "興富發預估 · 月份未定",
       "https://www.hyatt.com/development/explore-hotels/",
       ""
     ],
@@ -172,13 +123,111 @@
     "profile": "",
     "links": [
       [
-        "Previous opening-date source",
+        "興富發主管訪談",
+        "https://www.highwealth.com.tw/news_page.php?marketUid=Yr_oH_Gx2nD0ts_L_9csU"
+      ],
+      [
+        "台中市經發局",
+        "https://www.economic.taichung.gov.tw/16103/16153/16163/16181/2880637/2880660/2880928"
+      ]
+    ],
+    "progress": "興富發副總經理於 2026 年 6 月表示，預計 2027 年完工開幕。凱悅開發名單列有此案，確切日期待公布。",
+    "risk": "",
+    "checked": "2026-12-16",
+    "adminDivision1": "臺中市",
+    "previousNames": [
+      "Andaz Taichung"
+    ]
+  },
+  {
+    "row": [
+      "JW Marriott Taichung",
+      "台灣",
+      "台中西屯區",
+      "JW Marriott",
+      "TBA",
+      "開幕年待定",
+      "https://www.economic.taichung.gov.tw/16103/16153/16163/16181/2880637/2880660/2880928",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "台中之鑽規劃",
+        "https://www.bella.tw/articles/design%26gadget/61144/taichung-top-seven-upcoming-hotels-new-landmarks"
+      ],
+      [
+        "時程報導",
         "https://www.harpersbazaar.com/tw/life/trips/g74459792/2027-new-hotels-opening-in-taiwan/"
       ]
     ],
-    "progress": "Hyatt 官方開發名單確認；2027目標年仍待官方確認",
+    "progress": "台中市經發局已列出 JW 萬豪計畫。飯店將進駐台中之鑽，開幕年尚待公布。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
+    "adminDivision1": "臺中市"
+  },
+  {
+    "row": [
+      "Diyida Kempinski Hotel",
+      "台灣",
+      "台中烏日區",
+      "Kempinski",
+      "TBA",
+      "開幕年待定",
+      "https://www.d-one.com.tw/",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "開發商工期說明",
+        "https://www.diyida.com.tw/html/news/news20261208.html"
+      ],
+      [
+        "早期時程報導",
+        "https://www.harpersbazaar.com/tw/life/trips/g74459792/2027-new-hotels-opening-in-taiwan/"
+      ]
+    ],
+    "progress": "D-ONE 第一大天地開發商於 2026 年 12 月 8 日說明工期展延仍在審查中，飯店尚未公布開幕日。",
+    "risk": "",
+    "checked": "2026-12-16",
+    "adminDivision1": "臺中市",
+    "previousNames": [
+      "Kempinski Taichung"
+    ]
+  },
+  {
+    "row": [
+      "Hyatt Regency Kaohsiung",
+      "台灣",
+      "高雄美術館",
+      "Hyatt Regency",
+      "TBA",
+      "開幕年待定",
+      "https://www.hyatt.com/development/explore-hotels/",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "興富發開發進度",
+        "https://www.highwealth.com.tw/news_page.php?marketUid=Yr_oH_Gx2nD0ts_L_9csU"
+      ],
+      [
+        "興富發永續報告",
+        "https://www.highwealth.com.tw/upload/stakeholder/governance/110%E5%B9%B4%E5%BA%A6%E8%88%88%E5%AF%8C%E7%99%BC%E5%BB%BA%E8%A8%ADESG%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=20"
+      ],
+      [
+        "時程報導",
+        "https://playing.ltn.com.tw/article/32706"
+      ]
+    ],
+    "progress": "凱悅開發名單列有此案。興富發確認美術館園區旁的飯店工程持續進行，2027 年是媒體推估。",
+    "risk": "",
+    "checked": "2026-12-16",
     "adminDivision1": "高雄市"
   },
   {
@@ -206,17 +255,26 @@
       "台灣",
       "台北",
       "Marriott",
-      "2028",
-      "另有2029報導",
-      "https://twtv.jp/taipei/new-hotels-taipei-2027/",
+      "TBA",
+      "案名暫定 · 開幕年待定",
+      "https://money.udn.com/money/amp/story/5621/9167998",
       ""
     ],
     "official": false,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "台北雙星酒店規劃",
+        "https://www.taipeitwins.com/tw/introduction/fivestarhotel/"
+      ],
+      [
+        "早期時程報導",
+        "https://twtv.jp/taipei/new-hotels-taipei-2027/"
+      ]
+    ],
+    "progress": "宏匯董事長受訪時表示萬豪將進駐。台北雙星官網列出五星級酒店規劃，飯店正式名稱與開幕日期待公布。",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-16",
     "adminDivision1": "臺北市"
   },
   {
@@ -243,5 +301,54 @@
     "checked": "2026-12-16",
     "adminDivision1": "花蓮縣",
     "formerName": "Farglory Hotel Hualien"
+  },
+  {
+    "row": [
+      "Ambassador Palace Hotel Taipei",
+      "台灣",
+      "台北中山區",
+      "Palace Hotel",
+      "2028",
+      "原址重建 · 106間",
+      "https://en.palacehoteltokyo.com/news/palace-hotel-brand-announces-international-expansion/",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "國賓重建計畫",
+        "https://www.cna.com.tw/news/afe/202309200321.aspx"
+      ]
+    ],
+    "progress": "台北國賓大飯店拆除後原址重建，由國賓與日本 Palace Hotel 合作經營。兩方公布的目標為 2028 年。",
+    "risk": "",
+    "checked": "2026-12-16",
+    "adminDivision1": "臺北市",
+    "redevelopedFrom": "Ambassador Hotel Taipei"
+  },
+  {
+    "row": [
+      "HUALUXE Taipei",
+      "台灣",
+      "台北大同區",
+      "HUALUXE",
+      "2027",
+      "第1季",
+      "https://www.ihg.com/hualuxe/hotels/tw/zh/taipei/tpetc/hoteldetail",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "福容開幕計畫",
+        "https://money.udn.com/money/story/5612/9664790"
+      ]
+    ],
+    "progress": "台北福容華邑酒店位於承德路三段，福容預計 2027 年第 1 季開幕。IHG 以國際五星級服務定位此館。",
+    "risk": "",
+    "checked": "2026-12-16",
+    "adminDivision1": "臺北市"
   }
 ]
