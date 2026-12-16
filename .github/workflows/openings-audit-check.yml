@@ -70,6 +70,15 @@ jobs:
               await page.locator('.hotel-detail summary').click();
               assert((await page.locator('.hotel-detail').innerText()).includes('Sheraton Samui Resort'));
               assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+              for(const width of [320,390,600,601,768,999,1000,1024,1280,1440]){
+                await page.setViewportSize({width,height:860});
+                const m=await page.evaluate(()=>({
+                  page:document.documentElement.scrollWidth,viewport:innerWidth,
+                  search:document.getElementById('q').getBoundingClientRect().width
+                }));
+                assert(m.search>=240 && m.page<=m.viewport+2,engine.name()+' '+width+' '+JSON.stringify(m));
+                console.log(engine.name(),width,'search width',Math.floor(m.search));
+              }
               assert.deepEqual(errors,[]);
               console.log(engine.name(),'old favorites, full CSV, Samui conversion, viewport PASS');
             } finally {await browser.close();}
