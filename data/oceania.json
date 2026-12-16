@@ -6,16 +6,25 @@
       "雪梨",
       "Waldorf Astoria",
       "2027",
-      "Q3",
-      "https://stories.hilton.com/releases/hilton-luxury-sets-the-stage-for-2027",
+      "第 3 季 · 220 間",
+      "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "澳洲旅遊局",
+        "https://www.businessevents.australia.com/en/news/infrastructure-developments-2026-and-beyond"
+      ],
+      [
+        "品牌全球開幕計畫",
+        "https://stories.hilton.com/releases/hilton-luxury-sets-the-stage-for-2027"
+      ]
+    ],
+    "progress": "希爾頓規劃在雪梨環形碼頭開設澳洲首間華爾道夫。澳洲旅遊局列 220 間客房，其中 41 間為套房。",
     "risk": "",
-    "checked": "2026-12-11",
+    "checked": "2026-12-16",
     "adminDivision1": "新南威爾斯州"
   },
   {
@@ -25,17 +34,31 @@
       "黃金海岸",
       "LXR",
       "2027",
-      "Q3",
+      "第 3 季 · 換牌目標",
       "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027",
-      ""
+      "品牌轉換"
     ],
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "換牌公告",
+        "https://stories.hilton.com/releases/lxr-hotels-resorts-debuts-in-australia-new-signing-in-south-east-queensland"
+      ],
+      [
+        "原館訂房頁",
+        "https://www.hilton.com/en/hotels/oololol-imperial-hotel-gold-coast/"
+      ]
+    ],
+    "progress": "原 Palazzo Versace 後來更名為 The Imperial Hotel。希爾頓已將原館列入訂房網，另以 2027 年第 3 季為 LXR 改裝亮相目標。",
     "risk": "",
-    "checked": "2026-12-11",
-    "adminDivision1": "昆士蘭州"
+    "checked": "2026-12-16",
+    "adminDivision1": "昆士蘭州",
+    "formerName": "The Imperial Hotel",
+    "previousNames": [
+      "Palazzo Versace Gold Coast",
+      "Imperial Hotel Gold Coast"
+    ]
   },
   {
     "row": [
@@ -44,22 +67,35 @@
       "基督城",
       "Sheraton",
       "2027",
-      "年中（2026-12最新品牌公告；舊資料Q4）",
-      "https://www.aap.com.au/aapreleases/cision20261207ae14478/",
-      ""
+      "240 間 · 季度待確認",
+      "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
+      "品牌轉換"
     ],
     "official": true,
     "profile": "",
     "links": [
       [
-        "Previous source",
-        "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html"
+        "開發商與五星定位",
+        "https://mainlandcapital.co.nz/sheraton-christchurch/"
+      ],
+      [
+        "原館沿革",
+        "https://www.odt.co.nz/canterbury/christchurch/sheraton-milestone-a-sight-for-sore-eyes-ngreqtoq"
+      ],
+      [
+        "萬豪會議名錄",
+        "https://www.marriott.com/meeting-event-hotels/group-reservations/anzp-meetings"
       ]
     ],
-    "progress": "",
+    "progress": "原 Noah’s Hotel 後由 Rydges 營運，地震後整修改掛喜來登。萬豪 12 月新聞稿列第 3 季，會議名錄仍列第 4 季。",
     "risk": "",
-    "checked": "2026-12-13",
-    "adminDivision1": "坎特伯里大區"
+    "checked": "2026-12-16",
+    "adminDivision1": "坎特伯里大區",
+    "formerName": "Rydges Christchurch",
+    "previousNames": [
+      "Noah's Hotel",
+      "Noah’s Hotel"
+    ]
   },
   {
     "row": [
@@ -68,37 +104,67 @@
       "Wolgan Valley",
       "Ritz-Carlton",
       "2027",
-      "未定",
+      "40 棟獨立度假屋",
       "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
       "品牌轉換"
     ],
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
-    "risk": "",
-    "checked": "2026-12-13",
+    "links": [
+      [
+        "原訂開幕日期",
+        "https://www.emirates.com/media-centre/emirates-and-marriott-international-to-bring-first-ever-ritz-carlton-lodge-globally-to-australias-wolgan-valley/"
+      ],
+      [
+        "澳洲旅遊局",
+        "https://www.businessevents.australia.com/en/news/infrastructure-developments-2026-and-beyond"
+      ],
+      [
+        "萬豪會議名錄",
+        "https://www.marriott.com/meeting-event-hotels/group-reservations/anzp-meetings"
+      ],
+      [
+        "換牌前館名",
+        "https://travelweekly.com.au/emirates-wolgan-valley-to-reopen-as-world-first-ritz-carlton-lodge-after-50m-refurb/"
+      ]
+    ],
+    "progress": "阿聯酋航空最早公布的 2026 年中目標已過。萬豪與澳洲旅遊局均將大藍山保育區的換牌重開案列入 2027 年。",
+    "risk": "DELAYED",
+    "checked": "2026-12-16",
     "adminDivision1": "新南威爾斯州",
     "formerName": "Emirates One&Only Wolgan Valley"
   },
   {
     "row": [
-      "Le Méridien Lindeman Island",
+      "Le Méridien Lindeman Island Resort & Spa",
       "澳洲",
       "Lindeman Island",
       "Le Méridien",
-      "2028",
-      "Q1",
+      "TBA",
+      "2027 年底或 2028 年初",
       "https://www.marriott.com/meeting-event-hotels/group-reservations/anzp-meetings",
-      ""
+      "品牌轉換"
     ],
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "營運方簽約公告",
+        "https://laviehotels.com/la-vie-hotels-resorts-to-manage-le-meridien-lindeman-island-resort-spa-in-queenslands-whitsundays/"
+      ],
+      [
+        "昆士蘭州原址沿革",
+        "https://www.statedevelopment.qld.gov.au/__data/assets/pdf_file/0020/106463/session-three-lindeman-island-presentation.pdf#page=3"
+      ]
+    ],
+    "progress": "Club Med 舊址整修後將由 La Vie 管理。營運方預計 2027 年底重開，萬豪名錄列 2028 年第 1 季。",
     "risk": "",
-    "checked": "2026-12-11",
-    "adminDivision1": "昆士蘭州"
+    "checked": "2026-12-16",
+    "adminDivision1": "昆士蘭州",
+    "formerName": "Club Med Lindeman Island",
+    "previousNames": [
+      "Le Méridien Lindeman Island"
+    ]
   },
   {
     "row": [
@@ -107,16 +173,25 @@
       "皇后鎮",
       "St. Regis",
       "2027",
-      "Q4",
-      "https://thenewgrand.com/most-anticipated/2027/",
+      "年底 · 145 間",
+      "https://marketing.queenstownnz.nz/acton/media/44251/qcb-newsletter-mar-2026",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "",
+    "links": [
+      [
+        "簽約資訊",
+        "https://travelweekly.com.au/marriott-internationals-st-regis-to-debut-in-queenstown-in-late-2027/"
+      ],
+      [
+        "旅遊業開幕名錄",
+        "https://www.travelmonitor.com.au/new-zealand-lines-up-hotel-openings-for-2027/"
+      ]
+    ],
+    "progress": "皇后鎮官方旅遊機構列為 2027 年底開幕。萬豪與 PHC Queenstown 簽約，規劃可眺望瓦卡蒂普湖的新建度假飯店。",
     "risk": "",
-    "checked": "2026-12-11",
+    "checked": "2026-12-16",
     "adminDivision1": "奧塔哥大區"
   },
   {
@@ -126,16 +201,21 @@
       "Bora Bora",
       "Regent",
       "2027",
-      "年底",
-      "https://www.ihgplc.com/en/news-and-media/news-releases/2026/regent-hotels-and-resorts-to-debut-in-french-polynesia-with-signing-of-regent-bora-bora",
+      "年底 · 84 棟水上別墅",
+      "https://www.ihgplc.com/en/news-and-media/news-releases/2026/regent-hotels-and-resorts-to-debut-in-french-polynesia-with-signing-of-regent-bora-bora?cm_mmc=social_own-_-re-_-glo-_-qe-_-ev-_-fb",
       "品牌轉換"
     ],
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "2026-06-01 停業翻修，2026-09-16 IHG公布品牌轉換",
+    "links": [
+      [
+        "IHG 年度開幕計畫",
+        "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-prepares-for-a-landmark-year-of-regent-and-six-senses-openings"
+      ]
+    ],
+    "progress": "原洲際度假村於 2026 年 6 月 1 日停業翻修，IHG 於 9 月公布換牌計畫，預計 2027 年底以麗晶品牌重新開業。",
     "risk": "",
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "adminDivision1": "背風群島",
     "formerName": "InterContinental Bora Bora Resort & Thalasso Spa"
   },
@@ -146,29 +226,29 @@
       "皇后鎮",
       "Kamana",
       "2027",
-      "年底 · 10棟別墅",
+      "年底 · 10 棟別墅",
       "https://www.toda.co.jp/english/investor_relations/pdf/results-briefing-202509.pdf#page=51",
       "獨立奢華度假村"
     ],
     "official": true,
-    "profile": "由皇后鎮精品飯店 Kamana Lakehouse 團隊自行打造的獨立奢華度假品牌，開發商為 Coherent Hotel Ltd.，日本戶田建設於2024年取得其過半股權。規劃10棟奢華別墅、私人主廚服務、水療及無邊際泳池；正式星級與聯盟資格尚未確認。",
+    "profile": "皇后鎮 Kamana Lakehouse 團隊在 Fernhill 打造的獨立奢華度假村。10 棟別墅面向瓦卡蒂普湖，從三房套房、四房私人別墅到十房頂樓套房，適合家庭和團體旅客。",
     "links": [
       [
         "品牌官網",
         "https://www.noctisresort.co.nz/"
       ],
       [
-        "品牌開發公告",
-        "https://www.hospitalitynet.org/announcement/41013064/kamana-lakehouse-team-announces-noctis-queenstowns-130m-luxury-resort-development"
+        "皇后鎮工程進度",
+        "https://assets.simpleviewinc.com/simpleview/image/upload/v1/clients/queenstownnz/Accommodation_Pipeline_November_2025_7b18d5d7-3db5-48f4-904a-2967fe67560c.pdf#page=6"
       ],
       [
-        "施工進度",
-        "https://www.odt.co.nz/otago/queenstown/ultra-luxury-queenstown-retreat-taking-shape-xdnyzeit"
+        "紐西蘭開幕名錄",
+        "https://www.travelmonitor.com.au/new-zealand-lines-up-hotel-openings-for-2027/"
       ]
     ],
-    "progress": "2026-05-16",
+    "progress": "戶田建設列 2027 年，皇后鎮旅遊機構的工程資料列年底。新館鄰近 Kamana Lakehouse，分開計算。",
     "risk": "",
-    "checked": "2026-12-12",
+    "checked": "2026-12-16",
     "adminDivision1": "奧塔哥大區"
   },
   {
@@ -178,18 +258,35 @@
       "Denarau Island",
       "JW Marriott",
       "2027",
-      "2月",
-      "https://www.marriott.com/en-us/destinations/fiji.mi",
+      "第 1 季 · 282 間",
+      "https://fhta.com.fj/jw-marriott-to-debut-in-fiji-through-conversion-of-westin-denarau/",
       "品牌轉換"
     ],
     "adminDivision1": "西部大區",
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "官方確認開發計畫；開幕時間依來源標註",
+    "links": [
+      [
+        "萬豪單館頁",
+        "https://www.marriott.com/en-us/hotels/nanjw-jw-marriott-fiji-resort-and-spa/overview/"
+      ],
+      [
+        "萬豪斐濟名錄",
+        "https://www.marriott.com/en-us/destinations/fiji.mi"
+      ],
+      [
+        "原館登記名稱",
+        "https://fhta.com.fj/business/westin-denarau-island/"
+      ]
+    ],
+    "progress": "簽約公告以 Westin Fiji Golf Resort & Spa 稱呼原館。目標為 2027 年第 1 季，萬豪名錄曾列 2 月。部分餐飲及水療設施將稍晚開放。",
     "risk": "",
-    "checked": "2026-12-13",
-    "formerName": "The Westin Denarau Island Resort & Spa"
+    "checked": "2026-12-16",
+    "formerName": "The Westin Denarau Island Resort & Spa",
+    "previousNames": [
+      "The Westin Fiji Golf Resort & Spa",
+      "The Westin Denarau Island Resort & Spa, Fiji"
+    ]
   },
   {
     "row": [
@@ -198,17 +295,22 @@
       "墨爾本",
       "COMO",
       "2028",
-      "年初 · 102間",
+      "年初 · 102 間",
       "https://de87ve0y4m3tc.cloudfront.net/comohotels.com-2459770069/cms/pressroom/press_release_como_hotels_and_resorts_announced_as_the_hotel_operator_for_landmark_melbourne_development.pdf",
       ""
     ],
     "adminDivision1": "維多利亞州",
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "官方確認開發計畫；開幕時間依來源標註",
+    "links": [
+      [
+        "COMO 開幕名錄",
+        "https://www.comohotels.com/media-centre?updatelang=yes"
+      ]
+    ],
+    "progress": "COMO 公告預定於 2028 年初在墨爾本 St Kilda Road 開幕，飯店占九個樓層，其中一層為 COMO Shambhala 水療空間。",
     "risk": "",
-    "checked": "2026-12-13"
+    "checked": "2026-12-16"
   },
   {
     "row": [
@@ -217,17 +319,22 @@
       "Barossa",
       "InterContinental",
       "2028",
-      "150間 · 原簽約目標",
+      "簽約目標 · 最多 150 間",
       "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-fills-the-luxury-gap-in-the-barossa",
       ""
     ],
     "adminDivision1": "南澳州",
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "官方確認開發計畫；開幕時間依來源標註",
+    "links": [
+      [
+        "南澳州核准公告",
+        "https://plan.sa.gov.au/news/article/2026/planning-decision-made-on-barossa-intercontinental-development"
+      ]
+    ],
+    "progress": "南澳州政府於 2026 年 5 月公布開發許可。IHG 簽約時以 2028 年為開幕目標，實際日期待更新。",
     "risk": "",
-    "checked": "2026-12-13"
+    "checked": "2026-12-16"
   },
   {
     "row": [
@@ -235,9 +342,9 @@
       "澳洲",
       "Parramatta",
       "InterContinental",
-      "2028",
-      "媒體目標年",
-      "https://www.newhotels.io/destinations/australia/upcoming",
+      "TBA",
+      "200 間 · 年份待更新",
+      "https://www.ihgplc.com/en/news-and-media/news-releases/2021/intercontinental-parramatta-to-become-greater-western-sydneys-home-of-luxury-travel",
       ""
     ],
     "adminDivision1": "新南威爾斯州",
@@ -245,13 +352,21 @@
     "profile": "",
     "links": [
       [
-        "原官方簽約公告",
-        "https://www.ihgplc.com/en/news-and-media/news-releases/2021/intercontinental-parramatta-to-become-greater-western-sydneys-home-of-luxury-travel"
+        "開發商現行計畫",
+        "https://holdmark.com.au/project/197-church-st-2/"
+      ],
+      [
+        "市府旅宿名錄",
+        "https://atparramatta.com/business/hotels-visitor-economy/a-new-era-premium-stays"
+      ],
+      [
+        "舊媒體預估",
+        "https://www.newhotels.io/destinations/australia/upcoming"
       ]
     ],
-    "progress": "官方確認開發計畫；開幕時間依來源標註",
-    "risk": "",
-    "checked": "2026-12-13"
+    "progress": "Holdmark 的 Church Street 案原定 2025 年，現行開發案及市府介紹未提供新版開幕年。與同區萬豪、皇冠假日分屬不同項目。",
+    "risk": "DELAYED",
+    "checked": "2026-12-16"
   },
   {
     "row": [
@@ -260,17 +375,26 @@
       "布里斯本",
       "Kimpton",
       "2028",
-      "155間 · 媒體目標",
-      "https://www.newhotels.io/destinations/australia/upcoming",
+      "約 155 間 · 簽約目標",
+      "https://www.ihgplc.com/en/news-and-media/news-releases/2024/ihg-boosts-luxury-portfolio-in-brisbane-with-signing-of-kimpton-in-trendy-teneriffe",
       ""
     ],
     "adminDivision1": "昆士蘭州",
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "媒體情報，正式日期及開發進度待確認",
+    "links": [
+      [
+        "開發商施工公告",
+        "https://www.kokodaproperty.com.au/teneriffe-banks-builder-appointment/"
+      ],
+      [
+        "營運團隊",
+        "https://refinerygroup.com.au/venues/"
+      ]
+    ],
+    "progress": "IHG 已與 Kokoda Property 簽約，在布里斯本 Teneriffe 河畔綜合開發案引進金普頓，開幕目標為 2028 年。",
     "risk": "",
-    "checked": "2026-12-13"
+    "checked": "2026-12-16"
   },
   {
     "row": [
@@ -279,17 +403,30 @@
       "墨爾本",
       "Four Seasons",
       "TBA",
-      "未定",
-      "https://saostay.com/hotel-openings/country/australia",
+      "原規劃 210 間 · 現況待確認",
+      "https://press.fourseasons.com/content/fourseasons_pressroom/printView.html?pageToPrint=%2Fcontent%2Ffourseasons_pressroom%2Fen%2Fnews%2Fcorporate%2F2022%2Fnew_four_seasons_in_",
       ""
     ],
     "adminDivision1": "維多利亞州",
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "媒體情報，正式日期及開發進度待確認",
-    "risk": "",
-    "checked": "2026-12-13"
+    "links": [
+      [
+        "開發商公告",
+        "https://beulahinternational.com/beulah-four-seasons-hotels-and-resorts-announce-new-hotel-in-melbourne/"
+      ],
+      [
+        "澳洲廣播公司",
+        "https://www.abc.net.au/news/2026-06-21/troubled-plans-for-sth-bnk-skyscraper/106818926"
+      ],
+      [
+        "土地出售進度",
+        "https://www.realestatesource.com.au/receivers-offload-first-piece-of-failed-sth-bnk-project/"
+      ]
+    ],
+    "progress": "四季曾宣布進駐 STH BNK 西塔。2026 年開發基地進入接管出售程序，部分土地已傳出轉售，原飯店計畫能否繼續仍待確認。",
+    "risk": "UNKNOWN",
+    "checked": "2026-12-16"
   },
   {
     "row": [
@@ -298,18 +435,23 @@
       "Rarotonga",
       "The Grand Resort",
       "2027",
-      "4月1日 · 61間套房",
+      "61 間套房 · 月份待確認",
       "https://www.grandrarotonga.com/resort",
       ""
     ],
     "adminDivision1": "",
     "official": true,
-    "profile": "",
-    "links": [],
-    "progress": "官方開發資訊",
+    "profile": "這家由當地團隊經營的成人限定度假村位於拉羅湯加島西岸，面向礁湖。全館採套房設計，部分房型可從露台直接下水，另有附私人無邊際泳池的高樓層套房。",
+    "links": [
+      [
+        "優惠與入住期間",
+        "https://www.grandrarotonga.com/copy-of-specials"
+      ]
+    ],
+    "progress": "官網頁首改列 2027 年 5 月，優惠內文仍有 4 月起入住的方案。暫不採用舊版 4 月 1 日作為正式開幕日。",
     "risk": "",
-    "checked": "2026-12-13",
-    "bookingStatus": "官網已提供訂房入口，2027年4月1日開幕"
+    "checked": "2026-12-16",
+    "bookingStatus": "官網已提供訂房入口，實際開幕日待確認。"
   },
   {
     "row": [
@@ -317,17 +459,329 @@
       "紐西蘭",
       "Bob’s Cove, Queenstown",
       "Waimarino",
-      "2027",
-      "媒體預估",
-      "https://www.staysomedays.com/en/blog/new-hotels-2027",
+      "2026",
+      "第 4 季 · 業者原訂目標",
+      "https://www.waimarinolodge.co.nz/terms-and-conditions",
       ""
     ],
     "adminDivision1": "奧塔哥大區",
-    "official": false,
+    "official": true,
     "profile": "",
-    "links": [],
-    "progress": "媒體情報",
+    "links": [
+      [
+        "旅宿方時程",
+        "https://www.waimarinolodge.co.nz/memberships"
+      ],
+      [
+        "皇后鎮工程進度",
+        "https://assets.simpleviewinc.com/simpleview/image/upload/v1/clients/queenstownnz/Accommodation_Pipeline_November_2025_7b18d5d7-3db5-48f4-904a-2967fe67560c.pdf#page=6"
+      ],
+      [
+        "舊規劃",
+        "https://assets.simpleviewinc.com/simpleview/image/upload/v1/clients/queenstownnz/Accommodation_Pipeline_Oct_2024_a8103a1c-acd1-4ed2-8819-d1e591ebe5c3.pdf#page=7"
+      ]
+    ],
+    "progress": "皇后鎮較早的規劃表列 2027 年，後來的施工表與旅宿方條款均改列 2026 年第 4 季。尚未確認實際營業，若再延期至追蹤期間可恢復收錄。",
     "risk": "",
-    "checked": "2026-12-13"
+    "checked": "2026-12-16",
+    "outOfScope": true
+  },
+  {
+    "row": [
+      "Sydney Marriott Hotel Parramatta",
+      "澳洲",
+      "Parramatta",
+      "Marriott",
+      "2027",
+      "第 4 季 · 279 間",
+      "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
+      "新飯店"
+    ],
+    "official": true,
+    "adminDivision1": "新南威爾斯州",
+    "profile": "",
+    "progress": "One City Square 開發商與市府均將這座新館定位為五星級飯店，萬豪預告 2027 年第 4 季開業。",
+    "links": [
+      [
+        "開發商與五星定位",
+        "https://onecitysquare.com.au/hotel/"
+      ],
+      [
+        "市府旅宿名錄",
+        "https://atparramatta.com/business/hotels-visitor-economy/a-new-era-premium-stays"
+      ]
+    ],
+    "checked": "2026-12-16",
+    "risk": "",
+    "previousNames": [
+      "Sydney Marriott Hotel, Parramatta"
+    ]
+  },
+  {
+    "row": [
+      "Kimpton Mayfair Adelaide",
+      "澳洲",
+      "阿得雷德",
+      "Kimpton",
+      "2027",
+      "第 1 季 · 170 間",
+      "https://www.ihg.com/kimptonhotels/hotels/us/en/adelaide/adlmf/hoteldetail",
+      "品牌轉換"
+    ],
+    "official": true,
+    "adminDivision1": "南澳州",
+    "profile": "",
+    "progress": "原 Mayfair Hotel 位於 King William Street 的歷史建築內，整修後將掛上金普頓品牌。IHG 的單館公告列 2027 年第 1 季。",
+    "links": [
+      [
+        "IHG 簽約公告",
+        "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-and-ark-capital-unveil-kimpton-mayfair-adelaide"
+      ]
+    ],
+    "checked": "2026-12-16",
+    "risk": "",
+    "formerName": "The Mayfair Hotel Adelaide"
+  },
+  {
+    "row": [
+      "Crystalbrook Aurora",
+      "澳洲",
+      "坎培拉",
+      "Crystalbrook",
+      "2027",
+      "225 間",
+      "https://www.crystalbrookcollection.com/canberra",
+      "新飯店"
+    ],
+    "official": true,
+    "adminDivision1": "澳洲首都領地",
+    "profile": "Crystalbrook Aurora 位於坎培拉市中心，將設頂樓餐廳、Eléme Day Spa、泳池及會議空間。飯店面向 Garema Place，鄰近 Bunda Street 商圈。",
+    "progress": "Crystalbrook 將在市中心 Garema Place 開設五星級飯店。首都領地政府亦將這間 225 房的新館列為 2027 年開幕。",
+    "links": [
+      [
+        "集團五星定位",
+        "https://www.crystalbrookcollection.com/hotels-resorts"
+      ],
+      [
+        "首都領地政府",
+        "https://www.act.gov.au/our-canberra/latest-news/2026/november/city-projects-reach-key-milestones"
+      ]
+    ],
+    "checked": "2026-12-16",
+    "risk": ""
+  },
+  {
+    "row": [
+      "Eco Suites Canberra",
+      "澳洲",
+      "坎培拉",
+      "Eco Suites Canberra",
+      "2027",
+      "年初 · 3 間圓頂套房",
+      "https://www.ecosuitescanberra.com.au/",
+      "奢華露營"
+    ],
+    "official": true,
+    "adminDivision1": "澳洲首都領地",
+    "profile": "位於伯利格里芬湖畔的獨立奢華露營旅宿。三間玻璃圓頂套房各有獨立名稱，從房內就能欣賞水岸與夜空。以奢華旅宿收錄，星級尚未確認。",
+    "progress": "官網將開幕時間列為 2027 年初，三座玻璃圓頂均屬同一項住宿計畫。",
+    "links": [
+      [
+        "澳洲旅遊媒體",
+        "https://www.timeout.com/australia/news/the-24-biggest-australian-hotel-openings-to-put-on-your-2027-holiday-radar-121526"
+      ]
+    ],
+    "checked": "2026-12-16",
+    "risk": ""
+  },
+  {
+    "row": [
+      "Bullo River Station",
+      "澳洲",
+      "Bullo River",
+      "Bullo River Station",
+      "2027",
+      "5 月 1 日 · 12 間",
+      "https://www.bulloriver.com.au/faq",
+      "翻修重開"
+    ],
+    "official": true,
+    "adminDivision1": "北領地",
+    "profile": "這座位在澳洲北領地西北部的牧場持續經營畜牧與保育工作，只設 12 間客房。旅客由私人嚮導帶領，認識牧場日常和當地自然環境。",
+    "progress": "牧場在 2026 年暫停接待旅客，整修主屋與客房區。旅宿方已公布重開日並接受 2027 年預訂。",
+    "links": [
+      [
+        "澳洲奢華旅宿聯盟",
+        "https://luxurylodgesofaustralia.com.au/news-offers-events/bullo-river-station-opens-reservations-for-2027-season/"
+      ],
+      [
+        "牧場官網",
+        "https://www.bulloriver.com.au/"
+      ]
+    ],
+    "checked": "2026-12-16",
+    "risk": "",
+    "bookingStatus": "業者已開放 2027 年住宿預訂。"
+  },
+  {
+    "row": [
+      "Sal Salis Ningaloo Reef",
+      "澳洲",
+      "Cape Range National Park",
+      "Sal Salis",
+      "2027",
+      "3 月下旬 · 奢華露營",
+      "https://www.salsalis.com.au/guest-information/faqs/",
+      "翻修重開"
+    ],
+    "official": true,
+    "adminDivision1": "西澳州",
+    "profile": "西澳寧格魯礁沿岸的奢華荒野營地，位在 Cape Range 國家公園內。翻新後的帳篷採可調式百葉窗，配備獨立衛浴和重新設計的家具，提供全包式住宿。",
+    "progress": "營地完成大規模改裝後，預計於 2027 年 3 月下旬重開。官方已接受新一季的住宿預訂。",
+    "links": [
+      [
+        "帳篷與整修項目",
+        "https://www.salsalis.com.au/accommodation/"
+      ]
+    ],
+    "checked": "2026-12-16",
+    "risk": "",
+    "bookingStatus": "業者已開放 2027 年住宿預訂。"
+  },
+  {
+    "row": [
+      "One&Only Fiji",
+      "斐濟",
+      "Nacula Island",
+      "One&Only",
+      "2029",
+      "40 間客房、套房及別墅",
+      "https://www.kerznercommunications.com/kerzner-international-announces-new-oneonly-resort-and-private-homes-to-open-in-fiji/?lang=eng",
+      "新飯店"
+    ],
+    "official": true,
+    "adminDivision1": "西部大區",
+    "profile": "",
+    "progress": "Kerzner 與 BSP Life Fiji 合作，在亞薩瓦群島的 Nacula Island 開設 One&Only。40 間旅宿單位不含私人住宅。",
+    "links": [
+      [
+        "品牌開幕計畫",
+        "https://www.oneandonlyresorts.com/destinations/asia-pacific"
+      ]
+    ],
+    "checked": "2026-12-16",
+    "risk": ""
+  },
+  {
+    "row": [
+      "Marina Mirage Gold Coast, a Luxury Collection Resort",
+      "澳洲",
+      "黃金海岸 · Main Beach",
+      "Luxury Collection",
+      "2029",
+      "產業預估 · 126 間",
+      "https://marinamirage.com.au/hotel/",
+      "新飯店"
+    ],
+    "official": true,
+    "adminDivision1": "昆士蘭州",
+    "profile": "",
+    "progress": "飯店和開發商均列 126 間。Makris 目標在 2029 年完成整體開發，CBRE 另將飯店開幕估在同年，確切日期待品牌確認。",
+    "links": [
+      [
+        "開發商 Makris",
+        "https://www.makris.com.au/development/marina-mirage-redevelopment"
+      ],
+      [
+        "CBRE 飯店開幕預估",
+        "https://www.propertycouncil.com.au/wp-content/uploads/2026/05/2026-Queensland-Hotels-Outlook_PCA-1.pdf#page=18"
+      ]
+    ],
+    "checked": "2026-12-16",
+    "risk": ""
+  },
+  {
+    "row": [
+      "Kirra Point Hotel",
+      "澳洲",
+      "黃金海岸 · Kirra Beach",
+      "Kirra Point",
+      "2029",
+      "產業預估 · 暫名",
+      "https://ktqgroup.com.au/project/kirra-point-precinct/",
+      "新飯店"
+    ],
+    "official": true,
+    "adminDivision1": "昆士蘭州",
+    "profile": "Kirra Point 的第二期精品旅館位於黃金海岸南端。KTQ 規劃在街區設置市集、商店、餐飲及休閒設施。第一期的度假公寓及 Kirra Beach Hotel 餐飲場所另行營運。",
+    "progress": "KTQ 已公布第二期精品飯店計畫。CBRE 將此案列為奢華級，預估 92 間客房、2029 年開幕，正式館名與日期尚待確認。",
+    "links": [
+      [
+        "CBRE 級距與預估",
+        "https://www.propertycouncil.com.au/wp-content/uploads/2026/05/2026-Queensland-Hotels-Outlook_PCA-1.pdf#page=18"
+      ]
+    ],
+    "checked": "2026-12-16",
+    "risk": ""
+  },
+  {
+    "row": [
+      "The St. Regis Gold Coast",
+      "澳洲",
+      "黃金海岸 · Surfers Paradise",
+      "St. Regis",
+      "TBA",
+      "La Pelago 開發時程待確認",
+      "https://www.businessevents.australia.com/en/news/infrastructure-developments-2026-and-beyond",
+      "新飯店"
+    ],
+    "official": true,
+    "adminDivision1": "昆士蘭州",
+    "profile": "",
+    "progress": "澳洲旅遊局曾列 2027 年。2026 年 10 月的報導將 La Pelago 列為延後的開發案，飯店部分的開幕日期仍待確認。",
+    "links": [
+      [
+        "La Pelago 延後紀錄",
+        "https://www.realestate.com.au/news/54bn-apartment-crisis-10000-homes-shelved-across-brisbane-and-gold-coast/"
+      ],
+      [
+        "飯店規劃",
+        "https://www.bcicentral.com/projects/la-pelago/"
+      ]
+    ],
+    "checked": "2026-12-16",
+    "risk": ""
+  },
+  {
+    "row": [
+      "The Ritz-Carlton, Gold Coast",
+      "澳洲",
+      "黃金海岸 · Main Beach",
+      "Ritz-Carlton",
+      "TBA",
+      "Mariner’s Cove · 時程待確認",
+      "https://imperium-pm.com/projects/hotels-resorts-ritz-carlton-gold-coast/",
+      "新飯店"
+    ],
+    "official": true,
+    "adminDivision1": "昆士蘭州",
+    "profile": "",
+    "progress": "此案位在 Mariner’s Cove，與鄰近的 Marina Mirage 分屬不同開發計畫。舊資料列 2026 年，工程資料的房數也有差異，待品牌更新。",
+    "links": [
+      [
+        "舊工程時程",
+        "https://www.asl-eng.com/project/ritz-carlton-gold-coast"
+      ],
+      [
+        "昆士蘭開發案名錄",
+        "https://www.prd.com.au/documents/3183/PRD_Coolangatta_Market_Update_1st_Half_2026.pdf#page=4"
+      ],
+      [
+        "最初簽約資料",
+        "https://travelweekly.com.au/marriotts-ritz-carlton-set-for-gold-coast-debut/"
+      ]
+    ],
+    "checked": "2026-12-16",
+    "risk": ""
   }
 ]
