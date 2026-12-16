@@ -780,29 +780,21 @@
       "Musesenji River Camp",
       "尚比亞",
       "Lower Zambezi National Park",
-      "Musesenji River Camp",
+      "Ker & Downey Zambia",
       "2027",
-      "4 月 1 日 · 5 頂帳篷",
-      "https://wetu.com/iBrochure/en/Information/444177/musesenji_river_camp/Why-Stay-Here",
+      "4 月 1 日 · 最多 14 位旅客",
+      "https://kerdowneyzambia.com/",
       "精品野生動物營地"
     ],
-    "official": false,
-    "profile": "營地坐落在贊比西河與 Musesenji 河交會的半島，設有五頂奢華帳篷。旅客可由嚮導陪同，安排步行、搭船或乘車觀察野生動物。",
+    "official": true,
+    "profile": "營地位於下贊比西國家公園東側的兩河交會處，每頂帳篷設有私人小泳池，並提供步行、乘船及越野車導覽。",
     "links": [
       [
-        "業者提供的營地資料",
-        "https://www.expertafrica.com/zambia/lower-zambezi-national-park/musesenji-river-camp/info-from-owner"
-      ],
-      [
-        "旅遊媒體",
-        "https://www.cntraveler.com/story/safari-openings-of-2027"
-      ],
-      [
-        "開幕月份",
-        "https://www.swissafrican.com/en/zambia/camps/musesenji-river-camp/"
+        "營地介紹",
+        "https://wetu.com/iBrochure/en/Information/444177/musesenji_river_camp/Why-Stay-Here"
       ]
     ],
-    "progress": "業者在旅遊平台刊載的資料指向下贊比西國家公園內兩河交會處。開幕日取自營地簡介，尚待直營網站確認。",
+    "progress": "Ker & Downey Zambia 公布開幕日為 2027 年 4 月 1 日，營地最多接待 14 位旅客。",
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "路沙卡省"
@@ -2261,5 +2253,24 @@
     ],
     "checked": "2026-12-16",
     "risk": ""
+  },
+  {
+    "row": [
+      "W Herzliya",
+      "以色列",
+      "Herzliya",
+      "W Hotels",
+      "2027",
+      "預計開幕",
+      "https://www.prnewswire.com/news-releases/beyond-the-stay-marriott-internationals-luxury-group-envisions-a-new-era-of-luxury-defined-by-belonging-302954875.html",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "萬豪已將赫茲利亞列入 W Hotels 的 2027 年開幕計畫。",
+    "risk": "",
+    "checked": "2026-12-16",
+    "adminDivision1": "特拉維夫區"
   }
 ]

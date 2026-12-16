@@ -743,22 +743,39 @@
       "成都",
       "Langham",
       "TBA",
-      "館址及開幕年待確認",
-      "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia",
+      "原址已改由其他品牌開幕",
+      "https://press.accor.com/financial-city-chengdu-mgallery-collection-opens-accelerating-accors-expansion-in-western-china/?lang=eng",
       ""
     ],
-    "official": false,
+    "official": true,
     "profile": "",
     "links": [
       [
-        "朗廷據點清單",
-        "https://www.langhamhotels.com/en/hotels/destination-listing/"
+        "原規劃",
+        "https://www.langhamhospitalitygroup.com/en/media/latest-news/the-langham-venice-to-open-in-2023/"
+      ],
+      [
+        "原設計案",
+        "https://www.yanghd.com/projects/detail/61/3"
+      ],
+      [
+        "開發變更報導",
+        "https://www.sina.cn/news/detail/5329568023186686.html"
+      ],
+      [
+        "現行飯店",
+        "https://all.accor.com/hotel/C3A2/index.en.shtml"
+      ],
+      [
+        "原消息",
+        "https://saostay.com/blog/best-new-luxury-hotel-openings/2027-asia"
       ]
     ],
-    "progress": "旅遊媒體曾列成都朗廷，品牌未來據點清單尚未列名。待查管理合約與實際館址。",
+    "progress": "原規劃位於招商大魔方。設計方的案址及後續報導指向已在 2026 年開幕的 Financial City Chengdu – MGallery Collection。未查到另一個已確認的成都朗廷館址。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "四川省"
+    "adminDivision1": "四川省",
+    "outOfScope": true
   },
   {
     "row": [
@@ -2059,5 +2076,33 @@
     "previousNames": [
       "JW Marriott Hotel Bhutan Thimphu"
     ]
+  },
+  {
+    "row": [
+      "Ritz-Carlton Reserve, Shanghai",
+      "中國大陸",
+      "上海",
+      "Ritz-Carlton Reserve",
+      "2030",
+      "預計開幕 · 暫名",
+      "https://www.prnasia.com/story/544699-1.shtml",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "上海市公告",
+        "https://www.gzw.sh.gov.cn/shgzw_zxzx_gqdt/20260825/63cb9398308e4fcb874994e7acd7798e.html"
+      ],
+      [
+        "英文簽約資訊",
+        "https://www.hospitalitynet.org/announcement/41014973/marriott-international-signs-agreement-to-introduce-ritz-carlton-reserve-to-shanghai-marking-the-brands-first-urban-concept"
+      ]
+    ],
+    "progress": "萬豪已簽約進駐虹口北外灘新地標。集團預計 2030 年推出首座都會型 Ritz-Carlton Reserve。",
+    "risk": "",
+    "checked": "2026-12-16",
+    "adminDivision1": "上海市"
   }
 ]
