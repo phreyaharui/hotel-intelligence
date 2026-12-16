@@ -29,9 +29,19 @@ setImmediate(()=>{
   assert(url.startsWith('https://'));
  }
  els.marketFilter.value='';
- for(const [name,key] of Object.entries({'Cheval Blanc':'ultra',Aman:'ultra',Novotel:'midscale',ibis:'economy',Folio:'midscale',Andaz:'multi',Courtyard:'other','Hyatt Place':'upscale','Park Plaza':'multi','Mitsui Garden Hotels':'upper-midscale','Mitsui Garden Hotels PREMIER':'upscale'})){
+ for(const [name,key] of Object.entries({'Cheval Blanc':'ultra',Aman:'ultra',Novotel:'midscale',ibis:'economy',Folio:'midscale',Andaz:'multi','Motto by Hilton':'upper-midscale','Canopy Hotels':'upper-upscale','Hilton Hotels & Resorts':'upper-upscale',Courtyard:'portfolio',Pullman:'portfolio',Trident:'stars','The StandardX':'upscale','The Standard':'upper-upscale','Hyatt Ziva':'luxury','Me and All Hotels':'upper-midscale',RISONARE:'other','Outdoor Collection by Marriott Bonvoy':'other','Hyatt Place':'upscale','Park Plaza':'multi','Mitsui Garden Hotels':'upper-midscale','Mitsui Garden Hotels PREMIER':'upscale'})){
   const b=all.find(x=>x.name===name);assert.equal(brandMarket(b).key,key,name);
   els.brandSearch.value=name;render();assert(els.brandResults.innerHTML.includes(':brand:'+b.id+'"'),name);
+ }
+ for(const name of ['Andaz','Destination by Hyatt','The Unbound Collection by Hyatt','Thompson Hotels','Noted Collection','Series by Marriott','Colbert Collection','NH','Park Inn by Radisson','Park Plaza','Radisson RED','Homm']){
+  const b=all.find(x=>x.name===name);
+  assert.equal(brandMarket(b).key,'multi',name);
+  assert.match(brandDetails(b,'test'),/品牌市場定位<\/strong><span>[^<]+至[^<]+（官方定位）/,name);
+ }
+ for(const b of all.filter(x=>['portfolio','stars'].includes(brandMarket(x).key))){
+  const html=brandDetails(b,'test');
+  assert(html.includes('未換算級距'),b.name);
+  assert(!html.includes('未換算級距（本站編輯分類）'),b.name);
  }
  console.log('Passed:',all.length,'records,',total,'filterable');
 });
