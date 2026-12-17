@@ -28,6 +28,9 @@ function locationText(o){
 }
 function timingText(o){
   const [year,timing]=o.row.slice(4,6);
+  if(/^\d{4}$/.test(year)&&/^(?:約\s*|共\s*)?[\d,]+\s*(?:間|棟|頂|座|套|房|戶)/.test(timing)){
+    return year+' 年 · '+timing.replace(/(\d)(?=間|棟|頂|座|套|房|戶)/g,'$1 ');
+  }
   const hasDate=/^\d{4}$/.test(year)&&/^(?:\d{1,2}(?: 至 \d{1,2})?\s*月|第\s*[1-4]\s*季)/.test(timing);
   return year+(hasDate?' 年 ':' ')+timing;
 }

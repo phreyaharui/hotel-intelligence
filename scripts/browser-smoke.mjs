@@ -122,7 +122,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await q.fill('Siniya Island');
    await expectCount(1);
    const timing=await page.locator('.hotel-opening').innerText();
-   assert(timing.includes('125 間')&&!timing.includes('250 間'));
+   assert.equal(timing,'2030 年 · 125 間');
    await page.locator('.hotel-detail summary').click();
    assert((await page.locator('.hotel-detail').innerText()).includes('125 戶'));
    await overflow();

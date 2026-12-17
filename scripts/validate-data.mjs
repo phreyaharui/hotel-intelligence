@@ -47,6 +47,8 @@ assert.equal(openingType(sample),'改裝重開');
 assert.equal(locationText(sample),'台灣 · 臺南市');
 assert.equal(locationText({row:['','台灣','台北信義區'],adminDivision1:'臺北市'}),'台灣 · 臺北市 · 台北信義區');
 assert.equal(timingText({row:['','','','','2027','5 月 · 344 間']}),'2027 年 5 月 · 344 間');
+assert.equal(timingText({row:['','','','','2030','125 間']}),'2030 年 · 125 間');
+assert.equal(timingText({row:['','','','','2028','約 40棟別墅']}),'2028 年 · 約 40 棟別墅');
 assert.equal(timingText({row:['','','','','TBA','開幕年待定']}),'TBA 開幕年待定');
 for(const h of active.filter(h=>h.originalDevelopment)){
   assert(matchesHotel(h,h.originalDevelopment.toLowerCase()),'Project search: '+h.row[0]);
