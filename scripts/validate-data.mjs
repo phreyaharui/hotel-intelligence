@@ -10,6 +10,12 @@ for(const h of rows){assert(Array.isArray(h.row)&&h.row.length===8,'Invalid hote
 // Old names are searchable even where the opening type has not been established.
 for(const h of rows){
   const [name]=h.row, type=h.row[7], review=h.ownerReview;
+  if(h.scopeReview!==undefined){
+    const scope=h.scopeReview;
+    assert(['luxury','five-star','both'].includes(scope?.basis),'Missing luxury or five-star evidence: '+name);
+    assert(validUrl(scope.source),'Missing positioning source: '+name);
+    assert(/^\d{4}-\d{2}-\d{2}$/.test(scope.checked),'Invalid scope review date: '+name);
+  }
   if(h.originalDevelopment){
     assert(h.originalDevelopment.trim()&&!h.formerName&&!review,'Original development should be separate from a former hotel: '+name);
     assert(Array.isArray(h.developmentSources)&&h.developmentSources.length&&h.developmentSources.every(validUrl),'Development evidence: '+name);
@@ -61,6 +67,13 @@ for(const h of active.filter(h=>h.formerName)){
   assert.equal(matchesHotel(h,'品牌轉換'),h.row[7]==='品牌轉換',h.row[0]);
   assert.equal(matchesHotel(h,'改裝重開'),h.row[7]==='改裝重開',h.row[0]);
 }
+// Check actual search behaviour for reviewed additions, including local spellings.
+const scoped=active.filter(h=>h.scopeReview);
+for(const h of scoped){
+  assert(matchesHotel(h,h.row[0].toLowerCase()),'Hotel search: '+h.row[0]);
+  for(const alias of h.searchAliases||[])assert(matchesHotel(h,alias.toLowerCase()),'Local name search: '+alias);
+}
+console.log('Hotel positioning and search checked for '+scoped.length+' reviewed entries');
 console.log('Owner review and former name search passed');
 const index=read('index.html'),guide=read('brands.html');assert(!index.includes('const fallback='),'Stale embedded guide');assert(index.includes('brands.html'),'Missing guide navigation');assert(guide.includes('brands.js'),'Missing guide script');
 console.log(JSON.stringify({active:active.length,archived:rows.length-active.length,official:active.filter(h=>h.official).length,markets,groups:data.groups.length,brands:brands.length,history:data.groups.flatMap(g=>g.history).length,alliances:data.alliances.length,missingAdmin:active.filter(h=>!h.adminDivision1).length},null,2));

@@ -849,5 +849,44 @@
     ],
     "checked": "2026-12-16",
     "risk": ""
+  },
+  {
+    "row": [
+      "Sofitel Fiji Vatu Talei Resort",
+      "斐濟",
+      "Denarau Island",
+      "Sofitel",
+      "2027",
+      "第 1 季 · 176 間",
+      "https://yavucollective.com/our-collective/",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "西部大區",
+    "profile": "",
+    "progress": "開發商預計 2027 年第 1 季在丹娜拉島迎賓，176 間含客房、公寓與套房。館方列出的 3 月為屋頂俱樂部開放時間。",
+    "links": [
+      [
+        "雅高單館頁",
+        "https://all.accor.com/hotel/C7C5/index.en.shtml"
+      ],
+      [
+        "雅高開幕計畫",
+        "https://press.accor.com/the-world-awaits-accor-unveils-some-of-its-most-notable-2027-hotel-openings/?lang=eng"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "丹娜拉島",
+      "丹那勞島",
+      "斐濟索菲特",
+      "Sofitel Vatu Talei"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://press.accor.com/the-world-awaits-accor-unveils-some-of-its-most-notable-2027-hotel-openings/?lang=eng",
+      "checked": "2026-12-17"
+    }
   }
 ]

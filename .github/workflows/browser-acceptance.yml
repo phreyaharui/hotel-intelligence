@@ -2,7 +2,7 @@ name: Browser acceptance
 on:
   workflow_dispatch:
   push:
-    branches: [main, review/owner-continuity-20261217]
+    branches: [main, review/owner-continuity-20261217, review/luxury-openings-20261217]
     paths:
       - '.github/workflows/browser-acceptance.yml'
       - 'scripts/browser-smoke.mjs'

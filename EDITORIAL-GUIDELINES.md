@@ -11,6 +11,17 @@ Brand origins, positioning, service philosophy, design approach, development dir
 ## Property
 Building and design history, architects, former names, renovation and conversion timeline, local culture, unique stories and property-level ownership when documented. Preserve detailed research and citations for future dedicated property articles. Keep established historic properties out of the future-opening tracker unless independently eligible for tracking (e.g. a qualifying reopening or conversion). An independent Hotel Heritage section is a future option, not implemented by this editorial change.
 
+### Hotel openings eligible for inclusion
+
+Include luxury hotels and resorts, or individual hotels explicitly positioned as five-star. Apply this rule to the openings tracker only. Retain the broader coverage of the brand directory.
+
+- Check the property announcement and the official positioning of the exact brand or sub-brand. For an independent property, check its own positioning and the actual accommodation offered. For a non-luxury brand, require evidence specific to the hotel.
+- Exclude ordinary business hotels, including properties described only as premium, upscale, full-service or designed for meetings. Price, STR chain scale and the parent company alone do not establish eligibility. Airports and city centres can still have qualifying five-star or luxury hotels.
+- A planned rating is a positioning statement until independently awarded. Distinguish a soft opening, project completion and hotel opening. Count hotels once, excluding separate residences from room totals. Leave the year as TBA if only construction dates are known.
+- For each new listing record `scopeReview.basis` as `luxury`, `five-star` or `both`, plus `scopeReview.source` and `scopeReview.checked`. Keep unresolved proposals in the audit notes. Do not set a collection quota.
+
+See the [17 December luxury openings review](audit/2026-12-17/luxury-openings.md).
+
 ## Evidence and maintenance
 Retain research notes and original sources; distinguish verified evidence from uncertainty. Preserve existing brand IDs, classifications and references. Do not add or delete hotel opening records solely to support a brand narrative. Separate data validation, public deployment, browser tests and visual review.
 

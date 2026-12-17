@@ -1013,5 +1013,40 @@
     "risk": "DELAYED",
     "checked": "2026-12-17",
     "adminDivision1": "新潟縣"
+  },
+  {
+    "row": [
+      "Anantara Karuizawa Retreat",
+      "日本",
+      "輕井澤",
+      "Anantara",
+      "2030",
+      "預計開幕",
+      "https://prtimes.jp/main/html/rd/p/000000449.000071323.html",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "長野縣",
+    "profile": "",
+    "progress": "Royal Minor Hotels 與 List Development 已簽訂管理合約，預計 2030 年在可眺望淺間山的林地迎賓。日方公告列出 51 個住宿單位，包含套房及別墅。",
+    "links": [
+      [
+        "Minor Hotels 簽約公告",
+        "https://media.minorhotels.com/en-GLO/252105-royal-minor-and-list-development-sign-first-anantara-project-in-japan/"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "Anantara Retreat Karuizawa",
+      "アナンタラ軽井沢リトリート",
+      "輕井澤安納塔拉",
+      "安納塔拉輕井澤"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://prtimes.jp/main/html/rd/p/000000449.000071323.html",
+      "checked": "2026-12-17"
+    }
   }
 ]

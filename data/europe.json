@@ -2937,5 +2937,83 @@
         "https://moharihospitality.com/portfolio/capo-dei-greci/"
       ]
     }
+  },
+  {
+    "row": [
+      "Sofitel Dublin Airport",
+      "愛爾蘭",
+      "都柏林機場",
+      "Sofitel",
+      "2027",
+      "年初 · 412 間",
+      "https://all.accor.com/hotel/B7B8/index.en.shtml",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "芬格爾郡",
+    "profile": "",
+    "progress": "索菲特將以空橋連通都柏林機場第二航廈。雅高將原訂 2026 年底的開幕時間調整為 2027 年初，單館頁列為五星級。",
+    "links": [
+      [
+        "雅高開幕計畫",
+        "https://press.accor.com/the-world-awaits-accor-unveils-some-of-its-most-notable-2027-hotel-openings/?lang=eng"
+      ],
+      [
+        "動工與定位",
+        "https://press.accor.com/groundbreaking-ceremony-for-sofitel-dublin-airport-a-new-era-of-luxury-hospitality-in-ireland/?lang=eng"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "DELAYED",
+    "searchAliases": [
+      "都柏林機場索菲特",
+      "Swords",
+      "Fingal",
+      "Dublin Airport Terminal 2"
+    ],
+    "scopeReview": {
+      "basis": "both",
+      "source": "https://all.accor.com/hotel/B7B8/index.en.shtml",
+      "checked": "2026-12-17"
+    }
+  },
+  {
+    "row": [
+      "Maison Rivoli Paris, A Radisson Collection Hotel",
+      "法國",
+      "巴黎",
+      "Radisson Collection",
+      "2027",
+      "冬季 · 57 間",
+      "https://www.radissonhotels.com/en-us/corporate/media/press-releases/looking-ahead-radisson-collection-expands-in-key-destinations-in-2026-and-2027",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "法蘭西島大區",
+    "profile": "",
+    "progress": "麗笙預計於 2027 年冬季在里沃利街 126 號開幕。巴黎旅遊局列出 57 間客房與屋頂花園。",
+    "links": [
+      [
+        "巴黎旅遊局",
+        "https://parisjetaime.com/eng/convention/article/openings-in-paris-a1420"
+      ],
+      [
+        "品牌簽約進度",
+        "https://www.radissonhotels.com/en-us/corporate/media/press-releases/RHG-secures-landmark-signings-in-France-at-Paris-Opera-Charles-de-Gaulle-Cannes-and-Bourges"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "Maison Rivoli",
+      "巴黎里沃利街",
+      "126 Rue de Rivoli",
+      "麗笙精選巴黎"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.radissonhotels.com/en-us/corporate/media/press-releases/looking-ahead-radisson-collection-expands-in-key-destinations-in-2026-and-2027",
+      "checked": "2026-12-17"
+    }
   }
 ]

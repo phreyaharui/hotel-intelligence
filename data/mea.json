@@ -2304,5 +2304,113 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "特拉維夫區"
+  },
+  {
+    "row": [
+      "Radisson Collection Hotel, Marsa Alam Port Phoenice",
+      "埃及",
+      "Marsa Alam",
+      "Radisson Collection",
+      "2027",
+      "294 間",
+      "https://www.radissonhotels.com/en-us/corporate/media/press-releases/looking-ahead-radisson-collection-expands-in-key-destinations-in-2026-and-2027",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "紅海省",
+    "profile": "",
+    "progress": "麗笙早期預計 2025 年初開幕，後續開幕計畫改列 2027 年。紅海沿岸的度假村規劃 294 間客房及潛水中心，住宅另計。",
+    "links": [
+      [
+        "品牌定位",
+        "https://www.radissonhotels.com/en-us/corporate/development-opportunities/our-brands/radisson-collection"
+      ],
+      [
+        "原簽約時程",
+        "https://www.radissonhotels.com/en-us/corporate/media/press-releases/radisson-hotel-group-announces-seven-new-hotels-in-africa"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "DELAYED",
+    "searchAliases": [
+      "Radisson Collection Resort, Marsa Alam Port Phoenice",
+      "馬薩阿拉姆",
+      "紅海麗笙精選"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.radissonhotels.com/en-us/corporate/development-opportunities/our-brands/radisson-collection",
+      "checked": "2026-12-17"
+    }
+  },
+  {
+    "row": [
+      "Anantara Siniya Island Resort",
+      "阿聯酋",
+      "Siniya Island",
+      "Anantara",
+      "2030",
+      "125 間",
+      "https://sobharealty.com/media-center/press-releases/umm-al-quwain-anantara-sobha-siniya-groundbreaking",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "烏姆蓋萬酋長國",
+    "profile": "",
+    "progress": "開發商 Sobha Realty 已公布動工消息，預計 2030 年開幕。度假村有 125 間客房，另有 125 戶安納塔拉品牌住宅。",
+    "links": [
+      [
+        "集團簽約公告",
+        "https://media.minorhotels.com/en-GLO/272735-minor-hotels-expands-uae-portfolio-with-anantara-siniya-island-resort-residences/"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "Anantara Sobha Siniya Island Resort",
+      "Umm Al Quwain",
+      "烏姆蓋萬",
+      "西尼亞島"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.anantara.com/en/about-anantara",
+      "checked": "2026-12-17"
+    }
+  },
+  {
+    "row": [
+      "Anantara Somabay Resort & Residences",
+      "埃及",
+      "Soma Bay",
+      "Anantara",
+      "2030",
+      "5 月 · 300 間",
+      "https://media.minorhotels.com/en-GLO/265118-minor-hotels-signs-anantara-somabay-resort-residences-on-egypt-s-red-sea/",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "紅海省",
+    "profile": "",
+    "progress": "Minor Hotels 與 Somabay Hotel Company 合作，預計 2030 年 5 月在紅海沿岸開幕。度假村規劃 300 間客房，另有 150 戶品牌住宅。",
+    "links": [
+      [
+        "當地刊登的集團公告",
+        "https://english.ahram.org.eg/NewsContent/40/163/567045/Advertising/Sponsored/-Minor-Hotels-Signs-Anantara-Somabay-Resort-amp%3B-R.aspx"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "Anantara Soma Bay",
+      "索馬灣",
+      "蘇馬灣",
+      "紅海安納塔拉"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.anantara.com/en/about-anantara",
+      "checked": "2026-12-17"
+    }
   }
 ]

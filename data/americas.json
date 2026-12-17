@@ -2273,5 +2273,251 @@
     "risk": "",
     "checked": "2026-12-17",
     "adminDivision1": "卡沃羅霍市"
+  },
+  {
+    "row": [
+      "Anantara Ushuaia Patagonia Resort",
+      "阿根廷",
+      "烏斯懷亞",
+      "Anantara",
+      "2028",
+      "年初 · 60 間",
+      "https://www.anantara.com/en/ushuaia-patagonia",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "火地島省",
+    "profile": "",
+    "progress": "安納塔拉預計 2028 年初在烏斯懷亞市中心以南開幕。度假村規劃 60 間客房與套房，距機場約 15 分鐘車程。",
+    "links": [
+      [
+        "集團名錄",
+        "https://www.minorhotels.com/en/upcoming-openings"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "巴塔哥尼亞",
+      "烏斯懷亞安納塔拉",
+      "火地島",
+      "巴塔哥尼亞安納塔拉"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.anantara.com/en/ushuaia-patagonia",
+      "checked": "2026-12-17"
+    }
+  },
+  {
+    "row": [
+      "Aventora Resort Baía Formosa, Minor Reserve Collection",
+      "巴西",
+      "Baía Formosa",
+      "Minor Reserve Collection",
+      "2028",
+      "50 間",
+      "https://www.minorhotels.com/en/upcoming-openings/aventora-resort-baia-formosa-minor-reserve-collection",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "北里約格朗德州",
+    "profile": "",
+    "progress": "Minor Hotels 預計於 2028 年在巴西東北海岸開設這座度假村，規劃 50 間客房，另有 28 戶品牌住宅。",
+    "links": [
+      [
+        "集團名錄",
+        "https://www.minorhotels.com/en/upcoming-openings"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "Aventora Resort Baia Formosa",
+      "Baia Formosa",
+      "Rio Grande do Norte",
+      "福爾摩沙灣"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.minorhotels.com/en/upcoming-openings/aventora-resort-baia-formosa-minor-reserve-collection",
+      "checked": "2026-12-17"
+    }
+  },
+  {
+    "row": [
+      "AMARIS Grace Bay, LXR Hotels & Resorts",
+      "土克凱可群島",
+      "Grace Bay",
+      "LXR Hotels & Resorts",
+      "2028",
+      "預計開幕",
+      "https://stories.hilton.com/releases/hilton-to-expand-luxury-footprint-with-lxr-hotels-resorts-in-turks-and-caicos-amaris-grace-bay",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "Providenciales",
+    "profile": "",
+    "progress": "希爾頓預計於 2028 年在格雷斯灣迎賓。集團公布的 170 個單位含品牌住宅，純飯店房數尚待確認。",
+    "links": [
+      [
+        "開發商",
+        "https://amarisgracebay.com/lxr-living/"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "格雷斯灣",
+      "AMARIS Grace Bay Turks and Caicos",
+      "AMARIS Grace Bay Turks & Caicos"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://stories.hilton.com/releases/hilton-to-expand-luxury-footprint-with-lxr-hotels-resorts-in-turks-and-caicos-amaris-grace-bay",
+      "checked": "2026-12-17"
+    }
+  },
+  {
+    "row": [
+      "Anantara Turks and Caicos Resort & Residences",
+      "土克凱可群島",
+      "Sandy Point",
+      "Anantara",
+      "2029",
+      "預計開幕",
+      "https://www.anantara.com/en/turks-and-caicos-resort-and-residences",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "North Caicos",
+    "profile": "",
+    "progress": "安納塔拉預計 2029 年在北凱可島 Sandy Point 海岸迎賓。館方公布的 78 個單位包含客房、套房與品牌住宅。",
+    "links": [
+      [
+        "集團名錄",
+        "https://www.minorhotels.com/en/upcoming-openings"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "北凱可島",
+      "Anantara Turks & Caicos",
+      "土克凱可安納塔拉"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.anantara.com/en/about-anantara",
+      "checked": "2026-12-17"
+    }
+  },
+  {
+    "row": [
+      "Anantara Miami Resort & Residences",
+      "美國",
+      "邁阿密",
+      "Anantara",
+      "2030",
+      "54 間飯店套房",
+      "https://www.anantara.com/en/miami-resort-and-residences",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "佛羅里達州",
+    "profile": "",
+    "progress": "安納塔拉預計於 2030 年在比斯坎灣畔開幕。館方規劃 54 間飯店套房，另有 120 戶可納入飯店營運的度假住宅及 120 戶私人住宅。",
+    "links": [
+      [
+        "集團名錄",
+        "https://www.minorhotels.com/en/upcoming-openings"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "邁阿密安納塔拉",
+      "Biscayne Bay",
+      "Edgewater"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.anantara.com/en/about-anantara",
+      "checked": "2026-12-17"
+    }
+  },
+  {
+    "row": [
+      "Anantara Preá Ceará Resort",
+      "巴西",
+      "Preá",
+      "Anantara",
+      "2028",
+      "60 間",
+      "https://www.anantara.com/en/prea-ceara",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "塞阿拉州",
+    "profile": "",
+    "progress": "安納塔拉單館頁列 2028 年開幕，巴西媒體專訪也提到 2028 年初。集團開幕名錄仍列 2027 年。60 間客房與套房不含另建的 25 戶住宅。",
+    "links": [
+      [
+        "集團開幕名錄",
+        "https://www.minorhotels.com/en/upcoming-openings"
+      ],
+      [
+        "營運主管訪談",
+        "https://hoteliernews.com.br/minor-hotels-atualiza-cronograma-de-hoteis-anantara-no-brasil/"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "Anantara Prea Ceara Resort",
+      "普雷亞",
+      "Cruz",
+      "Prea"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.anantara.com/en/about-anantara",
+      "checked": "2026-12-17"
+    }
+  },
+  {
+    "row": [
+      "Anantara Mamucabo Bahia Resort",
+      "巴西",
+      "Mamucabo",
+      "Anantara",
+      "TBA",
+      "開幕年待定 · 116 間",
+      "https://www.anantara.com/en/mamucabo-bahia-resort",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "巴伊亞州",
+    "profile": "",
+    "progress": "館方公布 116 間客房、套房及泳池別墅。開發商於 2026 年 12 月預估 2030 年初完工，尚未公布迎賓日期。",
+    "links": [
+      [
+        "開發商工程時程",
+        "https://aloalobahia.com/noticias/2026/12/11/grupo-prima-anuncia-resorts-das-redes-fairmont-e-taua-no-litoral-norte-da-bahia-em-projeto-de-r-56-bilhoes/"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "Bahia",
+      "巴伊亞安納塔拉",
+      "Baixio",
+      "馬穆卡博"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.anantara.com/en/about-anantara",
+      "checked": "2026-12-17"
+    }
   }
 ]
