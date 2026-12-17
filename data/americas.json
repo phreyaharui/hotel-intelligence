@@ -2519,5 +2519,145 @@
       "source": "https://www.anantara.com/en/about-anantara",
       "checked": "2026-12-17"
     }
+  },
+  {
+    "row": [
+      "Arroyo Pescado",
+      "阿根廷",
+      "Esquel 近郊",
+      "The River House Group",
+      "2027",
+      "3 月 1 日 · 6 間",
+      "https://www.theriverhousegroup.com/arroyo-pescado/",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "丘布特省",
+    "profile": "這座巴塔哥尼亞私人莊園位在阿根廷南部，六間客房都面向溪流。全館最多接待十二人，可跟著嚮導在莊園內的水域體驗飛蠅釣。",
+    "progress": "預計 2027 年 3 月 1 日起接待一般旅客。2 月 5 至 7 日的日環食活動僅限特定團體參加。",
+    "links": [],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "Patagonia",
+      "巴塔哥尼亞",
+      "巴塔哥尼亞莊園",
+      "埃斯克爾",
+      "Chubut"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.theriverhousegroup.com/arroyo-pescado/",
+      "checked": "2026-12-17"
+    }
+  },
+  {
+    "row": [
+      "The Almer Porto Alegre",
+      "巴西",
+      "Porto Alegre",
+      "The Almer",
+      "2027",
+      "1 月 19 日 · 84 間",
+      "https://www.thealmerhotels.com.br/the-almer-porto-alegre",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "南里約格朗德州",
+    "profile": "The Almer 是巴西 ICH 集團首個奢華酒店品牌。首館選在阿雷格里港的高爾夫球場旁，第二間則選在巴西南部的海濱。",
+    "progress": "品牌首館預計 2027 年 1 月 19 日開幕，84 間客房面向 Porto Alegre Country Club 高爾夫球場。",
+    "links": [
+      [
+        "品牌介紹",
+        "https://www.thealmerhotels.com.br/sobre-nos"
+      ],
+      [
+        "PANROTAS 專訪",
+        "https://www.panrotas.com.br/hotelaria/mercado/2026/12/the-almer-nova-bandeira-de-luxo-da-ich-sera-inaugurada-em-janeiro-confira-detalhes_234482.html"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "阿雷格里港",
+      "愉港",
+      "Porto Alegre Country Club"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.thealmerhotels.com.br/sobre-nos",
+      "checked": "2026-12-17"
+    }
+  },
+  {
+    "row": [
+      "The Almer Jurerê Internacional",
+      "巴西",
+      "Florianópolis",
+      "The Almer",
+      "2029",
+      "12 月",
+      "https://www.thealmerhotels.com.br/sobre-nos",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "聖卡塔琳娜州",
+    "profile": "The Almer 是巴西 ICH 集團旗下的奢華酒店品牌，從南部城市阿雷格里港起步，第二間酒店將落腳聖卡塔琳娜島北岸。",
+    "progress": "預計 2029 年 12 月在 Florianópolis 的 Jurerê Internacional 海灘開幕，為 The Almer 第二間酒店。",
+    "links": [
+      [
+        "品牌旗下飯店",
+        "https://www.thealmerhotels.com.br/"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "The Almer Jurere Internacional",
+      "Florianopolis",
+      "福洛里亞諾波利斯",
+      "弗洛里亞諾波利斯"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.thealmerhotels.com.br/sobre-nos",
+      "checked": "2026-12-17"
+    }
+  },
+  {
+    "row": [
+      "Conrad Lima",
+      "秘魯",
+      "利馬",
+      "Conrad",
+      "2028",
+      "",
+      "https://stories.hilton.com/releases/hilton-ends-2025-with-robust-luxury-and-lifestyle-growth-across-the-caribbean-and-latin-america",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "利馬省",
+    "profile": "",
+    "progress": "希爾頓預計於 2028 年在利馬米拉弗洛雷斯區開設康萊德酒店。飯店規劃為 21 層樓，面向太平洋。",
+    "links": [
+      [
+        "康萊德品牌資料",
+        "https://stories.hilton.com/conrad-hotels-resorts-fact-sheet"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "利馬康萊德",
+      "Conrad Lima Miraflores",
+      "米拉弗洛雷斯",
+      "Perú",
+      "Peru"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://stories.hilton.com/conrad-hotels-resorts-fact-sheet",
+      "checked": "2026-12-17"
+    }
   }
 ]
