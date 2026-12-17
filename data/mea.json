@@ -1260,18 +1260,32 @@
       "https://www.aman.com/resorts/aman-karingani",
       ""
     ],
-    "adminDivision1": "",
+    "adminDivision1": "加薩省",
     "official": true,
-    "progress": "安縵將在莫三比克南部 Karingani 保護區設置 30 棟一至兩房客舍。確切行政區與開幕時間待確認。",
+    "progress": "安縵將在莫三比克加薩省馬辛吉爾的 Karingani 保護區設置 30 棟一至兩房的獨立客舍，另有品牌住宅。開幕日期待公布。",
     "risk": "",
     "profile": "",
     "links": [
       [
         "保護區公告",
         "https://karingani.com/wp-content/uploads/2025/11/2025.03.17-Press-Release-KGR-Aman-FINAL9351.pdf#page=2"
+      ],
+      [
+        "莫三比克總統訪談",
+        "https://www.kbc.co.ke/president-chapo-we-consider-relations-with-other-countries-of-south-south-cooperation-extremely-important/"
+      ],
+      [
+        "葡萄牙國家廣播電視台報導",
+        "https://www.rtp.pt/noticias/mundo/grupo-hoteleiro-aman-lanca-em-mocambique-primeira-unidade-na-africa-austral_n1684378"
       ]
     ],
-    "checked": "2026-12-16"
+    "checked": "2026-12-17",
+    "searchAliases": [
+      "安縵卡林加尼",
+      "馬辛吉爾",
+      "Massingir",
+      "Gaza Province"
+    ]
   },
   {
     "row": [
@@ -1634,18 +1648,28 @@
       "尚比亞",
       "South Luangwa National Park",
       "Shearzone Safaris",
-      "2027",
-      "8 頂雙人帳篷及 2 頂家庭帳篷",
+      "2028",
+      "10 棟高架客房",
       "https://shearzonesafaris.com/property/achikunda-luxury-camp/",
       "奢華野生動物旅宿"
     ],
     "adminDivision1": "",
     "official": true,
-    "progress": "Shearzone Safaris 確認在南盧安瓜國家公園開設新營地。單一營地所屬的第一層行政區尚待確認。",
-    "risk": "",
+    "progress": "營運商已將開幕時間從 2027 年調整至 2028 年。營地位於南盧安瓜國家公園的 Fish Eagle Lagoon，規劃 8 棟標準型及 2 棟特色高架客房，可俯瞰盧安瓜河。",
+    "risk": "DELAYED",
     "profile": "",
-    "links": [],
-    "checked": "2026-12-16"
+    "links": [
+      [
+        "Shearzone 營地名錄",
+        "https://shearzonesafaris.com/properties/"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "searchAliases": [
+      "Fish Eagle Lagoon",
+      "南盧安瓜",
+      "南盧安瓜國家公園"
+    ]
   },
   {
     "row": [
@@ -2216,23 +2240,32 @@
       "盧安達",
       "Akagera",
       "LUX*",
-      "TBA",
-      "26 間 · 奢華帳篷",
+      "2028",
+      "26 間奢華帳篷客房",
       "https://press.theluxcollective.com/press-releases/theluxcollective-next-chapter-of-global-growth",
       "奢華野生動物旅宿"
     ],
     "official": true,
     "adminDivision1": "東部省",
     "profile": "",
-    "progress": "集團確認新建案，與已在 2026 年開業的 SALT of Akagera 分別營運。",
+    "progress": "預計 2028 年開幕，可俯瞰阿卡蓋拉國家公園的稀樹草原。這座新建營地與 2026 年已開幕的 SALT of Akagera 分別營運。",
     "links": [
       [
         "已開業的兩館",
         "https://press.theluxcollective.com/press-releases/theluxcollective-launches-luxlakekivu-saltofakagera"
+      ],
+      [
+        "第二期開幕計畫",
+        "https://press.theluxcollective.com/press-releases/theluxcollective-enters-rwanda"
       ]
     ],
-    "checked": "2026-12-16",
-    "risk": ""
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "阿卡蓋拉國家公園",
+      "阿卡蓋拉",
+      "LUX Akagera"
+    ]
   },
   {
     "row": [
@@ -2240,7 +2273,7 @@
       "盧安達",
       "Volcanoes National Park",
       "LUX*",
-      "TBA",
+      "2028",
       "26 棟生態旅宿",
       "https://press.theluxcollective.com/press-releases/theluxcollective-next-chapter-of-global-growth",
       "奢華野生動物旅宿"
@@ -2248,15 +2281,28 @@
     "official": true,
     "adminDivision1": "",
     "profile": "",
-    "progress": "可遠眺維龍加火山群，提供雨林健行體驗。國家公園周邊的精確館址尚待確認。",
+    "progress": "集團預計 2028 年開幕，旅宿面向維龍加火山群，將安排雨林健行與山地大猩猩觀察行程。",
     "links": [
       [
         "集團計畫",
         "https://press.theluxcollective.com/en/press-releases/theluxcollective-enters-rwanda"
+      ],
+      [
+        "第二期開幕計畫",
+        "https://press.theluxcollective.com/press-releases/theluxcollective-enters-rwanda"
+      ],
+      [
+        "集團盧安達開幕公告",
+        "https://press.theluxcollective.com/press-releases/theluxcollective-launches-luxlakekivu-saltofakagera"
       ]
     ],
-    "checked": "2026-12-16",
-    "risk": ""
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "火山國家公園",
+      "維龍加火山群",
+      "LUX Volcanoes"
+    ]
   },
   {
     "row": [
@@ -2264,15 +2310,15 @@
       "盧安達",
       "Nyungwe National Park",
       "LUX*",
-      "TBA",
-      "樹屋式套房",
+      "2028",
+      "26 間樹屋套房",
       "https://press.theluxcollective.com/press-releases/theluxcollective-next-chapter-of-global-growth",
       "奢華野生動物旅宿"
     ],
     "official": true,
     "adminDivision1": "",
     "profile": "",
-    "progress": "規劃於雨林環境中設置高架套房。國家公園橫跨數省，待館址確認後再指定行政區。",
+    "progress": "集團預計 2028 年在紐恩威雨林開設度假村，規劃 26 間架高的樹屋式套房。",
     "links": [
       [
         "集團計畫",
@@ -2281,10 +2327,24 @@
       [
         "公園範圍",
         "https://www.environment.gov.rw/fileadmin/user_upload/Moe/Publications/Ministerial_Orders_and_Instructions/Pariki_y_Igihugu_Akagera__Nyungwe__Ibirunga_na_Gishwati-Mukura.pdf#page=7"
+      ],
+      [
+        "第二期開幕計畫",
+        "https://press.theluxcollective.com/press-releases/theluxcollective-enters-rwanda"
+      ],
+      [
+        "集團盧安達開幕公告",
+        "https://press.theluxcollective.com/press-releases/theluxcollective-launches-luxlakekivu-saltofakagera"
       ]
     ],
-    "checked": "2026-12-16",
-    "risk": ""
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "紐恩威",
+      "紐恩威國家公園",
+      "尼永圭",
+      "LUX Nyungwe"
+    ]
   },
   {
     "row": [
@@ -2551,6 +2611,160 @@
     "scopeReview": {
       "basis": "luxury",
       "source": "https://www.virginlimitededition.com/our-collection/marrakech",
+      "checked": "2026-12-17"
+    }
+  },
+  {
+    "row": [
+      "Old Njati Luxury Camp",
+      "尚比亞",
+      "North Luangwa National Park",
+      "Shearzone Safaris",
+      "2028",
+      "8 頂雙人帳篷及 2 頂家庭帳篷",
+      "https://shearzonesafaris.com/property/old-njati-luxury-camp/",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "穆欽加省",
+    "profile": "Shearzone Safaris 在尚比亞經營小型野生動物營地。Old Njati 的帳篷設有開放式露臺，旅客可隨嚮導步行探索河谷。",
+    "progress": "營運商預計 2028 年在北盧安瓜國家公園開幕，以徒步觀察野生動物為主。全營規劃 8 頂雙人帳篷和 2 頂家庭帳篷。",
+    "links": [
+      [
+        "Shearzone 營地名錄",
+        "https://shearzonesafaris.com/properties/"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "北盧安瓜",
+      "北盧安瓜國家公園",
+      "Muchinga",
+      "Mpika"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://shearzonesafaris.com/property/old-njati-luxury-camp/",
+      "checked": "2026-12-17"
+    }
+  },
+  {
+    "row": [
+      "Rugari Lodge, an A&K Sanctuary",
+      "盧安達",
+      "卡里辛比山麓",
+      "A&K Sanctuary",
+      "2028",
+      "年初 · 12 間套房",
+      "https://www.abercrombiekent.com/press-releases/aandk-sanctuary-reveals-rugari-lodge-a-volcano-facing-hideaway-for-rwandas-mountain-gorillas",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "",
+    "profile": "A&K Sanctuary 在盧安達的首座奢華野生動物旅宿，套房外形取材自當地傳統王宮的圓頂建築，使用木材、蘆葦和竹編裝飾。",
+    "progress": "旅宿位於盧安達西北部，距火山國家公園總部約 10 分鐘車程，預計 2028 年初迎賓。旅客可從這裡出發尋訪山地大猩猩。",
+    "links": [
+      [
+        "非洲旅遊協會介紹",
+        "https://atta.travel/resource/introducing-our-newest-lodge-in-rwanda-s-gorilla-country.html"
+      ],
+      [
+        "Travel Weekly 報導",
+        "https://www.travelweekly.com/Travel-News/Tour-Operators/ak-sanctuary-to-open-its-first-luxury-safari-camp-in-rwanda?ct=hotels"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "Rugari Lodge",
+      "A&K Sanctuary Rugari",
+      "Karisimbi",
+      "Volcanoes National Park",
+      "火山國家公園",
+      "卡里辛比山"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.abercrombiekent.com/press-releases/aandk-sanctuary-reveals-rugari-lodge-a-volcano-facing-hideaway-for-rwandas-mountain-gorillas",
+      "checked": "2026-12-17"
+    },
+    "bookingStatus": "預計 2027 年初開放預訂。"
+  },
+  {
+    "row": [
+      "Aman – Pomene",
+      "莫三比克",
+      "Pomene",
+      "Aman",
+      "TBA",
+      "暫名 · 開幕年待定",
+      "https://karingani.com/wp-content/uploads/2025/11/2025.03.17-Press-Release-KGR-Aman-FINAL9351.pdf#page=1",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "伊尼揚巴內省",
+    "profile": "",
+    "progress": "安縵與 Impact Preservation Partners 規劃在莫三比克東南海岸的 Pomene 保護區開設度假村。這是與內陸 Aman Karingani 分開的海岸計畫，正式館名和開幕時間待公布。",
+    "links": [
+      [
+        "莫三比克經濟日報報導",
+        "https://www.diarioeconomico.co.mz/2025/09/20/negocios/turismo/karingani-e-pomene-aman-entra-em-mocambique-com-mega-investimento-hoteleiro-no-segmento-de-turismo-de-luxo/"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "Aman Pomene",
+      "安縵波梅內",
+      "Pomene Reserve",
+      "Inhambane"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://karingani.com/wp-content/uploads/2025/11/2025.03.17-Press-Release-KGR-Aman-FINAL9351.pdf#page=1",
+      "checked": "2026-12-17"
+    }
+  },
+  {
+    "row": [
+      "Singita – Santa Carolina Island",
+      "莫三比克",
+      "Santa Carolina Island",
+      "Singita",
+      "TBA",
+      "暫名 · 規劃 60 個床位",
+      "https://apiex.gov.mz/wp-content/uploads/2026/11/Invest-in-Mozambique-Guide-2026.pdf#page=22",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "伊尼揚巴內省",
+    "profile": "Singita 在非洲各地經營奢華野生動物旅宿，並參與棲地保育。聖卡羅利娜島的開發計畫涵蓋海洋生態保護、珊瑚礁與紅樹林復育。",
+    "progress": "莫三比克政府已確認 Singita 取得聖卡羅利娜島的奢華旅宿經營特許權。首期計畫提供 60 個床位，正式館名、客房數及開幕年份待公布。",
+    "links": [
+      [
+        "莫三比克自然保護區管理局公告",
+        "https://www.anac.gov.mz/o-director-geral-da-administracao-nacional-das-areas-de-conservacao-anac-pejul-calenga-recebeu-em-audiencia-o-executivo-da-singita-management/"
+      ],
+      [
+        "開發計畫與床位數",
+        "https://360mozambique.com/business/tourism/singita-to-invest-us102m-in-luxury-tourism-at-bazaruto-archipelago/"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "Singita Santa Carolina",
+      "Paradise Island Mozambique",
+      "Ilha de Santa Carolina",
+      "Bazaruto Archipelago",
+      "巴扎魯托群島",
+      "聖卡羅利娜島",
+      "Inhambane"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://apiex.gov.mz/wp-content/uploads/2026/11/Invest-in-Mozambique-Guide-2026.pdf#page=22",
       "checked": "2026-12-17"
     }
   }

@@ -209,7 +209,7 @@
       "墨西哥城",
       "Park Hyatt",
       "2027",
-      "第一季 · 155 間",
+      "第 1 季 · 155 間",
       "https://newsroom.hyatt.com/MexicoOpenings2026",
       ""
     ],
@@ -219,12 +219,23 @@
       [
         "柏悅開幕名單",
         "https://newsroom.hyatt.com/parkhyattlisbon"
+      ],
+      [
+        "飯店訂房與房型說明",
+        "https://www.hyatt.com/park-hyatt/en-US/mexph-park-hyatt-mexico-city-polanco/faqs"
       ]
     ],
-    "progress": "凱悅墨西哥開幕公告與柏悅新館名單均列 2027 年第一季。",
+    "progress": "飯店位於波蘭科區，鄰近查普爾特佩克公園。凱悅預計於 2027 年第 1 季迎賓，全館 155 間客房中有 38 間套房。",
     "risk": "",
-    "checked": "2026-12-16",
-    "adminDivision1": "墨西哥城"
+    "checked": "2026-12-17",
+    "adminDivision1": "墨西哥城",
+    "searchAliases": [
+      "墨西哥城柏悅",
+      "墨西哥城波蘭科柏悅",
+      "Ciudad de México",
+      "Chapultepec"
+    ],
+    "bookingStatus": "官網已接受 2027 年 3 月 1 日起的住宿預訂。"
   },
   {
     "row": [
@@ -2657,6 +2668,127 @@
     "scopeReview": {
       "basis": "luxury",
       "source": "https://stories.hilton.com/conrad-hotels-resorts-fact-sheet",
+      "checked": "2026-12-17"
+    }
+  },
+  {
+    "row": [
+      "Aria Maria",
+      "哥倫比亞",
+      "卡塔赫納",
+      "Aria Hotels",
+      "TBA",
+      "35 間",
+      "https://www.ariahotels.gr/hotels/aria-maria/",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "玻利瓦省",
+    "profile": "Aria Hotels 源自希臘，擅長將歷史建築改造成小型奢華旅宿。卡塔赫納這間飯店保留老宅的庭院格局，結合加勒比海岸風情與希臘餐飲。",
+    "progress": "飯店將由卡塔赫納歷史城區的一棟 18 世紀建築改建。母集團原先預計 2027 年初迎賓，目前飯店官網將開幕日期列為待公布。",
+    "links": [
+      [
+        "Libra Group 計畫公告",
+        "https://www.libra.com/news-and-insights/aria-hotels-announces-aria-maria-second-property-in-colombia/"
+      ],
+      [
+        "哥倫比亞貿易投資旅遊推廣局",
+        "https://www.procolombia.co/sala-de-prensa/noticias/aria-hotels-anuncia-aria-maria-una-joya-boutique-en-el-corazon-historico-de-cartagena"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "Aria María",
+      "Aria Maria Cartagena",
+      "Cartagena de Indias",
+      "卡塔赫納古城",
+      "卡達赫納",
+      "Bolívar"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.ariahotels.gr/hotels/aria-maria/",
+      "checked": "2026-12-17"
+    }
+  },
+  {
+    "row": [
+      "Samkani Camp, an A&K Sanctuary",
+      "玻利維亞",
+      "烏尤尼鹽湖",
+      "A&K Sanctuary",
+      "2027",
+      "12 月 · 首期 2 間套房",
+      "https://www.abercrombiekent.com/press-releases/samkani-camp-an-aandk-sanctuary-opens-for-bookings-on-bolivias-uyuni-salt-flats",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "波托西省",
+    "profile": "A&K Sanctuary 是 Abercrombie & Kent 旗下的奢華旅宿品牌。營地直接設在烏尤尼鹽湖上，套房採用可移動的 Airstream 拖車，隨季節調整停駐位置。",
+    "progress": "首期 2 間 Airstream 拖車套房預計 2027 年 12 月迎賓，另 3 間預計 2028 年 2 月開放。第 6 輛拖車用作餐廳、酒吧與交誼廳。",
+    "links": [
+      [
+        "營地介紹",
+        "https://www.abercrombiekent.com/stays/latin-america-camps-riverboats/samkani-camp-bolivia"
+      ],
+      [
+        "分期開幕資訊",
+        "https://www.ttgmedia.com/noticeboard/ak-sanctuary-samkani-camp-bolivia-opens-bookings"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "Samkani Camp",
+      "A&K Sanctuary Samkani",
+      "Salar de Uyuni",
+      "Uyuni Salt Flats",
+      "烏尤尼鹽沼",
+      "天空之鏡",
+      "Potosí"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.abercrombiekent.com/sanctuary/samkani-camp-bolivia",
+      "checked": "2026-12-17"
+    },
+    "bookingStatus": "營運商已開放預訂。"
+  },
+  {
+    "row": [
+      "InterContinental Guayaquil",
+      "厄瓜多",
+      "Samborondón",
+      "InterContinental",
+      "2027",
+      "第 4 季至 2028 年初 · 101 間",
+      "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-to-bring-its-pioneering-intercontinental-brand-to-ecuador",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "瓜亞斯省",
+    "profile": "",
+    "progress": "洲際酒店集團最初公布的開幕年份為 2027 年。開發商 BPO 後續將時程細化為 2027 年第 4 季至 2028 年初，101 間客房已含套房。",
+    "links": [
+      [
+        "Forbes 厄瓜多版開發商訪談",
+        "https://www.forbes.com.ec/brandvoice/samborondon-escenario-llegada-marca-hotelera-intercontinental-n78515/amp"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "瓜亞基爾洲際酒店",
+      "瓜亞基爾",
+      "InterContinental Samborondón",
+      "Samborondon",
+      "桑博龍東",
+      "Guayas"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-to-bring-its-pioneering-intercontinental-brand-to-ecuador",
       "checked": "2026-12-17"
     }
   }
