@@ -2,7 +2,7 @@ name: Browser acceptance
 on:
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: [main, review/owner-continuity-20261217]
     paths:
       - '.github/workflows/browser-acceptance.yml'
       - 'scripts/browser-smoke.mjs'
@@ -23,7 +23,10 @@ jobs:
           node-version: '22'
       - run: npm install --no-save playwright
       - run: npx playwright install --with-deps chromium webkit
+      - name: Validate checkout
+        run: node scripts/validate-data.mjs
       - name: Verify deployed website matches this commit
+        if: github.ref == 'refs/heads/main'
         run: |
           node --input-type=module <<'JS'
           import {readFileSync} from 'node:fs';
@@ -48,7 +51,17 @@ jobs:
           } while(Date.now()<deadline);
           if(mismatches.length) throw new Error('Public deployment not verified: '+mismatches.join('; '));
           JS
-      - run: node scripts/browser-smoke.mjs
+      - name: Test public site
+        if: github.ref == 'refs/heads/main'
+        run: node scripts/browser-smoke.mjs
+      - name: Test review checkout without publishing
+        if: github.ref != 'refs/heads/main'
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/dev/null 2>&1 &
+          server=$!
+          trap 'kill "$server"' EXIT
+          curl --retry 6 --retry-connrefused --retry-delay 1 --fail --silent http://127.0.0.1:8765/index.html -o /dev/null
+          node scripts/browser-smoke.mjs --local
       - uses: actions/upload-artifact@v4
         if: always()
         with:

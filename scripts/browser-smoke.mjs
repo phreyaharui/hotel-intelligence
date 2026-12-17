@@ -1,7 +1,7 @@
 import {chromium,webkit} from 'playwright';
 import assert from 'node:assert/strict';
 import {mkdirSync,readFileSync} from 'node:fs';
-const base='https://phreyaharui.github.io/hotel-intelligence/';
+const base=process.argv.includes('--local')?'http://127.0.0.1:8765/':'https://phreyaharui.github.io/hotel-intelligence/';
 const regions=['taiwan','japan','korea','asia','europe','mea','americas','oceania'];
 const data=regions.flatMap(k=>JSON.parse(readFileSync('data/'+k+'.json','utf8'))).filter(h=>!h.outOfScope);
 const brandData=JSON.parse(readFileSync('data/brands.json','utf8'));
@@ -30,6 +30,10 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await page.locator('#official').uncheck();
    const type=page.locator('#openingType'), q=page.locator('#q');
    const converted=data.filter(h=>h.row[7]==='品牌轉換');
+   await q.fill('台南世家');
+   await expectCount(1);
+   assert.equal(await page.locator('.opening-type').innerText(),'改裝重開');
+   await q.fill('');
    await type.selectOption('品牌轉換');
    await expectCount(converted.length);
    assert.equal(await page.locator('.conversion').count(),Math.min(24,converted.length));
@@ -54,6 +58,11 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await q.fill('Farglory Hotel Hualien');
    await expectCount(1);
    assert(await page.locator('.conversion').isVisible());
+   await q.fill('');
+   await type.selectOption('翻修重開');
+   await expectCount(data.filter(h=>['翻修重開','翻新重開'].includes(h.row[7])).length);
+   await overflow();
+   await type.selectOption('');
    const pending=data.find(h=>h.formerName&&h.ownerReview?.continuity==='unverified');
    if(pending){
      await q.fill(pending.row[0]);
