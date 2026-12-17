@@ -72,6 +72,34 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
      assert((await page.locator('.hotel-detail').innerText()).includes(pending.formerName));
    }
  });
+ await check('investor changes, site history and project CSV',async()=>{
+   await page.locator('#resetFilters').click();
+   await page.locator('#global').check();
+   await expectCount(data.length);
+   const q=page.locator('#q');
+   for(const [query,label] of [['Mode Paris Aparthotel','品牌轉換'],['Imperial Hua Hin Beach Resort','品牌轉換'],['Rydges Christchurch','改裝重開']]){
+     await q.fill(query);
+     await expectCount(1);
+     assert.equal(await page.locator('.opening-type').innerText(),label);
+   }
+   await q.fill('Port Ferdinand');
+   await expectCount(1);
+   assert.equal(await page.locator('.hotel-card h3').innerText(),'Pendry Barbados');
+   assert.equal(await page.locator('.opening-type').count(),0);
+   await page.locator('.hotel-detail summary').click();
+   const detail=await page.locator('.hotel-detail').innerText();
+   assert(detail.includes('原開發案')&&detail.includes('Port Ferdinand')&&!detail.includes('Formerly'));
+   const download=page.waitForEvent('download');
+   await page.locator('#export').click();
+   const csv=readFileSync(await (await download).path(),'utf8');
+   const [header,fields]=csv.trim().split(/\r?\n/).map(line=>line.slice(1,-1).split('","'));
+   assert.equal(header.length,fields.length);
+   assert.equal(fields[header.indexOf('Former Name')],'');
+   assert.equal(fields[header.indexOf('Original Development')],'Port Ferdinand Luxury Marina & Residences');
+   assert.equal(fields[header.indexOf('Opening Type')],'');
+   await overflow();
+   await page.screenshot({path:'browser-results/'+name+'-site-history.png',fullPage:true,scale:'css'});
+ });
  await check('brand guide navigation and disclosures',async()=>{await page.locator('#guideLink').click();await page.waitForURL(/brands\.html/);await page.locator('.group-expand').first().waitFor();assert.equal(await page.locator('.group-expand').count(),brandData.groups.length);await page.screenshot({path:'browser-results/'+name+'-brands.png',fullPage:false,scale:'css'});const str=page.locator('#strGuide');assert(!(await str.evaluate(e=>e.open)));await str.locator('summary').click();assert(await str.evaluate(e=>e.open));assert.equal(await str.locator('dt').count(),6);assert((await str.innerText()).includes('Smith Travel Research'));assert.equal(await str.getByRole('link',{name:'STR 官方 Chain Scales 分類表'}).getAttribute('href'),'https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales');await overflow();await str.locator('summary').scrollIntoViewIfNeeded();await page.screenshot({path:'browser-results/'+name+'-str-guide.png',fullPage:false,scale:'css'});await str.locator('summary').click();assert(!(await str.evaluate(e=>e.open)));const group=page.locator('.group-expand').filter({has:page.locator('.group-name',{hasText:/^Accor$/})});await group.locator(':scope > summary').click();if(name==='desktop'){const width=await group.evaluate(e=>({card:e.getBoundingClientRect().width,directory:e.parentElement.getBoundingClientRect().width}));assert(width.card>=width.directory-2,'Expanded group must span directory width');}await overflow();const cat=group.locator('.brand-category').first();await cat.locator(':scope > summary').click();await cat.locator('.brand-entry summary').first().click();assert(await cat.locator('.brand-entry').first().evaluate(e=>e.open));const card=cat.locator('.brand-entry').first();const labels=await card.locator('.brand-fact strong').allTextContents();const requiredLabels=['集團品牌分類','品牌星等','市場級距參考','STR 房價級距'];assert(requiredLabels.every(label=>labels.includes(label)),'Public card must separate portfolio, stars, market and STR');assert(labels.every(label=>[...requiredLabels,'STR 適用範圍'].includes(label)),'Internal research fields must not appear on public cards');await card.locator('summary').scrollIntoViewIfNeeded();await page.screenshot({path:'browser-results/'+name+'-brand-card.png',fullPage:false,scale:'css'});await group.locator('.corporate-panel summary').first().click();assert(await group.locator('.corporate-panel').first().evaluate(e=>e.open));await page.locator('#brandSearch').fill('Raffles');assert(await page.locator('.brand-category[open]').count()>0);await page.locator('#brandSearch').fill('');assert(await group.evaluate(e=>e.open));assert(await cat.evaluate(e=>e.open));await overflow();await cat.locator('.brand-entry summary').first().scrollIntoViewIfNeeded();await page.screenshot({path:'browser-results/'+name+'-brands-expanded.png',fullPage:false,scale:'css'});await cat.locator(':scope > summary').click();assert(!(await cat.evaluate(e=>e.open)));await cat.locator(':scope > summary').click();assert(await cat.evaluate(e=>e.open));await group.locator(':scope > summary').click();assert(!(await group.evaluate(e=>e.open)));await page.getByRole('link',{name:'飯店開幕情報',exact:true}).click();await page.locator('#nav').waitFor();});
  await check('legacy guide URL and runtime errors',async()=>{await page.goto(base+'?view=brands',{waitUntil:'domcontentloaded'});await page.waitForURL(/brands\.html/);await page.locator('.group-expand').first().waitFor();assert.deepEqual(errors,[]);});
  await check('brand guide update date',async()=>{

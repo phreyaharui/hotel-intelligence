@@ -10,6 +10,10 @@ for(const h of rows){assert(Array.isArray(h.row)&&h.row.length===8,'Invalid hote
 // Old names are searchable even where the opening type has not been established.
 for(const h of rows){
   const [name]=h.row, type=h.row[7], review=h.ownerReview;
+  if(h.originalDevelopment){
+    assert(h.originalDevelopment.trim()&&!h.formerName&&!review,'Original development should be separate from a former hotel: '+name);
+    assert(Array.isArray(h.developmentSources)&&h.developmentSources.length&&h.developmentSources.every(validUrl),'Development evidence: '+name);
+  }
   if(review){
     assert(['same','changed','unverified'].includes(review.continuity),'Unknown owner review: '+name);
     assert(/^\d{4}-\d{2}-\d{2}$/.test(review.checked),'Owner review date: '+name);
@@ -30,10 +34,22 @@ const app=read('app.js'),declared=JSON.parse(app.match(/groups=(\[[^\n]*?\]), ca
 for(const s of stats){const g=declared.find(x=>x.key===s.key);assert(g,'Missing region '+s.key);assert.equal(g.count,s.active.length,'Count mismatch '+s.key);assert.equal(g.official,s.active.filter(h=>h.official).length,'Official count mismatch '+s.key);}
 const markets=new Set(active.map(h=>h.row[1])).size;assert.equal(Number(app.match(/\['有資料市場',(\d+)\]/)[1]),markets,'Market count mismatch');
 const typeFunctions=app.slice(app.indexOf('function openingType('),app.indexOf('function card('));
-const {openingType,matchesHotel}=new Function(typeFunctions+'return {openingType,matchesHotel};')();
+const {openingType,matchesHotel,locationText,timingText}=new Function(typeFunctions+'return {openingType,matchesHotel,locationText,timingText};')();
 const sample=rows.find(h=>h.formerName==='Tayih Landis Hotel Tainan');
 const retained=rows.find(h=>h.formerName==='Farglory Hotel Hualien');
 assert.equal(openingType(sample),'改裝重開');
+assert.equal(locationText(sample),'台灣 · 臺南市');
+assert.equal(locationText({row:['','台灣','台北信義區'],adminDivision1:'臺北市'}),'台灣 · 臺北市 · 台北信義區');
+assert.equal(timingText({row:['','','','','2027','5 月 · 344 間']}),'2027 年 5 月 · 344 間');
+assert.equal(timingText({row:['','','','','TBA','開幕年待定']}),'TBA 開幕年待定');
+for(const h of active.filter(h=>h.originalDevelopment)){
+  assert(matchesHotel(h,h.originalDevelopment.toLowerCase()),'Project search: '+h.row[0]);
+  assert.equal(openingType(h),'');
+  assert(!matchesHotel(h,'brand conversion')&&!matchesHotel(h,'改裝重開'));
+}
+for(const [name,type] of [['Kimpton Hua Hin Resort and Beach Club','品牌轉換'],['Kimpton Chiang Rai Golden Triangle','品牌轉換'],['Hotel Plaza Athénée Nobu New York','品牌轉換'],['Maison Triomphe, Vignette Collection','品牌轉換'],['Sheraton Christchurch','改裝重開'],['Pendry Barbados','']]){
+  assert.equal(openingType(rows.find(h=>h.row[0]===name)),type,name);
+}
 assert.equal(openingType(retained),'品牌轉換');
 assert(matchesHotel(sample,'tayih landis')&&matchesHotel(sample,'台南世家'));
 assert(!matchesHotel(sample,'品牌轉換')&&!matchesHotel(sample,'brand conversion'));

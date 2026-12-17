@@ -195,7 +195,12 @@
         "https://www.costar.com/article/876977796/shangri-la-vancouver-to-become-hyatt-property-following-sale",
         "https://newsroom.hyatt.com/hyattvancouver"
       ]
-    }
+    },
+    "searchAliases": [
+      "Shangri-La Vancouver",
+      "Shangri-La Hotel Vancouver",
+      "溫哥華香格里拉"
+    ]
   },
   {
     "row": [
@@ -658,9 +663,9 @@
       "Speightstown",
       "Pendry",
       "2027",
-      "預計開幕 · 約 80 間",
+      "新建海濱飯店 · 80 間",
       "https://www.pendry.com/media/pendry-barbados-tops-off-resort-and-residences-ahead-of-2027-opening/",
-      ""
+      "新飯店"
     ],
     "official": true,
     "profile": "Pendry 為 Montage International 旗下奢華生活風格品牌。",
@@ -672,21 +677,23 @@
       [
         "單館頁",
         "https://www.pendry.com/barbados/"
+      ],
+      [
+        "工程範圍",
+        "https://quasarcg.com/hospitality-projects/pendry-barbados-hotel-and-residences"
       ]
     ],
-    "progress": "計畫涵蓋原 Port Ferdinand 碼頭及住宅區改造，另建海濱飯店及住宅。Pendry 於 2026 年 4 月宣布封頂，飯店預計 2027 年開幕，部分住宅另於 2026 年交付。",
+    "progress": "Pendry 在海濱新建飯店，另行整修原 Port Ferdinand 碼頭及住宅。飯店於 2026 年 4 月封頂，預計 2027 年開幕。除 80 間客房及套房外，另有 46 戶品牌住宅。",
     "risk": "",
     "checked": "2026-12-17",
     "adminDivision1": "聖彼得堂區",
-    "formerName": "Port Ferdinand Luxury Marina & Residences",
-    "ownerReview": {
-      "continuity": "unverified",
-      "checked": "2026-12-17",
-      "sources": [
-        "https://www.pendry.com/media/pendry-barbados-and-pendry-residences-barbados/",
-        "https://www.pendryresidences.com/barbados/contact/"
-      ]
-    }
+    "originalDevelopment": "Port Ferdinand Luxury Marina & Residences",
+    "developmentSources": [
+      "https://www.pendry.com/media/pendry-barbados-and-pendry-residences-barbados/",
+      "https://www.pendryresidences.com/barbados/contact/",
+      "https://quasarcg.com/hospitality-projects/pendry-barbados-hotel-and-residences",
+      "https://www.pendry.com/media/pendry-barbados-tops-off-resort-and-residences-ahead-of-2027-opening/"
+    ]
   },
   {
     "row": [
@@ -730,7 +737,7 @@
       "Punta del Este",
       "Fasano",
       "2027",
-      "分階段改裝 · 媒體預估",
+      "9 至 10 月 · 分區整修完工目標",
       "https://fasano.com.br/en/hotel/fasano-peninsula/",
       ""
     ],
@@ -756,9 +763,13 @@
       [
         "股權交易公告",
         "https://cibe.bolsadesantiago.com/Documentos/Noticias/Hechos%20Esenciales/hes_2026070456668.pdf#page=1"
+      ],
+      [
+        "工程團隊訪談",
+        "https://cadenadelmar.uy/local/javier-azcurra-fasano-peninsula-la-primera-etapa-estara-pronta-a-fin-de-ano-la-inversion-supera-los-usd-130-millones-entre-ambas-fases-24857"
       ]
     ],
-    "progress": "原 Enjoy Punta del Este 易主後分階段改裝，Fasano 已將此館列為即將開幕，確切日期待公布。",
+    "progress": "原 Enjoy Punta del Este 易主後採分區施工，整修期間持續營業。開發團隊預計於 2027 年 9 至 10 月完成整體翻新，Fasano 尚未公布正式開幕日。",
     "risk": "",
     "checked": "2026-12-17",
     "adminDivision1": "馬爾多納多省",
@@ -768,7 +779,8 @@
       "checked": "2026-12-17",
       "sources": [
         "https://cibe.bolsadesantiago.com/Documentos/Noticias/Hechos%20Esenciales/hes_2026070456668.pdf#page=1",
-        "https://www.portada.com.uy/fasano-peninsula-avanza-hacia-2027-con-menos-habitaciones-nuevos-restaurantes-mall-y-centro-de-convenciones-100018"
+        "https://www.portada.com.uy/fasano-peninsula-avanza-hacia-2027-con-menos-habitaciones-nuevos-restaurantes-mall-y-centro-de-convenciones-100018",
+        "https://cadenadelmar.uy/local/javier-azcurra-fasano-peninsula-la-primera-etapa-estara-pronta-a-fin-de-ano-la-inversion-supera-los-usd-130-millones-entre-ambas-fases-24857"
       ]
     }
   },
@@ -2175,7 +2187,7 @@
       "2027",
       "約 140 間",
       "https://www.nobuhotels.com/hotel-collection/plaza-athenee-nobu-hotel-new-york/",
-      "改裝重開"
+      "品牌轉換"
     ],
     "official": true,
     "profile": "",
@@ -2187,6 +2199,10 @@
       [
         "AWC 開幕時程",
         "https://hub.optiwise.io/storage/8/presentation/2026/20260514-awc-oppday-1q2026.pdf#page=23"
+      ],
+      [
+        "投資公告",
+        "https://www.assetworldcorp-th.com/en/newsroom/news-activities/638/awc-continues-to-enhance-long-term-growth-investing-in-hotel-plaza-ath%C3%A9n%C3%A9e-new-york-and-creating-synergy-between-two-global-destinations-bangkok-and-new-york-and-delivering-exceptional-brand-value"
       ]
     ],
     "progress": "曼哈頓上東城東 64 街的歷史飯店將由 AWC 與 Nobu 合作翻新，保留原建築的歐式風格，增設日式餐飲與水療空間。",
@@ -2199,11 +2215,14 @@
       "Hotel Plaza Athenee Nobu New York"
     ],
     "ownerReview": {
-      "continuity": "changed",
+      "continuity": "same",
       "checked": "2026-12-17",
       "sources": [
         "https://www.assetworldcorp-th.com/en/newsroom/news-activities/638/awc-continues-to-enhance-long-term-growth-investing-in-hotel-plaza-ath%C3%A9n%C3%A9e-new-york-and-creating-synergy-between-two-global-destinations-bangkok-and-new-york-and-delivering-exceptional-brand-value",
-        "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=104"
+        "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=104",
+        "https://www.independent.co.uk/news/business/granada-clears-another-hurdle-in-hotel-sale-1275319.html",
+        "https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202306%2F1523NWS160620231828590552E.pdf#page=7",
+        "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=340"
       ]
     }
   },

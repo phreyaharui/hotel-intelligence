@@ -1752,24 +1752,39 @@
       "2028",
       "第 3 季 · 約 120 間",
       "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=101",
-      ""
+      "品牌轉換"
     ],
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "原海濱度假村將改為金普頓。AWC 因鄰近王宮調整設計及工期，預計 2028 年第 3 季營運。",
+    "links": [
+      [
+        "品牌公告",
+        "https://www.ihgplc.com/en/news-and-media/news-releases/2022/ihg-accelerates-growth-in-thailand-with-fourth-kimpton-signing"
+      ]
+    ],
+    "progress": "原 Imperial Hua Hin Beach Resort 將改為金普頓。AWC 因鄰近王宮調整設計及工期，預計 2028 年第 3 季營運。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "adminDivision1": "巴蜀府",
     "formerName": "The Imperial Beach Resort Hotel",
     "ownerReview": {
-      "continuity": "unverified",
+      "continuity": "same",
       "checked": "2026-12-17",
       "sources": [
         "https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202011%2F20121830.pdf#page=4",
-        "https://www.ihgplc.com/en/news-and-media/news-releases/2022/ihg-accelerates-growth-in-thailand-with-fourth-kimpton-signing"
+        "https://www.ihgplc.com/en/news-and-media/news-releases/2022/ihg-accelerates-growth-in-thailand-with-fourth-kimpton-signing",
+        "https://www.dataforthai.com/company-branch/0105546025131/",
+        "https://hub.optiwise.io/storage/8/annual-report/2023/awc-one-report2023-en.pdf#page=543",
+        "https://hub.optiwise.io/storage/8/annual-report/2020/20210323-awc-ar2020-en.pdf#page=186",
+        "https://hub.optiwise.io/storage/8/annual-report/2020/20210323-awc-ar2020-en.pdf#page=187",
+        "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=486",
+        "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=130"
       ]
-    }
+    },
+    "searchAliases": [
+      "Imperial Hua Hin Beach Resort",
+      "The Imperial Hua Hin Beach Resort"
+    ]
   },
   {
     "row": [
@@ -1875,7 +1890,7 @@
       "TBA",
       "約 68 間套房",
       "https://www.ihgplc.com/en/news-and-media/news-releases/2023/ihg-and-awc-grow-partnership-to-create-luxury-destination-resort-experiences-in-chiang-rai",
-      "改裝重開"
+      "品牌轉換"
     ],
     "official": true,
     "profile": "",
@@ -1883,6 +1898,10 @@
       [
         "AWC 年報",
         "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=102"
+      ],
+      [
+        "集團持股沿革",
+        "https://hub.optiwise.io/storage/8/annual-report/2023/awc-one-report2023-en.pdf#page=370"
       ]
     ],
     "progress": "IHG 宣布由既有度假村改裝為金普頓。AWC 年報仍列為開發中，開幕日期待定。",
@@ -1891,11 +1910,14 @@
     "adminDivision1": "清萊府",
     "formerName": "The Imperial Golden Triangle Resort",
     "ownerReview": {
-      "continuity": "changed",
+      "continuity": "same",
       "checked": "2026-12-17",
       "sources": [
         "https://hub.optiwise.io/storage/8/annual-report/2024/awc-one-report2024-en.pdf#page=370",
-        "https://hub.optiwise.io/storage/8/annual-report/2023/awc-one-report2023-en.pdf#page=206"
+        "https://hub.optiwise.io/storage/8/annual-report/2023/awc-one-report2023-en.pdf#page=206",
+        "https://www.assetworldcorp-th.com/storage/document/shareholder-meeting/2022/20220322-05-awc-opinion-ifa-en.pdf#page=30",
+        "https://hub.optiwise.io/storage/8/annual-report/2023/awc-one-report2023-en.pdf#page=370",
+        "https://www.ihgplc.com/en/news-and-media/news-releases/2023/ihg-and-awc-grow-partnership-to-create-luxury-destination-resort-experiences-in-chiang-rai"
       ]
     }
   },

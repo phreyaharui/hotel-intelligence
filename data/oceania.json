@@ -77,7 +77,7 @@
       "2027",
       "240 間 · 季度待確認",
       "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
-      ""
+      "改裝重開"
     ],
     "official": true,
     "profile": "",
@@ -93,9 +93,13 @@
       [
         "萬豪會議名錄",
         "https://www.marriott.com/meeting-event-hotels/group-reservations/anzp-meetings"
+      ],
+      [
+        "投資方沿革",
+        "https://travelweekly.com.au/old-noahs-hotel-in-christchurch-to-become-sheraton-under-new-management-agreement/"
       ]
     ],
-    "progress": "原 Noah’s Hotel 後由 Rydges 營運，震後重建，預計以喜來登品牌迎賓。萬豪 12 月新聞稿列第 3 季，會議名錄仍列第 4 季。",
+    "progress": "原 Rydges 震後停業，現由紐西蘭投資團隊持有，整修後將以喜來登品牌迎賓。萬豪 12 月公告預計 2027 年第 3 季開幕，會議名錄仍列第 4 季。",
     "risk": "",
     "checked": "2026-12-17",
     "adminDivision1": "坎特伯里大區",
@@ -105,13 +109,19 @@
       "Noah’s Hotel"
     ],
     "ownerReview": {
-      "continuity": "unverified",
+      "continuity": "changed",
       "checked": "2026-12-17",
       "sources": [
         "https://hotelmagazine.co.nz/2019/04/30/court-clears-christchurch-development/",
-        "https://mainlandcapital.co.nz/sheraton-christchurch/"
+        "https://mainlandcapital.co.nz/sheraton-christchurch/",
+        "https://travelweekly.com.au/old-noahs-hotel-in-christchurch-to-become-sheraton-under-new-management-agreement/",
+        "https://www.al.nz/a-milestone-for-otautahi-christchurch/"
       ]
-    }
+    },
+    "searchAliases": [
+      "Noah’s Hotel Christchurch",
+      "Noah's Hotel Christchurch"
+    ]
   },
   {
     "row": [

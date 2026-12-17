@@ -1,12 +1,26 @@
 # 品牌轉換與業主查核｜2026 年 12 月 17 日
 
-以 [V1.03 的開幕清單](https://github.com/phreyaharui/hotel-intelligence/tree/c4534f758f298b7fefe26d6945a94353b1f64ad4) 為基準，重查原本標為品牌轉換的 74 間飯店。保留 470 間追蹤、16 筆封存、全部英文前身及收藏識別名稱。
+逐一查核 [V1.03 開幕清單](https://github.com/phreyaharui/hotel-intelligence/tree/c4534f758f298b7fefe26d6945a94353b1f64ad4) 原列為品牌轉換的 74 案。73 間保留英文前身，另 1 間保留可搜尋的原開發案名稱。全站仍追蹤 470 間，另封存 16 筆。收藏識別名稱維持原樣。
 
-判斷依據是負責飯店投資、承租並承擔營運風險的主體。換管理公司或加盟國際品牌可以由同一業主決定。前後房東相同仍須核對承租方。收購後為改造案採用的過渡館名不能單獨證明原業主延續。
+| 分類 | 首輪 | 複查後 |
+|---|---:|---:|
+| 品牌轉換 | 25 | 29 |
+| 改裝重開 | 37 | 36 |
+| 易主，未確認全館停業重開 | 4 | 4 |
+| 業主關係待查 | 8 | 4 |
+| 新建飯店，原開發案另列 | 0 | 1 |
 
-查核日期僅適用於本次分類。原有開幕日期與估計仍以各館的時間來源為準。部分年報及文章依可檢索的公開段落核對。證據欄列出業主、交易或品牌計畫的出處。
+第二輪複查首輪未掛標籤的 12 案，另核對清萊金三角及紐約 Plaza Athénée 兩筆股權交易。華欣、清萊、巴黎及紐約四案改列品牌轉換，基督城改列改裝重開，巴貝多改列新建飯店。亞斯文及烏拉圭的日期均指整修完工目標。
 
-## 品牌轉換（25 間）
+## 判斷依據
+
+以承擔飯店營運風險的投資人或承租方為準。即使房東相同，仍須核對承租方。收購後使用的過渡館名不能單獨證明原業主延續。
+
+前後由同一集團控制，且有持股或共同控制資料可查，視為業主延續。持有公司保留原名時，仍須確認主要投資人有無更換。只查到管理合約、品牌公告或原址相同，暫不標記品牌轉換。
+
+查核日期僅適用於本次分類。開幕日期與預估時程以各館來源為準。部分年報及文章依可檢索的公開段落核對。
+
+## 品牌轉換（29 間）
 
 | 飯店 | 判定依據 | 來源 |
 |---|---|---|
@@ -16,6 +30,8 @@
 | Waldorf Astoria Hanoi | BRG 早已持有河內希爾頓。希爾頓簽約公告確認業主為 BRG，原館將改為華爾道夫。 | [1](<https://vir.com.vn/brg-group-buys-sedona-suites-hanoi-43036.html>) · [2](<https://stories.hilton.com/apac/releases/waldorf-astoria-hanoi-vietnam-signing>) |
 | The Hari Singapore, Vignette Collection | Harilela 將旗下新加坡假日酒店納入 The Hari 與 IHG 的加盟協議。 | [1](<https://www.harilela.com/contact-us/hotel-locations/>) · [2](<https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-and-harilela-group-announce-the-haris-three-hotels-will-join-luxury-collection-brand-vignette-collection>) |
 | InterContinental Yogyakarta | PT Mustika Princess Hotel 代表原家族與 IHG 簽約，原度假村在改裝期間延續營運。 | [1](<https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-expands-luxury-and-lifestyle-portfolio-in-indonesia-with-signing-of-intercontinental-yogyakarta>) |
+| Kimpton Hua Hin Resort and Beach Club | 舊館分支及 2023 年金普頓案均列 TCC Hotel Collection，地址同為 11/66 Liab Wang Road。2020 年股權交易屬共同控制，2025 年改列 The Hotel Sukhumvit 50，仍由 AWC 集團全資持有。 | [1](<https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202011%2F20121830.pdf#page=4>) · [2](<https://www.ihgplc.com/en/news-and-media/news-releases/2022/ihg-accelerates-growth-in-thailand-with-fourth-kimpton-signing>) · [3](<https://www.dataforthai.com/company-branch/0105546025131/>) · [4](<https://hub.optiwise.io/storage/8/annual-report/2023/awc-one-report2023-en.pdf#page=543>) · [5](<https://hub.optiwise.io/storage/8/annual-report/2020/20210323-awc-ar2020-en.pdf#page=186>) · [6](<https://hub.optiwise.io/storage/8/annual-report/2020/20210323-awc-ar2020-en.pdf#page=187>) · [7](<https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=486>) · [8](<https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=130>) |
+| Kimpton Chiang Rai Golden Triangle | 原度假村由 Hotels World 9 持有。AWC 於 2023 年 5 月取得其全部股權，年報將該筆交易列為共同控制下的企業合併。原主要業主延續。 | [1](<https://hub.optiwise.io/storage/8/annual-report/2024/awc-one-report2024-en.pdf#page=370>) · [2](<https://hub.optiwise.io/storage/8/annual-report/2023/awc-one-report2023-en.pdf#page=206>) · [3](<https://www.assetworldcorp-th.com/storage/document/shareholder-meeting/2022/20220322-05-awc-opinion-ifa-en.pdf#page=30>) · [4](<https://hub.optiwise.io/storage/8/annual-report/2023/awc-one-report2023-en.pdf#page=370>) · [5](<https://www.ihgplc.com/en/news-and-media/news-releases/2023/ihg-and-awc-grow-partnership-to-create-luxury-destination-resort-experiences-in-chiang-rai>) |
 | ME by Meliá Bangkok Sukhumvit 24 | AWC 持有原 Hilton Sukhumvit Bangkok，並與 Meliá 簽約。Kasem House 為過渡名稱。 | [1](<https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=87>) · [2](<https://www.assetworldcorp-th.com/en/newsroom/news-activities/1133/awc-and-meli%C3%A1-hotels-international-scale-strategic-partnership-to-expand-luxury-and-lifestyle-portfolio-with-over-3000-keys-across-destinations>) |
 | Meliá Bangkok Sukhumvit 26 | AWC 持有原 DoubleTree，與 Meliá 合作調整旗下飯店品牌。 | [1](<https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=87>) · [2](<https://www.assetworldcorp-th.com/en/newsroom/news-activities/1133/awc-and-meli%C3%A1-hotels-international-scale-strategic-partnership-to-expand-luxury-and-lifestyle-portfolio-with-over-3000-keys-across-destinations>) |
 | Koh Samui Marriott Resort & Spa | AWC 年報列出蘇美島喜來登所屬公司，集團與萬豪公布原館改掛萬豪的計畫。 | [1](<https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=486>) · [2](<https://www.assetworldcorp-th.com/en/newsroom/news-activities/1041/awc-partners-with-marriott-international-to-develop-the-ritz-carlton-at-aquatique-in-pattaya-and-marriott-hotel-in-koh-samui-reinforcing-a-long-standing-strategic-partnership-in-sustainable-tourism-across-two-of-thailand-s-key-beach-destinations>) |
@@ -25,25 +41,26 @@
 | Anantara Adriatic Istria Resort | MK Group 持有既有度假村，並與 Minor 簽約升級為安納塔拉。 | [1](<https://mkgroup.rs/en/vesti/mk-group-brings-prestigious-global-brand-minor-hotels-to-croatia-and-slovenia/>) · [2](<https://www.slovenia.info/en/press-centre/news-of-the-tourism-press-agency/36862-portoroz-s-hotel-palace-to-be-managed-by-minor-hotels>) |
 | Cheval Blanc Pitrizza | Smeralda Holding 旗下飯店由原投資方委託 LVMH 旗下品牌經營。 | [1](<https://www.jll.com/en-uk/newsroom/jll-has-supported-qatar-investment-authority-qia-on-the-rebran>) · [2](<https://www.consorziocostasmeralda.com/accordo-tra-smeralda-holding-e-lvmh-per-la-gestione-degli-hotel-pitrizza-e-romazzino/>) |
 | The St. Regis London | The Westbury Hotel Limited 及其母公司 Cola Holdings 延續至瑞吉改建工程。 | [1](<https://assets.publishing.service.gov.uk/media/60251e27e90e0705566713b9/Mr_A_Williams_v_The_Westbury_Hotel_Limited_-_Judgment.pdf#page=4>) · [2](<https://briggsandforrester.co.uk/briggs-forrester-living-undertaking-works-to-luxury-5-westbury-mayfair-hotel-london/>) |
+| Maison Triomphe, Vignette Collection | SAS Hôtelière Leroux 先後登記 Mode Paris Aparthotel 與 Le Triomphe Paris，目前仍為館方法律聲明所列公司。按飯店事業主體延續判定，不推定建物產權。IHG 公布與 SC Optima Hospitality 合作。 | [1](<https://www.letriompheparis.com/du-mode-paris-au-triomphe-paris-residence-spa/>) · [2](<https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-accelerates-expansion-in-france-with-six-signings-in-key-growth-market>) · [3](<https://www.pappers.fr/entreprise/hoteliere-leroux-922485669>) · [4](<https://www.letriompheparis.com/mentions-legales/>) · [5](<https://www.pappers.fr/entreprise/optima-hospitality-908268741>) · [6](<https://www.letriompheparis.com/en/legal-notice/>) |
 | Aliis Resort Porto Heli – MGallery Collection | MHV 財報列出旗下 Nikki Beach，雅高與 MHV 簽約把原館納入美憬閣。 | [1](<https://mhvgroup.com/wp-content/uploads/2025/04/2024-MHV-Signed-Consolidated-Financial-statements.pdf#page=22>) · [2](<https://press.accor.com/mgallery-collection-expands-further-in-greece-with-a-new-seaside-retreat-in-porto-heli/?lang=eng>) |
 | Guadalmina, a Luxury Collection Hotel, Marbella | 原管理方與改裝期間的報導都指向 HIP 為業主。 | [1](<https://gathospitality.es/gat-cierra-su-ciclo-en-guadalmina-habiendo-alcanzado-un-volumen-de-negocio-anual-sostenido-de-mas-de-8-millones-de-euros/>) · [2](<https://www.surinenglish.com/malaga/marbella-san-pedro/marbella-approves-renovation-two-iconic-hotels-with-20260422154718-nt.html>) |
 | Four Seasons Resort Ajman at Al Zorah | Al Zorah Development 持有原度假村，並與四季簽署管理合約。 | [1](<https://www.businesstraveller.com/business-travel/al-zorah-beach-resort-to-open-this-month-in-ajman-uae/>) · [2](<https://press.fourseasons.com/content/fourseasons_pressroom/printView.html?pageToPrint=%2Fcontent%2Ffourseasons_pressroom%2Fen%2Fnews%2Fcorporate%2F2025%2Fnew_four_seasons_in__349271810>) |
 | Signia Hilton Naples Grande Beach Resort | Henderson Park 在本次引進 Signia 前已投資經營原度假村，合作採加盟方式。 | [1](<https://hendersonpark.com/our-strategies/north-american-value-add-opportunistic-projects/>) · [2](<https://www.asianhospitality.com/conversions/>) |
 | The Resort at Pelican Hill, A St. Regis Estate | Irvine Company 保留所有權，由萬豪接手管理並分階段引入瑞吉。 | [1](<https://www.irvinecompany.com/press-release/marriott-to-manage-resort-at-pelican-hill/>) · [2](<https://pelicanhill.com/press/resort-at-pelican-hill-announces-management-agreement-with-marriott-international/>) |
 | The Kapalua, a St. Regis Estate | 萬豪公告明載接管時業主不變，過渡館名與日後瑞吉計畫屬同一案。 | [1](<https://www.prnewswire.com/news-releases/marriott-international-signs-agreement-to-bring-st-regis-hotels--resorts-to-kapalua-bay-hawaii-302713857.html>) · [2](<https://lionsheadcp.com/>) |
+| Hotel Plaza Athénée Nobu New York | 原主要股東 TCC Land International 在首階段交易後保留 82% 股權。2025 年報仍列 AWC 持有 18%，其餘股權另有選擇權。按主要業主延續及引進 Nobu 判定，後續若行使選擇權再查。 | [1](<https://www.assetworldcorp-th.com/en/newsroom/news-activities/638/awc-continues-to-enhance-long-term-growth-investing-in-hotel-plaza-ath%C3%A9n%C3%A9e-new-york-and-creating-synergy-between-two-global-destinations-bangkok-and-new-york-and-delivering-exceptional-brand-value>) · [2](<https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=104>) · [3](<https://www.independent.co.uk/news/business/granada-clears-another-hurdle-in-hotel-sale-1275319.html>) · [4](<https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202306%2F1523NWS160620231828590552E.pdf#page=7>) · [5](<https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=340>) |
 | LXR Hotels & Resorts Gold Coast | Islander Hotel Trading 以原飯店業主身分與希爾頓簽約引進 LXR。 | [1](<https://stories.hilton.com/releases/lxr-hotels-resorts-debuts-in-australia-new-signing-in-south-east-queensland>) · [2](<https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027>) |
 | Emirates Wolgan Valley, a Ritz-Carlton Lodge | 澳洲商業登記顯示兩個商號沿用同一 ABN，阿聯酋航空另公告持續投資。 | [1](<https://abr.business.gov.au/ABN/View?id=26113608414>) · [2](<https://www.emirates.com/media-centre/emirates-and-marriott-international-to-bring-first-ever-ritz-carlton-lodge-globally-to-australias-wolgan-valley/>) |
 | Regent Bora Bora | Pacific Beachcomber 的紀錄列有原洲際。IHG 與該集團簽約引進麗晶。 | [1](<https://pacificbeachcomber.com/wp-content/uploads/2022/07/PBSC-Sustainability-ESG-Report-2022.pdf#page=9>) · [2](<https://www.ihgplc.com/en/news-and-media/news-releases/2026/regent-hotels-and-resorts-to-debut-in-french-polynesia-with-signing-of-regent-bora-bora>) |
 | JW Marriott Fiji Resort & Spa | FNPF 原已持有 Westin，旗下 Dubbo 與萬豪簽約改為 JW 萬豪。 | [1](<https://myfnpf.com.fj/hotel-properties/>) · [2](<https://fhta.com.fj/jw-marriott-to-debut-in-fiji-through-conversion-of-westin-denarau/>) |
 
-## 改裝重開（37 間）
+## 改裝重開（36 間）
 
 | 飯店 | 判定依據 | 來源 |
 |---|---|---|
 | Signia Hilton Tainan | 國泰人壽先後出租給大億與福泰。大億麗緻結束營業，福泰承租整修後引進 Signia。 | [1](<https://www.cna.com.tw/news/ahel/202305260107.aspx>) · [2](<https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8550163>) |
 | The Ritz-Carlton Phuket Resort and Spa | AWC 收購普吉島原威斯汀，隨後與萬豪簽約改造為麗思卡爾頓。 | [1](<https://hub.optiwise.io/storage/8/annual-report/2023/awc-one-report2023-en.pdf#page=51>) · [2](<https://www.assetworldcorp-th.com/en/newsroom/news-activities/590/awc-signs-agreement-with-marriott-international-to-launch-the-ritz-carlton-phuket-creating-a-new-benchmark-in-luxury-hospitality-on-the-island>) |
 | JW Marriott Hotel Bangkok Ratchadapisek | AWC 收購 Le Concorde 後改造。Jubilee Prestige 為收購後的過渡館名，JW 萬豪是同一改造案。 | [1](<https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=29>) · [2](<https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=86>) · [3](<https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202505%2F1523NWS090520251231410982E.pdf#page=4>) |
-| Kimpton Chiang Rai Golden Triangle | AWC 收購持有原度假村的 Hotels World 9 股權，與 IHG 合作改建。 | [1](<https://hub.optiwise.io/storage/8/annual-report/2024/awc-one-report2024-en.pdf#page=370>) · [2](<https://hub.optiwise.io/storage/8/annual-report/2023/awc-one-report2023-en.pdf#page=206>) |
 | Four Seasons Hotel Berlin | Gruppo Statuto 買下 Hotel de Rome，另與四季合作整修。 | [1](<https://zia-deutschland.de/fileadmin/zia/ZIA-Publikationen/Fr%C3%BChjahrsgutachten/2025/Fruehjahrsgutachten-2025__1_.pdf#page=155>) · [2](<https://press.fourseasons.com/news-releases/2025/new-four-seasons-in-berlin/?c=t>) |
 | Four Seasons Resort and Residences Porto Heli | AKS Hinitsa Bay 由 Coulson 收購。四季公布新案由其家族控制的 Hinitsa Bay Holding 持有。 | [1](<https://www.ekathimerini.com/multimedia/images/1218800/investors-flock-to-porto-heli-buying-businesses-and-land/>) · [2](<https://press.fourseasons.com/news-releases/2024/new-four-seasons-in-porto-heli/>) |
 | Raffles Lake Como | 投資人聯合收購 Grand Hotel Imperiale，Zetland 參與收購及後續萊佛士改建計畫。 | [1](<https://www.klgates.com/KL-Gates-Advises-Zetland-Capital-Partners-in-Acquisition-of-Minority-Stake-of-The-Grand-Hotel-Imperiale-Resort-Spa-in-Como-3-24-2025>) · [2](<https://press.accor.com/raffles-hotels-amp-resorts-to-debut-an-enchanted-resort-on-the-shores-of-lake-como/?lang=eng>) |
@@ -74,28 +91,30 @@
 | Bvlgari Hotel Miami Beach | 原業主公布售出 Seagull，寶格麗公布原址修復計畫。 | [1](<https://lheartcapital.com/portfolio/the-seagull-hotel/>) · [2](<https://www.bulgarihotels.com/en-US/miami-beach>) |
 | Katanchel, A Belmond Hotel | Belmond 公告收購 Hacienda Katanchel 後進行修復。 | [1](<https://mediahub.belmond.com/leader-in-luxury-travel-forges-ahead-with-long-term-strategy-encompassing-selective-expansion-exceptional-experiences-and-a-laser-focus-on-its-brand-environmental-and-social-initiatives-end-of-2023-m/>) · [2](<https://mediahub.belmond.com/2024-hot-news-from-the-legendary-world-of-belmond/>) |
 | Planters Inn, a Luxury Collection Hotel, Charleston | Crystal Creek 收購 Planters Inn 後推動整修及加入豪華精選的計畫。 | [1](<https://hotelbusiness.com/crystal-creek-capital-acquires-planters-inn/>) · [2](<https://www.plantersinn.com/>) |
-| Hotel Plaza Athénée Nobu New York | AWC 取得原飯店業務，與 Nobu 合作整修後重新營運。 | [1](<https://www.assetworldcorp-th.com/en/newsroom/news-activities/638/awc-continues-to-enhance-long-term-growth-investing-in-hotel-plaza-ath%C3%A9n%C3%A9e-new-york-and-creating-synergy-between-two-global-destinations-bangkok-and-new-york-and-delivering-exceptional-brand-value>) · [2](<https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=104>) |
+| Sheraton Christchurch | 原 Rydges 停業後，持有公司的投資人由新加坡投資人改為紐西蘭團隊。Mainland Capital、Russell Property Group 和 Lockwood Property Group 合資持有，委託萬豪以喜來登品牌營運。 | [1](<https://hotelmagazine.co.nz/2019/04/30/court-clears-christchurch-development/>) · [2](<https://mainlandcapital.co.nz/sheraton-christchurch/>) · [3](<https://travelweekly.com.au/old-noahs-hotel-in-christchurch-to-become-sheraton-under-new-management-agreement/>) · [4](<https://www.al.nz/a-milestone-for-otautahi-christchurch/>) |
 | Le Méridien Lindeman Island Resort & Spa | 昆士蘭州資料記錄原 Club Med 結束營業與後續接手。Well Smart 投資改造並委託 La Vie 管理。 | [1](<https://www.statedevelopment.qld.gov.au/__data/assets/pdf_file/0020/106463/session-three-lindeman-island-presentation.pdf#page=3>) · [2](<https://laviehotels.com/a-queensland-icon-reimagined-lindeman-island-returns/>) |
 | Kimpton Mayfair Adelaide | Regal Partners 披露購入 Mayfair，Ark Capital 與 IHG 公布接手改造方案。 | [1](<https://announcements.asx.com.au/asxpdf/20260224/pdf/06wn31z715b1fb.pdf#page=27>) · [2](<https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-and-ark-capital-unveil-kimpton-mayfair-adelaide>) |
 
-## 投資主體已變更，未確認全館停業重開，暫不掛標籤（4 間）
+## 已易主，未確認全館停業重開，暫不掛標籤（4 間）
 
 | 飯店 | 判定依據 | 來源 |
 |---|---|---|
-| Kaya Palazzo Barcelona | Kaya 已收購 ME Barcelona。確認新業主與預定營運時間，尚缺停業改裝的證據。 | [1](<https://www.colliers.com/-/media/files/emea/spain/2026/colliers_sp_hoteles_2026_q3_snapshot_es.ashx?sc_lang=es-es#page=7>) · [2](<https://www.kayapalazzohotels.com/kaya-palazzo-hotel-barcelona/>) |
-| Mandarin Oriental Old Cataract, Aswan | ICON 取得 Legacy 的控制權。Old Cataract 分區整修，主樓持續接待旅客，日期指工程完成。 | [1](<https://talaatmoustafa.com/upload/Executive%20managment%20report%20for%20the%20financial%20year%20ended%2031%20December%202025.pdf#page=8>) · [2](<https://press.mandarinoriental.com/mo-luxor-aswan-nile-cruise/?lang=eng>) |
-| Park Hyatt Vancouver | Brookfield 關係企業自香格里拉時期收購，Hyatt Vancouver 為過渡名稱。未確認全館停業。 | [1](<https://www.costar.com/article/876977796/shangri-la-vancouver-to-become-hyatt-property-following-sale>) · [2](<https://newsroom.hyatt.com/hyattvancouver>) |
-| Fasano Península Punta del Este | Enjoy 已出售控股股權，飯店分階段改造，尚缺整館停業再開的依據。 | [1](<https://cibe.bolsadesantiago.com/Documentos/Noticias/Hechos%20Esenciales/hes_2026070456668.pdf#page=1>) · [2](<https://www.portada.com.uy/fasano-peninsula-avanza-hacia-2027-con-menos-habitaciones-nuevos-restaurantes-mall-y-centro-de-convenciones-100018>) |
+| Kaya Palazzo Barcelona | Kaya 已收購 ME Barcelona，2028 年元旦是新品牌預定開始營運的日期。尚未確認全館停業改裝。 | [1](<https://www.colliers.com/-/media/files/emea/spain/2026/colliers_sp_hoteles_2026_q3_snapshot_es.ashx?sc_lang=es-es#page=7>) · [2](<https://www.kayapalazzohotels.com/kaya-palazzo-hotel-barcelona/>) |
+| Mandarin Oriental Old Cataract, Aswan | ICON 取得 Legacy 控制權。文華東方說明，整修尼羅河翼期間歷史主樓照常營業，2027 年 7 月為全案預計完工時間。 | [1](<https://talaatmoustafa.com/upload/Executive%20managment%20report%20for%20the%20financial%20year%20ended%2031%20December%202025.pdf#page=8>) · [2](<https://press.mandarinoriental.com/mo-luxor-aswan-nile-cruise/?lang=eng>) |
+| Park Hyatt Vancouver | Brookfield 旗下公司收購溫哥華香格里拉，Hyatt Vancouver 為過渡名稱。凱悅預計於 2027 年完成翻修，未確認全館停業。 | [1](<https://www.costar.com/article/876977796/shangri-la-vancouver-to-become-hyatt-property-following-sale>) · [2](<https://newsroom.hyatt.com/hyattvancouver>) |
+| Fasano Península Punta del Este | Enjoy 已出售控股股權。工程團隊說明分區施工期間持續營業，2027 年 9 至 10 月是整體翻新完工目標。 | [1](<https://cibe.bolsadesantiago.com/Documentos/Noticias/Hechos%20Esenciales/hes_2026070456668.pdf#page=1>) · [2](<https://www.portada.com.uy/fasano-peninsula-avanza-hacia-2027-con-menos-habitaciones-nuevos-restaurantes-mall-y-centro-de-convenciones-100018>) · [3](<https://cadenadelmar.uy/local/javier-azcurra-fasano-peninsula-la-primera-etapa-estara-pronta-a-fin-de-ano-la-inversion-supera-los-usd-130-millones-entre-ambas-fases-24857>) |
 
-## 業主關係待查，暫不掛標籤（8 間）
+## 業主關係待查，暫不掛標籤（4 間）
 
 | 飯店 | 判定依據 | 來源 |
 |---|---|---|
-| Kimpton Hua Hin Resort and Beach Club | AWC 資料列有已停業的 Imperial Hua Hin，仍缺停業前投資方與現行計畫之間的完整資料。 | [1](<https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202011%2F20121830.pdf#page=4>) · [2](<https://www.ihgplc.com/en/news-and-media/news-releases/2022/ihg-accelerates-growth-in-thailand-with-fourth-kimpton-signing>) |
-| The Park Gstaad, A Four Seasons Hotel | 四季簽約公告列出原業主，後續有出售報導。交易完成及最新投資主體待核實。 | [1](<https://press.fourseasons.com/news-releases/2025/new-four-seasons-in-gstaad/?c=t>) · [2](<https://gstaadconfidential.com/premium/park-gstaad-sold-to-greek-shipowner-george-procopiou>) |
-| Masseria Furnirussi, Emblems Collection | 已確認 AG 與雅高的合作及改建。尚缺原 Tenuta 與本次投資主體的關係。 | [1](<https://www.aggroupitaly.it/news-press/masseria-furnirussi-emblems-collection>) · [2](<https://press.accor.com/emblems-collection-expands-in-italy-with-three-new-properties/?lang=eng>) |
-| Relais San Clemente, Emblems Collection | AG 與雅高已公布品牌合作，原館業主及租賃安排仍待查。 | [1](<https://www.aghotels.it/it/news-press/relais-san-clemente-emblems-collection>) · [2](<https://press.accor.com/emblems-collection-expands-in-italy-with-three-new-properties/?lang=eng>) |
-| Six Senses Porto Heli | 已知現行開發公司及承包商，原 Costa Perla 停業前的投資關係待確認。 | [1](<https://www.ppel.gov.gr/wp-content/uploads/2024/09/COSTA-PERLA-%CE%91%CE%9D%CE%91%CE%9A.-%CE%91%CE%91.pdf#page=1>) · [2](<https://ekter.gr/en/signing-of-the-second-amending-agreement-for-the-project-infinity-six-senses-porto-heli/>) |
-| Maison Triomphe, Vignette Collection | 可確認 Mode Paris 的名稱沿革及 IHG 簽約，前後投資主體待確認。 | [1](<https://www.letriompheparis.com/du-mode-paris-au-triomphe-paris-residence-spa/>) · [2](<https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-accelerates-expansion-in-france-with-six-signings-in-key-growth-market>) |
-| Pendry Barbados | 開發範圍包含舊碼頭住宅及新建飯店，原有旅宿與新館的投資及建物範圍待確認。 | [1](<https://www.pendry.com/media/pendry-barbados-and-pendry-residences-barbados/>) · [2](<https://www.pendryresidences.com/barbados/contact/>) |
-| Sheraton Christchurch | Emmons 仍為建物持有人。震後原飯店移出，未確認前後承租投資方是否延續。 | [1](<https://hotelmagazine.co.nz/2019/04/30/court-clears-christchurch-development/>) · [2](<https://mainlandcapital.co.nz/sheraton-christchurch/>) |
+| The Park Gstaad, A Four Seasons Hotel | 四季與原業主簽約後，另有報導稱飯店可能出售。未查得交易完成或四季更新合作對象的公告。 | [1](<https://press.fourseasons.com/news-releases/2025/new-four-seasons-in-gstaad/?c=t>) · [2](<https://gstaadconfidential.com/premium/park-gstaad-sold-to-greek-shipowner-george-procopiou>) · [3](<https://latribunedelhotellerie.com/park-gstaad-procopiou-bertarelli-cession/>) |
+| Masseria Furnirussi, Emblems Collection | 原 Furnirussi 農莊及旅宿由 De Santis 家族經營。AG 與雅高公布合作，未說明家族是否繼續投資或改由 AG 承租。 | [1](<https://www.aggroupitaly.it/news-press/masseria-furnirussi-emblems-collection>) · [2](<https://press.accor.com/emblems-collection-expands-in-italy-with-three-new-properties/?lang=eng>) · [3](<https://forbes.it/eccellenza/furnirussi/>) |
+| Relais San Clemente, Emblems Collection | AG 與雅高已公布合作和改建計畫。AG 將此館列入旗下陣容，仍缺原館投資人及新舊租約的資料。 | [1](<https://www.aghotels.it/it/news-press/relais-san-clemente-emblems-collection>) · [2](<https://press.accor.com/emblems-collection-expands-in-italy-with-three-new-properties/?lang=eng>) · [3](<https://www.aggroupitaly.it/news-press/https-en-ilsole24ore-com-art-for-ag-group-doubling-turnover-through-integrated-strategy-ai97nhz>) |
+| Six Senses Porto Heli | 原 Costa Perla 已停業。六善列出新案的合資夥伴，法律顧問提到購買相鄰地塊，兩者都無法證實原飯店的持有關係。 | [1](<https://www.ppel.gov.gr/wp-content/uploads/2024/09/COSTA-PERLA-%CE%91%CE%9D%CE%91%CE%9A.-%CE%91%CE%91.pdf#page=1>) · [2](<https://ekter.gr/en/signing-of-the-second-amending-agreement-for-the-project-infinity-six-senses-porto-heli/>) · [3](<https://www.businessnews.gr/epixeiriseis/item/275144-costa-perla-infinity-arxes-2024-oi-ergasies-gia-to-pentastero-stin-ermioni-meta-tin-proegkrisi-adeias>) · [4](<https://www.sixsenses.com/en/corporate/media-center/press-releases/2023/six-senses-porto-heli-announcement>) · [5](<https://kglawfirm.gr/kg-advised-cbe-capital-on-95m-eur-financing-for-six-senses-hotel-in-porto-heli/>) |
+
+## 新建飯店，保留原開發案名稱（1 間）
+
+| 飯店 | 判定依據 | 來源 |
+|---|---|---|
+| Pendry Barbados | 工程公司分列新建海濱飯店及既有碼頭住宅整修。Port Ferdinand 是原開發案。房數依 Pendry 於 2026 年 4 月公布的封頂資料更新為 80 間，住宅另計。 | [1](<https://www.pendry.com/media/pendry-barbados-and-pendry-residences-barbados/>) · [2](<https://www.pendryresidences.com/barbados/contact/>) · [3](<https://quasarcg.com/hospitality-projects/pendry-barbados-hotel-and-residences>) · [4](<https://www.pendry.com/media/pendry-barbados-tops-off-resort-and-residences-ahead-of-2027-opening/>) |

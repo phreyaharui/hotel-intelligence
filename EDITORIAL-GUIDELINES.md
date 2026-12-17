@@ -28,6 +28,10 @@ Keep the English `formerName` independent from the opening label in `row[7]`. Us
 
 Identify the investor or hotel lessee that bears the operating risk before and after the project. Distinguish that party from the landlord, management company and franchise brand. Compare the last established operation with the whole project, including any temporary name used after an acquisition. A historical transaction unrelated to the current project does not by itself establish a change.
 
+Check who controls the hotel business through a transaction. Count documented common control or a continuing principal investor as continuity. Recheck the underlying investors even if the property company keeps its name. A minority investment or an unexercised option alone cannot establish a takeover.
+
+For a new hotel built alongside an existing development, use `originalDevelopment` for the English project name and `developmentSources` for the evidence. Reserve `formerName` for a direct hotel predecessor. Distinguish the completion of phased works at an operating property from a reopening after a full closure.
+
 Record the date and URLs in `ownerReview.checked` and `ownerReview.sources`. Record `ownerReview.continuity` as `same`, `changed` or `unverified`.
 
 - Use 品牌轉換 when the same hotel investor or lessee adopts a different brand or joins a collection.
