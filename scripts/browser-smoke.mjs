@@ -31,6 +31,50 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    assert.equal(await label.innerText(),'Last updated · '+dates.at(-1).replaceAll('-','.'));
    await overflow();
  });
+ await check('brand and group country filters',async()=>{
+   const scope=page.locator('#countryScope'),country=page.locator('#countryFilter');
+   const groups=brandData.groups,brands=groups.flatMap(g=>g.brands);
+   const verifyOptions=async rows=>{
+     const codes=await country.locator('option').evaluateAll(opts=>opts.map(o=>o.value));
+     assert.deepEqual(codes.slice(0,2),['','TW']);
+     assert.deepEqual(codes.slice(1).sort(),[...new Set(rows.map(x=>x.countryCode||'unknown'))].sort());
+   };
+   const verifyBrands=async rows=>assert.deepEqual((await page.locator('.brand-name').allTextContents()).sort(),rows.map(b=>b.name).sort());
+   assert.equal(await scope.inputValue(),'brand');
+   await verifyOptions(brands);
+   await country.selectOption('TW');
+   await verifyBrands(brands.filter(b=>b.countryCode==='TW'));
+   assert(await page.locator('#allianceResults').isHidden());
+   await page.locator('#marketFilter').selectOption('luxury');
+   await page.locator('#typeFilter').selectOption('resort');
+   await page.locator('#brandSearch').fill('The Lalu');
+   await verifyBrands(brands.filter(b=>b.name.includes('The Lalu')));
+   assert(await page.locator('.brand-name').first().isVisible());
+   await overflow();
+   await page.locator('#brandSearch').fill('');
+   await page.locator('#typeFilter').selectOption('');
+   await page.locator('#marketFilter').selectOption('');
+   await country.selectOption('unknown');
+   await verifyBrands(brands.filter(b=>!b.countryCode));
+   await country.selectOption('SG');
+   await verifyBrands(brands.filter(b=>b.countryCode==='SG'));
+   await scope.selectOption('group');
+   await verifyOptions(groups);
+   assert.equal(await country.inputValue(),'SG');
+   await verifyBrands(groups.filter(g=>g.countryCode==='SG').flatMap(g=>g.brands));
+   await country.selectOption('FR');
+   const accor=groups.find(g=>g.name==='Accor');
+   await page.locator('#groupFilter').selectOption(accor.id);
+   await verifyBrands(accor.brands);
+   await scope.selectOption('brand');
+   await verifyBrands(accor.brands.filter(b=>b.countryCode==='FR'));
+   await page.locator('#groupFilter').selectOption('');
+   await country.selectOption('');
+   await verifyBrands(brands);
+   assert(await page.locator('#allianceResults').isVisible());
+   await overflow();
+   assert.deepEqual(errors,[]);
+ });
  }finally{await browser.close()}
 }
 import {writeFileSync} from 'node:fs';

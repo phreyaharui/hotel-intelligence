@@ -69,7 +69,46 @@ function matchesBrandSearch(g,b,q){
     b.tier,b.description,b.marketPosition,b.accommodationType,b.chainScale,marketLabel(b),...typeLabels(b)]
     .join(' ').toLowerCase().includes(q);
 }
-function render(){rememberDisclosures();const q=$('brandSearch').value.trim().toLowerCase(),selected=$('groupFilter').value,market=$('marketFilter')?.value||'',type=$('typeFilter')?.value||'';const nextMode=(q?'search:'+q:selected?'group:'+selected:'browse')+'|market:'+market+'|type:'+type;if(nextMode!==disclosureMode){for(const key of disclosureState.keys())if(key.startsWith('search:'))disclosureState.delete(key)}disclosureMode=nextMode;const result=groups.filter(g=>!selected||g.id===selected).map(g=>({...g,brands:g.brands.filter(b=>(!market||(b.recordKind!=="operatingPlatform"&&brandMarket(b).key===market))&&(!type||brandTypes(b).includes(type))&&matchesBrandSearch(g,b,q))})).filter(g=>g.brands.length);$('brandCount').textContent='顯示 '+result.length+' 個集團 · '+new Set(result.flatMap(g=>g.brands.map(b=>b.id||b.name))).size+' 筆品牌／系列及平台紀錄';renderAlliances(q,selected||market||type||taiwanQueries.has(q));$('brandResults').innerHTML=result.map(g=>'<details class="group-card group-expand"'+disclosure(g.id,Boolean(q||selected||market||type))+'><summary class="group-summary"><span class="group-country">'+flag(g.countryCode)+esc(g.country)+'</span><span class="group-name">'+esc(g.name)+'</span>'+(g.zh?'<span class="group-zh">'+esc(g.zh)+'</span>':'')+'<span class="group-action"><span>'+g.brands.length+' 筆紀錄 · '+(g.history||[]).length+' 筆沿革</span><span class="group-open-label"></span></span></summary><div class="group-content"><p>'+esc(g.description)+'</p>'+sourceLink(g.source,g.countryCode==='TW'?'集團官方資料':'集團官方品牌目錄')+historySection(g)+subgroupSection(g)+'<div class="brand-list">'+brandSections(g.brands,Boolean(q||market||type),g.id)+'</div></div></details>').join('')||'<p>目前無符合條件的品牌。</p>'}
+function byGroupOrigin(){return $('countryScope')?.value==='group'}
+function originKey(record){return record.countryCode||'unknown'}
+function populateCountries(){
+  const filter=$('countryFilter');
+  if(!filter)return;
+  const previous=filter.value;
+  const records=byGroupOrigin()?groups:groups.flatMap(g=>g.brands);
+  const names=new Map();
+  const labels={CN:'中國大陸',AE:'阿聯酋'};
+  for(const item of records){
+    const code=originKey(item);
+    names.set(code,code==='unknown'?'創立地待確認':labels[code]||item.country||code);
+  }
+  const rank=code=>code==='TW'?0:code==='unknown'?2:1;
+  const entries=[...names].sort(([a,x],[b,y])=>rank(a)-rank(b)||x.localeCompare(y,'zh-TW'));
+  filter.replaceChildren(new Option('所有國家／地區',''),...entries.map(([code,name])=>new Option(name,code)));
+  filter.value=names.has(previous)?previous:'';
+}
+function render(){
+  rememberDisclosures();
+  const q=$('brandSearch').value.trim().toLowerCase(),selected=$('groupFilter').value;
+  const market=$('marketFilter')?.value||'',type=$('typeFilter')?.value||'';
+  const country=$('countryFilter')?.value||'',byGroup=byGroupOrigin();
+  const originMode=country?'|'+(byGroup?'group':'brand')+'-country:'+country:'';
+  const nextMode=(q?'search:'+q:selected?'group:'+selected:'browse')+'|market:'+market+'|type:'+type+originMode;
+  if(nextMode!==disclosureMode){
+    for(const key of disclosureState.keys())if(key.startsWith('search:'))disclosureState.delete(key);
+  }
+  disclosureMode=nextMode;
+  const result=groups.filter(g=>!selected||g.id===selected)
+    .map(g=>({...g,brands:g.brands.filter(b=>
+      (!country||originKey(byGroup?g:b)===country)&&
+      (!market||(b.recordKind!=="operatingPlatform"&&brandMarket(b).key===market))&&
+      (!type||brandTypes(b).includes(type))&&matchesBrandSearch(g,b,q)
+    )})).filter(g=>g.brands.length);
+  const expandBrands=Boolean(q||market||type||country);
+  $('brandCount').textContent='顯示 '+result.length+' 個集團 · '+new Set(result.flatMap(g=>g.brands.map(b=>b.id||b.name))).size+' 筆品牌／系列及平台紀錄';
+  renderAlliances(q,selected||market||type||country||taiwanQueries.has(q));
+  $('brandResults').innerHTML=result.map(g=>'<details class="group-card group-expand"'+disclosure(g.id,Boolean(selected||expandBrands))+'><summary class="group-summary"><span class="group-country">'+flag(g.countryCode)+esc(g.country)+'</span><span class="group-name">'+esc(g.name)+'</span>'+(g.zh?'<span class="group-zh">'+esc(g.zh)+'</span>':'')+'<span class="group-action"><span>'+g.brands.length+' 筆紀錄 · '+(g.history||[]).length+' 筆沿革</span><span class="group-open-label"></span></span></summary><div class="group-content"><p>'+esc(g.description)+'</p>'+sourceLink(g.source,g.countryCode==='TW'?'集團官方資料':'集團官方品牌目錄')+historySection(g)+subgroupSection(g)+'<div class="brand-list">'+brandSections(g.brands,expandBrands,g.id)+'</div></div></details>').join('')||'<p>目前無符合條件的品牌。</p>'
+}
 function updateGuideDate(groups){
   let latest='';
   for(const group of groups) for(const brand of group.brands){
@@ -80,5 +119,7 @@ function updateGuideDate(groups){
   const label=$('lastUpdated');
   if(label && latest) label.textContent='Last updated · '+latest.replaceAll('-','.');
 }
-async function load(){try{const r=await fetch('data/brands.json',{cache:'no-cache'});if(!r.ok)throw Error(r.status);const data=await r.json();groups=data.groups;alliances=data.alliances||[];updateGuideDate(groups);$('groupFilter').replaceChildren(new Option('所有集團',''),...groups.map(g=>new Option(g.zh||g.name,g.id)));render()}catch(e){$('brandCount').textContent='資料載入失敗，請重新載入。';const b=document.createElement('button');b.textContent='重新載入';b.onclick=load;$('brandResults').replaceChildren(b)}}
+async function load(){try{const r=await fetch('data/brands.json',{cache:'no-cache'});if(!r.ok)throw Error(r.status);const data=await r.json();groups=data.groups;alliances=data.alliances||[];updateGuideDate(groups);populateCountries();$('groupFilter').replaceChildren(new Option('所有集團',''),...groups.map(g=>new Option(g.zh||g.name,g.id)));render()}catch(e){$('brandCount').textContent='資料載入失敗，請重新載入。';const b=document.createElement('button');b.textContent='重新載入';b.onclick=load;$('brandResults').replaceChildren(b)}}
+$('countryScope')?.addEventListener('change',()=>{populateCountries();render()});
+$('countryFilter')?.addEventListener('change',render);
 $('brandSearch').addEventListener('input',render);$('groupFilter').addEventListener('change',render);for(const [id,items] of [['marketFilter',categories],['typeFilter',productTypes]]){const el=$(id);if(el){for(const [key,label] of items)el.add(new Option(label,key));el.addEventListener('change',render)}}load();
