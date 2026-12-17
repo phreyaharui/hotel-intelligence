@@ -14,6 +14,10 @@
     "profile": "",
     "links": [
       [
+        "瑰麗全球開幕計畫",
+        "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/discovery-awaits-as-rosewood-unveils-a-new-chapter/"
+      ],
+      [
         "瑰麗中文公告",
         "https://www.rosewoodhotels.com/sc/media/press/2023/rosewood-seoul-to-bring-a-new-urban-landmark-to-the-dynamic-city-opening-in-2027.html"
       ],
@@ -22,9 +26,9 @@
         "https://official.parksideyongsan.kr/en/hotel"
       ]
     ],
-    "progress": "瑰麗英文新聞稿列 2028 年，中文公告仍列 2027 年。兩個版本均指龍山同一間飯店。",
+    "progress": "瑰麗的公開資料曾分別列出 2027 年與 2028 年，目前單館英文公告未列開幕年，首爾龍山館暫列待定。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "adminDivision1": "首爾特別市"
   },
   {
@@ -170,7 +174,7 @@
     ],
     "progress": "韓媒報導 SYS Holdings 與萬豪簽約，規劃在龍山電子商場開設五星級喜來登。2029 年為簽約時公布的目標。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "adminDivision1": "首爾特別市"
   },
   {
@@ -198,7 +202,7 @@
     ],
     "progress": "安縵與新世界確認首爾清潭洞案包含飯店、私人住宅與會員俱樂部。媒體提及 2030 年，品牌尚未公布開幕年。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "adminDivision1": "首爾特別市"
   },
   {
@@ -299,7 +303,7 @@
     ],
     "progress": "IHG 舊公告預計 2025 年開幕、設 244 間客房。2026 年 9 月韓媒報導仍在洽談施工合約，規劃調整為 260 間。",
     "risk": "DELAYED",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "adminDivision1": "京畿道"
   },
   {
@@ -309,13 +313,17 @@
       "麗水",
       "JW Marriott",
       "TBA",
-      "規劃261間 · 開幕年待定",
-      "https://www.cms.gfez.go.kr/kor/index.do",
+      "規劃 261 間 · 開幕年待定",
+      "https://www.gfez.go.kr/prog/bbsArticle/BBSMSTR_000000000063/view.do?mno=sub04_0303&nttId=B000000025840Jh8vA7w",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [
+      [
+        "光陽灣圈經濟自由區廳近期公告",
+        "https://www.cms.gfez.go.kr/kor/index.do"
+      ],
       [
         "動工進度",
         "https://biz.heraldcorp.com/article/10965878"
@@ -331,7 +339,7 @@
     ],
     "progress": "光陽灣圈經濟自由區廳預計 2027 年 3 月動工。2029 年底是完工目標，尚待公布飯店開幕日。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "adminDivision1": "全羅南道"
   },
   {
@@ -355,11 +363,15 @@
       [
         "會員試住報導",
         "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261216.22010004979&kid=0200"
+      ],
+      [
+        "官網住宿優惠期間",
+        "https://www.banyantree.com/south-korea/busan/offers/advance-purchase"
       ]
     ],
     "progress": "2026 年 12 月 15 日起開放指定會員試住。品牌官網仍列即將開幕，尚待確認全面對外營業日期。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "adminDivision1": "釜山廣域市",
     "bookingStatus": "官網提供預訂需求表，尚未開放線上即時訂房。"
   }

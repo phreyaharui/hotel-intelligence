@@ -143,7 +143,7 @@
     ],
     "progress": "品牌飯店頁列 2028 年，媒體中心標題列 2029 年。兩者尚未一致，暫不採用大樓竣工年。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "adminDivision1": "東京都"
   },
   {
@@ -211,7 +211,7 @@
     "links": [],
     "progress": "瑰麗宣布進駐六本木五丁目再開發案，尚未公布飯店開幕年。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "adminDivision1": "東京都"
   },
   {
@@ -438,22 +438,30 @@
   },
   {
     "row": [
-      "LXR Hotels & Resorts, Miyajimaguchi",
+      "Umiuta Hiroshima, LXR Hotels & Resorts",
       "日本",
       "宮島口",
       "LXR Hotels & Resorts",
       "2028",
-      "館名待公布",
-      "https://stories.hilton.com/releases/lxr-hotels-resorts-to-make-hiroshima-debut-with-miyajimaguchi-property-in-2028",
+      "月份待定 · 61 間",
+      "https://prtimes.jp/main/html/rd/p/000000188.000033161.html",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "希爾頓預計 2028 年於廣島縣宮島口開設瀨戶內海畔的 LXR 飯店。",
+    "links": [
+      [
+        "希爾頓原計畫",
+        "https://stories.hilton.com/releases/lxr-hotels-resorts-to-make-hiroshima-debut-with-miyajimaguchi-property-in-2028"
+      ]
+    ],
+    "progress": "希爾頓已公布宮島口新館名稱，預計 2028 年在廣島縣瀨戶內海畔開幕。",
     "risk": "",
-    "checked": "2026-12-16",
-    "adminDivision1": "廣島縣"
+    "checked": "2026-12-17",
+    "adminDivision1": "廣島縣",
+    "previousNames": [
+      "LXR Hotels & Resorts, Miyajimaguchi"
+    ]
   },
   {
     "row": [
@@ -472,11 +480,23 @@
       [
         "希爾頓日本開發進度",
         "https://stories.hilton.com/releases/lxr-hotels-resorts-to-debut-in-hakone-japans-premier-hot-spring-destination"
+      ],
+      [
+        "YTL 2026 年報",
+        "https://www.ytl.com/wp-content/uploads/ytles/sites/5/files/annual-report/YTL_Corporation_Berhad_Annual_Report_2026.pdf#page=52"
+      ],
+      [
+        "業主旗下日本飯店",
+        "https://www.ytlhotels.com/hotels-and-resorts/japan/"
+      ],
+      [
+        "目前訂房頁",
+        "https://www.hilton.com/en/hotels/ctshnqq-hinode-hills-niseko-village/"
       ]
     ],
-    "progress": "希爾頓與 YTL Hotels 公布既有 8 棟別墅將加入 LXR，尚待確認品牌轉換日期。",
+    "progress": "YTL 年報仍列出 8 棟別墅轉入 LXR 的計畫。目前業主的訂房連結指向 Hinode Hills 的 Curio 頁面，LXR 換牌日期待確認。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "adminDivision1": "北海道",
     "formerName": "Kasara Niseko Village Townhouse"
   },
@@ -556,7 +576,7 @@
     ],
     "progress": "凱悅與 Kiraku 將在由布開設奢華溫泉旅館。日本首批據點預計自 2028 年起陸續開幕，由布館尚未單獨公布年份。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "adminDivision1": "大分縣"
   },
   {
@@ -580,7 +600,7 @@
     ],
     "progress": "凱悅與 Kiraku 將在屋久島開設奢華溫泉旅館。日本首批據點預計自 2028 年起陸續開幕，屋久島館尚未單獨公布年份。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "adminDivision1": "鹿兒島縣"
   },
   {
@@ -604,7 +624,7 @@
     ],
     "progress": "凱悅與 Kiraku 將在箱根開設奢華溫泉旅館。日本首批據點預計自 2028 年起陸續開幕，箱根館尚未單獨公布年份。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "adminDivision1": "神奈川縣"
   },
   {
@@ -628,7 +648,7 @@
     ],
     "progress": "凱悅與 Kiraku 將在久住開設奢華溫泉旅館。日本首批據點預計自 2028 年起陸續開幕，久住館尚未單獨公布年份。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "adminDivision1": "大分縣"
   },
   {
@@ -652,7 +672,7 @@
     ],
     "progress": "凱悅與 Kiraku 將在余市開設奢華溫泉旅館。日本首批據點預計自 2028 年起陸續開幕，余市館尚未單獨公布年份。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "adminDivision1": "北海道"
   },
   {
@@ -701,5 +721,282 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "東京都"
+  },
+  {
+    "row": [
+      "Regent Karuizawa",
+      "日本",
+      "輕井澤",
+      "Regent",
+      "2028",
+      "月份待定 · 58 間",
+      "https://www.ihgplc.com/en/news-and-media/news-releases/2025/setting-the-standard-ihg-announces-first-regent-in-a-japan-resort-location",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "IHG 日本公告",
+        "https://prtimes.jp/main/html/rd/p/000000485.000002364.html"
+      ]
+    ],
+    "progress": "洲際酒店集團在輕井澤規劃溫泉度假飯店，客房與 Villa 合計 58 間。",
+    "risk": "",
+    "checked": "2026-12-17",
+    "adminDivision1": "長野縣"
+  },
+  {
+    "row": [
+      "Park Hyatt Sapporo",
+      "日本",
+      "札幌",
+      "Park Hyatt",
+      "2029",
+      "月份待定 · 157 間",
+      "https://newsroom.hyatt.com/2024-08-20-Hyatt-Announces-Plans-for-Park-Hyatt-Sapporo",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "凱悅開幕計畫",
+        "https://newsroom.hyatt.com/1-26-2026-RecordPipeline"
+      ]
+    ],
+    "progress": "札幌柏悅位於大通公園附近，凱悅在 2026 年的開幕計畫中列出 2029 年迎賓。",
+    "risk": "",
+    "checked": "2026-12-17",
+    "adminDivision1": "北海道"
+  },
+  {
+    "row": [
+      "HOTEL NEI NARA",
+      "日本",
+      "奈良市",
+      "The Unbound Collection by Hyatt",
+      "2030",
+      "月份待定 · 約 100 間",
+      "https://newsroom.hyatt.com/1-26-2026-RecordPipeline",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "JR 東海計畫",
+        "https://jr-central.co.jp/news/release/_pdf/000044223.pdf#page=2"
+      ],
+      [
+        "凱悅簽約公告",
+        "https://newsroom.hyatt.com/2024-december-5-theUnboundCollectionbyHyattbrandtobeintroducedToJapansAncientCapitalofNara"
+      ]
+    ],
+    "progress": "「ホテル 寧 奈良」位於奈良公園入口，距近鐵奈良站步行約 2 分鐘。凱悅預計 2030 年開幕。",
+    "risk": "",
+    "checked": "2026-12-17",
+    "adminDivision1": "奈良縣"
+  },
+  {
+    "row": [
+      "Yokohama Royal Park Hotel, The Luxury Collection",
+      "日本",
+      "橫濱",
+      "Luxury Collection",
+      "2028",
+      "日本 2028 會計年度 · 換牌重開",
+      "https://www.mec.co.jp/news/detail/2025/03/31_mec250331_yrph",
+      "品牌轉換"
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "橫濱市觀光資訊",
+        "https://www.welcome.city.yokohama.jp/topics/tp_detail.php?tpid=T04517"
+      ]
+    ],
+    "progress": "橫濱皇家花園酒店整修後將保留原名，加入萬豪豪華精選。日方公布的會計年度涵蓋 2028 年 4 月至 2029 年 3 月。",
+    "risk": "",
+    "checked": "2026-12-17",
+    "adminDivision1": "神奈川縣",
+    "formerName": "Yokohama Royal Park Hotel"
+  },
+  {
+    "row": [
+      "NOWA by RIHGA Kobe Arima",
+      "日本",
+      "神戶有馬溫泉",
+      "NOWA by RIHGA",
+      "2028",
+      "8 月 · 93 間",
+      "https://www.rihga.co.jp/info-newhotel",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "集團英文計畫",
+        "https://www.rihga.com/info-newhotel/"
+      ],
+      [
+        "品牌首發公告",
+        "https://prtimes.jp/main/html/rd/p/000002201.000016682.html"
+      ]
+    ],
+    "progress": "有馬川畔的溫泉飯店，客房面積均達 40 平方公尺。集團官網已將開幕時間由 2 月調整為 8 月。",
+    "risk": "DELAYED",
+    "checked": "2026-12-17",
+    "adminDivision1": "兵庫縣"
+  },
+  {
+    "row": [
+      "NOWA by RIHGA Hakone Gora",
+      "日本",
+      "箱根強羅",
+      "NOWA by RIHGA",
+      "2028",
+      "12 月底 · 90 間",
+      "https://prtimes.jp/main/html/rd/p/000002452.000016682.html",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "集團開幕計畫",
+        "https://www.rihga.co.jp/info-newhotel"
+      ]
+    ],
+    "progress": "飯店位於上強羅，預計 2028 年 9 月完工，12 月底開幕。",
+    "risk": "",
+    "checked": "2026-12-17",
+    "adminDivision1": "神奈川縣"
+  },
+  {
+    "row": [
+      "花と翳",
+      "日本",
+      "東京日本橋濱町",
+      "花と翳",
+      "2027",
+      "6 月 1 日 · 20 間",
+      "https://suisei-inc.com/news/9l2mkuub2u-k/",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "安田不動產開發公告",
+        "https://prtimes.jp/main/html/rd/p/000000105.000069362.html"
+      ]
+    ],
+    "progress": "由日本橋濱町兩棟既有大樓改建，預計 4 月 26 日試營運、6 月 1 日正式開幕。",
+    "risk": "",
+    "checked": "2026-12-17",
+    "adminDivision1": "東京都",
+    "bookingStatus": "已開放預約"
+  },
+  {
+    "row": [
+      "NAPHA KWANYA",
+      "日本",
+      "那霸東町",
+      "NAPHA KWANYA",
+      "2027",
+      "秋季 · 19 間",
+      "https://suisei-inc.com/news/hx3kl0lmgm/",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "合作公告",
+        "https://prtimes.jp/main/html/rd/p/000000070.000061216.html"
+      ],
+      [
+        "水星早期規劃",
+        "https://suisei-inc.com/news/ej9cdk225/"
+      ]
+    ],
+    "progress": "那霸東町天使館舊址的小型奢華飯店。座波商會與水星將預計開幕時間由春季調整為秋季。",
+    "risk": "DELAYED",
+    "checked": "2026-12-17",
+    "adminDivision1": "沖繩縣"
+  },
+  {
+    "row": [
+      "HOTEL THE NORTH -TSURUGA-",
+      "日本",
+      "千歲",
+      "Tsuruga",
+      "2027",
+      "9 月中旬 · 24 間",
+      "https://prtimes.jp/main/html/rd/p/000000001.000190731.html",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "THE NORTH RESORT 位於北海道千歲川流域，園區內的飯店由鶴雅集團營運。",
+    "risk": "",
+    "checked": "2026-12-17",
+    "adminDivision1": "北海道"
+  },
+  {
+    "row": [
+      "Regina Resort Nasu",
+      "日本",
+      "那須高原",
+      "Regina Resort",
+      "2028",
+      "年底 · 32 間",
+      "https://tatemono.com/news/20261105.html",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "東京建物度假村公告",
+        "https://prtimes.jp/main/html/rd/p/000000011.000169530.html"
+      ]
+    ],
+    "progress": "「レジーナリゾート那須」位於日光國立公園內，可攜犬入住。東京建物於 2026 年 11 月動工。",
+    "risk": "",
+    "checked": "2026-12-17",
+    "adminDivision1": "栃木縣"
+  },
+  {
+    "row": [
+      "Six Senses Myoko",
+      "日本",
+      "妙高杉之原",
+      "Six Senses",
+      "2029",
+      "秋至冬季 · 媒體預估",
+      "https://www.sixsenses.com/en/corporate/media-center/press-releases/2025/six-senses-myoko-announcement/",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "新潟電視台時程報導",
+        "https://www.uxtv.co.jp/ux-news/20261117-ux-012/"
+      ],
+      [
+        "IHG 公告",
+        "https://www.ihgplc.com/en/news-and-media/news-releases/2025/six-senses-myoko-ushers-in-a-new-era-of-purposeful-rejuvenation-in-japans-historic-ski-region"
+      ]
+    ],
+    "progress": "六善已公布妙高杉之原滑雪場計畫。據新潟當地電視台報導，受積雪影響，開幕可能延至 2029 年秋冬。",
+    "risk": "DELAYED",
+    "checked": "2026-12-17",
+    "adminDivision1": "新潟縣"
   }
 ]

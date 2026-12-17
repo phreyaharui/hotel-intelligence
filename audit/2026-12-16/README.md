@@ -1,5 +1,7 @@
 # 全球開幕飯店精查總表
 
+後續進度請見 [12 月 17 日精查紀錄](../2026-12-17/README.md)。以下保留 12 月 16 日的統計。
+
 2026 年 12 月 16 日。以正式版 [8f24b83](https://github.com/phreyaharui/hotel-intelligence/commit/8f24b83bf2d0562dbed92fec24d6856d2e3cf680) 為基準，八區原有的 344 間均可用館名或舊名對應至精查資料。保留 330 間，新列 122 間，移出 14 間，共 452 間、76 個市場。加上原已排除的 2 間，共保留 16 筆封存紀錄。這份資料在精查分支，正式站尚未更新。
 
 [本次追加複查](./follow-up.md)以 [aa559f2](https://github.com/phreyaharui/hotel-intelligence/commit/aa559f27189dd4b56a3a4a9feb695177fac892e8) 的 446 間為起點。新列日本 2 間、泰國 3 間、美國 1 間，修訂 12 筆既有資料。各區先前的複核紀錄保留當時數字，最新合計如下。

@@ -2066,5 +2066,53 @@
       "Hotel Plaza Athenee New York",
       "Hotel Plaza Athenee Nobu New York"
     ]
+  },
+  {
+    "row": [
+      "Amancaya",
+      "巴哈馬",
+      "Exuma",
+      "Aman",
+      "TBA",
+      "開幕年待定 · 36 間",
+      "https://www.aman.com/amancaya",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "安縵美洲據點",
+        "https://www.aman.com/destinations/country/usa-caribbean"
+      ]
+    ],
+    "progress": "安縵在埃克蘇馬群島的兩座私人小島規劃 36 間獨棟客房，另設品牌住宅。飯店開幕年待公布。",
+    "risk": "",
+    "checked": "2026-12-17",
+    "adminDivision1": "埃克蘇馬區"
+  },
+  {
+    "row": [
+      "Amantaru",
+      "波多黎各",
+      "Cabo Rojo",
+      "Aman",
+      "TBA",
+      "開幕年待定",
+      "https://www.aman.com/amantaru",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "Esencia 開發案",
+        "https://www.esenciapuertorico.com/press"
+      ]
+    ],
+    "progress": "安縵在波多黎各西南岸的 Esencia 計畫中規劃度假飯店與品牌住宅，飯店開幕年尚未公布。",
+    "risk": "",
+    "checked": "2026-12-17",
+    "adminDivision1": "卡沃羅霍市"
   }
 ]
