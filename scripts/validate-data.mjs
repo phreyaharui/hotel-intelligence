@@ -20,8 +20,34 @@ console.log(JSON.stringify({active:active.length,archived:rows.length-active.len
 // Brand taxonomy regression: execute production classifier without network or browser.
 const stubDocument={getElementById:()=>({add(){},addEventListener(){}})};
 const guideScript=read('brands.js').trimEnd().replace(/load\(\);$/,'');
-const classifier=new Function('document','Option',guideScript+String.fromCharCode(10)+'return {brandMarket,brandTypes};')(stubDocument,function(){});
+const classifier=new Function('document','Option',guideScript+String.fromCharCode(10)+'return {brandMarket,brandTypes,matchesBrandSearch};')(stubDocument,function(){});
 const byName=name=>{const b=brands.find(b=>b.name===name);assert(b,'Missing fixture '+name);return b;};
 for(const [name,tag,want] of [["Cassia","apartment",true],["Cassia","aparthotel",false],["STORYLINE","apartment",false],["STORYLINE","aparthotel",true],["Adagio","aparthotel",true],["Adagio","apartment",false],["The Sebel","apartment",true],["The Sebel","aparthotel",true],["Arena Hotels & Apartments","self-catering",true],["Arena Hotels & Apartments","apartment",false],["Murwab Hotel Group","resort",false],["Policy","lifestyle",false],["Hyatt Vacation Club","club",true],["Shilla Monogram","full",true],["Shilla Stay","select",true]]) assert.equal(classifier.brandTypes(byName(name)).includes(tag),want,'Brand product tag '+name+' / '+tag);
 for(const b of brands){if(b.editorialMarketTier==='Ultra Luxury'){assert(b.editorialMarketEvidence,'Missing editorial evidence '+b.name);assert.equal(classifier.brandMarket(b).key,'ultra');}if(b.recordKind==='operatingPlatform')assert.equal(classifier.brandTypes(b).length,0);}
 console.log('Brand taxonomy regression passed');
+
+const taiwanGroups=data.groups.filter(g=>g.countryCode==='TW');
+for(const name of ['晶華國際酒店集團','鄉林集團','承億集團','雲朗觀光集團','老爺酒店集團','寒舍集團','華泰大飯店集團','漢來飯店事業群']){
+  assert(taiwanGroups.some(g=>g.zh===name),'Missing Taiwan group '+name);
+}
+for(const g of data.groups)for(const b of g.brands){
+  for(const term of ['台灣','臺灣','taiwan','tw']){
+    assert.equal(classifier.matchesBrandSearch(g,b,term),b.countryCode==='TW','Origin search '+term+' / '+b.name);
+  }
+  if(b.countryCode!=='TW')continue;
+  assert.equal(b.country,'台灣');
+  assert((b.description.match(/\p{Script=Han}/gu)||[]).length>=50,b.name+' must have a full introduction');
+  assert(validUrl(b.source)&&validUrl(b.positioningSource),'Missing positioning evidence: '+b.name);
+  assert(!b.editorialMarketTier||b.editorialMarketEvidence,'Missing editorial evidence: '+b.name);
+  assert(!b.chainScale||validUrl(b.chainScaleSource),'Missing STR reference: '+b.name);
+}
+for(const [name,key] of [['晶英酒店 Silks Place','luxury'],['涵碧樓 The Lalu','luxury'],['曇 Villa','luxury'],['捷絲旅 Just Sleep','midscale'],['小承輕旅','economy']]){
+  const b=byName(name);
+  assert.equal(b.countryCode,'TW');
+  assert.equal(classifier.brandMarket(b).key,key,name);
+}
+assert.equal(byName('捷絲旅 Just Sleep').chainScale,'Upscale');
+for(const name of ['Regent','Le Méridien','Sheraton','Curio Collection by Hilton','Design Hotels','Hotel Nikko']){
+  assert.notEqual(byName(name).countryCode,'TW',name+' is an international partner');
+}
+console.log('Taiwan brand coverage, country search and market positioning passed');

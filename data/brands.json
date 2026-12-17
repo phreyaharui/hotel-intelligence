@@ -12940,6 +12940,1298 @@
           "countryCode": "JP"
         }
       ]
+    },
+    {
+      "id": "LHI-GRP-00078",
+      "name": "Silks Hotel Group",
+      "zh": "晶華國際酒店集團",
+      "country": "台灣",
+      "countryCode": "TW",
+      "description": "台北晶華酒店於 1990 年開幕，是晶華發展旅宿事業的起點。集團把餐飲、藝術和城市文化帶進住宿體驗，在台南以府城飲食和歷史呈現在地風貌，在礁溪與北投則以溫泉和節氣安排旅程。旗下也有以交通便利與空間設計見長的風格旅店，服務商務與自由行旅客。",
+      "source": "https://esg.silkshotelgroup.com/uploads/files/shares/2025/2025_Preface.pdf#page=5",
+      "brands": [
+        {
+          "id": "LHI-BRD-00376",
+          "name": "晶英酒店 Silks Place",
+          "tier": "文化奢華",
+          "category": "luxury",
+          "originalSegment": "Cultural luxury",
+          "description": "晶英酒店把所在地的故事帶進建築、餐桌與旅客活動。台南館從孔廟周邊的府城文化取材，太魯閣館則以峽谷和山林為主角，兩地延續同一套重視地方特色的待客方式。",
+          "source": "https://esg.silkshotelgroup.com/uploads/files/shares/2025/2025_Preface.pdf#page=5",
+          "aliases": [
+            "晶英",
+            "台南晶英酒店",
+            "太魯閣晶英酒店",
+            "蘭城晶英酒店",
+            "Silks Place Tainan",
+            "Silks Place Taroko"
+          ],
+          "countryCode": "TW",
+          "country": "台灣",
+          "categorySource": "https://esg.silkshotelgroup.com/uploads/files/shares/2024/2024_Sustainability_Report.pdf#page=10",
+          "categoryBasis": "晶華將晶英定位為文化奢華的五星級酒店品牌。",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "Luxury",
+          "accommodationType": "完整服務型都市飯店、度假酒店、歷史文化旅宿",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://esg.silkshotelgroup.com/uploads/files/shares/2024/2024_Sustainability_Report.pdf#page=10",
+          "positioningSupportingSources": [
+            "https://esg.silkshotelgroup.com/uploads/files/shares/2025/2025_Preface.pdf#page=5",
+            "https://esg.silkshotelgroup.com/uploads/files/shares/2024/2024_Sustainability_Report.pdf#page=39"
+          ],
+          "officialSegmentSource": "https://esg.silkshotelgroup.com/uploads/files/shares/2025/2025_Preface.pdf#page=5",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "文化奢華，融入在地人文",
+          "officialDevelopmentSegmentSource": "https://esg.silkshotelgroup.com/uploads/files/shares/2024/2024_Sustainability_Report.pdf#page=10",
+          "officialMarketSegment": "Luxury",
+          "officialStarPositioning": "五星級（集團品牌定位）"
+        },
+        {
+          "id": "LHI-BRD-00377",
+          "name": "晶泉丰旅 Wellspring by Silks",
+          "tier": "精品溫泉度假",
+          "category": "premium",
+          "originalSegment": "Boutique hot spring resorts",
+          "description": "晶泉丰旅以溫泉區的日常生活為主題，在礁溪與北投呈現兩地不同的泡湯文化。旅客可以把客房休憩、溫泉浴與溫泉街散步排進同一段短假，從旅店走進周邊街區。",
+          "source": "https://esg.silkshotelgroup.com/uploads/files/shares/2024/2024_Sustainability_Report.pdf#page=10",
+          "aliases": [
+            "晶泉豐旅",
+            "晶泉丰旅",
+            "礁溪晶泉丰旅",
+            "北投晶泉丰旅",
+            "Wellspring"
+          ],
+          "countryCode": "TW",
+          "country": "台灣",
+          "categorySource": "https://esg.silkshotelgroup.com/uploads/files/shares/2025/2025_Preface.pdf#page=5",
+          "categoryBasis": "集團定位為精品溫泉度假旅宿，依兩地產品與品牌角色歸入高端。",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "Upscale",
+          "accommodationType": "精品溫泉旅館、度假酒店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://esg.silkshotelgroup.com/uploads/files/shares/2025/2025_Preface.pdf#page=5",
+          "positioningSupportingSources": [
+            "https://esg.silkshotelgroup.com/uploads/files/shares/2024/2024_Sustainability_Report.pdf#page=10"
+          ],
+          "officialSegmentSource": "https://esg.silkshotelgroup.com/uploads/files/shares/2024/2024_Sustainability_Report.pdf#page=10",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "精品溫泉度假品牌",
+          "officialDevelopmentSegmentSource": "https://esg.silkshotelgroup.com/uploads/files/shares/2025/2025_Preface.pdf#page=5",
+          "editorialMarketTier": "Upscale",
+          "editorialMarketEvidence": "集團定位為精品溫泉度假旅宿，依兩地產品與品牌角色歸入高端。"
+        },
+        {
+          "id": "LHI-BRD-00378",
+          "name": "晶英薈旅 Silks X",
+          "tier": "城市度假",
+          "category": "premium",
+          "originalSegment": "Urban resort",
+          "description": "晶英薈旅是集團規劃的城市度假品牌。早期林口合作案把住宿、餐廳、宴會空間、健身房與泳池結合在同一座複合大樓，讓商務行程與休閒活動可以就近安排。",
+          "source": "https://esg.silkshotelgroup.com/uploads/files/shares/2024/2024_Sustainability_Report.pdf#page=39",
+          "aliases": [
+            "Silks X",
+            "晶英薈旅",
+            "林口晶英薈旅"
+          ],
+          "countryCode": "TW",
+          "country": "台灣",
+          "categorySource": "https://www.etgroup.com.tw/?p=18265",
+          "categoryBasis": "東森公布合作時將客房定位為高端，依品牌的跨界城市度假概念作暫定分類。",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "Upscale",
+          "accommodationType": "都市酒店、度假酒店、生活風格飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.etgroup.com.tw/?p=18265",
+          "positioningSupportingSources": [
+            "https://esg.silkshotelgroup.com/uploads/files/shares/2024/2024_Sustainability_Report.pdf#page=39",
+            "https://www.silkshotelgroup.com/en/about",
+            "https://www.cna.com.tw/news/afe/202606210019.aspx"
+          ],
+          "officialSegmentSource": "https://esg.silkshotelgroup.com/uploads/files/shares/2024/2024_Sustainability_Report.pdf#page=39",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "跨界城市度假品牌",
+          "officialDevelopmentSegmentSource": "https://www.etgroup.com.tw/?p=18265",
+          "editorialMarketTier": "Upscale",
+          "editorialMarketEvidence": "東森公布合作時將客房定位為高端，依品牌的跨界城市度假概念作暫定分類。"
+        },
+        {
+          "id": "LHI-BRD-00379",
+          "name": "捷絲旅 Just Sleep",
+          "tier": "中階品牌",
+          "category": "midscale",
+          "originalSegment": "Midscale",
+          "description": "捷絲旅把舒適睡眠、交通便利與帶有地方特色的設計放在一起。從台北西門町的街區旅宿到礁溪的溫泉旅行，旅客可按行程選擇據點，也能在公共空間休息、交流。",
+          "source": "https://esg.silkshotelgroup.com/uploads/files/shares/2025/2025_Preface.pdf#page=5",
+          "aliases": [
+            "捷絲旅",
+            "Just Sleep",
+            "JustSleep"
+          ],
+          "countryCode": "TW",
+          "country": "台灣",
+          "categorySource": "https://www.silkshotelgroup.com/en/about",
+          "categoryBasis": "晶華英文簡介將捷絲旅列為中階風格旅店。STR 另以品牌平均房價歸入 Upscale。",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "Midscale",
+          "accommodationType": "生活風格飯店、設計導向、都市商務飯店",
+          "chainScale": "Upscale",
+          "chainScaleSource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
+          "chainScaleAsOf": "2026-02",
+          "chainScaleScope": "品牌整體",
+          "positioningSource": "https://www.silkshotelgroup.com/en/about",
+          "positioningSupportingSources": [
+            "https://esg.silkshotelgroup.com/uploads/files/shares/2025/2025_Preface.pdf#page=5",
+            "https://www.wowlavie.com/article/ae1501168",
+            "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales"
+          ],
+          "officialSegmentSource": "https://esg.silkshotelgroup.com/uploads/files/shares/2025/2025_Preface.pdf#page=5",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "中階風格旅店",
+          "officialDevelopmentSegmentSource": "https://www.silkshotelgroup.com/en/about",
+          "officialMarketSegment": "Midscale"
+        }
+      ],
+      "history": [
+        {
+          "year": 1990,
+          "type": "brand_launch",
+          "description": "台北晶華酒店開幕，以 Regent Taipei 迎接旅客。",
+          "source": "https://esg.silkshotelgroup.com/uploads/files/shares/2025/2025_Preface.pdf#page=5"
+        },
+        {
+          "year": 1998,
+          "type": "ipo",
+          "description": "晶華國際酒店股份有限公司在台灣證券交易所掛牌。",
+          "source": "https://esg.silkshotelgroup.com/uploads/files/shares/2025/2025_Preface.pdf#page=5"
+        },
+        {
+          "year": 2018,
+          "type": "partnership",
+          "description": "取得 Regent 在台灣的品牌商標權及特許權，保有台灣地區的永久使用權。",
+          "source": "https://digital.silkshotelgroup.com/Downloads/GroupWeb/Investment/Q3_2025_Consolidated_Financial_Report.pdf#page=24"
+        },
+        {
+          "year": 2025,
+          "type": "rebranding",
+          "description": "御盟集團旗下高雄晶英國際行館（Silks Club）更名為然一酒店，加入萬豪 The Luxury Collection。",
+          "source": "https://www.cna.com.tw/news/aloc/202512220178.aspx"
+        }
+      ],
+      "aliases": [
+        "晶華酒店集團",
+        "林口晶英酒店",
+        "晶華國際酒店股份有限公司",
+        "晶華麗晶",
+        "FIH Regent Group"
+      ],
+      "subgroups": [
+        {
+          "id": "LHI-SUB-TW-SILKS-REGENT",
+          "name": "Regent 麗晶在台授權",
+          "relationship": "partnership",
+          "description": "晶華經營台北晶華酒店，並持有 Regent 在台灣的品牌使用權。全球品牌資料收在 IHG 旗下。",
+          "brandIds": [
+            "LHI-BRD-00064"
+          ],
+          "source": "https://digital.silkshotelgroup.com/Downloads/GroupWeb/Investment/Q3_2025_Consolidated_Financial_Report.pdf#page=24",
+          "countryCode": null
+        }
+      ]
+    },
+    {
+      "id": "LHI-GRP-00079",
+      "name": "Shining Group",
+      "zh": "鄉林集團",
+      "country": "台灣",
+      "countryCode": "TW",
+      "description": "鄉林從建築開發走進飯店經營，1998 年接手日月潭涵碧樓後，邀請建築師 Kerry Hill 重新設計。新館用低矮量體、長廊與水面延伸湖景。集團後來將這套以自然景觀為出發點的設計帶到青島，在海岸地形中保留岩石和開闊視野。",
+      "source": "https://shininggroup.com/about_shining_group",
+      "brands": [
+        {
+          "id": "LHI-BRD-00380",
+          "name": "涵碧樓 The Lalu",
+          "tier": "低調奢華",
+          "category": "luxury",
+          "originalSegment": "Understated luxury",
+          "description": "涵碧樓從日月潭出發，以木、石和水面襯托自然景觀。湖畔的長廊與露台借景遠山，青島館則順著海岸地勢安排建築，讓旅客從房內、庭院到水邊都能看見當地風景。",
+          "source": "https://www.thelalu.com.tw/zh-tw/About/%E5%BB%BA%E7%AF%89%E7%89%B9%E8%89%B2",
+          "aliases": [
+            "涵碧樓",
+            "日月潭涵碧樓",
+            "青島涵碧樓",
+            "南京涵碧樓",
+            "The Lalu Sun Moon Lake"
+          ],
+          "countryCode": "TW",
+          "country": "台灣",
+          "categorySource": "https://shininggroup.com/archives/13838",
+          "categoryBasis": "鄉林以低調奢華、極簡風格與頂級休閒飯店說明品牌，在本站歸入奢華度假。",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "Luxury",
+          "accommodationType": "度假酒店、建築設計、歷史文化旅宿",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://shininggroup.com/archives/13838",
+          "positioningSupportingSources": [
+            "https://www.thelalu.com.tw/zh-tw/About/%E5%BB%BA%E7%AF%89%E7%89%B9%E8%89%B2",
+            "https://shininggroup.com/archives/14264",
+            "https://shininggroup.com/wp-content/uploads/2023/05/Shining-Sustainability_Report-TC-2021.pdf#page=50",
+            "https://shininggroup.com/archives/15281"
+          ],
+          "officialSegmentSource": "https://www.thelalu.com.tw/zh-tw/About/%E5%BB%BA%E7%AF%89%E7%89%B9%E8%89%B2",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "以極簡建築與自然景觀為主的頂級度假飯店",
+          "officialDevelopmentSegmentSource": "https://shininggroup.com/archives/13838",
+          "editorialMarketTier": "Luxury",
+          "editorialMarketEvidence": "鄉林以低調奢華、極簡風格與頂級休閒飯店說明品牌，在本站歸入奢華度假。"
+        }
+      ],
+      "history": [
+        {
+          "year": 1998,
+          "type": "acquisition",
+          "description": "鄉林接手日月潭涵碧樓，展開重建。",
+          "source": "https://shininggroup.com/wp-content/uploads/2023/05/Shining-Sustainability_Report-TC-2021.pdf#page=50"
+        },
+        {
+          "year": 2002,
+          "type": "brand_launch",
+          "description": "日月潭涵碧樓重新開幕，鄉林跨入飯店營運。",
+          "source": "https://shininggroup.com/wp-content/uploads/2023/02/Shining_Earnings_Call-Shining_Introduction-TC-2014.pdf#page=6"
+        },
+        {
+          "year": 2014,
+          "type": "expansion",
+          "description": "青島涵碧樓於 10 月開幕，品牌從湖畔走向海岸。",
+          "source": "https://shininggroup.com/archives/15281"
+        }
+      ],
+      "aliases": [
+        "鄉林建設",
+        "涵碧樓酒店集團",
+        "The Lalu Hotels and Resorts"
+      ]
+    },
+    {
+      "id": "LHI-GRP-00080",
+      "name": "Hotelday+ Tourism Group",
+      "zh": "承億集團",
+      "country": "台灣",
+      "countryCode": "TW",
+      "description": "承億從嘉義的建設事業跨入旅宿，先在不同城市開設以地方故事為主題的設計旅店，再把圖書館、餐飲與婚宴帶進高雄的城市度假酒店。近年另以少量獨棟 Villa 發展景觀度假住宿，旗下也有供背包客按床位入住的青年旅館。",
+      "source": "https://hotelday.com.tw/%E6%89%BF%E5%84%84%E9%85%92%E5%BA%97%E6%94%9C%E6%89%8B%E9%81%A0%E6%9D%B1sogo%E6%8F%92%E6%97%97%E6%96%B0%E7%AB%B9-2027%E5%B9%B4q4%E8%A9%A6%E7%87%9F%E9%81%8B/",
+      "brands": [
+        {
+          "id": "LHI-BRD-00381",
+          "name": "曇 Villa",
+          "tier": "奢華別墅",
+          "category": "luxury",
+          "originalSegment": "Luxury villas",
+          "description": "曇是承億規劃的少房數度假品牌，選址看重海岸與田野景觀。小琉球的聽琉嶼以面海別墅和私人泳池為特色，台東的池上早稻則選在稻田旁，兩案仍在籌備中。",
+          "source": "https://hotelday.com.tw/samsung-neo-qled-8k-%E3%80%81%E6%89%BF%E5%84%84%E9%9B%86%E5%9C%98%EF%BC%9Aai-%E7%A7%91%E6%8A%80%E8%88%87%E6%97%85%E5%BA%97%E5%8C%96%E8%BA%AB%E6%8E%A2%E7%B4%A2%E8%A6%96%E7%AA%97%EF%BC%8C%E9%96%8B/",
+          "aliases": [
+            "曇Villa",
+            "曇－聽琉嶼",
+            "曇－池上早稻",
+            "小琉球",
+            "承億曇"
+          ],
+          "countryCode": "TW",
+          "country": "台灣",
+          "categorySource": "https://hotelday.com.tw/samsung-neo-qled-8k-%E3%80%81%E6%89%BF%E5%84%84%E9%9B%86%E5%9C%98%EF%BC%9Aai-%E7%A7%91%E6%8A%80%E8%88%87%E6%97%85%E5%BA%97%E5%8C%96%E8%BA%AB%E6%8E%A2%E7%B4%A2%E8%A6%96%E7%AA%97%EF%BC%8C%E9%96%8B/",
+          "categoryBasis": "承億明訂為集團的高奢品牌，收錄於奢華，籌備中。",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "Luxury",
+          "accommodationType": "獨棟別墅、度假旅宿、自然旅宿",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://hotelday.com.tw/samsung-neo-qled-8k-%E3%80%81%E6%89%BF%E5%84%84%E9%9B%86%E5%9C%98%EF%BC%9Aai-%E7%A7%91%E6%8A%80%E8%88%87%E6%97%85%E5%BA%97%E5%8C%96%E8%BA%AB%E6%8E%A2%E7%B4%A2%E8%A6%96%E7%AA%97%EF%BC%8C%E9%96%8B/",
+          "positioningSupportingSources": [
+            "https://udn.com/news/story/6839/9800124?from=udn-catebreaknews_ch2",
+            "https://hotelday.com.tw/2024businessweekly/"
+          ],
+          "officialSegmentSource": "https://hotelday.com.tw/samsung-neo-qled-8k-%E3%80%81%E6%89%BF%E5%84%84%E9%9B%86%E5%9C%98%EF%BC%9Aai-%E7%A7%91%E6%8A%80%E8%88%87%E6%97%85%E5%BA%97%E5%8C%96%E8%BA%AB%E6%8E%A2%E7%B4%A2%E8%A6%96%E7%AA%97%EF%BC%8C%E9%96%8B/",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "集團最高階的奢華度假別墅",
+          "officialDevelopmentSegmentSource": "https://hotelday.com.tw/samsung-neo-qled-8k-%E3%80%81%E6%89%BF%E5%84%84%E9%9B%86%E5%9C%98%EF%BC%9Aai-%E7%A7%91%E6%8A%80%E8%88%87%E6%97%85%E5%BA%97%E5%8C%96%E8%BA%AB%E6%8E%A2%E7%B4%A2%E8%A6%96%E7%AA%97%EF%BC%8C%E9%96%8B/",
+          "officialMarketSegment": "Luxury"
+        },
+        {
+          "id": "LHI-BRD-00382",
+          "name": "承億酒店 TAI Urban Resort",
+          "tier": "城市度假",
+          "category": "premium",
+          "originalSegment": "Urban resort",
+          "description": "承億酒店從高雄的港灣城市出發，把閱讀、藝術與餐飲安排在同一趟旅程。高雄館與圖書館相連，旅客可以白天看展、讀書，傍晚到高樓泳池欣賞西子灣夕照。",
+          "source": "https://hotelday.com.tw/%E5%B7%A5%E5%95%86%E6%99%82%E5%A0%B1%EF%BD%9C%E6%89%BF%E5%84%84%E9%85%92%E5%BA%97-%E5%8F%B0%E5%BC%8F%E6%9C%8D%E5%8B%99x%E6%96%87%E5%8C%96%E7%BE%8E%E5%AD%B8-%E6%8F%90%E4%BE%9B%E4%BA%94%E6%98%9F/",
+          "aliases": [
+            "承億酒店",
+            "高雄承億酒店",
+            "新竹承億酒店",
+            "承億酒店新竹",
+            "Tai Urban Resort Kaohsiung"
+          ],
+          "countryCode": "TW",
+          "country": "台灣",
+          "categorySource": "https://hotelday.com.tw/%E6%89%BF%E5%84%84%E9%85%92%E5%BA%97%E6%94%9C%E6%89%8B%E9%81%A0%E6%9D%B1sogo%E6%8F%92%E6%97%97%E6%96%B0%E7%AB%B9-2027%E5%B9%B4q4%E8%A9%A6%E7%87%9F%E9%81%8B/",
+          "categoryBasis": "依業者的城市度假、完整餐飲宴會與休閒服務定位歸入高階高端。",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "Upper Upscale",
+          "accommodationType": "度假飯店、完整服務型都市飯店、藝術文化",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://hotelday.com.tw/%E6%89%BF%E5%84%84%E9%85%92%E5%BA%97%E6%94%9C%E6%89%8B%E9%81%A0%E6%9D%B1sogo%E6%8F%92%E6%97%97%E6%96%B0%E7%AB%B9-2027%E5%B9%B4q4%E8%A9%A6%E7%87%9F%E9%81%8B/",
+          "positioningSupportingSources": [
+            "https://hotelday.com.tw/%E5%B7%A5%E5%95%86%E6%99%82%E5%A0%B1%EF%BD%9C%E6%89%BF%E5%84%84%E9%85%92%E5%BA%97-%E5%8F%B0%E5%BC%8F%E6%9C%8D%E5%8B%99x%E6%96%87%E5%8C%96%E7%BE%8E%E5%AD%B8-%E6%8F%90%E4%BE%9B%E4%BA%94%E6%98%9F/",
+            "https://hotelday.com.tw/202302techbang_tracy/",
+            "https://hotelday.com.tw/en/contact/"
+          ],
+          "officialSegmentSource": "https://hotelday.com.tw/%E5%B7%A5%E5%95%86%E6%99%82%E5%A0%B1%EF%BD%9C%E6%89%BF%E5%84%84%E9%85%92%E5%BA%97-%E5%8F%B0%E5%BC%8F%E6%9C%8D%E5%8B%99x%E6%96%87%E5%8C%96%E7%BE%8E%E5%AD%B8-%E6%8F%90%E4%BE%9B%E4%BA%94%E6%98%9F/",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "五星級城市度假飯店",
+          "officialDevelopmentSegmentSource": "https://hotelday.com.tw/%E6%89%BF%E5%84%84%E9%85%92%E5%BA%97%E6%94%9C%E6%89%8B%E9%81%A0%E6%9D%B1sogo%E6%8F%92%E6%97%97%E6%96%B0%E7%AB%B9-2027%E5%B9%B4q4%E8%A9%A6%E7%87%9F%E9%81%8B/",
+          "editorialMarketTier": "Upper Upscale",
+          "editorialMarketEvidence": "依業者的城市度假、完整餐飲宴會與休閒服務定位歸入高階高端。",
+          "officialStarPositioning": "五星級（集團品牌定位）"
+        },
+        {
+          "id": "LHI-BRD-00383",
+          "name": "承億文旅 Hotelday+",
+          "tier": "設計生活風格",
+          "category": "midscale",
+          "originalSegment": "Design-led lifestyle",
+          "description": "承億文旅依城市選擇設計主題，把地方文化帶進客房和公共空間。從淡水河岸、嘉義茶文化到日月潭湖景，各地據點以不同的故事引導旅客沿著街區或自然景點探索。",
+          "source": "https://hotelday.com.tw/2024businessweekly/",
+          "aliases": [
+            "承億文旅",
+            "Hotelday Plus",
+            "Hotel Day",
+            "桃城茶樣子",
+            "潭日月"
+          ],
+          "countryCode": "TW",
+          "country": "台灣",
+          "categorySource": "https://hotelday.com.tw/en/contact/",
+          "categoryBasis": "依集團的文旅、酒店、別墅三線區隔及各館設計旅店型態歸入中高階。",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "Upper Midscale",
+          "accommodationType": "生活風格飯店、設計導向",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://hotelday.com.tw/en/contact/",
+          "positioningSupportingSources": [
+            "https://hotelday.com.tw/2024businessweekly/",
+            "https://hotelday.com.tw/samsung-neo-qled-8k-%E3%80%81%E6%89%BF%E5%84%84%E9%9B%86%E5%9C%98%EF%BC%9Aai-%E7%A7%91%E6%8A%80%E8%88%87%E6%97%85%E5%BA%97%E5%8C%96%E8%BA%AB%E6%8E%A2%E7%B4%A2%E8%A6%96%E7%AA%97%EF%BC%8C%E9%96%8B/",
+            "https://hotelday.com.tw/brandupg/",
+            "https://hotelday.com.tw/en/"
+          ],
+          "officialSegmentSource": "https://hotelday.com.tw/2024businessweekly/",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "以地方文化為主題的設計旅店",
+          "officialDevelopmentSegmentSource": "https://hotelday.com.tw/en/contact/",
+          "editorialMarketTier": "Upper Midscale",
+          "editorialMarketEvidence": "依集團的文旅、酒店、別墅三線區隔及各館設計旅店型態歸入中高階。"
+        },
+        {
+          "id": "LHI-BRD-00384",
+          "name": "小承輕旅",
+          "tier": "青年旅館",
+          "category": "economy",
+          "originalSegment": "Hostel",
+          "description": "小承輕旅提供適合獨行者與小團體的彈性房型。高雄館設有混合與分性別背包房，也提供雙人與四人房，旅客可依預算、同行人數和隱私需求選擇床位或獨立房間。",
+          "source": "https://hotelday.com.tw/lighthostelkaohsiungdirect/",
+          "aliases": [
+            "承億輕旅",
+            "小承輕旅高雄館"
+          ],
+          "countryCode": "TW",
+          "country": "台灣",
+          "categorySource": "https://hotelday.com.tw/lighthostelkaohsiungdirect/",
+          "categoryBasis": "依青年旅館、共住床位與精簡服務歸入經濟型。",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "Economy",
+          "accommodationType": "青年旅舍、精簡住宿",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://hotelday.com.tw/lighthostelkaohsiungdirect/",
+          "positioningSupportingSources": [
+            "https://hotelday.com.tw/2025light_uis/"
+          ],
+          "officialSegmentSource": "https://hotelday.com.tw/lighthostelkaohsiungdirect/",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "背包客與輕旅行住宿",
+          "officialDevelopmentSegmentSource": "https://hotelday.com.tw/lighthostelkaohsiungdirect/",
+          "editorialMarketTier": "Economy",
+          "editorialMarketEvidence": "依青年旅館、共住床位與精簡服務歸入經濟型。"
+        }
+      ],
+      "history": [
+        {
+          "year": 2011,
+          "type": "brand_launch",
+          "description": "承億文旅創立，以在地文化和設計旅店切入住宿市場。",
+          "source": "https://hotelday.com.tw/2024businessweekly/"
+        },
+        {
+          "year": 2022,
+          "type": "brand_launch",
+          "description": "高雄承億酒店開幕，推出城市度假型的飯店品牌。",
+          "source": "https://hotelday.com.tw/%E5%B7%A5%E5%95%86%E6%99%82%E5%A0%B1%EF%BD%9C%E6%89%BF%E5%84%84%E9%85%92%E5%BA%97-%E5%8F%B0%E5%BC%8F%E6%9C%8D%E5%8B%99x%E6%96%87%E5%8C%96%E7%BE%8E%E5%AD%B8-%E6%8F%90%E4%BE%9B%E4%BA%94%E6%98%9F/"
+        }
+      ],
+      "aliases": [
+        "承億酒店集團",
+        "承億文旅集團",
+        "Chanyee Group",
+        "Hotelday Group"
+      ]
+    },
+    {
+      "id": "LHI-GRP-00081",
+      "name": "LDC Hotels & Resorts",
+      "zh": "雲朗觀光集團",
+      "country": "台灣",
+      "countryCode": "TW",
+      "description": "雲朗觀光的台灣旅宿事業涵蓋都會精品、湖畔溫泉、商務觀光與輕旅行。集團在台北把藝術品導覽融入住宿，在日月潭則用湖景、溫泉與生態活動安排度假體驗。2013 年起進入義大利，透過修復歷史建築經營飯店與莊園。餐飲婚宴與場域合作另有專門系列。",
+      "source": "https://www.ldchotels.com/ldc-tw/pages/3",
+      "brands": [
+        {
+          "id": "LHI-BRD-00385",
+          "name": "君品酒店 Palais de Chine",
+          "tier": "都會精品",
+          "category": "luxury",
+          "originalSegment": "City boutique hotels",
+          "description": "君品酒店在台北車站旁呈現歐式古典空間與東方收藏，從大廳的藝術品到館內導覽，都圍繞旅行與歷史展開。住宿之外，旅客也能透過頤宮的粵菜認識飯店的餐飲特色。",
+          "source": "https://www.ldchotels.com/c/ldc-tw/pages/ldctaiwan",
+          "aliases": [
+            "君品",
+            "台北君品酒店",
+            "Palais de Chine Hotel"
+          ],
+          "countryCode": "TW",
+          "country": "台灣",
+          "categorySource": "https://www.ldchotels.com/ldc_en/pages/16/0/55",
+          "categoryBasis": "依都會五星精品定位、館內服務及集團列出的奢華城市酒店獎項歸入奢華。",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "Luxury",
+          "accommodationType": "精品飯店、都市酒店、藝術文化、完整服務型",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.ldchotels.com/ldc_en/pages/16/0/55",
+          "positioningSupportingSources": [
+            "https://www.ldchotels.com/c/ldc-tw/pages/ldctaiwan",
+            "https://www.wowlavie.com/article/ae1501168",
+            "https://www.fdc-i.com/wp-content/uploads/2020/07/%E9%9B%B2%E5%93%81%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-2018.pdf#page=6"
+          ],
+          "officialSegmentSource": "https://www.ldchotels.com/c/ldc-tw/pages/ldctaiwan",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "都會精品酒店，結合藝術與歷史導覽",
+          "officialDevelopmentSegmentSource": "https://www.ldchotels.com/ldc_en/pages/16/0/55",
+          "editorialMarketTier": "Luxury",
+          "editorialMarketEvidence": "依都會五星精品定位、館內服務及集團列出的奢華城市酒店獎項歸入奢華。"
+        },
+        {
+          "id": "LHI-BRD-00386",
+          "name": "雲品溫泉酒店 Fleur de Chine",
+          "tier": "溫泉度假",
+          "category": "luxury",
+          "originalSegment": "Hot spring resorts",
+          "description": "日月潭雲品溫泉酒店把天然溫泉與湖畔度假結合，從大片落地窗就能看到湖面光影變化。館內的綠廊散策帶旅客認識原生植物與周遭生態，讓泡湯之外也有親近自然的選擇。",
+          "source": "https://www.ldchotels.com/c/ldc-tw/pages/ldctaiwan",
+          "aliases": [
+            "日月潭雲品",
+            "雲品酒店",
+            "Fleur de Chine Hotel",
+            "雲品國際酒店"
+          ],
+          "countryCode": "TW",
+          "country": "台灣",
+          "categorySource": "https://www.ldchotels.com/c/ldc-tw/pages/ldctaiwan",
+          "categoryBasis": "依集團資料所載頂級國際休閒觀光飯店定位及日月潭館營運特色歸入奢華。",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "Luxury",
+          "accommodationType": "度假酒店、溫泉旅館、自然旅宿、完整服務型",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.ldchotels.com/c/ldc-tw/pages/ldctaiwan",
+          "positioningSupportingSources": [
+            "https://www.fdc-i.com/about/milestones/",
+            "https://www.cathaysec.com.tw/RiskManage/5743BDB9-5085-4D82-8E91-1939E841E17E.pdf#page=96"
+          ],
+          "officialSegmentSource": "https://www.ldchotels.com/c/ldc-tw/pages/ldctaiwan",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "湖畔五星級溫泉度假酒店",
+          "officialDevelopmentSegmentSource": "https://www.ldchotels.com/c/ldc-tw/pages/ldctaiwan",
+          "editorialMarketTier": "Luxury",
+          "editorialMarketEvidence": "依集團資料所載頂級國際休閒觀光飯店定位及日月潭館營運特色歸入奢華。",
+          "officialStarPositioning": "日月潭館採五星級度假定位"
+        },
+        {
+          "id": "LHI-BRD-00387",
+          "name": "翰品酒店 Château de Chine",
+          "tier": "商務飯店",
+          "category": "midscale",
+          "originalSegment": "Business",
+          "description": "翰品酒店兼顧出差、城市觀光與聚餐需求。高雄館位在鹽埕區，鄰近愛河與駁二藝術特區，館內設有港式茶樓。旅客可以步行探索港邊舊街區，再回飯店用餐休息。",
+          "source": "https://www.ldchotels.com/c/ldc-tw/pages/ldctaiwan",
+          "aliases": [
+            "翰品",
+            "Chateau de Chine",
+            "Chateau de Chine Hotel",
+            "翰品酒店高雄"
+          ],
+          "countryCode": "TW",
+          "country": "台灣",
+          "categorySource": "https://www.ldchotels.com/c/ldc-tw/pages/ldctaiwan",
+          "categoryBasis": "綜合早期觀光商務定位與現行服務歸入中高階，未沿用舊報導作為當前星等。",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "Upper Midscale",
+          "accommodationType": "都市商務飯店、完整服務型",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.ldchotels.com/c/ldc-tw/pages/ldctaiwan",
+          "positioningSupportingSources": [
+            "https://www.wowlavie.com/article/ae1501168"
+          ],
+          "officialSegmentSource": "https://www.ldchotels.com/c/ldc-tw/pages/ldctaiwan",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "城市商務與觀光住宿",
+          "officialDevelopmentSegmentSource": "https://www.ldchotels.com/c/ldc-tw/pages/ldctaiwan",
+          "editorialMarketTier": "Upper Midscale",
+          "editorialMarketEvidence": "綜合早期觀光商務定位與現行服務歸入中高階，未沿用舊報導作為當前星等。"
+        },
+        {
+          "id": "LHI-BRD-00388",
+          "name": "兆品酒店 Maison de Chine",
+          "tier": "城市旅宿",
+          "category": "midscale",
+          "originalSegment": "City hotels",
+          "description": "兆品酒店以城市旅遊為主，方便旅客從住宿地點走訪周邊景點。嘉義館靠近中央噴水圓環，白天能串聯森林鐵道與檜意森活村，入夜後則能步行到文化路逛夜市。",
+          "source": "https://www.ldchotels.com/c/ldc-tw/pages/ldctaiwan",
+          "aliases": [
+            "兆品",
+            "兆品酒店嘉義",
+            "Maison de Chine Hotel"
+          ],
+          "countryCode": "TW",
+          "country": "台灣",
+          "categorySource": "https://www.ldchotels.com/c/ldc-tw/pages/ldctaiwan",
+          "categoryBasis": "以過往中價旅館角色和現行城市住宿產品對照歸入中階，未推定統一星等。",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "Midscale",
+          "accommodationType": "都市觀光飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.ldchotels.com/c/ldc-tw/pages/ldctaiwan",
+          "positioningSupportingSources": [
+            "https://www.wowlavie.com/article/ae1501168"
+          ],
+          "officialSegmentSource": "https://www.ldchotels.com/c/ldc-tw/pages/ldctaiwan",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "城市住宿與地方探索",
+          "officialDevelopmentSegmentSource": "https://www.ldchotels.com/c/ldc-tw/pages/ldctaiwan",
+          "editorialMarketTier": "Midscale",
+          "editorialMarketEvidence": "以過往中價旅館角色和現行城市住宿產品對照歸入中階，未推定統一星等。"
+        },
+        {
+          "id": "LHI-BRD-00389",
+          "name": "品文旅 Hotel Pin",
+          "tier": "生活風格旅宿",
+          "category": "midscale",
+          "originalSegment": "Lifestyle hotel",
+          "description": "品文旅以台灣藍鵲為識別，主打輕鬆的在地旅行。礁溪館將溫泉水療與親子活動結合，室外設有泡湯空間，室內安排兒童戲水池與溜滑梯，適合家庭一起度過短假。",
+          "source": "https://www.ldchotels.com/ldc-tw/pages/11/20",
+          "aliases": [
+            "品文旅礁溪",
+            "Hotel Pin Jiaoxi",
+            "品文旅"
+          ],
+          "countryCode": "TW",
+          "country": "台灣",
+          "categorySource": "https://www.ldchotels.com/ldc-tw/pages/3",
+          "categoryBasis": "依輕旅行、溫泉及親子設施的組合歸入中高階。",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "Upper Midscale",
+          "accommodationType": "生活風格飯店、溫泉旅館、度假旅宿",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.ldchotels.com/ldc-tw/pages/3",
+          "positioningSupportingSources": [
+            "https://www.ldchotels.com/ldc-tw/pages/11/20",
+            "https://www.ldchotels.com/ldc_en/pages/16/0/55"
+          ],
+          "officialSegmentSource": "https://www.ldchotels.com/ldc-tw/pages/11/20",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "結合在地文藝與輕旅行的旅宿",
+          "officialDevelopmentSegmentSource": "https://www.ldchotels.com/ldc-tw/pages/3",
+          "editorialMarketTier": "Upper Midscale",
+          "editorialMarketEvidence": "依輕旅行、溫泉及親子設施的組合歸入中高階。"
+        }
+      ],
+      "history": [
+        {
+          "year": 2008,
+          "type": "founding",
+          "description": "雲朗觀光展開多品牌旅宿經營。",
+          "source": "https://www.ldchotels.com/ldc-tw/pages/3"
+        },
+        {
+          "year": 2012,
+          "type": "founding",
+          "description": "成立雲品國際酒店股份有限公司，母公司為雲朗觀光。",
+          "source": "https://www.fdc-i.com/about/milestones/"
+        },
+        {
+          "year": 2013,
+          "type": "expansion",
+          "description": "集團拓展至義大利，經營歷史建築與莊園型住宿。",
+          "source": "https://www.ldchotels.com/ldc-tw/pages/3"
+        },
+        {
+          "year": 2014,
+          "type": "integration",
+          "description": "雲品國際承接日月潭雲品溫泉酒店的營運。",
+          "source": "https://www.fdc-i.com/about/milestones/"
+        },
+        {
+          "year": 2018,
+          "type": "integration",
+          "description": "10 月起，台北君品酒店加入雲品國際的營運體系。",
+          "source": "https://www.fdc-i.com/wp-content/uploads/2020/07/%E9%9B%B2%E5%93%81%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-2018.pdf#page=6"
+        }
+      ],
+      "aliases": [
+        "雲朗集團",
+        "雲朗觀光股份有限公司",
+        "雲品國際酒店",
+        "LDC Hotels and Resorts"
+      ],
+      "subgroups": [
+        {
+          "id": "LHI-SUB-TW-LDC-FDC",
+          "name": "雲品國際酒店股份有限公司",
+          "relationship": "subsidiary",
+          "description": "雲朗觀光為母公司。雲品國際承接日月潭雲品溫泉酒店，並自 2018 年 10 月起經營台北君品酒店。",
+          "brandIds": [
+            "LHI-BRD-00385",
+            "LHI-BRD-00386"
+          ],
+          "source": "https://www.fdc-i.com/wp-content/uploads/2020/07/%E9%9B%B2%E5%93%81%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-2018.pdf#page=6",
+          "countryCode": "TW"
+        }
+      ]
+    },
+    {
+      "id": "LHI-GRP-00082",
+      "name": "Hotel Royal Group",
+      "zh": "老爺酒店集團",
+      "country": "台灣",
+      "countryCode": "TW",
+      "description": "老爺在 1977 年從台北中山北路起家，從城市商務旅館逐步走向溫泉度假與設計旅宿。集團在台灣以三個品牌服務不同旅客，既保留日式細緻接待，也讓各館發展自己的設計語彙。海外則有模里西斯、尼加拉瓜與帛琉等地的旅館投資。",
+      "source": "https://www.hotelroyal.com.tw/zh-tw/hotels",
+      "brands": [
+        {
+          "id": "LHI-BRD-00390",
+          "name": "老爺酒店 Hotel Royal",
+          "tier": "五星級酒店",
+          "category": "premium",
+          "originalSegment": "Five-star",
+          "description": "老爺酒店把當代設計與地方人文帶入城市商務及度假飯店。新竹館接待往來科技城的商務旅客，知本與礁溪則以溫泉和自然環境為主，讓客人能把休息與戶外活動排在一起。",
+          "source": "https://www.hotelroyal.com.tw/zh-tw/hotels",
+          "aliases": [
+            "老爺大酒店",
+            "老爺飯店",
+            "台北老爺大酒店",
+            "知本老爺",
+            "礁溪老爺",
+            "北投老爺",
+            "新竹老爺"
+          ],
+          "countryCode": "TW",
+          "country": "台灣",
+          "categorySource": "https://www.hotelroyal.com.tw/zh-tw/hotels",
+          "categoryBasis": "集團以國際型五星級酒店與高級商務、度假服務定位，本站歸入高階高端。",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "Upper Upscale",
+          "accommodationType": "完整服務型都市飯店、度假酒店、溫泉旅館",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.hotelroyal.com.tw/zh-tw/hotels",
+          "positioningSupportingSources": [
+            "https://www.hotelroyal.com.tw/zh-tw/about/Awards"
+          ],
+          "officialSegmentSource": "https://www.hotelroyal.com.tw/zh-tw/hotels",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "國際型五星級酒店，涵蓋城市商務與度假",
+          "officialDevelopmentSegmentSource": "https://www.hotelroyal.com.tw/zh-tw/hotels",
+          "editorialMarketTier": "Upper Upscale",
+          "editorialMarketEvidence": "集團以國際型五星級酒店與高級商務、度假服務定位，本站歸入高階高端。",
+          "officialStarPositioning": "五星級（集團品牌定位）"
+        },
+        {
+          "id": "LHI-BRD-00391",
+          "name": "老爺行旅 The Place",
+          "tier": "設計生活風格",
+          "category": "premium",
+          "originalSegment": "Design-led lifestyle",
+          "description": "老爺行旅把城市視為設計靈感，透過空間、藝術作品與生活選物帶出街區特色。台南、台中大毅與南港各有自己的視覺風格，適合喜歡逛展覽和探索城市的旅客。",
+          "source": "https://www.hotelroyal.com.tw/zh-tw/hotels",
+          "aliases": [
+            "The Place Hotel",
+            "台南老爺行旅",
+            "台中大毅老爺行旅",
+            "南港老爺行旅"
+          ],
+          "countryCode": "TW",
+          "country": "台灣",
+          "categorySource": "https://www.hotelroyal.com.tw/zh-tw/hotels",
+          "categoryBasis": "依集團的設計精品酒店定位與品牌產品配置歸入高端。",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "Upscale",
+          "accommodationType": "精品飯店、生活風格、設計導向、都市觀光",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.hotelroyal.com.tw/zh-tw/hotels",
+          "positioningSupportingSources": [
+            "https://www.hotelroyal.com.tw/zh-tw/about/Intro"
+          ],
+          "officialSegmentSource": "https://www.hotelroyal.com.tw/zh-tw/hotels",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "結合當代設計與在地文化的精品酒店",
+          "officialDevelopmentSegmentSource": "https://www.hotelroyal.com.tw/zh-tw/hotels",
+          "editorialMarketTier": "Upscale",
+          "editorialMarketEvidence": "依集團的設計精品酒店定位與品牌產品配置歸入高端。"
+        },
+        {
+          "id": "LHI-BRD-00392",
+          "name": "老爺會館 Royal Inn",
+          "tier": "商務飯店",
+          "category": "midscale",
+          "originalSegment": "Business",
+          "description": "老爺會館選在台北市區的主要商圈，南西與林森兩館讓旅客就近安排會面、購物和用餐。客房採簡約精巧的配置，重視寢具、盥洗用品和短期出差需要的便利性。",
+          "source": "https://www.hotelroyal.com.tw/zh-tw/hotels",
+          "aliases": [
+            "老爺商務會館",
+            "老爺會館台北南西",
+            "老爺會館台北林森",
+            "Royal Inn Taipei"
+          ],
+          "countryCode": "TW",
+          "country": "台灣",
+          "categorySource": "https://www.hotelroyal.com.tw/zh-tw/hotels",
+          "categoryBasis": "以集團的簡約商務定位與會館服務範圍歸入中階。",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "Midscale",
+          "accommodationType": "都市商務飯店、精簡住宿",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.hotelroyal.com.tw/zh-tw/hotels",
+          "positioningSupportingSources": [
+            "https://www.hotelroyal.com.tw/zh-tw/about/Intro"
+          ],
+          "officialSegmentSource": "https://www.hotelroyal.com.tw/zh-tw/hotels",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "都會商圈的精巧商務住宿",
+          "officialDevelopmentSegmentSource": "https://www.hotelroyal.com.tw/zh-tw/hotels",
+          "editorialMarketTier": "Midscale",
+          "editorialMarketEvidence": "以集團的簡約商務定位與會館服務範圍歸入中階。"
+        }
+      ],
+      "history": [
+        {
+          "year": 1977,
+          "type": "founding",
+          "description": "金府大飯店在台北開幕，後來成為老爺會館台北南西。",
+          "source": "https://www.hotelroyal.com.tw/zh-tw/about/Intro"
+        },
+        {
+          "year": 1992,
+          "type": "expansion",
+          "description": "知本老爺酒店開幕，將事業拓展至東部溫泉區。",
+          "source": "https://www.hotelroyal.com.tw/zh-tw/about/Intro"
+        },
+        {
+          "year": 2005,
+          "type": "expansion",
+          "description": "礁溪老爺酒店及帛琉老爺酒店相繼開幕。",
+          "source": "https://www.hotelroyal.com.tw/zh-tw/about/Intro"
+        },
+        {
+          "year": 2015,
+          "type": "brand_launch",
+          "description": "台南老爺行旅正式營運。",
+          "source": "https://www.hotelroyal.com.tw/zh-tw/about/Intro"
+        }
+      ],
+      "aliases": [
+        "老爺大酒店集團",
+        "Royal Hotel Group",
+        "老爺飯店集團"
+      ],
+      "subgroups": [
+        {
+          "id": "LHI-SUB-TW-ROYAL-NIKKO",
+          "name": "台北老爺大酒店與大倉日航",
+          "relationship": "partnership",
+          "description": "台北老爺大酒店委由大倉日航酒店管理集團經營，加入日航國際酒店體系。這項合作適用於台北館。",
+          "brandIds": [
+            "LHI-BRD-00284"
+          ],
+          "source": "https://www.royal-taipei.com.tw/about/Introduceus/",
+          "countryCode": "JP"
+        }
+      ]
+    },
+    {
+      "id": "LHI-GRP-00083",
+      "name": "My Humble House Group",
+      "zh": "寒舍集團",
+      "country": "台灣",
+      "countryCode": "TW",
+      "description": "寒舍從經營國際品牌飯店累積經驗，將藝術收藏、室內設計與餐飲帶進旅宿空間。旗下自創品牌分別從宜蘭的溫泉度假與台北的街區生活出發。集團在台北另有與萬豪、希爾頓旗下品牌合作的據點，旅客可依各館加入的體系辨識會員服務。",
+      "source": "https://www.mhh-group.com/websev?cat=5&id=12&lang=zh-tw",
+      "brands": [
+        {
+          "id": "LHI-BRD-00393",
+          "name": "礁溪寒沐酒店 MU JIAO XI HOTEL",
+          "tier": "度假飯店",
+          "category": "premium",
+          "originalSegment": "Resort",
+          "description": "寒沐以礁溪溫泉為中心，將藝術品與休閒空間分布在酒店及行館兩棟建築。客房設有獨立溫泉浴池，館內另有戶外泳池、綜合溫泉池和兒童休憩區，兼顧家庭與雙人旅行。",
+          "source": "https://www.mhh-group.com/files/pages_170447021213hgb6928.pdf#page=90",
+          "aliases": [
+            "礁溪寒沐酒店",
+            "MU JIAO XI HOTEL",
+            "MU Jiao Xi",
+            "礁溪寒沐行館",
+            "寒沐酒店"
+          ],
+          "countryCode": "TW",
+          "country": "台灣",
+          "categorySource": "https://www.mhh-group.com/files/pages_1637692749121hb7i74.pdf#page=37",
+          "categoryBasis": "綜合獨立湯池、餐飲、宴會及多類休閒設施歸入高階高端。",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "Upper Upscale",
+          "accommodationType": "度假酒店、溫泉旅館、藝術文化、完整服務型",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.mhh-group.com/files/pages_1637692749121hb7i74.pdf#page=37",
+          "positioningSupportingSources": [
+            "https://www.mhh-group.com/files/pages_170447021213hgb6928.pdf#page=90",
+            "https://www.muhotels.com/en"
+          ],
+          "officialSegmentSource": "https://www.mhh-group.com/files/pages_170447021213hgb6928.pdf#page=90",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "自創溫泉休閒度假酒店",
+          "officialDevelopmentSegmentSource": "https://www.mhh-group.com/files/pages_1637692749121hb7i74.pdf#page=37",
+          "editorialMarketTier": "Upper Upscale",
+          "editorialMarketEvidence": "綜合獨立湯池、餐飲、宴會及多類休閒設施歸入高階高端。"
+        },
+        {
+          "id": "LHI-BRD-00394",
+          "name": "寒居酒店 Humble Boutique Hotel",
+          "tier": "精品飯店",
+          "category": "premium",
+          "originalSegment": "Boutique hotels",
+          "description": "寒居酒店坐落在台北松江南京站旁，從巷弄散步與鄰里生活發想住宿體驗。館內由 AB Concept 設計，出門就能連結四平街、遼寧街和周邊公園，適合安排步行探索市區的行程。",
+          "source": "https://www.humbleboutique.com.tw/",
+          "aliases": [
+            "寒居",
+            "Humble Boutique",
+            "台北寒居酒店"
+          ],
+          "countryCode": "TW",
+          "country": "台灣",
+          "categorySource": "https://www.mhh-group.com/files/pages_172433542113wbpll58.pdf#page=11",
+          "categoryBasis": "依集團的都會精品酒店定位歸入高端。",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "Upscale",
+          "accommodationType": "精品飯店、都市酒店、設計導向、生活風格",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.mhh-group.com/files/pages_172433542113wbpll58.pdf#page=11",
+          "positioningSupportingSources": [
+            "https://www.humbleboutique.com.tw/"
+          ],
+          "officialSegmentSource": "https://www.humbleboutique.com.tw/",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "街區探索與都會精品住宿",
+          "officialDevelopmentSegmentSource": "https://www.mhh-group.com/files/pages_172433542113wbpll58.pdf#page=11",
+          "editorialMarketTier": "Upscale",
+          "editorialMarketEvidence": "依集團的都會精品酒店定位歸入高端。"
+        }
+      ],
+      "history": [
+        {
+          "year": 2002,
+          "type": "integration",
+          "description": "寒舍接手原來來飯店，改以台北喜來登大飯店營運。",
+          "source": "https://www.mhh-group.com/files/pages_1637692966121hbdv89.pdf#page=15"
+        },
+        {
+          "year": 2010,
+          "type": "brand_launch",
+          "description": "引進 Le Méridien，台北寒舍艾美酒店在信義區開幕。",
+          "source": "https://www.mhh-group.com/files/pages_1637692966121hbdv89.pdf#page=15"
+        },
+        {
+          "year": 2017,
+          "type": "brand_launch",
+          "description": "首個自創度假品牌礁溪寒沐酒店於 11 月開幕。",
+          "source": "https://www.mhh-group.com/files/pages_170447021213hgb6928.pdf#page=90"
+        },
+        {
+          "year": 2022,
+          "type": "brand_launch",
+          "description": "5 月 5 日，寒居酒店在台北市中山區開幕。",
+          "source": "https://www.mhh-group.com/files/pages_172433542113wbpll58.pdf#page=11"
+        }
+      ],
+      "aliases": [
+        "寒舍餐旅",
+        "寒舍餐旅管理顧問股份有限公司",
+        "寒舍酒店集團",
+        "寒舍艾麗",
+        "Humble House Taipei"
+      ],
+      "subgroups": [
+        {
+          "id": "LHI-SUB-TW-HUMBLE-MARRIOTT",
+          "name": "台北喜來登大飯店、台北寒舍艾美酒店",
+          "relationship": "partnership",
+          "description": "寒舍在台北營運這兩家國際品牌酒店。喜來登與艾美的品牌資料分別收在萬豪集團旗下。",
+          "brandIds": [
+            "LHI-BRD-00070",
+            "LHI-BRD-00043"
+          ],
+          "source": "https://www.mhh-group.com/files/pages_1637692966121hbdv89.pdf#page=15",
+          "countryCode": null
+        },
+        {
+          "id": "LHI-SUB-TW-HUMBLE-CURIO",
+          "name": "台北艾麗酒店 Humble House Taipei",
+          "relationship": "partnership",
+          "description": "台北艾麗酒店（寒舍艾麗）加入希爾頓格芮精選。這是單館與國際精選系列的合作。",
+          "brandIds": [
+            "LHI-BRD-00099"
+          ],
+          "source": "https://www.hilton.com/en/locations/taiwan/boutique/curio-collection/",
+          "countryCode": null
+        }
+      ]
+    },
+    {
+      "id": "LHI-GRP-00084",
+      "name": "Gloria Hotel Group",
+      "zh": "華泰大飯店集團",
+      "country": "台灣",
+      "countryCode": "TW",
+      "description": "華泰從 1972 年的台北華泰大飯店起步，後來將旅宿事業延伸至公寓式住宿、都市設計酒店與國家公園中的度假旅館。三個住宿品牌各有鮮明的空間特色，從適合長住的自炊設備到山海步道的生態體驗，回應不同旅行方式。集團也經營餐飲、零售與物業管理。",
+      "source": "https://ghg.com.tw/",
+      "brands": [
+        {
+          "id": "LHI-BRD-00395",
+          "name": "賦樂旅居 HOTEL PROVERBS Taipei",
+          "tier": "精品設計",
+          "category": "luxury",
+          "originalSegment": "Design boutique hotels",
+          "description": "賦樂旅居由陳瑞憲操刀設計，利用紅銅、皮革與木質家具在台北東區營造沉靜的室內空間。從家具到燈光，細節帶著古典風格，也保留當代城市旅店的俐落感。",
+          "source": "https://www.hotel-proverbs.com/about-us/our-story",
+          "aliases": [
+            "HOTEL PROVERBS",
+            "賦樂旅居台北",
+            "台北賦樂旅居"
+          ],
+          "countryCode": "TW",
+          "country": "台灣",
+          "categorySource": "https://www.ghg.com.tw/pdf/GHG_Introduction.pdf#page=6",
+          "categoryBasis": "依華泰品牌介紹與飯店的奢華設計精品定位歸入奢華。",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "Luxury",
+          "accommodationType": "精品飯店、都市酒店、設計導向、藝術文化",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.ghg.com.tw/pdf/GHG_Introduction.pdf#page=6",
+          "positioningSupportingSources": [
+            "https://www.hotel-proverbs.com/about-us/our-story",
+            "https://howlife.cna.com.tw/life/20150924s001.aspx"
+          ],
+          "officialSegmentSource": "https://www.hotel-proverbs.com/about-us/our-story",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "城市精品設計酒店",
+          "officialDevelopmentSegmentSource": "https://www.ghg.com.tw/pdf/GHG_Introduction.pdf#page=6",
+          "editorialMarketTier": "Luxury",
+          "editorialMarketEvidence": "依華泰品牌介紹與飯店的奢華設計精品定位歸入奢華。"
+        },
+        {
+          "id": "LHI-BRD-00396",
+          "name": "華泰瑞苑 Gloria Manor",
+          "tier": "歷史建築度假旅宿",
+          "category": "premium",
+          "originalSegment": "Heritage resorts",
+          "description": "華泰瑞苑座落於墾丁國家公園內，前身曾是林務局建築與總統行館。白色建築面向山海，團隊也與在地居民和生態工作室合作，帶旅客走出旅館認識恆春半島。",
+          "source": "https://ghg.com.tw/",
+          "aliases": [
+            "華泰瑞苑墾丁賓館",
+            "墾丁賓館",
+            "Gloria Manor Kenting"
+          ],
+          "countryCode": "TW",
+          "country": "台灣",
+          "categorySource": "https://www.marriott.com/en-us/hotels/khhgm-gloria-manor-a-member-of-design-hotels/overview/",
+          "categoryBasis": "依歷史行館改建、餐飲及在地深度體驗歸入高階高端。",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "Upper Upscale",
+          "accommodationType": "精品度假飯店、歷史建築、自然旅宿",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.marriott.com/en-us/hotels/khhgm-gloria-manor-a-member-of-design-hotels/overview/",
+          "positioningSupportingSources": [
+            "https://ghg.com.tw/",
+            "https://www.ghg.com.tw/pdf/GHG_Introduction.pdf#page=1"
+          ],
+          "officialSegmentSource": "https://ghg.com.tw/",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "結合歷史建築與生態體驗的度假旅館",
+          "officialDevelopmentSegmentSource": "https://www.marriott.com/en-us/hotels/khhgm-gloria-manor-a-member-of-design-hotels/overview/",
+          "editorialMarketTier": "Upper Upscale",
+          "editorialMarketEvidence": "依歷史行館改建、餐飲及在地深度體驗歸入高階高端。"
+        },
+        {
+          "id": "LHI-BRD-00397",
+          "name": "華泰瑞舍 Gloria Residence",
+          "tier": "公寓式酒店",
+          "category": "luxury",
+          "originalSegment": "Serviced apartments",
+          "description": "華泰瑞舍位於台北中山區，把廚房、家電與洗脫烘設備放進旅居空間。長住旅客或家庭能自行料理與洗衣，也能從住處步行前往商圈、傳統街市和巷弄餐館。",
+          "source": "https://www.gloriaresidence.com/",
+          "aliases": [
+            "華泰瑞舍",
+            "Gloria Residence Taipei"
+          ],
+          "countryCode": "TW",
+          "country": "台灣",
+          "categorySource": "https://www.ghg.com.tw/pdf/GHG_Introduction.pdf#page=4",
+          "categoryBasis": "華泰集團英文簡介以 luxury serviced apartment 描述產品，本站依此歸入奢華。",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "Luxury",
+          "accommodationType": "公寓式飯店、酒店式公寓、長住型飯店、自助式公寓",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.ghg.com.tw/pdf/GHG_Introduction.pdf#page=4",
+          "positioningSupportingSources": [
+            "https://www.gloriaresidence.com/",
+            "https://ghg.com.tw/"
+          ],
+          "officialSegmentSource": "https://www.gloriaresidence.com/",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "結合奢華酒店式公寓與飯店服務",
+          "officialDevelopmentSegmentSource": "https://www.ghg.com.tw/pdf/GHG_Introduction.pdf#page=4",
+          "editorialMarketTier": "Luxury",
+          "editorialMarketEvidence": "華泰集團英文簡介以 luxury serviced apartment 描述產品，本站依此歸入奢華。"
+        }
+      ],
+      "history": [
+        {
+          "year": 1972,
+          "type": "founding",
+          "description": "創辦人從鐵工廠起家，在台北創設華泰大飯店。",
+          "source": "https://ghg.com.tw/"
+        },
+        {
+          "year": 2015,
+          "type": "brand_launch",
+          "description": "賦樂旅居在台北東區開幕，以設計與藝術收藏為主題。",
+          "source": "https://howlife.cna.com.tw/life/20150924s001.aspx"
+        }
+      ],
+      "aliases": [
+        "華泰飯店集團",
+        "華泰集團",
+        "GHG"
+      ],
+      "subgroups": [
+        {
+          "id": "LHI-SUB-TW-GLORIA-DESIGN",
+          "name": "Design Hotels 成員飯店",
+          "relationship": "partnership",
+          "description": "賦樂旅居及華泰瑞苑均加入 Design Hotels。兩館保留華泰的品牌識別，透過國際設計飯店網絡拓展客源。",
+          "brandIds": [
+            "LHI-BRD-00137"
+          ],
+          "source": "https://www.marriott.com/en-us/hotels/khhgm-gloria-manor-a-member-of-design-hotels/overview/",
+          "countryCode": null
+        }
+      ]
+    },
+    {
+      "id": "LHI-GRP-00085",
+      "name": "Grand Hilai Hotels & Resorts",
+      "zh": "漢來飯店事業群",
+      "country": "台灣",
+      "countryCode": "TW",
+      "description": "漢來從高雄港灣的城市飯店出發，整合客房、餐飲與宴會服務，並在高雄館內發展自助入住的社交旅店。台北據點位於南港經貿園區，服務會展與城市旅行客群。度假版圖則延伸至日月潭，漢來日月行館以全館湖景、客房溫泉與遊湖行程為特色。",
+      "source": "https://taipei.grand-hilai.com.tw/about/info/",
+      "brands": [
+        {
+          "id": "LHI-BRD-00398",
+          "name": "漢來大飯店 Grand Hilai",
+          "tier": "完整服務型飯店",
+          "category": "premium",
+          "originalSegment": "Full-service hotel",
+          "description": "漢來大飯店以大型都市飯店為主，高雄館以新古典建築、藝術收藏與港灣景色見長，台北館則結合南港的商務會展需求與基隆河景。兩地都提供多元餐飲、宴會和休閒設施。",
+          "source": "https://taipei.grand-hilai.com.tw/about/info/",
+          "aliases": [
+            "Grand Hi-Lai Hotel",
+            "Grand Hi Lai",
+            "Grand Hilai Taipei",
+            "台北漢來大飯店",
+            "高雄漢來大飯店",
+            "漢來大酒店"
+          ],
+          "countryCode": "TW",
+          "country": "台灣",
+          "categorySource": "https://www.grand-hilai.com/",
+          "categoryBasis": "依都市完整服務、餐飲宴會與會展規模歸入高階高端。星級資料限高雄館。",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "Upper Upscale",
+          "accommodationType": "完整服務型都市飯店、都市商務、藝術文化",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.grand-hilai.com/",
+          "positioningSupportingSources": [
+            "https://taipei.grand-hilai.com.tw/about/info/",
+            "https://www.grand-hilai.com/milestones/",
+            "https://www.cna.com.tw/news/afe/202310060249.aspx",
+            "https://www.grand-hilai.com/join/"
+          ],
+          "officialSegmentSource": "https://taipei.grand-hilai.com.tw/about/info/",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "結合商務、宴會與休閒的城市大飯店",
+          "officialDevelopmentSegmentSource": "https://www.grand-hilai.com/",
+          "editorialMarketTier": "Upper Upscale",
+          "editorialMarketEvidence": "依都市完整服務、餐飲宴會與會展規模歸入高階高端。星級資料限高雄館。",
+          "officialStarPositioning": "高雄館獲五星級評鑑（2023 年）"
+        },
+        {
+          "id": "LHI-BRD-00399",
+          "name": "漢來逸居 Hilai EZ Stay",
+          "tier": "智慧社交旅店",
+          "category": "midscale",
+          "originalSegment": "Smart social hotels",
+          "description": "漢來逸居設在高雄漢來大飯店內，旅客可透過自助設備辦理入住與退房。除了獨立客房，也有方便休息和交流的公共空間，適合偏好簡便流程與自主安排的城市旅客。",
+          "source": "https://www.grand-hilai.com/ezstay/?page_id=312",
+          "aliases": [
+            "漢來逸居",
+            "Hilai EZ Stay",
+            "Hi-Lai EZ Stay",
+            "Hilai EZStay"
+          ],
+          "countryCode": "TW",
+          "country": "台灣",
+          "categorySource": "https://www.grand-hilai.com/ezstay/?page_id=312",
+          "categoryBasis": "按自助報到、社交空間與精簡服務歸入中高階，與主館分列。",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "Upper Midscale",
+          "accommodationType": "精簡服務、生活風格、都市飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.grand-hilai.com/ezstay/?page_id=312",
+          "positioningSupportingSources": [
+            "https://www.grand-hilai.com/floor/"
+          ],
+          "officialSegmentSource": "https://www.grand-hilai.com/ezstay/?page_id=312",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "智慧自助與社交空間",
+          "officialDevelopmentSegmentSource": "https://www.grand-hilai.com/ezstay/?page_id=312",
+          "editorialMarketTier": "Upper Midscale",
+          "editorialMarketEvidence": "按自助報到、社交空間與精簡服務歸入中高階，與主館分列。"
+        }
+      ],
+      "history": [
+        {
+          "year": 1995,
+          "type": "brand_launch",
+          "description": "高雄漢來大飯店正式營運。",
+          "source": "https://www.grand-hilai.com/"
+        },
+        {
+          "year": 2018,
+          "type": "brand_launch",
+          "description": "推出漢來逸居，導入自助入住和共享交誼空間。",
+          "source": "https://www.grand-hilai.com/ezstay/?page_id=312"
+        },
+        {
+          "year": 2023,
+          "type": "expansion",
+          "description": "漢來大飯店進駐台北南港經貿園區。",
+          "source": "https://www.cna.com.tw/news/afe/202310060249.aspx"
+        },
+        {
+          "year": 2024,
+          "type": "expansion",
+          "description": "漢來日月行館於 11 月試營運，在日月潭提供 93 間湖景客房。",
+          "source": "https://sunmoonlake.grand-hilai.com.tw/news-detail/media/"
+        }
+      ],
+      "aliases": [
+        "漢來國際飯店",
+        "漢來國際飯店股份有限公司",
+        "漢來集團",
+        "漢來大飯店集團",
+        "Grand Hi-Lai",
+        "Hilai Hotel Group",
+        "Grand Hilai Sun Moon Lake"
+      ]
     }
   ],
   "alliances": [
