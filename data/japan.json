@@ -498,7 +498,15 @@
     "risk": "",
     "checked": "2026-12-17",
     "adminDivision1": "北海道",
-    "formerName": "Kasara Niseko Village Townhouse"
+    "formerName": "Kasara Niseko Village Townhouse",
+    "ownerReview": {
+      "continuity": "same",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.ytlhotels.com/hotels-and-resorts/",
+        "https://www.ytl.com/wp-content/uploads/ytles/sites/5/files/annual-report/YTL_Corporation_Berhad_Annual_Report_2026.pdf#page=42"
+      ]
+    }
   },
   {
     "row": [
@@ -821,7 +829,14 @@
     "risk": "",
     "checked": "2026-12-17",
     "adminDivision1": "神奈川縣",
-    "formerName": "Yokohama Royal Park Hotel"
+    "formerName": "Yokohama Royal Park Hotel",
+    "ownerReview": {
+      "continuity": "same",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.mec.co.jp/news/detail/2025/03/31_mec250331_yrph"
+      ]
+    }
   },
   {
     "row": [

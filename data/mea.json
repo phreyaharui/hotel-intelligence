@@ -118,7 +118,15 @@
     "formerName": "Al Zorah Beach Resort",
     "previousNames": [
       "The Oberoi Beach Resort, Al Zorah"
-    ]
+    ],
+    "ownerReview": {
+      "continuity": "same",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.businesstraveller.com/business-travel/al-zorah-beach-resort-to-open-this-month-in-ajman-uae/",
+        "https://press.fourseasons.com/content/fourseasons_pressroom/printView.html?pageToPrint=%2Fcontent%2Ffourseasons_pressroom%2Fen%2Fnews%2Fcorporate%2F2025%2Fnew_four_seasons_in__349271810"
+      ]
+    }
   },
   {
     "row": [
@@ -560,7 +568,7 @@
       "2027",
       "7 月 · 修復重開",
       "https://press.mandarinoriental.com/mo-luxor-aswan-nile-cruise/?lang=eng",
-      "品牌轉換"
+      "改裝重開"
     ],
     "official": true,
     "profile": "",
@@ -574,7 +582,15 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "盧克索省",
-    "formerName": "Sofitel Winter Palace Luxor"
+    "formerName": "Sofitel Winter Palace Luxor",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://talaatmoustafa.com/upload/Executive%20managment%20report%20for%20the%20financial%20year%20ended%2031%20December%202025.pdf#page=8",
+        "https://press.mandarinoriental.com/mo-luxor-aswan-nile-cruise/?lang=eng"
+      ]
+    }
   },
   {
     "row": [
@@ -585,7 +601,7 @@
       "2027",
       "7 月 · 全館翻修目標",
       "https://press.mandarinoriental.com/mo-luxor-aswan-nile-cruise/?lang=eng",
-      "品牌轉換"
+      ""
     ],
     "official": true,
     "profile": "",
@@ -599,7 +615,15 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "阿斯旺省",
-    "formerName": "Sofitel Legend Old Cataract Aswan"
+    "formerName": "Sofitel Legend Old Cataract Aswan",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://talaatmoustafa.com/upload/Executive%20managment%20report%20for%20the%20financial%20year%20ended%2031%20December%202025.pdf#page=8",
+        "https://press.mandarinoriental.com/mo-luxor-aswan-nile-cruise/?lang=eng"
+      ]
+    }
   },
   {
     "row": [

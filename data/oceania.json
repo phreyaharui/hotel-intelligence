@@ -58,7 +58,15 @@
     "previousNames": [
       "Palazzo Versace Gold Coast",
       "Imperial Hotel Gold Coast"
-    ]
+    ],
+    "ownerReview": {
+      "continuity": "same",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://stories.hilton.com/releases/lxr-hotels-resorts-debuts-in-australia-new-signing-in-south-east-queensland",
+        "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027"
+      ]
+    }
   },
   {
     "row": [
@@ -69,7 +77,7 @@
       "2027",
       "240 間 · 季度待確認",
       "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
-      "品牌轉換"
+      ""
     ],
     "official": true,
     "profile": "",
@@ -87,15 +95,23 @@
         "https://www.marriott.com/meeting-event-hotels/group-reservations/anzp-meetings"
       ]
     ],
-    "progress": "原 Noah’s Hotel 後由 Rydges 營運，地震後整修改掛喜來登。萬豪 12 月新聞稿列第 3 季，會議名錄仍列第 4 季。",
+    "progress": "原 Noah’s Hotel 後由 Rydges 營運，震後重建，預計以喜來登品牌迎賓。萬豪 12 月新聞稿列第 3 季，會議名錄仍列第 4 季。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "adminDivision1": "坎特伯里大區",
     "formerName": "Rydges Christchurch",
     "previousNames": [
       "Noah's Hotel",
       "Noah’s Hotel"
-    ]
+    ],
+    "ownerReview": {
+      "continuity": "unverified",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://hotelmagazine.co.nz/2019/04/30/court-clears-christchurch-development/",
+        "https://mainlandcapital.co.nz/sheraton-christchurch/"
+      ]
+    }
   },
   {
     "row": [
@@ -132,7 +148,15 @@
     "risk": "DELAYED",
     "checked": "2026-12-16",
     "adminDivision1": "新南威爾斯州",
-    "formerName": "Emirates One&Only Wolgan Valley"
+    "formerName": "Emirates One&Only Wolgan Valley",
+    "ownerReview": {
+      "continuity": "same",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://abr.business.gov.au/ABN/View?id=26113608414",
+        "https://www.emirates.com/media-centre/emirates-and-marriott-international-to-bring-first-ever-ritz-carlton-lodge-globally-to-australias-wolgan-valley/"
+      ]
+    }
   },
   {
     "row": [
@@ -143,7 +167,7 @@
       "TBA",
       "2027 年底或 2028 年初",
       "https://www.marriott.com/meeting-event-hotels/group-reservations/anzp-meetings",
-      "品牌轉換"
+      "改裝重開"
     ],
     "official": true,
     "profile": "",
@@ -164,7 +188,15 @@
     "formerName": "Club Med Lindeman Island",
     "previousNames": [
       "Le Méridien Lindeman Island"
-    ]
+    ],
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.statedevelopment.qld.gov.au/__data/assets/pdf_file/0020/106463/session-three-lindeman-island-presentation.pdf#page=3",
+        "https://laviehotels.com/a-queensland-icon-reimagined-lindeman-island-returns/"
+      ]
+    }
   },
   {
     "row": [
@@ -217,7 +249,15 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "背風群島",
-    "formerName": "InterContinental Bora Bora Resort & Thalasso Spa"
+    "formerName": "InterContinental Bora Bora Resort & Thalasso Spa",
+    "ownerReview": {
+      "continuity": "same",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://pacificbeachcomber.com/wp-content/uploads/2022/07/PBSC-Sustainability-ESG-Report-2022.pdf#page=9",
+        "https://www.ihgplc.com/en/news-and-media/news-releases/2026/regent-hotels-and-resorts-to-debut-in-french-polynesia-with-signing-of-regent-bora-bora"
+      ]
+    }
   },
   {
     "row": [
@@ -286,7 +326,15 @@
     "previousNames": [
       "The Westin Fiji Golf Resort & Spa",
       "The Westin Denarau Island Resort & Spa, Fiji"
-    ]
+    ],
+    "ownerReview": {
+      "continuity": "same",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://myfnpf.com.fj/hotel-properties/",
+        "https://fhta.com.fj/jw-marriott-to-debut-in-fiji-through-conversion-of-westin-denarau/"
+      ]
+    }
   },
   {
     "row": [
@@ -526,7 +574,7 @@
       "2027",
       "第 1 季 · 170 間",
       "https://www.ihg.com/kimptonhotels/hotels/us/en/adelaide/adlmf/hoteldetail",
-      "品牌轉換"
+      "改裝重開"
     ],
     "official": true,
     "adminDivision1": "南澳州",
@@ -540,7 +588,15 @@
     ],
     "checked": "2026-12-16",
     "risk": "",
-    "formerName": "The Mayfair Hotel Adelaide"
+    "formerName": "The Mayfair Hotel Adelaide",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://announcements.asx.com.au/asxpdf/20260224/pdf/06wn31z715b1fb.pdf#page=27",
+        "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-and-ark-capital-unveil-kimpton-mayfair-adelaide"
+      ]
+    }
   },
   {
     "row": [

@@ -8,7 +8,7 @@
       "2027",
       "年底 · 約 140 間",
       "https://press.fourseasons.com/news-releases/2025/new-four-seasons-in-berlin/?c=t",
-      "品牌轉換"
+      "改裝重開"
     ],
     "official": true,
     "profile": "",
@@ -16,13 +16,25 @@
       [
         "四季開幕名錄",
         "https://www.fourseasons.com/newopenings/"
+      ],
+      [
+        "交易紀錄",
+        "https://zia-deutschland.de/fileadmin/zia/ZIA-Publikationen/Fr%C3%BChjahrsgutachten/2025/Fruehjahrsgutachten-2025__1_.pdf#page=155"
       ]
     ],
-    "progress": "四季將接手柏林米特區的 Hotel de Rome，保留歷史外牆並整修客房，預計 2027 年底換牌。",
+    "progress": "Gruppo Statuto 收購 Hotel de Rome 後與四季合作，將保留歷史外牆並整修客房，預計 2027 年底開幕。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "adminDivision1": "柏林邦",
-    "formerName": "Hotel de Rome, a Rocco Forte Hotel"
+    "formerName": "Hotel de Rome, a Rocco Forte Hotel",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://zia-deutschland.de/fileadmin/zia/ZIA-Publikationen/Fr%C3%BChjahrsgutachten/2025/Fruehjahrsgutachten-2025__1_.pdf#page=155",
+        "https://press.fourseasons.com/news-releases/2025/new-four-seasons-in-berlin/?c=t"
+      ]
+    }
   },
   {
     "row": [
@@ -33,7 +45,7 @@
       "2027",
       "夏季 · 75 間",
       "https://press.fourseasons.com/gstaad/hotel-news/2026/the-park-gstaad-general-manager-reto-moser/",
-      "品牌轉換"
+      ""
     ],
     "official": true,
     "profile": "",
@@ -47,7 +59,15 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "伯恩州",
-    "formerName": "Park Gstaad"
+    "formerName": "Park Gstaad",
+    "ownerReview": {
+      "continuity": "unverified",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://press.fourseasons.com/news-releases/2025/new-four-seasons-in-gstaad/?c=t",
+        "https://gstaadconfidential.com/premium/park-gstaad-sold-to-greek-shipowner-george-procopiou"
+      ]
+    }
   },
   {
     "row": [
@@ -82,7 +102,7 @@
       "2028",
       "年中",
       "https://www.fourseasons.com/newopenings/",
-      "品牌轉換"
+      "改裝重開"
     ],
     "official": true,
     "profile": "",
@@ -100,7 +120,15 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "伯羅奔尼撒大區",
-    "formerName": "AKS Hinitsa Bay Hotel"
+    "formerName": "AKS Hinitsa Bay Hotel",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.ekathimerini.com/multimedia/images/1218800/investors-flock-to-porto-heli-buying-businesses-and-land/",
+        "https://press.fourseasons.com/news-releases/2024/new-four-seasons-in-porto-heli/"
+      ]
+    }
   },
   {
     "row": [
@@ -276,7 +304,7 @@
       "2027",
       "84 間",
       "https://www.raffles.com/opening-soon/",
-      "品牌轉換"
+      "改裝重開"
     ],
     "official": true,
     "profile": "",
@@ -290,7 +318,15 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "倫巴底大區",
-    "formerName": "Grand Hotel Imperiale"
+    "formerName": "Grand Hotel Imperiale",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.klgates.com/KL-Gates-Advises-Zetland-Capital-Partners-in-Acquisition-of-Minority-Stake-of-The-Grand-Hotel-Imperiale-Resort-Spa-in-Como-3-24-2025",
+        "https://press.accor.com/raffles-hotels-amp-resorts-to-debut-an-enchanted-resort-on-the-shores-of-lake-como/?lang=eng"
+      ]
+    }
   },
   {
     "row": [
@@ -339,7 +375,15 @@
     "checked": "2026-12-16",
     "adminDivision1": "克里特大區",
     "formerName": "Blue Palace",
-    "bookingStatus": "瑰麗於 2026 年 12 月 1 日宣布開放預訂 2027 年夏季住宿。"
+    "bookingStatus": "瑰麗於 2026 年 12 月 1 日宣布開放預訂 2027 年夏季住宿。",
+    "ownerReview": {
+      "continuity": "same",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://phaea.com/wp-content/uploads/2025/02/PHAEA-Sustainability-Report-2023.pdf#page=8",
+        "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/rosewood-hotels-and-resorts-embraces-mediterranean-living-with-the/"
+      ]
+    }
   },
   {
     "row": [
@@ -401,7 +445,7 @@
       "2027",
       "3 月 · 60 間",
       "https://www.aghotels.it/",
-      "品牌轉換"
+      ""
     ],
     "official": true,
     "profile": "",
@@ -426,7 +470,15 @@
     "previousNames": [
       "Masseria Furnirussi"
     ],
-    "formerName": "Furnirussi Tenuta"
+    "formerName": "Furnirussi Tenuta",
+    "ownerReview": {
+      "continuity": "unverified",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.aggroupitaly.it/news-press/masseria-furnirussi-emblems-collection",
+        "https://press.accor.com/emblems-collection-expands-in-italy-with-three-new-properties/?lang=eng"
+      ]
+    }
   },
   {
     "row": [
@@ -468,7 +520,7 @@
       "2027",
       "3 月 · 營運方目標",
       "https://www.aghotels.it/",
-      "品牌轉換"
+      ""
     ],
     "official": true,
     "profile": "",
@@ -497,7 +549,15 @@
     "previousNames": [
       "Relais San Clemente"
     ],
-    "formerName": "Relais San Clemente"
+    "formerName": "Relais San Clemente",
+    "ownerReview": {
+      "continuity": "unverified",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.aghotels.it/it/news-press/relais-san-clemente-emblems-collection",
+        "https://press.accor.com/emblems-collection-expands-in-italy-with-three-new-properties/?lang=eng"
+      ]
+    }
   },
   {
     "row": [
@@ -508,7 +568,7 @@
       "2028",
       "年初 · 翻新重開",
       "https://www.grandesetapes.com/chateau-hotel-isenbourg-alsace/",
-      "品牌轉換"
+      "改裝重開"
     ],
     "official": true,
     "profile": "",
@@ -518,11 +578,19 @@
         "https://lessources.tailormaag.com/fr/magazine/sur-la-route-des-vins-dalsace"
       ]
     ],
-    "progress": "原城堡飯店公布 2028 年初復業。Les Sources 早期介紹曾列 2027 年，換牌後的確切開幕日待定。",
+    "progress": "城堡飯店預告 2028 年初復業。Les Sources 早期介紹曾列 2027 年，確切開幕日待定。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "adminDivision1": "大東部大區",
-    "formerName": "Château d’Isenbourg & Spa"
+    "formerName": "Château d’Isenbourg & Spa",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.dna.fr/economie/2025/01/16/une-braderie-avant-travaux-au-chateau-d-isenbourg",
+        "https://www.grandesetapes.com/chateau-hotel-isenbourg-alsace/"
+      ]
+    }
   },
   {
     "row": [
@@ -666,7 +734,7 @@
       "2027",
       "月份待定",
       "https://press.mandarinoriental.com/rome-cortina-gm-appointment/?lang=eng",
-      "品牌轉換"
+      "改裝重開"
     ],
     "official": true,
     "profile": "",
@@ -680,7 +748,15 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "威尼托大區",
-    "formerName": "Hotel Cristallo"
+    "formerName": "Hotel Cristallo",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.hvs.com/article/9479-in-focus-cortina-dampezzo-italy",
+        "https://press.mandarinoriental.com/mandarin-oriental-announces-its-first-mountain-resort-in-cortina-italy/?lang=eng"
+      ]
+    }
   },
   {
     "row": [
@@ -733,7 +809,15 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "英格蘭",
-    "formerName": "Dukes London"
+    "formerName": "Dukes London",
+    "ownerReview": {
+      "continuity": "same",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.seventides.com/blog/seven-tides-celebrates-two-decades-of-quality-real-estate-development/amp/",
+        "https://media.minorhotels.com/en-GLO/272679-minor-hotels-to-bring-minor-reserve-collection-to-the-uk-with-reimagining-of-london-s-iconic-dukes/"
+      ]
+    }
   },
   {
     "row": [
@@ -857,7 +941,15 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "皮蘭市鎮",
-    "formerName": "Kempinski Palace Portorož"
+    "formerName": "Kempinski Palace Portorož",
+    "ownerReview": {
+      "continuity": "same",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://mkgroup.rs/en/vesti/mk-group-brings-prestigious-global-brand-minor-hotels-to-croatia-and-slovenia/",
+        "https://www.slovenia.info/en/press-centre/news-of-the-tourism-press-agency/41313-hotel-palace-portoroz-to-become-the-world-s-first-minor-reserve-collection-property"
+      ]
+    }
   },
   {
     "row": [
@@ -886,7 +978,15 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "伊斯特拉縣",
-    "formerName": "Adriatic Istria Resort"
+    "formerName": "Adriatic Istria Resort",
+    "ownerReview": {
+      "continuity": "same",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://mkgroup.rs/en/vesti/mk-group-brings-prestigious-global-brand-minor-hotels-to-croatia-and-slovenia/",
+        "https://www.slovenia.info/en/press-centre/news-of-the-tourism-press-agency/36862-portoroz-s-hotel-palace-to-be-managed-by-minor-hotels"
+      ]
+    }
   },
   {
     "row": [
@@ -986,7 +1086,15 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "薩丁尼亞大區",
-    "formerName": "Hotel Pitrizza"
+    "formerName": "Hotel Pitrizza",
+    "ownerReview": {
+      "continuity": "same",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.jll.com/en-uk/newsroom/jll-has-supported-qatar-investment-authority-qia-on-the-rebran",
+        "https://www.consorziocostasmeralda.com/accordo-tra-smeralda-holding-e-lvmh-per-la-gestione-degli-hotel-pitrizza-e-romazzino/"
+      ]
+    }
   },
   {
     "row": [
@@ -997,7 +1105,7 @@
       "TBA",
       "開幕年待定",
       "https://www.baccarathotels.com/rome",
-      "品牌轉換"
+      "改裝重開"
     ],
     "official": true,
     "profile": "",
@@ -1015,7 +1123,15 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "拉吉歐大區",
-    "formerName": "Hotel Majestic"
+    "formerName": "Hotel Majestic",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.bebeez.it/wp-content/uploads/2022/06/BF1_COM_PRE_2022_06_22_PressRelease_BOSCALT_Majestic_-ENG_EU_v3.pdf#page=1",
+        "https://www.costar.com/article/903661556/baccarat-secures-111-million-financing-for-rome-hotel-conversion"
+      ]
+    }
   },
   {
     "row": [
@@ -1026,7 +1142,7 @@
       "TBA",
       "開幕年待定",
       "https://marriott-international.pressarea.com/en/pressrelease/details/16770",
-      "品牌轉換"
+      "改裝重開"
     ],
     "official": true,
     "profile": "",
@@ -1040,7 +1156,15 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "倫巴底大區",
-    "formerName": "Hotel Grande Bretagne"
+    "formerName": "Hotel Grande Bretagne",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://ancecomo.it/download/185/rassegna-stampa-2018/6478/23-31-luglio-2018.pdf#page=12",
+        "https://marriott-international.pressarea.com/en/pressrelease/details/16770"
+      ]
+    }
   },
   {
     "row": [
@@ -1107,7 +1231,7 @@
       "2027",
       "月份待定",
       "https://www.emblemscollection.com/hotel/hotel-bellevue/",
-      "品牌轉換"
+      "改裝重開"
     ],
     "official": true,
     "profile": "",
@@ -1121,7 +1245,15 @@
     "risk": "DELAYED",
     "checked": "2026-12-16",
     "adminDivision1": "威尼托大區",
-    "formerName": "Hotel Bellevue"
+    "formerName": "Hotel Bellevue",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://prodea.gr/strapi/uploads/Prodea_INVEL_Press_Release_Cortina_ef528d0f24.pdf#page=1",
+        "https://press.accor.com/accor-invel-real-estate-and-prodea-investments-announce-the-signing-of-hotel-bellevue-cortina-dampezzo-emblems-collection/?lang=eng"
+      ]
+    }
   },
   {
     "row": [
@@ -1132,7 +1264,7 @@
       "TBA",
       "開幕年待定",
       "https://www.ihgplc.com/en/news-and-media/news-releases/2024/six-senses-introduces-two-new-gemstones-into-the-brand-prestigious-italian-collection",
-      "品牌轉換"
+      "改裝重開"
     ],
     "official": true,
     "profile": "",
@@ -1150,7 +1282,15 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "倫巴底大區",
-    "formerName": "Grand Hotel Cadenabbia"
+    "formerName": "Grand Hotel Cadenabbia",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://como.aci.it/IMG/UserFiles/Files/LaProvincia%2005.12.2024%20-%20Colonnine%20Valle%20Intelvi.pdf#page=1",
+        "https://www.ihgplc.com/en/news-and-media/news-releases/2024/six-senses-introduces-two-new-gemstones-into-the-brand-prestigious-italian-collection"
+      ]
+    }
   },
   {
     "row": [
@@ -1292,7 +1432,15 @@
     "progress": "萬豪原訂 2026 年秋季開幕，倫敦新館名錄已改列 2027 年 3 月。原 The Westbury 翻修後規劃 193 間客房，含 66 間套房。",
     "risk": "",
     "checked": "2026-12-16",
-    "formerName": "The Westbury Mayfair"
+    "formerName": "The Westbury Mayfair",
+    "ownerReview": {
+      "continuity": "same",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://assets.publishing.service.gov.uk/media/60251e27e90e0705566713b9/Mr_A_Williams_v_The_Westbury_Hotel_Limited_-_Judgment.pdf#page=4",
+        "https://briggsandforrester.co.uk/briggs-forrester-living-undertaking-works-to-luxury-5-westbury-mayfair-hotel-london/"
+      ]
+    }
   },
   {
     "row": [
@@ -1322,7 +1470,7 @@
       "2027",
       "年底",
       "https://www.montecarlosbm-corporate.com/brands/hotels/",
-      "品牌轉換"
+      "改裝重開"
     ],
     "adminDivision1": "奧弗涅-隆河-阿爾卑斯大區",
     "official": true,
@@ -1336,7 +1484,15 @@
     "progress": "Monte-Carlo SBM 規劃將原 Palace des Neiges 改為五星級飯店，地點位於 Courchevel 1850 的 Jardin Alpin。",
     "risk": "",
     "checked": "2026-12-16",
-    "formerName": "Palace des Neiges"
+    "formerName": "Palace des Neiges",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.montecarlosbm-corporate.com/wp-content/uploads/2025/08/sbm_societe_des_bains_de_mer_bdc2025_en_vmel.pdf#page=28",
+        "https://www.montecarlosbm-corporate.com/wp-content/uploads/2025/11/20250930_rapport-financier-semestriel_vdef.pdf#page=14"
+      ]
+    }
   },
   {
     "row": [
@@ -1345,9 +1501,9 @@
       "布拉格",
       "Kempinski",
       "2027",
-      "春季 · 翻新換牌",
+      "春季",
       "https://www.augustinehotelprague.com/en",
-      "品牌轉換"
+      "改裝重開"
     ],
     "adminDivision1": "布拉格",
     "official": true,
@@ -1358,17 +1514,29 @@
         "https://www.travelweekly.com/world-of-luxury/kempinski-purchases-augustine-hotel-prague"
       ],
       [
-        "最新人事與換牌消息",
+        "最新人事與開幕消息",
         "https://www.hospitalityandcateringnews.com/2026/12/kempinski-the-augustine-prague-announces-two-senior-appointments-ahead-of-spring-2027-opening/"
+      ],
+      [
+        "收購公告",
+        "https://www.kempinski.com/en/press-room/kempinski-group-announces-the-acquisition-of-augustine-hotel-prague"
       ]
     ],
-    "progress": "飯店公告將自 2027 年 1 月 3 日起暫停營業整修，預計春季以凱賓斯基品牌重開。此前曾隸屬萬豪豪華精選。",
+    "progress": "凱賓斯基已收購 Augustine。原館曾加入萬豪豪華精選，預計自 2027 年 1 月 3 日起停業整修，於春季重新開幕。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "previousNames": [
       "Kempinski The Augustine Prague"
     ],
-    "formerName": "Augustine Hotel, Prague"
+    "formerName": "Augustine Hotel, Prague",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.kempinski.com/en/press-room/kempinski-group-announces-the-acquisition-of-augustine-hotel-prague",
+        "https://www.augustinehotelprague.com/en"
+      ]
+    }
   },
   {
     "row": [
@@ -1550,7 +1718,7 @@
       "2028",
       "143 間",
       "https://press.mandarinoriental.com/mandarin-oriental-announces-a-new-project-in-budapest-hungary",
-      "品牌轉換"
+      "改裝重開"
     ],
     "adminDivision1": "布達佩斯",
     "official": true,
@@ -1564,7 +1732,15 @@
     "progress": "文華東方公告現列 2028 年，較業主早期時程晚一年。原 Gellért Hotel 將保留新藝術風格的建築特色。",
     "risk": "",
     "checked": "2026-12-16",
-    "formerName": "Gellért Hotel"
+    "formerName": "Gellért Hotel",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://eurobuildcee.com/en/news/33059-hotel-gellert-changes-hands",
+        "https://press.mandarinoriental.com/mandarin-oriental-announces-a-new-project-in-budapest-hungary"
+      ]
+    }
   },
   {
     "official": true,
@@ -1586,10 +1762,18 @@
       "2028",
       "約 60 間，另有 1 棟度假別墅",
       "https://www.sixsenses.com/en/new-openings/porto-heli/",
-      "品牌轉換"
+      ""
     ],
     "adminDivision1": "伯羅奔尼撒大區",
-    "formerName": "Costa Perla Hotel"
+    "formerName": "Costa Perla Hotel",
+    "ownerReview": {
+      "continuity": "unverified",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.ppel.gov.gr/wp-content/uploads/2024/09/COSTA-PERLA-%CE%91%CE%9D%CE%91%CE%9A.-%CE%91%CE%91.pdf#page=1",
+        "https://ekter.gr/en/signing-of-the-second-amending-agreement-for-the-project-infinity-six-senses-porto-heli/"
+      ]
+    }
   },
   {
     "official": true,
@@ -1665,13 +1849,21 @@
       "Flims",
       "Curio Collection",
       "2027",
-      "5 月 · 翻新換牌",
+      "5 月",
       "https://www.hilton.com/en/hotels/zrhwfqq-waldhaus-flims-grand-resort-and-spa/hotel-location/",
-      "品牌轉換"
+      "改裝重開"
     ],
     "adminDivision1": "格勞賓登州",
     "formerName": "Waldhaus Flims Wellness Resort & Spa",
-    "bookingStatus": "希爾頓官網尚未開放預訂。"
+    "bookingStatus": "希爾頓官網尚未開放預訂。",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.schweizerhof-flims.ch/fileadmin/user_upload/PDFs/Hotel_Allgemein/Congedi-Laax-Winter-web-Doppelseiten-Wi-2024-25.pdf#page=12",
+        "https://waldhaus-flims.ch/"
+      ]
+    }
   },
   {
     "official": true,
@@ -1771,12 +1963,20 @@
       "巴塞隆納",
       "Kaya Palazzo",
       "2028",
-      "1 月 1 日 · 換牌",
+      "1 月 1 日",
       "https://www.kayapalazzohotels.com/kaya-palazzo-hotel-barcelona/",
-      "品牌轉換"
+      ""
     ],
     "adminDivision1": "加泰隆尼亞自治區",
-    "formerName": "ME Barcelona"
+    "formerName": "ME Barcelona",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.colliers.com/-/media/files/emea/spain/2026/colliers_sp_hoteles_2026_q3_snapshot_es.ashx?sc_lang=es-es#page=7",
+        "https://www.kayapalazzohotels.com/kaya-palazzo-hotel-barcelona/"
+      ]
+    }
   },
   {
     "official": true,
@@ -1967,7 +2167,7 @@
       "2027",
       "第 2 季 · 45 間",
       "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-accelerates-expansion-in-france-with-six-signings-in-key-growth-market",
-      "品牌轉換"
+      ""
     ],
     "official": true,
     "profile": "",
@@ -1990,7 +2190,15 @@
       "Hotel Paris Triomphe",
       "Maison Triomphe Paris",
       "Le Triomphe Paris Résidence & Spa"
-    ]
+    ],
+    "ownerReview": {
+      "continuity": "unverified",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.letriompheparis.com/du-mode-paris-au-triomphe-paris-residence-spa/",
+        "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-accelerates-expansion-in-france-with-six-signings-in-key-growth-market"
+      ]
+    }
   },
   {
     "row": [
@@ -2082,7 +2290,7 @@
       "2027",
       "夏季 · 65 間",
       "https://www.roccofortehotels.com/hotels-and-resorts/costa-smeralda-sardinia/",
-      "品牌轉換"
+      "改裝重開"
     ],
     "official": true,
     "profile": "",
@@ -2104,7 +2312,15 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "薩丁尼亞大區",
-    "formerName": "Hotel Le Palme"
+    "formerName": "Hotel Le Palme",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://press.roccofortehotels.com/sixth-street-and-rocco-forte-hotels-announce-a-new-hotel-in-porto-cervo-sardinia/?lang=en",
+        "https://www.roccofortehotels.com/hotels-and-resorts/costa-smeralda-sardinia/"
+      ]
+    }
   },
   {
     "row": [
@@ -2139,7 +2355,7 @@
       "TBA",
       "開幕年待定",
       "https://www.rosewoodhotels.com/en/hotel-bauer-venice",
-      "品牌轉換"
+      "改裝重開"
     ],
     "official": true,
     "profile": "",
@@ -2157,7 +2373,15 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "威尼托大區",
-    "formerName": "Hotel Bauer"
+    "formerName": "Hotel Bauer",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://moharihospitality.com/2024/11/20/mohari-hospitality-acquires-venices-iconic-bauer-hotel/",
+        "https://www.rosewoodhotels.com/en/hotel-bauer-venice"
+      ]
+    }
   },
   {
     "row": [
@@ -2223,7 +2447,7 @@
       "2027",
       "39 棟木屋與 15 間客房",
       "https://www.emblemscollection.com/hotel/elatos-resort/",
-      "品牌轉換"
+      "改裝重開"
     ],
     "official": true,
     "profile": "",
@@ -2237,7 +2461,15 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "中希臘大區",
-    "formerName": "Elatos Resort & Health Club"
+    "formerName": "Elatos Resort & Health Club",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://tornosnews.gr/en/businesses/hotels/50756-lampsa-agreement-with-accor-for-the-management-of-elatos-resort-in-fokida.html",
+        "https://www.lampsa.gr/wp-content/uploads/2025/06/lampsa_notes_31.12.2024_en_n.4.pdf#page=231"
+      ]
+    }
   },
   {
     "row": [
@@ -2266,7 +2498,15 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "伯羅奔尼撒大區",
-    "formerName": "Nikki Beach Resort & Spa Porto Heli"
+    "formerName": "Nikki Beach Resort & Spa Porto Heli",
+    "ownerReview": {
+      "continuity": "same",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://mhvgroup.com/wp-content/uploads/2025/04/2024-MHV-Signed-Consolidated-Financial-statements.pdf#page=22",
+        "https://press.accor.com/mgallery-collection-expands-further-in-greece-with-a-new-seaside-retreat-in-porto-heli/?lang=eng"
+      ]
+    }
   },
   {
     "row": [
@@ -2305,7 +2545,7 @@
       "2027",
       "春季 · 130 間",
       "https://www.althoffcollection.com/en/althoff-dom-hotel",
-      "品牌轉換"
+      "改裝重開"
     ],
     "official": true,
     "profile": "",
@@ -2319,7 +2559,16 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "北萊茵-西發利亞邦",
-    "formerName": "Dom Hotel Cologne"
+    "formerName": "Dom Hotel Cologne",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.versorgungskammer.de/Portals/1/Media/Dokumente/Mediathek/Der%20Jahresbericht/Jahresbericht%202017.pdf#page=52",
+        "https://www.rundschau-online.de/koeln/koeln-innenstadt/dom-hotel-koeln-zimmer-bereits-hergerichtet-eroeffnung-2025-899469",
+        "https://www.portfolio-institutionell.de/dem-nischendasein-entwachsen/"
+      ]
+    }
   },
   {
     "row": [
@@ -2452,9 +2701,9 @@
       "Muralto, Locarno",
       "Luxury Collection",
       "2027",
-      "6 月 · 換牌重開",
+      "6 月",
       "https://www.marriott.com/en-us/hotels/milgl-grand-hotel-locarno-a-luxury-collection-hotel/overview/",
-      "品牌轉換"
+      "改裝重開"
     ],
     "official": true,
     "profile": "",
@@ -2472,7 +2721,15 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "提契諾州",
-    "formerName": "Grand Hotel Locarno"
+    "formerName": "Grand Hotel Locarno",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.arabella.com/en/arabella-hospitality-se-and-art-family-office-sa-bring-new-splendor-to-the-grand-hotel-locarno/",
+        "https://www.marriott.com/en-us/hotels/milgl-grand-hotel-locarno-a-luxury-collection-hotel/overview/"
+      ]
+    }
   },
   {
     "row": [
@@ -2481,7 +2738,7 @@
       "Marbella",
       "Luxury Collection",
       "2027",
-      "翻修後換牌",
+      "翻修後重開",
       "https://www.prnewswire.com/news-releases/beyond-the-stay-marriott-internationals-luxury-group-envisions-a-new-era-of-luxury-defined-by-belonging-302954875.html",
       "品牌轉換"
     ],
@@ -2501,7 +2758,15 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "安達盧西亞自治區",
-    "formerName": "Hotel Guadalmina"
+    "formerName": "Hotel Guadalmina",
+    "ownerReview": {
+      "continuity": "same",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://gathospitality.es/gat-cierra-su-ciclo-en-guadalmina-habiendo-alcanzado-un-volumen-de-negocio-anual-sostenido-de-mas-de-8-millones-de-euros/",
+        "https://www.surinenglish.com/malaga/marbella-san-pedro/marbella-approves-renovation-two-iconic-hotels-with-20260422154718-nt.html"
+      ]
+    }
   },
   {
     "row": [
@@ -2510,9 +2775,9 @@
       "米蘭",
       "W Hotels",
       "2027",
-      "預計換牌",
+      "月份待定",
       "https://www.prnewswire.com/news-releases/beyond-the-stay-marriott-internationals-luxury-group-envisions-a-new-era-of-luxury-defined-by-belonging-302954875.html",
-      "品牌轉換"
+      "改裝重開"
     ],
     "official": true,
     "profile": "",
@@ -2526,7 +2791,15 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "倫巴底大區",
-    "formerName": "Palazzo Matteotti"
+    "formerName": "Palazzo Matteotti",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://ordingegneri.it/wp-content/uploads/sites/118/2024/07/Articolo_Ing._Arturo_Donadio.pdf#page=1",
+        "https://www.travelquotidiano.com/alberghi/marriott-prosegue-lespansione-w-hotels-in-italia-prossime-tappe-napoli-e-milano-ex-boscolo/tqid-425231"
+      ]
+    }
   },
   {
     "row": [
@@ -2615,15 +2888,15 @@
       "Sant’Alessio Siculo（Taormina 近郊）",
       "Park Hyatt",
       "2028",
-      "換牌重開 · 121 間套房",
+      "121 間套房",
       "https://newsroom.hyatt.com/parkhyattlisbon",
-      "品牌轉換"
+      "改裝重開"
     ],
     "official": true,
     "profile": "",
     "links": [
       [
-        "HVS 換牌資料",
+        "HVS 交易資料",
         "https://www.hvs.com/Print/Taormina-Market-Pulse-2026-From-the-Grand-Tour-Heritage-to-a-Global-Luxury-Destination?id=10377#page=8"
       ],
       [
@@ -2639,6 +2912,14 @@
     "risk": "DELAYED",
     "checked": "2026-12-17",
     "adminDivision1": "西西里大區",
-    "formerName": "Hotel Capo dei Greci"
+    "formerName": "Hotel Capo dei Greci",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.hvs.com/Print/Taormina-Market-Pulse-2026-From-the-Grand-Tour-Heritage-to-a-Global-Luxury-Destination?id=10377#page=8",
+        "https://moharihospitality.com/portfolio/capo-dei-greci/"
+      ]
+    }
   }
 ]

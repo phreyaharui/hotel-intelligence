@@ -27,7 +27,7 @@
       "2027",
       "5月 · 344間",
       "https://www.hilton.com/zh-hant/hotels/tnnsasa-signia-tainan/",
-      "品牌轉換"
+      "改裝重開"
     ],
     "official": true,
     "profile": "",
@@ -47,14 +47,38 @@
       [
         "前身飯店",
         "https://www.taipeitimes.com/News/biz/archives/2020/05/01/2003735579"
+      ],
+      [
+        "前後承租方",
+        "https://www.cna.com.tw/news/ahel/202305260107.aspx"
+      ],
+      [
+        "租賃公告",
+        "https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8550163"
       ]
     ],
-    "progress": "原台南大億麗緻酒店全面翻修後換牌。希爾頓飯店頁預計 2027 年 5 月開幕。",
+    "progress": "原大億麗緻酒店於 2020 年歇業。國泰人壽將原址改租給福泰飯店集團，整修後引進希爾頓世家品牌。希爾頓官網預計 2027 年 5 月開幕。",
     "risk": "",
     "checked": "2026-12-17",
     "adminDivision1": "臺南市",
     "formerName": "Tayih Landis Hotel Tainan",
-    "bookingStatus": "尚未開放訂房"
+    "bookingStatus": "尚未開放訂房",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.cna.com.tw/news/ahel/202305260107.aspx",
+        "https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8550163"
+      ]
+    },
+    "searchAliases": [
+      "台南世家",
+      "台南希爾頓世家酒店",
+      "世家 台南希爾頓酒店",
+      "大億麗緻",
+      "台南大億麗緻酒店",
+      "Signia by Hilton Tainan"
+    ]
   },
   {
     "row": [
@@ -304,7 +328,7 @@
       "花蓮",
       "Vignette Collection",
       "2027",
-      "1月1日 · 品牌轉換",
+      "1 月 1 日",
       "https://www.farglory-hotel.com.tw/news-detail/VC2027/",
       "品牌轉換"
     ],
@@ -314,13 +338,30 @@
       [
         "IHG",
         "https://www.ihg.com/vignettecollection/hotels/us/en/hualien/hunbo/hoteldetail"
+      ],
+      [
+        "加盟公告",
+        "https://www.farglory-hotel.com.tw/news-detail/20261130/"
       ]
     ],
-    "progress": "飯店公告自 2027 年元旦起以洲至奢選品牌迎賓",
+    "progress": "遠雄悅來大飯店加盟洲際酒店集團旗下的洲至奢選，預計 2027 年 1 月 1 日以新品牌迎賓。",
     "risk": "",
     "checked": "2026-12-17",
     "adminDivision1": "花蓮縣",
-    "formerName": "Farglory Hotel Hualien"
+    "formerName": "Farglory Hotel Hualien",
+    "ownerReview": {
+      "continuity": "same",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.farglory-hotel.com.tw/news-detail/20261130/",
+        "https://www.farglory-hotel.com.tw/news-detail/VC2027/"
+      ]
+    },
+    "searchAliases": [
+      "遠雄悅來大飯店",
+      "洲至奢選花蓮遠雄悅來酒店",
+      "花蓮遠雄悅來"
+    ]
   },
   {
     "row": [

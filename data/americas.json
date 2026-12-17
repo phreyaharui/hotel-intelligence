@@ -108,7 +108,7 @@
       "2029",
       "預計開幕",
       "https://www.fourseasons.com/newopenings/",
-      "品牌轉換"
+      "改裝重開"
     ],
     "official": true,
     "profile": "",
@@ -122,7 +122,15 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "里約熱內盧州",
-    "formerName": "Hotel Marina Palace"
+    "formerName": "Hotel Marina Palace",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://prefeitura.rio/cidade/rede-four-seasons-anuncia-sua-primeira-unidade-no-rio-no-leblon-onde-funcionava-o-hotel-marina-palace/",
+        "https://www.fourseasons.com/newopenings/"
+      ]
+    }
   },
   {
     "row": [
@@ -155,9 +163,9 @@
       "溫哥華",
       "Park Hyatt",
       "2027",
-      "預計換牌 · 119 間",
+      "預計完成翻修 · 119 間",
       "https://newsroom.hyatt.com/parkhyattcomporta",
-      "品牌轉換"
+      ""
     ],
     "official": true,
     "profile": "",
@@ -169,13 +177,25 @@
       [
         "過渡品牌",
         "https://newsroom.hyatt.com/hyattvancouver"
+      ],
+      [
+        "收購報導",
+        "https://www.costar.com/article/876977796/shangri-la-vancouver-to-become-hyatt-property-following-sale"
       ]
     ],
-    "progress": "凱悅將換牌列在 2027 年，另公告預計同年完成翻修。飯店前身為溫哥華香格里拉，換牌日尚未公布。",
+    "progress": "Brookfield 旗下公司收購原溫哥華香格里拉後，由凱悅接手營運。凱悅預計於 2027 年完成翻修並以柏悅品牌迎賓，確切日期待定。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "adminDivision1": "卑詩省",
-    "formerName": "Hyatt Vancouver Downtown Alberni"
+    "formerName": "Hyatt Vancouver Downtown Alberni",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.costar.com/article/876977796/shangri-la-vancouver-to-become-hyatt-property-following-sale",
+        "https://newsroom.hyatt.com/hyattvancouver"
+      ]
+    }
   },
   {
     "row": [
@@ -266,9 +286,9 @@
       "Miami Beach",
       "Waldorf Astoria",
       "2027",
-      "冬季 · 換牌",
+      "冬季",
       "https://stories.hilton.com/releases/new-hilton-openings-in-2027",
-      "品牌轉換"
+      "改裝重開"
     ],
     "official": true,
     "profile": "",
@@ -280,13 +300,25 @@
       [
         "前身報導",
         "https://therealdeal.com/miami/2026/07/07/waldorf-astoria-to-take-over-w-south-beach-in-miami-beach/"
+      ],
+      [
+        "收購報導",
+        "https://www.costar.com/article/1481236270/reuben-brothers-acquires-w-south-beach-for-400-million?edition=us"
       ]
     ],
-    "progress": "原 W South Beach 將翻修為 348 間套房的華爾道夫，與邁阿密市中心的新建案分屬兩館。",
+    "progress": "Reuben Brothers 收購 W South Beach 後與希爾頓合作，將原館改為有 348 間套房的華爾道夫。此案與邁阿密市中心的新建案分開追蹤。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "adminDivision1": "佛羅里達州",
-    "formerName": "W South Beach"
+    "formerName": "W South Beach",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.costar.com/article/1481236270/reuben-brothers-acquires-w-south-beach-for-400-million?edition=us",
+        "https://stories.hilton.com/releases/waldorf-astoria-hotels-resorts-to-debut-in-miami-beach"
+      ]
+    }
   },
   {
     "row": [
@@ -316,7 +348,7 @@
       "2028",
       "預計開幕",
       "https://www.aman.com/destinations/country/usa-caribbean",
-      "品牌轉換"
+      "改裝重開"
     ],
     "official": true,
     "profile": "",
@@ -330,7 +362,15 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "佛羅里達州",
-    "formerName": "Versailles Hotel"
+    "formerName": "Versailles Hotel",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://therealdeal.com/miami/2013/08/14/cherit-flips-versailles-in-sale-to-faena/",
+        "https://www.okogroup.com/newsroom/aman-miami-beach-developers-secure-financing-luxe-hotel-and-condo-project"
+      ]
+    }
   },
   {
     "row": [
@@ -435,9 +475,9 @@
       "紐約",
       "The Wolseley",
       "2027",
-      "第二季 · 換牌",
+      "第 2 季",
       "https://media.minorhotels.com/en-GLO/274283-new-minor-hotels-openings-in-2027/",
-      "品牌轉換"
+      "改裝重開"
     ],
     "official": true,
     "profile": "",
@@ -455,7 +495,15 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "紐約州",
-    "formerName": "The Chatwal, New York"
+    "formerName": "The Chatwal, New York",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.hotelmanagement.net/development/minor-hotels-launches-wolseley-hotels-nyc-flagship",
+        "https://nypost.com/2026/10/07/business/londons-posh-wolseley-heads-for-nyc-latest-in-growing-wave-of-fancy-uk-clubs-hitting-manhattan/"
+      ]
+    }
   },
   {
     "row": [
@@ -612,7 +660,7 @@
       "2027",
       "預計開幕 · 約 80 間",
       "https://www.pendry.com/media/pendry-barbados-tops-off-resort-and-residences-ahead-of-2027-opening/",
-      "品牌轉換"
+      ""
     ],
     "official": true,
     "profile": "Pendry 為 Montage International 旗下奢華生活風格品牌。",
@@ -626,11 +674,19 @@
         "https://www.pendry.com/barbados/"
       ]
     ],
-    "progress": "Pendry 於 2026 年 4 月宣布封頂，飯店預計 2027 年開幕，部分住宅另於 2026 年交付。",
+    "progress": "計畫涵蓋原 Port Ferdinand 碼頭及住宅區改造，另建海濱飯店及住宅。Pendry 於 2026 年 4 月宣布封頂，飯店預計 2027 年開幕，部分住宅另於 2026 年交付。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "adminDivision1": "聖彼得堂區",
-    "formerName": "Port Ferdinand Luxury Marina & Residences"
+    "formerName": "Port Ferdinand Luxury Marina & Residences",
+    "ownerReview": {
+      "continuity": "unverified",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.pendry.com/media/pendry-barbados-and-pendry-residences-barbados/",
+        "https://www.pendryresidences.com/barbados/contact/"
+      ]
+    }
   },
   {
     "row": [
@@ -674,9 +730,9 @@
       "Punta del Este",
       "Fasano",
       "2027",
-      "分階段換牌 · 媒體預估",
+      "分階段改裝 · 媒體預估",
       "https://fasano.com.br/en/hotel/fasano-peninsula/",
-      "品牌轉換"
+      ""
     ],
     "official": true,
     "profile": "Fasano 為巴西高端餐飲及飯店品牌。",
@@ -696,13 +752,25 @@
       [
         "品牌預告",
         "https://fasano.com.br/en/hotel/coming-soon/"
+      ],
+      [
+        "股權交易公告",
+        "https://cibe.bolsadesantiago.com/Documentos/Noticias/Hechos%20Esenciales/hes_2026070456668.pdf#page=1"
       ]
     ],
-    "progress": "Fasano 將此館列為即將開幕，原 Enjoy Punta del Este 分階段改裝，完整換牌日待公布。",
+    "progress": "原 Enjoy Punta del Este 易主後分階段改裝，Fasano 已將此館列為即將開幕，確切日期待公布。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "adminDivision1": "馬爾多納多省",
-    "formerName": "Enjoy Punta del Este"
+    "formerName": "Enjoy Punta del Este",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://cibe.bolsadesantiago.com/Documentos/Noticias/Hechos%20Esenciales/hes_2026070456668.pdf#page=1",
+        "https://www.portada.com.uy/fasano-peninsula-avanza-hacia-2027-con-menos-habitaciones-nuevos-restaurantes-mall-y-centro-de-convenciones-100018"
+      ]
+    }
   },
   {
     "row": [
@@ -943,9 +1011,9 @@
       "Miami Beach",
       "Auberge",
       "2028",
-      "預計換牌重開",
+      "月份待定",
       "https://auberge.com/about-us/",
-      "品牌轉換"
+      "改裝重開"
     ],
     "adminDivision1": "佛羅里達州",
     "official": true,
@@ -954,7 +1022,15 @@
     "progress": "Auberge 現行名錄將邁阿密海灘 Shore Club 列在 2028 年。",
     "risk": "",
     "checked": "2026-12-16",
-    "formerName": "Shore Club"
+    "formerName": "Shore Club",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.travelweekly.com/Travel-News/Hotel-News/Shore-Club-redevelopment-Miami-Beach?ct=lux",
+        "https://auberge.com/press/shore-club-miami-beach/"
+      ]
+    }
   },
   {
     "row": [
@@ -963,9 +1039,9 @@
       "Miami Beach",
       "Rosewood",
       "TBA",
-      "翻修換牌 · 年份待定",
+      "修復中 · 年份待定",
       "https://www.rosewoodhotels.com/en/residences/ownership/miami-beach",
-      "品牌轉換"
+      "改裝重開"
     ],
     "adminDivision1": "佛羅里達州",
     "official": true,
@@ -987,7 +1063,15 @@
     "progress": "瑰麗已確認 The Raleigh 修復及品牌住宅案，品牌資料未列飯店開幕年。",
     "risk": "",
     "checked": "2026-12-16",
-    "formerName": "The Raleigh"
+    "formerName": "The Raleigh",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.prnewswire.com/news-releases/miamis-iconic-raleigh-hotel-purchased-by-joint-venture-between-deutsche-finance-america-bilgili-holding-and-shvo-300801229.html",
+        "https://www.shvo.com/portfolio/the-raleigh-a-rosewood-hotel-and-residences/"
+      ]
+    }
   },
   {
     "row": [
@@ -996,9 +1080,9 @@
       "Miami Beach",
       "Bulgari",
       "2029",
-      "預計換牌 · 100 間",
+      "100 間",
       "https://www.bulgarihotels.com/en-US/miami-beach",
-      "品牌轉換"
+      "改裝重開"
     ],
     "adminDivision1": "佛羅里達州",
     "official": true,
@@ -1012,7 +1096,15 @@
     "progress": "寶格麗已公布原 Seagull Hotel 的修復計畫，預計 2029 年以新品牌迎賓。",
     "risk": "",
     "checked": "2026-12-16",
-    "formerName": "Seagull Hotel"
+    "formerName": "Seagull Hotel",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://lheartcapital.com/portfolio/the-seagull-hotel/",
+        "https://www.bulgarihotels.com/en-US/miami-beach"
+      ]
+    }
   },
   {
     "row": [
@@ -1078,9 +1170,9 @@
       "Tixkokob",
       "Belmond",
       "2027",
-      "修復後換牌 · 35 間套房",
+      "35 間套房",
       "https://mediahub.belmond.com/2024-hot-news-from-the-legendary-world-of-belmond/",
-      "品牌轉換"
+      "改裝重開"
     ],
     "adminDivision1": "尤卡坦州",
     "official": true,
@@ -1098,7 +1190,15 @@
     "progress": "Belmond 已收購位於 Tixkokob 的莊園飯店，計畫修復後於 2027 年開幕，確切日期待定。",
     "risk": "",
     "checked": "2026-12-16",
-    "formerName": "Hacienda Katanchel"
+    "formerName": "Hacienda Katanchel",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://mediahub.belmond.com/leader-in-luxury-travel-forges-ahead-with-long-term-strategy-encompassing-selective-expansion-exceptional-experiences-and-a-laser-focus-on-its-brand-environmental-and-social-initiatives-end-of-2023-m/",
+        "https://mediahub.belmond.com/2024-hot-news-from-the-legendary-world-of-belmond/"
+      ]
+    }
   },
   {
     "row": [
@@ -1531,7 +1631,15 @@
     ],
     "adminDivision1": "佛羅里達州",
     "formerName": "Naples Grande Beach Resort",
-    "bookingStatus": "已開放 2027 年 1 月 1 日起的住宿預訂。"
+    "bookingStatus": "已開放 2027 年 1 月 1 日起的住宿預訂。",
+    "ownerReview": {
+      "continuity": "same",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://hendersonpark.com/our-strategies/north-american-value-add-opportunistic-projects/",
+        "https://www.asianhospitality.com/conversions/"
+      ]
+    }
   },
   {
     "row": [
@@ -1603,7 +1711,15 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "加利福尼亞州",
-    "formerName": "The Resort at Pelican Hill"
+    "formerName": "The Resort at Pelican Hill",
+    "ownerReview": {
+      "continuity": "same",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.irvinecompany.com/press-release/marriott-to-manage-resort-at-pelican-hill/",
+        "https://pelicanhill.com/press/resort-at-pelican-hill-announces-management-agreement-with-marriott-international/"
+      ]
+    }
   },
   {
     "row": [
@@ -1636,7 +1752,15 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "夏威夷州",
-    "formerName": "The Resort at Kapalua Bay, Maui"
+    "formerName": "The Resort at Kapalua Bay, Maui",
+    "ownerReview": {
+      "continuity": "same",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.prnewswire.com/news-releases/marriott-international-signs-agreement-to-bring-st-regis-hotels--resorts-to-kapalua-bay-hawaii-302713857.html",
+        "https://lionsheadcp.com/"
+      ]
+    }
   },
   {
     "row": [
@@ -1647,7 +1771,7 @@
       "2027",
       "翻修後重開",
       "https://www.prnewswire.com/news-releases/beyond-the-stay-marriott-internationals-luxury-group-envisions-a-new-era-of-luxury-defined-by-belonging-302954875.html",
-      "品牌轉換"
+      "改裝重開"
     ],
     "official": true,
     "profile": "",
@@ -1661,7 +1785,15 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "南卡羅來納州",
-    "formerName": "Planters Inn"
+    "formerName": "Planters Inn",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://hotelbusiness.com/crystal-creek-capital-acquires-planters-inn/",
+        "https://www.plantersinn.com/"
+      ]
+    }
   },
   {
     "row": [
@@ -2041,9 +2173,9 @@
       "紐約",
       "Plaza Athénée",
       "2027",
-      "換牌重開 · 約 140 間",
+      "約 140 間",
       "https://www.nobuhotels.com/hotel-collection/plaza-athenee-nobu-hotel-new-york/",
-      "品牌轉換"
+      "改裝重開"
     ],
     "official": true,
     "profile": "",
@@ -2065,7 +2197,15 @@
     "previousNames": [
       "Hotel Plaza Athenee New York",
       "Hotel Plaza Athenee Nobu New York"
-    ]
+    ],
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.assetworldcorp-th.com/en/newsroom/news-activities/638/awc-continues-to-enhance-long-term-growth-investing-in-hotel-plaza-ath%C3%A9n%C3%A9e-new-york-and-creating-synergy-between-two-global-destinations-bangkok-and-new-york-and-delivering-exceptional-brand-value",
+        "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=104"
+      ]
+    }
   },
   {
     "row": [

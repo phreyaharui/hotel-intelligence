@@ -1066,7 +1066,15 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "河內市",
-    "formerName": "Hilton Hanoi Opera"
+    "formerName": "Hilton Hanoi Opera",
+    "ownerReview": {
+      "continuity": "same",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://vir.com.vn/brg-group-buys-sedona-suites-hanoi-43036.html",
+        "https://stories.hilton.com/apac/releases/waldorf-astoria-hanoi-vietnam-signing"
+      ]
+    }
   },
   {
     "row": [
@@ -1199,23 +1207,35 @@
       "普吉島",
       "Ritz-Carlton",
       "2027",
-      "開發商換牌目標年",
+      "開發商預估",
       "https://www.assetworldcorp-th.com/en/newsroom/news-activities/590/awc-signs-agreement-with-marriott-international-to-launch-the-ritz-carlton-phuket-creating-a-new-benchmark-in-luxury-hospitality-on-the-island",
-      "品牌轉換"
+      "改裝重開"
     ],
     "official": true,
     "profile": "",
     "links": [
       [
-        "AWC 換牌時程",
+        "AWC 開幕時程",
         "https://hub.optiwise.io/storage/8/presentation/2026/20260514-awc-oppday-1q2026.pdf#page=26"
+      ],
+      [
+        "收購紀錄",
+        "https://hub.optiwise.io/storage/8/annual-report/2023/awc-one-report2023-en.pdf#page=51"
       ]
     ],
-    "progress": "AWC 與萬豪簽約將原威斯汀改為麗思卡爾頓。開發商 2026 年第 1 季簡報將換牌列在 2027 年。",
+    "progress": "AWC 收購原威斯汀後，與萬豪簽約改建為麗思卡爾頓。AWC 於 2026 年第 1 季簡報中預估 2027 年開幕。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "adminDivision1": "普吉府",
-    "formerName": "The Westin Siray Bay Resort & Spa, Phuket"
+    "formerName": "The Westin Siray Bay Resort & Spa, Phuket",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://hub.optiwise.io/storage/8/annual-report/2023/awc-one-report2023-en.pdf#page=51",
+        "https://www.assetworldcorp-th.com/en/newsroom/news-activities/590/awc-signs-agreement-with-marriott-international-to-launch-the-ritz-carlton-phuket-creating-a-new-benchmark-in-luxury-hospitality-on-the-island"
+      ]
+    }
   },
   {
     "row": [
@@ -1437,7 +1457,15 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "",
-    "formerName": "Holiday Inn Singapore Orchard City Centre"
+    "formerName": "Holiday Inn Singapore Orchard City Centre",
+    "ownerReview": {
+      "continuity": "same",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.harilela.com/contact-us/hotel-locations/",
+        "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-and-harilela-group-announce-the-haris-three-hotels-will-join-luxury-collection-brand-vignette-collection"
+      ]
+    }
   },
   {
     "row": [
@@ -1645,7 +1673,14 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "日惹特區",
-    "formerName": "Mustika Yogyakarta Resort & Spa"
+    "formerName": "Mustika Yogyakarta Resort & Spa",
+    "ownerReview": {
+      "continuity": "same",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-expands-luxury-and-lifestyle-portfolio-in-indonesia-with-signing-of-intercontinental-yogyakarta"
+      ]
+    }
   },
   {
     "row": [
@@ -1673,27 +1708,40 @@
       "曼谷",
       "JW Marriott",
       "2028",
-      "開發商換牌目標年",
+      "開發商預估",
       "https://www.assetworldcorp-th.com/en/newsroom/news-activities/918/awc-and-marriott-international-to-launch-bangkok-s-first-and-largest-recreation-led-leisure-mice-destination-with-jw-marriott-at-jubilee-prestige-tower",
-      "品牌轉換"
+      "改裝重開"
     ],
     "official": true,
     "profile": "",
     "links": [
       [
-        "換牌時程",
+        "開幕時程",
         "https://hub.optiwise.io/storage/8/presentation/2026/20260514-awc-oppday-1q2026.pdf#page=26"
       ],
       [
         "現行館名",
         "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=86"
+      ],
+      [
+        "收購紀錄",
+        "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=29"
       ]
     ],
-    "progress": "AWC 與萬豪已簽約。飯店目前以 Jubilee Prestige 營運，開發商預計於 2028 年轉為 JW 萬豪。",
+    "progress": "AWC 收購 Le Concorde 後，暫以 Jubilee Prestige 營運，預計改裝後於 2028 年以 JW 萬豪品牌迎賓。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "adminDivision1": "曼谷",
-    "formerName": "Jubilee Prestige Hotel Ratchadapisek"
+    "formerName": "Jubilee Prestige Hotel Ratchadapisek",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=29",
+        "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=86",
+        "https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202505%2F1523NWS090520251231410982E.pdf#page=4"
+      ]
+    }
   },
   {
     "row": [
@@ -1704,7 +1752,7 @@
       "2028",
       "第 3 季 · 約 120 間",
       "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=101",
-      "品牌轉換"
+      ""
     ],
     "official": true,
     "profile": "",
@@ -1713,7 +1761,15 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "巴蜀府",
-    "formerName": "The Imperial Beach Resort Hotel"
+    "formerName": "The Imperial Beach Resort Hotel",
+    "ownerReview": {
+      "continuity": "unverified",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202011%2F20121830.pdf#page=4",
+        "https://www.ihgplc.com/en/news-and-media/news-releases/2022/ihg-accelerates-growth-in-thailand-with-fourth-kimpton-signing"
+      ]
+    }
   },
   {
     "row": [
@@ -1819,7 +1875,7 @@
       "TBA",
       "約 68 間套房",
       "https://www.ihgplc.com/en/news-and-media/news-releases/2023/ihg-and-awc-grow-partnership-to-create-luxury-destination-resort-experiences-in-chiang-rai",
-      "品牌轉換"
+      "改裝重開"
     ],
     "official": true,
     "profile": "",
@@ -1833,7 +1889,15 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "清萊府",
-    "formerName": "The Imperial Golden Triangle Resort"
+    "formerName": "The Imperial Golden Triangle Resort",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://hub.optiwise.io/storage/8/annual-report/2024/awc-one-report2024-en.pdf#page=370",
+        "https://hub.optiwise.io/storage/8/annual-report/2023/awc-one-report2023-en.pdf#page=206"
+      ]
+    }
   },
   {
     "row": [
@@ -2185,7 +2249,15 @@
     "formerName": "The Kasem House Bangkok Hotel Affiliated by Meliá",
     "previousNames": [
       "Hilton Sukhumvit Bangkok"
-    ]
+    ],
+    "ownerReview": {
+      "continuity": "same",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=87",
+        "https://www.assetworldcorp-th.com/en/newsroom/news-activities/1133/awc-and-meli%C3%A1-hotels-international-scale-strategic-partnership-to-expand-luxury-and-lifestyle-portfolio-with-over-3000-keys-across-destinations"
+      ]
+    }
   },
   {
     "row": [
@@ -2225,7 +2297,15 @@
     "formerName": "The Hotel Bangkok Sukhumvit 26 Affiliated by Meliá",
     "previousNames": [
       "DoubleTree by Hilton Sukhumvit Bangkok"
-    ]
+    ],
+    "ownerReview": {
+      "continuity": "same",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=87",
+        "https://www.assetworldcorp-th.com/en/newsroom/news-activities/1133/awc-and-meli%C3%A1-hotels-international-scale-strategic-partnership-to-expand-luxury-and-lifestyle-portfolio-with-over-3000-keys-across-destinations"
+      ]
+    }
   },
   {
     "row": [
@@ -2254,6 +2334,14 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "素叻他尼府",
-    "formerName": "Sheraton Samui Resort"
+    "formerName": "Sheraton Samui Resort",
+    "ownerReview": {
+      "continuity": "same",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=486",
+        "https://www.assetworldcorp-th.com/en/newsroom/news-activities/1041/awc-partners-with-marriott-international-to-develop-the-ritz-carlton-at-aquatique-in-pattaya-and-marriott-hotel-in-koh-samui-reinforcing-a-long-standing-strategic-partnership-in-sustainable-tourism-across-two-of-thailand-s-key-beach-destinations"
+      ]
+    }
   }
 ]

@@ -6,7 +6,22 @@ const stats=keys.map(key=>{const rows=JSON.parse(read('data/'+key+'.json'));asse
 const rows=stats.flatMap(x=>x.rows),active=stats.flatMap(x=>x.active);
 const validUrl=x=>typeof x==='string'&&/^https?:\/\/[^\s]+$/i.test(x);
 const unique=(xs,label)=>assert.equal(new Set(xs).size,xs.length,label);
-for(const h of rows){assert(Array.isArray(h.row)&&h.row.length===8,'Invalid hotel row');assert(h.row[0]&&h.row[1]&&h.row[3]&&validUrl(h.row[6]),'Missing hotel fields: '+h.row[0]);assert(/^\d{4}-\d{2}-\d{2}$/.test(h.checked),'Invalid checked date: '+h.row[0]);assert(typeof h.official==='boolean');if(h.row[7]==='品牌轉換')assert(h.formerName,'Missing former name: '+h.row[0]);}
+for(const h of rows){assert(Array.isArray(h.row)&&h.row.length===8,'Invalid hotel row');assert(h.row[0]&&h.row[1]&&h.row[3]&&validUrl(h.row[6]),'Missing hotel fields: '+h.row[0]);assert(/^\d{4}-\d{2}-\d{2}$/.test(h.checked),'Invalid checked date: '+h.row[0]);assert(typeof h.official==='boolean');}
+// Old names are searchable even where the opening type has not been established.
+for(const h of rows){
+  const [name]=h.row, type=h.row[7], review=h.ownerReview;
+  if(review){
+    assert(['same','changed','unverified'].includes(review.continuity),'Unknown owner review: '+name);
+    assert(/^\d{4}-\d{2}-\d{2}$/.test(review.checked),'Owner review date: '+name);
+    assert(Array.isArray(review.sources)&&review.sources.length&&review.sources.every(validUrl),'Owner evidence: '+name);
+    if(review.continuity!=='same')assert(!/品牌轉換|換牌/.test([type,h.row[5],h.progress].join(' ')),'Unverified conversion wording: '+name);
+  }
+  if(type==='品牌轉換'||type==='改裝重開'){
+    assert(h.formerName?.trim(),'Missing former name: '+name);
+    assert.equal(review?.continuity,type==='品牌轉換'?'same':'changed','Owner continuity: '+name);
+  }
+  if(h.searchAliases)assert(h.searchAliases.every(s=>typeof s==='string'&&s.trim()),'Invalid search alias: '+name);
+}
 unique(rows.map(h=>h.row[1]+'|'+h.row[0].trim().toLowerCase()),'Duplicate hotel');
 const data=JSON.parse(read('data/brands.json')),brands=data.groups.flatMap(g=>g.brands),ids=new Set(brands.map(b=>b.id));
 unique(data.groups.map(g=>g.id),'Duplicate group ID');unique(brands.map(b=>b.id),'Duplicate brand ID');
@@ -14,6 +29,23 @@ for(const g of data.groups){assert(g.history?.length,'Missing history: '+g.name)
 const app=read('app.js'),declared=JSON.parse(app.match(/groups=(\[[^\n]*?\]), cache=new Map/)[1]);
 for(const s of stats){const g=declared.find(x=>x.key===s.key);assert(g,'Missing region '+s.key);assert.equal(g.count,s.active.length,'Count mismatch '+s.key);assert.equal(g.official,s.active.filter(h=>h.official).length,'Official count mismatch '+s.key);}
 const markets=new Set(active.map(h=>h.row[1])).size;assert.equal(Number(app.match(/\['有資料市場',(\d+)\]/)[1]),markets,'Market count mismatch');
+const typeFunctions=app.slice(app.indexOf('function openingType('),app.indexOf('function card('));
+const {openingType,matchesHotel}=new Function(typeFunctions+'return {openingType,matchesHotel};')();
+const sample=rows.find(h=>h.formerName==='Tayih Landis Hotel Tainan');
+const retained=rows.find(h=>h.formerName==='Farglory Hotel Hualien');
+assert.equal(openingType(sample),'改裝重開');
+assert.equal(openingType(retained),'品牌轉換');
+assert(matchesHotel(sample,'tayih landis')&&matchesHotel(sample,'台南世家'));
+assert(!matchesHotel(sample,'品牌轉換')&&!matchesHotel(sample,'brand conversion'));
+assert.equal(openingType({...retained,ownerReview:undefined}),'');
+assert.equal(openingType({...retained,ownerReview:sample.ownerReview}),'');
+assert.equal(openingType({...sample,row:[...sample.row.slice(0,7),'']}),'');
+for(const h of active.filter(h=>h.formerName)){
+  assert(matchesHotel(h,h.formerName.toLowerCase()),'Former name search: '+h.row[0]);
+  assert.equal(matchesHotel(h,'品牌轉換'),h.row[7]==='品牌轉換',h.row[0]);
+  assert.equal(matchesHotel(h,'改裝重開'),h.row[7]==='改裝重開',h.row[0]);
+}
+console.log('Owner review and former name search passed');
 const index=read('index.html'),guide=read('brands.html');assert(!index.includes('const fallback='),'Stale embedded guide');assert(index.includes('brands.html'),'Missing guide navigation');assert(guide.includes('brands.js'),'Missing guide script');
 console.log(JSON.stringify({active:active.length,archived:rows.length-active.length,official:active.filter(h=>h.official).length,markets,groups:data.groups.length,brands:brands.length,history:data.groups.flatMap(g=>g.history).length,alliances:data.alliances.length,missingAdmin:active.filter(h=>!h.adminDivision1).length},null,2));
 

@@ -21,3 +21,18 @@ Use natural Taiwan hospitality industry phrasing, not literal English calques. H
 - Serviced Apartment: 酒店式公寓（旅宿用途）；Aparthotel: 公寓式飯店；Extended Stay Hotel: 長住型飯店；Extended-stay suite hotel: 長住型套房飯店；Branded Residences: 品牌住宅。
 - 服務式住宅可保留於住宅開發及管理業務的語境；若證據僅支持住宅銷售或居住用途，不因名稱將其視為可預訂酒店式公寓。酒店式公寓也不是旅館營業資格的證明。
 - 保留原始英文品牌、產品定位及市場級距。長住、公寓式格局與住宅產權不是價格帶；不得互相代替。歷史查證紀錄保留原文。
+
+## Reviewing existing hotels
+
+Keep the English `formerName` independent from the opening label in `row[7]`. Use `previousNames` for renamed tracker entries whose saved favorites must follow the current name. Use `searchAliases` for additional local search terms.
+
+Identify the investor or hotel lessee that bears the operating risk before and after the project. Distinguish that party from the landlord, management company and franchise brand. Compare the last established operation with the whole project, including any temporary name used after an acquisition. A historical transaction unrelated to the current project does not by itself establish a change.
+
+Record the date and URLs in `ownerReview.checked` and `ownerReview.sources`. Record `ownerReview.continuity` as `same`, `changed` or `unverified`.
+
+- Use 品牌轉換 when the same hotel investor or lessee adopts a different brand or joins a collection.
+- Use 改裝重開 when a new investor or lessee takes over the former hotel and renovates it for a relaunch.
+- Leave the label blank while ownership is unresolved or the transaction alone is known. Keep the predecessor searchable. Do not assign a development risk solely because ownership is unclear.
+- Retain 翻修重開 for a renovation reopening under the existing brand. Do not infer a new build from a missing former name.
+
+See the [17 December ownership review](audit/2026-12-17/owner-review.md) for case evidence.

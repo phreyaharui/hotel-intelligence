@@ -1,6 +1,8 @@
 # 開幕飯店精查紀錄｜2026 年 12 月 17 日
 
-從[前一輪](../2026-12-16/README.md)的 [452 間](https://github.com/phreyaharui/hotel-intelligence/commit/e03bde8e417130a6000acd9a9175b6e5ab477d45)出發，本次複查 29 間、另增 18 間，沒有移除個案。精查分支共追蹤 **470 間、76 個市場**，另有 16 筆封存。正式站尚未套用這批資料。
+從[前一輪](../2026-12-16/README.md)的 [452 間](https://github.com/phreyaharui/hotel-intelligence/commit/e03bde8e417130a6000acd9a9175b6e5ab477d45)出發，本次複查 29 間、另增 18 間，沒有移除個案。精查分支共追蹤 **470 間、76 個市場**，另有 16 筆封存。這批資料後來已隨 [V1.03](https://github.com/phreyaharui/hotel-intelligence/commit/b8362f9b0dde729369ce90e5018867c93070d0a1) 發布。
+
+下表的換牌數字保留當時的統計。依業主延續性重新分類的結果，請見[品牌轉換與業主查核](owner-review.md)。
 
 ## 各區統計
 
