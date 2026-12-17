@@ -2,14 +2,14 @@
 
 2026 年 12 月 18 日　｜　審查版，基準為 [9fa7940](https://github.com/phreyaharui/hotel-intelligence/commit/9fa7940176ea290140cc36b5b7eade12fc57e4d3)
 
-這次檢查了 93 個集團與 392 筆品牌、系列及營運平台的欄位、介紹長度、國家代碼和沿革連結格式。下方逐筆列出本輪另外核對的 250 筆紀錄與依據。其餘項目沿用既有研究，沒有把格式驗證當作全部事實都已重查。
+這次檢查了 93 個集團與 392 筆品牌、系列及營運平台的欄位、介紹長度、國家代碼和沿革連結格式。下方逐筆列出本輪另外核對的 294 筆紀錄與依據。其餘項目沿用既有研究，沒有把格式驗證當作全部事實都已重查。
 
 | 項目 | 結果 |
 | --- | --- |
-| 品牌發源地 | 補上 76 筆，將 6 筆只有首店證據的標記移到首店欄，目前 272 筆有發源地 |
-| 首店或首批據點 | 142 筆有獨立記錄，包含 73 筆只確認首店或首批市場的品牌 |
-| 待確認 | 120 筆未能確認品牌發源地，其中 47 筆連首店所在地也暫留空白 |
-| 介紹 | 更新 210 篇，包含刪除重複的房價分類說明，全部達到 50 個中文字 |
+| 品牌發源地 | 補上 76 筆，將 7 筆只有首店證據的標記移到首店欄，目前 271 筆有發源地 |
+| 首店或首批據點 | 180 筆有獨立記錄，包含 74 筆只確認首店或首批市場的品牌 |
+| 待確認 | 121 筆未能確認品牌發源地，其中 47 筆連首店所在地也暫留空白 |
+| 介紹 | 更新 225 篇，包含刪除重複的房價分類說明，全部達到 50 個中文字 |
 | 集團沿革 | 共 222 筆。已找到 89 個集團的起源地，Michel Reybier Hospitality、Starwood Hotels、GHM、Aethos 保留待確認 |
 
 ## 哪些地方容易混淆
@@ -21,6 +21,8 @@
 - [The Hari 三館協議](<https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-and-harilela-group-announce-the-haris-three-hotels-will-join-luxury-collection-brand-vignette-collection>)與 [倫敦館加入 Vignette Collection](<https://www.ihgplc.com/en/news-and-media/news-releases/2026/the-hari-london-vignette-collection-brings-contemporary-luxury-and-artistic-spirit-to-belgravia-with-ihg-hotels-and-resorts>)分開記錄。特許加盟、品牌收購及飯店資產買賣各有不同意義。
 - [2016 年萬豪併購的喜達屋](<https://www.marriott.com/en-gb/about/culture-and-values/history.mi>)與 [2025 年更名的 Starwood Hotels](<https://www.starwoodhotels.com/press-release/sh-hotels-resorts-becomes-starwood-hotels-marking-decade-transformation-and-growth>)分開記錄。GHM 的[共同創辦人](<https://www.ghmhotels.com/wp-content/uploads/ghm_no11.pdf#page=3>)包括 Adrian Zecha 與 Hans R. Jenni。
 - [麗笙集團沿革](<https://www.radissonhotels.com/en-us/corporate/about-us/our-company>)以哥本哈根為事業起點，[Radisson](<https://www.startribune.com/radisson-plaza-in-minneapolis-relaunches-as-radisson-blu-in-july/261540121>) 的名稱來自美國明尼阿波利斯。集團與品牌各自記錄，沒有把美洲區域權利擴大到全球。
+
+- 三井的[箱根館開幕公告](<https://prtimes.jp/main/html/rd/p/000000112.000054747.html>)證實該館已於 2026 年 12 月 15 日開幕。京都是品牌首館，箱根是第二間。
 
 ## 判讀方式
 
@@ -37,13 +39,22 @@
 | Accor | BreakFree | 待確認 | — | [announcements.asx.com.au](<https://announcements.asx.com.au/asxpdf/20180405/pdf/43szm6lnkvx0dl.pdf#page=98>) |
 | Accor | Fairmont | 美國 | 美國 | [fairmont.com](<https://www.fairmont.com/en/hotels/san-francisco/fairmont-san-francisco/story.html>) |
 | Accor | Grand Mercure | 待確認 | — | [grandmercure.com](<https://www.grandmercure.com/celebrating-cultures/>) |
+| Accor | greet | 法國 | 法國 | [press.accor.com](<https://press.accor.com/accor-focuses-on-meaningful-essentials-with-the-lauch-of-greet-its-new-community-based-and-responsible-brand/?lang=eng>) |
+| Accor | ibis | 法國 | 法國 | [group.accor.com](<https://group.accor.com/-/media/corporate/investors/documents-de-reference/2011_registration_document.pdf#page=14>) |
+| Accor | JO&JOE | 法國 | 法國 | [press.accor.com](<https://press.accor.com/a-hossegor-chez-jojoe-lexperience-client-est-plus-que-jamais-au-coeur-de-nos-preoccupations/>) |
 | Accor | Mama Shelter | 法國 | 法國 | [assets.group.accor.com](<https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2>) |
 | Accor | Mantra | 待確認 | — | [announcements.asx.com.au](<https://announcements.asx.com.au/asxpdf/20180405/pdf/43szm6lnkvx0dl.pdf#page=98>) |
+| Accor | Mövenpick | 瑞士 | — | [press.accor.com](<https://press.accor.com/wp-content/uploads/2019/03/32563360bbe0fa68efb6bed20c1f2cc3.pdf#page=1>) |
+| Accor | Novotel | 法國 | 法國 | [group.accor.com](<https://group.accor.com/-/media/corporate/investors/documents-de-reference/2011_registration_document.pdf#page=14>) |
 | Accor | Orient Express | 法國 | — | [group.accor.com](<https://group.accor.com/en/brands-and-experiences/our-hotel-brands/orient-express>) · [belmond.com](<https://www.belmond.com/en/trains/europe/venice-simplon-orient-express/journeys/paris-to-venice>) |
 | Accor | Peppers | 澳洲（補登） | 澳洲 | [apartments.com.au](<https://www.apartments.com.au/expert-insights/investing/peppers-guest-house-hunter-valley-at-pokolbin-listed-for-sale>) |
 | Accor | Raffles | 新加坡 | 新加坡 | [raffles.com](<https://www.raffles.com/about/>) |
+| Accor | SLS | 美國 | 美國 | [starck.com](<https://www.starck.com/00DATA/cms/architecture/other/sls-overview-rls-current.pdf#page=1>) · [ennismore.com](<https://ennismore.com/history/>) |
 | Accor | SO/ | 僅確認首店 | 模里西斯 | [archive.hotelbusiness.com](<https://archive.hotelbusiness.com/accor-creates-luxury-boutique-sofitel-sub-brand/>) · [ennismore.com](<https://ennismore.com/brands/so/>) |
+| Accor | Sofitel | 法國 | 法國 | [sofitel.accor.com](<https://sofitel.accor.com/en/sofitel-birthday.html>) |
 | Accor | Swissôtel | 瑞士 | — | [geneva.german.swissotel.com](<https://www.geneva.german.swissotel.com/about-swissotel/>) |
+| Accor | The Hoxton | 英國 | 英國 | [thehoxton.com](<https://thehoxton.com/about-us/>) |
+| Accor | TRIBE | 澳洲 | 澳洲 | [tribehotels.com](<https://tribehotels.com/en/editorials/the-founders/>) |
 | Aman Group | Aman | 泰國 | 泰國 | [aman.com](<https://www.aman.com/sites/default/files/2023-09/Amanpuri-35-Anniversary-Brochure.pdf#page=4>) |
 | Aman Group | ATMA | 待確認 | — | [aman.com](<https://www.aman.com/system/files/2026-11/ATMA-LAUNCH-PRESS-RELEASE.pdf#page=1>) |
 | Aman Group | Janu | 待確認 | 日本 | [aman.com](<https://www.aman.com/system/files/2026-11/ATMA-LAUNCH-PRESS-RELEASE.pdf#page=4>) · [janu.com](<https://www.janu.com/>) |
@@ -80,6 +91,7 @@
 | Hilton | Waldorf Astoria | 美國（補登） | 美國 | [stories.hilton.com](<https://stories.hilton.com/latest-openings/how-new-yorks-greatest-of-them-all-inspired-waldorf-astoria-hotels-resorts-around-the-world>) |
 | Hyatt | Alila | 印尼（補登） | 印尼 | [travelweekly-asia.com](<https://www.travelweekly-asia.com/Hospitality/Alila-and-friends-focus-on-China/49611>) |
 | Hyatt | Andaz | 待確認 | 英國 | [newsroom.hyatt.com](<https://newsroom.hyatt.com/2007-11-15-Andaz-Liverpool-Street-London-Opens>) · [investors.hyatt.com](<https://investors.hyatt.com/news/investor-news/news-details/2016/Andaz-Delhi-Marks-Brands-Entrance-Into-India-12-20-2016/default.aspx>) |
+| Hyatt | Bahia Principe Hotels & Resorts | 西班牙 | 多明尼加共和國 | [bahia-principe.com](<https://www.bahia-principe.com/public/pdf/sustainability-report-2017.pdf#page=9>) · [newsroom.hyatt.com](<https://newsroom.hyatt.com/news-releases?item=124581>) |
 | Hyatt | Breathless Resorts & Spas | 待確認 | 多明尼加共和國 | [breakingtravelnews.com](<https://www.breakingtravelnews.com/news/article/amresorts-opens-first-breathless-resort-spa-in-punta-cana/>) |
 | Hyatt | Caption by Hyatt | 待確認 | 美國 | [newsroom.hyatt.com](<https://newsroom.hyatt.com/news-releases?item=124260>) |
 | Hyatt | Destination by Hyatt | 待確認 | — | [its.nmhu.edu](<https://its.nmhu.edu/announcementsPIX/002447.pdf#page=1>) |
@@ -105,7 +117,9 @@
 | Hyatt | The Standard | 美國（補登） | 美國 | [standardhotels.com](<https://www.standardhotels.com/campaigns/hey-thailand-welcome-to-the-standard>) |
 | Hyatt | The StandardX | 待確認 | 澳洲 | [hyatt.com](<https://www.hyatt.com/the-standardx/en-US>) |
 | Hyatt | The Unbound Collection by Hyatt | 待確認 | — | [newsroom.hyatt.com](<https://newsroom.hyatt.com/030216Hyatt-Launches-New-Brand-The-Unbound-Collection-By-Hyatt?asPDF=1#page=1>) |
+| Hyatt | Thompson Hotels | 美國 | — | [hyatt.com](<https://www.hyatt.com/thompson-hotels/en-US/our-story>) |
 | Hyatt | Unscripted by Hyatt | 待確認 | — | [newsroom.hyatt.com](<https://newsroom.hyatt.com/may-30-2025-unscriptedbyhyatt>) |
+| Hyatt | UrCove | 中國大陸 | 首批 · 中國大陸 | [newsroom.hyatt.com](<https://newsroom.hyatt.com/news-releases?item=124038>) |
 | Hyatt | Zoëtry Wellness & Spa Resorts | 待確認 | 墨西哥 | [travelagewest.com](<https://www.travelagewest.com/Travel/Hotels/Zoetry-Paraiso-de-la-Bonita>) |
 | IHG Hotels & Resorts | Atwell Suites | 待確認 | 美國 | [ihgplc.com](<https://www.ihgplc.com/en/news-and-media/news-releases/2022/ihg-hotels-and-resorts-first-ever-atwell-suites-opens-in-miami>) |
 | IHG Hotels & Resorts | avid hotels | 待確認 | 美國 | [ihgplc.com](<https://www.ihgplc.com/news-and-media/news-releases/2018/ihg-and-champion-hotels-open-first-avid-hotel-just-one-year-after-brands-official-launch>) |
@@ -113,6 +127,7 @@
 | IHG Hotels & Resorts | Crowne Plaza | 美國（補登） | 美國 | [ihgplc.com](<https://www.ihgplc.com/en/about-us/our-history>) |
 | IHG Hotels & Resorts | EVEN Hotels | 待確認 | 美國 | [ihgplc.com](<https://www.ihgplc.com/news-and-media/news-releases/2014/ihg-opens-first-even-hotels-property-in-norwalk-connecticut>) |
 | IHG Hotels & Resorts | Garner | 待確認 | 美國 | [ihgplc.com](<https://www.ihgplc.com/en/news-and-media/news-releases/2023/ihg-hotels-and-resorts-opens-first-garner-hotel-less-than-three-months-after-brands-official-launch>) |
+| IHG Hotels & Resorts | Holiday Inn | 美國 | 美國 | [ihgplc.com](<https://www.ihgplc.com/news-and-media/news-releases/2009/ihg-announces-opening-of-new-holiday-inn-hotel-in-memphis-with-historic-tribute-to-kemmons-wilson>) |
 | IHG Hotels & Resorts | Holiday Inn Club Vacations | 美國（補登） | 美國 | [ihgplc.com](<https://www.ihgplc.com/news-and-media/news-releases/2008/holiday-inn-club-vacations-goes-live>) |
 | IHG Hotels & Resorts | Holiday Inn Express | 待確認 | — | [ihgplc.com](<https://www.ihgplc.com/en/news-and-media/news-releases/2023/ihg-hotels-and-resorts-lands-new-holiday-inn-express-hotel-near-worlds-busiest-airport>) |
 | IHG Hotels & Resorts | Hotel Indigo | 美國（補登） | 美國 | [ihgplc.com](<https://www.ihgplc.com/en/about-us/our-history>) |
@@ -132,19 +147,29 @@
 | Kerzner International | One&Only | 待確認 | — | [sec.gov](<https://www.sec.gov/Archives/edgar/data/914444/000091444402000074/pressrelease.htm>) |
 | Kerzner International | Rare Finds | 待確認 | 阿聯酋 | [lw.co](<https://lw.co/bab-al-shams/>) · [kerznercommunications.com](<https://www.kerznercommunications.com/kerzner-international-assumes-management-of-bab-al-shams-desert-resort/?lang=eng>) |
 | Kerzner International | SIRO | 待確認 | 阿聯酋 | [onezaabeel.com](<https://www.onezaabeel.com/about/>) |
+| 朗廷酒店集團 | Cordis | 香港 | 香港 | [4hoteliers.com](<https://www.4hoteliers.com/news/story/14646>) |
 | 朗廷酒店集團 | Eaton | 待確認 | — | [langhamhospitalitygroup.com](<https://www.langhamhospitalitygroup.com/en/about-us/parent-company/>) |
 | 朗廷酒店集團 | The Langham | 英國 | 英國 | [langhamhotels.com](<https://www.langhamhotels.com/en/the-langham/london/our-story/>) |
+| 朗廷酒店集團 | Ying’nFlo | 香港 | 香港 | [langhamhospitalitygroup.com](<https://www.langhamhospitalitygroup.com/en/media/latest-news/langham-hospitality-group-launches-ying-n-flo/>) |
 | Mandarin Oriental Hotel Group | Mandarin Oriental | 香港 | — | [press.mandarinoriental.com](<https://press.mandarinoriental.com/amouage-whisper-of-the-fan/?lang=eng>) |
+| Marriott International | AC Hotels | 西班牙 | — | [marriott.com](<https://www.marriott.com/en-gb/about/culture-and-values/history.mi>) |
 | Marriott International | Aloft Hotels | 待確認 | 加拿大 | [hotelexecutive.com](<https://www.hotelexecutive.com/newswire/14380/first-aloft-opens>) |
 | Marriott International | Apartments by Marriott Bonvoy | 待確認 | 波多黎各 | [prnewswire.com](<https://www.prnewswire.com/news-releases/marriott-international-announces-global-growth-of-apartments-by-marriott-bonvoy-portfolio-302042483.html>) |
 | Marriott International | Bulgari | 義大利 | 義大利 | [bulgarihotels.com](<https://www.bulgarihotels.com/dam/jcr%3Ad3a3ea3f-68e3-4bef-bff3-a74d5f81f47c/bulgari%20hotel%20milan%26#page=1>) |
 | Marriott International | citizenM | 荷蘭（補登） | 荷蘭 | [hospitalitynet.org](<https://www.hospitalitynet.org/news/4036321/first-citizenm-hotel-opens-in-amsterdam>) · [marriott.com](<https://www.marriott.com/brands/citizenm/faqs.mi>) |
+| Marriott International | Courtyard | 美國 | 首批 · 美國 | [marriott.com](<https://www.marriott.com/en-gb/about/culture-and-values/history.mi>) |
 | Marriott International | Design Hotels | 美國（補登） | — | [travelweekly.com](<https://www.travelweekly.com/Travel-News/Hotel-News/Design-Hotels-CEO-celebrates-brand-s-distinctive-properties>) · [news.gtp.gr](<https://news.gtp.gr/2015/03/02/interview-with-claus-sendlinger-design-hotels-founder-ceo/>) · [designhotels.com](<https://www.designhotels.com/3713/>) |
+| Marriott International | EDITION | 美國 | 美國 | [marriott.gcs-web.com](<https://marriott.gcs-web.com/static-files/be3e4b14-5761-4a18-aca9-d265589a7403#page=15>) |
 | Marriott International | Element Hotels | 待確認 | 美國 | [hospitalitynet.org](<https://www.hospitalitynet.org/news/4036634/opening-day-of-element-lexington-marks-the-world-premiere-of-starwood-hotels-newest-lifestyle-brand-element-hotels>) |
+| Marriott International | Fairfield by Marriott | 美國 | 美國 | [marriott.com](<https://www.marriott.com/about/culture-and-values/history.mi?msockid=2014d92a61036eda3fd1cf5e60b56fd3>) |
 | Marriott International | Four Points | 待確認 | — | [investors.itt.com](<https://investors.itt.com/static-files/aa4551c0-0902-4c3b-94e5-578f37b17420#page=133>) |
 | Marriott International | Four Points Flex by Sheraton | 待確認 | — | [businesstraveller.com](<https://www.businesstraveller.com/business-travel/marriott-unveils-four-points-flex-by-sheraton-brand/>) |
 | Marriott International | Gaylord Hotels | 美國（補登） | 美國 | [gaylordhotels.com](<https://www.gaylordhotels.com/about-us/our-legacy>) |
+| Marriott International | JW Marriott | 美國 | 美國 | [marriott.com](<https://www.marriott.com/about/culture-and-values/history.mi>) |
+| Marriott International | Le Méridien | 法國 | 法國 | [le-meridien.marriott.com](<https://le-meridien.marriott.com/de-DE/europaeisches-erbe/>) |
+| Marriott International | Luxury Collection | 義大利 | — | [the-luxury-collection.marriott.com](<https://the-luxury-collection.marriott.com/about/>) |
 | Marriott International | Marriott Executive Apartments | 待確認 | 匈牙利 | [franchimp.com](<https://www.franchimp.com/pdfjs/read.php?f=105991_2015.pdf#page=13>) |
+| Marriott International | Marriott Hotels | 美國 | 美國 | [marriott.com](<https://www.marriott.com/zh-hk/about/culture-and-values/history.mi>) |
 | Marriott International | Moxy Hotels | 僅確認首店 | 義大利 | [marriott.com](<https://www.marriott.com/about/culture-and-values/history.mi>) |
 | Marriott International | Outdoor Collection by Marriott Bonvoy | 待確認 | — | [hotel-development.marriott.com](<https://www.hotel-development.marriott.com/ResourceFiles/2026-fdd-document/2026-city-express-fdd-3-31-2026.pdf#page=15>) |
 | Marriott International | Renaissance Hotels | 待確認 | — | [latimes.com](<https://www.latimes.com/archives/la-xpm-1989-12-21-fi-1052-story.html>) · [marriott.com](<https://www.marriott.com/about/culture-and-values/history.mi>) |
@@ -152,9 +177,11 @@
 | Marriott International | Series by Marriott | 待確認 | 首批 · 印度 | [prnewswire.com](<https://www.prnewswire.com/news-releases/series-by-marriott-celebrates-its-global-debut-with-26-openings-across-key-destinations-in-india-302621181.html>) |
 | Marriott International | Sheraton | 美國（補登） | — | [help.marriott.com](<https://help.marriott.com/s/article/about-sheraton-hotels>) |
 | Marriott International | SpringHill Suites | 待確認 | — | [marriott.com](<https://www.marriott.com/about/culture-and-values/history.mi?msockid=21a491d11ccc658c0bf783b11dbc64ed>) |
+| Marriott International | St. Regis | 美國 | 美國 | [st-regis.marriott.com](<https://st-regis.marriott.com/experiences/polo/>) |
 | Marriott International | StudioRes | 待確認 | 美國 | [prnewswire.com](<https://www.prnewswire.com/news-releases/marriott-international-concord-hospitality-and-whitman-peterson-officially-open-doors-of-first-ever-studiores-hotel-in-fort-myers-florida-302470202.html>) |
 | Marriott International | The Marriott Vacation Clubs | 美國（補登） | — | [marriottvacationsworldwide.com](<https://www.marriottvacationsworldwide.com/our-company/about/>) |
 | Marriott International | Tribute Portfolio | 待確認 | 美國 | [hospitalitynet.org](<https://www.hospitalitynet.org/news/4069887/starwood-hotels-introduces-tribute-portfolio>) |
+| Marriott International | W Hotels | 美國 | 美國 | [hospitalitynet.org](<https://www.hospitalitynet.org/file/152000643.pdf#page=3>) |
 | Marriott International | Postcard Cabins | 美國 | — | [hotel-development.marriott.com](<https://www.hotel-development.marriott.com/ResourceFiles/2026-fdd-document/2026-city-express-fdd-3-31-2026.pdf#page=15>) |
 | Maxx Royal Resorts | Maxx Royal | 土耳其（補登） | — | [traveldailynews.com](<https://www.traveldailynews.com/hotels-lodging/ambitious-maxx-royal-takes-personal-service-to-the-max/>) |
 | Minor Hotels | Anantara | 泰國 | 泰國 | [anantara.com](<https://www.anantara.com/en/about-anantara>) |
@@ -163,18 +190,25 @@
 | Minor Hotels | Elewana Collection | 待確認 | — | [elewanacollection.com](<https://elewanacollection.com/news-information/latest-news/what-is-elewana-collection>) |
 | Minor Hotels | iStay | 待確認 | — | [media.minorhotels.com](<https://media.minorhotels.com/nl-CEU/275403-minor-hotels-introduceert-istay-by-nh-in-de-benelux-met-eerste-hotel-in-brussel/>) |
 | Minor Hotels | Minor Reserve Collection | 待確認 | — | [media.minorhotels.com](<https://media.minorhotels.com/en-GLO/259934-minor-hotels-announces-first-signing-under-its-new-minor-reserve-collection-brand/>) |
+| Minor Hotels | NH | 西班牙 | — | [media.minorhotels.com](<https://media.minorhotels.com/en-GLO/tags/nh-hotels/>) |
 | Minor Hotels | NH Collection | 西班牙（補登） | — | [media.minorhotels.com](<https://media.minorhotels.com/en-CEU/89524-nh-hotel-group-doubles-its-pace-of-growth-in-q3/>) · [minor.com](<https://www.minor.com/en/about-us/minors-story>) |
 | Minor Hotels | nhow | 待確認 | 義大利 | [minorhotels.com](<https://www.minorhotels.com/en/minor-pro/blog/event-ideas/nhow-milano-10-years-celebration>) |
 | Minor Hotels | Oaks | 澳洲（補登） | — | [minorhotels.com](<https://www.minorhotels.com/uploads/minor/mhg/documents/media-kits/oaks-hotels--resorts-background.pdf#page=1>) |
 | Minor Hotels | The Wolseley Hotels | 待確認 | — | [media.minorhotels.com](<https://media.minorhotels.com/en-GLO/263237-minor-hotels-announces-launch-of-the-wolseley-hotels-with-inaugural-flagship-in-new-york/>) · [media.minorhotels.com](<https://media.minorhotels.com/en-GLO/274283-new-minor-hotels-openings-in-2027/>) |
+| Nobu Hospitality | Nobu | 美國 | 美國 | [prnewswire.com](<https://www.prnewswire.com/news-releases/the-worlds-first-nobu-hotel-restaurant-and-lounge-caesars-palace-las-vegas-is-now-open-189700521.html>) · [nobuhotels.com](<https://www.nobuhotels.com/our-story/?_ga-ft=Z7519w.AA.AA.AA.AA.fPc7YpYzQGSDGyOci4Y3SQ..1>) |
 | 大倉酒店集團 | Okura Heritage | 日本 | — | [theokuratokyo.jp](<https://theokuratokyo.jp/wp-content/uploads/2025/10/factbook-en-.pdf#page=3>) |
 | 大倉酒店集團 | Okura Prestige | 日本 | — | [theokuratokyo.jp](<https://theokuratokyo.jp/wp-content/uploads/2025/10/factbook-en-.pdf#page=3>) · [ohm.okura-nikko.com](<https://www.ohm.okura-nikko.com/cn/sales_manual/japan/pageindices/index26.html>) |
+| 大倉酒店集團 | Hotel Okura | 日本 | 日本 | [ohm.okura-nikko.com](<https://www.ohm.okura-nikko.com/cn/sales_manual/japan/pageindices/index26.html>) |
 | 大倉酒店集團 | Grand Nikko | 日本 | — | [ohm.okura-nikko.com](<https://www.ohm.okura-nikko.com/jp/ffp/dl-bonus/>) |
 | 大倉酒店集團 | Hotel Nikko | 日本 | — | [okura.com](<https://okura.com/about-us/corporate-overview/>) |
 | 大倉酒店集團 | Nikko Style | 日本 | 日本 | [okura.com](<https://okura.com/japan/nagoya/nikko-style-nagoya/>) · [hospitalitynet.org](<https://www.hospitalitynet.org/announcement/41001368/first-nikko-style-lifestyle-brand-hotel-to-open-in-nagoya-in-2020>) · [ohm.okura-nikko.com](<https://www.ohm.okura-nikko.com/jp/yawaragi/43/original.pdf#page=16>) |
 | 大倉酒店集團 | Hotel JAL City | 日本 | — | [book.okura.com](<https://book.okura.com/booking/result?code=0190a01e-4db3-7aa4-a642-f9ec60a65552&room_type_code=2>) |
+| Rosewood Hotel Group | New World Hotels & Resorts | 香港 | 香港 | [newworldhotels.com](<https://newworldhotels.com/en/about-us/>) |
 | Rosewood Hotel Group | Rosewood | 美國 | 美國 | [m.rosewoodhotels.com](<https://m.rosewoodhotels.com/en/about/story>) |
 | Swire Hotels | Upper House | 香港 | — | [swirehotels.com](<https://www.swirehotels.com/en/Our-Story/Media/Press-Release/SH/2025/UH-Rebrand/>) · [swirehotels.com](<https://www.swirehotels.com/en/our-story/media/press-release/sh/2023/the-house-collective-announces-a-brand-new-house-in-xi-an/>) |
+| 星野リゾート | HOSHINOYA | 日本 | 日本 | [hoshinoresorts.com](<https://hoshinoresorts.com/en/aboutus/history/>) |
+| 星野リゾート | LUCY | 日本 | — | [hoshinoresorts.com](<https://hoshinoresorts.com/jp/information/bsofjbra08tm/>) |
+| 星野リゾート | OMO | 日本 | 日本 | [hoshinoresorts.com](<https://hoshinoresorts.com/en/presscenter/01/2026/198756/>) |
 | Radisson Hotel Group | Park Inn by Radisson | 待確認 | — | [radissonhotels.com](<https://www.radissonhotels.com/en-us/corporate/about-us/our-company>) |
 | Radisson Hotel Group | Radisson | 美國（補登） | 美國 | [startribune.com](<https://www.startribune.com/radisson-plaza-in-minneapolis-relaunches-as-radisson-blu-in-july/261540121>) · [radissonhotels.com](<https://www.radissonhotels.com/en-us/corporate/about-us/our-company>) |
 | Radisson Hotel Group | Radisson Blu | 待確認 | — | [radissonhotels.com](<https://www.radissonhotels.com/en-us/corporate/about-us/our-company>) |
@@ -198,6 +232,7 @@
 | Shangri-La Group | JEN | 待確認 | 新加坡 | [sitecore-cd.shangri-la.com](<https://sitecore-cd.shangri-la.com/-/media/Project/Shangri-La-Group/Investor/Files/Public-Disclosures/Financial-Information/Financial-Reports/2014_Annual_Report.pdf#page=32>) |
 | Shangri-La Group | Kerry Hotels | 中國大陸（補登） | 首批 · 中國大陸 | [sitecore-cd.shangri-la.com](<https://sitecore-cd.shangri-la.com/-/media/Project/Shangri-La-Group/Investor/Files/Public-Disclosures/Financial-Information/Results-Announcements/2011-Final-Results-Announcement.pdf#page=24>) · [sitecore-cd.shangri-la.com](<https://sitecore-cd.shangri-la.com/-/media/Project/Shangri-La-Group/Investor/Files/Public-Disclosures/Financial-Information/Results-Announcements/2010-Final-Results-Announcement.pdf#page=26>) |
 | Shangri-La Group | Shangri-La | 新加坡（補登） | 新加坡 | [shangri-la.com](<https://www.shangri-la.com/group/our-businesses/>) |
+| Shangri-La Group | Shangri-La Signatures | 僅確認首店 | 中國大陸 | [shangri-la.com](<https://www.shangri-la.com/group/media/media_post?post=A+New+Chapter+in+Asian+Hospitality>) |
 | Shangri-La Group | Traders | 待確認 | 中國大陸 | [online.flippingbook.com](<https://online.flippingbook.com/view/635810/11/>) |
 | Soneva | Soneva | 馬爾地夫 | 馬爾地夫 | [soneva.com](<https://soneva.com/wp-content/uploads/2023/02/37647_Soneva-Founder-and-CEO-Sonu-Shivdasani-awarded-OBE.pdf#page=2>) |
 | Montage International | Montage | 美國（補登） | 美國 | [uploads.montage.com](<https://uploads.montage.com/uploads/sites/8/2020/01/21141327/MHR-15-Year-Anniversary-Release.pdf#page=1>) |
@@ -219,26 +254,36 @@
 | Lotte Hotels & Resorts | LOTTE City Hotel | 南韓（補登） | — | [app.lottehotel.com](<https://app.lottehotel.com/global/en/about-lottehotel/history>) |
 | Lotte Hotels & Resorts | LOTTE RESORT | 待確認 | — | [cdn.lotteresort.com](<https://cdn.lotteresort.com/buyeo/en/about>) |
 | Lotte Hotels & Resorts | THE GRAND LOTTE | 待確認 | — | [app.lottehotel.com](<https://app.lottehotel.com/global/en/about-lottehotel/history>) |
+| Firmdale Hotels | Firmdale Hotels | 英國 | 英國 | [firmdalehotels.com](<https://www.firmdalehotels.com/the-firmdale-journal/celebrating-40-years-of-firmdale>) |
 | Evok Collection | Brach | 法國（補登） | 法國 | [recrutement.evokcollection.com](<https://recrutement.evokcollection.com/en-GB>) |
 | Evok Collection | Nolinski | 法國（補登） | 法國 | [recrutement.evokcollection.com](<https://recrutement.evokcollection.com/en-GB>) |
+| The Palace Company | Baglioni | 義大利 | 義大利 | [baglionihotels.com](<https://www.baglionihotels.com/about-us/our-history>) |
 | ROMEO Collection | ROMEO | 義大利（補登） | 義大利 | [destinationnaples.org](<https://destinationnaples.org/hotel-romeo/>) |
 | Michel Reybier Hospitality | La Réserve | 待確認 | 瑞士 | [lareserve-mag.com](<https://www.lareserve-mag.com/eternal-youth/>) |
 | 喜達屋酒店 | 1 Hotels | 美國（補登） | 首批 · 美國 | [starwoodhotels.com](<https://www.starwoodhotels.com/press-release/starwood-hotels-announces-plans-1-hotel-homes-hudson-valley>) · [starwoodhotels.com](<https://www.starwoodhotels.com/press-release/sh-hotels-resorts-becomes-starwood-hotels-marking-decade-transformation-and-growth>) |
 | 喜達屋酒店 | Baccarat Hotels | 待確認 | 美國 | [baccarathotels.com](<https://www.baccarathotels.com/sites/default/files/2026-09/Baccarat_Hotel_Residences_Overview.pdf#page=1>) |
 | 喜達屋酒店 | SH Collection | 待確認 | — | [starwoodhotels.com](<https://www.starwoodhotels.com/sh-collection>) |
 | 喜達屋酒店 | Treehouse Hotels | 待確認 | 英國 | [starwoodhotels.com](<https://www.starwoodhotels.com/press-release/treehouse-hotel-silicon-valley-now-open>) |
+| Imperial Hotel | Imperial Hotel | 日本 | 日本 | [imperialhotel.co.jp](<https://www.imperialhotel.co.jp/en/special/brand-story>) |
 | Palace Hotel Group | Palace Hotel | 日本（補登） | 日本 | [en.palacehoteltokyo.com](<https://en.palacehoteltokyo.com/hotel-overview/history/>) |
+| Palace Hotel Group | Zentis | 日本 | 日本 | [zentishotels.com](<https://zentishotels.com/en/osaka/archive/202007153579/>) |
 | GHM | Chedi | 待確認 | 泰國 | [ghmhotels.com](<https://www.ghmhotels.com/en/ghm30/>) |
 | Emaar Hospitality Group | Address | 阿聯酋（補登） | — | [addresshotels.com](<https://www.addresshotels.com/en/about-us/>) |
 | Emaar Hospitality Group | Armani Hotels & Resorts | 待確認 | 阿聯酋 | [armanihotels.com](<https://www.armanihotels.com/wp-content/uploads/2022/06/DGDA-and-Armani-Hotels-Announce-Plans-for-New-Armani-Hotel-in-Diriyah.pdf#page=2>) |
 | Emaar Hospitality Group | Palace Hotels + Resorts | 待確認 | — | [properties.emaar.com](<https://properties.emaar.com/wp-content/uploads/2020/03/brochure-creek-palace-en.pdf#page=4>) |
+| Emaar Hospitality Group | Rove Hotels | 阿聯酋 | 阿聯酋 | [rovehotels.com](<https://www.rovehotels.com/ar/%D8%A7%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1/>) |
 | Emaar Hospitality Group | Vida Hotels & Resorts | 阿聯酋（補登） | — | [properties.emaar.com](<https://properties.emaar.com/wp-content/uploads/2021/04/2013-annual-report.pdf#page=14>) |
 | Singita | Singita | 南非（補登） | 南非 | [singita.com](<https://singita.com/region/sabi-sand/>) |
 | &Beyond | &Beyond | 南非（補登） | — | [andbeyond.com](<https://www.andbeyond.com/our-dream/history/>) |
 | Wilderness | Wilderness | 波札那（補登） | — | [wildernessdestinations.com](<https://www.wildernessdestinations.com/about/our-story>) |
+| Corinthia Group (IHI) | Corinthia | 馬爾他 | 馬爾他 | [corinthia.com](<https://www.corinthia.com/en-gb/our-story/>) |
 | Aethos | Aethos | 待確認 | 義大利 | [falstaff.com](<https://www.falstaff.com/en/news/new-opening-on-mallorca-aethos-comes-in-spring-2023>) |
 | ÀNI Private Resorts | ÀNI Private Resorts | 安圭拉（補登） | 安圭拉 | [luxurytravelbible.com](<https://luxurytravelbible.com/Q-A-Tim-Reynolds>) · [theanguillian.com](<https://theanguillian.com/2023/02/ani-private-resorts-anguilla-breaks-ground-on-new-private-resort/>) |
+| JHSF | Fasano | 巴西 | 巴西 | [fasano.com.br](<https://fasano.com.br/en/>) |
 | Les Sources Hotels | Les Sources | 法國（補登） | 法國 | [sources-hotels.com](<https://www.sources-hotels.com/en/history/>) |
+| 三井不動產集團 | HOTEL THE MITSUI | 日本 | 日本 | [prtimes.jp](<https://prtimes.jp/main/html/rd/p/000000112.000054747.html>) · [hotelthemitsui.com](<https://www.hotelthemitsui.com/en/kyoto/news/1103_en/>) |
+| 三井不動產集團 | Mitsui Garden Hotels | 日本 | 日本 | [mitsuifudosan.co.jp](<https://www.mitsuifudosan.co.jp/english/corporate/ir/library/integratedreport/pdf/IR2022_en_04_04.pdf#page=1>) · [mitsuifudosan.co.jp](<https://www.mitsuifudosan.co.jp/english/corporate/news/2022/1121_01/>) |
+| 三井不動產集團 | sequence | 日本 | 日本 | [mitsuifudosan.co.jp](<https://www.mitsuifudosan.co.jp/english/corporate/news/2020/0128_01/download/20200128.pdf#page=1>) |
 | 悅榕集團 | Angsana | 僅確認首店 | 印尼 | [annualreport.groupbanyan.com](<https://annualreport.groupbanyan.com/2022/sustainability/wp-content/uploads/2023/05/BTH2022-Annual-Report.pdf#page=30>) |
 | 悅榕集團 | Banyan Tree | 泰國 | 泰國 | [groupbanyan.com](<https://www.groupbanyan.com/investor-relations>) |
 | 悅榕集團 | Cassia | 僅確認首店 | 泰國 | [annualreport.groupbanyan.com](<https://annualreport.groupbanyan.com/2021/download/4758/#page=33>) |
@@ -282,3 +327,4 @@
 | 華泰大飯店集團 | 華泰瑞舍 Gloria Residence | 台灣 | — | [ghg.com.tw](<https://ghg.com.tw/>) |
 | 漢來飯店事業群 | 漢來大飯店 Grand Hilai | 台灣 | — | [taipei.grand-hilai.com.tw](<https://taipei.grand-hilai.com.tw/about/info/>) |
 | 漢來飯店事業群 | 漢來逸居 Hilai EZ Stay | 台灣 | 台灣 | [grand-hilai.com](<https://www.grand-hilai.com/ezstay/>) |
+| Lanserhof Group | Lanserhof | 奧地利 | 奧地利 | [lanserhof.com](<https://lanserhof.com/en/history>) |

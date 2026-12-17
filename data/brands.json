@@ -72,7 +72,7 @@
           "tier": "中高階（公寓式住宿）",
           "category": "extended",
           "originalSegment": "Midscale",
-          "description": "2007 年，雅高與度假村集團 Pierre & Vacances Center Parcs 合作創立 Adagio。以公寓式飯店為核心的中階住宿品牌，結合居家生活空間與飯店服務，提供短期旅行及較長期間停留的住宿選擇。旅客可依需求自行安排日常生活，適合商務派駐、家庭旅行及需要較高住宿自主性的客群。 旗下分為 Original（一般都市公寓式飯店）、Access（實用型公寓式飯店）及 Premium（官方定位高端公寓式飯店）。STR 一般系列為 Upper Midscale、Access 為 Midscale；Premium 尚無獨立對應級距。本輪保留同一母品牌，子系列待獨立建檔。",
+          "description": "2007 年，雅高與 Pierre & Vacances Center Parcs 集團共同創立 Adagio，將可自行備餐的生活空間與飯店服務結合，方便家庭旅行及長期派駐的旅客。旗下公寓式飯店分為都市住宿的 Original、重視實用性的 Access，以及定位較高的 Premium。",
           "source": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
           "aliases": [],
           "countryCode": "FR",
@@ -331,7 +331,10 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningNote": "",
           "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
-          "officialSegmentCheckedAt": "2026-12-14"
+          "officialSegmentCheckedAt": "2026-12-14",
+          "debutCode": "FR",
+          "debutCountry": "法國",
+          "heritageSource": "https://press.accor.com/accor-focuses-on-meaningful-essentials-with-the-lauch-of-greet-its-new-community-based-and-responsible-brand/?lang=eng"
         },
         {
           "id": "LHI-BRD-00181",
@@ -446,7 +449,10 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningNote": "",
           "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
-          "officialSegmentCheckedAt": "2026-12-14"
+          "officialSegmentCheckedAt": "2026-12-14",
+          "debutCode": "FR",
+          "debutCountry": "法國",
+          "heritageSource": "https://group.accor.com/-/media/corporate/investors/documents-de-reference/2011_registration_document.pdf#page=14"
         },
         {
           "id": "LHI-BRD-00192",
@@ -512,7 +518,7 @@
           "tier": "經濟型（青年旅舍及飯店）",
           "category": "economy",
           "originalSegment": "Economy",
-          "description": "由雅高發展的混合型住宿概念，首批旅宿源於法國，結合青年旅舍的社交氛圍與飯店住宿功能。公共空間及餐飲活動鼓勵旅客與居民交流，提供較彈性的住宿方式，面向重視價格與社交體驗的客群。",
+          "description": "2017 年，雅高在法國西南海岸的奧斯戈爾開設第一間 JO&JOE，讓旅客在多人房與獨立客房之間自由選擇。各館透過共享空間、現場音樂與餐飲活動，讓住客也有機會認識街坊鄰居。",
           "source": "https://assets.group.accor.com/yrj0orc8tx24/5fb92nCdGwFBM4lYRHTevc/940cd987ec64f05a7d81a6f310a7b489/ACCOR_AT_A_GLANCE_JULY_2026.pdf#page=2",
           "aliases": [],
           "countryCode": "FR",
@@ -533,7 +539,10 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningNote": "2026年3月手冊列Lifestyle，7月版改列Economy；採較新官方品牌分類，企業關係獨立記錄。",
           "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
-          "officialSegmentCheckedAt": "2026-12-14"
+          "officialSegmentCheckedAt": "2026-12-14",
+          "debutCode": "FR",
+          "debutCountry": "法國",
+          "heritageSource": "https://press.accor.com/a-hossegor-chez-jojoe-lexperience-client-est-plus-que-jamais-au-coeur-de-nos-preoccupations/"
         },
         {
           "id": "LHI-BRD-00164",
@@ -764,7 +773,8 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningNote": "",
           "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
-          "officialSegmentCheckedAt": "2026-12-14"
+          "officialSegmentCheckedAt": "2026-12-14",
+          "heritageSource": "https://press.accor.com/wp-content/uploads/2019/03/32563360bbe0fa68efb6bed20c1f2cc3.pdf#page=1"
         },
         {
           "id": "LHI-BRD-00186",
@@ -822,7 +832,10 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningNote": "STR另外列Novotel Suites為Upscale，該系列未在本輪新增。",
           "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
-          "officialSegmentCheckedAt": "2026-12-14"
+          "officialSegmentCheckedAt": "2026-12-14",
+          "debutCode": "FR",
+          "debutCountry": "法國",
+          "heritageSource": "https://group.accor.com/-/media/corporate/investors/documents-de-reference/2011_registration_document.pdf#page=14"
         },
         {
           "id": "LHI-BRD-00155",
@@ -1042,7 +1055,10 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningNote": "",
           "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
-          "officialSegmentCheckedAt": "2026-12-14"
+          "officialSegmentCheckedAt": "2026-12-14",
+          "debutCode": "US",
+          "debutCountry": "美國",
+          "heritageSource": "https://www.starck.com/00DATA/cms/architecture/other/sls-overview-rls-current.pdf#page=1"
         },
         {
           "id": "LHI-BRD-00170",
@@ -1103,7 +1119,10 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningNote": "",
           "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
-          "officialSegmentCheckedAt": "2026-12-14"
+          "officialSegmentCheckedAt": "2026-12-14",
+          "debutCode": "FR",
+          "debutCountry": "法國",
+          "heritageSource": "https://sofitel.accor.com/en/sofitel-birthday.html"
         },
         {
           "id": "LHI-BRD-00156",
@@ -1189,7 +1208,10 @@
             "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/the-hoxton"
           ],
           "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
-          "officialSegmentCheckedAt": "2026-12-14"
+          "officialSegmentCheckedAt": "2026-12-14",
+          "debutCode": "GB",
+          "debutCountry": "英國",
+          "heritageSource": "https://thehoxton.com/about-us/"
         },
         {
           "id": "LHI-BRD-00180",
@@ -1247,7 +1269,10 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningNote": "",
           "officialSegmentSource": "https://assets.group.accor.com/yrj0orc8tx24/5LtY0I2Mr4izMLJgFhDtZd/99479077694eea479d937ac41ef1e0ee/Accor_Brandbook_EN_July_2026.pdf#page=2",
-          "officialSegmentCheckedAt": "2026-12-14"
+          "officialSegmentCheckedAt": "2026-12-14",
+          "debutCode": "AU",
+          "debutCountry": "澳洲",
+          "heritageSource": "https://tribehotels.com/en/editorials/the-founders/"
         },
         {
           "id": "LHI-BRD-00337",
@@ -2930,7 +2955,7 @@
           "tier": "全包式度假（級距待確認）",
           "category": "special",
           "originalSegment": "Inclusive Collection",
-          "description": "Bahia Principe Hotels & Resorts 源自西班牙 Grupo Piñero 旅遊事業，主要在加勒比海及其他休閒目的地經營全包式度假住宿。2024年12月27日，凱悅與 Grupo Piñero 完成各持50%股權的合資交易，由合資公司持有 Bahia Principe 品牌並管理其飯店；交易時相關度假村資產仍屬 Grupo Piñero。2026年3月參與據點加入 World of Hyatt。品牌屬凱悅合資營運網絡，並非凱悅全資收購全部品牌或度假物業。 2026年3月品牌重整，現行官方分為 Explore（家庭及團體）與 Escape（成人專屬）。舊 Grand 及 Luxury 系列的 STR 級距不直接套用至新系列。",
+          "description": "西班牙旅遊集團 Grupo Piñero 於 1995 年在多明尼加共和國開設首間 Bahia Principe 度假村。2024 年底，集團與凱悅成立雙方各持股一半的合資公司，由合資公司持有品牌並負責管理。交易時，飯店資產仍由 Grupo Piñero 持有。2026 年 3 月起，參與的度假村加入 World of Hyatt。旗下全包式度假村以 Explore 接待家庭及團體，Escape 則供成人入住。",
           "source": "https://investors.hyatt.com/news/investor-news/news-details/2024/Hyatt-and-Grupo-Piero-Finalize-Strategic-Joint-Venture-Adding-the-Bahia-Principe-Hotels--Resorts-Brand-to-Hyatts-Existing-All-Inclusive-Portfolio/default.aspx",
           "aliases": [],
           "countryCode": "ES",
@@ -2952,7 +2977,10 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningNote": "2026-03-25凱悅官方確認與Piñero合資企業持有品牌並管理旗下物業，Explore為家庭與團體、Escape為成人限定；不可沿用舊Grand或Luxury Bahia Principe之STR級距。",
           "officialSegmentSource": "https://newsroom.hyatt.com/2026-december-8-GrupoHoteleroSantaFe",
-          "officialSegmentCheckedAt": "2026-12-14"
+          "officialSegmentCheckedAt": "2026-12-14",
+          "debutCode": "DO",
+          "debutCountry": "多明尼加共和國",
+          "heritageSource": "https://www.bahia-principe.com/public/pdf/sustainability-report-2017.pdf#page=9"
         },
         {
           "id": "LHI-BRD-00202",
@@ -3812,7 +3840,7 @@
           "tier": "奢華（生活風格）",
           "category": "luxury",
           "originalSegment": "Lifestyle",
-          "description": "源自美國精品飯店市場的生活風格品牌，透過當代室內設計、特色餐飲及社交空間呈現城市文化。旗下住宿兼顧商務及休閒需求，各館依所在地的建築及社區環境建立個別識別，並保有精品旅宿氛圍。",
+          "description": "Thompson Hotels 於 2001 年在紐約創立。品牌從當地的藝術、音樂和夜生活汲取靈感，讓旅客從客房內的設計細節到餐廳及酒吧的氛圍，都能感受所在街區的個性。現為凱悅旗下的生活風格飯店品牌。",
           "source": "https://newsroom.hyatt.com/EssentialsGrowth2026",
           "aliases": [],
           "countryCode": "US",
@@ -3832,7 +3860,8 @@
           ],
           "officialSegmentSource": "https://newsroom.hyatt.com/2026-december-8-GrupoHoteleroSantaFe",
           "officialSegmentCheckedAt": "2026-12-14",
-          "positioningNote": "集團官方品牌群組與STR Luxury房價級距分列，不推定統一星等。"
+          "positioningNote": "集團官方品牌群組與STR Luxury房價級距分列，不推定統一星等。",
+          "heritageSource": "https://www.hyatt.com/thompson-hotels/en-US/our-story"
         },
         {
           "id": "LHI-BRD-00221",
@@ -3891,7 +3920,11 @@
           "officialSegmentSource": "https://newsroom.hyatt.com/2026-december-8-GrupoHoteleroSantaFe",
           "officialSegmentCheckedAt": "2026-12-14",
           "officialDevelopmentSegment": "Upper midscale",
-          "officialDevelopmentSegmentSource": "https://newsroom.hyatt.com/news-releases?item=123979"
+          "officialDevelopmentSegmentSource": "https://newsroom.hyatt.com/news-releases?item=123979",
+          "debutCode": "CN",
+          "debutCountry": "中國大陸",
+          "debutMultiple": true,
+          "heritageSource": "https://newsroom.hyatt.com/news-releases?item=124038"
         },
         {
           "id": "LHI-BRD-00206",
@@ -4166,7 +4199,7 @@
           "tier": "中高階",
           "category": "midscale",
           "originalSegment": "Essentials",
-          "description": "假日酒店源自美國大眾旅遊市場，以可靠及親切的完整服務型住宿為核心，面向家庭、商務及一般休閒旅客。旗下飯店依目的地提供餐飲、會議或休閒設施，在國際品牌便利性與日常旅行需求之間取得平衡。",
+          "description": "1952 年，Kemmons Wilson 在美國田納西州曼菲斯開設第一間假日酒店。品牌從家庭開車出遊的住宿需求出發，讓旅客沿途都能找到熟悉的客房和餐飲服務，之後也從公路沿線走進市區和度假目的地。",
           "source": "https://development.ihg.com/hotel-brands",
           "aliases": [],
           "countryCode": "US",
@@ -4182,7 +4215,10 @@
           "officialMarketSegment": "Upper Midscale",
           "officialMarketSegmentSource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
           "officialDevelopmentSegment": "Upper Midscale",
-          "officialDevelopmentSegmentSource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23"
+          "officialDevelopmentSegmentSource": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/ihg-investor-deck-december-2026.pdf#page=23",
+          "debutCode": "US",
+          "debutCountry": "美國",
+          "heritageSource": "https://www.ihgplc.com/news-and-media/news-releases/2009/ihg-announces-opening-of-new-holiday-inn-hotel-in-memphis-with-historic-tribute-to-kemmons-wilson"
         },
         {
           "id": "LHI-BRD-00151",
@@ -4862,7 +4898,7 @@
           "tier": "奢華（STR；官方高端）",
           "category": "luxury",
           "originalSegment": "Upscale",
-          "description": "二〇一五年於香港創立的五星級飯店品牌，名稱取自拉丁文中代表心的詞語。品牌強調與所在地社區的連結及親切服務，除都市飯店外亦拓展度假村，並透過地方藝術及永續相關計畫發展不同旅宿體驗。",
+          "description": "朗廷酒店集團於 2015 年將香港旺角的朗豪酒店改為首間康得思酒店。Cordis 取自拉丁文的「心」，品牌以鄰里生活與地方藝術為題，透過餐飲、當代藝術收藏和社區體驗，讓旅客認識飯店所在的街區。",
           "source": "https://www.langhamhospitalitygroup.com/en/brands/",
           "aliases": [],
           "countryCode": "HK",
@@ -4889,7 +4925,10 @@
           "officialDevelopmentSegment": "完整服務型",
           "officialDevelopmentSegmentSource": "https://www.langhamhospitalitygroup.com/en/media/latest-news/city-of-the-future-to-welcome-cordis-and-yingnflo/",
           "officialStarPositioning": "官方定位：五星級（非各地統一認證）",
-          "officialStarPositioningSource": "https://www.langhamhospitalitygroup.com/en/brands/"
+          "officialStarPositioningSource": "https://www.langhamhospitalitygroup.com/en/brands/",
+          "debutCode": "HK",
+          "debutCountry": "香港",
+          "heritageSource": "https://www.4hoteliers.com/news/story/14646"
         },
         {
           "id": "LHI-BRD-00258",
@@ -4990,7 +5029,10 @@
           "officialMarketSegment": "Upper Midscale",
           "officialMarketSegmentSource": "https://www.langhamhospitalitygroup.com/en/media/latest-news/city-of-the-future-to-welcome-cordis-and-yingnflo/",
           "officialDevelopmentSegment": "精選服務型",
-          "officialDevelopmentSegmentSource": "https://www.langhamhospitalitygroup.com/en/media/latest-news/city-of-the-future-to-welcome-cordis-and-yingnflo/"
+          "officialDevelopmentSegmentSource": "https://www.langhamhospitalitygroup.com/en/media/latest-news/city-of-the-future-to-welcome-cordis-and-yingnflo/",
+          "debutCode": "HK",
+          "debutCountry": "香港",
+          "heritageSource": "https://www.langhamhospitalitygroup.com/en/media/latest-news/langham-hospitality-group-launches-ying-n-flo/"
         }
       ],
       "history": [
@@ -5114,7 +5156,8 @@
             "https://www.hotel-development.marriott.com/brands/select-brands"
           ],
           "officialSegmentSource": "https://www.marriott.com/brands.mi",
-          "officialSegmentCheckedAt": "2026-12-14"
+          "officialSegmentCheckedAt": "2026-12-14",
+          "heritageSource": "https://www.marriott.com/en-gb/about/culture-and-values/history.mi"
         },
         {
           "id": "LHI-BRD-00124",
@@ -5328,7 +5371,11 @@
             "https://www.hotel-development.marriott.com/brands/select-brands"
           ],
           "officialSegmentSource": "https://www.marriott.com/brands.mi",
-          "officialSegmentCheckedAt": "2026-12-14"
+          "officialSegmentCheckedAt": "2026-12-14",
+          "debutCode": "US",
+          "debutCountry": "美國",
+          "debutMultiple": true,
+          "heritageSource": "https://www.marriott.com/en-gb/about/culture-and-values/history.mi"
         },
         {
           "id": "LHI-BRD-00114",
@@ -5396,7 +5443,7 @@
           "tier": "奢華（生活風格）",
           "category": "luxury",
           "originalSegment": "Luxury",
-          "description": "由萬豪國際與精品飯店發展先驅伊恩施拉格共同構思，以當代設計及個別飯店的空間識別重新詮釋奢華住宿。品牌結合地方文化、餐飲及娛樂空間，讓各間飯店呈現不同的城市氣質，而非採用完全一致的裝潢模式。",
+          "description": "萬豪國際與伊恩・施拉格共同構思 EDITION，2010 年在夏威夷威基基開設首館。兩方把大型飯店的服務經驗與精品飯店的設計手法結合，從各地街區的生活取材，讓餐廳、酒吧與大廳各有自己的風格。",
           "source": "https://www.marriott.com/brands.mi",
           "aliases": [],
           "countryCode": "US",
@@ -5418,7 +5465,10 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningNote": "",
           "officialSegmentSource": "https://www.marriott.com/brands.mi",
-          "officialSegmentCheckedAt": "2026-12-14"
+          "officialSegmentCheckedAt": "2026-12-14",
+          "debutCode": "US",
+          "debutCountry": "美國",
+          "heritageSource": "https://marriott.gcs-web.com/static-files/be3e4b14-5761-4a18-aca9-d265589a7403#page=15"
         },
         {
           "id": "LHI-BRD-00132",
@@ -5478,7 +5528,10 @@
             "https://www.hotel-development.marriott.com/global-expansion-of-fairfield-hotels"
           ],
           "officialSegmentSource": "https://www.marriott.com/brands.mi",
-          "officialSegmentCheckedAt": "2026-12-14"
+          "officialSegmentCheckedAt": "2026-12-14",
+          "debutCode": "US",
+          "debutCountry": "美國",
+          "heritageSource": "https://www.marriott.com/about/culture-and-values/history.mi?msockid=2014d92a61036eda3fd1cf5e60b56fd3"
         },
         {
           "id": "LHI-BRD-00119",
@@ -5599,7 +5652,10 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningNote": "",
           "officialSegmentSource": "https://www.marriott.com/brands.mi",
-          "officialSegmentCheckedAt": "2026-12-14"
+          "officialSegmentCheckedAt": "2026-12-14",
+          "debutCode": "US",
+          "debutCountry": "美國",
+          "heritageSource": "https://www.marriott.com/about/culture-and-values/history.mi"
         },
         {
           "id": "LHI-BRD-00043",
@@ -5629,7 +5685,10 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningNote": "",
           "officialSegmentSource": "https://www.marriott.com/brands.mi",
-          "officialSegmentCheckedAt": "2026-12-14"
+          "officialSegmentCheckedAt": "2026-12-14",
+          "debutCode": "FR",
+          "debutCountry": "法國",
+          "heritageSource": "https://le-meridien.marriott.com/de-DE/europaeisches-erbe/"
         },
         {
           "id": "LHI-BRD-00046",
@@ -5637,7 +5696,7 @@
           "tier": "奢華（精選系列）",
           "category": "luxury",
           "originalSegment": "Luxury",
-          "description": "豪華精選的歷史可追溯至一九〇六年於義大利威尼斯創立的飯店體系，一九九四年發展為現代品牌。旗下匯集具有獨特歷史、地方文化及建築特色的奢華飯店，各館保留個別識別，藉住宿體驗呈現不同目的地的文化傳承。",
+          "description": "豪華精選的歷史可追溯至 1906 年在義大利威尼斯成立的 CIGA 飯店體系，1994 年發展為 The Luxury Collection。各館保留原有名稱與建築特色，並透過地方料理、藝術收藏和導覽介紹目的地的歷史。",
           "source": "https://www.marriott.com/brands.mi",
           "aliases": [],
           "countryCode": "IT",
@@ -5659,7 +5718,8 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningNote": "",
           "officialSegmentSource": "https://www.marriott.com/brands.mi",
-          "officialSegmentCheckedAt": "2026-12-14"
+          "officialSegmentCheckedAt": "2026-12-14",
+          "heritageSource": "https://the-luxury-collection.marriott.com/about/"
         },
         {
           "id": "LHI-BRD-00135",
@@ -5724,7 +5784,10 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningNote": "",
           "officialSegmentSource": "https://www.marriott.com/brands.mi",
-          "officialSegmentCheckedAt": "2026-12-14"
+          "officialSegmentCheckedAt": "2026-12-14",
+          "debutCode": "US",
+          "debutCountry": "美國",
+          "heritageSource": "https://www.marriott.com/zh-hk/about/culture-and-values/history.mi"
         },
         {
           "id": "LHI-BRD-00125",
@@ -6064,7 +6127,10 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningNote": "",
           "officialSegmentSource": "https://www.marriott.com/brands.mi",
-          "officialSegmentCheckedAt": "2026-12-14"
+          "officialSegmentCheckedAt": "2026-12-14",
+          "debutCode": "US",
+          "debutCountry": "美國",
+          "heritageSource": "https://st-regis.marriott.com/experiences/polo/"
         },
         {
           "id": "LHI-BRD-00133",
@@ -6197,7 +6263,7 @@
           "tier": "奢華（生活風格）",
           "category": "luxury",
           "originalSegment": "Luxury",
-          "description": "源於紐約都市社交文化的奢華生活風格品牌，以鮮明的設計語言及富有活力的公共空間區別於傳統奢華飯店。旗下飯店透過餐飲、音樂、社交活動與地方文化建立特色，讓住宿成為探索當代城市生活的一部分。",
+          "description": "第一間 W 飯店於 1998 年在紐約曼哈頓的萊辛頓大道開幕。品牌把都市夜生活帶進飯店，讓大廳兼具客廳與酒吧的功能。後來進入海濱與島嶼度假市場，延續以音樂、設計與社交活動串連公共空間的做法。",
           "source": "https://www.marriott.com/brands.mi",
           "aliases": [
             "W"
@@ -6221,7 +6287,10 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningNote": "",
           "officialSegmentSource": "https://www.marriott.com/brands.mi",
-          "officialSegmentCheckedAt": "2026-12-14"
+          "officialSegmentCheckedAt": "2026-12-14",
+          "debutCode": "US",
+          "debutCountry": "美國",
+          "heritageSource": "https://www.hospitalitynet.org/file/152000643.pdf#page=3"
         },
         {
           "id": "LHI-BRD-00115",
@@ -6780,7 +6849,8 @@
           "officialSegmentCheckedAt": "2026-12-14",
           "officialSegmentSupportingSources": [
             "https://mint.listedcompany.com/misc/presentation/20261117-mint-company-presentation-3q2026.pdf#page=13"
-          ]
+          ],
+          "heritageSource": "https://media.minorhotels.com/en-GLO/tags/nh-hotels/"
         },
         {
           "id": "LHI-BRD-00228",
@@ -6980,7 +7050,7 @@
           "tier": "奢華（餐飲及設計飯店）",
           "category": "luxury",
           "originalSegment": "Luxury lifestyle",
-          "description": "以松久信幸的餐飲事業為基礎發展的高端住宿品牌，首間酒店位於拉斯維加斯，後拓展至不同城市與度假目的地。品牌將餐飲、設計及地方文化融入住宿體驗，各館保留個別特色，與純餐廳業務分別記錄。",
+          "description": "主廚松久信幸、演員勞勃・狄尼洛與製片人 Meir Teper 將餐飲事業拓展到住宿，2013 年在美國拉斯維加斯的凱撒宮開設第一間 Nobu Hotel。各館從日式餐飲與設計出發，把地方食材、藝術與建築帶進住宿體驗。",
           "source": "https://www.nobuhotels.com/our-story/",
           "aliases": [],
           "countryCode": "US",
@@ -7002,7 +7072,10 @@
           "officialSegmentSource": "https://www.nobuhotels.com/category/travel/",
           "officialSegmentCheckedAt": "2026-12-14",
           "officialMarketSegment": "Luxury",
-          "officialMarketSegmentSource": "https://www.nobuhotels.com/category/travel/"
+          "officialMarketSegmentSource": "https://www.nobuhotels.com/category/travel/",
+          "debutCode": "US",
+          "debutCountry": "美國",
+          "heritageSource": "https://www.prnewswire.com/news-releases/the-worlds-first-nobu-hotel-restaurant-and-lounge-caesars-palace-las-vegas-is-now-open-189700521.html"
         }
       ],
       "history": [
@@ -7092,7 +7165,7 @@
           "tier": "高階高端（完整服務型）",
           "category": "premium",
           "originalSegment": "Okura Hotels & Resorts",
-          "description": "大倉酒店與度假村旗下經典品牌，延續日本式住宿、餐飲及服務理念，官方目錄涵蓋京都、神戶、福岡及阿姆斯特丹等城市。 STR 的 Okura 品牌整體為 Upper Upscale；Heritage 與 Prestige 的個別奢華定位另列，不能據此判定所有大倉飯店為同一等級。",
+          "description": "大倉飯店於 1962 年在東京開幕，以日本建築、美學與款待文化迎接海外旅客。東京旗艦店在 2019 年重建開幕，分為強調靜謐與傳統的 Heritage Wing，以及設有宴會和商務空間的 Prestige Tower。其他城市的大倉飯店也各有在地特色。",
           "source": "https://www.okura.com/jp/news/pdf/240523.pdf",
           "aliases": [
             "Okura"
@@ -7116,7 +7189,10 @@
           "officialSegmentSource": "https://okura-nikko.hartech.co.jp/aboutus/images/pamph_for2027.pdf#page=2",
           "officialSegmentCheckedAt": "2026-12-14",
           "officialDevelopmentSegment": "Timeless quality",
-          "officialDevelopmentSegmentSource": "https://okura-nikko.hartech.co.jp/aboutus/images/pamph_for2027.pdf#page=2"
+          "officialDevelopmentSegmentSource": "https://okura-nikko.hartech.co.jp/aboutus/images/pamph_for2027.pdf#page=2",
+          "debutCode": "JP",
+          "debutCountry": "日本",
+          "heritageSource": "https://www.ohm.okura-nikko.com/cn/sales_manual/japan/pageindices/index26.html"
         },
         {
           "id": "LHI-BRD-00328",
@@ -7303,7 +7379,7 @@
           "tier": "高階高端（完整服務型飯店）",
           "category": "premium",
           "originalSegment": "Upper Upscale",
-          "description": "新世界酒店及度假村隸屬瑰麗酒店集團，源於香港的酒店發展事業。品牌定位高端住宿市場，與集團旗艦奢華品牌形成區隔，主要面向亞洲城市及度假目的地的商務與休閒旅客，提供結合地方文化的住宿服務。",
+          "description": "1978 年，鄭裕彤在香港新世界中心創立新世界酒店，將住宿、購物與餐飲帶到尖沙咀海旁。新世界酒店及度假村現為瑰麗酒店集團成員，旗下旅宿遍及亞洲城市與度假地區，透過地方飲食、聚會空間和待客服務呈現各地特色。",
           "source": "https://www.rosewoodhotelgroup.com/",
           "aliases": [],
           "countryCode": "HK",
@@ -7326,7 +7402,10 @@
           "officialSegmentSource": "https://www.rosewoodhotelgroup.com/",
           "officialSegmentCheckedAt": "2026-12-14",
           "officialMarketSegment": "Upper Upscale",
-          "officialMarketSegmentSource": "https://www.rosewoodhotelgroup.com/"
+          "officialMarketSegmentSource": "https://www.rosewoodhotelgroup.com/",
+          "debutCode": "HK",
+          "debutCountry": "香港",
+          "heritageSource": "https://newworldhotels.com/en/about-us/"
         },
         {
           "id": "LHI-BRD-00069",
@@ -7555,7 +7634,10 @@
           "officialSegmentSource": "https://hoshinoresorts.com/en/aboutus/",
           "officialSegmentCheckedAt": "2026-12-14",
           "officialMarketSegment": "Luxury",
-          "officialMarketSegmentSource": "https://hoshinoresorts.com/en/aboutus/"
+          "officialMarketSegmentSource": "https://hoshinoresorts.com/en/aboutus/",
+          "debutCode": "JP",
+          "debutCountry": "日本",
+          "heritageSource": "https://hoshinoresorts.com/en/aboutus/history/"
         },
         {
           "id": "LHI-BRD-00252",
@@ -7612,7 +7694,8 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningNote": "2025年品牌發布確認山岳住宿及便利登山體驗；未提供國際通用市場級距。",
           "officialSegmentSource": "https://hoshinoresorts.com/en/aboutus/",
-          "officialSegmentCheckedAt": "2026-12-14"
+          "officialSegmentCheckedAt": "2026-12-14",
+          "heritageSource": "https://hoshinoresorts.com/jp/information/bsofjbra08tm/"
         },
         {
           "id": "LHI-BRD-00254",
@@ -7620,7 +7703,7 @@
           "tier": "中階（都市觀光飯店）",
           "category": "midscale",
           "originalSegment": "都市觀光飯店",
-          "description": "面向都市觀光旅客的飯店品牌，以探索住宿地點周邊的街區與地方生活為特色。飯店不只是休息場所，也作為認識城市的出發點，透過在地資訊及各館設計的導覽體驗，協助旅客發掘一般觀光路線之外的景點。 官方數字及圖示區分服務類型：OMO1 膠囊飯店、OMO3 基本住宿型飯店、OMO5 精品飯店、OMO7 完整服務型飯店，另有機場飯店類型；並非星級。STR 的 Midscale 是 OMO 整體級距，不代表各系列均為同級。 OMO 的數字代表住宿產品類型：1 為膠囊旅館、3 為基本住宿、5 為精品飯店、7 為完整服務型飯店，另有機場飯店，並非星等。",
+          "description": "2018 年，星野集團在北海道旭川開設首間 OMO。各館邀請熟悉街區的工作人員帶旅客走訪小店與巷弄。名稱中的數字代表住宿類型，OMO1 為膠囊旅館，OMO3 為基本住宿型飯店，OMO5 為精品飯店，OMO7 為完整服務型飯店，另有機場飯店。數字與飯店星等無關。",
           "source": "https://hoshinoresorts.com/en/brands/",
           "aliases": [],
           "countryCode": "JP",
@@ -7644,7 +7727,10 @@
           "officialSegmentCheckedAt": "2026-12-14",
           "officialSegmentSupportingSources": [
             "https://hoshinoresorts.com/en/brands/omo/"
-          ]
+          ],
+          "debutCode": "JP",
+          "debutCountry": "日本",
+          "heritageSource": "https://hoshinoresorts.com/en/presscenter/01/2026/198756/"
         },
         {
           "id": "LHI-BRD-00253",
@@ -8987,8 +9073,8 @@
           "description": "香格里拉於二〇二五年推出的頂級奢華住宿品牌，首間酒店為杭州西湖畔的水知心居。品牌著重亞洲待客文化與地方傳統，透過個人專屬管家安排文化體驗，並以細緻且個人化的服務呈現目的地特色。",
           "source": "https://www.shangri-la.com/group/cn/our-story/about-shangri-la",
           "aliases": [],
-          "countryCode": "CN",
-          "country": "中國大陸",
+          "countryCode": null,
+          "country": "創立國家待確認",
           "categoryBasis": "官方品牌／住宿產品資料已核對；本輪未建立獨立STR級距，依官方定位或保留原編輯分類，不推定價格帶。",
           "marketPosition": "Ultra-luxury",
           "accommodationType": "住宅氛圍的小型奢華精品飯店",
@@ -9010,7 +9096,10 @@
           "officialMarketSegment": "Ultra Luxury",
           "officialMarketSegmentSource": "https://www.shangri-la.com/brand/",
           "officialDevelopmentSegment": "精品飯店",
-          "officialDevelopmentSegmentSource": "https://www.shangri-la.com/brand/"
+          "officialDevelopmentSegmentSource": "https://www.shangri-la.com/brand/",
+          "debutCode": "CN",
+          "debutCountry": "中國大陸",
+          "heritageSource": "https://www.shangri-la.com/group/media/media_post?post=A+New+Chapter+in+Asian+Hospitality"
         },
         {
           "id": "LHI-BRD-00276",
@@ -10196,7 +10285,7 @@
           "tier": "奢華（設計精品飯店）",
           "category": "luxury",
           "originalSegment": "Luxury collection",
-          "description": "費姆戴爾的精品酒店精選系列以凱特肯普主導的室內設計為特色，旗下旅宿遍及倫敦及紐約。各館維持不同的空間風格，透過餐飲、藝術及文化活動呈現城市生活，讓住客在具有住宅感的環境中體驗地方創意。",
+          "description": "1985 年，Tim 與 Kit Kemp 在倫敦開設 Dorset Square Hotel，開啟 Firmdale Hotels 的旅宿事業。Kit Kemp 以鮮明的色彩、布料與藝術品為每一間飯店設計不同的室內風格，從倫敦一路延伸到紐約。",
           "source": "https://www.firmdalehotels.com/the-firmdale-journal/celebrating-40-years-of-firmdale",
           "aliases": [],
           "countryCode": "GB",
@@ -10218,7 +10307,9 @@
           "officialSegmentSource": "https://www.firmdalehotels.com/about-firmdale-hotels",
           "officialSegmentCheckedAt": "2026-12-14",
           "officialMarketSegment": "Luxury",
-          "officialMarketSegmentSource": "https://www.firmdalehotels.com/about-firmdale-hotels"
+          "officialMarketSegmentSource": "https://www.firmdalehotels.com/about-firmdale-hotels",
+          "debutCode": "GB",
+          "debutCountry": "英國"
         }
       ],
       "history": [
@@ -10514,7 +10605,9 @@
           "officialMarketSegment": "Luxury",
           "officialMarketSegmentSource": "https://www.thepalacecompany.com/press-room/the-palace-company",
           "officialDevelopmentSegment": "歐式飯店及度假村",
-          "officialDevelopmentSegmentSource": "https://www.thepalacecompany.com/press-room/the-palace-company"
+          "officialDevelopmentSegmentSource": "https://www.thepalacecompany.com/press-room/the-palace-company",
+          "debutCode": "IT",
+          "debutCountry": "義大利"
         },
         {
           "id": "LHI-BRD-00330",
@@ -10927,7 +11020,9 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningNote": "STR同名 Imperial Hotel 列屬其他營運企業，不能套用至日本帝國酒店。；官方英文網站明稱日本奢華飯店；不推定統一星級。",
           "officialSegmentSource": "https://www.imperialhotel.co.jp/en",
-          "officialSegmentCheckedAt": "2026-12-14"
+          "officialSegmentCheckedAt": "2026-12-14",
+          "debutCode": "JP",
+          "debutCountry": "日本"
         }
       ],
       "history": [
@@ -11006,7 +11101,10 @@
           "categoryCheckedAt": "2026-12-14",
           "positioningNote": "官方明確稱為Upscale Lifestyle，並定位精選服務型；日本大阪為首間飯店。；集團新聞稿稱Upscale Lifestyle，品牌2020年開幕公告稱select-service。",
           "officialSegmentSource": "https://www.palacehotel.co.jp/english/press/",
-          "officialSegmentCheckedAt": "2026-12-14"
+          "officialSegmentCheckedAt": "2026-12-14",
+          "debutCode": "JP",
+          "debutCountry": "日本",
+          "heritageSource": "https://zentishotels.com/en/osaka/archive/202007153579/"
         }
       ],
       "history": [
@@ -11263,7 +11361,10 @@
           "officialMarketSegment": "Midscale",
           "officialMarketSegmentSource": "https://ma.emaar.com/en/press-release-listing/emaar-hospitality-group-marks-historic-milestone-of-50-operational-and-upcoming-hotel-projects/",
           "officialDevelopmentSegment": "當代生活風格",
-          "officialDevelopmentSegmentSource": "https://ma.emaar.com/en/press-release-listing/emaar-hospitality-group-marks-historic-milestone-of-50-operational-and-upcoming-hotel-projects/"
+          "officialDevelopmentSegmentSource": "https://ma.emaar.com/en/press-release-listing/emaar-hospitality-group-marks-historic-milestone-of-50-operational-and-upcoming-hotel-projects/",
+          "debutCode": "AE",
+          "debutCountry": "阿聯酋",
+          "heritageSource": "https://www.rovehotels.com/ar/%D8%A7%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1/"
         },
         {
           "id": "LHI-BRD-00322",
@@ -11521,7 +11622,9 @@
           "officialSegmentSource": "https://www.corinthia.com/en-gb/our-story/",
           "officialSegmentCheckedAt": "2026-12-14",
           "officialMarketSegment": "Luxury",
-          "officialMarketSegmentSource": "https://www.corinthia.com/en-gb/our-story/"
+          "officialMarketSegmentSource": "https://www.corinthia.com/en-gb/our-story/",
+          "debutCode": "MT",
+          "debutCountry": "馬爾他"
         }
       ],
       "history": [
@@ -11682,7 +11785,9 @@
           "officialSegmentSource": "https://fasano.com.br/en/history/",
           "officialSegmentCheckedAt": "2026-12-14",
           "officialMarketSegment": "Luxury",
-          "officialMarketSegmentSource": "https://fasano.com.br/en/history/"
+          "officialMarketSegmentSource": "https://fasano.com.br/en/history/",
+          "debutCode": "BR",
+          "debutCountry": "巴西"
         }
       ],
       "history": [
@@ -11892,7 +11997,7 @@
           "name": "HOTEL THE MITSUI",
           "tier": "奢華（飯店及度假村）",
           "category": "luxury",
-          "description": "三井不動產集團自主發展的頂級奢華飯店品牌，以日本之美為核心，結合地方歷史、傳統工藝、建築、料理與細緻款待。首間京都飯店於2020年11月3日開幕，第二間箱根飯店預定2026年12月15日開幕。京都單館與萬豪 Luxury Collection 的合作不代表品牌本身隸屬萬豪。",
+          "description": "HOTEL THE MITSUI 是三井不動產集團發展的頂級奢華飯店品牌，結合日本傳統工藝、建築與料理。首館於 2020 年 11 月 3 日在京都開幕，第二間於 2026 年 12 月 15 日在箱根小涌谷開幕。京都館也加入萬豪旗下的豪華精選系列，品牌仍由三井發展。",
           "source": "https://www.mitsuifudosan.co.jp/english/corporate/news/2026/0713_01/",
           "aliases": [],
           "countryCode": "JP",
@@ -11913,7 +12018,10 @@
           "positioningNote": "2026年7月官方公告明列奢華飯店業務。",
           "originalSegment": "Luxury",
           "officialSegmentSource": "https://www.mitsuifudosan.co.jp/english/corporate/news/2026/0713_01/",
-          "officialSegmentCheckedAt": "2026-12-14"
+          "officialSegmentCheckedAt": "2026-12-14",
+          "debutCode": "JP",
+          "debutCountry": "日本",
+          "heritageSource": "https://prtimes.jp/main/html/rd/p/000000112.000054747.html"
         },
         {
           "id": "LHI-BRD-00351",
@@ -11921,7 +12029,7 @@
           "tier": "中階（中高階商務／觀光）",
           "category": "midscale",
           "originalSegment": "Upper-middle-class lodging-focused hotel / standard series",
-          "description": "三井花園酒店於1984年開始營運，原以日本都市商務住宿為主要市場，2022年以 Stay in the Garden 重新塑造品牌，延伸至觀光、休養及長住需求。一般系列著重交通便利、舒適客房、實用設施與地方特色，屬中高階住宿主體型飯店。本指南將一般系列與旗下較高階的 PREMIER 系列分列，以反映產品差異；整體品牌近年的升級策略不代表所有一般系列飯店均達到 PREMIER 定位。",
+          "description": "三井花園酒店於 1984 年在大阪開出首館，早期以日本都市商務住宿為主。2022 年以 Stay in the Garden 重新定位，擴展到觀光、休養及長住需求。一般系列著重交通便利與客房實用性，旗下另設較高階的 PREMIER 系列。",
           "source": "https://www.mitsuifudosan.co.jp/english/corporate/news/2022/1121_01/",
           "aliases": [],
           "countryCode": "JP",
@@ -11938,7 +12046,10 @@
           "chainScaleScope": "Mitsui Garden Hotel 整體品牌，未分一般與PREMIER",
           "positioningNote": "STR整體品牌為Upscale，未單獨分類一般系列及PREMIER。一般系列暫維持原商務／中高階編輯分類，不將整體STR級距直接套用至任一子系列。；官方歷史品牌定位；2026年仍列住宿主體型業務。PREMIER另列。",
           "officialSegmentSource": "https://www.mitsuifudosan.co.jp/english/corporate/news/2022/1019/",
-          "officialSegmentCheckedAt": "2026-12-14"
+          "officialSegmentCheckedAt": "2026-12-14",
+          "debutCode": "JP",
+          "debutCountry": "日本",
+          "heritageSource": "https://www.mitsuifudosan.co.jp/english/corporate/ir/library/integratedreport/pdf/IR2022_en_04_04.pdf#page=1"
         },
         {
           "id": "LHI-BRD-00375",
@@ -11946,7 +12057,7 @@
           "tier": "高端（住宿主體型）",
           "category": "premium",
           "originalSegment": "PREMIER Series / premium class",
-          "description": "Mitsui Garden Hotels PREMIER 為三井花園酒店旗下較高階的住宿系列，與一般系列共用品牌及營運體系，但更著重空間質感、設計、景觀與住宿體驗。各館依所在地及實際條件提供不同客房、餐飲與休憩設施，並非每館都有相同設備。官方以 PREMIER Series 或 premium-class hotels 稱呼此級別，本指南獨立呈現其市場定位，不視為另一間營運公司或獨立母品牌。",
+          "description": "PREMIER 是三井花園酒店旗下較高階的系列，與一般系列共用營運體系。各館透過建築設計、公共空間及窗外景觀展現城市特色，並依地點與建築條件安排餐廳及休憩設施。",
           "source": "https://www.mitsuifudosan.co.jp/english/corporate/news/2024/0201/",
           "aliases": [
             "Mitsui Garden Hotel PREMIER"
@@ -12026,7 +12137,10 @@
           ],
           "positioningNote": "2026年7月官方仍列次世代生活風格及住宿主體型業務，未指定獨立市場級距。；官方產品概念，未明訂統一市場級距。",
           "officialSegmentSource": "https://www.mitsuifudosan.co.jp/english/corporate/news/2026/0713_01/",
-          "officialSegmentCheckedAt": "2026-12-14"
+          "officialSegmentCheckedAt": "2026-12-14",
+          "debutCode": "JP",
+          "debutCountry": "日本",
+          "heritageSource": "https://www.mitsuifudosan.co.jp/english/corporate/news/2020/0128_01/download/20200128.pdf#page=1"
         }
       ],
       "subgroups": [
@@ -15346,7 +15460,7 @@
           "tier": "健康管理度假村",
           "category": "mixed",
           "originalSegment": "健康管理度假村",
-          "description": "品牌將住宿、飲食、運動與健康諮詢安排在同一座度假村。從阿爾卑斯山區到北海沿岸，各館依當地地勢規劃客房和休息區，讓住客在預約行程之間保有安靜散步及獨處的空間。",
+          "description": "1984 年，Lanserhof 在奧地利因斯布魯克附近的蘭斯起步。品牌將住宿、飲食、運動與健康諮詢安排在同一座度假村。從阿爾卑斯山區到北海沿岸，各館依當地地勢規劃客房和休息區，讓住客在預約行程之間保有安靜散步及獨處的空間。",
           "source": "https://lanserhof.com/en/history",
           "aliases": [],
           "countryCode": "AT",
@@ -15367,7 +15481,9 @@
           "officialSegmentSource": "https://lanserhof.com/en/history",
           "officialSegmentCheckedAt": "2026-12-17",
           "officialDevelopmentSegment": "健康管理度假村",
-          "officialDevelopmentSegmentSource": "https://lanserhof.com/en/history"
+          "officialDevelopmentSegmentSource": "https://lanserhof.com/en/history",
+          "debutCode": "AT",
+          "debutCountry": "奧地利"
         }
       ],
       "history": [
