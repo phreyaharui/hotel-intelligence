@@ -106,7 +106,7 @@
       "里約熱內盧",
       "Four Seasons",
       "2029",
-      "預計開幕",
+      "約 120 間",
       "https://www.fourseasons.com/newopenings/",
       "改裝重開"
     ],
@@ -116,11 +116,15 @@
       [
         "前身與改建",
         "https://hauteliving.com/2026/12/new-luxury-hotels-rio-de-janeiro-copacabana-palace-sofitel-ipanema-four-seasons-leblon/805099/"
+      ],
+      [
+        "四季集團改建公告",
+        "https://press.fourseasons.com/content/fourseasons_pressroom/printView.html?pageToPrint=%2Fcontent%2Ffourseasons_pressroom%2Fen%2Fnews%2Fcorporate%2F2025%2Fnew_four_seasons_in__958227572"
       ]
     ],
-    "progress": "四季將在 Leblon 海灘改建既有飯店，品牌名錄列出 2029 年。",
+    "progress": "四季預計 2029 年在 Leblon 海灘迎賓，將原館改建為約 120 間可眺望大西洋的客房與套房。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "adminDivision1": "里約熱內盧州",
     "formerName": "Hotel Marina Palace",
     "ownerReview": {
@@ -130,7 +134,12 @@
         "https://prefeitura.rio/cidade/rede-four-seasons-anuncia-sua-primeira-unidade-no-rio-no-leblon-onde-funcionava-o-hotel-marina-palace/",
         "https://www.fourseasons.com/newopenings/"
       ]
-    }
+    },
+    "searchAliases": [
+      "Leblon",
+      "里約熱內盧四季酒店",
+      "Rio de Janeiro Leblon"
+    ]
   },
   {
     "row": [
@@ -674,7 +683,7 @@
       "Speightstown",
       "Pendry",
       "2027",
-      "新建海濱飯店 · 80 間",
+      "秋季 · 80 間",
       "https://www.pendry.com/media/pendry-barbados-tops-off-resort-and-residences-ahead-of-2027-opening/",
       "新飯店"
     ],
@@ -692,9 +701,13 @@
       [
         "工程範圍",
         "https://quasarcg.com/hospitality-projects/pendry-barbados-hotel-and-residences"
+      ],
+      [
+        "Preferred Hotels & Resorts 開幕名單",
+        "https://preferredhotels.com/bulletin/preferred-hotels-resorts-revels-its-new-independent-hotel-openings-2027"
       ]
     ],
-    "progress": "Pendry 在海濱新建飯店，另行整修原 Port Ferdinand 碼頭及住宅。飯店於 2026 年 4 月封頂，預計 2027 年開幕。除 80 間客房及套房外，另有 46 戶品牌住宅。",
+    "progress": "海濱新館於 2026 年 4 月封頂，Preferred Hotels & Resorts 預計 2027 年秋季迎賓。飯店規劃 80 間客房與套房，46 戶品牌住宅及既有碼頭整修另計。",
     "risk": "",
     "checked": "2026-12-17",
     "adminDivision1": "聖彼得堂區",
@@ -704,6 +717,10 @@
       "https://www.pendryresidences.com/barbados/contact/",
       "https://quasarcg.com/hospitality-projects/pendry-barbados-hotel-and-residences",
       "https://www.pendry.com/media/pendry-barbados-tops-off-resort-and-residences-ahead-of-2027-opening/"
+    ],
+    "searchAliases": [
+      "巴貝多彭德里",
+      "St. Peter Barbados"
     ]
   },
   {
@@ -802,7 +819,7 @@
       "Alto Agrelo",
       "The Unbound Collection by Hyatt",
       "2028",
-      "當地媒體預估",
+      "9 月 · 當地媒體預估",
       "https://newsroom.hyatt.com/CasaDuhauDevelopment",
       "奢華旅宿"
     ],
@@ -816,12 +833,21 @@
       [
         "開發方說明會報導",
         "https://www.losandes.com.ar/economia/mendoza-real-estate-summit-como-crecen-las-inversiones-hoteles-lujo-y-residencias-marca-n6014618"
+      ],
+      [
+        "門多薩旅宿開發進度",
+        "https://lugares.news/nuevos-hoteles-de-lujo-en-mendoza/"
       ]
     ],
-    "progress": "凱悅原訂 2027 年底開幕。當地媒體報導工程進度後改估 2028 年，月份仍待品牌確認。",
+    "progress": "凱悅原訂 2027 年底開幕。當地媒體報導工程預計 2028 年 7 月完工，9 月迎賓。飯店規劃 40 棟別墅及主樓 12 間套房，住宅另計。",
     "risk": "",
-    "checked": "2026-12-16",
-    "adminDivision1": "門多薩省"
+    "checked": "2026-12-17",
+    "adminDivision1": "門多薩省",
+    "searchAliases": [
+      "Reserva Alto Agrelo",
+      "門多薩杜豪",
+      "Mendoza Casa Duhau"
+    ]
   },
   {
     "row": [
@@ -2790,6 +2816,325 @@
       "basis": "luxury",
       "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-to-bring-its-pioneering-intercontinental-brand-to-ecuador",
       "checked": "2026-12-17"
+    }
+  },
+  {
+    "row": [
+      "The St. Regis Papagayo Resort",
+      "哥斯大黎加",
+      "帕帕加約灣",
+      "St. Regis",
+      "2027",
+      "預計開幕 · 120 間",
+      "https://srresidencespapagayo.com/the-st-regis-papagayo-resort-in-costa-rica-breaks-ground/",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "瓜納卡斯特省",
+    "profile": "",
+    "progress": "聯合國旅遊組織的投資指南列出 2027 年開幕計畫。開發商 Solana 確認度假村規劃 120 間客房與套房，另有 143 戶品牌住宅。確切迎賓月份待公布。",
+    "links": [
+      [
+        "聯合國旅遊組織投資指南",
+        "https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2025-09/invirtiendo-en-costa-rica-sp.pdf#page=83"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "St Regis Papagayo",
+      "Papagayo Gulf",
+      "Golfo de Papagayo",
+      "Guanacaste",
+      "帕帕加約瑞吉",
+      "巴帕加約灣"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://srresidencespapagayo.com/the-st-regis-papagayo-resort-in-costa-rica-breaks-ground/",
+      "checked": "2026-12-17"
+    }
+  },
+  {
+    "row": [
+      "Kempinski Laje de Pedra",
+      "巴西",
+      "Canela",
+      "Kempinski",
+      "2029",
+      "業者預估 · 156 間",
+      "https://www.kempinski.com/en/development/upcoming-openings/kempinski-laje-de-pedra-canela-brazil",
+      "改裝重開"
+    ],
+    "official": true,
+    "adminDivision1": "南里約格朗德州",
+    "profile": "",
+    "progress": "原飯店於 2020 年停業，易主後由新團隊整修改建。業者預計首批品牌住宅於 2028 年啟用，156 間飯店客房約於 2029 年迎賓。",
+    "links": [
+      [
+        "業者分期時程訪談",
+        "https://www.melhoresdestinos.com.br/kempinski-laje-de-pedra-abertura-2029.html"
+      ],
+      [
+        "原館交易報導",
+        "https://bpmoney.com.br/negocios/rede-de-hoteis-de-luxo-kempinski-chega-ao-brasil-com-lancamento-de-resort-em-canela-rs/"
+      ],
+      [
+        "凱賓斯基簽約公告",
+        "https://www.kempinski.com/en/press-room/kempinski-hotels-to-debut-in-brazil"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "DELAYED",
+    "searchAliases": [
+      "Kempinski Laje de Pedra Canela",
+      "卡內拉凱賓斯基",
+      "卡內拉",
+      "Serra Gaúcha",
+      "Rio Grande do Sul"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.kempinski.com/en/press-room/kempinski-hotels-to-debut-in-brazil",
+      "checked": "2026-12-17"
+    },
+    "formerName": "Hotel Laje de Pedra",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://bpmoney.com.br/negocios/rede-de-hoteis-de-luxo-kempinski-chega-ao-brasil-com-lancamento-de-resort-em-canela-rs/",
+        "https://ri.habitasul.com.br/wp-content/uploads/2025/03/demonstracoes-contabeis-completas-companhia-hlp-sa-em-31122024.pdf#page=9",
+        "https://www.kempinski.com/en/press-room/kempinski-hotels-to-debut-in-brazil"
+      ]
+    }
+  },
+  {
+    "row": [
+      "The Meliá Collection Valle de Uco",
+      "阿根廷",
+      "Valle de Uco",
+      "The Meliá Collection",
+      "2029",
+      "年底 · 開發商目標",
+      "https://es.linkedin.com/posts/almarena-global_presentamos-nuestros-pr%C3%B3ximos-hoteles-en-activity-7468055625688576001-DSBD",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "門多薩省",
+    "profile": "",
+    "progress": "開發商 Grupo Almarena 預計 2029 年底在烏科谷葡萄園區迎賓。館內規劃餐飲與活動空間，另有 10 戶品牌住宅。飯店房數待確認。",
+    "links": [
+      [
+        "美利亞奢華品牌介紹",
+        "https://www.melia.com/en/discover/luxury-hotels/france"
+      ],
+      [
+        "開發時程資料",
+        "https://s3.us-east-2.amazonaws.com/cdn.fixscr.com/prod/data/uOhI-35CVrvKr4JVsXs9ql4vu0cTmzCe.pdf#page=6"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "Melia Collection Valle de Uco",
+      "烏科谷",
+      "Uco Valley",
+      "Mendoza",
+      "烏科谷美利亞"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.melia.com/en/discover/luxury-hotels/france",
+      "checked": "2026-12-17"
+    }
+  },
+  {
+    "row": [
+      "Casa Origen, Autograph Collection",
+      "阿根廷",
+      "Los Chacayes",
+      "Autograph Collection",
+      "2028",
+      "第 2 季 · 60 間",
+      "https://landglobalgroup.com/",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "門多薩省",
+    "profile": "",
+    "progress": "LAND Global Group 與當地酒莊合作開發，預計 2028 年第 2 季在烏科谷迎賓。規劃 60 間客房及 20 戶私人住宅，另有酒吧和水療中心。",
+    "links": [
+      [
+        "El Cronista 開發案報導",
+        "https://www.cronista.com/negocios/un-gigante-hotelero-internacional-desembarca-en-valle-de-uco-con-una-inversion-de-us-25-millones/"
+      ],
+      [
+        "開發商專訪",
+        "https://www.iprofesional.com/realestate/443061-el-nuevo-hotel-lujo-que-se-levanta-en-mendoza-en-alianza-con-conocida-bodega.amp"
+      ],
+      [
+        "房數與住宅規劃",
+        "https://www.iprofesional.com/vinos/453667-una-tradicional-bodega-de-mendoza-alojara-un-hotel-de-alta-gama.amp"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "Casa Origen Mendoza",
+      "Tunuyán",
+      "Tunuyan",
+      "Valle de Uco",
+      "Uco Valley",
+      "烏科谷",
+      "阿根廷傲途格"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.iprofesional.com/realestate/443061-el-nuevo-hotel-lujo-que-se-levanta-en-mendoza-en-alianza-con-conocida-bodega.amp",
+      "checked": "2026-12-17"
+    }
+  },
+  {
+    "row": [
+      "Roca Winery San Rafael",
+      "阿根廷",
+      "San Rafael",
+      "Registry Collection Hotels",
+      "2027",
+      "媒體預估",
+      "https://www.iprofesional.com/vinos/453667-una-tradicional-bodega-de-mendoza-alojara-un-hotel-de-alta-gama.amp",
+      ""
+    ],
+    "official": false,
+    "adminDivision1": "門多薩省",
+    "profile": "",
+    "progress": "當地媒體報導，Roca 家族將在聖拉斐爾酒莊開設溫德姆旗下 Registry Collection Hotels 度假酒店，預計 2027 年迎賓。客房及別墅數量待確認。",
+    "links": [
+      [
+        "當地旅遊媒體報導",
+        "https://lugares.news/nuevos-hoteles-de-lujo-en-mendoza/"
+      ],
+      [
+        "溫德姆品牌定位",
+        "https://corporate.wyndhamhotels.com/news-releases/wyndham-expands-global-luxury-portfolio-through-strategic-partnership-with-hotelrez-hotels-resorts/"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "Roca Winery San Rafael Hotel & Spa",
+      "Bodega Roca",
+      "聖拉斐爾",
+      "San Rafael Mendoza",
+      "Roca Winery, a Registry Collection Hotel & Spa"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://corporate.wyndhamhotels.com/news-releases/wyndham-expands-global-luxury-portfolio-through-strategic-partnership-with-hotelrez-hotels-resorts/",
+      "checked": "2026-12-17"
+    }
+  },
+  {
+    "row": [
+      "The Ritz-Carlton, Lima",
+      "秘魯",
+      "利馬 · Miraflores",
+      "The Ritz-Carlton",
+      "2028",
+      "媒體報導 · 月份待定",
+      "https://forbes.pe/negocios/2026-05-12/marriott-international-introducira-su-marca-the-ritz-carlton-a-peru",
+      "品牌轉換"
+    ],
+    "official": false,
+    "adminDivision1": "利馬省",
+    "profile": "",
+    "progress": "萬豪區域主管受訪時表示，米拉弗洛雷斯區現有的 JW Marriott Hotel Lima 將於整修後導入麗思卡爾頓品牌，目標為 2028 年。",
+    "links": [
+      [
+        "兩館及業主背景",
+        "https://hotevia.info/marriott-international-cambiara-en-2028-marcas-de-hoteles-en-lima-jw-marriott-sera-the-ritz-carlton-y-westin-sera-jw-marriott/"
+      ],
+      [
+        "Gestión 地點與品牌說明",
+        "https://gestion.pe/economia/empresas/marcas-de-lujo-de-marriott-llegan-a-lima-ritz-carlton-a-miraflores-y-jw-marriott-a-san-isidro-noticia/"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "The Ritz-Carlton Lima",
+      "Ritz Carlton Lima",
+      "利馬麗思卡爾頓",
+      "米拉弗洛雷斯",
+      "Larcomar"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.marriott.com/luxury/about-us",
+      "checked": "2026-12-17"
+    },
+    "formerName": "JW Marriott Hotel Lima",
+    "ownerReview": {
+      "continuity": "same",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.smv.gob.pe/ConsultasP8/temp/Informe%20de%20Valorizaci%C3%B3n%20de%20Inversiones%20Nacionales%20de%20Turismo%20S.A..pdf#page=17",
+        "https://hotevia.info/marriott-international-cambiara-en-2028-marcas-de-hoteles-en-lima-jw-marriott-sera-the-ritz-carlton-y-westin-sera-jw-marriott/",
+        "https://gestion.pe/economia/empresas/grupo-peruano-breca-compro-hoteles-marriott-lima-cusco-143405-noticia/"
+      ]
+    }
+  },
+  {
+    "row": [
+      "JW Marriott Hotel Lima",
+      "秘魯",
+      "利馬 · San Isidro",
+      "JW Marriott",
+      "2028",
+      "月份待定",
+      "https://es.linkedin.com/posts/intursa_talentointursa-activity-7506358814267359232-Rfya",
+      "品牌轉換"
+    ],
+    "official": true,
+    "adminDivision1": "利馬省",
+    "profile": "",
+    "progress": "INTURSA 已確認聖伊西德羅區的 Westin 將改以 JW Marriott 營運。依萬豪區域主管說明，預計 2028 年完成品牌轉換，館址位於 Paseo Begonias。",
+    "links": [
+      [
+        "萬豪區域主管訪談",
+        "https://forbes.pe/negocios/2026-05-12/marriott-international-introducira-su-marca-the-ritz-carlton-a-peru"
+      ],
+      [
+        "兩館及業主背景",
+        "https://hotevia.info/marriott-international-cambiara-en-2028-marcas-de-hoteles-en-lima-jw-marriott-sera-the-ritz-carlton-y-westin-sera-jw-marriott/"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "JW Marriott Lima San Isidro",
+      "利馬 JW 萬豪",
+      "利馬威斯汀",
+      "聖伊西德羅",
+      "Paseo Begonias",
+      "The Westin Lima Hotel and Convention Center"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.marriott.com/luxury/about-us",
+      "checked": "2026-12-17"
+    },
+    "formerName": "The Westin Lima Hotel & Convention Center",
+    "ownerReview": {
+      "continuity": "same",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.smv.gob.pe/ConsultasP8/temp/Informe%20de%20Valorizaci%C3%B3n%20de%20Inversiones%20Nacionales%20de%20Turismo%20S.A..pdf#page=17",
+        "https://hotevia.info/marriott-international-cambiara-en-2028-marcas-de-hoteles-en-lima-jw-marriott-sera-the-ritz-carlton-y-westin-sera-jw-marriott/",
+        "https://gestion.pe/economia/empresas/grupo-peruano-breca-compro-hoteles-marriott-lima-cusco-143405-noticia/",
+        "https://es.linkedin.com/posts/intursa_talentointursa-activity-7506358814267359232-Rfya"
+      ]
     }
   }
 ]

@@ -2767,5 +2767,78 @@
       "source": "https://apiex.gov.mz/wp-content/uploads/2026/11/Invest-in-Mozambique-Guide-2026.pdf#page=22",
       "checked": "2026-12-17"
     }
+  },
+  {
+    "row": [
+      "O’Two Mar",
+      "南非",
+      "開普敦",
+      "O’Two Hotels",
+      "2027",
+      "月份待定",
+      "https://www.otwohotels.com/mar/",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "西開普省",
+    "profile": "O’Two Hotels 是扎根開普敦海濱的精品飯店品牌。Mar 以寬敞套房、海景與個人化服務為特色，與同品牌的 Terra 分別營運。",
+    "progress": "O’Two Hotels 預計 2027 年於開普敦 Mouille Point 海濱開設以套房為主的新館，地址為 3 Surrey Place。",
+    "links": [
+      [
+        "品牌旗下兩館",
+        "https://www.otwohotels.com/"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "O'Two Mar",
+      "OTwo Mar",
+      "O Two Mar",
+      "Mouille Point",
+      "Cape Town",
+      "3 Surrey Place"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.otwohotels.com/mar/",
+      "checked": "2026-12-17"
+    }
+  },
+  {
+    "row": [
+      "ananea Baron Zanzibar",
+      "坦尚尼亞",
+      "Pwani Mchangani",
+      "ananea",
+      "2027",
+      "夏季 · 148 間套房",
+      "https://www.dertour-hotels.com/en/ananea-baron-zanzibar/",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "桑給巴爾北區",
+    "profile": "ananea 與 Baron Hotels & Resorts 在桑給巴爾島的白沙灘旁打造全套房度假村，依旅客需求分為成人及親子兩個住宿區域。",
+    "progress": "預計 2027 年夏季在桑給巴爾東岸開幕。這座全包式度假村設有可直接入池的成人專區套房，以及適合家庭的 Village Suites。",
+    "links": [
+      [
+        "Baron 度假村官網",
+        "https://baronhotels.com/ananea-baron-zanzibar/"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "Ananea Baron Hotel Zanzibar",
+      "Baron Zanzibar",
+      "桑吉巴",
+      "桑給巴爾島",
+      "Zanzibar"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://baronhotels.com/ananea-baron-zanzibar/",
+      "checked": "2026-12-17"
+    }
   }
 ]

@@ -1995,22 +1995,31 @@
       [
         "產業訪談",
         "https://www.spabusiness.com/spa-business-magazine/Interview-Christian-Siegling-and-Eva-Maria-Hasenauer/38944"
+      ],
+      [
+        "品牌開發時程與房數",
+        "https://lanserhof.com/en/docs-and-informations"
       ]
     ],
-    "progress": "Lanserhof 官網列 2027 年初，近期產業訪談則提及同年 6 月。度假村位於 Casares 的 Finca Cortesín 旁。",
+    "progress": "度假村位於 Casares 的 Finca Cortesín 園區，規劃 71 間客房與套房。品牌資料列 2027 年第 1 季，產業訪談另提及 6 月，確切月份待確認。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "row": [
       "Lanserhof Marbella",
       "西班牙",
       "Casares",
       "Lanserhof",
       "2027",
-      "開幕月份待確認",
+      "月份待定 · 71 間",
       "https://lanserhof.com/en/lanserhof-marbella",
       "新飯店"
     ],
-    "adminDivision1": "安達盧西亞自治區"
+    "adminDivision1": "安達盧西亞自治區",
+    "searchAliases": [
+      "Finca Cortesín",
+      "Finca Cortesin",
+      "卡薩雷斯"
+    ]
   },
   {
     "official": true,
@@ -2717,7 +2726,7 @@
       "Muralto, Locarno",
       "Luxury Collection",
       "2027",
-      "6 月",
+      "6 月 · 110 間",
       "https://www.marriott.com/en-us/hotels/milgl-grand-hotel-locarno-a-luxury-collection-hotel/overview/",
       "改裝重開"
     ],
@@ -2731,11 +2740,19 @@
       [
         "修復案",
         "https://stan-ticino.ch/wp-content/uploads/2026/06/GHL_comunicato_stampa_22dicembre2022.pdf#page=1"
+      ],
+      [
+        "萬豪歐洲奢華飯店開幕公告",
+        "https://marriott-international.pressarea.com/de/pressrelease/details/26631"
+      ],
+      [
+        "營運團隊修復計畫",
+        "https://www.arabella.com/en/grand-hotel-locarno-a-luxury-collection-hotel/"
       ]
     ],
-    "progress": "萬豪新館名錄列出 6 月。這間 1876 年開業的歷史飯店位在瑞士的馬焦雷湖畔。",
+    "progress": "這間 1876 年開業的歷史飯店位於馬焦雷湖畔。萬豪新館名錄列出 2027 年 6 月，營運團隊與集團均確認規劃 110 間客房與套房。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "adminDivision1": "提契諾州",
     "formerName": "Grand Hotel Locarno",
     "ownerReview": {
@@ -2745,7 +2762,11 @@
         "https://www.arabella.com/en/arabella-hospitality-se-and-art-family-office-sa-bring-new-splendor-to-the-grand-hotel-locarno/",
         "https://www.marriott.com/en-us/hotels/milgl-grand-hotel-locarno-a-luxury-collection-hotel/overview/"
       ]
-    }
+    },
+    "searchAliases": [
+      "洛迦諾大飯店",
+      "Lake Maggiore"
+    ]
   },
   {
     "row": [
@@ -2754,7 +2775,7 @@
       "Marbella",
       "Luxury Collection",
       "2027",
-      "翻修後重開",
+      "第 3 季 · 227 間",
       "https://www.prnewswire.com/news-releases/beyond-the-stay-marriott-internationals-luxury-group-envisions-a-new-era-of-luxury-defined-by-belonging-302954875.html",
       "品牌轉換"
     ],
@@ -2768,11 +2789,15 @@
       [
         "整修工程",
         "https://www.surinenglish.com/malaga/marbella-san-pedro/marbella-approves-renovation-two-iconic-hotels-with-20260422154718-nt.html"
+      ],
+      [
+        "萬豪歐洲奢華飯店開幕公告",
+        "https://marriott-international.pressarea.com/de/pressrelease/details/26631"
       ]
     ],
-    "progress": "萬豪將此館列入 2027 年新館名單，原 Hotel Guadalmina 整修後將加入 Luxury Collection。",
+    "progress": "萬豪預計於 2027 年第 3 季迎賓。原 Hotel Guadalmina 整修後加入 Luxury Collection，全館 227 間客房中有 23 間可直通泳池。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "adminDivision1": "安達盧西亞自治區",
     "formerName": "Hotel Guadalmina",
     "ownerReview": {
@@ -2782,7 +2807,11 @@
         "https://gathospitality.es/gat-cierra-su-ciclo-en-guadalmina-habiendo-alcanzado-un-volumen-de-negocio-anual-sostenido-de-mas-de-8-millones-de-euros/",
         "https://www.surinenglish.com/malaga/marbella-san-pedro/marbella-approves-renovation-two-iconic-hotels-with-20260422154718-nt.html"
       ]
-    }
+    },
+    "searchAliases": [
+      "Guadalmina Marbella",
+      "馬貝拉豪華精選"
+    ]
   },
   {
     "row": [
@@ -2791,7 +2820,7 @@
       "米蘭",
       "W Hotels",
       "2027",
-      "月份待定",
+      "第 4 季 · 178 間",
       "https://www.prnewswire.com/news-releases/beyond-the-stay-marriott-internationals-luxury-group-envisions-a-new-era-of-luxury-defined-by-belonging-302954875.html",
       "改裝重開"
     ],
@@ -2801,11 +2830,15 @@
       [
         "原址報導",
         "https://hoteleditorial.com/w-hotel-milan-opening/"
+      ],
+      [
+        "萬豪歐洲奢華飯店開幕公告",
+        "https://marriott-international.pressarea.com/de/pressrelease/details/26631"
       ]
     ],
-    "progress": "萬豪將米蘭列入 2027 年開幕計畫，館址為 Corso Giacomo Matteotti 的既有飯店。",
+    "progress": "萬豪預計 2027 年第 4 季開幕。飯店位於 Corso Giacomo Matteotti，原館改裝後規劃 178 間客房。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "adminDivision1": "倫巴底大區",
     "formerName": "Palazzo Matteotti",
     "ownerReview": {
@@ -2815,7 +2848,11 @@
         "https://ordingegneri.it/wp-content/uploads/sites/118/2024/07/Articolo_Ing._Arturo_Donadio.pdf#page=1",
         "https://www.travelquotidiano.com/alberghi/marriott-prosegue-lespansione-w-hotels-in-italia-prossime-tappe-napoli-e-milano-ex-boscolo/tqid-425231"
       ]
-    }
+    },
+    "searchAliases": [
+      "W Milano",
+      "米蘭 W 飯店"
+    ]
   },
   {
     "row": [
@@ -2824,7 +2861,7 @@
       "曼徹斯特",
       "W Hotels",
       "2027",
-      "年底",
+      "下半年 · 170 間",
       "https://www.st-michaels.com/stay",
       ""
     ],
@@ -2834,12 +2871,20 @@
       [
         "萬豪年度公告",
         "https://www.prnewswire.com/news-releases/beyond-the-stay-marriott-internationals-luxury-group-envisions-a-new-era-of-luxury-defined-by-belonging-302954875.html"
+      ],
+      [
+        "萬豪歐洲奢華飯店開幕公告",
+        "https://marriott-international.pressarea.com/de/pressrelease/details/26631"
       ]
     ],
-    "progress": "開發商預告 St. Michael’s 複合開發案的五星級 W 飯店將於 2027 年底開幕。",
+    "progress": "萬豪列 2027 年第 3 季，St. Michael’s 開發商則預告同年稍晚迎賓。飯店規劃 170 間客房，另有 213 戶品牌住宅。",
     "risk": "",
-    "checked": "2026-12-16",
-    "adminDivision1": "英格蘭"
+    "checked": "2026-12-17",
+    "adminDivision1": "英格蘭",
+    "searchAliases": [
+      "曼徹斯特 W 飯店",
+      "St. Michael’s Manchester"
+    ]
   },
   {
     "row": [
@@ -3013,6 +3058,233 @@
     "scopeReview": {
       "basis": "luxury",
       "source": "https://www.radissonhotels.com/en-us/corporate/media/press-releases/looking-ahead-radisson-collection-expands-in-key-destinations-in-2026-and-2027",
+      "checked": "2026-12-17"
+    }
+  },
+  {
+    "row": [
+      "Seljalandsfoss Horizons",
+      "冰島",
+      "塞里雅蘭瀑布附近",
+      "Seljalandsfoss Horizons",
+      "2027",
+      "3 月 · 飯店新館",
+      "https://seljalandsfoss.is/the-new-hotel/",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "南部區",
+    "profile": "這座家族經營的奢華旅宿鄰近冰島南岸的塞里雅蘭瀑布。冰島建築師 Davíð Pitt 保留穀倉原有的建築特色，以天然材料搭配大片景觀窗。",
+    "progress": "預計 2027 年 3 月開放以老穀倉改建的新館，設有餐廳、戶外熱水池及桑拿。園區內的別墅、公寓與套房已先行營運。",
+    "links": [
+      [
+        "園區與既有住宿",
+        "https://seljalandsfoss.is/"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "Seljalandsfoss Waterfall",
+      "塞里雅蘭瀑布",
+      "塞里雅蘭",
+      "Seljalandsfoss Horizons Hotel",
+      "Suðurland"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://seljalandsfoss.is/the-new-hotel/",
+      "checked": "2026-12-17"
+    }
+  },
+  {
+    "row": [
+      "Mountain Retreat – Þjórsárdalur",
+      "冰島",
+      "Þjórsárdalur",
+      "Blue Lagoon Iceland",
+      "2028",
+      "春季 · 40 間",
+      "https://www.thjorsardalur.is/accommodation/mountain-retreat",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "南部區",
+    "profile": "Blue Lagoon Iceland 在冰島南部的火山河谷打造山景旅宿，將飯店嵌入山坡，讓客房面向開闊的谷地。園區另設地熱浴場與餐廳。",
+    "progress": "預計 2028 年春季開幕，40 間客房中包含 10 間套房。山谷內另有小木屋預計 2027 年夏季先行開放。",
+    "links": [
+      [
+        "園區分期計畫",
+        "https://www.thjorsardalur.is/"
+      ],
+      [
+        "集團開發計畫及房數",
+        "https://www.landsbankinn.is/uploads/documents/fyrirtaekifelog/blaa-lonid/2026-information-memorandum-blue-lagoon.pdf#page=31"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "Mountain Retreat Thjorsardalur",
+      "Thjorsardalur",
+      "Þjórsárdalur Mountain Retreat",
+      "冰島藍湖",
+      "Suðurland"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.landsbankinn.is/uploads/documents/fyrirtaekifelog/blaa-lonid/2026-information-memorandum-blue-lagoon.pdf#page=31",
+      "checked": "2026-12-17"
+    }
+  },
+  {
+    "row": [
+      "Sofitel Kaštela",
+      "克羅埃西亞",
+      "Kaštel Stari",
+      "Sofitel",
+      "2029",
+      "年底 · 137 間",
+      "https://press.accor.com/sofitel-announces-sofitel-kastela-introducing-the-first-international-luxury-hotel-brand-to-croatia/?lang=eng",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "斯普利特-達爾馬提亞縣",
+    "profile": "",
+    "progress": "Odien 規劃在亞得里亞海岸興建克羅埃西亞首間索菲特酒店，預計 2027 年下半年展開主體工程，2029 年底迎賓。",
+    "links": [
+      [
+        "開發商 Odien 工程時程",
+        "https://www.odiengroup.com/hospitality/kastela/"
+      ],
+      [
+        "基地沿革",
+        "https://larevuedeshotels.com/en/sofitel-kastela-croatia-opening-2029"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "Sofitel Kastela",
+      "Kastel Stari",
+      "卡什泰拉",
+      "斯普利特索菲特",
+      "Kaštela"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://press.accor.com/sofitel-announces-sofitel-kastela-introducing-the-first-international-luxury-hotel-brand-to-croatia/?lang=eng",
+      "checked": "2026-12-17"
+    }
+  },
+  {
+    "row": [
+      "Conrad Meia Praia Algarve",
+      "葡萄牙",
+      "Lagos",
+      "Conrad",
+      "2027",
+      "第 2 季 · 116 間",
+      "https://stories.hilton.com/emea/releases/hilton-signs-conrad-meia-praia-algarve-a-new-luxury-beachfront-resort-in-portugals-algarve",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "法魯區",
+    "profile": "",
+    "progress": "希爾頓預計 2027 年春季開幕，開發團隊列為第 2 季。116 間海景客房與套房中有 7 間附私人小泳池，品牌住宅另計。",
+    "links": [
+      [
+        "IHSP 開發案資料",
+        "https://ihsp.pt/portfolio"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "Conrad Meia Praia",
+      "阿爾加維康萊德",
+      "拉哥斯",
+      "梅亞海灘",
+      "Meia Praia Beach"
+    ],
+    "scopeReview": {
+      "basis": "both",
+      "source": "https://ihsp.pt/portfolio",
+      "checked": "2026-12-17"
+    }
+  },
+  {
+    "row": [
+      "Casa dels Artistes",
+      "西班牙",
+      "巴塞隆納",
+      "The Ritz-Carlton",
+      "2027",
+      "6 月 · 館中館 · 60 間套房",
+      "https://marriott-international.pressarea.com/de/pressrelease/details/26631",
+      "館中館"
+    ],
+    "official": true,
+    "adminDivision1": "加泰隆尼亞自治區",
+    "profile": "",
+    "progress": "位於 Hotel Arts Barcelona 頂層的精品酒店，預計 2027 年 6 月迎賓。由 Ken Fulk 操刀設計，60 間套房含 2 間頂樓套房。",
+    "links": [
+      [
+        "Hosteltur 館中館報導",
+        "https://www.hosteltur.com/180243_un-hotel-de-ultralujo-dentro-del-hotel-arts-barcelona-la-apuesta-de-ritz-carlton-para-2027.html"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "La Casa dels Artistes",
+      "Hotel Arts Barcelona",
+      "巴塞隆納藝術酒店",
+      "Casa dels Artistes Barcelona"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://marriott-international.pressarea.com/de/pressrelease/details/26631",
+      "checked": "2026-12-17"
+    }
+  },
+  {
+    "row": [
+      "El Foro, a Luxury Collection Hotel, Seville",
+      "西班牙",
+      "塞維亞",
+      "Luxury Collection",
+      "TBA",
+      "開幕日待定 · 210 間",
+      "https://www.elforo-sevilla.com/",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "安達盧西亞自治區",
+    "profile": "",
+    "progress": "Vera Sevilla 開發案內的飯店原訂 2027 年 6 月迎賓。工地火災後，開發商估計將延後 6 至 9 個月，可能跨至 2028 年，確切時程待公布。",
+    "links": [
+      [
+        "開發商延期說明",
+        "https://www.diariodesevilla.es/sevilla/incendio-hotel-no-frenara-calendario_0_2007860430.html"
+      ],
+      [
+        "工程後續報導",
+        "https://www.diariodesevilla.es/sevilla/calificacion-ambiental-hotel-vera-sevilla_0_2008362079.amp.html"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "DELAYED",
+    "searchAliases": [
+      "El Foro Sevilla",
+      "Vera Sevilla",
+      "Los Remedios",
+      "塞維亞豪華精選",
+      "Altadis"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.marriott.com/luxury/about-us",
       "checked": "2026-12-17"
     }
   }
