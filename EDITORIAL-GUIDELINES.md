@@ -11,6 +11,14 @@ Brand origins, positioning, service philosophy, design approach, development dir
 ## Property
 Building and design history, architects, former names, renovation and conversion timeline, local culture, unique stories and property-level ownership when documented. Preserve detailed research and citations for future dedicated property articles. Keep established historic properties out of the future-opening tracker unless independently eligible for tracking (e.g. a qualifying reopening or conversion). An independent Hotel Heritage section is a future option, not implemented by this editorial change.
 
+### Independent hotels and alliances
+
+Write a single hotel's background in its opening card using `profile`. Attribute the owner, operator, building history and local design only where documented. Keep individual hotels out of the group directory and omit guest reviews and ratings. For independent groups with multiple hotels, document the group's history and brand approach in the directory. Use the existing origin fields and minimum brand introduction length.
+
+A marketing alliance does not establish ownership or a change of brand. Keep the property's identity in `row[3]`. For verified members, set `alliance` to the exact directory name and use `allianceCollection` for a named series within it. Cite the membership listing in the primary source or supplementary links. Check the particular hotel's luxury or five-star positioning separately.
+
+See the [European property and affiliation review](audit/2026-12-17/europe-independent.md).
+
 ### Hotel openings eligible for inclusion
 
 Include luxury hotels and resorts, or individual hotels explicitly positioned as five-star. Apply this rule to the openings tracker only. Retain the broader coverage of the brand directory.

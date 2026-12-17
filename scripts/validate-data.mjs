@@ -75,6 +75,26 @@ for(const h of scoped){
   assert(matchesHotel(h,h.row[0].toLowerCase()),'Hotel search: '+h.row[0]);
   for(const alias of h.searchAliases||[])assert(matchesHotel(h,alias.toLowerCase()),'Local name search: '+alias);
 }
+// A marketing alliance must not replace a property's brand or its operator.
+const allianceNames=new Set(data.alliances.map(a=>a.name));
+for(const h of active){
+  const [name,,,brand]=h.row;
+  assert(!h.allianceCollection||h.alliance,'Missing parent alliance: '+name);
+  if(!h.alliance)continue;
+  assert(allianceNames.has(h.alliance)&&!allianceNames.has(brand),'Alliance and brand must be distinct: '+name);
+  assert(h.profile?.trim()&&matchesHotel(h,h.alliance.toLowerCase()),'Missing member introduction or search term: '+name);
+  if(h.allianceCollection)assert(matchesHotel(h,h.allianceCollection.toLowerCase()),'Collection search: '+name);
+}
+for(const [name,member] of [['The Osório Hotel','Preferred Hotels & Resorts'],['Villa Emo','Relais & Châteaux'],['Hôtel Raphael Champs-Élysées','The Leading Hotels of the World']]){
+  const hotel=active.find(h=>h.row[0]===name);
+  assert.equal(hotel.alliance,member);
+  assert(!brands.some(b=>b.name===name),'Single hotel in brand guide: '+name);
+}
+for(const b of brands.filter(b=>/^LHI-BRD-004(?:0\d|1[0-4])$/.test(b.id))){
+  assert(b.country&&/^[A-Z]{2}$/.test(b.countryCode),'Missing brand origin: '+b.name);
+  assert((b.description.match(/\p{Script=Han}/gu)||[]).length>=50,'Short brand description: '+b.name);
+  assert(validUrl(b.source)&&validUrl(b.positioningSource),'Missing brand source: '+b.name);
+}
 console.log('Hotel positioning and search checked for '+scoped.length+' reviewed entries');
 console.log('Owner review and former name search passed');
 const index=read('index.html'),guide=read('brands.html');assert(!index.includes('const fallback='),'Stale embedded guide');assert(index.includes('brands.html'),'Missing guide navigation');assert(guide.includes('brands.js'),'Missing guide script');

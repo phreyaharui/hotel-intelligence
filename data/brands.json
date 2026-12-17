@@ -14232,6 +14232,748 @@
         "Hilai Hotel Group",
         "Grand Hilai Sun Moon Lake"
       ]
+    },
+    {
+      "id": "LHI-GRP-00086",
+      "name": "Almae Collection",
+      "zh": "",
+      "country": "法國",
+      "countryCode": "FR",
+      "description": "Vincent 與 Florence Gombault 從法國白朗峰山麓的 Armancette 出發，於 2021 年創立 Almae Collection。家族將山區飯店的待客方式帶到干邑與義大利，分別經營精品飯店和可獨立入住的度假宅邸。",
+      "source": "https://almae-collection.com/en/about-us/",
+      "brands": [
+        {
+          "id": "LHI-BRD-00400",
+          "name": "Almae Collection",
+          "tier": "奢華精品飯店與度假宅邸",
+          "category": "luxury",
+          "originalSegment": "奢華精品飯店與度假宅邸",
+          "description": "從阿爾卑斯山的木屋到干邑的花園宅邸，這個家族品牌讓每處旅宿保留當地的建築形式。館內以藝術品、地方食材和社區合作串起住宿體驗，旅客也可以選擇整棟入住。",
+          "source": "https://almae-collection.com/en/",
+          "aliases": [
+            "Almaé Collection"
+          ],
+          "countryCode": "FR",
+          "country": "法國",
+          "categorySource": "https://almae-collection.com/en/",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "Luxury",
+          "accommodationType": "精品飯店、度假旅宿、精選飯店系列",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://almae-collection.com/en/",
+          "positioningSupportingSources": [
+            "https://almae-collection.com/en/about-us/"
+          ],
+          "officialSegmentSource": "https://almae-collection.com/en/",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "奢華精品飯店與度假宅邸",
+          "officialDevelopmentSegmentSource": "https://almae-collection.com/en/",
+          "officialMarketSegment": "Luxury"
+        }
+      ],
+      "history": [
+        {
+          "year": 2021,
+          "type": "founding",
+          "description": "Gombault 夫婦以法國阿爾卑斯山區的 Armancette 為起點，成立 Almae Collection。",
+          "source": "https://almae-collection.com/en/about-us/"
+        }
+      ],
+      "aliases": [
+        "Almaé Collection"
+      ]
+    },
+    {
+      "id": "LHI-GRP-00087",
+      "name": "Les Hôtels Baverez",
+      "zh": "",
+      "country": "法國",
+      "countryCode": "FR",
+      "description": "巴黎的 Baverez 家族長年經營 Regina、Majestic 與 Raphael。創辦人 Léonard Tauber 將營運交給合夥人 Constant Baverez，之後由家族數代接手，三館各自沿用原有館名和建築特色。",
+      "source": "https://leshotelsbaverez.com/",
+      "brands": [
+        {
+          "id": "LHI-BRD-00401",
+          "name": "Les Hôtels Baverez",
+          "tier": "巴黎家族奢華飯店系列",
+          "category": "luxury",
+          "originalSegment": "巴黎家族奢華飯店系列",
+          "description": "這個巴黎家族經營的系列以三間各具風格的市區飯店為核心。旅客可以選擇面向羅浮宮一帶的古典飯店，也能在第十六區找到規模較小、設有水療空間的現代宅邸式旅宿。",
+          "source": "https://leshotelsbaverez.com/",
+          "aliases": [
+            "Les Hotels Baverez"
+          ],
+          "countryCode": "FR",
+          "country": "法國",
+          "categorySource": "https://leshotelsbaverez.com/",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "Luxury",
+          "accommodationType": "奢華精品飯店、精選飯店系列",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://leshotelsbaverez.com/",
+          "positioningSupportingSources": [],
+          "officialSegmentSource": "https://leshotelsbaverez.com/",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "巴黎家族奢華飯店系列",
+          "officialDevelopmentSegmentSource": "https://leshotelsbaverez.com/",
+          "officialMarketSegment": "Luxury"
+        }
+      ],
+      "history": [
+        {
+          "year": 1900,
+          "type": "brand_launch",
+          "description": "Léonard Tauber 創辦 Regina，奠定家族日後在巴黎經營多間飯店的基礎。",
+          "source": "https://leshotelsbaverez.com/"
+        }
+      ],
+      "aliases": [
+        "Les Hotels Baverez"
+      ]
+    },
+    {
+      "id": "LHI-GRP-00088",
+      "name": "Pellicano Hotels Italy",
+      "zh": "",
+      "country": "義大利",
+      "countryCode": "IT",
+      "description": "義大利 Sciò 家族自 1979 年接手托斯卡尼海岸的 Il Pellicano，陸續將旅宿事業拓展至拉吉歐海岸、伊斯基亞島與翁布里亞。Marie-Louise Sciò 參與集團經營和設計方向，延續家族對歷史建築的關注。",
+      "source": "https://www.pellicanohotels.com/en/our-story.html",
+      "brands": [
+        {
+          "id": "LHI-BRD-00402",
+          "name": "Pellicano Hotels",
+          "tier": "義大利奢華度假旅宿",
+          "category": "luxury",
+          "originalSegment": "義大利奢華度假旅宿",
+          "description": "品牌從義大利海岸的私人度假生活汲取靈感，為每座別墅與莊園保留不同的色彩、家具和庭園。餐桌上的地區風味與主人挑選的在地行程，讓住客從日常生活認識周邊城鎮。",
+          "source": "https://www.pellicanohotels.com/en/our-story.html",
+          "aliases": [
+            "Pellicano Hotels Italy"
+          ],
+          "countryCode": "IT",
+          "country": "義大利",
+          "categorySource": "https://www.pellicanohotels.com/en/our-story.html",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "Luxury",
+          "accommodationType": "精品飯店、度假旅宿、精選飯店系列",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.pellicanohotels.com/en/our-story.html",
+          "positioningSupportingSources": [
+            "https://www.pellicanohotels.com/en/hotels/hotel-il-pellicano/story-of-a-tuscan-home.html",
+            "https://www.journaldespalaces.com/en/pressrelease-75407-pellicano-hotels-italy-acquires-historic-la-badia-estate-near-orvieto-umbria.html"
+          ],
+          "officialSegmentSource": "https://www.pellicanohotels.com/en/our-story.html",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "義大利奢華度假旅宿",
+          "officialDevelopmentSegmentSource": "https://www.pellicanohotels.com/en/our-story.html",
+          "officialMarketSegment": "Luxury"
+        }
+      ],
+      "history": [
+        {
+          "year": 1979,
+          "type": "acquisition",
+          "description": "Roberto Sciò 買下托斯卡尼海岸的 Il Pellicano，家族由此投入飯店經營。",
+          "source": "https://www.pellicanohotels.com/en/hotels/hotel-il-pellicano/story-of-a-tuscan-home.html"
+        },
+        {
+          "year": 2025,
+          "type": "acquisition",
+          "description": "集團收購奧爾維耶托近郊的 La Badia，首度將這一系列旅宿帶進翁布里亞。",
+          "source": "https://www.journaldespalaces.com/en/pressrelease-75407-pellicano-hotels-italy-acquires-historic-la-badia-estate-near-orvieto-umbria.html"
+        }
+      ],
+      "aliases": [
+        "Pellicano Hotels",
+        "佩利卡諾"
+      ]
+    },
+    {
+      "id": "LHI-GRP-00089",
+      "name": "Sani/Ikos Group",
+      "zh": "",
+      "country": "希臘",
+      "countryCode": "GR",
+      "description": "集團的旅宿事業源自希臘哈爾基季基半島，首間 Sani Beach Club 於 1971 年開幕。集團自行開發、持有並經營濱海度假村，透過 Sani 經營多館共用設施的度假區，也以 Ikos 拓展地中海全包式度假市場。",
+      "source": "https://www.saniikos.com/",
+      "brands": [
+        {
+          "id": "LHI-BRD-00403",
+          "name": "Sani Resort",
+          "tier": "奢華濱海度假區",
+          "category": "luxury",
+          "originalSegment": "奢華濱海度假區",
+          "description": "五間風格不同的飯店沿希臘哈爾基季基海岸分布，共用遊艇碼頭及周邊休閒設施。園區鄰近生態保護區，住客可以在林地、海灘與碼頭之間散步，也能安排親子活動和出海行程。",
+          "source": "https://sani-resort.com/",
+          "aliases": [],
+          "countryCode": "GR",
+          "country": "希臘",
+          "categorySource": "https://www.saniikos.com/",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "Luxury",
+          "accommodationType": "度假村、家庭度假旅宿",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.saniikos.com/",
+          "positioningSupportingSources": [
+            "https://careers.saniikosgroup.com/about-us/"
+          ],
+          "officialSegmentSource": "https://sani-resort.com/",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "奢華濱海度假區",
+          "officialDevelopmentSegmentSource": "https://www.saniikos.com/",
+          "officialMarketSegment": "Luxury"
+        },
+        {
+          "id": "LHI-BRD-00404",
+          "name": "Ikos Resorts",
+          "tier": "全包式奢華度假村",
+          "category": "luxury",
+          "originalSegment": "全包式奢華度假村",
+          "description": "品牌將全包式假期延伸到度假村之外。住客可以到合作餐廳享用地方料理，或預約電動車自行探索沿岸小鎮。各館也為家庭與偏好安靜環境的成人規劃不同的休憩空間。",
+          "source": "https://ikosresorts.com/experiences/local-discovery/",
+          "aliases": [
+            "Ikos Grand Resort"
+          ],
+          "countryCode": "GR",
+          "country": "希臘",
+          "categorySource": "https://www.saniikos.com/news/sani%2Fikos-group-expands-mediterranean-footprint%2C-with-ikos-kassandra%2C-the-first-ikos-grand-resort",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "Luxury",
+          "accommodationType": "全包式度假村、家庭度假旅宿",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.saniikos.com/news/sani%2Fikos-group-expands-mediterranean-footprint%2C-with-ikos-kassandra%2C-the-first-ikos-grand-resort",
+          "positioningSupportingSources": [
+            "https://careers.saniikosgroup.com/about-us/",
+            "https://www.saniikos.com/"
+          ],
+          "officialSegmentSource": "https://ikosresorts.com/experiences/local-discovery/",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "全包式奢華度假村",
+          "officialDevelopmentSegmentSource": "https://www.saniikos.com/news/sani%2Fikos-group-expands-mediterranean-footprint%2C-with-ikos-kassandra%2C-the-first-ikos-grand-resort",
+          "officialMarketSegment": "Luxury"
+        }
+      ],
+      "history": [
+        {
+          "year": 1971,
+          "type": "brand_launch",
+          "description": "首間 Sani Beach Club 在希臘開幕，之後逐步發展出多間飯店與遊艇碼頭。",
+          "source": "https://careers.saniikosgroup.com/about-us/"
+        },
+        {
+          "year": 2015,
+          "type": "brand_launch",
+          "description": "集團在希臘推出 Ikos Resorts，主打全包式奢華海濱度假。",
+          "source": "https://careers.saniikosgroup.com/about-us/"
+        },
+        {
+          "year": 2025,
+          "type": "acquisition",
+          "description": "集團宣布收購卡桑德拉半島三間既有飯店，整合為首座 Ikos Grand Resort。",
+          "source": "https://www.saniikos.com/news/sani%2Fikos-group-expands-mediterranean-footprint%2C-with-ikos-kassandra%2C-the-first-ikos-grand-resort"
+        }
+      ],
+      "aliases": [
+        "Sani Ikos",
+        "Sani / Ikos"
+      ]
+    },
+    {
+      "id": "LHI-GRP-00090",
+      "name": "Althoff Hotels",
+      "zh": "",
+      "country": "德國",
+      "countryCode": "DE",
+      "description": "Thomas H. Althoff 與 Elke Diefenbach-Althoff 於 1984 年在科隆創業，從市區飯店拓展至宮堡與度假旅宿。集團依服務型態分別發展 Althoff Collection、AMERON 與 URBAN LOFT，餐飲與室內設計貫穿三個系列。",
+      "source": "https://www.althoffhotels.com/en/40-years-althoff-hotels",
+      "brands": [
+        {
+          "id": "LHI-BRD-00405",
+          "name": "Althoff Collection",
+          "tier": "五星級奢華飯店系列",
+          "category": "luxury",
+          "originalSegment": "五星級奢華飯店系列",
+          "description": "集團的五星級系列涵蓋歷史城堡、都會地標和度假旅宿。各館依建築本身選擇室內陳設與藝術作品，並透過主廚餐廳和地方食材，讓餐飲成為造訪飯店的重要理由。",
+          "source": "https://www.althoffhotels.com/en/brands",
+          "aliases": [],
+          "countryCode": "DE",
+          "country": "德國",
+          "categorySource": "https://www.althoffhotels.com/en/development",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "Luxury",
+          "accommodationType": "奢華飯店、精選飯店系列、度假旅宿",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.althoffhotels.com/en/development",
+          "positioningSupportingSources": [],
+          "officialSegmentSource": "https://www.althoffhotels.com/en/brands",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "五星級奢華飯店系列",
+          "officialDevelopmentSegmentSource": "https://www.althoffhotels.com/en/development",
+          "officialMarketSegment": "Luxury",
+          "officialStarPositioning": "五星級品牌定位"
+        },
+        {
+          "id": "LHI-BRD-00406",
+          "name": "AMERON Collection",
+          "tier": "四星級設計飯店系列",
+          "category": "premium",
+          "originalSegment": "四星級設計飯店系列",
+          "description": "品牌在歐洲城市與度假地點經營設計飯店，從當地建築及色彩汲取室內設計靈感。餐廳延續集團對料理的重視，採用各地常見的食材與菜色，讓旅客從早餐到晚餐體驗地方飲食。",
+          "source": "https://www.althoffhotels.com/en/brands",
+          "aliases": [
+            "AMERON"
+          ],
+          "countryCode": "DE",
+          "country": "德國",
+          "categorySource": "https://www.althoffhotels.com/en/development",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "Upscale–Upper Upscale",
+          "accommodationType": "設計飯店、度假旅宿",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.althoffhotels.com/en/development",
+          "positioningSupportingSources": [],
+          "officialSegmentSource": "https://www.althoffhotels.com/en/brands",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "四星級設計飯店系列",
+          "officialDevelopmentSegmentSource": "https://www.althoffhotels.com/en/development",
+          "officialMarketSegment": "Upscale–Upper Upscale",
+          "officialStarPositioning": "四星級品牌定位"
+        },
+        {
+          "id": "LHI-BRD-00407",
+          "name": "URBAN LOFT",
+          "tier": "中高階都市生活風格飯店",
+          "category": "midscale",
+          "originalSegment": "中高階都市生活風格飯店",
+          "description": "品牌以歐洲大城市為主，將共享起居空間、工作區和休閒場域放在一起。公共空間採用活潑的色彩與當代設計，方便洽公、短遊或與家人同行的住客，在同一個地方工作、用餐及交流。",
+          "source": "https://www.althoffhotels.com/en/brands",
+          "aliases": [],
+          "countryCode": "DE",
+          "country": "德國",
+          "categorySource": "https://www.althoffhotels.com/en/development",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "Upper Midscale",
+          "accommodationType": "生活風格飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.althoffhotels.com/en/development",
+          "positioningSupportingSources": [],
+          "officialSegmentSource": "https://www.althoffhotels.com/en/brands",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "中高階都市生活風格飯店",
+          "officialDevelopmentSegmentSource": "https://www.althoffhotels.com/en/development",
+          "officialMarketSegment": "Upper Midscale"
+        }
+      ],
+      "history": [
+        {
+          "year": 1984,
+          "type": "founding",
+          "description": "兩位創辦人在科隆以 Hotel Regent International 展開飯店事業。",
+          "source": "https://www.althoffhotels.com/en/40-years-althoff-hotels"
+        },
+        {
+          "year": 2009,
+          "type": "brand_launch",
+          "description": "推出 AMERON，拓展城市及度假目的地的設計飯店。",
+          "source": "https://www.althoffhotels.com/en/40-years-althoff-hotels"
+        },
+        {
+          "year": 2020,
+          "type": "brand_launch",
+          "description": "在科隆推出都市生活風格品牌 URBAN LOFT。",
+          "source": "https://www.althoffhotels.com/en/40-years-althoff-hotels"
+        }
+      ]
+    },
+    {
+      "id": "LHI-GRP-00091",
+      "name": "Blue Lagoon Iceland",
+      "zh": "",
+      "country": "冰島",
+      "countryCode": "IS",
+      "description": "冰島藍湖於 1992 年成立，從地熱海水研究和溫泉浴場發展出旅宿、餐飲及保養品事業。集團在雷克雅內斯半島經營兩間飯店，並將結合溫泉、地景與住宿的經驗延伸至冰島南部山谷。",
+      "source": "https://www.bluelagoon.com/about/our-story",
+      "brands": [
+        {
+          "id": "LHI-BRD-00408",
+          "name": "Blue Lagoon Iceland",
+          "tier": "地熱溫泉度假旅宿",
+          "category": "mixed",
+          "originalSegment": "地熱溫泉度假旅宿",
+          "description": "冰島藍湖的兩間旅宿各有專屬浴池。Silica Hotel 讓旅客在住宿期間自由安排泡湯時間，The Retreat 則把套房、地底水療空間與火山熔岩地形相連，兩種住宿都以地熱海水為特色。",
+          "source": "https://support.bluelagoon.com/hc/en-us/articles/360005862298-Do-you-have-any-packages-that-include-accommodations-and-transfers",
+          "aliases": [
+            "冰島藍湖",
+            "Bláa Lónið"
+          ],
+          "countryCode": "IS",
+          "country": "冰島",
+          "categorySource": "https://www.bluelagoon.com/about/our-story",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "地熱溫泉度假旅宿",
+          "accommodationType": "溫泉度假旅宿",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.bluelagoon.com/about/our-story",
+          "positioningSupportingSources": [
+            "https://www.bluelagoon.com/travel-professionals/retreat-fact-sheet"
+          ],
+          "officialSegmentSource": "https://support.bluelagoon.com/hc/en-us/articles/360005862298-Do-you-have-any-packages-that-include-accommodations-and-transfers",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "地熱溫泉度假旅宿",
+          "officialDevelopmentSegmentSource": "https://www.bluelagoon.com/about/our-story"
+        }
+      ],
+      "history": [
+        {
+          "year": 1992,
+          "type": "founding",
+          "description": "公司在冰島成立，投入地熱海水研究及溫泉體驗。",
+          "source": "https://www.bluelagoon.com/about/our-story"
+        },
+        {
+          "year": 2018,
+          "type": "brand_launch",
+          "description": "The Retreat 開幕，將奢華飯店、地下水療中心和地熱浴池整合在一起。",
+          "source": "https://www.bluelagoon.com/travel-professionals/retreat-fact-sheet"
+        }
+      ],
+      "aliases": [
+        "冰島藍湖",
+        "Bláa Lónið"
+      ]
+    },
+    {
+      "id": "LHI-GRP-00092",
+      "name": "Monte-Carlo Société des Bains de Mer",
+      "zh": "",
+      "country": "摩納哥",
+      "countryCode": "MC",
+      "description": "摩納哥於 1863 年核准成立蒙地卡羅濱海浴場公司。集團長年在蒙地卡羅經營飯店、餐廳、娛樂及住宅，近年以 Monte-Carlo One 拓展海外飯店與住宅開發，在法國阿爾卑斯山區展開首案。",
+      "source": "https://www.montecarlosbm-corporate.com/brands/hotels/",
+      "brands": [
+        {
+          "id": "LHI-BRD-00409",
+          "name": "Monte-Carlo One",
+          "tier": "國際奢華飯店與品牌住宅",
+          "category": "luxury",
+          "originalSegment": "國際奢華飯店與品牌住宅",
+          "description": "品牌延續蒙地卡羅在奢華住宿與餐飲上的經驗，與建築師合作，依山區或城市等不同地點量身規劃飯店及住宅。各館保留自己的建築風格，並透過室內設計和餐飲延續蒙地卡羅的待客傳統。",
+          "source": "https://www.montecarlosbm-corporate.com/wp-content/uploads/2024/12/mcsbm-pr-monte-carlo-sbm-reveals-the-name-of-its-future-hotel-project.pdf#page=1",
+          "aliases": [
+            "Monte-Carlo One – Hotels & Residences"
+          ],
+          "countryCode": "MC",
+          "country": "摩納哥",
+          "categorySource": "https://www.montecarlosbm-corporate.com/wp-content/uploads/2024/12/mcsbm-pr-monte-carlo-sbm-reveals-the-name-of-its-future-hotel-project.pdf#page=1",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "Luxury",
+          "accommodationType": "奢華飯店、度假旅宿、品牌住宅",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.montecarlosbm-corporate.com/wp-content/uploads/2024/12/mcsbm-pr-monte-carlo-sbm-reveals-the-name-of-its-future-hotel-project.pdf#page=1",
+          "positioningSupportingSources": [
+            "https://www.montecarlosbm-corporate.com/brands/hotels/"
+          ],
+          "officialSegmentSource": "https://www.montecarlosbm-corporate.com/wp-content/uploads/2024/12/mcsbm-pr-monte-carlo-sbm-reveals-the-name-of-its-future-hotel-project.pdf#page=1",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "國際奢華飯店與品牌住宅",
+          "officialDevelopmentSegmentSource": "https://www.montecarlosbm-corporate.com/wp-content/uploads/2024/12/mcsbm-pr-monte-carlo-sbm-reveals-the-name-of-its-future-hotel-project.pdf#page=1",
+          "officialMarketSegment": "Luxury"
+        }
+      ],
+      "history": [
+        {
+          "year": 1863,
+          "type": "founding",
+          "description": "摩納哥親王查理三世以法令核准公司成立。",
+          "source": "https://fr.montecarlosbm-corporate.com/wp-content/uploads/2023/07/sbm2022_urd_fr_mel_23_06_27.pdf#page=12"
+        },
+        {
+          "year": 2024,
+          "type": "brand_launch",
+          "description": "集團公布 Monte-Carlo One 品牌，負責海外旅宿與住宅計畫。",
+          "source": "https://www.montecarlosbm-corporate.com/wp-content/uploads/2024/12/mcsbm-pr-monte-carlo-sbm-reveals-the-name-of-its-future-hotel-project.pdf#page=1"
+        }
+      ],
+      "aliases": [
+        "Monte-Carlo SBM",
+        "Monte Carlo SBM",
+        "蒙地卡羅"
+      ]
+    },
+    {
+      "id": "LHI-GRP-00093",
+      "name": "Lanserhof Group",
+      "zh": "",
+      "country": "奧地利",
+      "countryCode": "AT",
+      "description": "Lanserhof 於 1984 年從奧地利因斯布魯克附近的蘭斯起步，之後拓展至德國山區與北海海岸。集團結合住宿、運動和健康管理，並在西班牙南部籌備首間南歐度假村。",
+      "source": "https://lanserhof.com/en/history",
+      "brands": [
+        {
+          "id": "LHI-BRD-00410",
+          "name": "Lanserhof",
+          "tier": "健康管理度假村",
+          "category": "mixed",
+          "originalSegment": "健康管理度假村",
+          "description": "品牌將住宿、飲食、運動與健康諮詢安排在同一座度假村。從阿爾卑斯山區到北海沿岸，各館依當地地勢規劃客房和休息區，讓住客在預約行程之間保有安靜散步及獨處的空間。",
+          "source": "https://lanserhof.com/en/history",
+          "aliases": [],
+          "countryCode": "AT",
+          "country": "奧地利",
+          "categorySource": "https://lanserhof.com/en/history",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "健康管理度假村",
+          "accommodationType": "健康管理、養生度假村",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://lanserhof.com/en/history",
+          "positioningSupportingSources": [
+            "https://www.altamarcam.com/lanserhof-prepares-for-global-expansion-with-a-e95-million-capital-injection-from-altamarcam-and-king-street/",
+            "https://lanserhof.com/en/press-releases/europes-most-expensive/"
+          ],
+          "officialSegmentSource": "https://lanserhof.com/en/history",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "健康管理度假村",
+          "officialDevelopmentSegmentSource": "https://lanserhof.com/en/history"
+        }
+      ],
+      "history": [
+        {
+          "year": 1984,
+          "type": "founding",
+          "description": "首個據點在奧地利蘭斯成立。",
+          "source": "https://lanserhof.com/en/history"
+        },
+        {
+          "year": 2022,
+          "type": "brand_launch",
+          "description": "集團在德國敘爾特島開設首座海濱度假村。",
+          "source": "https://lanserhof.com/en/press-releases/europes-most-expensive/"
+        }
+      ]
+    },
+    {
+      "id": "LHI-GRP-00094",
+      "name": "AG Group Italy",
+      "zh": "",
+      "country": "義大利",
+      "countryCode": "IT",
+      "description": "Andrea Girolami 於 2000 年創立義大利入境旅遊公司 RSI，2011 年收購第一間飯店。集團由羅馬的住宿事業向外發展，將旅遊接待、飯店管理和餐飲結合，也承接其他業主委託的飯店經營計畫。",
+      "source": "https://www.aggroupitaly.it/en/the-group/history",
+      "brands": [
+        {
+          "id": "LHI-BRD-00411",
+          "name": "AG Hotels",
+          "tier": "四至五星級精品飯店系列",
+          "category": "mixed",
+          "originalSegment": "四至五星級精品飯店系列",
+          "description": "這個義大利系列從藝術城市的精品飯店延伸至自然景觀環繞的度假旅宿。各館從所在街區的建築和生活取材，透過室內設計、地方飲食與接待服務，呈現各地不同的待客習慣。",
+          "source": "https://www.aghotels.it/about-us",
+          "aliases": [],
+          "countryCode": "IT",
+          "country": "義大利",
+          "categorySource": "https://www.aghotels.it/about-us",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "四至五星級精品飯店系列",
+          "accommodationType": "精品飯店、生活風格飯店、度假村",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.aghotels.it/about-us",
+          "positioningSupportingSources": [
+            "https://www.aggroupitaly.it/en/the-group/history",
+            "https://www.aggroupitaly.it/en/news-press/a-new-five-star-hotel-is-coming-to-ponte-di-legno-managed-by-ag-group"
+          ],
+          "officialSegmentSource": "https://www.aghotels.it/about-us",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "四至五星級精品飯店系列",
+          "officialDevelopmentSegmentSource": "https://www.aghotels.it/about-us",
+          "officialStarPositioning": "四至五星級，各館不同"
+        }
+      ],
+      "history": [
+        {
+          "year": 2000,
+          "type": "founding",
+          "description": "Andrea Girolami 創立 RSI，經營義大利入境旅遊。",
+          "source": "https://www.aggroupitaly.it/en/the-group/history"
+        },
+        {
+          "year": 2011,
+          "type": "acquisition",
+          "description": "集團透過收購首間飯店進入旅宿市場。",
+          "source": "https://www.aggroupitaly.it/en/the-group/history"
+        }
+      ],
+      "aliases": [
+        "AG Group"
+      ]
+    },
+    {
+      "id": "LHI-GRP-00095",
+      "name": "Kaya Hotels & Resorts",
+      "zh": "",
+      "country": "土耳其",
+      "countryCode": "TR",
+      "description": "土耳其 Kaya 集團從建築業跨入旅宿業，1988 年興建 Kaya Side，之後發展高爾夫球場、滑雪度假村、溫泉及會議飯店。旗下 Kaya Palazzo 從貝萊克出發，也將市場拓展到地中海其他濱海城市。",
+      "source": "https://kayahotels.com/en",
+      "brands": [
+        {
+          "id": "LHI-BRD-00412",
+          "name": "Kaya Palazzo",
+          "tier": "奢華飯店與度假村",
+          "category": "luxury",
+          "originalSegment": "奢華飯店與度假村",
+          "description": "品牌從土耳其地中海沿岸的高爾夫度假村出發，結合球場、濱海別墅、餐飲和水療。進入都市後，飯店利用屋頂泳池與餐廳保留度假氛圍，同時提供市區住宿與聚會空間。",
+          "source": "https://www.kayapalazzohotels.com/en/",
+          "aliases": [],
+          "countryCode": "TR",
+          "country": "土耳其",
+          "categorySource": "https://www.kayahotels.com/images/kaya-management.pdf#page=7",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "Luxury",
+          "accommodationType": "奢華飯店、度假村、品牌住宅",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.kayahotels.com/images/kaya-management.pdf#page=7",
+          "positioningSupportingSources": [
+            "https://kayahotels.com/en"
+          ],
+          "officialSegmentSource": "https://www.kayapalazzohotels.com/en/",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "奢華飯店與度假村",
+          "officialDevelopmentSegmentSource": "https://www.kayahotels.com/images/kaya-management.pdf#page=7",
+          "officialMarketSegment": "Luxury"
+        },
+        {
+          "id": "LHI-BRD-00413",
+          "name": "Kaya Hotels",
+          "tier": "城市與度假飯店",
+          "category": "mixed",
+          "originalSegment": "城市與度假飯店",
+          "description": "這個系列的旅宿橫跨土耳其沿海、山區與都市。海濱飯店以家庭活動與休閒設施為主，山區旅宿配合雪季安排住宿，城市據點則把會議接待與溫泉休閒服務結合在一起。",
+          "source": "https://kayahotels.com/en",
+          "aliases": [],
+          "countryCode": "TR",
+          "country": "土耳其",
+          "categorySource": "https://kayahotels.com/en",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "城市與度假飯店",
+          "accommodationType": "度假村、都市商務、溫泉度假旅宿",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://kayahotels.com/en",
+          "positioningSupportingSources": [
+            "https://www.kayahotels.com/images/kaya-management.pdf#page=7"
+          ],
+          "officialSegmentSource": "https://kayahotels.com/en",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "城市與度假飯店",
+          "officialDevelopmentSegmentSource": "https://kayahotels.com/en"
+        }
+      ],
+      "history": [
+        {
+          "year": 1988,
+          "type": "brand_launch",
+          "description": "集團以土耳其的 Kaya Side 展開飯店建設。",
+          "source": "https://www.kayahotels.com/images/kaya-management.pdf#page=7"
+        },
+        {
+          "year": 2013,
+          "type": "brand_launch",
+          "description": "Kaya Palazzo Golf Resort 在安塔利亞的貝萊克開幕。",
+          "source": "https://www.kayahotels.com/images/kaya-management.pdf#page=7"
+        }
+      ]
+    },
+    {
+      "id": "LHI-GRP-00096",
+      "name": "WIN Hotels Group",
+      "zh": "",
+      "country": "荷蘭",
+      "countryCode": "NL",
+      "description": "WIN Hotels 於 1997 年從阿姆斯特丹市中心的一間飯店起步，之後同時經營自有旅宿和國際連鎖品牌的加盟店。集團旗下涵蓋精品飯店、公寓式飯店及商務飯店，各館的品牌歸屬與星級均有差異。",
+      "source": "https://www.winhotels.com/",
+      "brands": [
+        {
+          "id": "LHI-BRD-00414",
+          "name": "WIN Hotels Boutique Collection",
+          "tier": "城市精品飯店系列",
+          "category": "mixed",
+          "originalSegment": "城市精品飯店系列",
+          "description": "這個阿姆斯特丹精品飯店系列讓各館沿用自己的名稱，旅客可依運河區、公園周邊或市中心等地點選擇住宿。飯店分散在城市不同街區，與集團另外經營的國際加盟旅宿各有識別。",
+          "source": "https://www.winhotels.com/about-win-hotels/",
+          "aliases": [],
+          "countryCode": "NL",
+          "country": "荷蘭",
+          "categorySource": "https://www.winhotels.com/about-win-hotels/",
+          "categoryCheckedAt": "2026-12-17",
+          "marketPosition": "城市精品飯店系列",
+          "accommodationType": "精品飯店、精選飯店系列",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.winhotels.com/about-win-hotels/",
+          "positioningSupportingSources": [
+            "https://www.winhotels.com/"
+          ],
+          "officialSegmentSource": "https://www.winhotels.com/about-win-hotels/",
+          "officialSegmentCheckedAt": "2026-12-17",
+          "officialDevelopmentSegment": "城市精品飯店系列",
+          "officialDevelopmentSegmentSource": "https://www.winhotels.com/about-win-hotels/"
+        }
+      ],
+      "history": [
+        {
+          "year": 1997,
+          "type": "founding",
+          "description": "集團在阿姆斯特丹市中心以一間飯店起家。",
+          "source": "https://www.winhotels.com/"
+        }
+      ],
+      "aliases": [
+        "Win Hotels"
+      ]
     }
   ],
   "alliances": [

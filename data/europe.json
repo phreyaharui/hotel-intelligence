@@ -569,19 +569,19 @@
       "Rouffach",
       "Les Sources",
       "2028",
-      "年初 · 翻新重開",
+      "年初 · 約 50 間",
       "https://www.grandesetapes.com/chateau-hotel-isenbourg-alsace/",
       "改裝重開"
     ],
     "official": true,
-    "profile": "",
+    "profile": "Les Sources 邀請 Studio KO 改造阿爾薩斯葡萄園上方的城堡。建築師保留拱頂酒窖，規劃在石造拱廊下設置長形泳池。從莊園向外望去，可以看見孚日山脈與萊茵河平原。",
     "links": [
       [
         "Les Sources 專文",
         "https://lessources.tailormaag.com/fr/magazine/sur-la-route-des-vins-dalsace"
       ]
     ],
-    "progress": "城堡飯店預告 2028 年初復業。Les Sources 早期介紹曾列 2027 年，確切開幕日待定。",
+    "progress": "城堡飯店預告 2028 年初復業。Les Sources 早期公布的五星級改建計畫包含約 50 間客房與套房，原訂 2027 年開幕。",
     "risk": "",
     "checked": "2026-12-17",
     "adminDivision1": "大東部大區",
@@ -593,6 +593,17 @@
         "https://www.dna.fr/economie/2025/01/16/une-braderie-avant-travaux-au-chateau-d-isenbourg",
         "https://www.grandesetapes.com/chateau-hotel-isenbourg-alsace/"
       ]
+    },
+    "searchAliases": [
+      "Studio KO",
+      "Les Sources Hotels",
+      "阿爾薩斯",
+      "Chateau d’Isenbourg"
+    ],
+    "scopeReview": {
+      "basis": "five-star",
+      "source": "https://lessources.tailormaag.com/fr/magazine/sur-la-route-des-vins-dalsace",
+      "checked": "2026-12-17"
     }
   },
   {
@@ -834,12 +845,32 @@
       "歷史建築旅宿"
     ],
     "official": true,
-    "profile": "Villa Emo 位於威尼托的 Fanzolo，由建築師 Andrea Palladio 設計。別墅保留文藝復興時期的壁畫，住客可以在歷史廳堂用餐，走訪莊園與葡萄園。",
-    "links": [],
-    "progress": "20 間客房含 2 間套房，Relais & Châteaux 公布 2027 年 5 月開業。",
+    "profile": "Almae Collection 將帕拉迪歐設計的文藝復興別墅開放住宿，白天仍供遊客參觀。中央廳堂保留 Battista Zelotti 的壁畫，住客可在歷史廳室用餐，或到葡萄園品嚐莊園釀的酒。",
+    "links": [
+      [
+        "Almae 旗下飯店",
+        "https://almae-collection.com/en/"
+      ],
+      [
+        "集團沿革",
+        "https://almae-collection.com/en/about-us/"
+      ]
+    ],
+    "progress": "聯盟預告 2027 年 5 月開幕，共 20 間客房，其中 2 間為套房。",
     "risk": "",
-    "checked": "2026-12-16",
-    "adminDivision1": "威尼托大區"
+    "checked": "2026-12-17",
+    "adminDivision1": "威尼托大區",
+    "searchAliases": [
+      "Almae Collection",
+      "Almaé Collection",
+      "Andrea Palladio",
+      "帕拉迪歐",
+      "維內托",
+      "羅萊夏朵",
+      "Relais & Chateaux",
+      "Relais and Chateaux"
+    ],
+    "alliance": "Relais & Châteaux"
   },
   {
     "row": [
@@ -853,12 +884,32 @@
       "獨立精品飯店"
     ],
     "official": true,
-    "profile": "Villa Cose 位於阿爾薩斯的科爾馬。建築保留新藝術風格細節，另有線條簡潔的現代側翼。客房面向公園，旅宿設有兩間餐廳。",
-    "links": [],
-    "progress": "Relais & Châteaux 名錄確認 23 間客房含 6 間套房。",
+    "profile": "這棟科爾馬別墅建於 1897 年，原為實業家 Gustave Boeschlin 的宅邸。La Cheneaudière 團隊保留了新藝術風格的裝飾，並在現代側翼安排面向公園及河道的客房。",
+    "links": [
+      [
+        "Villa Cose 籌備團隊",
+        "https://magazine.villacose.com/fr/a-propos/"
+      ]
+    ],
+    "progress": "預計 2027 年春季開幕，23 間客房含 6 間套房。飯店正在申請五星評鑑，接待 15 歲以上旅客。",
     "risk": "",
-    "checked": "2026-12-16",
-    "adminDivision1": "大東部大區"
+    "checked": "2026-12-17",
+    "adminDivision1": "大東部大區",
+    "searchAliases": [
+      "科爾馬",
+      "La Cheneaudière",
+      "La Cheneaudiere",
+      "阿爾薩斯",
+      "羅萊夏朵",
+      "Relais & Chateaux",
+      "Relais and Chateaux"
+    ],
+    "alliance": "Relais & Châteaux",
+    "scopeReview": {
+      "basis": "five-star",
+      "source": "https://magazine.villacose.com/fr/a-propos/",
+      "checked": "2026-12-17"
+    }
   },
   {
     "row": [
@@ -872,12 +923,27 @@
       "城堡旅宿"
     ],
     "official": true,
-    "profile": "Château de Grissac 位於波爾多以北的 Côtes de Bourg 葡萄酒產區。莊園保留中世紀塔樓及十七世紀主堡，葡萄園至今仍持續運作。",
-    "links": [],
-    "progress": "聯盟公布 2027 年 6 月開幕，36 間住宿分布於主堡與莊園聚落，含 17 間套房。",
+    "profile": "酒莊坐落在多爾多涅河畔，至今仍在釀酒。兩座中世紀塔樓守望著葡萄園，修復後的十七世紀主堡設有 12 間客房與套房，其餘 24 間分散在莊園聚落，各有獨立的戶外空間。",
+    "links": [
+      [
+        "酒莊與住宿",
+        "https://chateaudegrissac.com/"
+      ]
+    ],
+    "progress": "聯盟預告 2027 年 6 月開幕。主堡與莊園聚落合計 36 間客房，其中 17 間為套房。",
     "risk": "",
-    "checked": "2026-12-16",
-    "adminDivision1": "新亞奎丹大區"
+    "checked": "2026-12-17",
+    "adminDivision1": "新亞奎丹大區",
+    "searchAliases": [
+      "Chateau de Grissac",
+      "波爾多",
+      "Côtes de Bourg",
+      "多爾多涅河",
+      "羅萊夏朵",
+      "Relais & Chateaux",
+      "Relais and Chateaux"
+    ],
+    "alliance": "Relais & Châteaux"
   },
   {
     "row": [
@@ -891,12 +957,31 @@
       "獨立莊園旅宿"
     ],
     "official": true,
-    "profile": "Landhuis de Wielewaal 位於愛因荷芬市區附近的私人莊園，園內有花園、林地與珍稀樹木。九間套房之外，另設結合在地食材與主廚餐桌的用餐空間。",
-    "links": [],
-    "progress": "Relais & Châteaux 將愛因荷芬莊園列入 2027 年 3 月開幕名單。",
+    "profile": "飛利浦家族的 Frits Philips 於 1934 年興建這座英式鄉間宅邸。石板屋頂和煙囪勾勒出主屋輪廓，林地與池塘環繞四周。莊園保留了磚砌拱頂酒窖，安排私人晚宴與品酒活動。",
+    "links": [
+      [
+        "莊園沿革",
+        "https://wielewaal.com/het-landgoed"
+      ],
+      [
+        "九間套房",
+        "https://wielewaal.com/boutique-hotel"
+      ]
+    ],
+    "progress": "聯盟預告 2027 年 3 月開幕，莊園官網與聯盟名錄均列 9 間套房。",
     "risk": "",
-    "checked": "2026-12-16",
-    "adminDivision1": "北布拉班特省"
+    "checked": "2026-12-17",
+    "adminDivision1": "北布拉班特省",
+    "searchAliases": [
+      "愛因荷芬",
+      "飛利浦",
+      "Philips",
+      "Eindhoven",
+      "羅萊夏朵",
+      "Relais & Chateaux",
+      "Relais and Chateaux"
+    ],
+    "alliance": "Relais & Châteaux"
   },
   {
     "row": [
@@ -910,12 +995,36 @@
       "獨立精品飯店"
     ],
     "official": true,
-    "profile": "Preferred Hotels & Resorts L.V.X. Collection 成員，位於 Alfama 老城區的49間客房獨立奢華精品飯店。",
-    "links": [],
-    "progress": "Preferred Hotels & Resorts 公布里斯本 Alfama 舊城區新館，加入 L.V.X. Collection。",
+    "profile": "這間獨立奢華精品飯店位在里斯本阿爾法瑪舊城。設計團隊與在地工匠合作，將街區的傳統工藝融入室內。住客還能透過法朵音樂、手工藝和葡萄牙料理，認識當地生活。",
+    "links": [
+      [
+        "飯店官網",
+        "https://www.theosorio.com/en/"
+      ],
+      [
+        "設計與在地文化",
+        "https://www.theosorio.com/en/the-osorio/"
+      ]
+    ],
+    "progress": "飯店與聯盟均預告 2027 年春季開幕，規劃 49 間客房與套房。",
     "risk": "",
-    "checked": "2026-12-16",
-    "adminDivision1": "里斯本區"
+    "checked": "2026-12-17",
+    "adminDivision1": "里斯本區",
+    "searchAliases": [
+      "The Osorio Hotel",
+      "阿爾法瑪",
+      "Alfama",
+      "璞富騰",
+      "Preferred Hotels and Resorts",
+      "LVX Collection"
+    ],
+    "alliance": "Preferred Hotels & Resorts",
+    "allianceCollection": "L.V.X. Collection",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.theosorio.com/en/",
+      "checked": "2026-12-17"
+    }
   },
   {
     "row": [
@@ -1000,20 +1109,44 @@
       "2027",
       "9 月 · 15 間",
       "https://www.relaischateaux.com/us/about/press-room/relais-and-chateaux-welcomes-16-new-members/",
-      "翻修重開"
+      "改裝重開"
     ],
     "official": true,
-    "profile": "Hautes Roches 坐落在羅亞爾河畔的石灰岩峭壁。新業主請 Jacques Garcia 重新設計室內空間，保留岩壁起伏，並以木材、天鵝絨與絲織品布置客房。",
+    "profile": "飯店沿著羅亞爾河畔的石灰岩峭壁而建，部分套房與交誼廳直接開鑿在岩層裡。新業主邀請 Jacques Garcia 重新設計室內，以十八世紀末的法式家具、天鵝絨與絲織品襯托裸露岩壁。",
     "links": [
       [
         "整修消息",
         "https://fr.gaultmillau.com/fr/restaurants/les-hautes-roches"
+      ],
+      [
+        "營業資產移轉公告",
+        "https://www.pappers.fr/entreprise/hautes-roches-pavillon-des-vues-100106137"
       ]
     ],
-    "progress": "飯店於 2026 年整修，預定 2027 年 9 月重新開幕。15 間客房中含 7 間套房。",
+    "progress": "新業主接手整修後，預計於 2027 年 9 月重新開幕。15 間客房含 7 間套房，接待 14 歲以上旅客。",
     "risk": "",
-    "checked": "2026-12-16",
-    "adminDivision1": "中央-羅亞爾河谷大區"
+    "checked": "2026-12-17",
+    "adminDivision1": "中央-羅亞爾河谷大區",
+    "searchAliases": [
+      "Les Hautes Roches",
+      "羅亞爾河",
+      "Pavillon des Vues",
+      "Jacques Garcia",
+      "羅萊夏朵",
+      "Relais & Chateaux",
+      "Relais and Chateaux"
+    ],
+    "alliance": "Relais & Châteaux",
+    "formerName": "Les Hautes Roches",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.pappers.fr/entreprise/les-hautes-roches-952447746",
+        "https://www.pappers.fr/entreprise/hautes-roches-pavillon-des-vues-100106137",
+        "https://www.relaischateaux.com/us/about/press-room/relais-and-chateaux-welcomes-16-new-members/"
+      ]
+    }
   },
   {
     "row": [
@@ -1027,7 +1160,7 @@
       "奢華度假村"
     ],
     "official": true,
-    "profile": "ROMEO 在索倫托半島的私人海灣經營這座度假村，住宿以附花園或泳池的客房與套房為主，館內設有 Quattro Passi 餐廳及 Sisley Paris 水療中心。",
+    "profile": "ROMEO Collection 選在索倫托半島的私人海灣打造度假村。客房與套房可通往花園或私人泳池，住客可從私人碼頭搭船出海。館內另設 Quattro Passi 餐廳與 Sisley Paris 水療中心。",
     "links": [
       [
         "館內餐廳",
@@ -1042,10 +1175,16 @@
         "https://www.euronews.com/2026/11/20/new-hotels-in-europe-in-2027-the-most-anticipated-openings-and-reopenings"
       ]
     ],
-    "progress": "飯店規劃 63 間客房與套房。旅遊媒體公布 5 月 1 日迎賓，餐廳與水療中心也列出同日開放。",
+    "progress": "規劃 63 間客房與套房。旅遊媒體報導 2027 年 5 月 1 日迎賓，餐廳與水療中心也預告同日開放。",
     "risk": "",
-    "checked": "2026-12-16",
-    "adminDivision1": "坎帕尼亞大區"
+    "checked": "2026-12-17",
+    "adminDivision1": "坎帕尼亞大區",
+    "searchAliases": [
+      "ROMEO Collection",
+      "索倫托半島",
+      "索倫托",
+      "Sorrento"
+    ]
   },
   {
     "row": [
@@ -1059,17 +1198,32 @@
       "精品飯店"
     ],
     "official": true,
-    "profile": "Aethos 在里斯本的 Estefânia 街區將別墅改建為精品飯店與會員俱樂部。客房設有私人露台、庭院或陽台，公共空間也規劃在地文化活動。",
+    "profile": "Aethos 將里斯本 Estefânia 街區的歷史宅邸 Villa Helena 改建成五星級精品飯店與會員俱樂部。別墅的私人花園隔開街道喧囂，飯店也透過文化活動讓住客與當地會員交流。",
     "links": [
       [
         "飯店英文頁",
         "https://www.aethos.com/destinations/lisbon"
+      ],
+      [
+        "別墅與會員俱樂部",
+        "https://www.aethos.com/it/destinations/lisbon"
       ]
     ],
-    "progress": "Aethos 已公布里斯本館將於 2027 年 6 月開幕，官網將其定位為五星級精品飯店。",
+    "progress": "Aethos 預告 2027 年 6 月開幕，確切日期尚未公布。",
     "risk": "",
-    "checked": "2026-12-16",
-    "adminDivision1": "里斯本區"
+    "checked": "2026-12-17",
+    "adminDivision1": "里斯本區",
+    "searchAliases": [
+      "Villa Helena",
+      "Estefânia",
+      "Estefania",
+      "里斯本別墅"
+    ],
+    "scopeReview": {
+      "basis": "five-star",
+      "source": "https://www.aethos.com/it/destinations/lisbon",
+      "checked": "2026-12-17"
+    }
   },
   {
     "row": [
@@ -1469,7 +1623,7 @@
       "Monte-Carlo One Courchevel",
       "法國",
       "Courchevel",
-      "Monte-Carlo SBM",
+      "Monte-Carlo One",
       "2027",
       "年底",
       "https://www.montecarlosbm-corporate.com/brands/hotels/",
@@ -1477,16 +1631,20 @@
     ],
     "adminDivision1": "奧弗涅-隆河-阿爾卑斯大區",
     "official": true,
-    "profile": "",
+    "profile": "摩納哥的 Monte-Carlo Société des Bains de Mer 收購雪場旁的宮殿式飯店，委託瑞士建築事務所 Herzog & de Meuron 操刀改造。這是集團首間採用 Monte-Carlo One 國際品牌的飯店。",
     "links": [
       [
         "集團年報",
         "https://www.montecarlosbm-corporate.com/wp-content/uploads/ra-ri-documents/529900EOUMEP2AXWRT17-2026-03-31-1-fr_viewer.html"
+      ],
+      [
+        "收購與建築團隊",
+        "https://www.montecarlosbm-corporate.com/wp-content/uploads/2024/12/mcsbm-pr-monte-carlo-sbm-reveals-the-name-of-its-future-hotel-project.pdf#page=1"
       ]
     ],
-    "progress": "Monte-Carlo SBM 規劃將原 Palace des Neiges 改為五星級飯店，地點位於 Courchevel 1850 的 Jardin Alpin。",
+    "progress": "集團最新飯店名錄將開幕時間訂在 2027 年底。這間五星級飯店位於 Courchevel 1850 的 Jardin Alpin。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "formerName": "Palace des Neiges",
     "ownerReview": {
       "continuity": "changed",
@@ -1495,6 +1653,18 @@
         "https://www.montecarlosbm-corporate.com/wp-content/uploads/2025/08/sbm_societe_des_bains_de_mer_bdc2025_en_vmel.pdf#page=28",
         "https://www.montecarlosbm-corporate.com/wp-content/uploads/2025/11/20250930_rapport-financier-semestriel_vdef.pdf#page=14"
       ]
+    },
+    "searchAliases": [
+      "Monte-Carlo SBM",
+      "Monte-Carlo One – Hotels & Residences",
+      "摩納哥",
+      "庫爾舍維勒",
+      "Herzog & de Meuron"
+    ],
+    "scopeReview": {
+      "basis": "five-star",
+      "source": "https://www.montecarlosbm-corporate.com/brands/hotels/",
+      "checked": "2026-12-17"
     }
   },
   {
@@ -1953,23 +2123,27 @@
   },
   {
     "official": true,
-    "profile": "",
+    "profile": "Kaya Hotels & Resorts 收購巴塞隆納市中心的 ME Barcelona，將旗下 Kaya Palazzo 品牌帶到西班牙。飯店步行可達加泰隆尼亞廣場，頂樓設有露天泳池。",
     "links": [
       [
         "收購報導",
         "https://boutiquehotelnews.com/news/finance-and-investment/kaya-hotels-spain/"
+      ],
+      [
+        "品牌飯店名錄",
+        "https://www.kayapalazzohotels.com/en/"
       ]
     ],
-    "progress": "Kaya Hotels & Resorts 確認收購 ME Barcelona，預定 2028 年元旦起以 Kaya Palazzo Barcelona 營運。",
+    "progress": "集團預定自 2028 年 1 月 1 日起以 Kaya Palazzo Barcelona 營運，規劃 164 間客房與套房。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "row": [
       "Kaya Palazzo Barcelona",
       "西班牙",
       "巴塞隆納",
       "Kaya Palazzo",
       "2028",
-      "1 月 1 日",
+      "1 月 1 日 · 164 間",
       "https://www.kayapalazzohotels.com/kaya-palazzo-hotel-barcelona/",
       ""
     ],
@@ -1982,11 +2156,16 @@
         "https://www.colliers.com/-/media/files/emea/spain/2026/colliers_sp_hoteles_2026_q3_snapshot_es.ashx?sc_lang=es-es#page=7",
         "https://www.kayapalazzohotels.com/kaya-palazzo-hotel-barcelona/"
       ]
-    }
+    },
+    "searchAliases": [
+      "Kaya Hotels & Resorts",
+      "Kaya Palazzo Hotel Barcelona",
+      "加泰隆尼亞廣場"
+    ]
   },
   {
     "official": true,
-    "profile": "",
+    "profile": "這是奧地利 Lanserhof 在南歐的第一座健康度假村。基地位於安達盧西亞的 Finca Cortesín 園區，客房望向山坡與樹林，館內另規劃約 2,900 平方公尺的醫療空間，並設水療及運動設施。",
     "links": [
       [
         "工程投資方公告",
@@ -1999,6 +2178,10 @@
       [
         "品牌開發時程與房數",
         "https://lanserhof.com/en/docs-and-informations"
+      ],
+      [
+        "集團投資方資料",
+        "https://www.altamarcam.com/lanserhof-prepares-for-global-expansion-with-a-e95-million-capital-injection-from-altamarcam-and-king-street/"
       ]
     ],
     "progress": "度假村位於 Casares 的 Finca Cortesín 園區，規劃 71 間客房與套房。品牌資料列 2027 年第 1 季，產業訪談另提及 6 月，確切月份待確認。",
@@ -2018,8 +2201,16 @@
     "searchAliases": [
       "Finca Cortesín",
       "Finca Cortesin",
-      "卡薩雷斯"
-    ]
+      "卡薩雷斯",
+      "Lanserhof Group",
+      "太陽海岸",
+      "馬貝拉"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.altamarcam.com/lanserhof-prepares-for-global-expansion-with-a-e95-million-capital-injection-from-altamarcam-and-king-street/",
+      "checked": "2026-12-17"
+    }
   },
   {
     "official": true,
@@ -2103,7 +2294,7 @@
     "progress": "丹麥觀光局公布四季將進駐 Danske Bank 原總部的部分建物，預計於 2028 年在 Laksegade 街區迎賓。"
   },
   {
-    "profile": "The Encounter 位在阿姆斯特丹北區。設計團隊以當地工業建築為靈感，在頂樓安排景觀餐廳、酒吧與泳池，讓住客從北岸眺望市區。",
+    "profile": "WIN Hotels 在阿姆斯特丹北區開發這間五星級飯店，由荷蘭設計團隊 Concrete 負責室內設計與視覺識別。設計取材自北岸的工業歷史，頂樓的餐廳、酒吧與泳池可以眺望市區。",
     "links": [
       [
         "設計團隊 Concrete",
@@ -2112,10 +2303,14 @@
       [
         "餐飲合作方",
         "https://youniqueconcepts.nl/"
+      ],
+      [
+        "營運集團開幕名錄",
+        "https://winhotels.com/"
       ]
     ],
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "row": [
       "The Encounter Amsterdam",
       "荷蘭",
@@ -2128,13 +2323,24 @@
     ],
     "adminDivision1": "北荷蘭省",
     "official": true,
-    "progress": "WIN Hotels 已將位於 Vlierweg 30 的 The Encounter 列入 2027 年第 2 季開幕清單。設計與餐飲團隊均列為五星級開發案。"
+    "progress": "WIN Hotels 列出 2027 年第 2 季，設計團隊則預告夏季。兩方都尚未公布確切日期，規劃 197 間客房與套房。",
+    "searchAliases": [
+      "WIN Hotels",
+      "The Encounter Hotel",
+      "Vlierweg 30",
+      "Concrete Amsterdam"
+    ],
+    "scopeReview": {
+      "basis": "five-star",
+      "source": "https://concreteamsterdam.nl/projects/the-encounter/",
+      "checked": "2026-12-17"
+    }
   },
   {
-    "profile": "Amstel 111 位於阿姆斯特丹市中心，鄰近皇家卡雷劇院。Aedes 的設計將熱鬧的公共空間與安靜的客房分開，飯店也規劃接待周邊居民。",
+    "profile": "這是 Aedes 自行經營的第二間飯店。Frida Escobedo 設計新建築，讓它與阿姆斯特爾河畔的老屋相連。Studioilse 統籌室內設計，Roman & Williams 則為客房營造有別於街坊餐酒館的安靜氛圍。",
     "links": [],
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "row": [
       "Amstel 111",
       "荷蘭",
@@ -2147,10 +2353,22 @@
     ],
     "adminDivision1": "北荷蘭省",
     "official": true,
-    "progress": "開發及營運方 Aedes 公布 2027 年開業計畫，與北區的 The Encounter 分處不同基地。"
+    "progress": "開發及營運方 Aedes 公布 2027 年開幕計畫，規劃 98 間客房。地下兩層工程已完成，確切開幕日待定。",
+    "searchAliases": [
+      "Aedes",
+      "阿姆斯特爾河",
+      "Studioilse",
+      "Frida Escobedo",
+      "皇家卡雷劇院"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.aedes.co/en/our-places/amstel-111/",
+      "checked": "2026-12-17"
+    }
   },
   {
-    "profile": "Kotona Manor 是芬蘭湖區的獨立奢華旅宿，由 Kimmo 與 Taru 共同籌建。現代莊園坐落於湖畔森林之間，住宿體驗以芬蘭湖區的自然環境與戶外活動為主。",
+    "profile": "Kimmo 與 Taru 夫妻在芬蘭湖區共同籌建這座小型奢華莊園。芬蘭建築事務所 JKMM 從建築、室內到景觀一併規劃，將套房、餐廳與桑拿融入湖畔森林。全館可接待 22 位旅客。",
     "links": [
       [
         "設計公司資料",
@@ -2158,20 +2376,31 @@
       ]
     ],
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "row": [
       "Kotona Manor",
       "芬蘭",
       "Rantasalmi",
       "Kotona Manor",
       "2027",
-      "月份待定",
+      "11 間套房",
       "https://kotonamanor.com/",
       "獨立奢華旅宿"
     ],
     "adminDivision1": "南薩沃區",
     "official": true,
-    "progress": "莊園官網目前列出 2027 年開幕，較早期設計資料所列的 2026 年夏季晚。"
+    "progress": "莊園官網將開幕年份更新為 2027 年，取代設計團隊原先預告的 2026 年夏季。11 間套房為設計規劃數。",
+    "searchAliases": [
+      "芬蘭湖區",
+      "JKMM",
+      "蘭塔薩爾米",
+      "Lakeland Finland"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://jkmm.fi/work/kotona-manor/",
+      "checked": "2026-12-17"
+    }
   },
   {
     "row": [
@@ -2256,12 +2485,18 @@
       ""
     ],
     "official": true,
-    "profile": "",
+    "profile": "Evok Collection 將原本在巴黎與威尼斯經營的 Nolinski 帶到法國蔚藍海岸。加桑新館以度假家庭為主，客房與套房附設露台，兒童與青少年各有活動空間，戶外另有網球與板式網球場。",
     "links": [],
     "progress": "Evok 公布新館位於通往聖特羅佩的加桑，規劃 55 間客房與套房，預計 2027 年 4 月迎賓。",
     "risk": "",
-    "checked": "2026-12-16",
-    "adminDivision1": "普羅旺斯-阿爾卑斯-蔚藍海岸大區"
+    "checked": "2026-12-17",
+    "adminDivision1": "普羅旺斯-阿爾卑斯-蔚藍海岸大區",
+    "searchAliases": [
+      "Evok Collection",
+      "聖特羅佩灣",
+      "加桑",
+      "Saint Tropez"
+    ]
   },
   {
     "row": [
@@ -2270,22 +2505,40 @@
       "巴黎第 16 區",
       "Hôtel Raphael",
       "2027",
-      "春季 · 翻修重開",
+      "春季",
       "https://www.raphael-hotel.com/",
       "翻修重開"
     ],
     "official": true,
-    "profile": "Hôtel Raphael 於 1925 年在巴黎凱旋門附近開業。這家歷史飯店保留法式石造立面，館內以古典家具、畫作與細緻木工呈現巴黎傳統宅邸風格。",
+    "profile": "巴黎家族飯店集團 Les Hôtels Baverez 在凱旋門附近經營這間五星級飯店。建築落成於 1925 年，外牆保留石雕裝飾，館內陳設古董家具與掛毯，長年接待文學、音樂及電影界人士。",
     "links": [
       [
-        "立鼎世開幕名單",
-        "https://static.lhw.com/get-inspired/new-hotels/opening-soon"
+        "家族集團沿革",
+        "https://leshotelsbaverez.com/"
+      ],
+      [
+        "立鼎世開幕名錄",
+        "https://www.lhw.com/get-inspired/new-hotels/opening-soon"
       ]
     ],
-    "progress": "飯店官網公告整修期間暫停營業，立鼎世酒店集團開幕名單列出 2027 年春季復業。",
+    "progress": "飯店整修期間暫停營業，官網預告 2027 年回歸。立鼎世聯盟將復業時間列為春季。",
     "risk": "",
-    "checked": "2026-12-16",
-    "adminDivision1": "法蘭西島大區"
+    "checked": "2026-12-17",
+    "adminDivision1": "法蘭西島大區",
+    "searchAliases": [
+      "Les Hôtels Baverez",
+      "Les Hotels Baverez",
+      "Hotel Raphael Champs-Elysees",
+      "巴黎拉斐爾",
+      "立鼎世",
+      "LHW"
+    ],
+    "alliance": "The Leading Hotels of the World",
+    "scopeReview": {
+      "basis": "five-star",
+      "source": "https://www.raphael-hotel.com/",
+      "checked": "2026-12-17"
+    }
   },
   {
     "row": [
@@ -2446,22 +2699,36 @@
       "Ponte di Legno",
       "AG Hotels",
       "2030",
-      "暫名 · 五星級開發案",
+      "70 間客房及 15 間套房",
       "https://www.aggroupitaly.it/en/news-press/a-new-five-star-hotel-is-coming-to-ponte-di-legno-managed-by-ag-group",
       "新飯店"
     ],
     "official": true,
-    "profile": "",
+    "profile": "布雷西亞的 Gruppo Pietta 持有這座山區開發案，由羅馬的 AG Group 經營飯店。除了客房與套房，業主還規劃約 5,000 平方公尺的水療與休閒空間，以及三間餐廳。",
     "links": [
       [
         "營運方新館清單",
         "https://www.aghotels.it/"
+      ],
+      [
+        "AG Hotels 品牌介紹",
+        "https://www.aghotels.it/about-us"
       ]
     ],
-    "progress": "AG Group 已公布倫巴底山區五星級飯店計畫，正式館名待定。開發案另有三棟住宅，未計入飯店數。",
+    "progress": "營運方預告 2030 年開幕，規劃為五星級飯店，正式館名待定。另三棟住宅不列入客房數。",
     "risk": "",
-    "checked": "2026-12-16",
-    "adminDivision1": "倫巴底大區"
+    "checked": "2026-12-17",
+    "adminDivision1": "倫巴底大區",
+    "searchAliases": [
+      "Gruppo Pietta",
+      "AG Group Italy",
+      "蓬泰迪萊尼奧"
+    ],
+    "scopeReview": {
+      "basis": "both",
+      "source": "https://www.aggroupitaly.it/en/news-press/a-new-five-star-hotel-is-coming-to-ponte-di-legno-managed-by-ag-group",
+      "checked": "2026-12-17"
+    }
   },
   {
     "row": [
@@ -2573,16 +2840,20 @@
       "改裝重開"
     ],
     "official": true,
-    "profile": "",
+    "profile": "早在 1840 年，旅人就能在科隆大教堂旁的 Hôtel du Dôme 投宿。這次改建保留歷史立面，由 Althoff Collection 接手經營，規劃在頂樓餐廳的露台近距離欣賞教堂尖塔。",
     "links": [
       [
-        "立鼎世開幕名單",
-        "https://static.lhw.com/get-inspired/new-hotels/opening-soon"
+        "歷史與設計",
+        "https://www.althoffhotels.com/fileadmin/althoffhotels/Presse/Pressemitteilungen_2025/06.03.2025_PM_Neuer_GM_Althoff_Dom_Hotel.pdf#page=1"
+      ],
+      [
+        "立鼎世開幕名錄",
+        "https://www.lhw.com/get-inspired/new-hotels/opening-soon"
       ]
     ],
-    "progress": "科隆大教堂旁的 Dom Hotel 全面整修後將加入 Althoff Collection。立鼎世名錄列 2027 年春季重新開幕。",
+    "progress": "飯店官網確認整修後將重新開幕。立鼎世聯盟預告 2027 年春季復業，確切日期待定。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "adminDivision1": "北萊茵-西發利亞邦",
     "formerName": "Dom Hotel Cologne",
     "ownerReview": {
@@ -2593,6 +2864,21 @@
         "https://www.rundschau-online.de/koeln/koeln-innenstadt/dom-hotel-koeln-zimmer-bereits-hergerichtet-eroeffnung-2025-899469",
         "https://www.portfolio-institutionell.de/dem-nischendasein-entwachsen/"
       ]
+    },
+    "searchAliases": [
+      "立鼎世",
+      "Kölner Dom",
+      "Hotel du Dome",
+      "Hôtel du Dôme",
+      "科隆大教堂",
+      "Althoff Hotels",
+      "LHW"
+    ],
+    "alliance": "The Leading Hotels of the World",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.althoffcollection.com/en/althoff-dom-hotel",
+      "checked": "2026-12-17"
     }
   },
   {
@@ -3074,7 +3360,7 @@
     ],
     "official": true,
     "adminDivision1": "南部區",
-    "profile": "這座家族經營的奢華旅宿鄰近冰島南岸的塞里雅蘭瀑布。冰島建築師 Davíð Pitt 保留穀倉原有的建築特色，以天然材料搭配大片景觀窗。",
+    "profile": "冰島當地家族在塞里雅蘭瀑布附近經營這座旅宿，邀請建築師 Davíð Pitt 將老穀倉改建成新館。設計保留原建築的輪廓，採用天然材料與大面景觀窗，讓住客從室內也能看見南岸風景。",
     "progress": "預計 2027 年 3 月開放以老穀倉改建的新館，設有餐廳、戶外熱水池及桑拿。園區內的別墅、公寓與套房已先行營運。",
     "links": [
       [
@@ -3089,7 +3375,9 @@
       "塞里雅蘭瀑布",
       "塞里雅蘭",
       "Seljalandsfoss Horizons Hotel",
-      "Suðurland"
+      "Suðurland",
+      "David Pitt",
+      "Davíð Pitt"
     ],
     "scopeReview": {
       "basis": "luxury",
@@ -3110,7 +3398,7 @@
     ],
     "official": true,
     "adminDivision1": "南部區",
-    "profile": "Blue Lagoon Iceland 在冰島南部的火山河谷打造山景旅宿，將飯店嵌入山坡，讓客房面向開闊的谷地。園區另設地熱浴場與餐廳。",
+    "profile": "Blue Lagoon Iceland 把旅宿嵌進冰島南部的火山河谷山坡，讓客房望向谷地。套房各有獨立陽台與私人浴池，住客可步行前往山間地熱浴場，在露天溫泉與桑拿之間休息。",
     "progress": "預計 2028 年春季開幕，40 間客房中包含 10 間套房。山谷內另有小木屋預計 2027 年夏季先行開放。",
     "links": [
       [
@@ -3120,6 +3408,10 @@
       [
         "集團開發計畫及房數",
         "https://www.landsbankinn.is/uploads/documents/fyrirtaekifelog/blaa-lonid/2026-information-memorandum-blue-lagoon.pdf#page=31"
+      ],
+      [
+        "藍湖集團沿革",
+        "https://www.bluelagoon.com/about/our-story"
       ]
     ],
     "checked": "2026-12-17",
@@ -3129,7 +3421,9 @@
       "Thjorsardalur",
       "Þjórsárdalur Mountain Retreat",
       "冰島藍湖",
-      "Suðurland"
+      "Suðurland",
+      "Mountain Baths",
+      "冰島山谷溫泉"
     ],
     "scopeReview": {
       "basis": "luxury",
@@ -3286,6 +3580,347 @@
       "basis": "luxury",
       "source": "https://www.marriott.com/luxury/about-us",
       "checked": "2026-12-17"
+    }
+  },
+  {
+    "row": [
+      "Brach Roma",
+      "義大利",
+      "羅馬",
+      "Brach",
+      "2027",
+      "第 1 季 · 58 間",
+      "https://www.evokcollection.com/press/brach-roma-opening-2027/",
+      "歷史建築改建"
+    ],
+    "official": true,
+    "adminDivision1": "拉吉歐大區",
+    "profile": "飯店前身是台伯河畔一所約 5,000 平方公尺的學校，距離人民廣場僅約 100 公尺。Philippe Starck 擔任藝術總監，將校舍改造成有露台客房、庭院餐廳和室內運動空間的城市旅宿。",
+    "progress": "Evok Collection 預告 2027 年第 1 季開幕，五星級規劃共 58 間客房與套房。",
+    "links": [],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "Brach Rome",
+      "Evok Collection",
+      "人民廣場",
+      "Piazza del Popolo",
+      "Philippe Starck",
+      "Rome"
+    ],
+    "scopeReview": {
+      "basis": "five-star",
+      "source": "https://www.evokcollection.com/press/brach-roma-opening-2027/",
+      "checked": "2026-12-17"
+    }
+  },
+  {
+    "row": [
+      "La Badia, Orvieto",
+      "義大利",
+      "Orvieto",
+      "Pellicano Hotels",
+      "2027",
+      "24 間",
+      "https://www.pellicanohotels.com/it/discover-also/nuove-aperture/la-badia.html?lang=en",
+      "改裝重開"
+    ],
+    "official": true,
+    "adminDivision1": "翁布里亞大區",
+    "profile": "這座本篤會修道院坐落在奧爾維耶托郊外，莊園裡仍可見十二邊形塔樓和羅馬式教堂。Marie-Louise Sciò 主導新館改造，將花園與修道院串連起來，餐飲則取材自翁布里亞當地的酒食。",
+    "progress": "Pellicano Hotels Italy 收購原飯店後展開整修，預計 2027 年以 24 間客房重新迎賓。",
+    "links": [
+      [
+        "集團收購公告",
+        "https://www.journaldespalaces.com/en/pressrelease-75407-pellicano-hotels-italy-acquires-historic-la-badia-estate-near-orvieto-umbria.html"
+      ],
+      [
+        "前身與改建",
+        "https://www.orvietonews.it/cultura/2025/07/25/nuova-vita-per-la-badia-pellicano-hotel-italy-acquisisce-l-antico-complesso-apertura-nel-2027-116430.html"
+      ],
+      [
+        "集團定位",
+        "https://www.pellicanohotels.com/en/our-story.html"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "La Badia Orvieto",
+      "奧爾維耶托",
+      "奧維耶托",
+      "Pellicano Hotels Italy",
+      "La Badia Estate",
+      "Umbria"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.pellicanohotels.com/en/our-story.html",
+      "checked": "2026-12-17"
+    },
+    "formerName": "Hotel La Badia di Orvieto",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.journaldespalaces.com/en/pressrelease-75407-pellicano-hotels-italy-acquires-historic-la-badia-estate-near-orvieto-umbria.html",
+        "https://www.orvietonews.it/cultura/2025/07/25/nuova-vita-per-la-badia-pellicano-hotel-italy-acquisisce-l-antico-complesso-apertura-nel-2027-116430.html",
+        "https://www.icastelli.net/en/hotel-la-badia-di-orvieto"
+      ]
+    }
+  },
+  {
+    "row": [
+      "Ikos Cortesia",
+      "葡萄牙",
+      "Albufeira",
+      "Ikos Resorts",
+      "2028",
+      "月份待定",
+      "https://ikos-resorts-trade.com/system/files?file=2026-12%2FIOC_Fact_Sheet_EN_2027.pdf#page=2",
+      "改裝重開"
+    ],
+    "official": true,
+    "adminDivision1": "法魯區",
+    "profile": "阿爾布費拉位於葡萄牙南部的阿爾加維海岸。集團收購當地的 Alfamar Beach Resort 後，計畫將原有旅宿改建成五星級全包式度假村，早期方案包括客房、套房、平房與別墅。",
+    "progress": "集團將葡萄牙首座 Ikos 度假村的開幕時間列為 2028 年，確切月份與最終房數待公布。",
+    "links": [
+      [
+        "集團開發名單",
+        "https://careers.saniikosgroup.com/about-us/"
+      ],
+      [
+        "選址與前身",
+        "https://pcgt.dgterritorio.gov.pt/sites/default/files/delib_cma.pdf#page=2"
+      ],
+      [
+        "收購及原始規劃",
+        "https://www.europapress.es/turismo/hoteles/noticia-sani-ikos-group-invierte-520-millones-adquisicion-ampliacion-nuevos-resorts-20211105134341.html"
+      ],
+      [
+        "五星級規劃",
+        "https://www.saniikos.com/news/sani%2Fikos-group-expands-mediterranean-footprint%2C-with-ikos-kassandra%2C-the-first-ikos-grand-resort"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "Ikos Cortesía",
+      "Algarve",
+      "阿爾加維",
+      "阿爾布費拉",
+      "Sani/Ikos Group",
+      "Alfamar Beach & Sport Resort"
+    ],
+    "scopeReview": {
+      "basis": "both",
+      "source": "https://www.saniikos.com/news/sani%2Fikos-group-expands-mediterranean-footprint%2C-with-ikos-kassandra%2C-the-first-ikos-grand-resort",
+      "checked": "2026-12-17"
+    },
+    "formerName": "Alfamar Beach Resort",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.europapress.es/turismo/hoteles/noticia-sani-ikos-group-invierte-520-millones-adquisicion-ampliacion-nuevos-resorts-20211105134341.html",
+        "https://pcgt.dgterritorio.gov.pt/sites/default/files/delib_cma.pdf#page=2"
+      ]
+    }
+  },
+  {
+    "row": [
+      "Ikos Kassandra",
+      "希臘",
+      "Kallithea",
+      "Ikos Resorts",
+      "2029",
+      "4 月 · 約 750 間",
+      "https://www.saniikos.com/news/sani%2Fikos-group-expands-mediterranean-footprint%2C-with-ikos-kassandra%2C-the-first-ikos-grand-resort",
+      "改裝重開"
+    ],
+    "official": true,
+    "adminDivision1": "中馬其頓大區",
+    "profile": "這是 Sani/Ikos Group 首座採用 Ikos Grand Resort 概念的全包式奢華度假村。基地沿卡桑德拉半島約 600 公尺的海岸線展開，規劃家庭及成人專屬空間，分別安排泳池、水療和運動設施。",
+    "progress": "集團預定 2029 年 4 月開幕。三間舊飯店整併為一座度假村，約 750 間住宿單位包含客房、套房與別墅。",
+    "links": [
+      [
+        "最新度假村地圖",
+        "https://ikos-resorts-trade.com/system/files?file=2026-12%2FIOC_Fact_Sheet_EN_2027.pdf#page=2"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "Ikos Grand Resort",
+      "Halkidiki",
+      "Chalkidiki",
+      "卡桑德拉",
+      "哈爾基季基",
+      "Kassandra Peninsula",
+      "Sani/Ikos Group",
+      "Theophano Imperial Palace"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.saniikos.com/news/sani%2Fikos-group-expands-mediterranean-footprint%2C-with-ikos-kassandra%2C-the-first-ikos-grand-resort",
+      "checked": "2026-12-17"
+    },
+    "formerName": "Athos Palace / Pallini Beach / Theophano Imperial",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.saniikos.com/news/sani%2Fikos-group-expands-mediterranean-footprint%2C-with-ikos-kassandra%2C-the-first-ikos-grand-resort"
+      ]
+    }
+  },
+  {
+    "row": [
+      "Ikos Marbella",
+      "西班牙",
+      "Marbella",
+      "Ikos Resorts",
+      "TBA",
+      "開幕年待定",
+      "https://ikos-resorts-trade.com/system/files?file=2026-12%2FIOC_Fact_Sheet_EN_2027.pdf#page=2",
+      "原址重建"
+    ],
+    "official": true,
+    "adminDivision1": "安達盧西亞自治區",
+    "profile": "集團買下並拆除原有的 Marbella Playa 飯店，在原址規劃五星級全包式度假村。新館位於馬貝拉的 Pinomar 海岸，與鄰近埃斯特波納、已營運的 Ikos Andalusia 分屬兩個據點。",
+    "progress": "集團早期預估 2028 年，最新度假村地圖改列日期待公布。市府已推進 Pinomar 片區的開發程序。",
+    "links": [
+      [
+        "集團五星級規劃",
+        "https://www.saniikos.com/news/sani%2Fikos-group-expands-mediterranean-footprint%2C-with-ikos-kassandra%2C-the-first-ikos-grand-resort"
+      ],
+      [
+        "市府公告",
+        "https://www.marbella.es/actualidad/noticias/el-ayuntamiento-aprueba-nuevos-tramites-urbanisticos-para-un-hotel-en-la-zona-de-pinomar-y-un-centro-comercial-frente-al-marbella-club.html"
+      ],
+      [
+        "收購及拆除",
+        "https://www.surinenglish.com/malaga/marbella-san-pedro/marbella-gives-green-light-the-construction-new-20250922065403-nt.html"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "Pinomar",
+      "馬貝拉",
+      "馬爾貝拉",
+      "太陽海岸",
+      "Costa del Sol",
+      "Sani/Ikos Group",
+      "Marbella Playa Hotel"
+    ],
+    "scopeReview": {
+      "basis": "both",
+      "source": "https://www.saniikos.com/news/sani%2Fikos-group-expands-mediterranean-footprint%2C-with-ikos-kassandra%2C-the-first-ikos-grand-resort",
+      "checked": "2026-12-17"
+    },
+    "formerName": "Marbella Playa",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://www.surinenglish.com/malaga/marbella-san-pedro/marbella-gives-green-light-the-construction-new-20250922065403-nt.html",
+        "https://www.marbella.es/actualidad/noticias/el-ayuntamiento-aprueba-nuevos-tramites-urbanisticos-para-un-hotel-en-la-zona-de-pinomar-y-un-centro-comercial-frente-al-marbella-club.html"
+      ]
+    }
+  },
+  {
+    "row": [
+      "Ikos Resorts – Gournes（館名待定）",
+      "希臘",
+      "Gournes",
+      "Ikos Resorts",
+      "TBA",
+      "開幕年待定",
+      "https://www.saniikos.com/",
+      "新建度假村"
+    ],
+    "official": true,
+    "adminDivision1": "克里特大區",
+    "profile": "這座全包式奢華度假村選在伊拉克利翁以東、赫索尼索斯市的濱海土地，鄰近興建中的卡斯特利國際機場。此案由集團向 DIMAND 取得土地，與島西側已開幕的 Kissamos 館為兩個不同據點。",
+    "progress": "集團確認克里特島有兩處新增開發案。Gournes 案已取得土地，尚未公布正式館名、房數及開幕時間。",
+    "links": [
+      [
+        "兩處基地與開發計畫",
+        "https://en.parapolitika.gr/business/318245/sani-ikos-group-expands-in-crete-with-two-major-new-investments/"
+      ],
+      [
+        "希臘媒體報導",
+        "https://www.kathimerini.gr/economy/564574699/dipli-ependysi-apo-sani-ikos-stin-kriti/"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "Ikos Gournes",
+      "Hersonissos",
+      "Heraklion",
+      "Crete",
+      "伊拉克利翁",
+      "Sani/Ikos Group",
+      "Γούρνες"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://en.parapolitika.gr/business/318245/sani-ikos-group-expands-in-crete-with-two-major-new-investments/",
+      "checked": "2026-12-17"
+    }
+  },
+  {
+    "row": [
+      "Ikos Resorts – Agia Pelagia（館名待定）",
+      "希臘",
+      "Agia Pelagia",
+      "Ikos Resorts",
+      "TBA",
+      "約 500 間",
+      "https://www.saniikos.com/",
+      "改裝重開"
+    ],
+    "official": true,
+    "adminDivision1": "克里特大區",
+    "profile": "這座度假村坐落在克里特島北岸的私人半島，過去由 Capsis 家族經營，之後由 Hines 與 Henderson Park 組成的投資公司持有。Sani/Ikos Group 收購後，計畫在原有旅宿基礎上打造全包式奢華度假村。",
+    "progress": "集團投資主管確認將全面改裝原度假村，預計提供約 500 間客房與套房。正式館名與重開時間尚未公布。",
+    "links": [
+      [
+        "投資主管訪談",
+        "https://www.kathimerini.gr/economy/564574699/dipli-ependysi-apo-sani-ikos-stin-kriti/"
+      ],
+      [
+        "業主沿革及計畫",
+        "https://en.parapolitika.gr/business/318245/sani-ikos-group-expands-in-crete-with-two-major-new-investments/"
+      ]
+    ],
+    "checked": "2026-12-17",
+    "risk": "",
+    "searchAliases": [
+      "Ikos Agia Pelagia",
+      "Aghia Pelagia",
+      "Capsis Elite Resort",
+      "Heraklion",
+      "Crete",
+      "伊拉克利翁",
+      "Sani/Ikos Group",
+      "Αγία Πελαγία"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.kathimerini.gr/economy/564574699/dipli-ependysi-apo-sani-ikos-stin-kriti/",
+      "checked": "2026-12-17"
+    },
+    "formerName": "Out of the Blue Resort",
+    "ownerReview": {
+      "continuity": "changed",
+      "checked": "2026-12-17",
+      "sources": [
+        "https://en.parapolitika.gr/business/318245/sani-ikos-group-expands-in-crete-with-two-major-new-investments/",
+        "https://www.kathimerini.gr/economy/564574699/dipli-ependysi-apo-sani-ikos-stin-kriti/"
+      ]
     }
   }
 ]
