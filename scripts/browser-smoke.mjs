@@ -260,6 +260,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
  await check('brand guide update date',async()=>{
    const label=page.locator('header #lastUpdated.last-updated');
    const dates=brandData.groups.flatMap(g=>g.brands.flatMap(b=>[b.categoryCheckedAt,b.officialSegmentCheckedAt,b.positioningReviewCheckedAt])).filter(Boolean).sort();
+   if(brandData.heritageUpdated){dates.push(brandData.heritageUpdated);dates.sort()}
    assert(await label.isVisible());
    assert.equal(await label.innerText(),'Last updated · '+dates.at(-1).replaceAll('-','.'));
    await overflow();
@@ -305,6 +306,22 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await country.selectOption('');
    await verifyBrands(brands);
    assert(await page.locator('#allianceResults').isVisible());
+   await scope.selectOption('debut');
+   await verifyBrands(brands.filter(b=>b.debutCode));
+   await country.selectOption('AT');
+   await verifyBrands(brands.filter(b=>b.debutCode==='AT'));
+   const ruby=page.locator('.brand-entry').filter({has:page.getByText('Ruby',{exact:true})});
+   await ruby.locator('summary').click();
+   assert((await ruby.locator('.brand-country').innerText()).includes('奧地利'));
+   assert((await ruby.locator('.brand-facts').innerText()).includes('德國'));
+   assert(await ruby.getByRole('link',{name:/品牌沿革與背景/}).isVisible());
+   await overflow();
+   await scope.selectOption('brand');
+   await country.selectOption('DE');
+   await verifyBrands(brands.filter(b=>b.countryCode==='DE'));
+   assert((await ruby.locator('.brand-country').innerText()).includes('德國'));
+   await country.selectOption('');
+   await verifyBrands(brands);
    await overflow();
    assert.deepEqual(errors,[]);
  });

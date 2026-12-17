@@ -134,3 +134,25 @@ for(const name of ['Regent','Le Méridien','Sheraton','Curio Collection by Hilto
   assert.notEqual(byName(name).countryCode,'TW',name+' is an international partner');
 }
 console.log('Taiwan brand coverage, country search and market positioning passed');
+
+const locations=new Map();
+for(const item of [...data.groups,...brands]){
+  for(const [code,name] of [[item.countryCode,item.country],[item.debutCode,item.debutCountry]]){
+    if (!code) continue;
+    assert(/^[A-Z]{2}$/.test(code)&&name&&!name.includes('待確認'), 'Country fields: '+item.name);
+    assert.equal(locations.get(code)||name,name,'Different country names for '+code);
+    locations.set(code,name);
+  }
+  if(item.heritageSource)assert(validUrl(item.heritageSource),'Heritage URL: '+item.name);
+}
+for(const b of brands){
+  assert((b.description.match(/\p{Script=Han}/gu)||[]).length>=50,'Short introduction: '+b.name);
+  assert.equal(Boolean(b.debutCode),Boolean(b.debutCountry),'Opening location: '+b.name);
+  if(b.debutMultiple)assert(b.debutCode);
+}
+for(const [name,origin,debut] of [['Ruby','DE','AT'],['InterContinental','US','BR'],['Regent','HK','US'],['The Langham','GB','GB']]){
+  const b=byName(name);
+  assert.equal(b.countryCode,origin,name+' origin');
+  assert.equal(b.debutCode,debut,name+' debut');
+}
+console.log('Brand history, introduction length and country consistency passed');
