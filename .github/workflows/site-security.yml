@@ -1,0 +1,51 @@
+name: Site security
+on:
+  pull_request:
+  push:
+  workflow_dispatch:
+  schedule:
+    - cron: '43 19 * * 3'
+permissions:
+  contents: read
+jobs:
+  guard:
+    name: Site preflight
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '22'
+          package-manager-cache: false
+      - run: sh scripts/preflight.sh
+      - name: Save validated snapshot
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: git archive --format=tar.gz --prefix=site/ -o site-backup.tar.gz HEAD
+      - name: Retain source backup
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          path: site-backup.tar.gz
+          name: snapshot-${{ github.sha }}
+          retention-days: 30
+          if-no-files-found: error
+  scheduled:
+    name: Review sources
+    if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')
+    needs: guard
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 -B scripts/audit_links.py
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: source-review
+          path: source-review.json
+          retention-days: 35
+          if-no-files-found: error

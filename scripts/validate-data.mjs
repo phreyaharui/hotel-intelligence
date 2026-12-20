@@ -4,7 +4,7 @@ const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const keys=['taiwan','japan','korea','asia','europe','mea','americas','oceania'];
 const stats=keys.map(key=>{const rows=JSON.parse(read('data/'+key+'.json'));assert(Array.isArray(rows));return {key,rows,active:rows.filter(x=>!x.outOfScope)}});
 const rows=stats.flatMap(x=>x.rows),active=stats.flatMap(x=>x.active);
-const validUrl=x=>typeof x==='string'&&/^https?:\/\/[^\s]+$/i.test(x);
+const validUrl=x=>typeof x==='string'&&/^https:\/\/[^\s]+$/i.test(x);
 const unique=(xs,label)=>assert.equal(new Set(xs).size,xs.length,label);
 for(const h of rows){assert(Array.isArray(h.row)&&h.row.length===8,'Invalid hotel row');assert(h.row[0]&&h.row[1]&&h.row[3]&&validUrl(h.row[6]),'Missing hotel fields: '+h.row[0]);assert(/^\d{4}-\d{2}-\d{2}$/.test(h.checked),'Invalid checked date: '+h.row[0]);assert(typeof h.official==='boolean');}
 // Old names are searchable even where the opening type has not been established.
@@ -101,7 +101,7 @@ const index=read('index.html'),guide=read('brands.html');assert(!index.includes(
 console.log(JSON.stringify({active:active.length,archived:rows.length-active.length,official:active.filter(h=>h.official).length,markets,groups:data.groups.length,brands:brands.length,history:data.groups.flatMap(g=>g.history).length,alliances:data.alliances.length,missingAdmin:active.filter(h=>!h.adminDivision1).length},null,2));
 
 // Brand taxonomy regression: execute production classifier without network or browser.
-const stubDocument={getElementById:()=>({add(){},addEventListener(){}})};
+const stubDocument={addEventListener(){},getElementById:()=>({add(){},addEventListener(){}})};
 const guideScript=read('brands.js').trimEnd().replace(/load\(\);$/,'');
 const classifier=new Function('document','Option',guideScript+String.fromCharCode(10)+'return {brandMarket,brandTypes,matchesBrandSearch};')(stubDocument,function(){});
 const byName=name=>{const b=brands.find(b=>b.name===name);assert(b,'Missing fixture '+name);return b;};

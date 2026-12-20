@@ -43,3 +43,7 @@ section{align-items:start}.hotel-card{display:flex;flex-direction:column;gap:8px
 
 .opening-type.reopening{background:#eceaf3;color:#584d72}
 @media(min-width:601px){.hotel-actions #openingType{width:auto}}
+
+.opening-years{white-space:nowrap}
+p.risk-legend{font-size:12px}
+details.context-details{margin:18px 0}

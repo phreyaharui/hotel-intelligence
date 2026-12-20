@@ -1,0 +1,16 @@
+#!/bin/sh
+# Validate the actual commit being sent, even when the working tree differs.
+set -eu
+snapshot=$(mktemp -d)
+trap 'rm -rf "$snapshot"' EXIT
+while read -r source commit target old; do
+  case "$source" in "(delete)") continue;; esac
+  case "$target" in refs/heads/*) ;; *) continue;; esac
+  dir="$snapshot/$commit"
+  if [ ! -d "$dir" ]; then
+    mkdir "$dir"
+    git archive "$commit" > "$snapshot/commit.tar"
+    tar -xf "$snapshot/commit.tar" -C "$dir"
+    (cd "$dir" && sh scripts/preflight.sh) </dev/null
+  fi
+done
