@@ -338,6 +338,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    assert.equal(await page.locator('#slh .pass [id$="-brass"]').count(),1);
    assert.equal(await page.locator('#leaders .pass [id$="-brass"]').count(),0);
    await overflow();
+   await page.screenshot({path:'browser-results/'+name+'-membership-gallery.png',fullPage:true});
    await page.locator('#rowMode').click();
    assert.equal(await page.locator('#rowMode').getAttribute('aria-pressed'),'true');
    if(opts.isMobile){
@@ -350,6 +351,18 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await page.locator('#galleryMode').click();
    assert.equal(await page.locator('#galleryMode').getAttribute('aria-pressed'),'true');
    const q=page.locator('#query');
+   for(const id of ['shilla','taj','with-banyan']){
+     const plan=plans.find(p=>p.id===id);
+     if(!plan) continue;
+     await q.fill(plan.name);
+     const card=page.locator('#'+id);
+     assert(await card.isVisible());
+     await card.locator('summary').first().click();
+     await card.locator('select').selectOption({label:plan.tiers.at(-1).name});
+     assert.equal(await card.locator('.pass text').last().textContent(),plan.tiers.at(-1).name);
+     await overflow();
+     await card.locator('summary').first().click();
+   }
    await q.fill('嘉佩樂');
    assert(await page.locator('#discovery').isVisible());
    await q.fill('Waldorf Astoria');
@@ -366,6 +379,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await page.locator('#picks .pick').last().locator('select').last().selectOption({label:'Globalist'});
    assert((await page.locator('#cross').innerText()).includes('100,000'));
    await overflow();
+   await page.screenshot({path:'browser-results/'+name+'-membership-comparison.png',fullPage:true});
    await page.locator('#back').click();
    assert.equal(await q.inputValue(),'Waldorf Astoria');
    await q.fill('no-results-check');

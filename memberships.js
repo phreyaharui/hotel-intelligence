@@ -62,7 +62,10 @@
     discovery:['GHA','DISCOVERY','503864','24152e','edd0fa','globe',1],
     leaders:['Leaders Club','LEADING HOTELS','742d37','2e0e17','f5d5a1','portico',2],
     slh:['SLH','CLUB','205748','092e26','f3d194','room-key',2],
-    'i-prefer':['I Prefer','HOTEL REWARDS','4a4077','211a39','e1d6ff','compass',2]
+    'i-prefer':['I Prefer','HOTEL REWARDS','4a4077','211a39','e1d6ff','compass',2],
+    shilla:['THE SHILLA','REWARDS','74503b','281a18','f4d9a3','pavilion',2],
+    taj:['TAJ','INNERCIRCLE – NEUPASS','43306a','19152e','e5b675','lotus',1],
+    'with-banyan':['withBanyan','BANYAN GROUP','48604b','182d28','d6e0b0','banyan',2]
   };
   const ns='http://www.w3.org/2000/svg';
   const svgNode=(name,attrs={},parent)=>{
@@ -80,6 +83,42 @@
     const ray=(x,y,r,s,d,w=1,a=.83)=>path('M'+at(x,y,r,d)+'L'+at(x,y,s,d),w,a);
     const arch=(x,y,r,b=312)=>'M'+(x-r)+' '+b+'V'+y+'a'+r+' '+r+' 0 0 1 '+(2*r)+' 0V'+b;
     switch(kind){
+      case 'pavilion':{
+        // Stylised tiled roof and sweeping eaves, not an official marque.
+        for(let i=0;i<7;i++){
+          path('M216 '+(157+i*4)+'Q295 '+(144+i*2)+' 366 '+(64+i*3)+'Q441 '+(144+i*2)+' 522 '+(157+i*4),i===0?2.1:.85,.93);
+        }
+        path('M238 193H495M249 184H483M260 303V193M478 303V193M304 303V193M437 303V193M357 303V193M385 303V193',1.3);
+        times(10,i=>path('M'+(255+i*25)+' 177Q'+(281+i*17)+' 142 366 64',.85,.78));
+        path('M226 303H509M240 309H495M277 223H462M277 229H462',1.1);break;
+      }
+      case 'lotus':{
+        ellipse(382,145,113,113,.52);ellipse(382,145,106,106,.6);
+        times(12,i=>{
+          const petal=path('M382 155C350 102 359 64 382 47C405 64 414 102 382 155Z',1.25,.92);
+          petal.setAttribute('transform','rotate('+(i*30)+' 382 155)');
+        });
+        times(12,i=>{
+          const petal=path('M382 155Q361 137 382 111Q403 137 382 155Z',.95,.81);
+          petal.setAttribute('transform','rotate('+(i*30+15)+' 382 155)');
+        });
+        ellipse(382,155,29,29,.8);ellipse(382,155,20,20,.92);break;
+      }
+      case 'banyan':{
+        // Botanical silhouette, drawn as the spreading canopy and aerial roots.
+        path('M374 305Q382 250 377 195T378 106M387 305Q387 244 385 196T394 104',2.2,.97);
+        const limbs=[[378,198,260,120],[380,179,493,111],[382,149,304,70],[386,143,446,64],[379,120,374,38],[383,207,485,179],[381,221,253,179]];
+        for(const [x,y,ex,ey] of limbs){
+          path('M'+x+' '+y+'Q'+((x+ex)/2)+' '+(ey+18)+' '+ex+' '+ey,2,.91);
+          for(let k=0;k<5;k++){
+            const t=.34+k*.15,a=x+(ex-x)*t,b=y+(ey-y)*t;
+            path('M'+a+' '+b+'q'+(ex>x?30:-30)+' -28 '+(ex>x?58:-58)+' -12',.8,.82);
+            ellipse(a+(ex>x?40:-40),b-17,13,4,.72);
+          }
+        }
+        for(const [x,y] of [[260,120],[493,111],[304,70],[446,64],[253,179],[485,179]])times(6,i=>path('M'+(x+i*4-12)+' '+(y+4)+'q'+(i%2?7:-7)+' 52 '+(i%2?0:-4)+' '+(270-y),.75,.56));
+        path('M303 305Q379 291 461 305',1.3,.86);break;
+      }
       case 'spire':{
         times(27,i=>ray(379,168,23,300,-172+i*6.6,.7,.39));
         ellipse(379,142,84,84,.4);ellipse(379,142,81,81,.53);
