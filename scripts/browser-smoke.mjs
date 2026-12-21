@@ -304,6 +304,28 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    assert((await page.locator('.group-name').allTextContents()).includes('My Humble House Group'));
    await q.fill('');
  });
+ await check('overseas founder, former names and sourced timelines',async()=>{
+   const q=page.locator('#brandSearch');
+   for(const [term,groupName,marker] of [
+     ['星野國次','星野集團','1991'],
+     ['Lux Hospitality','The Lux Collective','2018-12-31'],
+     ['Raymonde Fenestraz','Airelles','1990'],
+     ['KSL Capital Partners','Soneva','2025-05-23'],
+     ['Starwood Hotels & Resorts Worldwide','Starwood Hotels','2016-09-23']
+   ]){
+     await q.fill(term);
+     const group=page.locator('.group-expand').filter({has:page.getByText(groupName,{exact:true})}).first();
+     assert(await group.isVisible(),groupName);
+     await group.locator('.corporate-panel summary').first().click();
+     const timeline=group.locator('.corporate-timeline');
+     const dates=await timeline.locator('time').allTextContents();
+     assert(dates.includes(marker),term+' '+marker);
+     assert.deepEqual(dates,[...dates].sort());
+     assert.equal(await timeline.locator('a.corporate-source[href^="https://"]').count(),dates.length);
+     await overflow();
+   }
+   await q.fill('');
+ });
  await check('brand and group country filters',async()=>{
    const scope=page.locator('#countryScope'),country=page.locator('#countryFilter');
    const groups=brandData.groups,brands=groups.flatMap(g=>g.brands);
