@@ -410,7 +410,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    assert.equal(await page.locator('#slh .pass [id$="-brass"]').count(),1);
    assert.equal(await page.locator('#leaders .pass [id$="-brass"]').count(),0);
    await overflow();
-   await page.screenshot({path:'browser-results/'+name+'-membership-gallery.png',fullPage:true});
+   await page.screenshot({path:'browser-results/'+name+'-membership-gallery.png',fullPage:true,scale:'css'});
    await page.locator('#rowMode').click();
    assert.equal(await page.locator('#rowMode').getAttribute('aria-pressed'),'true');
    if(opts.isMobile){
@@ -473,7 +473,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
      assert(expected.every(t=>values.includes(t)),'Compare '+key);
    }
    await overflow();
-   await page.screenshot({path:'browser-results/'+name+'-membership-comparison.png',fullPage:true});
+   await page.screenshot({path:'browser-results/'+name+'-membership-comparison.png',fullPage:true,scale:'css'});
    await page.locator('#back').click();
    assert.equal(await q.inputValue(),'Waldorf Astoria');
    await q.fill('no-results-check');
