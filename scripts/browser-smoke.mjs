@@ -400,7 +400,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
      el.id,el.querySelector('.plan-head').dataset.tier,Array.from(el.querySelectorAll('.pass text')).at(-1).textContent
    ]));
    assert.deepEqual(shown,plans.map(p=>[p.id,'0',p.tiers[0].name]));
-   for(const [id,art] of Object.entries({seibu:'gondola',brilliant:'rose',ambassador:'bell','i-prefer':'riviera'})){
+   for(const [id,art] of Object.entries({seibu:'origami',brilliant:'porcelain',ambassador:'lift','i-prefer':'quill'})){
      assert.equal(await page.locator('#'+id+' .pass [data-art]').getAttribute('data-art'),art);
    }
    assert.equal(await page.locator('#slh .pass [id$="-brass"]').count(),1);
