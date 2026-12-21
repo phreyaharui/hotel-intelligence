@@ -7,5 +7,7 @@ node --check source-links.js
 node scripts/test-sources.cjs
 node --check app.js
 node --check brands.js
+node --check memberships.js
+node scripts/validate-memberships.mjs
 node --check legacy-guide.js
 node scripts/validate-data.mjs

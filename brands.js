@@ -63,11 +63,18 @@ function operatingSection(brands,expanded,groupId){const items=brands.filter(b=>
 
 const historyLabels={acquisition:'收購',joint_venture:'合資',rebranding:'更名',founding:'創立',brand_launch:'品牌／飯店啟動',integration:'整合',partnership:'策略合作',divestiture:'業務出售',restructuring:'企業重組',investment:'投資',investment_agreement:'投資協議',ipo:'上市',expansion:'拓展',leadership:'經營傳承'};
 const relationLabels={subsidiary:'子公司',joint_venture:'合資企業',partnership:'合作關係'};
+// Link only to verified plans. A group may have several, including paid add-ons.
+let memberPlans = [];
+function membershipLinks(groupId) {
+  return memberPlans.filter(p=>p.groups.includes(groupId)||p.alliance===groupId).map(p =>
+    '<a class="guide-plan" href="memberships.html#'+encodeURIComponent(p.id)+'">會員制度 · '+esc(p.name)+' →</a>'
+  ).join('');
+}
 function sourceLink(source,label='資料來源'){return sourceAddress(source)?'<a class="corporate-source" href="'+esc(source)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+' ↗</a>':''}
 function historySection(g){const items=[...(g.history||[])].sort((a,b)=>a.year-b.year||String(a.date||'').localeCompare(String(b.date||'')));if(!items.length)return '';return '<details class="corporate-panel"'+disclosure(g.id+':history')+'><summary><span>企業沿革 <small>CORPORATE HISTORY</small></span><span class="corporate-count">'+items.length+' 筆</span></summary><ol class="corporate-timeline">'+items.map(h=>'<li><time>'+esc(h.date||h.year)+'</time><div><span class="corporate-type">'+esc(historyLabels[h.type]||h.type||'沿革')+'</span><p>'+esc(h.description)+'</p>'+sourceLink(h.source)+'</div></li>').join('')+'</ol></details>'}
 function subgroupSection(g){if(!(g.subgroups||[]).length)return '';const index=new Map(groups.flatMap(owner=>owner.brands.map(b=>[b.id,{b,owner}])));return '<details class="corporate-panel"'+disclosure(g.id+':subgroups')+'><summary><span>子集團與企業關係 <small>GROUP RELATIONSHIPS</small></span><span class="corporate-count">'+g.subgroups.length+' 組</span></summary><div class="corporate-subgroups">'+g.subgroups.map(s=>'<div class="corporate-subgroup"><h4>'+flag(s.countryCode)+esc(s.name)+'</h4><span class="corporate-type">'+esc(relationLabels[s.relationship]||s.relationship||'企業關係')+'</span><p>'+esc(s.description)+'</p><ul class="corporate-brand-refs">'+(s.brandIds||[]).map(id=>{const ref=index.get(id);if(!ref)return '';return '<li>'+flag(ref.b.countryCode)+esc(ref.b.name)+(ref.owner.id!==g.id?' <span class="corporate-cross-ref">另見 '+esc(ref.owner.name)+'</span>':'')+'</li>'}).join('')+'</ul>'+sourceLink(s.source)+'</div>').join('')+'</div></details>'}
 
-function renderAlliances(q,selected){const root=$('allianceResults');if(!root)return;const list=selected?[]:alliances.filter(a=>!q||[a.name,...(a.aliases||[]),a.description].join(' ').toLowerCase().includes(q));root.hidden=!list.length;root.innerHTML=list.length?'<h2>飯店聯盟 <small class="alliance-count">HOTEL ALLIANCES · '+list.length+'</small></h2><div class="group-directory">'+list.map(a=>'<article class="group-card"><h3>'+esc(a.name)+'</h3><p>'+esc(a.description)+'</p><a href="'+esc(sourceAddress(a.source)||'#')+'" target="_blank" rel="noopener noreferrer">官方網站</a></article>').join('')+'</div>':''}
+function renderAlliances(q,selected){const root=$('allianceResults');if(!root)return;const list=selected?[]:alliances.filter(a=>!q||[a.name,...(a.aliases||[]),a.description].join(' ').toLowerCase().includes(q));root.hidden=!list.length;root.innerHTML=list.length?'<h2>飯店聯盟 <small class="alliance-count">HOTEL ALLIANCES · '+list.length+'</small></h2><div class="group-directory">'+list.map(a=>'<article class="group-card"><h3>'+esc(a.name)+'</h3><div data-plan-key="'+esc(a.name)+'">'+membershipLinks(a.name)+'</div><p>'+esc(a.description)+'</p><a href="'+esc(sourceAddress(a.source)||'#')+'" target="_blank" rel="noopener noreferrer">官方網站</a></article>').join('')+'</div>':''}
 const taiwanQueries=new Set(['台灣','臺灣','taiwan','tw']);
 function matchesBrandSearch(g,b,q){
   if(!q)return true;
@@ -116,7 +123,7 @@ function render(){
   const expandBrands=Boolean(q||market||type||country);
   $('brandCount').textContent='顯示 '+result.length+' 個集團 · '+new Set(result.flatMap(g=>g.brands.map(b=>b.id||b.name))).size+(byDebut()?' 筆已查得首店或首批據點':' 筆品牌／系列及平台紀錄');
   renderAlliances(q,byDebut()||selected||market||type||country||taiwanQueries.has(q));
-  $('brandResults').innerHTML=result.map(g=>'<details class="group-card group-expand"'+disclosure(g.id,Boolean(selected||expandBrands))+'><summary class="group-summary"><span class="group-country">'+flag(g.countryCode)+esc(g.country)+'</span><span class="group-name">'+esc(g.name)+'</span>'+(g.zh?'<span class="group-zh">'+esc(g.zh)+'</span>':'')+'<span class="group-action"><span>'+g.brands.length+' 筆紀錄 · '+(g.history||[]).length+' 筆沿革</span><span class="group-open-label"></span></span></summary><div class="group-content"><p>'+esc(g.description)+'</p>'+sourceLink(g.source,g.countryCode==='TW'?'集團官方資料':'集團官方品牌目錄')+sourceLink(g.heritageSource,'集團沿革來源')+historySection(g)+subgroupSection(g)+'<div class="brand-list">'+brandSections(g.brands,expandBrands,g.id)+'</div></div></details>').join('')||'<p>目前無符合條件的品牌。</p>'
+  $('brandResults').innerHTML=result.map(g=>'<details class="group-card group-expand"'+disclosure(g.id,Boolean(selected||expandBrands))+'><summary class="group-summary"><span class="group-country">'+flag(g.countryCode)+esc(g.country)+'</span><span class="group-name">'+esc(g.name)+'</span>'+(g.zh?'<span class="group-zh">'+esc(g.zh)+'</span>':'')+'<span class="group-action"><span>'+g.brands.length+' 筆紀錄 · '+(g.history||[]).length+' 筆沿革</span><span class="group-open-label"></span></span></summary><div class="group-content"><div data-plan-key="'+esc(g.id)+'">'+membershipLinks(g.id)+'</div><p>'+esc(g.description)+'</p>'+sourceLink(g.source,g.countryCode==='TW'?'集團官方資料':'集團官方品牌目錄')+sourceLink(g.heritageSource,'集團沿革來源')+historySection(g)+subgroupSection(g)+'<div class="brand-list">'+brandSections(g.brands,expandBrands,g.id)+'</div></div></details>').join('')||'<p>目前無符合條件的品牌。</p>'
 }
 function updateGuideDate(groups,heritageUpdated){
   let latest=/^\d{4}-\d{2}-\d{2}$/.test(heritageUpdated)?heritageUpdated:'';
@@ -128,7 +135,24 @@ function updateGuideDate(groups,heritageUpdated){
   const label=$('lastUpdated');
   if(label && latest) label.textContent='Last updated · '+latest.replaceAll('-','.');
 }
-async function load(){try{const r=await fetch('data/brands.json',{cache:'no-cache'});if(!r.ok)throw Error(r.status);const data=await r.json();groups=data.groups;alliances=data.alliances||[];updateGuideDate(groups,data.heritageUpdated);populateCountries();$('groupFilter').replaceChildren(new Option('所有集團',''),...groups.map(g=>new Option(g.zh||g.name,g.id)));render()}catch(e){$('brandCount').textContent='資料載入失敗，請重新載入。';const b=document.createElement('button');b.textContent='重新載入';b.onclick=load;$('brandResults').replaceChildren(b)}}
+async function load(){try{
+ const planRequest=fetch('data/memberships.json',{cache:'no-cache'})
+    .then(r=>r.ok?r.json():[]).catch(()=>[]);
+ const r=await fetch('data/brands.json',{cache:'no-cache'});if(!r.ok)throw Error(r.status);const data=await r.json();groups=data.groups;alliances=data.alliances||[];updateGuideDate(groups,data.heritageUpdated);populateCountries();
+ const filter=$('groupFilter');
+ filter.replaceChildren(new Option('所有集團',''),...groups.map(g=>new Option(g.zh||g.name,g.id)));
+ const group=new URLSearchParams(location.search).get('group');
+ if(groups.some(g=>g.id===group))filter.value=group;
+ render();
+ // Do not block the brand directory or reset its expanded state if this file is unavailable.
+ const plans=await planRequest;
+ if(Array.isArray(plans)){
+   memberPlans=plans.filter(p=>p && Array.isArray(p.groups) && /^[a-z0-9-]+$/.test(p.id));
+   for(const slot of document.querySelectorAll('[data-plan-key]')){
+     slot.innerHTML=membershipLinks(slot.dataset.planKey);
+   }
+ }
+}catch(e){$('brandCount').textContent='資料載入失敗，請重新載入。';const b=document.createElement('button');b.textContent='重新載入';b.onclick=load;$('brandResults').replaceChildren(b)}}
 $('countryScope')?.addEventListener('change',()=>{populateCountries();render()});
 $('countryFilter')?.addEventListener('change',render);
 $('brandSearch').addEventListener('input',render);$('groupFilter').addEventListener('change',render);for(const [id,items] of [['marketFilter',categories],['typeFilter',productTypes]]){const el=$(id);if(el){for(const [key,label] of items)el.add(new Option(label,key));el.addEventListener('change',render)}}load();

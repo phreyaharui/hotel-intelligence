@@ -328,6 +328,46 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await overflow();
    assert.deepEqual(errors,[]);
  });
+ await check('loyalty navigation, tier details, search and comparison',async()=>{
+   const plans=JSON.parse(readFileSync('data/memberships.json','utf8'));
+   await page.locator('nav a[href="memberships.html"]').click();
+   await page.locator('#list .program').first().waitFor();
+   assert.equal(await page.locator('#list .program').count(),plans.length);
+   assert.equal(await page.locator('#list .program[open]').count(),0);
+   const q=page.locator('#query');
+   await q.fill('嘉佩樂');
+   assert(await page.locator('#discovery').isVisible());
+   await q.fill('Waldorf Astoria');
+   assert.equal(await page.locator('#list .program:visible').count(),1);
+   await page.locator('#honors > summary').click();
+   await page.locator('#honors select').selectOption({label:'Diamond Reserve'});
+   assert((await page.locator('#honors').innerText()).includes('18,000'));
+   await overflow();
+   await page.locator('#honors .small-compare').click();
+   const left=page.locator('#picks .pick').first().locator('select').last();
+   assert.equal(await left.evaluate(el=>el.selectedOptions[0].textContent),'Diamond Reserve');
+   await page.locator('#picks .pick').last().locator('select').first().selectOption('hyatt');
+   await page.locator('#picks .pick').last().locator('select').last().selectOption({label:'Globalist'});
+   assert((await page.locator('#cross').innerText()).includes('100,000'));
+   await overflow();
+   await page.locator('#back').click();
+   assert.equal(await q.inputValue(),'Waldorf Astoria');
+   await q.fill('no-results-check');
+   await page.locator('#reset').click();
+   assert.equal(await page.locator('#list .program:visible').count(),plans.length);
+   await page.locator('nav a[href^="brands.html"]').click();
+   await page.selectOption('#groupFilter','LHI-GRP-00012');
+   const links=page.locator('#brandResults .guide-plan');
+   await links.first().waitFor();
+   assert.equal(await links.count(),2);
+   await links.filter({hasText:'Ambassador'}).click();
+   await page.locator('#ambassador[open] .choose').waitFor();
+   await overflow();
+   await page.locator('#ambassador .group-link').click();
+   await page.waitForFunction(()=>document.getElementById('groupFilter')?.value==='LHI-GRP-00012');
+   assert.equal(await page.locator('#brandResults .group-expand').count(),1);
+   assert.deepEqual(errors,[]);
+ });
  }finally{await browser.close()}
 }
 import {writeFileSync} from 'node:fs';

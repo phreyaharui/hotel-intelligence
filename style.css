@@ -47,3 +47,12 @@ section{align-items:start}.hotel-card{display:flex;flex-direction:column;gap:8px
 .opening-years{white-space:nowrap}
 p.risk-legend{font-size:12px}
 details.context-details{margin:18px 0}
+
+/* Shared navigation for openings, brands and memberships. */
+nav[aria-label="主要導覽"]{border-bottom:1px solid #dce2da;padding-bottom:12px}
+.guide-plan{display:inline-block;padding:9px 12px;margin:4px 8px 4px 0;border:1px solid #cdded4;border-radius:6px;background:#f1f6f2;color:#245543;font-weight:600;text-decoration:none;font-size:14px}
+.guide-plan:hover{text-decoration:underline}
+@media(max-width:600px){
+  nav[aria-label="主要導覽"]{display:grid;grid-template-columns:6fr 7fr 4.6fr;gap:5px;margin:4px 0 16px}
+  nav[aria-label="主要導覽"] a{display:grid;place-items:center;padding:8px 1px;font-size:clamp(12px,3.5vw,15px);line-height:1.45}
+}

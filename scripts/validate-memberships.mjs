@@ -1,0 +1,44 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+
+const read = name => readFileSync(name, 'utf8');
+const plans = JSON.parse(read('data/memberships.json'));
+const groupIds = new Set(JSON.parse(read('data/brands.json')).groups.map(g=>g.id));
+const ids = new Set();
+const uniqueGroups = new Set();
+const text = x => typeof x==='string' && x.trim().length>0;
+let tiers=0, references=0;
+assert.ok(plans.length>1,'Need two plans for comparison');
+for (const p of plans) {
+  assert(/^[a-z][a-z0-9-]*$/.test(p.id) && !ids.has(p.id),'Bad or duplicated ID '+p.id);
+  ids.add(p.id);
+  assert(['集團會員','付費會籍','聯盟會員'].includes(p.kind),'Unknown type '+p.id);
+  assert([p.name,p.owner,p.summary,p.period,...p.notes,...p.brands,...p.aliases].every(text),p.id);
+  assert(p.brands.length && p.notes.length && p.sources.length,p.id);
+  assert(/^\d{4}-\d{2}-\d{2}$/.test(p.checked) && new Date(p.checked).toISOString().slice(0,10)===p.checked,p.id);
+  assert(Number.isInteger(p.featured) && p.tiers[p.featured],p.id);
+  assert.equal(new Set(p.tiers.map(t=>t.name)).size,p.tiers.length,'Duplicate tier '+p.id);
+  assert.equal(new Set(p.groups).size,p.groups.length);
+  if(p.alliance) assert(JSON.parse(read('data/brands.json')).alliances.some(a=>a.name===p.alliance),p.alliance);
+  for (const g of p.groups) {
+    assert(groupIds.has(g),'Unknown group '+g);
+    uniqueGroups.add(g);
+  }
+  for(const t of p.tiers){
+    assert([t.name,t.requirement,t.earn].every(text),p.id+' '+t.name);
+    for (const k of ['breakfast','lounge','upgrade','checkout']) assert.equal(typeof t[k],'string',p.id+' '+k);
+    tiers++;
+  }
+  for (const s of p.sources) {
+    const url=new URL(s.url);
+    assert(text(s.label) && url.protocol==='https:' && !url.username && !url.password && !url.port,p.id+' source');
+    references++;
+  }
+}
+for (const name of ['index.html','brands.html','memberships.html']) {
+  const nav=read(name).match(/<nav[^>]*aria-label="主要導覽"[^>]*>(.*?)<\/nav>/s)?.[1]||'';
+  assert.equal((nav.match(/aria-current="page"/g)||[]).length,1,name);
+  assert.equal((nav.match(/href="memberships.html"/g)||[]).length,1,name);
+  assert(nav.includes('brands.html') && (nav.includes('index.html')||nav.includes('./?v=')),name);
+}
+console.log({plans:plans.length,tiers,linkedGroups:uniqueGroups.size,references});

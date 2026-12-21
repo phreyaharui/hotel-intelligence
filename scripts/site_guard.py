@@ -10,6 +10,7 @@ from urllib.parse import urlsplit, unquote
 ROOT = Path(__file__).resolve().parents[1]
 APPROVED = ROOT / '.github' / 'source-hosts.txt'
 PAGES = {
+    "memberships.html": ["source-links.js", "memberships.js"],
     "brands.html": [
         "source-links.js",
         "brands.js"

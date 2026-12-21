@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'; form-action 'none'; worker-src 'none'; script-src 'self'; script-src-attr 'none'; style-src 'self'; img-src 'self'; connect-src 'self'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>飯店集團會員制度｜Hotel Loyalty Guide</title>
+  <link rel="stylesheet" href="style.css?v=20261221-members1">
+  <link rel="stylesheet" href="memberships.css?v=20261221-1">
+  <script src="source-links.js?v=sec1" defer></script>
+  <script src="memberships.js?v=20261221-1" defer></script>
+</head>
+<body>
+<header>
+  <small>GLOBAL HOSPITALITY INTELLIGENCE</small>
+  <h1>Hotel Loyalty Guide</h1>
+  飯店集團會員制度
+  <div id="lastUpdated" class="last-updated"></div>
+  <svg class="facade" aria-hidden="true" viewBox="0 0 410 190" fill="none" stroke="currentColor" stroke-width="1.1">
+    <defs>
+      <g id="door">
+        <path d="M0 190V112a34 34 0 0 1 68 0v78M6 190v-78a28 28 0 0 1 56 0v78M6 112h56m-28 0v78M6 112h56M34 84v28L14 92m40 0-20 20m-28 14h56m-56 54h56"/>
+      </g>
+    </defs>
+    <path d="M0 65H145V46h6V30h9V19h30V6h30v13h30v11h9v16h6v19h145M0 71H151V52h6V36h10V25h76v11h10v16h6v19h151M0 185H410M205 0v19"/>
+    <use href="#door" x="5"/><use href="#door" x="77"/><use href="#door" x="265"/><use href="#door" x="337"/>
+    <path d="M154 190v-90a51 51 0 0 1 102 0v90m-95 0v-90a44 44 0 0 1 88 0v90m-81 0v-90a37 37 0 0 1 74 0v90M168 100h74m-37-37v122m-20-116 20 31 20-31m-52 11 32 20 32-20m-69 34h74m-56 0v71m38 0v-71m-56 59h74M1 55h120v-8h24m120 0h24v8h120"/>
+  </svg>
+</header>
+<main>
+  <nav aria-label="主要導覽">
+    <a href="index.html?v=1.03">飯店開幕情報</a>
+    <a href="brands.html?v=1.03">集團及品牌指南</a>
+    <a href="memberships.html" class="active" aria-current="page">會員制度</a>
+  </nav>
+  <div id="status" role="status">載入會員資料中…</div>
+  <noscript>請開啟 JavaScript 以查詢會員權益。</noscript>
+  <div id="catalogue" hidden>
+    <div class="toolbar">
+      <label class="search">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg>
+        <input type="search" id="query" aria-label="搜尋集團、品牌、會員計畫或會籍" placeholder="搜尋品牌、計畫或會籍">
+      </label>
+      <button id="compare" type="button">
+        <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="4" width="8" height="16" rx="1.5"/><rect x="14" y="4" width="8" height="16" rx="1.5"/></svg>
+        比較會籍
+      </button>
+    </div>
+    <div class="sift">
+      <div id="kinds" role="group" aria-label="會員計畫類別"></div>
+      <span id="count" role="status" aria-live="polite"></span>
+    </div>
+    <div id="list"></div>
+    <div id="empty" hidden><p>找不到符合的計畫。可改用集團名稱，或查看其他類別。</p><button id="reset">清除篩選</button></div>
+  </div>
+  <div id="comparison" hidden>
+    <button id="back">← 回到會員列表</button>
+    <h2 id="title" tabindex="-1">會籍比較</h2>
+    <div id="picks"></div>
+    <div id="cross" aria-live="polite"></div>
+  </div>
+  <footer>僅列已查核的會員計畫與代表品牌。門檻以合格住宿及消費計算，房價、訂房管道和參與飯店可能影響權益。「—」表示未列為該級固定禮遇。資訊如有異動，以各計畫官方條款為準。
+    <div class="site-version">V1.03 · Created by Raven Teng</div>
+  </footer>
+</main>
+</body>
+</html>

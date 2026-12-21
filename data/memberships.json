@@ -1,0 +1,1907 @@
+[
+  {
+    "id": "bonvoy",
+    "name": "Marriott Bonvoy",
+    "owner": "萬豪旅享家",
+    "groups": [
+      "LHI-GRP-00017"
+    ],
+    "brands": [
+      "JW Marriott",
+      "St. Regis",
+      "The Ritz-Carlton",
+      "EDITION",
+      "W Hotels",
+      "Westin",
+      "Sheraton",
+      "Le Méridien",
+      "The Luxury Collection",
+      "Autograph Collection",
+      "Renaissance",
+      "Marriott Hotels",
+      "Courtyard",
+      "Fairfield",
+      "Four Points",
+      "Moxy",
+      "Aloft",
+      "AC Hotels",
+      "Delta Hotels",
+      "Tribute Portfolio",
+      "Design Hotels",
+      "Residence Inn",
+      "Element",
+      "SpringHill Suites",
+      "TownePlace Suites",
+      "Gaylord Hotels",
+      "Protea Hotels",
+      "City Express",
+      "Ritz-Carlton Reserve"
+    ],
+    "aliases": [
+      "萬豪國際",
+      "Marriott International",
+      "瑞吉",
+      "麗思卡爾頓",
+      "麗池卡登",
+      "艾迪遜",
+      "威斯汀",
+      "喜來登",
+      "艾美",
+      "豪華精選",
+      "傲途格",
+      "萬麗",
+      "萬怡",
+      "福朋",
+      "雅樂軒",
+      "萬楓",
+      "白金卡",
+      "鈦金卡",
+      "大使",
+      "聖瑞吉",
+      "瑞吉酒店",
+      "萬豪旅享家",
+      "萬豪酒店",
+      "萬豪集團",
+      "萬豪白金"
+    ],
+    "summary": "白金以上的早餐與酒廊禮遇依品牌而異。",
+    "period": "每年 1 月至 12 月",
+    "notes": [
+      "多數品牌每 US$1 累積 10 點基本點數，部分長住、公寓及其他品牌適用較低比率。表中百分比為菁英加成。",
+      "白金以上先查該品牌的迎賓禮與酒廊規定。The Ritz-Carlton 的升等不含可直接進入 Club 的房型，Ritz-Carlton Reserve 不適用一般菁英升等條款。",
+      "白金以上在一般適用飯店可要求延至 16:00。Apartments by Marriott Bonvoy 保證至 14:00，延至 16:00 視房況，部分品牌另有排除。"
+    ],
+    "tiers": [
+      {
+        "name": "Member",
+        "requirement": "免費加入",
+        "earn": "基本點數",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": ""
+      },
+      {
+        "name": "Silver Elite",
+        "requirement": "10 晚",
+        "earn": "+10%",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": "優先申請，視房況"
+      },
+      {
+        "name": "Gold Elite",
+        "requirement": "25 晚",
+        "earn": "+25%",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "視房況，較佳客房",
+        "checkout": "14:00，視房況"
+      },
+      {
+        "name": "Platinum Elite",
+        "requirement": "50 晚",
+        "earn": "+50%",
+        "breakfast": "依品牌及地區，部分可選早餐",
+        "lounge": "指定品牌，另有例外",
+        "upgrade": "視房況，含部分套房",
+        "checkout": "最晚 16:00，度假及會議飯店等視房況"
+      },
+      {
+        "name": "Titanium Elite",
+        "requirement": "75 晚",
+        "earn": "+75%",
+        "breakfast": "依品牌及地區，部分可選早餐",
+        "lounge": "指定品牌，另有例外",
+        "upgrade": "視房況，含部分套房",
+        "checkout": "最晚 16:00，度假及會議飯店等視房況"
+      },
+      {
+        "name": "Ambassador Elite",
+        "requirement": "100 晚且合格消費達 US$23,000",
+        "earn": "+75%",
+        "breakfast": "依品牌及地區，部分可選早餐",
+        "lounge": "指定品牌，另有例外",
+        "upgrade": "視房況，含部分套房",
+        "checkout": "最晚 16:00，度假及會議飯店等視房況"
+      }
+    ],
+    "sources": [
+      {
+        "label": "等級與權益",
+        "url": "https://www.marriott.com/en-gb/loyalty/member-benefits.mi"
+      },
+      {
+        "label": "各品牌迎賓禮",
+        "url": "https://www.marriott.com/loyalty/member-benefits/guarantee.mi"
+      },
+      {
+        "label": "會員條款",
+        "url": "https://www.marriott.com/en-us/loyalty/terms/default.mi"
+      }
+    ],
+    "featured": 3,
+    "kind": "集團會員",
+    "checked": "2026-12-21"
+  },
+  {
+    "id": "honors",
+    "name": "Hilton Honors",
+    "owner": "希爾頓榮譽客會",
+    "groups": [
+      "LHI-GRP-00010"
+    ],
+    "brands": [
+      "Conrad",
+      "Waldorf Astoria",
+      "LXR Hotels & Resorts",
+      "Hilton Hotels & Resorts",
+      "Signia by Hilton",
+      "DoubleTree",
+      "Curio Collection",
+      "Canopy",
+      "Hilton Garden Inn",
+      "Hampton",
+      "Homewood Suites",
+      "Embassy Suites",
+      "Tapestry Collection",
+      "Home2 Suites",
+      "Tru by Hilton",
+      "Motto",
+      "Tempo",
+      "Spark",
+      "Small Luxury Hotels of the World"
+    ],
+    "aliases": [
+      "希爾頓集團",
+      "康萊德",
+      "華爾道夫",
+      "逸林",
+      "格芮",
+      "花園酒店",
+      "SLH",
+      "金卡",
+      "鑽石卡",
+      "鑽卡",
+      "尊鑽",
+      "希爾頓酒店",
+      "希爾頓榮譽客會",
+      "希爾頓金卡"
+    ],
+    "summary": "Diamond Reserve 須同時達到住宿與消費門檻。",
+    "period": "每年 1 月至 12 月",
+    "notes": [
+      "2026 年起適用新門檻。多數品牌合格消費每 US$1 累積 10 點基本點數，部分品牌較低。連住同一家飯店通常只計一次入住。",
+      "金卡以上先查 MyWay 選項與飯店所在地。美國指定品牌提供每日餐飲額度，其他地區指定品牌提供歐陸式早餐，部分品牌另有安排。",
+      "Diamond Reserve 達標可取得可事先確認的升等獎勵。一般免費升等仍視房況。合作的 SLH 飯店須核對希爾頓訂房管道及專屬規定。"
+    ],
+    "tiers": [
+      {
+        "name": "Member",
+        "requirement": "免費加入",
+        "earn": "基本點數",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": "視房況申請"
+      },
+      {
+        "name": "Silver",
+        "requirement": "10 晚、4 次入住或 US$2,500",
+        "earn": "+20%",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": "視房況申請"
+      },
+      {
+        "name": "Gold",
+        "requirement": "25 晚、15 次入住或 US$6,000",
+        "earn": "+80%",
+        "breakfast": "美國多為餐飲額度，其他地區多為歐陸式早餐",
+        "lounge": "升至含酒廊權益的房型才可使用",
+        "upgrade": "視房況，指定品牌",
+        "checkout": "視房況申請"
+      },
+      {
+        "name": "Diamond",
+        "requirement": "50 晚、25 次入住或 US$11,500",
+        "earn": "+100%",
+        "breakfast": "美國多為餐飲額度，其他地區多為歐陸式早餐",
+        "lounge": "行政酒廊，指定館別",
+        "upgrade": "視房況，指定品牌",
+        "checkout": "視房況申請"
+      },
+      {
+        "name": "Diamond Reserve",
+        "requirement": "80 晚或 40 次入住，且合格消費達 US$18,000",
+        "earn": "+120%",
+        "breakfast": "美國多為餐飲額度，其他地區多為歐陸式早餐",
+        "lounge": "含指定 Premium Club",
+        "upgrade": "優先升等，另有確認券",
+        "checkout": "保證 16:00，合作館另查"
+      }
+    ],
+    "sources": [
+      {
+        "label": "會籍門檻",
+        "url": "https://www.hilton.com/en/help-center/hilton-honors-benefits/tiers-and-benefits/"
+      },
+      {
+        "label": "新制與升等",
+        "url": "https://www.hilton.com/en-gb/p/hilton-honors/tier-updates/"
+      },
+      {
+        "label": "會員條款",
+        "url": "https://www.hilton.com/en/hilton-honors/terms/"
+      },
+      {
+        "label": "SLH 適用規則",
+        "url": "https://www.hilton.com/en/brands/small-luxury-hotels-slh/slh-terms-and-conditions/"
+      }
+    ],
+    "featured": 3,
+    "kind": "集團會員",
+    "checked": "2026-12-21"
+  },
+  {
+    "id": "hyatt",
+    "name": "World of Hyatt",
+    "owner": "凱悅天地",
+    "groups": [
+      "LHI-GRP-00011"
+    ],
+    "brands": [
+      "Park Hyatt",
+      "Grand Hyatt",
+      "Andaz",
+      "Hyatt Regency",
+      "Alila",
+      "Thompson Hotels",
+      "Hyatt Centric",
+      "Hyatt Place",
+      "Hyatt House",
+      "Miraval",
+      "The Unbound Collection by Hyatt",
+      "The Standard",
+      "Hyatt Ziva",
+      "Hyatt Zilara",
+      "Caption by Hyatt",
+      "JdV by Hyatt",
+      "Destination by Hyatt",
+      "Hyatt Studios",
+      "Dream Hotels",
+      "Secrets Resorts & Spas",
+      "UrCove"
+    ],
+    "aliases": [
+      "凱悅集團",
+      "柏悅",
+      "君悅",
+      "安達仕",
+      "阿麗拉",
+      "凱悅嘉軒",
+      "嘉寓",
+      "逸扉",
+      "探索者",
+      "冒險家",
+      "環球客",
+      "環球旅享家",
+      "凱悅酒店",
+      "環球會員"
+    ],
+    "summary": "無酒廊時，環球客早餐最多涵蓋兩大兩小。",
+    "period": "每年 1 月至 12 月",
+    "notes": [
+      "多數飯店合格消費每 US$1 累積 5 點基本點數，Hyatt Studios 為 2.5 點。只有基本點數計入會籍，額外加贈點數不列入。",
+      "環球客在有酒廊的飯店享酒廊早餐。無酒廊的適用飯店提供登記入住的同房房客每日全套早餐，最多 2 位成人及 2 位兒童。",
+      "退房當天提出延遲退房。度假村、設有賭場的飯店與 Destination Residences 視房況，Hyatt Vacation Club 度假村不適用。終身環球客另需累積 100 萬基本點數。"
+    ],
+    "tiers": [
+      {
+        "name": "Member",
+        "requirement": "免費加入",
+        "earn": "基本點數",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": ""
+      },
+      {
+        "name": "Discoverist",
+        "requirement": "10 晚或 25,000 基本點數",
+        "earn": "+10%",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "原房型內優先安排",
+        "checkout": "14:00，部分館別視房況"
+      },
+      {
+        "name": "Explorist",
+        "requirement": "30 晚或 50,000 基本點數",
+        "earn": "+20%",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "視房況，不含套房及酒廊房",
+        "checkout": "14:00，部分館別視房況"
+      },
+      {
+        "name": "Globalist",
+        "requirement": "60 晚或 100,000 基本點數",
+        "earn": "+30%",
+        "breakfast": "酒廊早餐，無酒廊時最多兩大兩小",
+        "lounge": "有設施的適用飯店",
+        "upgrade": "視房況，含標準套房",
+        "checkout": "16:00，部分館別視房況"
+      }
+    ],
+    "sources": [
+      {
+        "label": "會籍權益",
+        "url": "https://world.hyatt.com/content/gp/en/tiers-and-benefits.html"
+      },
+      {
+        "label": "早餐及酒廊",
+        "url": "https://world.hyatt.com/content/gp/en/my-account/badges/club-access-or-breakfast.html"
+      },
+      {
+        "label": "退房例外",
+        "url": "https://world.hyatt.com/content/gp/en/my-account/badges/late-checkout.conditional.html"
+      }
+    ],
+    "featured": 3,
+    "kind": "集團會員",
+    "checked": "2026-12-21"
+  },
+  {
+    "id": "ihg",
+    "name": "IHG One Rewards",
+    "owner": "洲際酒店集團",
+    "groups": [
+      "LHI-GRP-00012"
+    ],
+    "brands": [
+      "InterContinental",
+      "Regent",
+      "Six Senses",
+      "Kimpton",
+      "Hotel Indigo",
+      "Crowne Plaza",
+      "Holiday Inn",
+      "Holiday Inn Express",
+      "voco",
+      "HUALUXE",
+      "Vignette Collection",
+      "Staybridge Suites",
+      "Candlewood Suites",
+      "EVEN Hotels",
+      "Atwell Suites",
+      "avid hotels",
+      "Garner"
+    ],
+    "aliases": [
+      "IHG Hotels & Resorts",
+      "洲際優悅會",
+      "洲際酒店",
+      "麗晶",
+      "六善",
+      "金普頓",
+      "英迪格",
+      "皇冠假日",
+      "假日酒店",
+      "智選假日",
+      "華邑",
+      "鑽石卡",
+      "Regent Taipei",
+      "台北晶華酒店",
+      "洲際飯店"
+    ],
+    "summary": "鑽石會員可選雙人早餐，酒廊會籍另計。",
+    "period": "每年 1 月至 12 月",
+    "notes": [
+      "多數館別每 US$1 累積 10 點，Staybridge Suites 及 Candlewood Suites 為 5 點。會籍合格點數與帳戶內可兌換點數分開計算。",
+      "鑽石會員入住適用飯店可在迎賓禮中選每日雙人熱早餐。年度酒廊會籍和可確認的套房升等屬里程碑獎勵，須另行達標及選取。",
+      "InterContinental Ambassador 有獨立年費與適用範圍。只持有 IHG 白金或鑽石會籍，不能據此要求保證 16:00 退房。"
+    ],
+    "tiers": [
+      {
+        "name": "Club Member",
+        "requirement": "免費加入",
+        "earn": "基本點數",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": "14:00，視房況"
+      },
+      {
+        "name": "Silver Elite",
+        "requirement": "10 晚",
+        "earn": "+20%",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": "14:00，視房況"
+      },
+      {
+        "name": "Gold Elite",
+        "requirement": "20 晚或 40,000 合格點數",
+        "earn": "+40%",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": "14:00，視房況"
+      },
+      {
+        "name": "Platinum Elite",
+        "requirement": "40 晚或 60,000 合格點數",
+        "earn": "+60%",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "視房況，指定品牌",
+        "checkout": "14:00，視房況"
+      },
+      {
+        "name": "Diamond Elite",
+        "requirement": "70 晚或 120,000 合格點數",
+        "earn": "+100%",
+        "breakfast": "可選每日雙人熱早餐",
+        "lounge": "另選里程碑獎勵",
+        "upgrade": "視房況，指定品牌",
+        "checkout": "14:00，視房況"
+      }
+    ],
+    "sources": [
+      {
+        "label": "會籍權益",
+        "url": "https://www.ihg.com/onerewards/content/gb/en/tier-benefits"
+      },
+      {
+        "label": "早餐與里程碑",
+        "url": "https://www.ihg.com/content/us/en/customer-care/main/account/elite-upgrade-benefits"
+      },
+      {
+        "label": "點數累積",
+        "url": "https://www.ihg.com/onerewards/content/us/en/earn-rewards"
+      },
+      {
+        "label": "台北晶華館頁",
+        "url": "https://www.ihg.com/regent/hotels/us/en/taipei/tperg/hoteldetail.html"
+      }
+    ],
+    "featured": 4,
+    "kind": "集團會員",
+    "checked": "2026-12-21"
+  },
+  {
+    "id": "accor",
+    "name": "ALL Accor",
+    "owner": "雅高心悅界",
+    "groups": [
+      "LHI-GRP-00001",
+      "LHI-GRP-00073"
+    ],
+    "brands": [
+      "Raffles",
+      "Fairmont",
+      "Sofitel",
+      "Sofitel Legend",
+      "Pullman",
+      "Swissôtel",
+      "MGallery",
+      "Mövenpick",
+      "Novotel",
+      "Mercure",
+      "Grand Mercure",
+      "ibis",
+      "ibis Styles",
+      "The Hoxton",
+      "Banyan Tree",
+      "Angsana",
+      "Adagio",
+      "Mama Shelter",
+      "SO/",
+      "25hours",
+      "Mondrian",
+      "TRIBE",
+      "Handwritten Collection"
+    ],
+    "aliases": [
+      "Accor Live Limitless",
+      "雅高集團",
+      "萊佛士",
+      "費爾蒙",
+      "索菲特",
+      "鉑爾曼",
+      "瑞士酒店",
+      "美憬閣",
+      "諾富特",
+      "美居",
+      "宜必思",
+      "悅榕莊",
+      "悅椿",
+      "白金卡",
+      "鑽石卡"
+    ],
+    "summary": "白金卡享亞太每日早餐，鑽石卡另享全球週末早餐。",
+    "period": "每年 1 月至 12 月",
+    "notes": [
+      "表列為一般品牌每 €10 合格消費的獎勵點數。會籍點數用於晉級，兩種點數不同。部分品牌累積比例較低，合作飯店需確認是否參與。悅榕莊與悅椿僅部分飯店合作，請先查未參與名單。",
+      "早餐須透過 ALL 官網、App、客服或飯店直訂。亞太早餐禮遇排除喬治亞與哈薩克。一般客房升等不含 Fairmont Gold 樓層，Raffles 最高至 Junior Suite。",
+      "達 60 晚或 14,000 會籍點數可獲 2 張套房升等券，須另訂可用房型。Limitless 採邀請制，額外禮遇依邀請條款。"
+    ],
+    "tiers": [
+      {
+        "name": "Classic",
+        "requirement": "免費加入",
+        "earn": "25 點／€10",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": ""
+      },
+      {
+        "name": "Silver",
+        "requirement": "10 晚或 2,000 會籍點數",
+        "earn": "31 點／€10",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": "視房況申請"
+      },
+      {
+        "name": "Gold",
+        "requirement": "30 晚或 7,000 會籍點數",
+        "earn": "37 點／€10",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "視房況升一級",
+        "checkout": "早到或晚退擇一，視房況"
+      },
+      {
+        "name": "Platinum",
+        "requirement": "60 晚或 14,000 會籍點數",
+        "earn": "44 點／€10",
+        "breakfast": "亞太適用館每日",
+        "lounge": "不含 Fairmont Gold 酒廊",
+        "upgrade": "視房況升一級，另有套房券",
+        "checkout": "可申請早到及晚退，視房況"
+      },
+      {
+        "name": "Diamond",
+        "requirement": "26,000 會籍點數",
+        "earn": "50 點／€10",
+        "breakfast": "全球週末，亞太適用館每日",
+        "lounge": "含 Fairmont Gold 酒廊",
+        "upgrade": "視房況升一級，另有套房券",
+        "checkout": "可申請早到及晚退，視房況"
+      },
+      {
+        "name": "Limitless",
+        "requirement": "僅限邀請",
+        "earn": "依邀請條款",
+        "breakfast": "全球週末，亞太適用館每日",
+        "lounge": "含 Fairmont Gold 酒廊",
+        "upgrade": "視房況升一級，另有套房券",
+        "checkout": "可申請早到及晚退，視房況"
+      }
+    ],
+    "sources": [
+      {
+        "label": "等級與例外",
+        "url": "https://all.accor.com/loyalty-program/cards-status-benefits-details/index.en.shtml"
+      },
+      {
+        "label": "點數與條款",
+        "url": "https://all.accor.com/a/en/loyalty-program/legal/terms-and-conditions.html"
+      },
+      {
+        "label": "邀請制條款",
+        "url": "https://all.accor.com/a/en/loyalty-program/legal/terms-and-conditions-limitless.html"
+      },
+      {
+        "label": "未參與飯店",
+        "url": "https://all.accor.com/a/en/loyalty-program/hotels-exception.html"
+      }
+    ],
+    "featured": 3,
+    "kind": "集團會員",
+    "checked": "2026-12-21"
+  },
+  {
+    "id": "shangri-la",
+    "name": "Shangri-La Circle",
+    "owner": "香格里拉會",
+    "groups": [
+      "LHI-GRP-00039"
+    ],
+    "brands": [
+      "Shangri-La",
+      "Kerry Hotels",
+      "JEN",
+      "Traders"
+    ],
+    "aliases": [
+      "香格里拉集團",
+      "香格里拉酒店",
+      "嘉里",
+      "盛貿",
+      "翡翠卡",
+      "鑽石卡",
+      "金環會",
+      "Golden Circle"
+    ],
+    "summary": "翡翠卡可申請延至 16:00，鑽石卡至 18:00，均有例外。",
+    "period": "每年 1 月至 12 月",
+    "notes": [
+      "合格消費以美元計算，表中列出每 US$1 可賺取的獎勵點數。會籍點數另計。翡翠以上採合格房價或獎勵住宿可享早餐。",
+      "提早入住與延遲退房都需申請。東京、巴黎、多倫多、倫敦 The Shard、北京國貿大酒店與杭州水知心居等不適用。",
+      "鑽石會員可與一位同房旅伴及一位額外賓客一同進入適用的貴賓廊。Polaris 另有受邀者專屬禮遇。"
+    ],
+    "tiers": [
+      {
+        "name": "Gold",
+        "requirement": "免費加入",
+        "earn": "1 點／US$1",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": ""
+      },
+      {
+        "name": "Jade",
+        "requirement": "20 晚或 6,000 會籍點數",
+        "earn": "1.25 點／US$1",
+        "breakfast": "每日指定餐廳",
+        "lounge": "",
+        "upgrade": "同類別內升一級，視房況",
+        "checkout": "16:00，視房況"
+      },
+      {
+        "name": "Diamond",
+        "requirement": "50 晚或 15,000 會籍點數",
+        "earn": "1.5 點／US$1",
+        "breakfast": "每日餐廳或酒廊",
+        "lounge": "本人與最多兩位賓客",
+        "upgrade": "同類別內升一級，視房況",
+        "checkout": "18:00，視房況"
+      },
+      {
+        "name": "Polaris",
+        "requirement": "僅限邀請",
+        "earn": "1.5 點／US$1",
+        "breakfast": "每日餐廳或酒廊",
+        "lounge": "本人與最多兩位賓客",
+        "upgrade": "同類別內升一級，視房況",
+        "checkout": "18:00，視房況"
+      }
+    ],
+    "sources": [
+      {
+        "label": "會籍權益",
+        "url": "https://www.shangri-la.com/corporate/shangrilacircle/membership-benefits/"
+      },
+      {
+        "label": "例外飯店及條款",
+        "url": "https://www.shangri-la.com/corporate/shangrilacircle/terms-conditions/"
+      }
+    ],
+    "featured": 1,
+    "kind": "集團會員",
+    "checked": "2026-12-21"
+  },
+  {
+    "id": "one-harmony",
+    "name": "One Harmony",
+    "owner": "大倉日航酒店集團",
+    "groups": [
+      "LHI-GRP-00021"
+    ],
+    "brands": [
+      "Hotel Okura",
+      "The Okura Tokyo",
+      "Grand Nikko",
+      "Hotel Nikko",
+      "Nikko Style",
+      "Hotel JAL City",
+      "Okura Prestige",
+      "Okura Heritage"
+    ],
+    "aliases": [
+      "大倉久和",
+      "大倉飯店",
+      "大倉酒店",
+      "日航酒店",
+      "日航城市",
+      "大倉日航",
+      "東京大倉",
+      "Hotel Okura Group",
+      "尊貴",
+      "至尊",
+      "大倉日航集團",
+      "大倉久和大飯店",
+      "日航飯店"
+    ],
+    "summary": "至尊 Plus 在適用飯店可享同房最多三人早餐。",
+    "period": "每年 1 月至 12 月",
+    "notes": [
+      "一般會員享會員價及指定餐飲優惠。尊貴會員每年最多 5 晚免費升等，至尊以上無此晚數上限，實際安排仍視各館房況。",
+      "延遲退房以各館通常退房時間為基準。至尊 Plus 早餐限本人與同房最多 2 位旅客，須核對適用飯店、房價及預訂方式。",
+      "至尊 Plus 會員當年達 50,000 點可另獲住宿招待券，結轉點數不列入這項獎勵。"
+    ],
+    "tiers": [
+      {
+        "name": "Member",
+        "requirement": "免費加入",
+        "earn": "基本點數",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": ""
+      },
+      {
+        "name": "Loyal",
+        "requirement": "10 晚或 7,000 點",
+        "earn": "+25%",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "每年最多 5 晚，視房況",
+        "checkout": ""
+      },
+      {
+        "name": "Exclusive",
+        "requirement": "30 晚或 20,000 點",
+        "earn": "+50%",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "不限晚數，視房況",
+        "checkout": "一般退房時間再加 3 小時，依館別"
+      },
+      {
+        "name": "Exclusive Plus",
+        "requirement": "60 晚或 40,000 點",
+        "earn": "+50%",
+        "breakfast": "本人及同房最多兩位賓客",
+        "lounge": "",
+        "upgrade": "不限晚數，視房況",
+        "checkout": "一般退房時間再加 3 小時，依館別"
+      }
+    ],
+    "sources": [
+      {
+        "label": "會籍門檻",
+        "url": "https://oneharmony.okura.com/zh-hant/"
+      },
+      {
+        "label": "各級禮遇",
+        "url": "https://oneharmony.okura.com/zh-hant/benefits/"
+      },
+      {
+        "label": "早餐條件",
+        "url": "https://oneharmony.okura.com/zh-hant/benefits/complimentary-breakfast/"
+      }
+    ],
+    "featured": 3,
+    "kind": "集團會員",
+    "checked": "2026-12-21"
+  },
+  {
+    "id": "mgh",
+    "name": "MGH Rewards Club",
+    "owner": "三井花園飯店系列",
+    "groups": [
+      "LHI-GRP-00072"
+    ],
+    "brands": [
+      "Mitsui Garden Hotels",
+      "THE CELESTINE HOTELS",
+      "sequence",
+      "MGH Mitsui Garden Hotel Taipei Zhongxiao",
+      "Mitsui Garden Hotels PREMIER"
+    ],
+    "aliases": [
+      "三井不動產",
+      "三井花園飯店",
+      "台北忠孝",
+      "和苑三井花園飯店",
+      "三井花園酒店",
+      "青銅",
+      "金卡",
+      "白金",
+      "鑽石",
+      "三井集團",
+      "三井花園",
+      "三井ガーデンホテルズ"
+    ],
+    "summary": "台北忠孝館也參加，鑽石會員免費早餐限本人。",
+    "period": "每年 4 月 1 日至隔年 3 月 31 日",
+    "notes": [
+      "合格住宿以房費累積點數，官網或 App 訂房可用 1 點折抵 1 日圓。達標後於次月 7 日起適用新等級。台北館依規定換算日圓後計點。",
+      "早餐及延時禮遇限官網、App、電話或櫃檯等指定直訂方式。sequence 不提供延遲退房 1 小時。鑽石早餐不能與含早餐方案疊加。",
+      "適用範圍含日本的三井花園、THE CELESTINE HOTELS、sequence 及台北忠孝館。請依飯店名稱查詢，三井旗下其他品牌另有制度。"
+    ],
+    "tiers": [
+      {
+        "name": "Bronze",
+        "requirement": "免費加入",
+        "earn": "房費 5%",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": ""
+      },
+      {
+        "name": "Gold",
+        "requirement": "5 晚或 2,500 點",
+        "earn": "房費 10%",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": ""
+      },
+      {
+        "name": "Platinum",
+        "requirement": "20 晚或 20,000 點",
+        "earn": "房費 10%",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": "延長 1 小時，視房況"
+      },
+      {
+        "name": "Diamond",
+        "requirement": "40 晚或 40,000 點",
+        "earn": "房費 10%",
+        "breakfast": "會員本人 1 位，限指定直訂",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": "延長 1 小時，視房況"
+      }
+    ],
+    "sources": [
+      {
+        "label": "等級與點數",
+        "url": "https://www.mitsuifudosan-hotelmanagement.com/mgh-rewards-club/tw/"
+      },
+      {
+        "label": "適用飯店",
+        "url": "https://www.mitsuifudosan-hotelmanagement.com/mgh-rewards-club/eng/faq.html"
+      },
+      {
+        "label": "三井常見問題",
+        "url": "https://www.mitsuifudosan-hotelmanagement.com/mgh-rewards-club/tw/faq.html"
+      }
+    ],
+    "featured": 3,
+    "kind": "集團會員",
+    "checked": "2026-12-21"
+  },
+  {
+    "id": "seibu",
+    "name": "Seibu Prince Global Rewards",
+    "owner": "西武王子大飯店",
+    "groups": [
+      "LHI-GRP-00075"
+    ],
+    "brands": [
+      "The Prince",
+      "Grand Prince Hotel",
+      "Prince Hotel",
+      "The Prince Gallery Tokyo Kioicho",
+      "The Prince Park Tower Tokyo",
+      "Shin Furano Prince Hotel"
+    ],
+    "aliases": [
+      "西武王子",
+      "王子大飯店",
+      "東京紀尾井町王子大飯店",
+      "新富良野王子",
+      "SPGR",
+      "西武集團"
+    ],
+    "summary": "會籍依消費累積的勳章升級，白金以上有指定館早餐。",
+    "period": "每年 1 月至 12 月",
+    "notes": [
+      "每累計合格消費 ¥10,000（含稅）可得 1 枚勳章，海外消費按指定匯率換算。勳章用來決定會籍。透過旅行社或第三方訂房網站預訂不計勳章。",
+      "白金以上須在參與飯店的指定餐廳使用早餐，部分餐點須加價，免費同床兒童另有規定。鑽石會員的客房升等及酒廊也限提供該項服務的館別。"
+    ],
+    "tiers": [
+      {
+        "name": "Blue",
+        "requirement": "免費加入",
+        "earn": "累積勳章",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": ""
+      },
+      {
+        "name": "Gold",
+        "requirement": "20 枚勳章",
+        "earn": "累積勳章",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": "最長 3 小時，視房況及館別"
+      },
+      {
+        "name": "Platinum",
+        "requirement": "50 枚勳章",
+        "earn": "累積勳章",
+        "breakfast": "本人與同房旅伴，指定餐廳",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": "最長 3 小時，視房況及館別"
+      },
+      {
+        "name": "Diamond",
+        "requirement": "200 枚勳章",
+        "earn": "累積勳章",
+        "breakfast": "本人與同房旅伴，指定餐廳",
+        "lounge": "指定飯店",
+        "upgrade": "視房況，指定品牌",
+        "checkout": "最長 3 小時，視房況及館別"
+      }
+    ],
+    "sources": [
+      {
+        "label": "勳章與門檻",
+        "url": "https://www.seibuprince.com/loyalty/support/tokuyaku"
+      },
+      {
+        "label": "白金禮遇",
+        "url": "https://www.seibuprince.com/loyalty/tier-status/platinum"
+      },
+      {
+        "label": "鑽石禮遇",
+        "url": "https://www.seibuprince.com/loyalty/tier-status/diamond"
+      },
+      {
+        "label": "早餐館別",
+        "url": "https://www.seibuprince.com/loyalty/benefits/complimentary-breakfast"
+      },
+      {
+        "label": "延遲退房",
+        "url": "https://www.seibuprince.com/loyalty/benefits/late-check-out"
+      }
+    ],
+    "featured": 2,
+    "kind": "集團會員",
+    "checked": "2026-12-21"
+  },
+  {
+    "id": "tokyu",
+    "name": "Comfort Members",
+    "owner": "東急飯店集團",
+    "groups": [
+      "LHI-GRP-00076"
+    ],
+    "brands": [
+      "Tokyu Hotel",
+      "Excel Hotel Tokyu",
+      "Tokyu REI Hotel",
+      "Tokyu Resort Hotel"
+    ],
+    "aliases": [
+      "東急酒店",
+      "東急飯店",
+      "東急卓越",
+      "Tokyu Hotels & Resorts",
+      "コンフォートメンバーズ",
+      "TOKYU HOTELS DISCOVERY"
+    ],
+    "summary": "現行禮遇至 2027 年 8 月底，之後轉換為新制度。",
+    "period": "每年 1 月至 12 月，列示 2026 年規則",
+    "notes": [
+      "表列為住宿積點率。入住時出示會員證並提出晚退需求，部分日期或館別除外。白金以上另有升等券，使用前需確認指定房型及可用日期。",
+      "官方預告 2027 年 1 月起部分條款調整。現行計畫於 2027 年 8 月 31 日結束點數使用以外的服務，9 月改為 TOKYU HOTELS DISCOVERY。既有點數可依原有效期限使用。"
+    ],
+    "tiers": [
+      {
+        "name": "Standard",
+        "requirement": "註冊入會",
+        "earn": "住宿 5%",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": "12:00，入住時申請"
+      },
+      {
+        "name": "Gold",
+        "requirement": "5,000 點",
+        "earn": "住宿 6%",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": "12:00，入住時申請"
+      },
+      {
+        "name": "Platinum",
+        "requirement": "12,500 點",
+        "earn": "住宿 7%",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "升等券，依使用規定",
+        "checkout": "12:00，入住時申請"
+      },
+      {
+        "name": "Diamond",
+        "requirement": "50,000 點",
+        "earn": "住宿 8%",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "升等券，依使用規定",
+        "checkout": "13:00，入住時申請"
+      },
+      {
+        "name": "Black",
+        "requirement": "250,000 點",
+        "earn": "住宿 9%",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "升等券，依使用規定",
+        "checkout": "13:00，入住時申請"
+      }
+    ],
+    "sources": [
+      {
+        "label": "現行制度",
+        "url": "https://www.tokyuhotels.co.jp/tcm/index.html"
+      },
+      {
+        "label": "轉換時程",
+        "url": "https://www.tokyuhotels.co.jp/zh-CHT/155729/index.html"
+      }
+    ],
+    "featured": 2,
+    "kind": "集團會員",
+    "checked": "2026-12-21"
+  },
+  {
+    "id": "lotte",
+    "name": "LOTTE HOTEL REWARDS",
+    "owner": "樂天飯店集團",
+    "groups": [
+      "LHI-GRP-00045"
+    ],
+    "brands": [
+      "SIGNIEL",
+      "LOTTE HOTEL",
+      "LOTTE City Hotel",
+      "L7",
+      "LOTTE RESORT"
+    ],
+    "aliases": [
+      "樂天酒店",
+      "樂天城市酒店",
+      "樂天飯店",
+      "樂天度假村",
+      "首爾樂天",
+      "釜山樂天",
+      "席格尼爾",
+      "Lotte Hotels & Resorts"
+    ],
+    "summary": "金卡起發放單人早餐券，張數依等級而定。",
+    "period": "每年 1 月至 12 月，依退房日計算",
+    "notes": [
+      "表列為合格房費積點率，100 點價值 US$1。透過旅行社及第三方平台訂房不累積點數。",
+      "早餐券、酒廊券和升等券須在期限內使用。持有單人酒廊券不代表入住期間每天皆可進入。同行者、指定房型、適用飯店和發券資格請參閱分級細則。"
+    ],
+    "tiers": [
+      {
+        "name": "Member",
+        "requirement": "免費加入",
+        "earn": "房費 4%",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": ""
+      },
+      {
+        "name": "Silver",
+        "requirement": "2 晚或 1,000 合格點數",
+        "earn": "房費 6%",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": ""
+      },
+      {
+        "name": "Gold",
+        "requirement": "12 晚或 10,000 合格點數",
+        "earn": "房費 8%",
+        "breakfast": "單人早餐券 2 張",
+        "lounge": "單人酒廊券 1 張",
+        "upgrade": "指定館升等，另有升等券",
+        "checkout": "13:00，依館別"
+      },
+      {
+        "name": "Platinum",
+        "requirement": "30 晚或 42,000 合格點數",
+        "earn": "房費 10%",
+        "breakfast": "單人早餐券 5 張",
+        "lounge": "單人酒廊券 3 張",
+        "upgrade": "指定館升等，另有升等券",
+        "checkout": "14:00，依館別"
+      },
+      {
+        "name": "Diamond",
+        "requirement": "60 晚或 110,000 合格點數",
+        "earn": "房費 10%",
+        "breakfast": "單人早餐券 5 張",
+        "lounge": "單人酒廊券 3 張",
+        "upgrade": "指定館升等，另有升等券",
+        "checkout": "15:00，依館別"
+      }
+    ],
+    "sources": [
+      {
+        "label": "會籍及券種",
+        "url": "https://www.lottehotel.com/global/en/membership/rewards"
+      },
+      {
+        "label": "累積限制",
+        "url": "https://www.lottehotel.com/global/en/membership/rewards/benefits/member"
+      }
+    ],
+    "featured": 2,
+    "kind": "集團會員",
+    "checked": "2026-12-21"
+  },
+  {
+    "id": "silks",
+    "name": "晶華會",
+    "owner": "晶華國際酒店集團",
+    "groups": [
+      "LHI-GRP-00078"
+    ],
+    "brands": [
+      "台南晶英酒店",
+      "太魯閣晶英酒店",
+      "晶泉丰旅",
+      "捷絲旅",
+      "台北晶華酒店"
+    ],
+    "aliases": [
+      "Silks Hotel Group",
+      "Silks Place",
+      "Just Sleep",
+      "Wellspring by Silks",
+      "Regent Taipei",
+      "愛旅行",
+      "點十成晶",
+      "集點享樂",
+      "晶英酒店"
+    ],
+    "summary": "會員帳號共用，住宿回饋依各館計畫認列。",
+    "period": "依各館常客活動及券面期限",
+    "notes": [
+      "晶華會整合訂房、購物與各館常客計畫的登入帳號。可在 App 查看住宿、餐飲優惠券及會員折扣碼。",
+      "台南晶英的「點十成晶」、太魯閣晶英及晶泉丰旅的「愛旅行」各有辦法。預訂前請先核對館別、房價與回饋期限，跨館使用以各券說明為準。",
+      "台北晶華酒店也以 Regent Taipei 列於洲際官網。訂房時請先確認所選房價可適用哪一套會員權益。"
+    ],
+    "tiers": [
+      {
+        "name": "晶華會會員",
+        "requirement": "註冊入會",
+        "earn": "會員券及各館回饋",
+        "breakfast": "依住房專案",
+        "lounge": "依房型",
+        "upgrade": "依券面或專案",
+        "checkout": "依券面或專案"
+      }
+    ],
+    "sources": [
+      {
+        "label": "會員與各館活動",
+        "url": "https://event.silkshotelgroup.com/"
+      },
+      {
+        "label": "晶英訂房",
+        "url": "https://event.silkshotelgroup.com/Home/SilksPlace"
+      }
+    ],
+    "featured": 0,
+    "kind": "集團會員",
+    "checked": "2026-12-21"
+  },
+  {
+    "id": "fans",
+    "name": "Fans of M.O.",
+    "owner": "文華東方酒店集團",
+    "groups": [
+      "LHI-GRP-00016"
+    ],
+    "brands": [
+      "Mandarin Oriental",
+      "Mandarin Oriental Taipei"
+    ],
+    "aliases": [
+      "文華東方",
+      "台北文華東方",
+      "Mandarin Oriental Hotel Group",
+      "Fans of MO"
+    ],
+    "summary": "直訂自選禮遇最多兩項，兩人早餐會用掉兩項。",
+    "period": "按合格訂房逐次選擇",
+    "notes": [
+      "透過文華東方官網或直接向飯店預訂合格房價，再確認該館可選項目。一般可選中午 12 點提早入住、延遲退房、早餐、餐飲或水療抵用額等。",
+      "若兩位旅客都要早餐，需分別選第一份及第二份單人早餐。若只選一份早餐，另一個名額可留給其他可用禮遇。"
+    ],
+    "tiers": [
+      {
+        "name": "Fan",
+        "requirement": "註冊並預訂合格房價",
+        "earn": "每次最多選兩項",
+        "breakfast": "每人各用一項，最多兩人",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": "可選 16:00，視房況"
+      }
+    ],
+    "sources": [
+      {
+        "label": "自選禮遇條款",
+        "url": "https://www.mandarinoriental.com/zh-hk/fans-of-mo/terms-conditions/benefits"
+      }
+    ],
+    "featured": 0,
+    "kind": "集團會員",
+    "checked": "2026-12-21"
+  },
+  {
+    "id": "brilliant",
+    "name": "Brilliant by Langham",
+    "owner": "朗廷卓逸會",
+    "groups": [
+      "LHI-GRP-00015"
+    ],
+    "brands": [
+      "The Langham",
+      "Cordis",
+      "Eaton",
+      "Ying’nFlo"
+    ],
+    "aliases": [
+      "朗廷酒店集團",
+      "朗豪",
+      "朗廷",
+      "康得思",
+      "逸東",
+      "Langham Hospitality Group",
+      "瑪瑙",
+      "托帕石",
+      "鑽石",
+      "藍寶石",
+      "紅寶石"
+    ],
+    "summary": "住宿與餐飲均可累積點數，藍寶石以上另有升等券。",
+    "period": "每個會籍期 12 個月，升級後重新起算",
+    "notes": [
+      "參與品牌每 US$5 合格消費可獲 150 點。升級看會籍積分，表內百分比為合格住宿的額外獎勵積分。",
+      "藍寶石及紅寶石會員的延退時間不適用度假飯店。客房升等須按升等券條款預約。紅寶石菁英與紅寶石尊尚的額外待遇以個別邀請為準。"
+    ],
+    "tiers": [
+      {
+        "name": "Onyx",
+        "requirement": "免費加入",
+        "earn": "基本點數",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": ""
+      },
+      {
+        "name": "Topaz",
+        "requirement": "12,000 會籍積分",
+        "earn": "+10%",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": ""
+      },
+      {
+        "name": "Diamond",
+        "requirement": "108,000 會籍積分",
+        "earn": "+15%",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": ""
+      },
+      {
+        "name": "Sapphire",
+        "requirement": "360,000 會籍積分",
+        "earn": "+25%",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "客房升等券",
+        "checkout": "14:00，視房況"
+      },
+      {
+        "name": "Ruby",
+        "requirement": "720,000 會籍積分",
+        "earn": "+50%",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "客房升等券",
+        "checkout": "16:00，視房況"
+      },
+      {
+        "name": "紅寶石菁英",
+        "requirement": "僅限邀請",
+        "earn": "依邀請條款",
+        "breakfast": "依邀請條款",
+        "lounge": "依邀請條款",
+        "upgrade": "依邀請條款",
+        "checkout": "依邀請條款"
+      },
+      {
+        "name": "紅寶石尊尚",
+        "requirement": "僅限邀請",
+        "earn": "依邀請條款",
+        "breakfast": "依邀請條款",
+        "lounge": "依邀請條款",
+        "upgrade": "依邀請條款",
+        "checkout": "依邀請條款"
+      }
+    ],
+    "sources": [
+      {
+        "label": "會員權益",
+        "url": "https://www.brilliantbylangham.com/tc/member-benefits"
+      },
+      {
+        "label": "分級細則",
+        "url": "https://www.brilliantbylangham.com/en/member-benefits.html"
+      },
+      {
+        "label": "會籍期間",
+        "url": "https://www.brilliantbylangham.com/en/programme-terms-conditions.html"
+      }
+    ],
+    "featured": 4,
+    "kind": "集團會員",
+    "checked": "2026-12-21"
+  },
+  {
+    "id": "radisson",
+    "name": "Radisson Rewards",
+    "owner": "麗笙酒店集團・麗賞會",
+    "groups": [
+      "LHI-GRP-00027"
+    ],
+    "brands": [
+      "Radisson Collection",
+      "Radisson Blu",
+      "Radisson RED",
+      "Radisson Individuals",
+      "Park Inn by Radisson",
+      "Park Plaza",
+      "Prize by Radisson"
+    ],
+    "aliases": [
+      "Radisson Hotel Group",
+      "麗笙",
+      "麗亭",
+      "麗柏"
+    ],
+    "summary": "入住三次即可達 Premium，VIP 享每日雙人早餐。",
+    "period": "每 12 個月計算一次",
+    "notes": [
+      "僅列 Radisson Rewards 參與館。表中為一般合格住宿的基本累積比率，Prize by Radisson 比率較低，啟用 Discount Booster 也會影響點數。",
+      "VIP 的套房升等只限部分館別，長住房價未必適用雙人早餐。部分飯店設有 VIP 專區，餐飲供應依館別而定。"
+    ],
+    "tiers": [
+      {
+        "name": "Club",
+        "requirement": "免費加入",
+        "earn": "8 點／US$1",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": ""
+      },
+      {
+        "name": "Premium",
+        "requirement": "5 晚或 3 次入住",
+        "earn": "27 點／US$1",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "視房況升一級",
+        "checkout": "視房況申請"
+      },
+      {
+        "name": "VIP",
+        "requirement": "30 晚或 20 次入住",
+        "earn": "36 點／US$1",
+        "breakfast": "每日兩位，長住另查",
+        "lounge": "部分館有 VIP 專區",
+        "upgrade": "視房況升至最佳房型，套房限指定館",
+        "checkout": "視房況申請"
+      }
+    ],
+    "sources": [
+      {
+        "label": "會籍權益",
+        "url": "https://www.radissonhotels.com/zh-tw/rewards/benefits"
+      },
+      {
+        "label": "會員條款",
+        "url": "https://www.radissonhotels.com/en-us/terms-and-conditions"
+      }
+    ],
+    "featured": 2,
+    "kind": "集團會員",
+    "checked": "2026-12-21"
+  },
+  {
+    "id": "jumeirah",
+    "name": "Jumeirah One",
+    "owner": "卓美亞集團",
+    "groups": [
+      "LHI-GRP-00038"
+    ],
+    "brands": [
+      "Jumeirah",
+      "Jumeirah Burj Al Arab",
+      "Jumeirah Residences"
+    ],
+    "aliases": [
+      "帆船酒店",
+      "杜拜帆船飯店",
+      "卓美亞酒店",
+      "朱美拉",
+      "卓美亞飯店"
+    ],
+    "summary": "銀卡起享雙人早餐，延遲退房須提前 24 小時提出。",
+    "period": "各菁英等級自升級日起算 12 個月",
+    "notes": [
+      "升級後會扣除該級所需的會籍點數。會員額外加贈的獎勵點數不計入升級門檻。",
+      "早餐限指定餐廳，長住公寓方案及部分館別、時段有例外。退房最少 24 小時前提出晚退需求，當日確認房況。",
+      "白金的升等不含套房與別墅，帆船酒店及 Jumeirah Residences 亦排除該項權益。"
+    ],
+    "tiers": [
+      {
+        "name": "Member",
+        "requirement": "註冊入會",
+        "earn": "基本點數",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": ""
+      },
+      {
+        "name": "Silver",
+        "requirement": "5,000 會籍點數",
+        "earn": "+25%",
+        "breakfast": "會員及一位同房旅伴",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": "14:00，視房況"
+      },
+      {
+        "name": "Gold",
+        "requirement": "30,000 會籍點數",
+        "earn": "+50%",
+        "breakfast": "會員及一位同房旅伴",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": "16:00，視房況"
+      },
+      {
+        "name": "Platinum",
+        "requirement": "90,000 會籍點數",
+        "earn": "+100%",
+        "breakfast": "會員及一位同房旅伴",
+        "lounge": "",
+        "upgrade": "視房況升一級",
+        "checkout": "16:00，視房況"
+      }
+    ],
+    "sources": [
+      {
+        "label": "會籍及住房條款",
+        "url": "https://www.jumeirah.com/en/loyalty/help-and-support/terms-and-conditions/programme-rules"
+      }
+    ],
+    "featured": 1,
+    "kind": "集團會員",
+    "checked": "2026-12-21"
+  },
+  {
+    "id": "ambassador",
+    "name": "InterContinental Ambassador",
+    "owner": "洲際大使",
+    "groups": [
+      "LHI-GRP-00012"
+    ],
+    "brands": [
+      "InterContinental Hotels & Resorts"
+    ],
+    "aliases": [
+      "IHG One Rewards",
+      "洲際酒店",
+      "洲際大使",
+      "皇家大使",
+      "Royal Ambassador",
+      "洲際酒店集團",
+      "洲際飯店"
+    ],
+    "summary": "付費會籍在適用洲際酒店享保證升一級及 16:00 退房。",
+    "period": "付費會籍效期 12 個月",
+    "notes": [
+      "一般大使會籍附 IHG One Rewards 白金級待遇。入住其他 IHG 品牌依對應會籍辦理，洲際大使的保證禮遇限適用的 InterContinental 館別。",
+      "週末住宿券需預訂指定 Ambassador Weekend Rate，至少連住兩晚，免第二晚房費。入住前確認可訂房量、日期與房價限制。",
+      "保證升等與延退有排除情形及補償規則，獎勵住宿另查。皇家大使由集團邀請，不能直接購買。"
+    ],
+    "tiers": [
+      {
+        "name": "Ambassador",
+        "requirement": "年費 US$225 或 45,000 IHG 點數",
+        "earn": "附 IHG 白金待遇",
+        "breakfast": "僅中國大陸適用館提供本人早餐",
+        "lounge": "",
+        "upgrade": "保證一級，排除條款另計",
+        "checkout": "保證 16:00"
+      },
+      {
+        "name": "Royal Ambassador",
+        "requirement": "僅限邀請",
+        "earn": "附 IHG 鑽石待遇",
+        "breakfast": "無專屬酒廊時提供雙人早餐",
+        "lounge": "有 Club InterContinental 時適用",
+        "upgrade": "保證兩級，排除條款另計",
+        "checkout": "保證 16:00"
+      }
+    ],
+    "sources": [
+      {
+        "label": "大使完整條款",
+        "url": "https://www.ihg.com/intercontinental/content/us/en/ambassador/terms-conditions.html"
+      },
+      {
+        "label": "皇家大使",
+        "url": "https://www.ihg.com/intercontinental/content/us/en/royal_ambassador"
+      }
+    ],
+    "featured": 0,
+    "kind": "付費會籍",
+    "checked": "2026-12-21"
+  },
+  {
+    "id": "discovery",
+    "name": "GHA DISCOVERY",
+    "owner": "全球酒店聯盟",
+    "groups": [
+      "LHI-GRP-00005",
+      "LHI-GRP-00013",
+      "LHI-GRP-00019",
+      "LHI-GRP-00043",
+      "LHI-GRP-00065"
+    ],
+    "brands": [
+      "Capella",
+      "Patina",
+      "Kempinski",
+      "Anantara",
+      "Avani",
+      "NH Collection",
+      "NH Hotels",
+      "nhow",
+      "Tivoli",
+      "Pan Pacific",
+      "PARKROYAL",
+      "Corinthia",
+      "The Leela",
+      "Elewana",
+      "Oaks",
+      "Bristoria",
+      "Niccolo",
+      "Marco Polo",
+      "iStay",
+      "The Set",
+      "Rotana",
+      "Divani",
+      "Outrigger",
+      "PARKROYAL COLLECTION",
+      "Nikki Beach",
+      "Lungarno Collection",
+      "Lanson Place",
+      "Sunway",
+      "Niccolo Hotels",
+      "Ultratravel Collection",
+      "Viceroy",
+      "SAii",
+      "Cinnamon",
+      "The Doyle Collection",
+      "The Sukhothai",
+      "Regal"
+    ],
+    "aliases": [
+      "Global Hotel Alliance",
+      "嘉佩樂",
+      "柏典",
+      "凱賓斯基",
+      "安納塔拉",
+      "美諾",
+      "Minor DISCOVERY",
+      "Minor Hotels",
+      "泛太平洋",
+      "馬哥孛羅",
+      "尼依格羅",
+      "鈦金卡",
+      "探索美元",
+      "GHA探索",
+      "GHA會員",
+      "台北嘉佩樂",
+      "安納塔拉酒店"
+    ],
+    "summary": "一年內住滿三個不同的參與品牌，也能取得鈦金卡。",
+    "period": "每年 1 月至 12 月",
+    "notes": [
+      "這是多個品牌共用的會員制度。同一品牌的三家飯店只算一個品牌。回饋以 DISCOVERY Dollars（D$）計算。",
+      "鈦金會員早餐需透過聯盟、品牌或飯店指定直訂管道預訂，且飯店須列於早餐適用名單。Anantara 與部分 Capella 等有參加，請依入住日期查條款第 4.12 節。"
+    ],
+    "tiers": [
+      {
+        "name": "Silver",
+        "requirement": "免費加入",
+        "earn": "D$ 4%",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": ""
+      },
+      {
+        "name": "Gold",
+        "requirement": "2 次入住或 US$1,000",
+        "earn": "D$ 5%",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": ""
+      },
+      {
+        "name": "Platinum",
+        "requirement": "10 晚、US$5,000 或 2 個品牌",
+        "earn": "D$ 6%",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "視房況升一級",
+        "checkout": "15:00，視房況"
+      },
+      {
+        "name": "Titanium",
+        "requirement": "30 晚、US$15,000 或 3 個品牌",
+        "earn": "D$ 7%",
+        "breakfast": "限指定品牌、館別及直訂",
+        "lounge": "",
+        "upgrade": "視房況升兩級",
+        "checkout": "16:00，視房況"
+      }
+    ],
+    "sources": [
+      {
+        "label": "各級權益",
+        "url": "https://ghadiscoverysupport.ghadiscovery.com/hc/en-gb/articles/50387057049108-What-are-the-membership-tiers-in-GHA-DISCOVERY-and-their-exclusive-benefits"
+      },
+      {
+        "label": "品牌名單",
+        "url": "https://www.ghadiscovery.com/About-GHA"
+      },
+      {
+        "label": "早餐及其他條款",
+        "url": "https://www.ghadiscovery.com/terms-conditions"
+      }
+    ],
+    "featured": 3,
+    "kind": "聯盟會員",
+    "checked": "2026-12-21"
+  },
+  {
+    "id": "leaders",
+    "name": "Leaders Club",
+    "owner": "立鼎世酒店聯盟",
+    "groups": [],
+    "brands": [
+      "The Leading Hotels of the World"
+    ],
+    "aliases": [
+      "LHW",
+      "立鼎世",
+      "領先酒店",
+      "全球領先酒店",
+      "世界頂級酒店",
+      "世界頂級飯店組織"
+    ],
+    "summary": "一般會員就有每日雙人歐陸式早餐。",
+    "period": "每年 1 月至 12 月，按合格房費計算",
+    "notes": [
+      "限 LHW 認列的會員訂房。每 US$1 合格房費累積 1 點，Sterling 另有 5% 加成。",
+      "一般會員首年完成首次合格付費住宿後解鎖首次抵達前升等，之後每年 1 次。Sterling 每年 5 次。抵達時優先升等另視房況。"
+    ],
+    "tiers": [
+      {
+        "name": "Club",
+        "requirement": "免費加入",
+        "earn": "1 點／US$1",
+        "breakfast": "每日兩人歐陸式早餐",
+        "lounge": "",
+        "upgrade": "抵達優先，另有事先升等機會",
+        "checkout": "視房況申請"
+      },
+      {
+        "name": "Sterling",
+        "requirement": "合格房費 US$5,000",
+        "earn": "+5%",
+        "breakfast": "每日兩人歐陸式早餐",
+        "lounge": "",
+        "upgrade": "抵達優先，每年 5 次事先升等機會",
+        "checkout": "視房況申請"
+      }
+    ],
+    "sources": [
+      {
+        "label": "LHW 會員比較",
+        "url": "https://www.lhw.com/leaders-club/compare-benefits"
+      }
+    ],
+    "featured": 0,
+    "kind": "聯盟會員",
+    "checked": "2026-12-21",
+    "alliance": "The Leading Hotels of the World"
+  },
+  {
+    "id": "slh",
+    "name": "SLH Club",
+    "owner": "全球奢華精品酒店聯盟",
+    "groups": [],
+    "brands": [
+      "Small Luxury Hotels of the World"
+    ],
+    "aliases": [
+      "SLH",
+      "希爾頓",
+      "Hilton Honors",
+      "全球小型奢華酒店",
+      "小型奢華飯店",
+      "全球奢華精品酒店"
+    ],
+    "summary": "Club 02 起享雙人歐陸式早餐，訂房管道會影響資格。",
+    "period": "每次進入或續留等級起算 12 個月",
+    "notes": [
+      "合格住宿須透過 SLH 指定管道，依條款至少提前 72 小時預訂並附會員號碼。若透過希爾頓訂房，請查該館的 Hilton Honors 合作待遇。",
+      "官網第 5.1 條列 Club 02 為第 4 至 12 晚，第 7.1.2 條則寫入帳 3 晚後升級。跨門檻的該次住宿沿用原級，下一次預訂請以帳戶等級為準。",
+      "進入 Club 03 可取得獎勵住宿券。第 5 條與第 7 條對消費恰好 US$6,000 的文字不同，臨界金額請向 SLH 確認。"
+    ],
+    "tiers": [
+      {
+        "name": "Club 01",
+        "requirement": "註冊入會",
+        "earn": "會員價",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": "14:00，視房況"
+      },
+      {
+        "name": "Club 02",
+        "requirement": "第 4 至 12 晚，依入帳升級",
+        "earn": "會員價",
+        "breakfast": "每日最多兩人歐陸式早餐",
+        "lounge": "",
+        "upgrade": "視房況升一級",
+        "checkout": "14:00，視房況"
+      },
+      {
+        "name": "Club 03",
+        "requirement": "13 晚或消費約 US$6,000，見細則",
+        "earn": "獎勵住宿券",
+        "breakfast": "每日最多兩人歐陸式早餐",
+        "lounge": "",
+        "upgrade": "視房況升一級",
+        "checkout": "14:00，視房況"
+      }
+    ],
+    "sources": [
+      {
+        "label": "等級介紹",
+        "url": "https://slh.com/about-slh/our-club/"
+      },
+      {
+        "label": "資格與門檻",
+        "url": "https://slh.com/about-slh/slh-club-terms-and-conditions"
+      }
+    ],
+    "featured": 1,
+    "kind": "聯盟會員",
+    "checked": "2026-12-21",
+    "alliance": "Small Luxury Hotels of the World"
+  },
+  {
+    "id": "i-prefer",
+    "name": "I Prefer Hotel Rewards",
+    "owner": "璞富騰酒店及度假村",
+    "groups": [],
+    "brands": [
+      "Preferred Hotels & Resorts"
+    ],
+    "aliases": [
+      "Preferred Travel Group",
+      "璞富騰",
+      "首選酒店",
+      "獨立酒店",
+      "Preferred Hotels and Resorts"
+    ],
+    "summary": "一般會員即可申請升等與延遲退房，鈦金早餐依館別。",
+    "period": "以入會週年為界，每年重新累計",
+    "notes": [
+      "一般合格住宿每 US$1 累積 10 點。Gold 及 Titanium 分別享 20% 及 50% 額外獎勵。",
+      "升等、提早入住和延遲退房需視房況及飯店類型。鈦金會員的每日雙人早餐請在訂房前核對該館規則。"
+    ],
+    "tiers": [
+      {
+        "name": "Silver",
+        "requirement": "免費加入",
+        "earn": "10 點／US$1",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "視房況及館別",
+        "checkout": "視房況申請"
+      },
+      {
+        "name": "Gold",
+        "requirement": "25,000 點",
+        "earn": "+20%",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "視房況及館別",
+        "checkout": "視房況申請"
+      },
+      {
+        "name": "Titanium",
+        "requirement": "50,000 點",
+        "earn": "+50%",
+        "breakfast": "每日兩人，依館別",
+        "lounge": "",
+        "upgrade": "視房況及館別",
+        "checkout": "視房況申請"
+      }
+    ],
+    "sources": [
+      {
+        "label": "各級禮遇",
+        "url": "https://iprefer.com/membership"
+      },
+      {
+        "label": "計畫條款",
+        "url": "https://iprefer.com/policy/ipreferterms"
+      }
+    ],
+    "featured": 2,
+    "kind": "聯盟會員",
+    "checked": "2026-12-21",
+    "alliance": "Preferred Hotels & Resorts"
+  }
+]
