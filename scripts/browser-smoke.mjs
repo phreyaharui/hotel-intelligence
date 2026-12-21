@@ -396,6 +396,13 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    assert.equal(await page.locator('#list .program').count(),plans.length);
    assert.equal(await page.locator('#list .program[open]').count(),0);
    assert.equal(await page.locator('#list.gallery .pass svg').count(),plans.length);
+   const shown=await page.locator('#list .program').evaluateAll(nodes=>nodes.map(el=>[
+     el.id,el.querySelector('.plan-head').dataset.tier,Array.from(el.querySelectorAll('.pass text')).at(-1).textContent
+   ]));
+   assert.deepEqual(shown,plans.map(p=>[p.id,'0',p.tiers[0].name]));
+   for(const [id,art] of Object.entries({seibu:'gondola',brilliant:'rose',ambassador:'bell','i-prefer':'riviera'})){
+     assert.equal(await page.locator('#'+id+' .pass [data-art]').getAttribute('data-art'),art);
+   }
    assert.equal(await page.locator('#slh .pass [id$="-brass"]').count(),1);
    assert.equal(await page.locator('#leaders .pass [id$="-brass"]').count(),0);
    await overflow();
@@ -412,13 +419,25 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await page.locator('#galleryMode').click();
    assert.equal(await page.locator('#galleryMode').getAttribute('aria-pressed'),'true');
    const q=page.locator('#query');
-   for(const id of ['shilla','taj','with-banyan']){
+   await page.locator('#compare').click();
+   assert.deepEqual(await page.locator('#picks .pick-tier select').evaluateAll(els=>els.map(el=>el.value)),['0','0']);
+   await page.locator('#back').click();
+   await q.fill('Sapphire');
+   await page.locator('#brilliant > summary').click();
+   assert.equal(await page.locator('#brilliant .pass text').last().textContent(),'Sapphire');
+   await q.fill('');
+   assert.equal(await page.locator('#brilliant select').inputValue(),'0');
+   assert.equal(await page.locator('#brilliant .matrix .chosen th').textContent(),'Onyx');
+   await page.locator('#brilliant > summary').click();
+   for(const id of ['seibu','brilliant','ambassador','i-prefer','shilla','taj','with-banyan']){
      const plan=plans.find(p=>p.id===id);
      if(!plan) continue;
      await q.fill(plan.name);
      const card=page.locator('#'+id);
      assert(await card.isVisible());
      await card.locator('summary').first().click();
+     assert.equal(await card.locator('select').inputValue(),'0');
+     assert.equal(await card.locator('.matrix .chosen th').textContent(),plan.tiers[0].name);
      await card.locator('select').selectOption({label:plan.tiers.at(-1).name});
      assert.equal(await card.locator('.pass text').last().textContent(),plan.tiers.at(-1).name);
      await overflow();
@@ -437,6 +456,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    const left=page.locator('#picks .pick').first().locator('select').last();
    assert.equal(await left.evaluate(el=>el.selectedOptions[0].textContent),'Diamond Reserve');
    await page.locator('#picks .pick').last().locator('select').first().selectOption('hyatt');
+   assert.equal(await page.locator('#picks .pick').last().locator('select').last().inputValue(),'0');
    await page.locator('#picks .pick').last().locator('select').last().selectOption({label:'Globalist'});
    assert((await page.locator('#cross').innerText()).includes('100,000'));
    await overflow();

@@ -16,7 +16,7 @@ for (const p of plans) {
   assert([p.name,p.owner,p.summary,p.period,...p.notes,...p.brands,...p.aliases].every(text),p.id);
   assert(p.brands.length && p.notes.length && p.sources.length,p.id);
   assert(/^\d{4}-\d{2}-\d{2}$/.test(p.checked) && new Date(p.checked).toISOString().slice(0,10)===p.checked,p.id);
-  assert(Number.isInteger(p.featured) && p.tiers[p.featured],p.id);
+  assert(p.featured===0 && p.tiers[0],'Default to entry tier: '+p.id);
   assert.equal(new Set(p.tiers.map(t=>t.name)).size,p.tiers.length,'Duplicate tier '+p.id);
   assert.equal(new Set(p.groups).size,p.groups.length);
   if(p.alliance) assert(JSON.parse(read('data/brands.json')).alliances.some(a=>a.name===p.alliance),p.alliance);
