@@ -242,3 +242,19 @@ footer{line-height:1.7}
  #list.gallery .program:not([open])>.plan-head{padding:12px;gap:12px 8px}
 }
 @media(max-height:700px){#picks{position:static}}
+
+/* Booking and renewal rules stay visible next to the selected tier. */
+.conditions{display:grid;grid-template-columns:7.5em minmax(0,1fr);margin:20px 0 0;line-height:1.78;font-size:15px}
+.conditions dt,.conditions dd{padding:14px 0;border-top:1px solid var(--line);margin:0}
+.conditions dt,.plan-changes strong{font-weight:650;color:var(--pine)}
+.conditions dd{overflow-wrap:anywhere}
+.plan-changes{margin:18px 0 0;border-left:3px solid #b18a46;border-radius:0 8px 8px 0;background:#f9f5ea;padding:13px 18px;line-height:1.75;font-size:15px}
+.plan-changes p{margin:5px 0 0}
+.plan-changes strong{color:#735221}
+.pair div{white-space:pre-line}
+@media(max-width:700px){
+ .conditions{display:block;margin-top:14px}
+ .conditions dt{padding:12px 0 0}
+ .conditions dd{border:none;padding:3px 0 12px}
+ .plan-changes{padding:12px 14px}
+}

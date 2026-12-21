@@ -4,6 +4,7 @@ import {readFileSync} from 'node:fs';
 const read = name => readFileSync(name, 'utf8');
 const plans = JSON.parse(read('data/memberships.json'));
 const groupIds = new Set(JSON.parse(read('data/brands.json')).groups.map(g=>g.id));
+const validDay=x=>/^\d{4}-\d{2}-\d{2}$/.test(x)&&new Date(x).toISOString().slice(0,10)===x;
 const ids = new Set();
 const designs = new Set();
 const uniqueGroups = new Set();
@@ -25,6 +26,21 @@ for (const p of plans) {
   assert([p.name,p.owner,p.summary,p.period,...p.notes,...p.brands,...p.aliases].every(text),p.id);
   assert(p.brands.length && p.notes.length && p.sources.length,p.id);
   assert(/^\d{4}-\d{2}-\d{2}$/.test(p.checked) && new Date(p.checked).toISOString().slice(0,10)===p.checked,p.id);
+  if(p.end)assert(validDay(p.end)&&p.end>=p.checked,p.id+' end date');
+  for(const variant of p.next?[p,p.next]:[p]){
+    assert([variant.booking,variant.renewal,variant.period,variant.summary].every(text),p.id+' booking and validity');
+    if(variant.changes)assert(Array.isArray(variant.changes)&&variant.changes.length&&variant.changes.every(text),p.id+' announcement');
+  }
+  if(p.next){
+    const next=p.next;
+    assert(validDay(next.from)&&next.from>p.checked&&(!p.end||next.from<=p.end),p.id+' transition');
+    assert(next.notes?.length && next.notes.every(text) && next.tiers?.length,p.id+' future terms');
+    assert.equal(new Set(next.tiers.map(t=>t.name)).size,next.tiers.length);
+    for(const t of next.tiers){
+      assert([t.name,t.requirement,t.earn].every(text),p.id+' future tier');
+      for(const k of ['breakfast','lounge','upgrade','checkout'])assert.equal(typeof t[k],'string',p.id+' future '+k);
+    }
+  }
   assert(p.featured===0 && p.tiers[0],'Default to entry tier: '+p.id);
   assert.equal(new Set(p.tiers.map(t=>t.name)).size,p.tiers.length,'Duplicate tier '+p.id);
   assert.equal(new Set(p.groups).size,p.groups.length);

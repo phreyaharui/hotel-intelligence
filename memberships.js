@@ -33,6 +33,20 @@
     }
     return links;
   }
+  const practical={booking:'訂房與代訂',renewal:'保級與效期'};
+  function conditions(p) {
+    const section=box('dl','conditions');
+    for(const [key,label] of Object.entries(practical)){
+      if(p[key])section.append(box('dt',null,label),box('dd',key,p[key]));
+    }
+    return section;
+  }
+  function changes(p) {
+    const note=box('aside','plan-changes');
+    note.append(box('strong',null,'已公告的制度異動'));
+    for(const item of p.changes) note.append(box('p',null,item));
+    return note;
+  }
   function terms(p) {
     const section = box('div','terms');
     const list = box('ul');
@@ -42,6 +56,18 @@
   }
   // Original linework for the guide. There are no account or authentication fields.
   const editions={
+    imperial:['Imperial Club','INTERNATIONAL','343953','151526','peacock',2],
+    palace:['The Palace','C L U B','346554','102f2c','swan',2],
+    omo:['OMO','POINTS','4b667c','14293f','map',1],
+    oberoi:['Oberoi','O N E','803d32','2f181a','bell',2],
+    mission:['1 HOTELS','MISSION MEMBERSHIP','4e6041','12261e','bridge',1],
+    smith:['Mr & Mrs Smith','HOTEL CLUB','783450','2e1320','guidebook',2],
+    relais:['Relais &','CHÂTEAUX','374e70','101932','route',2],
+    'monte-carlo':['My Monte-Carlo','MONACO','6c2c3e','280e22','vine',2],
+    emaar:['U By Emaar','DUBAI','473c52','161420','fountain',2],
+    explorer:['ALL Accor+','EXPLORER','384971','0b1332','tableware',2],
+    hotelday:['Hotelday+','承億文旅','2e5858','0d292a','postcard',2],
+    tainan:['The Place','TAINAN  •  OCARD','87502e','361818','ribbon',2],
     bonvoy:['MARRIOTT','BONVOY','342e31','140f16','root-beer',1],
     honors:['Hilton','HONORS','144d86','051938','clock',2],
     hyatt:['WORLD OF','HYATT','225454','092532','atrium',1],
@@ -83,6 +109,181 @@
     const ray=(x,y,r,s,d,w=1,a=.83)=>path('M'+at(x,y,r,d)+'L'+at(x,y,s,d),w,a);
     const arch=(x,y,r,b=312)=>'M'+(x-r)+' '+b+'V'+y+'a'+r+' '+r+' 0 0 1 '+(2*r)+' 0V'+b;
     switch(kind){
+      case 'peacock':{
+        g=svgNode('g',{transform:'translate(-10 0)'},g);
+        // Three ranks of ocelli gather around the neck of the bird.
+        for(const [count,radius,spread,step] of [[17,151,136,1],[13,117,131,.88],[9,83,117,.78]]){
+          times(count,i=>{
+            const angle=-spread/2+i*spread/(count-1),r=radius-(angle/70)**2*46;
+            const layer=g;
+            g=svgNode('g',{transform:'translate(352 199) rotate('+angle+') translate(0 '+(-r)+') scale('+step+')'},g);
+            path('M0 31C-10 19 -20 -5 0 -18C20 -5 10 19 0 31Z',1.4,.96,dark);
+            path('M0 20C-19 -9 1 -18 7 -5Q12 2 0 20ZM0 31V58',1.1,.9);
+            ellipse(0,.5,4,6,1,foil);
+            g=layer;
+          });
+        }
+        path('M352 254Q323 223 337 188C343 174 350 153 340 142L329 141L338 135C342 121 366 125 360 149C356 181 382 193 365 230Z',2,1,dark);
+        path('M340 142C367 147 323 203 355 221Q365 226 365 202M349 127L342 112M350 127L352 109M352 128L361 114M352 253V270M358 244L365 270',1.5);
+        for(const [x,y] of [[342,112],[352,109],[361,114],[346,135]])ellipse(x,y,2,2,1,foil);
+        path('M308 270H397M326 274H388',1.4);
+        break;
+      }
+      case 'swan':{
+        g=svgNode('g',{transform:'translate(-9 0)'},g);
+        for(const [r,y] of [[109,222],[91,221],[73,222],[52,223]])ellipse(352,y,r,r*.132,.84);
+        path('M283 95L296 80C300 59 331 50 344 73C363 108 297 157 334 174C364 156 391 171 452 129Q446 152 432 170C438 168 444 167 449 165C427 212 391 224 327 219C286 216 275 181 303 147C343 98 337 70 309 89Z',2.3,1,dark);
+        path('M295 81Q302 82 309 89M302 79L305 90M294 180C295 155 348 109 339 83M297 190Q301 215 355 214M316 171C326 183 362 174 377 172',1.35);
+        ellipse(310,75,2,2,1,foil);
+        times(9,i=>path('M'+(328+i*6)+' '+(182+i*3)+'Q'+(396+i*2)+' '+(177+i*5)+' '+(443-i*4)+' '+(143+i*5),1.3,.9));
+        path('M259 251Q291 254 317 250M332 245H419M278 260H358M371 255H406M239 217H270M426 208H464',1.25,.74);
+        break;
+      }
+      case 'map':{
+        g=svgNode('g',{transform:'translate(-13 0)'},g);
+        const layer=g;g=svgNode('g',{transform:'rotate(-8 360 159)'},g);
+        path('M243 107L315 84L385 111L452 89V212L385 233L315 208L243 231ZM315 84V208M385 111V233',2);
+        path('M250 112L310 93L377 119L445 99V207L386 225L315 200L250 222Z',1.1);
+        path('M250 137L314 114L386 143L444 121M250 145L314 122L386 151L444 129M250 210L314 185L386 212L444 191M250 201L314 177L386 204L444 183M265 108L279 196M271 106L285 194M289 101L302 186M315 152L277 166M395 117L415 201M403 114L423 198M408 168L445 154M412 174L445 161M324 124V181M345 134V187M352 136V191M371 146V198',1.15,.83);
+        path('M263 180Q290 162 322 170T383 174T442 140',3.1,.89);
+        g=layer;
+        path('M356 155C342 135 313 104 313 78A43 43 0 1 1 399 78C399 105 368 140 356 155Z',2.4,1,dark);
+        ellipse(356,78,28);ellipse(356,78,22);
+        path('M344 90L351 73L369 65L361 83Z',1.5,1);
+        path('M351 73L361 83L369 65Z',1,.92,foil);ellipse(356,157,12,3);
+        break;
+      }
+      case 'bell':{
+        const x=350;
+        path('M256 195H444Q454 201 448 206H252Q246 201 256 195ZM257 207L245 222Q240 230 251 231H449Q460 230 455 222L443 207M247 223H454M254 235H446',2);
+        times(35,i=>path('M'+(261+5.2*i)+' 210l-3 9',1,.77));
+        path('M342 101V82H358V101M333 72H367Q374 77 367 82H333Q326 77 333 72ZM263 184C263 67 437 67 437 184ZM258 185H442V191H258ZM275 191V195M425 191V195',2.1,.97);
+        path('M273 178Q279 105 350 105M284 162Q296 116 337 113M275 177H427',1.5);
+        times(10,i=>path('M'+(363+i*4)+' '+(113+i*1.9)+'Q'+(391+i*4)+' '+(129+i*1.7)+' '+(393+i*3.7)+' 172',1.15,.94));
+        for(let i=-4;i<=4;i++)ray(x,96,42,i%2===0?65:54,-90+i*16,1.5);
+        path('M224 244H470M276 251H424',1,.85);
+        break;
+      }
+      case 'bridge':{
+        path('M216 234L487 183M215 241L487 190M213 246L487 196',2);
+        times(24,i=>path('M'+(220+i*11)+' '+(234-2.08*i)+'l6 6 5 -8',1));
+        path('M299 249L302 75L309 75V63H324V71H354V63H369V74H377L381 235L367 237V135Q365 119 354 110Q343 120 344 136V241L336 242V136Q335 119 324 111Q313 120 313 136V246Z',2,.99,dark);
+        path('M299 77H377M301 85H377M301 94H377M303 100H376M307 204V132Q307 114 324 104Q340 116 340 132Q340 115 354 104Q371 113 372 132V204M287 258L292 248L388 231L393 239Z',1.4);
+        times(13,i=>path('M300 '+(143+7*i)+'h12M337 '+(143+7*i)+'h7M368 '+(143+7*i)+'h10',.86,.78));
+        path('M197 190Q267 177 316 63Q390 171 509 144M207 203Q294 181 363 63Q415 132 509 120',2);
+        times(12,i=>{
+          const a=(i+1)/13,x=365+143*a;
+          path('M'+x+' '+(64+136*a-80*a*a+2)+'V'+(206-27*a),1.12);
+          const k=312-96*a;
+          path('M'+k+' '+(77+210*a-78*a*a)+'V'+(216+18*a),1.05);
+        });
+        path('M250 265H394M347 271H433M404 249H464M263 277H316',1.35);
+        break;
+      }
+      case 'guidebook':{
+        g=svgNode('g',{transform:'translate(-7 0)'},g);
+        path('M240 79Q302 68 350 100Q397 68 460 79V221Q405 216 350 243Q303 218 240 221ZM246 72Q309 66 350 97Q395 65 454 72V215Q401 212 350 238Q303 212 246 215Z',1.7,.9,dark);
+        path('M252 61Q305 61 350 95Q398 61 448 61V209Q388 210 350 236Q309 207 252 209ZM350 95V236M356 100V224M344 100V224',1.9,1,dark);
+        times(11,i=>path('M365 '+(104+i*10)+'q32 -19 '+(i===10?44:72)+' -22',1.2,.84));
+        for(const y of [162,171,180,189])path('M263 '+y+'q37 0 70 19',1.25);
+        path('M264 148V83Q302 84 332 105V166Q303 148 264 148ZM277 141V122L298 108L319 131V152M286 142V125M311 148V132M296 143V133Q301 125 303 135V146',1.4);
+        path('M390 220V77Q397 74 406 71V246L398 237L390 249Z',1.8,1,dark);
+        path('M394 82V231M402 78V224',1,.8);
+        break;
+      }
+      case 'route':{
+        g=svgNode('g',{transform:'translate(6 15) scale(.95 .92)'},g);
+        // Eight waypoints on the route from Paris to Nice.
+        const curve='M295 65C312 47 373 66 377 89S286 122 275 148S416 137 422 169S275 184 290 234Q295 258 390 252';
+        path('M235 111L274 75L290 95L303 79L331 103M353 114L404 53L464 116M387 74L401 71L409 81L415 65M242 108H329M385 111H462',1.5,.82);
+        path('M304 42A29 29 0 0 1 361 45',1.3);
+        for(let i=0;i<13;i++)ray(332,45,33,38+i%2*5,-174+14*i,1,.73);
+        path(curve,12,.94).setAttribute('stroke',dark);
+        for(const shift of [-4,4])path(curve,1.65).setAttribute('transform','translate(0 '+shift+')');
+        path(curve,.95,.94).setAttribute('stroke-dasharray','5 5');
+        for(const [x,y] of [[295,65],[377,89],[327,119],[275,148],[351,154],[422,169],[290,234],[390,252]]){
+          ellipse(x,y,8,8,1,dark);ellipse(x,y,3.85,3.85,1,foil);
+        }
+        for(const [x,y,r] of [[252,194,11],[268,204,7],[427,237,9],[448,233,13],[448,134,7]]){
+          path('M'+x+' '+y+'v-'+3*r+'m0 -5q'+(-r*1.5)+' '+r*3+' 0 '+r*3+'q'+r*1.5+' -1 0 -'+r*3+'Z',1.4);
+        }
+        path('M344 265q8 -5 16 0t16 0t16 0t16 0t16 0t16 0M368 274q8 -5 16 0t16 0t16 0',1.3);
+        break;
+      }
+      case 'vine':{
+        path('M363 119C370 80 343 45 322 39C347 37 368 63 369 80C389 42 435 35 443 59C455 101 400 101 406 73C410 57 429 63 425 74Q420 81 417 73M363 106Q323 89 295 125M366 103Q397 83 420 121',2.05);
+        path('M354 84Q352 52 323 55L321 62L291 43L295 57L255 62L270 72L244 100L282 94L274 109L316 88L313 104L342 86Z',1.8);
+        path('M254 94Q293 65 353 82M285 75L267 66M303 74L296 54M329 77L324 62M292 75L287 95M336 78L320 94',1.25);
+        for(const [x,y] of [[355,245],[339,216],[371,218],[322,188],[356,190],[389,187],[305,163],[337,160],[372,159],[407,154],[292,132],[324,127],[357,128],[390,126],[421,126]]){
+          ellipse(x,y,18,18,.99,dark);
+          path('M'+(x-12)+' '+y+'q1 -11 11 -12M'+(x+13)+' '+y+'q-1 13 -15 14',1.3,.88);
+          ellipse(x-6,y-7,1.8,1.8,.89,foil);
+        }
+        path('M426 166C467 196 416 243 408 216C401 196 433 193 422 212M304 201C267 207 247 164 269 158Q284 154 281 170Q277 178 270 169',1.6);
+        break;
+      }
+      case 'fountain':{
+        g=svgNode('g',{transform:'translate(26 9) scale(.90 .94)'},g);
+        const x=351;
+        times(7,i=>{
+          const d=(i-3)*3.9;
+          path('M'+(x+d*.4)+' 224Q'+(x+d*1.6)+' 94 '+(x+d*.6)+' '+(31+Math.abs(d)*3),i===3?2.2:1.15);
+          ellipse(x+d*.55,25+Math.abs(d)*3,1.1,2.2,.89,foil);
+        });
+        for(const sign of [-1,1]){
+          const layer=g;
+          g=svgNode('g',{transform:'translate(351 224) scale('+sign+' 1)'},g);
+          times(9,i=>{
+            path('M'+(6+i*4)+' 0Q'+(11+i*8)+' '+(-152+i*5)+' '+(41+i*10)+' '+(-159+i*9),1.3);
+            path('M'+(15+i*8)+' 0Q'+(84+i*5)+' '+(-140+i*10)+' '+(119+i)+' 0',1,.74);
+            ellipse(43+i*10,-164+i*9,1.3,1.9,.92,foil);
+            ellipse(48+i*10,-167+i*9,1,1.4,.8,foil);
+          });
+          times(12,i=>path('M'+(12+i*8)+' 0q'+(10+i*.5)+' '+(-92+i*4)+' '+(21+i*.7)+' 0',.9));
+          g=layer;
+        }
+        path('M223 224H474M246 229H455',1.7);
+        times(10,i=>{const a=(10-i)*8;path('M'+(x-a+4*(i%3))+' '+(234+i*4)+'h'+a*1.85,1.38,1-i*.07)});
+        break;
+      }
+      case 'tableware':{
+        g=svgNode('g',{transform:'translate(-7 0)'},g);
+        for(const r of [85,81,68,64,60])ellipse(352,151,r,r,.91);
+        times(56,i=>ray(352,151,71,i%2===0?78:75,i*360/56,1.12));
+        path('M244 63V103Q244 113 250 118L247 230Q252 239 257 230L254 118Q261 112 261 103V63M250 63V106M255 63V106M248 112H257M444 150Q440 82 457 60V229Q453 237 448 229L451 154Z',1.8);
+        path('M352 110L386 143L359 184L348 191L320 146Z',1.8);
+        path('M320 146L348 171L386 143M325 141L348 163L381 138M333 132L361 162M351 111L372 153M336 156L348 191M348 171L372 156L359 184',1.35);
+        path('M314 38Q351 26 390 38M327 43Q352 35 378 43M307 265Q352 279 397 265M327 260Q351 268 378 260',1.6,.88);
+        break;
+      }
+      case 'postcard':{
+        g=svgNode('g',{transform:'translate(-15 0)'},g);
+        g=svgNode('g',{transform:'rotate(-12 352 144)'},g);
+        path('M243 74H461V221H243ZM249 80H455V215H249ZM352 97V198',1.85);
+        path('M372 160H440M372 176H440M372 192H419',1.2);
+        times(5,i=>path('M260 '+(132+i*13)+'q8 -11 10 0q4 -8 8 0l5 -3q7 -11 7 -2t10 0q7 -6 13 1l9 -3q6 8 '+(i===4?2:17)+' 2',1.15,.87));
+        path('M261 105H333M269 111H324M400 89H442V139H400Z',1.4);
+        path('M395 84H447V144H395Z',2,.9).setAttribute('stroke-dasharray','2 3');
+        path('M405 130L417 111L426 122L432 116L438 129ZM404 134H438',1.2);
+        ellipse(430,103,5);
+        ellipse(377,111,22,22,1,dark);ellipse(377,111,18);ellipse(377,111,11);
+        times(12,i=>ray(377,111,14,16,i*30,.95));
+        path('M377 103V111L383 115',1.55);
+        times(3,i=>path('M390 '+(111+6*i)+'q12 -8 26 0t29 0',1.15));
+        break;
+      }
+      case 'ribbon':{
+        path('M257 137V239L375 261L449 219V119L375 157ZM375 157V261M266 231L375 251L441 213',1.9);
+        path('M250 106L332 78L456 94V123L375 161L250 139ZM250 106L375 128L456 94M375 128V161',2,1,dark);
+        path('M301 245V115L385 85M324 251V119L408 88M420 234V109L297 91M399 246V118L277 97M308 246V148M316 248V151M405 242V147M413 238V143',1.5);
+        path('M353 103C327 102 269 82 282 53C294 26 337 59 353 94C377 52 410 24 422 51C439 88 381 99 353 103Z',2.2,1,dark);
+        path('M347 98C310 61 285 55 291 71M359 98C382 73 425 49 413 72M332 99Q286 83 281 134L296 124L302 136Q316 102 347 103M360 101Q401 98 429 156L424 138L440 140Q411 89 373 98',1.85,.98,dark);
+        path('M342 92Q351 85 363 91L361 108Q350 115 339 106Z',1.7,1,dark);
+        for(const [x,y,r] of [[273,180,12],[346,217,15],[276,209,6],[286,168,5],[433,180,8],[390,184,6],[449,62,10],[269,69,6]]){
+          path('M'+x+' '+(y-r)+'q0 '+r+' '+r+' '+r+'q-'+r+' 0 -'+r+' '+r+'q0 -'+r+' -'+r+' -'+r+'q'+r+' 0 '+r+' -'+r+'Z',1.1);
+        }
+        break;
+      }
       case 'root-beer':{
         // Nine facets in the glass recall the nine seats at Marriott's first stand.
         path('M258 250H273M365 250H418M258 257H421M268 263H406M301 268H382',1.3,.78);
@@ -698,7 +899,9 @@
     }
     const help=box('div','footnote','「—」表示未列為該級固定禮遇。升等、酒廊及延遲退房請一併核對下方限制。');
     if(p.artwork)body.append(artStory(p));
-    body.append(intro,bar,matrix,single,help,terms(p),foot);
+    body.append(intro,bar,matrix,single,help);
+    if(p.changes?.length)body.append(changes(p));
+    body.append(conditions(p),terms(p),foot);
     choose(initialTier);
     return {body,choose};
   }
@@ -784,11 +987,13 @@
   function renderPairs() {
     const chosen=selected.map(s=>s.plan.tiers[s.index]);
     const content=box('div','pairs');
-    for (const [key,label] of [['period','計算期間'],...Object.entries(columns)]) {
+    const fields=[['period','計算期間'],...Object.entries(columns),...Object.entries(practical)];
+    if(selected.some(s=>s.plan.changes?.length))fields.push(['changes','已公告的制度異動']);
+    for (const [key,label] of fields) {
       const row=box('div','pair');
       row.append(box('strong',null,label));
       selected.forEach(({plan},i)=>{
-        const val=key==='period'?plan.period:chosen[i][key];
+        const val=key==='changes' ? plan.changes?.join('\n\n') : (chosen[i][key]??plan[key]);
         row.append(box('div',val?'':'dash',val||'—'));
       });
       content.append(row);
@@ -844,12 +1049,18 @@
     lastTrigger?.focus({preventScroll:true});
     (lastTrigger?.closest('.program')||$('catalogue')).scrollIntoView({block:'start'});
   }
+  function currentPlans(data,now=new Date()){
+    // One Taiwan calendar date for eligibility, programme switches and guide links.
+    const day=now.toLocaleDateString('sv-SE',{timeZone:'Asia/Taipei'});
+    return data.filter(p=>!p.end||day<=p.end)
+      .map(p=>p.next&&day>=p.next.from?{...p,...p.next}:p);
+  }
   async function load() {
     $('status').textContent='載入會員資料中…';
     try {
       const r=await fetch('data/memberships.json',{cache:'no-cache'});
       if(!r.ok)throw Error('membership data');
-      plans=await r.json();
+      plans=currentPlans(await r.json());
       if(!Array.isArray(plans)||!plans.length)throw Error('membership format');
       const date=plans.map(p=>p.checked).sort().at(-1);
       $('lastUpdated').textContent='Last updated · '+date.replaceAll('-','.');

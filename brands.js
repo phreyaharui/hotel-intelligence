@@ -147,7 +147,8 @@ async function load(){try{
  // Do not block the brand directory or reset its expanded state if this file is unavailable.
  const plans=await planRequest;
  if(Array.isArray(plans)){
-   memberPlans=plans.filter(p=>p && Array.isArray(p.groups) && /^[a-z0-9-]+$/.test(p.id));
+   const day=new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Taipei'});
+   memberPlans=plans.filter(p=>p && (!p.end||day<=p.end) && Array.isArray(p.groups) && /^[a-z0-9-]+$/.test(p.id));
    for(const slot of document.querySelectorAll('[data-plan-key]')){
      slot.innerHTML=membershipLinks(slot.dataset.planKey);
    }

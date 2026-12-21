@@ -390,7 +390,9 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    assert.deepEqual(errors,[]);
  });
  await check('loyalty navigation, tier details, search and comparison',async()=>{
-   const plans=JSON.parse(readFileSync('data/memberships.json','utf8'));
+   const today=new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Taipei'});
+   const plans=JSON.parse(readFileSync('data/memberships.json','utf8'))
+     .filter(p=>!p.end||today<=p.end).map(p=>p.next&&today>=p.next.from?{...p,...p.next}:p);
    await page.locator('nav a[href="memberships.html"]').click();
    await page.locator('#list .program').first().waitFor();
    assert.equal(await page.locator('#list .program').count(),plans.length);
@@ -431,7 +433,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    assert.equal(await page.locator('#brilliant select').inputValue(),'0');
    assert.equal(await page.locator('#brilliant .matrix .chosen th').textContent(),'Onyx');
    await page.locator('#brilliant > summary').click();
-   for(const id of ['seibu','brilliant','ambassador','i-prefer','shilla','taj','with-banyan']){
+   for(const id of ['seibu','brilliant','ambassador','i-prefer','shilla','taj','with-banyan','imperial','emaar','explorer','smith','tainan']){
      const plan=plans.find(p=>p.id===id);
      if(!plan) continue;
      await q.fill(plan.name);
@@ -439,6 +441,8 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
      assert(await card.isVisible());
      await card.locator('summary').first().click();
      assert.equal(await card.locator('.art-story p').textContent(),plan.artwork.story);
+     assert.deepEqual(await card.locator('.conditions dd').allTextContents(),[plan.booking,plan.renewal]);
+     assert.deepEqual(await card.locator('.plan-changes p').allTextContents(),plan.changes||[]);
      assert.deepEqual(await card.locator('.art-story a').evaluateAll(links=>links.map(a=>a.getAttribute('href'))),plan.artwork.urls);
      assert.equal(await card.locator('select').inputValue(),'0');
      assert.equal(await card.locator('.matrix .chosen th').textContent(),plan.tiers[0].name);
@@ -463,6 +467,11 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    assert.equal(await page.locator('#picks .pick').last().locator('select').last().inputValue(),'0');
    await page.locator('#picks .pick').last().locator('select').last().selectOption({label:'Globalist'});
    assert((await page.locator('#cross').innerText()).includes('100,000'));
+   for(const key of ['booking','renewal']){
+     const expected=['honors','hyatt'].map(id=>plans.find(p=>p.id===id)[key]);
+     const values=await page.locator('.pair div').allTextContents();
+     assert(expected.every(t=>values.includes(t)),'Compare '+key);
+   }
    await overflow();
    await page.screenshot({path:'browser-results/'+name+'-membership-comparison.png',fullPage:true});
    await page.locator('#back').click();
