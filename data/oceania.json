@@ -875,7 +875,7 @@
         "https://press.accor.com/the-world-awaits-accor-unveils-some-of-its-most-notable-2027-hotel-openings/?lang=eng"
       ]
     ],
-    "checked": "2026-12-17",
+    "checked": "2026-12-21",
     "risk": "",
     "searchAliases": [
       "丹娜拉島",
@@ -887,6 +887,73 @@
       "basis": "luxury",
       "source": "https://press.accor.com/the-world-awaits-accor-unveils-some-of-its-most-notable-2027-hotel-openings/?lang=eng",
       "checked": "2026-12-17"
+    }
+  },
+  {
+    "row": [
+      "Laval Hunter Valley",
+      "澳洲",
+      "獵人谷",
+      "Laval",
+      "2027",
+      "下半年 · 65 棟別墅",
+      "https://belmogroup.com/belmo-group-expands-with-luxury-hunter-valley-hotel/",
+      ""
+    ],
+    "official": true,
+    "profile": "位於 Pokolbin 一座仍在生產葡萄酒的莊園，65 棟別墅散布在葡萄園間。園區規劃設置水療中心，並展出藝術家 Gillie 與 Marc 的雕塑。",
+    "links": [
+      [
+        "新南威爾斯州旅遊局",
+        "https://www.destinationnsw.com.au/newsroom/new-luxury-resort-for-the-hunter-valley"
+      ]
+    ],
+    "progress": "度假村由 HVL Hotels 開發，委託 Belmo Group 管理，預計 2027 年下半年開幕。",
+    "risk": "",
+    "checked": "2026-12-21",
+    "adminDivision1": "新南威爾斯州",
+    "searchAliases": [
+      "Pokolbin",
+      "獵人谷",
+      "Ben Ean",
+      "Lindeman Estate",
+      "波高爾賓"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://belmogroup.com/belmo-group-expands-with-luxury-hunter-valley-hotel/",
+      "checked": "2026-12-21"
+    }
+  },
+  {
+    "row": [
+      "Mango Hill Hotel（暫名）",
+      "澳洲",
+      "Mango Hill",
+      "品牌未公布",
+      "2028",
+      "第 4 季 · 112 間",
+      "https://laviehotels.com/premium-accommodation-arrives-in-moreton-bay-work-begins-on-mango-hill-hotel/",
+      ""
+    ],
+    "official": true,
+    "profile": "基地位於莫頓灣市的 Anzac Avenue，飯店規劃結合住宿、浴場與休閒設施。",
+    "links": [],
+    "progress": "Maple Development Group 已於 2026 年 11 月動工。營運方 La Vie Hotels & Resorts 預計 2028 年第 4 季開幕，以五星級住宿為目標，正式評等尚待公布。",
+    "risk": "",
+    "checked": "2026-12-21",
+    "adminDivision1": "昆士蘭州",
+    "searchAliases": [
+      "Moreton Bay",
+      "莫頓灣",
+      "摩頓灣",
+      "La Vie Hotels & Resorts",
+      "芒果山"
+    ],
+    "scopeReview": {
+      "basis": "five-star",
+      "source": "https://laviehotels.com/premium-accommodation-arrives-in-moreton-bay-work-begins-on-mango-hill-hotel/",
+      "checked": "2026-12-21"
     }
   }
 ]

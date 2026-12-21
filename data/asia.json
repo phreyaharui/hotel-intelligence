@@ -1031,7 +1031,7 @@
       "Ranthambore",
       "Raffles",
       "2027",
-      "63 棟別墅",
+      "年底 · 63 棟別墅",
       "https://www.raffles.com/opening-soon/",
       ""
     ],
@@ -1039,14 +1039,23 @@
     "profile": "",
     "links": [
       [
+        "雅高 2027 年開幕計畫",
+        "https://press.accor.com/the-world-awaits-accor-unveils-some-of-its-most-notable-2027-hotel-openings/?lang=eng"
+      ],
+      [
         "雅高開發公告",
         "https://press.accor.com/accor-will-bring-luxury-hospitality-to-both-city-and-country-in-the-culturally-rich-region-of-rajasthan/?lang=eng"
       ]
     ],
-    "progress": "萊佛士官網將此度假村列入 2027 年開幕名單，雅高早期公告預估年中迎賓。",
+    "progress": "萊佛士將在印度拉賈斯坦邦的倫滕波爾野生動物保護區附近設立度假村。雅高最新計畫將開幕時間調整為 2027 年底。",
     "risk": "",
-    "checked": "2026-12-16",
-    "adminDivision1": "拉賈斯坦邦"
+    "checked": "2026-12-21",
+    "adminDivision1": "拉賈斯坦邦",
+    "searchAliases": [
+      "倫滕波爾",
+      "蘭塔波爾",
+      "倫滕波爾萊佛士"
+    ]
   },
   {
     "row": [
@@ -2431,7 +2440,7 @@
         "https://branch.cgn.net.cn/meeting/show.action?code=activity_home_detail&id=ff8080815c3eeb17015c423b72c40001&ifNew=0"
       ]
     ],
-    "checked": "2026-12-17",
+    "checked": "2026-12-21",
     "risk": "",
     "searchAliases": [
       "杭州西湖費爾蒙",
@@ -2670,6 +2679,37 @@
       "basis": "luxury",
       "source": "https://press.accor.com/accor-signs-agreement-for-a-new-sofitel-hotel-in-india-sofitel-jaipur-jawahar-circle/?lang=eng",
       "checked": "2026-12-17"
+    }
+  },
+  {
+    "row": [
+      "The Mora Lhasa",
+      "中國大陸",
+      "拉薩",
+      "The Mora",
+      "2027",
+      "年底前 · 118 間",
+      "https://www.tuigroup.com/en/newsroom/news/from-balis-beaches-to-the-himalayas-tui-hotels-resorts-signs-five-new-hotels-across-asia",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "TUI 將 The Mora 的亞洲首館選在拉薩市區山坡上，可眺望布達拉宮。集團預計於 2027 年底前開幕。",
+    "risk": "",
+    "checked": "2026-12-21",
+    "adminDivision1": "西藏自治區",
+    "searchAliases": [
+      "西藏",
+      "布達拉宮",
+      "Tibet",
+      "Potala Palace",
+      "TUI Hotels & Resorts"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.tuigroup.com/en/newsroom/news/from-balis-beaches-to-the-himalayas-tui-hotels-resorts-signs-five-new-hotels-across-asia",
+      "checked": "2026-12-21"
     }
   }
 ]
