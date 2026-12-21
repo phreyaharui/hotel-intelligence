@@ -1346,6 +1346,12 @@
       ],
       "history": [
         {
+          "year": 1967,
+          "type": "founding",
+          "description": "Paul Dubrule 與 Gérard Pélisson 在法國里爾開出第一間 Novotel，將獨立衛浴、客房餐飲與泳池納入連鎖旅宿服務。",
+          "source": "https://group.accor.com/en/group/our-history"
+        },
+        {
           "year": 2016,
           "type": "acquisition",
           "description": "7月12日完成收購 FRHI Hotels & Resorts，旗下 Fairmont、Raffles 及 Swissôtel 納入雅高集團，擴大奢華飯店品牌版圖。",
@@ -1466,7 +1472,7 @@
       "zh": "",
       "country": "泰國",
       "countryCode": "TH",
-      "description": "安縵集團於1988年以泰國普吉島 Amanpuri 開幕為起點，從小型私密度假旅宿逐步拓展至城市酒店、品牌住宅及生活風格事業。2014年開幕的 Aman Tokyo 與2022年開幕的 Aman New York，呈現品牌由自然度假目的地延伸至國際城市的發展方向。2020年推出 Janu，著重社交互動、餐飲與健康設施；2026年推出 ATMA，結合運動訓練、球拍運動及健康管理。集團另發展零售與海上旅遊事業，首艘遊艇預定於2027年啟航。各住宿品牌具有不同體驗定位，遊艇與零售業務則不納入飯店開幕統計。",
+      "description": "Adrian Zecha 創辦的安縵於 1988 年在泰國普吉島開設首館 Amanpuri，從小型私密度假旅宿逐步拓展至城市酒店、品牌住宅及生活風格事業。2014年開幕的 Aman Tokyo 與2022年開幕的 Aman New York，呈現品牌由自然度假目的地延伸至國際城市的發展方向。2020年推出 Janu，著重社交互動、餐飲與健康設施；2026年推出 ATMA，結合運動訓練、球拍運動及健康管理。集團另發展零售與海上旅遊事業，首艘遊艇預定於2027年啟航。各住宿品牌具有不同體驗定位，遊艇與零售業務則不納入飯店開幕統計。",
       "source": "https://www.aman.com/aman-group",
       "brands": [
         {
@@ -1579,7 +1585,7 @@
         {
           "year": 1988,
           "type": "brand_launch",
-          "description": "泰國普吉島 Amanpuri 開幕，建立 Aman 度假旅宿模式。",
+          "description": "Adrian Zecha 創辦的安縵在普吉島開設 Amanpuri，以小規模、重視隱私的度假旅宿起家。",
           "source": "https://www.aman.com/about-us"
         },
         {
@@ -1601,7 +1607,8 @@
           "description": "Pontwelly Holding Company 透過企業重組取得當時 Aman 酒店業務全部所有權；不代表現時股權比例。",
           "source": "https://www.vladislavdoronin.com/news-about-vladislav-doronin/press-release-doronin-takes-full-control-of-aman/"
         }
-      ]
+      ],
+      "heritageSource": "https://ttgasia.2017.ttgasia.com/wp-content/uploads/sites/2/2018/05/ASEAN50TH_TTGAsia.pdf#page=27"
     },
     {
       "id": "LHI-GRP-00003",
@@ -1971,7 +1978,7 @@
       "zh": "",
       "country": "香港",
       "countryCode": "HK",
-      "description": "Harilela Group 於1959年成立，為香港 Harilela 家族全資持有的私人企業。1961年收購香港 Imperial Hotel，開始拓展飯店投資及管理事業，後續布局亞洲、歐洲及北美。集團與 IHG、Hyatt、Artyzen 及 ONYX 等酒店企業建立合作關係，並推出自有品牌 The Hari，先於倫敦 Belgravia 發展，2020年底開設香港據點。旗下新加坡子公司亦經營樟宜機場過境住宿及相關服務。其特色在於結合飯店資產投資、自有品牌與第三方品牌合作；合作企業旗下的品牌並不因此成為 Harilela 自有品牌。2026 年 8 月，雙方公布三館特許經營合作，倫敦館於 11 月加入 Vignette Collection，仍保留 The Hari 品牌。",
+      "description": "Hari Harilela 博士於 1959 年在香港創立Harilela Group。1961 年收購香港 Imperial Hotel，家族事業由此跨入飯店業。集團既投資國際品牌飯店，也經營自己的 The Hari，2016 年先在倫敦開幕，2020 年回到香港。2026 年，集團與 IHG 簽訂三館合作協議，倫敦館於 11 月加入 Vignette Collection，仍保留 The Hari 館名。集團的新加坡子公司也在樟宜機場經營過境旅館。",
       "source": "https://www.harilela.com/about-us/company-information/",
       "brands": [
         {
@@ -2011,7 +2018,13 @@
         {
           "year": 1959,
           "type": "founding",
-          "description": "香港 Harilela 家族企業成立。",
+          "description": "Hari Harilela 博士在香港創立家族企業。",
+          "source": "https://www.harilela.com/about-us/company-information/"
+        },
+        {
+          "year": 1961,
+          "type": "acquisition",
+          "description": "收購香港 Imperial Hotel，開始經營飯店事業。",
           "source": "https://www.harilela.com/about-us/company-information/"
         },
         {
@@ -2042,7 +2055,7 @@
       "zh": "",
       "country": "美國",
       "countryCode": "US",
-      "description": "希爾頓由 Conrad Hilton 於1919年創立，源自美國德州的飯店事業，現總部位於維吉尼亞州麥克萊恩。集團以品牌授權與飯店管理拓展全球市場，透過不同住宿形式建立清楚的客群區隔。Waldorf Astoria、Conrad 與 LXR 主攻奢華旅遊；Hilton Hotels & Resorts、Signia 及 DoubleTree 著重完整服務型住宿，Canopy、Curio Collection 等系列則強調設計與地方特色。Hampton、Hilton Garden Inn 及長住系列滿足更廣泛的商務與休閒需求。Hilton Honors 串聯各品牌的會員與訂房服務；品牌合作、特許經營及直接管理屬不同商業關係，不應一概視為集團自有飯店。",
+      "description": "Conrad Hilton 在 1919 年買下美國德州的 The Mobley，開始經營飯店。直到 1925 年，第一間冠上 Hilton 名稱的飯店才在達拉斯開幕。集團以品牌授權與飯店管理拓展全球市場，透過不同住宿形式建立清楚的客群區隔。Waldorf Astoria、Conrad 與 LXR 主攻奢華旅遊；Hilton Hotels & Resorts、Signia 及 DoubleTree 著重完整服務型住宿，Canopy、Curio Collection 等系列則強調設計與地方特色。Hampton、Hilton Garden Inn 及長住系列滿足更廣泛的商務與休閒需求。Hilton Honors 串聯各品牌的會員與訂房服務；品牌合作、特許經營及直接管理屬不同商業關係，不應一概視為集團自有飯店。",
       "source": "https://www.hilton.com/en/brands/",
       "brands": [
         {
@@ -2852,6 +2865,18 @@
       ],
       "history": [
         {
+          "year": 1919,
+          "type": "acquisition",
+          "description": "Conrad Hilton 在德州 Cisco 買下 The Mobley，展開飯店事業。",
+          "source": "https://stories.hilton.com/history"
+        },
+        {
+          "year": 1925,
+          "type": "brand_launch",
+          "description": "首間以 Hilton 命名的飯店在達拉斯開幕。",
+          "source": "https://stories.hilton.com/history"
+        },
+        {
           "year": 2017,
           "date": "2017-01-03",
           "type": "restructuring",
@@ -2899,7 +2924,7 @@
       "zh": "",
       "country": "美國",
       "countryCode": "US",
-      "description": "凱悅由 Jay Pritzker 於1957年購入洛杉磯機場附近的 Hyatt House 汽車旅館起家，1968年成立國際事業，2004年整合家族旅宿資產，2009年於紐約證券交易所上市，總部位於芝加哥。1980年推出 Grand Hyatt 與 Park Hyatt，建立大型高端飯店及精緻奢華住宿的不同產品路線。2018年收購 Two Roads Hospitality，納入 Alila、Thompson 等品牌；2021年收購 Apple Leisure Group，強化全包式度假市場。集團以奢華、生活風格、全包式、經典及精選住宿等產品組合拓展客群，並透過 World of Hyatt 串聯會員服務。飯店管理、特許經營與資產持有是不同業務。",
+      "description": "1957 年，Jay Pritzker 買下洛杉磯國際機場旁的 Hyatt House 汽車旅館，與弟弟 Donald Pritzker 逐步擴大北美業務。1968 年成立的 Hyatt International 起初獨立營運，2004 年才和北美事業整合，集團於 2009 年上市。1980年推出 Grand Hyatt 與 Park Hyatt，建立大型高端飯店及精緻奢華住宿的不同產品路線。2018年收購 Two Roads Hospitality，納入 Alila、Thompson 等品牌；2021年收購 Apple Leisure Group，強化全包式度假市場。集團以奢華、生活風格、全包式、經典及精選住宿等產品組合拓展客群，並透過 World of Hyatt 串聯會員服務。飯店管理、特許經營與資產持有是不同業務。",
       "source": "https://www.hyatt.com/",
       "brands": [
         {
@@ -4010,6 +4035,24 @@
       ],
       "history": [
         {
+          "year": 1957,
+          "type": "founding",
+          "description": "Jay Pritzker 購入 Hyatt House，隨後與弟弟 Donald Pritzker 發展北美飯店事業。",
+          "source": "https://world.hyatt.com/content/hyatt-about/en/hyatthistory.html"
+        },
+        {
+          "year": 1968,
+          "type": "expansion",
+          "description": "成立獨立經營海外市場的 Hyatt International。",
+          "source": "https://world.hyatt.com/content/hyatt-about/en/hyatthistory.html"
+        },
+        {
+          "year": 2004,
+          "type": "integration",
+          "description": "北美與國際業務整合至 Hyatt Hotels Corporation。",
+          "source": "https://world.hyatt.com/content/hyatt-about/en/hyatthistory.html"
+        },
+        {
           "year": 2018,
           "date": "2018-11-30",
           "type": "acquisition",
@@ -4630,6 +4673,19 @@
       ],
       "history": [
         {
+          "year": 1998,
+          "type": "acquisition",
+          "description": "英國 Bass 收購 InterContinental 品牌，擴大國際飯店事業。",
+          "source": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/annual-report/2025/ihg-ar25-interactive.pdf#page=264"
+        },
+        {
+          "year": 2003,
+          "date": "2003-04-15",
+          "type": "restructuring",
+          "description": "Six Continents 分拆為兩家上市集團，飯店及非酒精飲料業務由 InterContinental Hotels Group 承接。",
+          "source": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/annual-report/2025/ihg-ar25-interactive.pdf#page=264"
+        },
+        {
           "year": 2008,
           "date": "2008-09-24",
           "type": "partnership",
@@ -4772,7 +4828,7 @@
       "zh": "",
       "country": "巴哈馬",
       "countryCode": "BS",
-      "description": "Kerzner International 的前身 Sun International Hotels Limited 於 1993 年在巴哈馬成立。官方定位為獨立的奢華度假村及私人住宅開發與營運企業。Atlantis 以大型目的地度假設施為特色，One&Only 涵蓋自然度假、城市住宿與私人住宅；SIRO 著重運動及健康體驗，Rare Finds 則以個別目的地的自然與文化特色建立住宿識別。集團官方品牌目錄亦列有 Mazagan。這種產品組合使企業同時涵蓋大型休閒度假與較私密的奢華旅宿，而非以單一服務模式拓展市場。其開發、營運及私人住宅事業須分別理解，官方未明確揭露的股權比例不予推定。",
+      "description": "Sol Kerzner 創辦的集團於 1993 年在巴哈馬以 Sun International Hotels Limited 之名成立，2002 年更名為 Kerzner International Limited。同年推出 One&Only，將原有的高端度假飯店納入同一品牌。旗下 Atlantis 以大型水上娛樂設施聞名，SIRO 聚焦運動及健康，Rare Finds 則匯集保留地方文化與建築特色的旅宿。集團也經營 Mazagan，業務另涵蓋私人住宅。",
       "source": "https://www.kerzner.com/who-we-are",
       "brands": [
         {
@@ -4924,13 +4980,20 @@
         },
         {
           "year": 2002,
+          "date": "2002-07-01",
+          "type": "rebranding",
+          "description": "Sun International Hotels Limited 更名為 Kerzner International Limited。",
+          "source": "https://www.sec.gov/Archives/edgar/data/914444/000091444403000023/kzl20f.htm"
+        },
+        {
+          "year": 2002,
           "date": "2002-12-04",
           "type": "brand_launch",
           "description": "宣布以 One&Only 名稱營運及行銷既有高端度假飯店，建立獨立奢華度假品牌。",
           "source": "https://www.sec.gov/Archives/edgar/data/914444/000091444402000074/pressrelease.htm"
         }
       ],
-      "heritageSource": "https://www.sec.gov/Archives/edgar/data/914444/000110465906021302/a06-7248_120f.htm"
+      "heritageSource": "https://www.thebahamasinvestor.com/wp-content/uploads/2020/03/Statement-PM-on-the-Passing-of-Sol-Kerzner.pdf#page=1"
     },
     {
       "id": "LHI-GRP-00015",
@@ -5177,7 +5240,7 @@
       "zh": "",
       "country": "美國",
       "countryCode": "US",
-      "description": "萬豪國際的歷史始於1927年華盛頓特區的餐飲事業，1993年分拆成立現今的 Marriott International，總部位於美國馬里蘭州貝塞斯達。集團以飯店管理及特許經營為主要擴張模式，透過1990年代投資麗思卡爾頓及2016年收購喜達屋，大幅擴充全球品牌版圖。奢華系列涵蓋 The Ritz-Carlton、St. Regis、EDITION 等不同服務風格，高端市場則有 Marriott、Sheraton、Westin 等品牌，另以 Courtyard、Moxy 及長住系列服務不同客群。2019年推出 Marriott Bonvoy，整合原有三套會員制度，形成跨品牌訂房及會員生態。集團管理或授權品牌並不代表直接持有各飯店不動產。 2026年與義大利 Lefay 創辦家族成立合資企業；MGM Collection 屬長期授權合作，Homes & Villas 則為私人住宅短租平台，兩者不等同自有酒店品牌。",
+      "description": "1927 年，J. Willard Marriott 與 Alice Sheets Marriott 夫婦和合夥人 Hugh Colton 在華盛頓特區開設只有九個座位的沙士店。Alice 兼顧記帳、廚房與室內設計，夫妻倆逐步發展出 Hot Shoppes 連鎖餐廳。1957 年，首間汽車旅館 Twin Bridges 開幕，萬豪由此進入飯店業。1993 年分拆成立今日的萬豪國際，透過管理與特許經營擴張，2016 年收購喜達屋，2019 年推出 Marriott Bonvoy，整合原有三套會員制度。萬豪另與義大利 Lefay 創辦家族合資。MGM Collection 採長期授權合作，Homes & Villas 則是私人住宅短租平台。",
       "source": "https://www.marriott.com/brands.mi",
       "brands": [
         {
@@ -6474,6 +6537,18 @@
       ],
       "history": [
         {
+          "year": 1927,
+          "type": "founding",
+          "description": "J. Willard 與 Alice Sheets Marriott 夫婦和 Hugh Colton 合開 A&W 沙士店，日後發展成 Hot Shoppes。",
+          "source": "https://www.marriott.com/about/culture-and-values/history.mi"
+        },
+        {
+          "year": 1957,
+          "type": "brand_launch",
+          "description": "1 月，擁有 370 間客房的 Twin Bridges Motor Hotel 開幕，成為萬豪首間飯店。",
+          "source": "https://www.marriott.com/about/culture-and-values/history.mi"
+        },
+        {
           "year": 1995,
           "type": "acquisition",
           "description": "取得 The Ritz-Carlton Hotel Company 49%股權，拓展奢華旅宿業務。",
@@ -7155,7 +7230,7 @@
       "zh": "大倉酒店集團",
       "country": "日本",
       "countryCode": "JP",
-      "description": "大倉酒店集團的前身大成觀光株式會社於1958年成立，1962年開設東京旗艦飯店，1971年拓展至阿姆斯特丹。2010年取得JAL Hotels當時79.6%股權，2013年整合會員計畫One Harmony，2015年將酒店營運部門整合至子公司Okura Nikko Hotel Management。2019年重建後的The Okura Tokyo開幕。依官方品牌架構，大倉系列包含Okura Heritage、Okura Prestige及Hotel Okura；日航系列包含Grand Nikko、Hotel Nikko及Nikko Style，另有Hotel JAL City，共三大系列七個品牌。母公司亦從事資產管理及開發顧問業務，酒店管理與物業所有權須分別理解。",
+      "description": "大倉喜七郎希望以日本的待客傳統和現代設施接待國際旅客。大倉酒店集團的前身大成觀光株式會社於 1958 年成立，東京首館在 1962 年開幕，1971 年拓展至阿姆斯特丹。2010 年，大倉取得 JAL Hotels 當時 79.6% 的股權，2013 年整合會員計畫 One Harmony，2015 年再將飯店營運部門整合至大倉日航酒店管理公司。旗下住宿品牌分屬大倉、日航與 Hotel JAL City 三個系列。東京旗艦飯店於 2019 年重建後以 The Okura Tokyo 重新開幕。",
       "source": "https://www.okura.com/jp/news/pdf/240523.pdf",
       "brands": [
         {
@@ -7385,6 +7460,24 @@
       ],
       "history": [
         {
+          "year": 1958,
+          "type": "founding",
+          "description": "大成觀光株式會社成立，為今日大倉酒店集團的前身。",
+          "source": "https://okura.com/about-us/history/history-of-okura/"
+        },
+        {
+          "year": 1962,
+          "type": "brand_launch",
+          "description": "承襲大倉喜七郎構想的東京大倉飯店開幕。",
+          "source": "https://theokuratokyo.jp/ja/"
+        },
+        {
+          "year": 1987,
+          "type": "rebranding",
+          "description": "大成觀光株式會社更名為 Hotel Okura Co., Ltd.。",
+          "source": "https://okura.com/about-us/history/history-of-okura/"
+        },
+        {
           "year": 2010,
           "date": "2010-09-30",
           "type": "acquisition",
@@ -7432,7 +7525,7 @@
       "zh": "",
       "country": "香港",
       "countryCode": "HK",
-      "description": "瑰麗酒店集團為周大福企業旗下私人持有的國際旅宿管理公司。旗下瑰麗酒店品牌於1979年成立，1980年將美國達拉斯歷史宅邸改建為餐廳及飯店，奠定其住宅式奢華住宿概念。1997年拓展至墨西哥度假市場，2000年收購紐約 The Carlyle。集團現有奢華瑰麗酒店及高端新世界酒店兩個主要住宿品牌，另發展 Asaya 身心健康服務與 Carlyle & Co. 私人會員會所。瑰麗品牌強調將所在地的歷史、文化與地理融入各館設計，新世界則著重亞洲城市及度假市場。非住宿業務不應與飯店品牌混列為開幕追蹤項目。",
+      "description": "瑰麗酒店集團為周大福企業旗下私人持有的國際旅宿管理公司。旗下的 Rosewood Hotels & Resorts 由 Caroline Rose Hunt 於 1979 年創立，翌年將美國達拉斯的歷史宅邸改建為 The Mansion on Turtle Creek，奠定品牌以私人宅邸為靈感的待客風格。1997年拓展至墨西哥度假市場，2000年收購紐約 The Carlyle。集團現有奢華瑰麗酒店及高端新世界酒店兩個主要住宿品牌，另發展 Asaya 身心健康服務與 Carlyle & Co. 私人會員會所。瑰麗品牌強調將所在地的歷史、文化與地理融入各館設計，新世界則著重亞洲城市及度假市場。非住宿業務不應與飯店品牌混列為開幕追蹤項目。",
       "source": "https://www.rosewoodhotelgroup.com/",
       "brands": [
         {
@@ -7510,8 +7603,8 @@
         {
           "year": 1979,
           "type": "founding",
-          "description": "Rosewood 品牌事業在美國達拉斯展開，1980年歷史宅邸改建的 Mansion on Turtle Creek 開業。",
-          "source": "https://m.rosewoodhotels.com/en/about/story"
+          "description": "Caroline Rose Hunt 創辦 Rosewood Hotels & Resorts，首個代表作為達拉斯的 The Mansion on Turtle Creek。",
+          "source": "https://www.rosewoodhotels.com/content/dam/rosewoodhotels/brand/en/document/250107_RHR_Factsheet%20EN%20%281%29.pdf#page=5"
         },
         {
           "year": 2011,
@@ -7532,7 +7625,8 @@
           "description": "香港瑰麗酒店在 Victoria Dockside 開幕，成為品牌在香港的重要發展里程碑。",
           "source": "https://www.rosewoodhotels.com/tc/hong-kong/media/press/2019/rosewood-hong-kong-opening-release"
         }
-      ]
+      ],
+      "heritageSource": "https://www.rosewoodhotels.com/en/mansion-on-turtle-creek-dallas/overview/our-story"
     },
     {
       "id": "LHI-GRP-00025",
@@ -7540,7 +7634,7 @@
       "zh": "",
       "country": "香港",
       "countryCode": "HK",
-      "description": "太古酒店於2008年成立，為香港太古地產旗下酒店事業，首間物業為北京 The Opposite House，其後開設香港 The Upper House 及 EAST Hong Kong。母公司太古地產於1972年成立，業務涵蓋商場、辦公室、住宅及飯店投資開發。太古酒店現以 Upper House（居舍）與 EAST（東隅）兩個品牌營運，前者由 The House Collective 整合而來，著重個別建築設計及私密住宿體驗；後者以城市生活風格及商務住宿為核心，據點延伸至美國邁阿密。集團亦於2013年成立餐飲管理事業，並拓展品牌住宅。母公司的物業投資與酒店品牌管理應分別理解。 2025年10月15日官方宣布統一 Upper House 品牌，現行官方目錄僅列 Upper House 與 EAST。",
+      "description": "太古地產於 2008 年成立太古酒店，以北京瑜舍展開旅宿事業，隨後開設香港奕居及東隅。2025 年宣布以 Upper House（居舍）統一 The House Collective 旗下飯店的品牌名稱，保留各館不同的建築與服務風格。另一品牌 EAST（東隅）以城市生活和商務旅客為主，據點延伸至美國邁阿密。",
       "source": "https://www.swirehotels.com/en/our-story/who-we-are/",
       "brands": [
         {
@@ -7630,6 +7724,13 @@
           "type": "partnership",
           "description": "當時的 The House Collective 加入 The Set Collection 成為首批合作夥伴之一，並保留品牌與日常管理獨立性；此為歷史合作紀錄。",
           "source": "https://www.swirehotels.com/en/our-story/media/press-release/sh/2022/the-house-collective-joins-with-luxury-hospitality-group-the-set-collection-as-inaugural-partner/"
+        },
+        {
+          "year": 2025,
+          "date": "2025-10-15",
+          "type": "rebranding",
+          "description": "太古酒店宣布以 Upper House 統一 The House Collective 旗下飯店的品牌名稱，首批涵蓋香港、成都與上海。",
+          "source": "https://www.swirehotels.com/tc/our-story/media/press-release/sh/2025/uh-rebrand/"
         }
       ]
     },
@@ -8534,7 +8635,7 @@
       "zh": "奧特克酒店",
       "country": "德國",
       "countryCode": "DE",
-      "description": "歐特家族的飯店事業可追溯至1920年代對德國 Brenners Park-Hotel 的投資，1941年取得該飯店，1969年購入法國 Hotel du Cap-Eden-Roc，1978年購入巴黎 Le Bristol。2008年正式成立 Oetker Hotels，管理家族原有四間飯店，並透過受託管理其他特色物業擴展國際版圖。其後陸續納入倫敦 The Lanesborough、巴西 Palácio Tangará、加勒比海 Jumby Bay Island 等據點，2023年加入義大利 Hotel La Palma。集團以保留個別飯店的歷史、建築與住宿識別為特色，另提供私人別墅產品。家族持有物業與後續受託管理的飯店須分別理解。",
+      "description": "Oetker 家族在 1920 年代入股德國巴登巴登的 Brenners Park-Hotel，Rudolf August Oetker 於 1941 年買下這間飯店。1969 年，他與妻子 Maja 收購法國蔚藍海岸的 Hotel du Cap，1978 年又將巴黎 Le Bristol 納入家族版圖。2008 年，家族正式成立飯店管理體系，從自有飯店拓展至受託管理的歷史旅宿，保留每間飯店的名稱與設計傳統。",
       "source": "https://www.oetkerhotels.com/about/history/",
       "brands": [
         {
@@ -8573,6 +8674,18 @@
         }
       ],
       "history": [
+        {
+          "year": 1941,
+          "type": "acquisition",
+          "description": "Rudolf August Oetker 收購家族早年已入股的 Brenners Park-Hotel。",
+          "source": "https://www.oetkerhotels.com/about/history/"
+        },
+        {
+          "year": 1969,
+          "type": "acquisition",
+          "description": "Rudolf August 與 Maja Oetker 買下 Hotel du Cap，改稱 Hotel du Cap-Eden-Roc。",
+          "source": "https://www.oetkerhotels.com/about/history/"
+        },
         {
           "year": 2008,
           "type": "founding",
@@ -8652,7 +8765,7 @@
       "zh": "",
       "country": "英國",
       "countryCode": "GB",
-      "description": "Rocco Forte Hotels 由 Sir Rocco Forte 與妹妹 Olga Polizzi 於1990年代後期共同建立，兩人此前曾在父親的 Trusthouse Forte 飯店企業累積營運及設計經驗。新集團以愛丁堡 The Balmoral 為首間物業，1998年拓展至佛羅倫斯 Hotel Savoy，逐步建立以歐洲主要城市及度假目的地為核心的奢華旅宿組合。Olga Polizzi 擔任設計總監，將英國與義大利家族文化背景融入各館設計，並保留個別飯店的地方特色及營運識別。集團不以高度標準化的連鎖住宿為主要方向，而重視個別服務、地方餐飲及建築特色。官方歷史對創立年份有1996及1997兩種表述，因此以創業階段描述。",
+      "description": "Sir Rocco Forte 與妹妹 Olga Polizzi 共同創辦 Rocco Forte Hotels，從愛丁堡 The Balmoral 開始經營，1998 年拓展至佛羅倫斯 Hotel Savoy。Olga 主導室內設計，讓各館呈現當地的建築與生活文化。2024 年 1 月，沙烏地阿拉伯公共投資基金（PIF）完成入股，Forte 家族仍保有多數股權和控制權。",
       "source": "https://www.roccofortehotels.com/forte-family/development/",
       "brands": [
         {
@@ -8661,7 +8774,7 @@
           "tier": "奢華（精選飯店系列）",
           "category": "luxury",
           "originalSegment": "Luxury collection",
-          "description": "1996 年，家族買下愛丁堡的 The Balmoral，開啟了 Rocco Forte Hotels 的旅宿事業。羅科福特酒店以歐洲城市地標及度假旅宿為重要住宿特色，旗下包括倫敦布朗酒店與西西里島歷史建築改建旅宿。品牌透過個別飯店的文化背景、空間設計及身心休養服務，呈現有別於標準化連鎖的奢華住宿體驗。",
+          "description": "愛丁堡的 The Balmoral 是 Rocco Forte Hotels 的首間飯店。羅科福特酒店以歐洲城市地標及度假旅宿為重要住宿特色，旗下包括倫敦布朗酒店與西西里島歷史建築改建旅宿。品牌透過個別飯店的文化背景、空間設計及身心休養服務，呈現有別於標準化連鎖的奢華住宿體驗。",
           "source": "https://www.roccofortehotels.com/forte-family/the-rocco-forte-hotels-story/",
           "aliases": [],
           "countryCode": "GB",
@@ -8691,11 +8804,24 @@
       ],
       "history": [
         {
+          "year": 1996,
+          "date": "1996-11-14",
+          "type": "founding",
+          "description": "日後成為 Rocco Forte Hotels Limited 的公司在英格蘭註冊，隔年改以 Sir Rocco Forte & Family PLC 為名。",
+          "source": "https://find-and-update.company-information.service.gov.uk/company/03277921"
+        },
+        {
           "year": 2023,
           "date": "2023-12-04",
           "type": "investment_agreement",
-          "description": "沙烏地阿拉伯公共投資基金 PIF 宣布簽署取得重大少數股權的協議；此紀錄為簽約公告，非交割確認。",
+          "description": "PIF 與集團簽署協議，計畫取得重要少數股權。",
           "source": "https://press.roccofortehotels.com/pif-enters-into-definitive-agreement-to-acquire-significant-minority-stake-in-rocco-forte-hotels/?lang=en"
+        },
+        {
+          "year": 2024,
+          "type": "investment",
+          "description": "1 月完成 PIF 少數股權交易。義大利投資者 CDPE Investimenti 全數出售持股，Forte 家族保留多數股權與控制權。",
+          "source": "https://find-and-update.company-information.service.gov.uk/company/03277921/filing-history/MzQzMjU1ODQ3NGFkaXF6a2N4/document#page=5"
         }
       ]
     },
@@ -9843,7 +9969,7 @@
       "zh": "",
       "country": "南韓",
       "countryCode": "KR",
-      "description": "新羅酒店株式會社於1973年成立，為韓國三星集團關係企業。公司以飯店營運為基礎，延伸至免稅零售、旅遊、運動及休閒服務，形成旅宿與旅遊零售並行的企業架構。新羅名稱源自韓國歷史上的新羅王朝，住宿產品以韓國傳統美學結合現代服務為設計方向。The Shilla 著重奢華住宿，Shilla Stay 則提供高端商務及城市住宿，例如2020年開幕的三成店。兩者服務不同旅客需求，不應將所有新羅旗下住宿均列為奢華酒店。免稅商店與其他休閒事業亦須與住宿品牌分開統計，三星集團關係企業身分不代表個別物業皆由三星直接持有。",
+      "description": "新羅酒店株式會社於 1973 年成立，為三星集團關係企業。首爾新羅酒店承襲三星首任會長李秉喆的構想，於 1979 年 3 月開幕，以新羅王朝命名。集團從住宿業拓展至免稅零售、旅遊與休閒。旗下 The Shilla 以韓國傳統美學與奢華服務為特色，Shilla Stay 則以商務及城市住宿為主。",
       "source": "https://www.shillahotels.com/en/shillahotels/hub/about/shilla.do",
       "brands": [
         {
@@ -9956,12 +10082,19 @@
       ],
       "history": [
         {
+          "year": 1973,
+          "type": "founding",
+          "description": "新羅酒店株式會社成立，成為三星集團的旅宿事業公司。",
+          "source": "https://www.shillahotels.com/en/shillahotels/hub/about/shilla.do"
+        },
+        {
           "year": 1979,
           "type": "brand_launch",
-          "description": "首爾新羅酒店於3月8日開幕。",
+          "description": "首爾新羅酒店於 3 月 8 日開幕，實現三星首任會長李秉喆籌設代表韓國的飯店之構想。",
           "source": "https://www.shillahotels.com/en/theshilla/seoul/introduction/about.do"
         }
-      ]
+      ],
+      "heritageSource": "https://www.shillahotels.com/ko/shillahotels/hub/about/shilla.do"
     },
     {
       "id": "LHI-GRP-00045",
@@ -11211,12 +11344,12 @@
     },
     {
       "id": "LHI-GRP-00059",
-      "name": "GHM",
-      "zh": "",
+      "name": "Chedi Hospitality",
+      "zh": "澈笛酒店集團",
       "country": "創立國家待確認",
       "countryCode": "",
-      "description": "General Hotel Management（GHM）由 Adrian Zecha 與 Hans R. Jenni 於 1992 年共同創立，1993年以馬來西亞 The Datai Langkawi 開啟酒店營運歷程，1995年於普吉島推出 The Chedi。集團將亞洲待客文化與各地建築及自然環境結合，歷史營運版圖延伸至美洲及中東。2022年成立三十週年之際，官方以卡達 The Chedi Katara 的開幕作為發展里程碑。The Chedi 是其代表性住宿品牌；過往曾營運的飯店不必然仍屬現行管理組合，歷史管理關係亦不代表物業所有權。",
-      "source": "https://www.ghmhotels.com/en/ghm30/",
+      "description": "Adrian Zecha 與 Hans R. Jenni 於 1992 年共同創立 General Hotel Management（GHM）。1993 年，集團從馬來西亞蘭卡威的 The Datai 展開飯店營運，兩年後在普吉島推出 The Chedi。2025 年，集團改以 Chedi Hospitality 對外營運，並公布 Serai 的發展計畫。2026 年再推出小型精品飯店品牌 Chedi Origins，首館選在摩洛哥索維拉。",
+      "source": "https://chedihospitality.com/",
       "brands": [
         {
           "id": "LHI-BRD-00019",
@@ -11224,9 +11357,12 @@
           "tier": "奢華（飯店及度假村）",
           "category": "luxury",
           "originalSegment": "Understated luxury",
-          "description": "澈笛品牌於一九九五年以普吉島首間飯店建立住宿識別，強調寧靜環境與亞洲設計理念，並依不同目的地的文化與自然條件呈現各館特色。品牌其後拓展至亞洲以外市場，延續相對私密的高端住宿體驗。",
-          "source": "https://www.ghmhotels.com/en/about-ghm/company-profile/",
-          "aliases": [],
+          "description": "澈笛於 1995 年以普吉島首館建立品牌，從泰國海岸延伸至阿曼首都馬斯喀特與瑞士安德馬特。各館以安靜的庭院、建築與周遭景觀營造私密的度假空間，並把當地的文化和飲食帶入住客體驗。",
+          "source": "https://www.chedihotels.com/",
+          "aliases": [
+            "The Chedi",
+            "澈笛"
+          ],
           "countryCode": null,
           "categoryBasis": "CoStar STR 2026年2月品牌級距；官方定位及住宿型態分開記錄，非飯店星級。",
           "country": "創立國家待確認",
@@ -11243,12 +11379,58 @@
           ],
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryCheckedAt": "2026-12-14",
-          "positioningNote": "STR The Chedi / Chedi Hospitality；舊GHM連結不可直接取得，現行品牌官網可查；集團更名及沿革另行核對。；官方明稱品牌低調奢華；現行企業名稱Chedi Hospitality及2026-12-13新品牌Chedi Origins另案核對。",
+          "positioningNote": "採用 Chedi Hospitality 公布的品牌名稱。",
           "officialSegmentSource": "https://chedihospitality.com/chedi-hospitality-appoints-tristan-delmas-as-general-manager-of-chedi-wadi-safar/",
           "officialSegmentCheckedAt": "2026-12-14",
           "debutCode": "TH",
           "debutCountry": "泰國",
-          "heritageSource": "https://www.ghmhotels.com/en/ghm30/"
+          "heritageSource": "https://chedihospitality.com/about/"
+        },
+        {
+          "id": "LHI-BRD-00415",
+          "name": "Chedi Origins",
+          "tier": "奢華（精品飯店）",
+          "category": "luxury",
+          "originalSegment": "Boutique luxury",
+          "description": "澈笛酒店集團在 2026 年公布的精品品牌，選址看重自然景觀與地方文化。飯店規模小，強調像私人宅邸一樣的住宿氛圍，讓服務團隊有時間了解每位旅客的喜好。首個計畫位於摩洛哥索維拉。",
+          "source": "https://chedihospitality.com/chedi-hospitality-debuts-in-morocco-with-signing-of-two-hotels-in-essaouira-on-the-atlantic-coast/",
+          "aliases": [],
+          "countryCode": null,
+          "country": "創立國家待確認",
+          "marketPosition": "Luxury",
+          "accommodationType": "精品飯店",
+          "positioningSource": "https://chedihospitality.com/chedi-hospitality-debuts-in-morocco-with-signing-of-two-hotels-in-essaouira-on-the-atlantic-coast/",
+          "categorySource": "https://chedihospitality.com/chedi-hospitality-debuts-in-morocco-with-signing-of-two-hotels-in-essaouira-on-the-atlantic-coast/",
+          "categoryCheckedAt": "2026-12-21",
+          "officialSegmentSource": "https://chedihospitality.com/chedi-hospitality-debuts-in-morocco-with-signing-of-two-hotels-in-essaouira-on-the-atlantic-coast/",
+          "officialSegmentCheckedAt": "2026-12-21",
+          "heritageSource": "https://chedihospitality.com/",
+          "editorialMarketTier": "Luxury",
+          "editorialMarketEvidence": "集團於索維拉雙館公告中說明兩館的低調奢華定位。"
+        },
+        {
+          "id": "LHI-BRD-00416",
+          "name": "Serai",
+          "tier": "奢華（生活風格度假旅宿）",
+          "category": "luxury",
+          "originalSegment": "Luxury",
+          "description": "澈笛酒店集團於 2025 年公布 Serai 的發展方向，將地方傳統融入娛樂、運動及身心健康活動。品牌以能讓旅客一起參與的體驗為重心，也保留適合獨處休息的空間，規劃中的據點包括上海及雲南景邁。",
+          "source": "https://chedihospitality.com/",
+          "aliases": [
+            "The Serai",
+            "獅籟"
+          ],
+          "countryCode": null,
+          "country": "創立國家待確認",
+          "marketPosition": "Luxury",
+          "accommodationType": "生活風格度假旅宿",
+          "positioningSource": "https://chedihospitality.com/",
+          "categorySource": "https://chedihospitality.com/",
+          "categoryCheckedAt": "2026-12-21",
+          "officialSegmentSource": "https://chedihospitality.com/",
+          "officialSegmentCheckedAt": "2026-12-21",
+          "heritageSource": "https://chedihospitality.com/a-new-era-ghm-reveals-the-evolution-of-the-groupunder-the-leadership-of-ceo-stephan-schupbach/",
+          "officialMarketSegment": "Luxury"
         }
       ],
       "history": [
@@ -11259,13 +11441,43 @@
           "source": "https://www.ghmhotels.com/wp-content/uploads/ghm_no11.pdf#page=3"
         },
         {
+          "year": 1993,
+          "type": "brand_launch",
+          "description": "首間經營的飯店 The Datai Langkawi 在馬來西亞開幕。",
+          "source": "https://www.ghmhotels.com/en/ghm30/"
+        },
+        {
           "year": 1995,
           "type": "brand_launch",
           "description": "普吉島首間 The Chedi 開幕，開啟 GHM 的澈笛品牌。",
           "source": "https://www.ghmhotels.com/en/ghm30/"
+        },
+        {
+          "year": 2003,
+          "type": "expansion",
+          "description": "Chedi Muscat 在阿曼開幕，成為品牌在中東的第一間飯店。",
+          "source": "https://chedihospitality.com/about/"
+        },
+        {
+          "year": 2025,
+          "date": "2025-03-20",
+          "type": "rebranding",
+          "description": "GHM 公布新的集團名稱 Chedi Hospitality，同時宣布發展 Serai 品牌。",
+          "source": "https://chedihospitality.com/a-new-era-ghm-reveals-the-evolution-of-the-groupunder-the-leadership-of-ceo-stephan-schupbach/"
+        },
+        {
+          "year": 2026,
+          "type": "brand_launch",
+          "description": "推出 Chedi Origins，簽下摩洛哥首館，預計於 2027 年迎賓。",
+          "source": "https://chedihospitality.com/chedi-hospitality-debuts-in-morocco-with-signing-of-two-hotels-in-essaouira-on-the-atlantic-coast/"
         }
       ],
-      "heritageSource": "https://ttgasia.2017.ttgasia.com/wp-content/uploads/sites/2/2018/05/ASEAN50TH_TTGAsia.pdf#page=27"
+      "heritageSource": "https://ttgasia.2017.ttgasia.com/wp-content/uploads/sites/2/2018/05/ASEAN50TH_TTGAsia.pdf#page=27",
+      "aliases": [
+        "GHM",
+        "General Hotel Management",
+        "吉合睦"
+      ]
     },
     {
       "id": "LHI-GRP-00060",
@@ -13721,7 +13933,7 @@
       "zh": "晶華國際酒店集團",
       "country": "台灣",
       "countryCode": "TW",
-      "description": "晶華國際酒店集團的前身中安觀光企業於 1976 年成立，籌建台北麗晶酒店。飯店在 1990 年開幕，1994 年改用台北晶華酒店的中文名稱。集團從台灣發展出晶英酒店、捷絲旅與晶泉丰旅，也曾取得麗晶的全球經營權。2018 年與洲際酒店集團合作後，晶華保有台灣的品牌權利，持續經營台北晶華酒店。",
+      "description": "1976 年，潘孝銳與共同出資人創立中安觀光企業，籌建台北麗晶酒店。1990 年飯店開幕，1994 年中文名稱改為台北晶華酒店。晶華後來發展出晶英酒店、捷絲旅與晶泉丰旅，並曾取得麗晶全球經營權。2018 年與洲際酒店集團合作後，晶華保有台灣的品牌權利，持續經營台北晶華酒店。",
       "source": "https://esg.silkshotelgroup.com/uploads/files/shares/2025/2025_Preface.pdf#page=5",
       "brands": [
         {
@@ -13886,8 +14098,9 @@
         {
           "year": 1976,
           "type": "founding",
-          "description": "中安觀光企業成立，開始籌建飯店。",
-          "source": "https://www.silkshotelgroup.com/backstage/upload/report/20191004-26caadcebc06f99f600a2dbdaf1603dc.pdf#page=4"
+          "description": "潘孝銳與共同出資人成立中安觀光企業，開始籌建台北麗晶酒店。",
+          "source": "https://www.silkshotelgroup.com/backstage/upload/report/20200930-05c7b9e120e2e61659f438e7af73f572.pdf#page=4",
+          "date": "1976-07-07"
         },
         {
           "year": 1990,
@@ -13966,7 +14179,7 @@
       "zh": "鄉林集團",
       "country": "台灣",
       "countryCode": "TW",
-      "description": "鄉林從建築開發走進飯店經營，1998 年接手日月潭涵碧樓後，邀請建築師 Kerry Hill 重新設計。新館用低矮量體、長廊與水面延伸湖景。集團後來將這套以自然景觀為出發點的設計帶到青島，在海岸地形中保留岩石和開闊視野。",
+      "description": "鄉林建設創辦人賴正鎰在彰化推出第一個建案後，於 1990 年成立鄉林建設。1998 年接手日月潭涵碧樓，邀請建築師 Kerry Hill 重新設計。新館透過低矮的建築、長廊與水面延伸湖景。集團後來也在青島的度假飯店保留海岸岩石和開闊視野。",
       "source": "https://shininggroup.com/about_shining_group",
       "brands": [
         {
@@ -14013,6 +14226,13 @@
       ],
       "history": [
         {
+          "year": 1990,
+          "date": "1990-05-29",
+          "type": "founding",
+          "description": "賴正鎰於 1980 年推出首個建案，十年後成立鄉林建設事業股份有限公司。",
+          "source": "https://shininggroup.com/wp-content/uploads/2023/02/Shining-Financial_Annual_Reports-TC-2021.pdf#page=9"
+        },
+        {
           "year": 1998,
           "type": "acquisition",
           "description": "鄉林接手日月潭涵碧樓，展開重建。",
@@ -14035,7 +14255,8 @@
         "鄉林建設",
         "涵碧樓酒店集團",
         "The Lalu Hotels and Resorts"
-      ]
+      ],
+      "heritageSource": "https://www.thelalu.com.tw/zh-tw/About/%E7%B4%B0%E8%AA%AA%E6%B6%B5%E7%A2%A7%E6%A8%93"
     },
     {
       "id": "LHI-GRP-00080",
@@ -14043,7 +14264,7 @@
       "zh": "承億集團",
       "country": "台灣",
       "countryCode": "TW",
-      "description": "承億從嘉義的建設事業跨入旅宿，先在不同城市開設以地方故事為主題的設計旅店，再把圖書館、餐飲與婚宴帶進高雄的城市度假酒店。近年另以少量獨棟 Villa 發展景觀度假住宿，旗下也有供背包客按床位入住的青年旅館。",
+      "description": "戴俊郎創辦的承億集團從嘉義的建設事業跨入旅宿。2011 年推出承億文旅，以各地的生活文化為設計主題，並將旅店公共空間開放給藝術家展出作品。集團後來在高雄經營結合圖書館、餐飲與婚宴的城市度假酒店，另以「曇」發展小型獨棟別墅。",
       "source": "https://hotelday.com.tw/%E6%89%BF%E5%84%84%E9%85%92%E5%BA%97%E6%94%9C%E6%89%8B%E9%81%A0%E6%9D%B1sogo%E6%8F%92%E6%97%97%E6%96%B0%E7%AB%B9-2027%E5%B9%B4q4%E8%A9%A6%E7%87%9F%E9%81%8B/",
       "brands": [
         {
@@ -14215,6 +14436,12 @@
           "type": "brand_launch",
           "description": "高雄承億酒店開幕，推出城市度假型的飯店品牌。",
           "source": "https://hotelday.com.tw/%E5%B7%A5%E5%95%86%E6%99%82%E5%A0%B1%EF%BD%9C%E6%89%BF%E5%84%84%E9%85%92%E5%BA%97-%E5%8F%B0%E5%BC%8F%E6%9C%8D%E5%8B%99x%E6%96%87%E5%8C%96%E7%BE%8E%E5%AD%B8-%E6%8F%90%E4%BE%9B%E4%BA%94%E6%98%9F/"
+        },
+        {
+          "year": 2026,
+          "type": "leadership",
+          "description": "創辦人戴俊郎辭世後，戴淑玲接任集團董事長，延續以飯店作為藝術展演空間的經營方向。",
+          "source": "https://money.udn.com/money/amp/story/5612/9505240"
         }
       ],
       "aliases": [
@@ -14230,7 +14457,7 @@
       "zh": "雲朗觀光集團",
       "country": "台灣",
       "countryCode": "TW",
-      "description": "雲朗觀光的台灣旅宿事業涵蓋都會精品、湖畔溫泉、商務觀光與輕旅行。集團在台北把藝術品導覽融入住宿，在日月潭則用湖景、溫泉與生態活動安排度假體驗。2013 年起進入義大利，透過修復歷史建築經營飯店與莊園。餐飲婚宴與場域合作另有專門系列。",
+      "description": "雲朗觀光前身為中信觀光開發。2008 年，張安平擔任董事長，集團改以雲朗之名經營，陸續推出君品、雲品與兆品。台北君品將藝術導覽融入住宿，日月潭雲品以湖景和溫泉為特色。2013 年起，集團進入義大利，透過修復歷史建築經營飯店與莊園。",
       "source": "https://www.ldchotels.com/ldc-tw/pages/3",
       "brands": [
         {
@@ -14424,9 +14651,9 @@
       "history": [
         {
           "year": 2008,
-          "type": "founding",
-          "description": "雲朗觀光展開多品牌旅宿經營。",
-          "source": "https://www.ldchotels.com/ldc-tw/pages/3"
+          "type": "rebranding",
+          "description": "中信觀光開發更名為雲朗觀光，由張安平擔任董事長，公布君品、雲品及兆品的品牌計畫。",
+          "source": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000110648_ZMI5DGMJ5KFELM7R1UFX2"
         },
         {
           "year": 2012,
@@ -14457,7 +14684,8 @@
         "雲朗集團",
         "雲朗觀光股份有限公司",
         "雲品國際酒店",
-        "LDC Hotels and Resorts"
+        "LDC Hotels and Resorts",
+        "中信觀光開發"
       ],
       "subgroups": [
         {
@@ -14480,7 +14708,7 @@
       "zh": "老爺酒店集團",
       "country": "台灣",
       "countryCode": "TW",
-      "description": "老爺在 1977 年從台北中山北路起家，從城市商務旅館逐步走向溫泉度假與設計旅宿。集團在台灣以三個品牌服務不同旅客，既保留日式細緻接待，也讓各館發展自己的設計語彙。海外則有模里西斯、尼加拉瓜與帛琉等地的旅館投資。",
+      "description": "林清波於 1977 年創立老爺酒店集團，從台北中山北路起家，從城市商務旅館逐步走向溫泉度假與設計旅宿。集團在台灣以三個品牌服務不同旅客，既保留日式細緻接待，也讓各館發展自己的設計語彙。海外則有模里西斯、尼加拉瓜與帛琉等地的旅館投資。",
       "source": "https://www.hotelroyal.com.tw/zh-tw/hotels",
       "brands": [
         {
@@ -14603,7 +14831,7 @@
         {
           "year": 1977,
           "type": "founding",
-          "description": "金府大飯店在台北開幕，後來成為老爺會館台北南西。",
+          "description": "林清波創立老爺酒店集團，首間金府大飯店日後成為老爺會館台北南西。",
           "source": "https://www.hotelroyal.com.tw/zh-tw/about/Intro"
         },
         {
@@ -14650,7 +14878,7 @@
       "zh": "寒舍集團",
       "country": "台灣",
       "countryCode": "TW",
-      "description": "寒舍從經營國際品牌飯店累積經驗，將藝術收藏、室內設計與餐飲帶進旅宿空間。旗下自創品牌分別從宜蘭的溫泉度假與台北的街區生活出發。集團在台北另有與萬豪、希爾頓旗下品牌合作的據點，旅客可依各館加入的體系辨識會員服務。",
+      "description": "蔡辰洋於 1986 年創立寒舍，早期經營古董文物、當代藝術與花藝設計。2002 年，寒舍接手原來來飯店，跨入國際品牌飯店經營，將藝術收藏帶進公共空間。自有品牌則分別從宜蘭的溫泉度假與台北的街區生活出發。",
       "source": "https://www.mhh-group.com/websev?cat=5&id=12&lang=zh-tw",
       "brands": [
         {
@@ -14731,6 +14959,12 @@
       ],
       "history": [
         {
+          "year": 1986,
+          "type": "founding",
+          "description": "蔡辰洋創立寒舍集團，早期業務涵蓋古董文物、藝術及設計。",
+          "source": "https://www.cna.com.tw/news/afe/201806270358.aspx"
+        },
+        {
           "year": 2002,
           "type": "integration",
           "description": "寒舍接手原來來飯店，改以台北喜來登大飯店營運。",
@@ -14786,7 +15020,8 @@
           "source": "https://www.hilton.com/en/locations/taiwan/boutique/curio-collection/",
           "countryCode": null
         }
-      ]
+      ],
+      "heritageSource": "https://www.humblehousehotels.com/files/annc_1396977250upctr2.pdf#page=2"
     },
     {
       "id": "LHI-GRP-00084",
@@ -14794,7 +15029,7 @@
       "zh": "華泰大飯店集團",
       "country": "台灣",
       "countryCode": "TW",
-      "description": "華泰從 1972 年的台北華泰大飯店起步，後來將旅宿事業延伸至公寓式住宿、都市設計酒店與國家公園中的度假旅館。三個住宿品牌各有鮮明的空間特色，從適合長住的自炊設備到山海步道的生態體驗，回應不同旅行方式。集團也經營餐飲、零售與物業管理。",
+      "description": "創辦人陳天貴從家族鐵工廠起步，在 1972 年開設台北華泰大飯店。華泰後來將旅宿事業延伸至公寓式住宿、都市設計酒店與國家公園中的度假旅館。三個住宿品牌各有鮮明的空間特色，從適合長住的自炊設備到山海步道的生態體驗，回應不同旅行方式。集團也經營餐飲、零售與物業管理。",
       "source": "https://ghg.com.tw/",
       "brands": [
         {
@@ -14911,8 +15146,8 @@
         {
           "year": 1972,
           "type": "founding",
-          "description": "創辦人從鐵工廠起家，在台北創設華泰大飯店。",
-          "source": "https://ghg.com.tw/"
+          "description": "陳天貴運用自家鐵工廠的技術與資源，在台北創設華泰大飯店。",
+          "source": "https://www.tw-ren.com/renaissance/1110"
         },
         {
           "year": 2015,
@@ -14946,7 +15181,7 @@
       "zh": "漢來飯店事業群",
       "country": "台灣",
       "countryCode": "TW",
-      "description": "漢來從高雄港灣的城市飯店出發，整合客房、餐飲與宴會服務，並在高雄館內發展自助入住的社交旅店。台北據點位於南港經貿園區，服務會展與城市旅行客群。度假版圖則延伸至日月潭，漢來日月行館以全館湖景、客房溫泉與遊湖行程為特色。",
+      "description": "高雄漢來大飯店於 1995 年與漢神百貨一同開幕。創辦人蔡辰男與侯西峰早期共同投資，1996 年侯西峰接手經營。集團日後在高雄館內發展自助入住的社交旅店，台北據點則服務南港的會展與城市旅行客群，並以漢來日月行館拓展湖畔溫泉度假市場。",
       "source": "https://taipei.grand-hilai.com.tw/about/info/",
       "brands": [
         {
@@ -15039,6 +15274,12 @@
           "source": "https://www.grand-hilai.com/"
         },
         {
+          "year": 1996,
+          "type": "investment",
+          "description": "蔡辰男將所持的漢來飯店與漢神百貨大部分股權轉讓給原股東侯西峰。",
+          "source": "https://www.businessweekly.com.tw/archive/article?strid=2936"
+        },
+        {
           "year": 2018,
           "type": "brand_launch",
           "description": "推出漢來逸居，導入自助入住和共享交誼空間。",
@@ -15065,7 +15306,8 @@
         "Grand Hi-Lai",
         "Hilai Hotel Group",
         "Grand Hilai Sun Moon Lake"
-      ]
+      ],
+      "heritageSource": "https://www.kycc.com.tw/tw/about/related"
     },
     {
       "id": "LHI-GRP-00086",
@@ -15890,5 +16132,5 @@
       "country": "創立國家待確認"
     }
   ],
-  "heritageUpdated": "2026-12-18"
+  "heritageUpdated": "2026-12-21"
 }

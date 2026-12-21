@@ -255,6 +255,30 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    assert.equal(await page.locator('.opening-type').count(),0);
    await overflow();
  });
+ await check('new openings, mixed inventory and saved names',async()=>{
+   await page.locator('#resetFilters').click();
+   await page.locator('#nav a[data-region=overview]').click();
+   await page.locator('#global').check();
+   await expectCount(data.length);
+   const q=page.locator('#q');
+   await q.fill('Essaouira');
+   await expectCount(2);
+   assert((await page.locator('.hotel-opening').allTextContents()).some(s=>s.includes('33 間套房')));
+   await overflow();
+   await q.fill('SO/ Jeddah');
+   await expectCount(1);
+   assert((await page.locator('.hotel-opening').innerText()).includes('136 間客房與套房'));
+   await page.locator('.hotel-detail summary').click();
+   assert((await page.locator('.hotel-detail').innerText()).includes('11 戶三房公寓'));
+   await q.fill('Elatos Mountain Escape');
+   await expectCount(1);
+   assert((await page.locator('.hotel-card h3').innerText()).includes('Elatos Mountain Resort'));
+   assert.equal(await page.locator('.opening-type').innerText(),'改裝重開');
+   await q.fill('布達拉宮');
+   await expectCount(1);
+   assert.equal(await page.locator('.hotel-card h3').innerText(),'The Mora Lhasa');
+   await overflow();
+ });
  await check('brand guide navigation and disclosures',async()=>{await page.locator('#guideLink').click();await page.waitForURL(/brands\.html/);await page.locator('.group-expand').first().waitFor();assert.equal(await page.locator('.group-expand').count(),brandData.groups.length);await page.screenshot({path:'browser-results/'+name+'-brands.png',fullPage:false,scale:'css'});const str=page.locator('#strGuide');assert(!(await str.evaluate(e=>e.open)));await str.locator('summary').click();assert(await str.evaluate(e=>e.open));assert.equal(await str.locator('dt').count(),6);assert((await str.innerText()).includes('Smith Travel Research'));assert.equal(await str.getByRole('link',{name:'STR 官方 Chain Scales 分類表'}).getAttribute('href'),'https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales');await overflow();await str.locator('summary').scrollIntoViewIfNeeded();await page.screenshot({path:'browser-results/'+name+'-str-guide.png',fullPage:false,scale:'css'});await str.locator('summary').click();assert(!(await str.evaluate(e=>e.open)));const group=page.locator('.group-expand').filter({has:page.locator('.group-name',{hasText:/^Accor$/})});await group.locator(':scope > summary').click();if(name==='desktop'){const width=await group.evaluate(e=>({card:e.getBoundingClientRect().width,directory:e.parentElement.getBoundingClientRect().width}));assert(width.card>=width.directory-2,'Expanded group must span directory width');}await overflow();const cat=group.locator('.brand-category').first();await cat.locator(':scope > summary').click();await cat.locator('.brand-entry summary').first().click();assert(await cat.locator('.brand-entry').first().evaluate(e=>e.open));const card=cat.locator('.brand-entry').first();const labels=await card.locator('.brand-fact strong').allTextContents();const requiredLabels=['品牌發源地','集團品牌分類','品牌星等','市場級距參考','STR 房價級距'];assert(requiredLabels.every(label=>labels.includes(label)),'Public card must separate portfolio, stars, market and STR');assert(labels.every(label=>[...requiredLabels,'STR 適用範圍','首店所在地','首批據點','官方品牌定位'].includes(label)),'Internal research fields must not appear on public cards');await card.locator('summary').scrollIntoViewIfNeeded();await page.screenshot({path:'browser-results/'+name+'-brand-card.png',fullPage:false,scale:'css'});await group.locator('.corporate-panel summary').first().click();assert(await group.locator('.corporate-panel').first().evaluate(e=>e.open));await page.locator('#brandSearch').fill('Raffles');assert(await page.locator('.brand-category[open]').count()>0);await page.locator('#brandSearch').fill('');assert(await group.evaluate(e=>e.open));assert(await cat.evaluate(e=>e.open));await overflow();await cat.locator('.brand-entry summary').first().scrollIntoViewIfNeeded();await page.screenshot({path:'browser-results/'+name+'-brands-expanded.png',fullPage:false,scale:'css'});await cat.locator(':scope > summary').click();assert(!(await cat.evaluate(e=>e.open)));await cat.locator(':scope > summary').click();assert(await cat.evaluate(e=>e.open));await group.locator(':scope > summary').click();assert(!(await group.evaluate(e=>e.open)));await page.getByRole('link',{name:'飯店開幕情報',exact:true}).click();await page.locator('#nav').waitFor();});
  await check('legacy guide URL and runtime errors',async()=>{await page.goto(base+'?view=brands',{waitUntil:'domcontentloaded'});await page.waitForURL(/brands\.html/);await page.locator('.group-expand').first().waitFor();assert.deepEqual(errors,[]);});
  await check('brand guide update date',async()=>{
@@ -264,6 +288,21 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    assert(await label.isVisible());
    assert.equal(await label.innerText(),'Last updated · '+dates.at(-1).replaceAll('-','.'));
    await overflow();
+ });
+ await check('legacy group alias, founder lookup and new collections',async()=>{
+   const q=page.locator('#brandSearch');
+   await q.fill('GHM');
+   const chedi=page.locator('.group-expand').filter({has:page.locator('.group-name',{hasText:'Chedi Hospitality'})});
+   assert.equal(await chedi.count(),1);
+   assert.deepEqual((await chedi.locator('.brand-name').allTextContents()).sort(),['Chedi','Chedi Origins','Serai']);
+   await chedi.locator('.corporate-panel summary').first().click();
+   assert((await chedi.locator('.corporate-timeline').innerText()).includes('2025-03-20'));
+   await overflow();
+   await q.fill('潘孝銳');
+   assert((await page.locator('.group-name').allTextContents()).includes('Silks Hotel Group'));
+   await q.fill('蔡辰洋');
+   assert((await page.locator('.group-name').allTextContents()).includes('My Humble House Group'));
+   await q.fill('');
  });
  await check('brand and group country filters',async()=>{
    const scope=page.locator('#countryScope'),country=page.locator('#countryFilter');
