@@ -47,6 +47,11 @@ a{text-underline-offset:3px}
 .arrow::before{content:"";width:9px;height:9px;border-bottom:1.6px solid;border-right:1.6px solid;transform:translateY(-3px) rotate(45deg)}
 .program[open] .arrow::before{transform:translateY(3px) rotate(225deg)}
 .detail{padding:20px 24px}
+.art-story{padding:9px 14px 12px;margin:0 0 16px;background:#faf8f2;border-inline-start:2px solid #c6a56b;border-radius:0 6px 6px 0}
+.art-heading,.art-credits{display:flex;align-items:center;gap:0 14px;flex-wrap:wrap}
+.art-heading{justify-content:space-between;color:#745325;font-size:15px;line-height:1.65}
+.art-credits a{padding:6px 0;font-size:13px;color:var(--pine);white-space:nowrap}
+.art-story p{margin:3px 0 0;line-height:1.75;font-size:14px;color:#364f44;text-wrap:pretty;overflow-wrap:anywhere}
 .intro,.footnote,.brand-scope,.sources{color:var(--muted);font-size:14px;line-height:1.6}
 .choose{gap:12px;margin:10px 0 16px;font-size:14px}
 .choose select{min-width:0;max-width:100%;color:var(--pine);font-weight:600}.choose .select-wrap{max-width:60%}

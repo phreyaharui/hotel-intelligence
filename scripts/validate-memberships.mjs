@@ -5,6 +5,7 @@ const read = name => readFileSync(name, 'utf8');
 const plans = JSON.parse(read('data/memberships.json'));
 const groupIds = new Set(JSON.parse(read('data/brands.json')).groups.map(g=>g.id));
 const ids = new Set();
+const designs = new Set();
 const uniqueGroups = new Set();
 const text = x => typeof x==='string' && x.trim().length>0;
 let tiers=0, references=0;
@@ -12,6 +13,14 @@ assert.ok(plans.length>1,'Need two plans for comparison');
 for (const p of plans) {
   assert(/^[a-z][a-z0-9-]*$/.test(p.id) && !ids.has(p.id),'Bad or duplicated ID '+p.id);
   ids.add(p.id);
+  const art=p.artwork;
+  assert(art && text(art.title) && text(art.story) && !designs.has(art.title),p.id+' card story');
+  designs.add(art.title);
+  assert(Array.isArray(art.urls) && art.urls.length>0 && art.urls.length<=2,p.id+' story sources');
+  for (const href of art.urls){
+    const url=new URL(href);
+    assert(url.protocol==='https:' && !url.username && !url.password && !url.port,p.id+' story source');
+  }
   assert(['集團會員','付費會籍','聯盟會員'].includes(p.kind),'Unknown type '+p.id);
   assert([p.name,p.owner,p.summary,p.period,...p.notes,...p.brands,...p.aliases].every(text),p.id);
   assert(p.brands.length && p.notes.length && p.sources.length,p.id);
@@ -41,4 +50,4 @@ for (const name of ['index.html','brands.html','memberships.html']) {
   assert.equal((nav.match(/href="memberships.html"/g)||[]).length,1,name);
   assert(nav.includes('brands.html') && (nav.includes('index.html')||nav.includes('./?v=')),name);
 }
-console.log({plans:plans.length,tiers,linkedGroups:uniqueGroups.size,references});
+console.log({plans:plans.length,designs:designs.size,tiers,linkedGroups:uniqueGroups.size,references});

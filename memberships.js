@@ -42,30 +42,30 @@
   }
   // Original linework for the guide. There are no account or authentication fields.
   const editions={
-    bonvoy:['MARRIOTT','BONVOY','342e31','140f16','d7ad83','spire',1],
-    honors:['Hilton','HONORS','144d86','051938','9edbf8','facet',2],
-    hyatt:['WORLD OF','HYATT','225454','092532','ecd39b','ridge',1],
-    ihg:['IHG','ONE REWARDS','974124','391716','ffc890','arcade',2],
-    accor:['ALL','ACCOR','343762','10142d','dbc5ff','paris',1],
-    'shangri-la':['Shangri-La','C I R C L E','1c5f55','072725','e9c984','mist',2],
-    'one-harmony':['One Harmony','OKURA  •  NIKKO','474966','111426','d8c9ed','wave',2],
-    mgh:['MGH','REWARDS CLUB','245d60','0a292d','b6e3d4','leaf',1],
-    seibu:['SEIBU PRINCE','GLOBAL REWARDS','3d4b82','10244f','c0d7fc','origami',1],
-    tokyu:['COMFORT','MEMBERS','743340','241022','f2b6aa','woven',1],
-    lotte:['LOTTE HOTEL','REWARDS','514757','24202d','ebd8bd','tower',1],
-    silks:['晶華會','晶華國際酒店集團','8b3735','30171c','f4d4a3','ribbon',2],
-    fans:['Fans of M.O.','MANDARIN ORIENTAL','403e3b','121212','ecc591','fan',2],
-    brilliant:['Brilliant','BY LANGHAM','963958','42182e','ffd0d0','porcelain',2],
-    radisson:['RADISSON','REWARDS','29485b','0c202d','bfdae1','loop',1],
-    jumeirah:['JUMEIRAH','ONE','196276','092335','ffe0a6','sail',2],
-    ambassador:['InterContinental','AMBASSADOR','765838','291d17','fddca6','lift',2],
-    discovery:['GHA','DISCOVERY','503864','24152e','edd0fa','globe',1],
-    leaders:['Leaders Club','LEADING HOTELS','742d37','2e0e17','f5d5a1','portico',2],
-    slh:['SLH','CLUB','205748','092e26','f3d194','room-key',2],
-    'i-prefer':['I Prefer','HOTEL REWARDS','4a4077','211a39','e1d6ff','quill',2],
-    shilla:['THE SHILLA','REWARDS','74503b','281a18','f4d9a3','pavilion',2],
-    taj:['TAJ','INNERCIRCLE – NEUPASS','43306a','19152e','e5b675','lotus',1],
-    'with-banyan':['withBanyan','BANYAN GROUP','48604b','182d28','d6e0b0','banyan',2]
+    bonvoy:['MARRIOTT','BONVOY','342e31','140f16','root-beer',1],
+    honors:['Hilton','HONORS','144d86','051938','clock',2],
+    hyatt:['WORLD OF','HYATT','225454','092532','atrium',1],
+    ihg:['IHG','ONE REWARDS','974124','391716','great-sign',2],
+    accor:['ALL','ACCOR','343762','10142d','pool',1],
+    'shangri-la':['Shangri-La','C I R C L E','1c5f55','072725','mist',2],
+    'one-harmony':['One Harmony','OKURA  •  NIKKO','474966','111426','lanterns',2],
+    mgh:['MGH','REWARDS CLUB','245d60','0a292d','leaf',1],
+    seibu:['SEIBU PRINCE','GLOBAL REWARDS','3d4b82','10244f','moon-bamboo',1],
+    tokyu:['COMFORT','MEMBERS','743340','241022','crossing',1],
+    lotte:['LOTTE HOTEL','REWARDS','514757','24202d','tower',1],
+    silks:['晶華會','晶華國際酒店集團','8b3735','30171c','azie',2],
+    fans:['Fans of M.O.','MANDARIN ORIENTAL','403e3b','121212','fan',2],
+    brilliant:['Brilliant','BY LANGHAM','963958','42182e','porcelain',2],
+    radisson:['RADISSON','REWARDS','29485b','0c202d','egg-chair',1],
+    jumeirah:['JUMEIRAH','ONE','196276','092335','sail',2],
+    ambassador:['InterContinental','AMBASSADOR','765838','291d17','airliner',2],
+    discovery:['GHA','DISCOVERY','503864','24152e','globe',1],
+    leaders:['Leaders Club','LEADING HOTELS','742d37','2e0e17','winter-garden',2],
+    slh:['SLH','CLUB','205748','092e26','room-key',2],
+    'i-prefer':['I Prefer','HOTEL REWARDS','4a4077','211a39','quill',2],
+    shilla:['THE SHILLA','REWARDS','74503b','281a18','pavilion',2],
+    taj:['TAJ','INNERCIRCLE – NEUPASS','43306a','19152e','harbour-dome',1],
+    'with-banyan':['withBanyan','BANYAN GROUP','48604b','182d28','banyan',2]
   };
   const ns='http://www.w3.org/2000/svg';
   const svgNode=(name,attrs={},parent)=>{
@@ -83,6 +83,265 @@
     const ray=(x,y,r,s,d,w=1,a=.83)=>path('M'+at(x,y,r,d)+'L'+at(x,y,s,d),w,a);
     const arch=(x,y,r,b=312)=>'M'+(x-r)+' '+b+'V'+y+'a'+r+' '+r+' 0 0 1 '+(2*r)+' 0V'+b;
     switch(kind){
+      case 'root-beer':{
+        // Nine facets in the glass recall the nine seats at Marriott's first stand.
+        path('M258 250H273M365 250H418M258 257H421M268 263H406M301 268H382',1.3,.78);
+        path('M378 116C409 96 450 103 450 148C450 188 417 214 374 219L375 200C411 192 433 172 433 148C433 122 413 116 379 137Z',2.1);
+        path('M382 121C416 99 445 116 445 148Q445 198 377 213M383 129C415 108 439 121 439 148Q439 193 377 205',1.25);
+        path('M245 88Q316 75 387 88L380 237C380 260 252 260 252 237Z',2.3,1,dark);
+        for(const y of [214,220,229,237])path('M252 '+y+'q64 26 128 0',1.65);
+        times(9,i=>{
+          const f=(i-4)/4,x=316+64*Math.sin(f*1.36),w=7-4*f*f,dy=11*(1-f*f);
+          path('M'+(x-w)+' '+(113+dy)+'q'+w+' -9 '+2*w+' 0l'+(-f*3)+' 93q'+(-w)+' 7 '+(-w*2)+' 0Z',1.25,.88);
+          path('M'+(x-w+2)+' '+(121+dy)+'l'+(-f*3)+' 81',1.1,.73);
+        });
+        path('M244 94Q316 114 389 94M245 99Q316 119 388 99',1.6);
+        path('M239 88C229 72 244 58 259 60C255 42 276 30 292 40C303 19 339 23 343 46C360 35 381 47 377 62C403 60 405 91 386 93C365 95 354 105 338 95C324 90 315 96 309 115C304 129 291 124 292 111C292 94 283 90 271 95Q249 101 239 88Z',2.2,1,dark);
+        path('M243 78Q246 64 262 66Q268 56 281 59M267 53Q274 38 293 47M298 48Q310 27 330 39M320 61Q340 65 344 54Q360 42 370 60M358 77Q367 67 386 70M280 79Q296 69 305 86',1.4);
+        for(const [x,y,r] of [[251,38,6],[264,26,3],[373,29,5],[397,49,4],[314,69,4],[272,73,2],[351,81,3],[257,83,2]])ellipse(x,y,r,r,.91);
+        break;
+      }
+      case 'clock':{
+        // Lobby clock, inspired by the Waldorf Astoria in New York.
+        const x=350;
+        path('M350 19V34M345 24H355M338 42Q350 17 362 42M329 47L336 39H364L371 47M306 63Q350 23 394 63',1.8);
+        path('M294 130L306 155H394L406 130M304 150H396M314 156V165H386V156M319 166Q318 189 300 200H400Q382 189 381 166Z',2);
+        times(9,i=>{
+          const dx=(i-4)*7;
+          path('M'+(x+dx)+' 166Q'+(x+dx)+' 185 '+(x+dx*1.46)+' 199',1.1);
+        });
+        for(const side of [-1,1]){
+          const base=g;
+          g=svgNode('g',{transform:'translate(350 0) scale('+side+' 1)'},base);
+          path('M29 51L68 70V126L43 148M46 54L72 66V132L47 146M60 56V45M55 49H65M67 132L75 139H42M72 88Q86 100 72 112',1.5);
+          path('M67 73Q42 49 32 70M66 123Q49 147 34 128M45 168C62 161 57 192 69 181Q69 192 49 194L36 167Z',1.5);
+          path('M49 207Q57 221 74 228V240L88 247V261L99 266V272H0M48 214Q49 228 64 231V239M44 223L42 231V239',1.9);
+          for(const y of [249,255,261,266])path('M0 '+y+'H'+(y===266?98:86),1);
+          g=base;
+        }
+        for(const r of [58,54,49,44,37])ellipse(x,100,r,r,1,dark);
+        times(60,i=>ray(x,100,i%5?45:39,48,i*6,i%5?.9:2.4,.97));
+        path('M320 83L350 100L374 73M335 114L351 100L324 87M366 81L369 83',2.5,1);
+        ellipse(x,100,4,4,1,foil);
+        for(const y of [206,211,240,244])path('M'+(y<220?294:276)+' '+y+'H'+(y<220?406:424),1.8);
+        times(7,i=>{ellipse(314+i*12,226,4,9,.96);ellipse(314+i*12,226,1.3,4,.83,foil)});
+        break;
+      }
+      case 'atrium':{
+        // Looking up between the balconies and glass lifts in Atlanta.
+        path('M218 319L318 18H386L486 319M191 319L311 18H393L513 319M316 25H388M312 36H392M308 49H396M304 64H400',1.4);
+        times(7,i=>path('M'+(322+i*10)+' 18L'+(309+i*14.4)+' 64',1.05));
+        for(const side of [-1,1]){
+          const base=g;
+          g=svgNode('g',{transform:'translate(352 0) scale('+side+' 1)'},base);
+          times(22,i=>{
+            const t=i/21,y=34+235*t**1.6,x=34+(y-18)*.332,h=1.4+6*t;
+            const dy=(t-.35)*93;
+            path('M'+x+' '+y+'l104 '+dy+'v'+h+'l-104 '+(-dy)+'Z',1.1,.95);
+            if(i>5)path('M'+(x+3)+' '+(y+h+2)+'l100 '+(dy*.97),.95,.6);
+          });
+          times(4,i=>path('M'+(41+i*18)+' 0L'+(143+i*30)+' 308',1.2,.71));
+          path('M4 66L11 311M13 66L41 311M20 66L61 311M26 66L78 311',1.25,.83);
+          const y=side>0?134:205,x=side>0?17:26;
+          g=svgNode('g',{transform:'translate('+x+' '+y+') scale('+(side>0?.76:1)+')'},g);
+          path('M-17 -23Q0 -42 17 -23L20 24Q0 45 -20 24Z',1.8,1,dark);
+          path('M-17 -22Q0 -5 17 -22M-17 -16Q0 0 17 -16M-19 15Q0 36 19 15M-19 20Q0 41 19 20M-12 -13L-13 20M-4 -8V24M5 -8V24M12 -13L13 20',1.4);
+          g=base;
+        }
+        break;
+      }
+      case 'great-sign':{
+        // Bulbs, star and a travelling arrow, without the Holiday Inn wordmark.
+        path('M286 281L303 74H326L332 281M298 281L311 77M322 77L324 281M278 281H342M286 273H332',2.1);
+        path('M254 108L434 90L427 177L254 168ZM260 113L428 97L421 170L260 163Z',1.7,.99,dark);
+        path('M282 177H445V229H282ZM288 183H439V223H288Z',1.8,1,dark);
+        // A hand-lettered invitation on the reader board.
+        path('M302 196C297 184 290 196 296 199Q303 202 310 192Q300 232 320 196Q316 229 334 191C338 184 325 195 337 202Q341 205 346 201C345 196 332 207 337 212Q342 216 351 204C371 178 352 188 350 207Q347 220 362 203C373 192 372 207 367 204C357 209 363 221 378 203C368 216 382 219 384 205C384 197 375 205 385 206Q391 207 396 201L391 214Q403 195 403 203L399 214Q413 194 410 205C405 221 424 203 421 201C416 197 408 217 423 212L431 207',1.8,1);
+        path('M320 219Q373 213 418 217',1,.76);
+        path('M302 78C424 46 492 83 448 136C432 156 376 154 326 150L330 164L254 142L328 115L325 130C455 146 481 56 302 78Z',2.3,1,dark);
+        path('M303 78C440 49 477 88 440 127Q421 145 321 140L322 155L270 141L320 123L319 130',1.25,.89);
+        times(15,i=>ellipse(284+i*10,141-(i/14)**6*12,1.9,1.9,.99,foil));
+        for(const [x,y] of [[431,124],[439,118],[446,109],[449,99],[448,89],[443,80],[434,74],[425,70]])ellipse(x,y,1.7,1.7,1,foil);
+        const star=(x,y,r)=>path(Array.from({length:16},(_,i)=>(i?'L':'M')+at(x,y,i%2?r*.24:i%4?r*.67:r,i*22.5)).join('')+'Z',1.8,1,dark);
+        star(312,61,43);star(312,61,25);
+        ellipse(312,61,4,4,1,foil);
+        break;
+      }
+      case 'pool':{
+        // A striped parasol, polished handrails and their reflections.
+        path('M367 48V35M367 109V178M373 108V178M220 177H483M216 183H482M394 171L385 164H355L346 171ZM226 194H480',1.6);
+        path('M243 104Q367 -8 481 104Q459 124 437 105Q405 125 368 105Q333 126 300 105Q272 125 243 104Z',2.2,1,dark);
+        for(let i=-5;i<=5;i++){
+          const x=367+i*22.5;
+          path('M367 48Q'+(367+i*15)+' 58 '+x+' 101',i%3===0?1.85:1.1);
+        }
+        path('M243 104Q307 94 368 102Q420 94 481 104M300 105Q321 51 367 48Q416 53 437 105',1.6);
+        for(const x of [275,340]){
+          path('M'+(x-19)+' 181v-26c0 -31 39 -31 39 6v68h-7v-68c0 -26 -25 -26 -25 -6v26Z',1.7,1,dark);
+          ellipse(x-15.5,181,8,2,.84);
+        }
+        for(const y of [201,216])path('M295 '+y+'h58v4h-58z',1.35);
+        times(8,i=>{
+          const y=235+i*6;
+          path('M'+(216+7*(i%3))+' '+y+'q15 -5 30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0',i%3?1:1.55,.95-i*.08);
+        });
+        path('M235 214h23m16 15h40m22 0h39m19 -23h70m-94 12h41m13 0h34',1.3);
+        break;
+      }
+      case 'lanterns':{
+        // Five strings of faceted lights in the lobby of The Okura Tokyo.
+        const base=g;
+        for(const [x,bottom,s] of [[249,129,.58],[454,161,.59],[289,219,.75],[410,236,.78],[349,276,1]]){
+          g=svgNode('g',{transform:'translate('+x+' '+bottom+') scale('+s+')'},base);
+          path('M-2 -450V-214M2 -450V-214M-6 -213H6V-206H-6Z',1.45);
+          times(5,i=>{
+            const chain=g;
+            g=svgNode('g',{transform:'translate(0 '+(-187+41*i)+')'},g);
+            path('M-9 -20H9L22 -7V8L9 20H-9L-22 8V-7ZM-22 -7L-11 -4L0 -13L11 -4L22 -7M-11 -4L-7 10H7L11 -4M-7 10L-22 8M7 10L22 8M0 -13L-9 -20M0 -13L9 -20M-7 10L-9 20M7 10L9 20',1.6,1);
+            path('M0 -9L7 -3L4 6H-4L-7 -3Z',1,.54,foil);
+            path('M-17 -9L-10 -16M-14 -8L-8 -14M17 1L15 6M20 -3L18 6',1.1,.86);
+            g=chain;
+          });
+          path('M-7 -3H7V1H-7ZM0 1V7',1.65);
+        }
+        break;
+      }
+      case 'moon-bamboo':{
+        // A waning moon above bamboo illuminations in Takanawa.
+        path('M352 26C274 44 287 142 367 140C339 160 295 149 275 119C244 72 285 16 352 26Z',2.1,1);
+        path('M333 28C273 44 272 130 348 144M322 29C264 48 268 126 336 147M308 31C260 56 266 119 318 145',1.1,.89);
+        path('M371 172Q392 81 459 37M401 95Q423 65 445 73M403 97Q399 73 413 45M382 134Q410 98 446 103',1.5,.97);
+        for(const [x,y,angle,len] of [[407,70,-24,46],[419,79,70,40],[428,73,89,35],[433,56,-2,33],[403,113,112,45],[414,107,76,41],[390,148,110,58],[388,133,42,48]]){
+          const q=path('M0 0Q-15 -12 0 -'+len+'Q6 -19 0 0ZM0 0Q-5 -16 0 -'+len,1.24,.95);
+          q.setAttribute('transform','translate('+x+' '+y+') rotate('+angle+')');
+        }
+        const base=g;
+        for(const [x,y,r,h,tilt] of [[263,191,23,61,-32],[338,149,36,126,-38],[416,202,27,55,-36]]){
+          g=svgNode('g',{transform:'translate('+x+' '+y+')'},base);
+          const s=Math.tan(tilt*Math.PI/180),a=-r*s;
+          path('M-'+r+' '+a+'v'+(h-a)+'q'+r+' 13 '+(2*r)+' 0V-'+a+'Q0 12 -'+r+' '+a+'Z',1.8,1,dark);
+          const top=svgNode('g',{transform:'skewY('+tilt+')'},g);
+          for(const z of [0,4])svgNode('ellipse',{cx:0,cy:0,rx:r-z,ry:z?8:12,fill:dark,'stroke-width':1.6},top);
+          for(const dy of [-6,-2])path('M-'+r+' '+(h+dy)+'q'+r+' 13 '+(2*r)+' 0',1.6);
+          for(const dx of [3,6])path('M'+(r-dx)+' '+(12-a+dx)+'V'+(h-6)+'M'+(dx-r)+' '+(a+6)+'V'+(h-6),1.1,.68);
+          for(let i=0;i<6;i++){
+            const X=(i-2.5)*r*.27;
+            for(let j=0;j<12;j++){
+              const Y=23+j*9+X*s+(i%2)*4;
+              if(Y<h-6)ellipse(X,Y,(i+j)%3?1.25:2.55,(i+j)%3?1.25:2.55,.98,foil);
+            }
+          }
+        }
+        break;
+      }
+      case 'crossing':{
+        // Five sets of zebra stripes, seen from the hotel above Shibuya.
+        const base=g;
+        g=svgNode('g',{transform:'translate(350 152) rotate(-16)'},base);
+        for(const r of [111,116,121])ellipse(0,0,r,r,.86);
+        const dial=g;
+        for(const angle of [0,90,180,270]){
+          g=svgNode('g',{transform:'rotate('+angle+')'},dial);
+          times(11,i=>{
+            const x=-52+10*i;
+            path('M'+x+' -89h4v29h-4Z',.8,.89,foil);
+          });
+          path('M-53 -96H54M-50 -53H47',1.45);
+          for(const dx of [-14,14])path('M'+dx+' -102v-6m-2 3h4',1.3);
+        }
+        g=svgNode('g',{transform:'rotate(-45)'},dial);
+        times(15,i=>path('M'+(-73+10*i)+' -17h5v34h-5Z',.8,.98,foil));
+        for(const y of [-22,22])path('M-68 '+y+'H68',1.5);
+        g=base;break;
+      }
+      case 'azie':{
+        // A free musical flourish for the live sets in the atrium at azie.
+        times(5,i=>{
+          const y=103+i*12;
+          path('M183 '+(y+57)+'C252 '+(y-28)+' 335 '+(y+114)+' 495 '+(y-50),1.25,.91);
+        });
+        g=svgNode('g',{transform:'translate(288 157) rotate(-9)'},g);
+        path('M-15 32C-51 -7 23 -36 34 12C46 61 -43 77 -52 23C-62 -33 43 -62 18 -120C-1 -113 -11 -84 -5 -53L13 80Q14 115 -16 110C-33 107 -34 85 -20 82C-7 79 -2 96 -16 104C0 109 10 97 7 79L-12 -53Q-21 -113 17 -133C59 -72 -59 -12 -44 25C-27 68 38 52 28 15C21 -14 -21 -1 -15 32Z',1.6,.96,dark);
+        path('M-4 -60Q-8 -90 15 -115M-47 4Q-41 -11 -17 -36M-29 48Q-3 62 20 43M-21 7Q-12 -5 4 0',1.7);
+        path('M65 5V-62L131 -86V-19M65 -52L131 -76M65 -48L131 -72M70 1V-49M136 -22V-88L131 -86',2.1);
+        for(const [x,y] of [[56,6],[122,-18]]){
+          ellipse(x,y,14,9,1,dark).setAttribute('transform','rotate(-17 '+x+' '+y+')');
+          ellipse(x,y,9,5,1,foil).setAttribute('transform','rotate(-17 '+x+' '+y+')');
+        }
+        break;
+      }
+      case 'egg-chair':{
+        // The enveloping seat and star-shaped foot of the chair in room 606.
+        ellipse(353,260,105,13,.61);ellipse(353,260,82,9,.63);
+        path('M343 196L342 239L286 255V259L347 250L375 267H384L363 248L417 253V249L359 237V196Z',1.9,1,dark);
+        path('M349 208V239L358 244L403 250M353 210V236M290 256L347 243L377 264',1.55);
+        path('M279 135C288 103 253 44 328 30C410 11 446 67 431 126C441 116 454 127 447 148C429 203 389 223 335 211C278 200 238 147 250 123C259 108 267 128 279 135Z',2.35,1,dark);
+        path('M279 135C303 158 345 163 377 138C390 128 402 103 410 119C418 139 381 159 386 183C393 213 437 171 444 142M251 123C267 156 290 152 313 166C344 180 353 210 383 207M264 161C294 188 334 204 370 206',1.6);
+        path('M282 136C290 103 264 49 328 35C397 20 424 68 404 115M292 145Q328 130 379 138M286 152Q301 144 365 153',1.5);
+        times(9,i=>path('M'+(280+i*5)+' '+(174+i*2)+'Q'+(305+i*6)+' '+(189+i)+' '+(349+i*3)+' '+(201+i*.5),.93,.8));
+        times(7,i=>path('M'+(402+i*3)+' '+(54+i*5)+'Q'+(423+i*3)+' 101 '+(399+i*4)+' '+(113+i*5),1,.83));
+        path('M323 42Q299 49 294 75M323 47Q307 53 299 71M435 127Q438 144 414 163M436 144L428 157',1.2);
+        break;
+      }
+      case 'harbour-dome':{
+        // Mumbai's waterfront landmark seen in elevation.
+        const x=353;
+        path('M353 20V44M341 48Q353 25 365 48ZM340 51H366V67H340ZM336 68H370V73H336ZM345 52V66M350 52V66M356 52V66M361 52V66',1.75);
+        ellipse(x,32,2.3,2.3,1,foil);
+        path('M277 163C273 105 323 92 336 73H370C383 92 433 105 429 163ZM273 163H433V171H273ZM277 176H429V236H277ZM266 236H440V244H266Z',2.05);
+        for(let i=-6;i<=6;i++){
+          const t=Math.sin(i*Math.PI/14);
+          path('M'+(x+t*17)+' 73C'+(x+t*31)+' 92 '+(x+t*77)+' 106 '+(x+t*75)+' 163',i%2?1.7:1);
+        }
+        for(const y of [154,158,166,228,232,241,249,259,263,276])path('M'+(y>245?213:278)+' '+y+'H'+(y>245?490:428),1.1);
+        times(7,i=>{
+          const cx=x+(i-3)*21;
+          path(arch(cx,193,9,227)+arch(cx,194,6,227)+'M'+cx+' 189V227',1.3);
+          ellipse(cx,210,5.5,6,.9);
+        });
+        for(const dx of [-107,107]){
+          const cx=x+dx;
+          path('M'+cx+' 151v19q-24 15 -14 25h28q10 -10 -14 -25M'+(cx-19)+' 197h38v4h-38ZM'+(cx-14)+' 202v46h28v-46',1.55);
+          path(arch(cx,214,9,246)+arch(cx,214,5,246),1.25);
+        }
+        times(12,i=>path(arch(229+i*22,271,8,276),1.15));
+        break;
+      }
+      case 'airliner':{
+        // A twin-engine airliner on a climbing turn, an allusion to Pan Am.
+        path('M282 258C175 169 240 53 357 52C430 51 470 117 448 183C426 246 384 255 332 258',1.55,.93).setAttribute('stroke-dasharray','4 6');
+        g=svgNode('g',{transform:'translate(345 148) rotate(38)'},g);
+        const mid=g;
+        for(const dir of [-1,1]){
+          g=svgNode('g',{transform:'scale('+dir+' 1)'},mid);
+          path('M8 -37L119 -8Q130 -5 124 7L10 19ZM7 85L41 101Q46 107 41 112L5 110Z',2,1,dark);
+          path('M13 -32L118 -5M13 10L123 2M18 15L119 6M74 7V12M15 98L40 107M57 -15L59 12M80 -13L82 5M104 -7L105 4',1.22);
+          path('M38 -44Q48 -54 58 -44L56 -9Q55 0 48 7Q41 0 40 -9Z',1.8,1,dark);
+          path('M39 -39H57M40 -35H56M42 -32L45 -5M53 -32L51 -5M24 -52Q38 -58 48 -52Q58 -46 72 -52Q58 -55 48 -52Q38 -49 24 -52Z',1.5);
+          ellipse(48,-51,3,4,1,foil);
+          path('M0 -116C11 -115 16 -98 16 -67Q16 43 6 109Q6 117 0 121',2.3,1,dark);
+          path('M2 -94L11 -88L12 -81L2 -86ZM9 -74L10 7Q10 47 3 95M2 78L2 110',1.4,.98);
+          times(11,i=>ellipse(12-i*.19,-69+9*i,1.1,2.25,.99,foil));
+        }
+        break;
+      }
+      case 'winter-garden':{
+        // From below, the glass roof of the Hôtel Hermitage reads as a rosette.
+        const cx=357,cy=148;
+        const ring=r=>ellipse(cx,cy,r,r,.94);
+        for(const r of [7,14,18,22,56,61,89,92,109,114,119])ring(r);
+        times(16,i=>{
+          const a=i*22.5;
+          ray(cx,cy,14,114,a,1.8);ray(cx,cy,22,109,a+2,.9);
+          ray(cx,cy,92,109,a+11.25,1.1);
+          const pt=(r,d=0)=>at(cx,cy,r,a+d);
+          path('M'+pt(24,1)+'Q'+pt(48,9)+' '+pt(56,11.25)+'Q'+pt(41,15)+' '+pt(24,21)+'M'+pt(61,1)+'Q'+pt(80,2)+' '+pt(89,11.25)+'Q'+pt(80,21)+' '+pt(61,21),1.2,.9);
+          path('M'+pt(93,1)+'Q'+pt(101,12)+' '+pt(109,11.25)+'Q'+pt(101,10)+' '+pt(93,21),1.25);
+          const [x,y]=pt(75,11.25).split(' ');
+          ellipse(x,y,4,4,.91,foil);
+        });
+        ellipse(cx,cy,3,3,.99,foil);break;
+      }
       case 'pavilion':{
         // Stylised tiled roof and sweeping eaves, not an official marque.
         for(let i=0;i<7;i++){
@@ -91,18 +350,6 @@
         path('M238 193H495M249 184H483M260 303V193M478 303V193M304 303V193M437 303V193M357 303V193M385 303V193',1.3);
         times(10,i=>path('M'+(255+i*25)+' 177Q'+(281+i*17)+' 142 366 64',.85,.78));
         path('M226 303H509M240 309H495M277 223H462M277 229H462',1.1);break;
-      }
-      case 'lotus':{
-        ellipse(382,145,113,113,.52);ellipse(382,145,106,106,.6);
-        times(12,i=>{
-          const petal=path('M382 155C350 102 359 64 382 47C405 64 414 102 382 155Z',1.25,.92);
-          petal.setAttribute('transform','rotate('+(i*30)+' 382 155)');
-        });
-        times(12,i=>{
-          const petal=path('M382 155Q361 137 382 111Q403 137 382 155Z',.95,.81);
-          petal.setAttribute('transform','rotate('+(i*30+15)+' 382 155)');
-        });
-        ellipse(382,155,29,29,.8);ellipse(382,155,20,20,.92);break;
       }
       case 'banyan':{
         // Botanical silhouette, drawn as the spreading canopy and aerial roots.
@@ -119,45 +366,14 @@
         for(const [x,y] of [[260,120],[493,111],[304,70],[446,64],[253,179],[485,179]])times(6,i=>path('M'+(x+i*4-12)+' '+(y+4)+'q'+(i%2?7:-7)+' 52 '+(i%2?0:-4)+' '+(270-y),.75,.56));
         path('M303 305Q379 291 461 305',1.3,.86);break;
       }
-      case 'spire':{
-        times(27,i=>ray(379,168,23,300,-172+i*6.6,.7,.39));
-        ellipse(379,142,84,84,.4);ellipse(379,142,81,81,.53);
-        for(const [x,y,r] of [[276,186,23],[489,166,31],[317,133,28],[444,128,28],[379,52,43]]){
-          path('M'+(x-r)+' 317V'+(y+36)+'h8v-17h9V'+(y+7)+'L'+x+' '+y+'l'+(r-17)+' 7v12h9v17h8V317Z',1.7,1,dark);
-          times(2*Math.floor((r-5)/5)+1,i=>{
-            const dx=5*(i-Math.floor((r-5)/5));
-            path('M'+(x+dx)+' '+(y+(Math.abs(dx)>r-17?41:Math.abs(dx)>r-24?23:12+Math.abs(dx)/4))+'V301',i%4===0?2:.8,.83);
-          });
-          path('M'+(x-r)+' '+(y+48)+'h'+2*r+'m0 4h-'+2*r,1,.86);
-        }
-        path('M379 53V13M372 55V35M386 55V35',1.4);break;
-      }
-      case 'facet':{
-        times(13,i=>{
-          const x=379,y=146,r=43+i*9.6;
-          path('M'+x+' '+(y-r*1.28)+'L'+(x+r)+' '+y+'L'+x+' '+(y+r*1.28)+'L'+(x-r)+' '+y+'Z',i%4===0?1.45:.8,.92-i*.046);
-        });
-        path('M379 44L458 146 379 248 300 146Z M379 44L345 146 379 248 413 146Z M300 146H458M339 95H419L379 146 339 95M339 197H419L379 146 339 197M379 44V248',1.2,.98);
-        path('M379 44L419 95 379 146ZM300 146H345L379 248Z M458 146L419 197 413 146Z',0,.24,foil);
-        path('M345 146L339 95 379 44 419 95 413 146 419 197 379 248 339 197Z',1,.91);
-        path('M421 75l3-16 3 16 16 3-16 3-3 16-3-16-16-3Z',0,1,foil);break;
-      }
-      case 'ridge':case 'mist':{
-        const mist=kind==='mist';
-        ellipse(mist?320:407,75,26,26,.9,foil);
-        times(6,i=>ellipse(mist?320:407,75,31+5*i,31+5*i,.48-i*.048));
-        const sets=mist?['M140 168Q216 78 269 123T391 106T542 107','M136 190Q223 215 327 145T517 134','M178 273Q269 141 343 191T556 152','M160 311Q265 220 351 227T530 181']:
-        ['M105 236L228 138 278 157 350 69 410 133 436 113 530 162','M135 206L245 158 294 177 371 127 391 150 469 95 534 162','M192 239L268 192 307 206 385 154 418 181 506 113','M150 304L311 234 355 241 492 161'];
+      case 'mist':{
+        ellipse(320,75,26,26,.9,foil);
+        times(6,i=>ellipse(320,75,31+5*i,31+5*i,.48-i*.048));
+        const sets=['M140 168Q216 78 269 123T391 106T542 107','M136 190Q223 215 327 145T517 134','M178 273Q269 141 343 191T556 152','M160 311Q265 220 351 227T530 181'];
         sets.forEach((d,j)=>{
           path(d+'V370H84Z',1.5,1,dark);
           times(13,i=>{const q=path(d,i===0?1.8:.95,.91-i*.045);q.setAttribute('transform','translate('+((j%2?-1:1)*i*1.8)+' '+(i*5.9)+')')});
         });break;
-      }
-      case 'arcade':{
-        times(12,i=>path(arch(388,146,140-i*6),i%4===0?2:.83,.79));
-        times(9,i=>path(arch(388,164,66-5*i),i%4===0?1.9:.9,.8));
-        times(17,i=>ray(388,146,79,139,180+i*11.25,.8,.74));
-        path('M217 146H316M464 146H510M224 150H313M467 150H496M342 296L388 175 439 296',1.5,.78);break;
       }
       case 'room-key':{
         // A freestanding brass room key, finished with a pierced bow and a silk cord.
@@ -210,43 +426,34 @@
         });
         g=card;break;
       }
-      case 'paris':case 'portico':{
-        const french=kind==='paris',x=french?381:368;
-        ellipse(x,134,111,111,.43);ellipse(x,134,106,106,.73);
-        const roof=french?'M246 176H261L277 118H336V105H344Q347 71 381 55Q415 71 418 105H426V118H488L504 176Z':
-          'M231 127L368 50 505 127Z M256 120L368 60 481 120Z';
-        path(roof,1.8,1,dark);
-        if(french){
-          path('M381 25V113M342 107H420M346 102H416M262 163H500M278 113H334M428 113H483',1.2,.93);
-          times(7,i=>{const dx=(i-3)*8;path('M381 56Q'+(381+dx)+' 72 '+(381+dx)+' 103',1,.83)});
-          times(5,i=>path(arch(291+i*45,143,10,163),1.3,.95,dark));
+      case 'leaf':{
+        // Asymmetrical, notched ginkgo leaves from the avenue at Jingu Gaien.
+        const base=g;
+        for(const [x,y,s,angle] of [[351,217,.98,-24],[388,234,.54,37]]){
+          g=svgNode('g',{transform:'translate('+x+' '+y+') rotate('+angle+') scale('+s+')'},base);
+          const tip=i=>at(0,0,146-5*Math.cos(i*.49)-2*Math.cos(i*1.74)-33*Math.exp(-((i-28)**2)/5),-142+i*1.82);
+          let outline='M0 0Q-15 -56 '+tip(0);
+          times(56,i=>{
+            outline+='L'+tip(i+1);
+            const d=(i-28)/28;
+            path('M0 0Q'+(d*14)+' -54 '+tip(i+1),i%4===0?1.55:.82,.93);
+          });
+          path(outline+'Q16 -56 0 0Z',1.8,1);
+          path('M0 0Q5 42 -34 92M-3 -8Q1 41 -39 92',1.55);
         }
-        const y=french?176:127;
-        if(!french)ellipse(x,94,15);
-        times(4,i=>path('M'+(x-136)+' '+(y+i*4)+'h272',i%3===0?1.8:1));
-        times(5,i=>{const a=x+(i-2)*52;path(arch(a,y+44,21),1.6);path(arch(a,y+44,16));path('M'+(a-26)+' '+(y+12)+'V310M'+(a-23)+' '+(y+44)+'h46M'+a+' '+(y+28)+'V310');});
         break;
       }
-      case 'wave':case 'woven':{
-        for(let j=0;j<7;j++)for(let i=0;i<5;i++){
-          const x=205+82*i+(j%2)*41,y=j*48+17;
-          if(kind==='wave')times(6,k=>{let r=40-k*6;path('M'+(x-r)+' '+y+'a'+r+' '+r+' 0 0 1 '+(2*r)+' 0',1.2,.85)});
-          else times(6,k=>path('M'+at(x,y,47,k*60)+'L'+at(x,y,27,k*60+30)+'L'+x+' '+y+'L'+at(x,y,47,k*60),.85,.7));
-        }break;
-      }
-      case 'leaf':case 'fan':{
-        const fan=kind==='fan',x=fan?373:403,y=fan?231:263;
-        const r=fan?143:204;
-        times(fan?24:64,i=>{
-          const a=fan?-154+i*5.35:-149+i*1.92;
-          const dist=fan?r+(i%2)*5:r-13*Math.cos(i*.3)-25*Math.exp(-((i-30)**2)/9);
-          const from=at(x,y,fan?23:26,a),end=at(x,y,dist,a);
-          const d='M'+from+(fan?'L':'Q'+at(x,y,70,a*.58-42)+' ')+end;
-          path(d,i%2===0?1.8:.8,.83);
-          if(fan)path('M'+from+'L'+end+'A143 143 0 0 1 '+at(x,y,dist,a+5.35)+'L'+at(x,y,23,a+5.35)+'Z',.6,i%2?.08:.3,foil);
+      case 'fan':{
+        const x=363,y=217;
+        times(24,i=>{
+          const a=-154+i*5.35,r=143+(i%2)*5;
+          const from=at(x,y,23,a),end=at(x,y,r,a);
+          path('M'+from+'L'+end,i%2===0?1.8:.8,.95);
+          path('M'+from+'L'+end+'A143 143 0 0 1 '+at(x,y,r,a+5.35)+'L'+at(x,y,23,a+5.35)+'Z',.6,i%2?.06:.22,foil);
         });
-        if(fan){ellipse(x,y,6,6,.88,foil);for(let dist of [24,29,36,114,122,136])path('M'+at(x,y,dist,-154)+'A'+dist+' '+dist+' 0 0 1 '+at(x,y,dist,-26),1.4)}
-        else path('M403 240Q392 282 368 312',2);break;
+        ellipse(x,y,6,6,.88,foil);
+        for(const r of [24,29,36,114,122,136])path('M'+at(x,y,r,-154)+'A'+r+' '+r+' 0 0 1 '+at(x,y,r,-26),1.4);
+        break;
       }
       case 'tower':case 'sail':{
         times(33,i=>{
@@ -258,48 +465,19 @@
         else path('M343 32L365 69 391 32M210 283L333 256 538 296',1.8);
         break;
       }
-      case 'ribbon':case 'loop':{
-        times(34,i=>{const ring=kind==='loop';
-          if(ring)ellipse(386,143,62+i*1.65,140-i*1.9,.78).setAttribute('transform','rotate('+(i*3.75-43)+' 386 143)');
-          else path('M148 '+(55+i*6)+' C310 -18 277 '+(360-i*6)+' 532 '+(82+i*4),1.05,.83);
-        });break;
-      }
       case 'globe':{
+        const globe=g;
         const section=svgNode('g',{transform:'rotate(28 396 149)'},g);g=section;
         ellipse(396,149,136);ellipse(396,149,141);
         times(10,i=>ellipse(396,149,14+i*13.4,136,.8));
         times(17,i=>{let y=(i-8)*15,dx=Math.sqrt(136**2-y**2);path('M'+(396-dx)+' '+(149+y)+'q'+dx+' '+(.43*y)+' '+2*dx+' 0',.9)});
-        break;
-      }
-      case 'origami':{
-        // Mizuhiki-like strands trace the individual folds of the paper crane.
-        g=svgNode('g',{transform:'translate(5 8) scale(.95)'},g);
-        const fold=(a,b,c,n,strength)=>{
-          const join=([x,y])=>x+' '+y;
-          const point=([x,y],[u,v],t)=>join([x+(u-x)*t,y+(v-y)*t]);
-          path('M'+join(a)+'L'+join(b)+' '+join(c)+'Z',1.65,.98,dark);
-          path('M'+join(a)+'L'+join(b)+' '+join(c)+'Z',0,strength,foil);
-          times(n-1,i=>{
-            const t=(i+1)/n;
-            path('M'+point(a,b,t)+'L'+point(a,c,t),i%4===0?1.25:.84,.76);
-          });
-        };
-        const apex=[309,36],breast=[327,191],tail=[476,155],joint=[394,180];
-        const head=[240,89],neck=[266,87],wing=[462,63],tip=[268,267];
-        fold(apex,[320,174],[394,179],18,.08);
-        fold(apex,[345,136],[394,179],5,.12);
-        fold(tail,[357,160],[358,205],11,.11);
-        fold(wing,[331,159],[390,181],20,.06);
-        fold(wing,[375,151],[390,181],6,.12);
-        fold([207,143],head,[255,107],6,.12);
-        fold(neck,head,[255,107],4,.07);
-        fold(head,breast,[337,157],14,.16);
-        fold(neck,head,[337,157],5,.06);
-        fold([344,137],breast,joint,8,.09);
-        fold(breast,[355,210],joint,7,.14);
-        fold(tip,[347,159],joint,17,.08);
-        fold(tip,[347,159],[332,169],5,.13);
-        path('M207 143L240 89 266 87 319 139M309 36L321 155M462 63L391 180',2,.96);
+        g=globe;
+        const route='M288 187Q280 70 383 73M288 187Q361 38 447 109M288 187Q355 130 374 205';
+        path(route,5,.82).setAttribute('stroke',dark);
+        path(route,1.95,1);
+        for(const [x,y] of [[288,187],[383,73],[447,109],[374,205]]){
+          ellipse(x,y,6,6,1,dark);ellipse(x,y,2.5,2.5,1,foil);
+        }
         break;
       }
       case 'porcelain':{
@@ -332,35 +510,9 @@
         }
         break;
       }
-      case 'lift':{
-        // Recessed bronze lift doors with a mechanical floor indicator.
-        g=svgNode('g',{transform:'translate(64 0) scale(.84 1)'},g);
-        const x=363;
-        for(const side of [-1,1]){
-          const d=n=>x+n*side;
-          for(let i=0;i<4;i++){
-            const col=d(79+i*5);
-            path('M'+col+' 307V'+(103-i*5)+'H'+x, i===0?2:1.05,.95);
-          }
-          path('M'+d(114)+' 305V79H'+d(84)+'V65H'+d(61)+'V53H'+d(42)+'M'+d(106)+' 305V86H'+d(98),1.55,.93);
-          for(const pos of [96,100,104,110])path('M'+d(pos)+' 124V304',1,.86);
-          for(const pos of [113,117,122,258,262,267])path('M'+d(80)+' '+pos+'H'+d(113),1.1,.9);
-          for(let j=0;j<5;j++){
-            const m=d(9+j*4.5),n=d(72-j*4.5);
-            path('M'+m+' 308V'+(247+j*3)+'L'+n+' '+(194+j*10.6)+'V'+(111+j*10)+'L'+m+' '+(164+j*2.4),j===0?1.8:1,.9);
-          }
-          path('M'+d(10)+' 112V153L'+d(59)+' 112Z',1.1,.86);
-          path('M'+d(40)+' 176L'+d(49)+' 197 '+d(40)+' 218 '+d(31)+' 197Z',1.5,.96);
-          path('M'+d(40)+' 185L'+d(44)+' 197 '+d(40)+' 209 '+d(36)+' 197Z',.8,.73,foil);
-        }
-        path('M361 104V302M365 104V302M311 80A52 52 0 0 1 415 80Z M317 80A46 46 0 0 1 409 80M334 80A29 29 0 0 1 392 80',1.8,.97);
-        times(11,i=>ray(x,80,30,45,180+i*18,1.2,.89));
-        path('M360 78L385 48 366 80Z',.8,.94,foil);ellipse(x,78,4.5,4.5,.99,foil);
-        break;
-      }
       case 'quill':{
         // Paired barbs diverge from a tapered rachis. The pen line trails into a flourish.
-        path('M157 250C242 199 211 294 275 257S254 219 231 249S247 293 316 254Q361 227 374 250T449 242',1.6,.87);
+        path('M199 246C242 213 211 294 275 257S254 219 231 249S247 293 316 254Q361 227 374 250T449 242',1.6,.87);
         path('M289 250C329 183 408 134 443 28C421 119 337 192 294 250L287 257Z',1.5,.98);
         const A=[290,248],B=[329,185],C=[413,130],D=[443,28];
         const point=t=>{
@@ -399,10 +551,10 @@
     const icon=box('span','pass pass-'+p.id);
     icon.setAttribute('aria-hidden','true');
     const level=p.tiers[index].name;
-    const [mark,sub,main,shadow,metal,kind,type]=editions[p.id]||[p.name,'', '29584b','0e2827','ffd997','portico',2];
+    const [mark,sub,main,shadow,kind,type]=editions[p.id]||[p.name,'', '29584b','0e2827','',2];
     const rank=(index+1)/p.tiers.length;
-    const tint=/gold|topaz/i.test(level)?'bf8743':/silver|platinum|titanium|sterling/i.test(level)?'919fae':/sapphire/i.test(level)?'143389':/ruby|紅寶石/i.test(level)?'a33244':/bronze/i.test(level)?'c57149':/black|onyx/i.test(level)?'181720':'';
-    const foil=/gold|bronze|topaz/i.test(level)?'ffdb91':/silver|titanium/i.test(level)?'d8e6f7':metal;
+    const tint=index===0?'':/gold|topaz/i.test(level)?'bf8743':/silver|platinum|titanium|sterling/i.test(level)?'919fae':/sapphire/i.test(level)?'143389':/ruby|紅寶石/i.test(level)?'a33244':/bronze/i.test(level)?'c57149':/black|onyx/i.test(level)?'181720':'';
+    const foil='f3d18b';
     const pigment=mix(main,tint||'adc5c2',tint ? .50 : .20*(1-rank));
     const base=mix(shadow,tint||'779e96',tint ? .14 : .15*(1-rank));
     const id='edition-'+(++uid)+'-';
@@ -413,16 +565,18 @@
       for(const [pos,color,opacity=1] of colors)svgNode('stop',{offset:pos,'stop-color':'#'+color,'stop-opacity':opacity},grad);
       return 'url(#'+id+key+')';
     }
-    const metalPaint=paint('edges',[[0,foil,.18],[.33,foil],[.54,'fff5db'],[.78,foil,.65],[1,foil]],'72%','96%');
+    const metalPaint=paint('edges',[[0,'bd8e47'],[.22,foil],[.39,'fff1c1'],[.52,'dfb465'],[.68,'ffebb1'],[.83,'cf9f54'],[1,'fff0bd']]);
     const bg=paint('ground',[[0,pigment],[.56,base],[1,mix(pigment,base,.47)]]);
     const glint=paint('silk',[[0,'ffffff',.02],[.21,'ffffff',.008],[.37,'ffffff',.10],[.48,'ffffff',.01],[.8,'ffffff',.0],[1,foil,.12]],'100%','22%');
-    const v=['room-key','porcelain','origami','lift','quill'].includes(kind)?paint('veil',[[0,base],[.16,base,.55],[.37,base,.08],[.55,base,0]],'100%','0%'):paint('veil',[[0,base],[.23,base,.93],[.45,base,.5],[.77,base,0]],'100%','-17%');
+    const bleed=['mist','globe','sail','banyan','tower','pavilion','atrium','pool'].includes(kind);
+    const v=paint('veil',[[0,base],[.22,base,.96],[.39,base,bleed ? .92 : .29],[.53,base,bleed ? .22 : 0],[.71,base,0]],'100%','0%');
     const panel=fill=>svgNode('rect',{width:480,height:300,fill},svg);
     panel(bg);
     const art=svgNode('g',{fill:'none',stroke:metalPaint,'stroke-linejoin':'round','stroke-linecap':'round'},svg);
     // Use card coordinates for foil so that fine, horizontal lines also reflect it.
     const grad=defs.firstElementChild;
     grad.setAttribute('gradientUnits','userSpaceOnUse');
+    grad.setAttribute('spreadMethod','reflect');
     grad.setAttribute('x1','169');grad.setAttribute('x2','485');grad.setAttribute('y2','208');
     art.setAttribute('data-art',kind);
     engrave(art,kind,'#'+foil,'#'+base);
@@ -440,7 +594,11 @@
     for(let j=0;j<n;j++) {
       svgNode('path',{d:'M'+(34+j*15)+' 207l4 -4 4 4 -4 4Z',stroke:'#'+foil,fill:j<=index?'#'+foil:'none','stroke-width':1.05,opacity:j<=index?1:.53},svg);
     }
-    textLine(level,256,level.length>14?27:level.length>10?30:34,.18,true,400,'#fffdf6');
+    const tierText=textLine(level,256,level.length>14?26:level.length>10?30:34,.18,true,400,'#fffdf6');
+    if(level.length>14){
+      tierText.setAttribute('textLength',193);
+      tierText.setAttribute('lengthAdjust','spacingAndGlyphs');
+    }
     return icon;
   }
   function selector(label, options, value, change) {
@@ -461,6 +619,25 @@
     wrap.append(el,output);
     sync();
     return wrap;
+  }
+  function artStory(p) {
+    const aside=box('aside','art-story');
+    aside.setAttribute('aria-label',p.name+' 卡面故事');
+    const heading=box('div','art-heading');
+    heading.append(box('strong',null,'卡面故事 · '+p.artwork.title));
+    const credits=box('span','art-credits');
+    p.artwork.urls.forEach((href,i)=>{
+      const url=sourceAddress(href);
+      if(!url)return;
+      const link=box('a',null,(i?'延伸閱讀':'故事來源')+' ↗');
+      link.href=url;
+      link.target='_blank';
+      link.rel='noopener noreferrer';
+      credits.append(link);
+    });
+    heading.append(credits);
+    aside.append(heading,box('p',null,p.artwork.story));
+    return aside;
   }
   function buildDetail(p,initialTier) {
     const body = box('div','detail');
@@ -520,6 +697,7 @@
       foot.append(link);
     }
     const help=box('div','footnote','「—」表示未列為該級固定禮遇。升等、酒廊及延遲退房請一併核對下方限制。');
+    if(p.artwork)body.append(artStory(p));
     body.append(intro,bar,matrix,single,help,terms(p),foot);
     choose(initialTier);
     return {body,choose};

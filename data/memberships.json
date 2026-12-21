@@ -157,7 +157,14 @@
     ],
     "featured": 0,
     "kind": "集團會員",
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "artwork": {
+      "title": "九個座位的沙士攤",
+      "story": "1927 年，萬豪在華盛頓特區從一間沙士攤起家。數一數杯身的直紋，九道刻面正好對應當年的九個座位。",
+      "urls": [
+        "https://www.marriott.com/about/culture-and-values/history.mi"
+      ]
+    }
   },
   {
     "id": "honors",
@@ -286,7 +293,14 @@
     ],
     "featured": 0,
     "kind": "集團會員",
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "artwork": {
+      "title": "在大鐘下碰面",
+      "story": "紐約華爾道夫酒店大廳裡，旅人習慣相約在大鐘下。這座鐘最初是為了 1893 年芝加哥世界博覽會而製作的。",
+      "urls": [
+        "https://www.hilton.com/en/travel/articles/clocks-of-peacock-alley-waldorf-astoria/"
+      ]
+    }
   },
   {
     "id": "hyatt",
@@ -405,7 +419,14 @@
     ],
     "featured": 0,
     "kind": "集團會員",
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "artwork": {
+      "title": "仰望亞特蘭大的中庭",
+      "story": "1967 年，第一家 Hyatt Regency 在亞特蘭大開幕。從挑高 22 層的中庭仰望，玻璃電梯穿過層層迴廊，視線一路延伸到天窗。",
+      "urls": [
+        "https://world.hyatt.com/content/hyatt-about/en/hyatthistory.html"
+      ]
+    }
   },
   {
     "id": "ihg",
@@ -535,7 +556,15 @@
     ],
     "featured": 0,
     "kind": "集團會員",
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "artwork": {
+      "title": "公路旁的星光",
+      "story": "早年美國公路上的旅客，遠遠就能看見假日酒店的「Great Sign」。卡面留下招牌上的星芒和箭頭，重現夜裡指引車輛轉進飯店的燈光。",
+      "urls": [
+        "https://www.ihgplc.com/en/news-and-media/news-releases/2024/holiday-inn-ranks-1-most-trusted-brand-in-travel-and-hospitality-welcomes-a-modern-future",
+        "https://www.thehenryford.org/collections/explore/sets/detail/holiday-inns-revolutionizing-an-industry"
+      ]
+    }
   },
   {
     "id": "accor",
@@ -675,7 +704,14 @@
     ],
     "featured": 0,
     "kind": "集團會員",
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "artwork": {
+      "title": "里爾的池畔時光",
+      "story": "1967 年，雅高在法國里爾近郊開出第一家 Novotel。當年一個房價就包含客房、早餐和泳池等設施，卡面選了池邊的遮陽傘與水中倒影。",
+      "urls": [
+        "https://group.accor.com/en/news-stories/Gerard-Pelisson"
+      ]
+    }
   },
   {
     "id": "shangri-la",
@@ -757,7 +793,14 @@
     ],
     "featured": 0,
     "kind": "集團會員",
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "artwork": {
+      "title": "地平線後的山谷",
+      "story": "香格里拉的名字來自詹姆斯・希爾頓 1933 年的小說《失落的地平線》。層層山稜把谷地藏在日光下，讓人想像書中與世隔絕的桃源。",
+      "urls": [
+        "https://www.shangri-la.com/paris/shangrila/about/"
+      ]
+    }
   },
   {
     "id": "one-harmony",
@@ -861,7 +904,14 @@
     ],
     "featured": 0,
     "kind": "集團會員",
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "artwork": {
+      "title": "大倉大廳的五串光",
+      "story": "東京大倉酒店的大廳吊燈，靈感來自日本古墳時代的飾珠。五串燈飾以五角形切面組成，翻新時還保留了部分原有的金色飾板。",
+      "urls": [
+        "https://theokuratokyo.jp/wp-content/uploads/2025/10/factbook-en-.pdf#page=15"
+      ]
+    }
   },
   {
     "id": "mgh",
@@ -953,7 +1003,14 @@
     ],
     "featured": 0,
     "kind": "集團會員",
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "artwork": {
+      "title": "神宮外苑的銀杏",
+      "story": "三井花園飯店推薦旅客到東京的明治神宮外苑散步，沿著約 300 公尺長的銀杏大道賞景。每到秋天，約 140 棵樹的葉片會一同轉黃。",
+      "urls": [
+        "https://www.gardenhotels.co.jp/jingugaientokyo-premier/sightseeing/"
+      ]
+    }
   },
   {
     "id": "seibu",
@@ -1050,7 +1107,15 @@
     ],
     "featured": 0,
     "kind": "集團會員",
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "artwork": {
+      "title": "高輪廿六夜",
+      "story": "江戶時代，人們在農曆正月與七月廿六日夜裡相聚，等候月升。高輪王子飯店的日式庭園以竹燈延續「二十六夜待」習俗，卡面也讓一彎細月映在竹影間。",
+      "urls": [
+        "https://www.princehotels.co.jp/takanawa/informations/takeakari/jounetsu_tairiku/",
+        "https://www.princehotels.co.jp/takanawa-area/takanawanijurokuya/"
+      ]
+    }
   },
   {
     "id": "tokyu",
@@ -1147,7 +1212,14 @@
     ],
     "featured": 0,
     "kind": "集團會員",
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "artwork": {
+      "title": "從窗邊看澀谷",
+      "story": "坐在澀谷 Excel 東急大飯店五樓的 Estacion Café，就能俯瞰車站前的十字路口。幾組斑馬線交錯，留下行人穿越澀谷的路徑。",
+      "urls": [
+        "https://www.tokyuhotels.co.jp/en/shibuya-e/experience/61816/index.html"
+      ]
+    }
   },
   {
     "id": "lotte",
@@ -1238,7 +1310,14 @@
     ],
     "featured": 0,
     "kind": "集團會員",
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "artwork": {
+      "title": "住進首爾天際線",
+      "story": "SIGNIEL SEOUL 位在首爾蠶室的樂天世界塔 76 至 101 樓。卡面沿著塔身逐漸收窄的曲線，畫到頂端分開的兩片尖塔。",
+      "urls": [
+        "https://app.lottehotel.com/seoul-signiel/en/about/information"
+      ]
+    }
   },
   {
     "id": "shilla",
@@ -1322,7 +1401,14 @@
     ],
     "featured": 0,
     "kind": "集團會員",
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "artwork": {
+      "title": "迎賓館的屋簷",
+      "story": "首爾新羅酒店的迎賓館建於 1967 年，最初用來舉辦國家典禮及接待貴賓。如今仍在這裡設宴，卡面描繪的是韓式屋脊和向上翹起的簷角。",
+      "urls": [
+        "https://www.shillahotels.com/en/theshilla/seoul/meetingEvent/event/yeongbingwan.do"
+      ]
+    }
   },
   {
     "id": "silks",
@@ -1383,7 +1469,14 @@
     ],
     "featured": 0,
     "kind": "集團會員",
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "artwork": {
+      "title": "晶華中庭的樂聲",
+      "story": "台北晶華酒店的 azie 坐落在挑高三層樓的中庭，現場樂團在這裡演奏。卡面的五線譜順著樂聲向樓上延伸。",
+      "urls": [
+        "https://www.regenttaiwan.com/dining/azie"
+      ]
+    }
   },
   {
     "id": "fans",
@@ -1427,7 +1520,15 @@
     ],
     "featured": 0,
     "kind": "集團會員",
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "artwork": {
+      "title": "一間飯店，一柄摺扇",
+      "story": "1985 年，文華東方選定摺扇作為品牌象徵。集團也鼓勵各館挑選能代表自己的扇子，從扇面上的圖樣說出每間飯店的故事。",
+      "urls": [
+        "https://press.mandarinoriental.com/new-visual-id/?lang=eng",
+        "https://press.mandarinoriental.com/wp-content/uploads/2024/09/4fbd7035bce7a713c73abc99c7ff2399.pdf#page=8"
+      ]
+    }
   },
   {
     "id": "brilliant",
@@ -1542,7 +1643,14 @@
     ],
     "featured": 0,
     "kind": "集團會員",
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "artwork": {
+      "title": "倫敦的午後茶席",
+      "story": "倫敦朗廷酒店從 1865 年開幕時就供應英式下午茶。卡面從 Palm Court 的茶席取景，細描杯緣花紋、茶碟和剛斟好茶時的熱氣。",
+      "urls": [
+        "https://www.langhamhotels.com/en/the-langham/london/dine/palm-court/"
+      ]
+    }
   },
   {
     "id": "radisson",
@@ -1618,7 +1726,14 @@
     ],
     "featured": 0,
     "kind": "集團會員",
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "artwork": {
+      "title": "606 號房的蛋椅",
+      "story": "哥本哈根 Radisson Collection Royal Hotel 的 606 號房保留了建築師 Arne Jacobsen 的原始設計。卡面畫的是房內那張椅背環抱座面的 Egg Chair。",
+      "urls": [
+        "https://www.radissonhotels.com/en-us/blog/design/discover-the-best-of-danish-architecture-and-design"
+      ]
+    }
   },
   {
     "id": "jumeirah",
@@ -1696,7 +1811,14 @@
     ],
     "featured": 0,
     "kind": "集團會員",
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "artwork": {
+      "title": "杜拜海上的帆",
+      "story": "設計杜拜卓美亞帆船酒店時，建築師從往來波斯灣的阿拉伯傳統帆船 dhow 取材。卡面用一束弧線，勾勒出海風吹滿帆的瞬間。",
+      "urls": [
+        "https://mediahub.jumeirah.com/from-sand-to-skyline/?lang=eng"
+      ]
+    }
   },
   {
     "id": "taj",
@@ -1793,7 +1915,14 @@
     ],
     "featured": 0,
     "kind": "集團會員",
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "artwork": {
+      "title": "孟買港的紅色圓頂",
+      "story": "船隻駛入孟買港時，Taj Mahal Palace 的紅色圓頂是最早映入眼簾的地標之一。卡面沿著佛羅倫斯式圓頂的肋線，往下描出一排拱窗。",
+      "urls": [
+        "https://www.tata.com/newsroom/heritage/120-years-taj-mahal-photo-feature"
+      ]
+    }
   },
   {
     "id": "with-banyan",
@@ -1885,7 +2014,14 @@
     ],
     "featured": 0,
     "kind": "集團會員",
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "artwork": {
+      "title": "榕蔭下的歇腳處",
+      "story": "悅榕以榕樹為名，取意於從前旅人長途跋涉後，能在樹蔭下歇腳。卡面用細線畫出向外伸展的枝葉和垂落的氣根。",
+      "urls": [
+        "https://www.groupbanyan.com/banyan-tree"
+      ]
+    }
   },
   {
     "id": "ambassador",
@@ -1946,7 +2082,14 @@
     ],
     "featured": 0,
     "kind": "付費會籍",
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "artwork": {
+      "title": "降落之後，住進洲際",
+      "story": "1946 年，泛美航空創辦人胡安・特里普創立洲際酒店，希望旅客每趟飛行結束後都有豪華的下榻處。卡面的螺旋槳客機向這段航空淵源致意。",
+      "urls": [
+        "https://www.ihgplc.com/en/about-us/our-history"
+      ]
+    }
   },
   {
     "id": "discovery",
@@ -2080,7 +2223,14 @@
     ],
     "featured": 0,
     "kind": "聯盟會員",
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "artwork": {
+      "title": "把獨立飯店連成一線",
+      "story": "全球酒店聯盟在 2004 年借鏡航空聯盟的做法，讓不同品牌共用會員計畫。地球儀上跨越經緯線的弧線，連起各自保有特色的飯店。",
+      "urls": [
+        "https://ghadiscoverysupport.ghadiscovery.com/hc/en-gb/articles/50387990270484-About-GHA"
+      ]
+    }
   },
   {
     "id": "leaders",
@@ -2134,7 +2284,15 @@
     "featured": 0,
     "kind": "聯盟會員",
     "checked": "2026-12-21",
-    "alliance": "The Leading Hotels of the World"
+    "alliance": "The Leading Hotels of the World",
+    "artwork": {
+      "title": "冬季花園的玻璃天頂",
+      "story": "1928 年，38 位獨立飯店經營者共同創立立鼎世。從創始成員蒙地卡羅 Hôtel Hermitage 的冬季花園仰望，就能看見這座如傘骨般向外展開的玻璃天頂。",
+      "urls": [
+        "https://www.lhw.com/corporate/company-history",
+        "https://www.montecarlosbm.com/en/hotel-monaco/hotel-hermitage-monte-carlo"
+      ]
+    }
   },
   {
     "id": "slh",
@@ -2201,7 +2359,14 @@
     "featured": 0,
     "kind": "聯盟會員",
     "checked": "2026-12-21",
-    "alliance": "Small Luxury Hotels of the World"
+    "alliance": "Small Luxury Hotels of the World",
+    "artwork": {
+      "title": "羅馬宮邸的三把鑰匙",
+      "story": "SLH 從三把鑰匙寫起，帶旅人走進羅馬 Palazzo Vilòn 修復後的套房。卡面替其中一把鑰匙設計了鏤空花飾和流蘇。",
+      "urls": [
+        "https://swoon.slh.com/inside-palazzo-vilon-rome/"
+      ]
+    }
   },
   {
     "id": "i-prefer",
@@ -2266,6 +2431,14 @@
     "featured": 0,
     "kind": "聯盟會員",
     "checked": "2026-12-21",
-    "alliance": "Preferred Hotels & Resorts"
+    "alliance": "Preferred Hotels & Resorts",
+    "artwork": {
+      "title": "寫下獨立飯店的故事",
+      "story": "1968 年，12 家飯店共同創立 Preferred。品牌自許為獨立飯店說故事的人，卡面以一支羽毛筆和未寫完的筆跡，留給下一間飯店續寫。",
+      "urls": [
+        "https://preferredhotels.com/corporate/preferred-hotels-resorts-careers",
+        "https://preferredhotels.com/bulletin/preferred-hotels-resorts-declares-independent-everything-launch-independent-hotel-day"
+      ]
+    }
   }
 ]

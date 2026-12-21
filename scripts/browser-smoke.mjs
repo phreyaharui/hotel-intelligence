@@ -400,7 +400,9 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
      el.id,el.querySelector('.plan-head').dataset.tier,Array.from(el.querySelectorAll('.pass text')).at(-1).textContent
    ]));
    assert.deepEqual(shown,plans.map(p=>[p.id,'0',p.tiers[0].name]));
-   for(const [id,art] of Object.entries({seibu:'origami',brilliant:'porcelain',ambassador:'lift','i-prefer':'quill'})){
+   const designs=await page.locator('#list .pass [data-art]').evaluateAll(nodes=>nodes.map(n=>n.childElementCount?n.dataset.art:''));
+   assert(designs.every(Boolean) && new Set(designs).size===plans.length,'Every program needs a distinct illustration');
+   for(const [id,art] of Object.entries({seibu:'moon-bamboo',brilliant:'porcelain',ambassador:'airliner','i-prefer':'quill',ihg:'great-sign'})){
      assert.equal(await page.locator('#'+id+' .pass [data-art]').getAttribute('data-art'),art);
    }
    assert.equal(await page.locator('#slh .pass [id$="-brass"]').count(),1);
@@ -436,6 +438,8 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
      const card=page.locator('#'+id);
      assert(await card.isVisible());
      await card.locator('summary').first().click();
+     assert.equal(await card.locator('.art-story p').textContent(),plan.artwork.story);
+     assert.deepEqual(await card.locator('.art-story a').evaluateAll(links=>links.map(a=>a.getAttribute('href'))),plan.artwork.urls);
      assert.equal(await card.locator('select').inputValue(),'0');
      assert.equal(await card.locator('.matrix .chosen th').textContent(),plan.tiers[0].name);
      await card.locator('select').selectOption({label:plan.tiers.at(-1).name});
