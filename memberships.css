@@ -1,6 +1,7 @@
 /* Hotel loyalty directory */
 :root{--pine:#163c35;--gold:#8a6631;--line:#d9e1da;--muted:#576e63;--tint:#eef4ef}
 [hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 header{position:relative;isolation:isolate;overflow:hidden}
 header h1{letter-spacing:-.03em}
 .facade{position:absolute;bottom:-1px;right:max(5%,calc((100% - 1200px)/2));width:375px;color:#d3b884;opacity:.51;z-index:-1}
@@ -27,12 +28,12 @@ a{text-underline-offset:3px}
 .program,#empty,#comparison{scroll-margin-top:16px}
 .program,.pair-notes details,#empty{background:white;border:1px solid var(--line);border-radius:12px;min-width:0}
 .program[open]{border-color:#9ab4a4;box-shadow:0 3px 14px #18312808}
-.plan-head{display:grid;grid-template-columns:98px minmax(220px,1fr) minmax(245px,1.25fr) 96px 28px;gap:22px;align-items:center;padding:20px 24px;border-radius:11px;list-style:none}
+.plan-head{display:grid;text-align:start;grid-template-columns:98px minmax(220px,1fr) minmax(245px,1.25fr) 96px 28px;gap:22px;align-items:center;padding:20px 24px;border-radius:11px;list-style:none}
 .plan-head::-webkit-details-marker{display:none}
 .plan-head:hover{background:#fcfcf8}
 .program[open] .plan-head{background:#f9fbf8;border-radius:11px 11px 0 0;border-bottom:1px solid var(--line)}
 .plan-label,.name,.owner,.matched,.type,.tier-count{display:block;min-width:0}
-.name{font:normal clamp(21px,2.16vw,26px)/1.16 Georgia,"Noto Serif TC",serif;letter-spacing:-.026em;color:#143930;overflow-wrap:anywhere}
+.name{font:normal clamp(21px,2.16vw,26px)/1.16 Georgia,"Noto Serif TC",serif;letter-spacing:-.012em;color:#143930;text-wrap:balance;overflow-wrap:break-word}
 .owner,.matched{font-size:14px;margin-top:5px;color:var(--muted);line-height:1.45}
 .matched{color:var(--gold);font-size:13px}
 .matched:empty{display:none}
@@ -66,7 +67,7 @@ a{text-underline-offset:3px}
 .choose select{min-width:0;max-width:100%;color:var(--pine);font-weight:600}.choose .select-wrap{max-width:60%}
 .small-compare{margin-left:auto;background:white;color:var(--pine);font-size:14px}
 .matrix{border-collapse:collapse;width:100%;table-layout:fixed;line-height:1.56;font-size:14px;overflow-wrap:anywhere}
-.matrix th,.matrix td{padding:13px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+.matrix th,.matrix td{padding:13px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;font-variant-numeric:tabular-nums}
 .matrix thead{color:white;background:var(--pine);font-size:14px}
 .matrix thead th:first-child{width:14%;border-top-left-radius:6px}
 .matrix thead th:nth-child(2){width:17%}
@@ -101,7 +102,7 @@ a{text-underline-offset:3px}
 .pairs{background:white;border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));line-height:1.65}
 .pair strong{grid-column:1/-1;padding:7px 16px;background:#e7eee7;color:#2f5545;font-size:14px}
-.pair div{padding:12px 16px;overflow-wrap:anywhere}
+.pair div{padding:12px 16px;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
 .pair div+div{border-left:1px solid var(--line)}
 .pair-notes{margin-top:12px;align-items:start}
 .pair-notes summary{padding:15px;line-height:1.6}
@@ -113,7 +114,7 @@ footer{line-height:1.7}
   .plan-head .pass,.plan-meta,.arrow{grid-row:1/3}
   .plan-meta{grid-column:3}.arrow{grid-column:4}.brief{grid-column:2;font-size:14px}
   .matrix{display:none}.single{display:block}
-  .facts{display:grid;grid-template-columns:110px 1fr;margin:0;font-size:15px;line-height:1.55}
+  .facts{font-variant-numeric:tabular-nums;display:grid;grid-template-columns:110px 1fr;margin:0;font-size:15px;line-height:1.55}
   .facts>*{margin:0;padding:11px 14px;border-bottom:1px solid var(--line)}
   .facts dt{color:#355d4f;background:var(--tint);font-weight:600}
   .choose select,.pick select{font-size:16px}
@@ -121,10 +122,10 @@ footer{line-height:1.7}
 }
 @media(max-width:680px){
   .facade{width:200px;right:-48px;opacity:.3}
-  .detail{padding:14px}
-  .plan-head{grid-template-columns:68px minmax(0,1fr) 18px;gap:10px 12px;padding:16px}
-  .plan-head .pass{grid-row:1;border-radius:5px}
-  .plan-label{grid-column:2}.name{font-size:21px}.owner,.matched{font-size:13px;margin-top:3px}
+  .detail{padding:16px}
+  .plan-head{grid-template-columns:minmax(0,1fr) 58px 18px;gap:10px 12px;padding:16px}
+  .plan-head .pass{grid-column:2;grid-row:1;border-radius:5px}
+  .plan-label{grid-column:1;grid-row:1}.name{font-size:21px}.owner,.matched{font-size:13px;margin-top:3px}
   .arrow{grid-column:3;grid-row:1;width:18px}
   .brief{grid-column:1/-1;line-height:1.55}
   .plan-meta{grid-column:1/-1;grid-row:3;flex-direction:row;align-items:center;gap:8px;font-size:12px}
@@ -146,7 +147,7 @@ footer{line-height:1.7}
   .sources{gap:3px 14px}.source-date{width:100%}
   #picks{gap:7px}
   .pick{padding:8px;gap:8px;align-content:end}
-  .picked{font-size:13px;line-height:1.4;gap:6px}
+  .picked{font-size:13px;line-height:1.4;gap:6px;align-items:flex-start}
   .picked .pass{width:34px;border-radius:3px}
   .pick select{padding:8px 3px;min-height:44px}
   .pair div{padding:11px 10px}.pair strong{padding:6px 10px}
@@ -155,8 +156,9 @@ footer{line-height:1.7}
 }
 @media(max-width:420px){
   #compare svg{display:none}
-  .plan-head{grid-template-columns:59px minmax(0,1fr) 15px;gap:9px;padding:14px}
-  .name{font-size:20px}
+  .plan-head{grid-template-columns:minmax(0,1fr) 48px 16px;gap:9px;padding:14px}
+  .detail{padding:14px}
+  .name{font-size:20px;line-height:1.24}
   .choose .select-wrap{max-width:calc(100% - 114px)}
 }
 @media(max-height:540px){#picks{position:static}}
@@ -166,11 +168,25 @@ footer{line-height:1.7}
 @media(max-width:680px){
   .select-wrap{position:relative;display:flex}
   .select-wrap select{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;padding:0;max-width:none}
-  .selected-text{display:flex;align-items:center;width:100%;justify-content:space-between;pointer-events:none;gap:5px;min-height:44px;padding:6px 9px;border:1px solid #c9d4cb;border-radius:6px;line-height:1.35;overflow-wrap:anywhere;background:white;font-size:15px}
-  .selected-text::after{content:"";width:6px;height:6px;flex:none;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg)}
+  .selected-text{display:flex;align-items:flex-start;text-align:start;width:100%;justify-content:space-between;pointer-events:none;gap:5px;min-height:44px;padding:10px 9px;border:1px solid #c9d4cb;border-radius:6px;line-height:1.35;overflow-wrap:anywhere;background:white;font-size:15px}
+  .selected-text::after{align-self:center;content:"";width:6px;height:6px;flex:none;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg)}
   .select-wrap select:focus-visible+.selected-text{outline:3px solid #98783c;outline-offset:1px}
   .choose .selected-text,.pick-tier .selected-text{font-weight:600}
   #picks{align-items:stretch}.pick{grid-template-rows:auto 1fr 1fr;align-content:start}
   .pick-tier .select-wrap{height:100%}
+  @supports (grid-template-rows:subgrid){
+    #picks{grid-template-rows:auto auto auto;row-gap:8px}
+    .pick{grid-row:1/4;grid-template-rows:subgrid}
+  }
 }
-@media(max-width:355px){.pick{padding:5px}.picked .pass{display:none}.selected-text{font-size:14px}.kind{font-size:13px}}
+@media(max-width:355px){
+  .pick{padding:5px}.picked .pass{display:none}
+  .selected-text{font-size:14px;padding-inline:5px;gap:3px;letter-spacing:-.012em}
+  .pick>.select-wrap .selected-text{font-size:13px}
+  .kind{font-size:13px}
+}
+
+/* The text-only preview has a heading and a disclosure arrow, with no artwork column. */
+.plan-head.compact-head{display:flex;justify-content:space-between;gap:12px;padding:14px 16px}
+.compact-head .plan-label{flex:1;min-width:0}
+.compact-head .arrow{flex:none}

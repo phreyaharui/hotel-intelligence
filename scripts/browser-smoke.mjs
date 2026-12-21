@@ -334,6 +334,13 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await page.locator('#list .program').first().waitFor();
    assert.equal(await page.locator('#list .program').count(),plans.length);
    assert.equal(await page.locator('#list .program[open]').count(),0);
+   if(opts.isMobile){
+     const aligned=await page.locator('#list .plan-head').evaluateAll(rows=>rows.every(row=>{
+       const left=row.getBoundingClientRect().left+parseFloat(getComputedStyle(row).paddingLeft);
+       return ['.name','.owner','.brief'].every(selector=>Math.abs(row.querySelector(selector).getBoundingClientRect().left-left)<1);
+     }));
+     assert(aligned,'Mobile program names, owners and summaries must share a left edge');
+   }
    const q=page.locator('#query');
    await q.fill('嘉佩樂');
    assert(await page.locator('#discovery').isVisible());
