@@ -29,6 +29,7 @@ for (const p of plans) {
   if(p.end)assert(validDay(p.end)&&p.end>=p.checked,p.id+' end date');
   for(const variant of p.next?[p,p.next]:[p]){
     assert([variant.booking,variant.renewal,variant.period,variant.summary].every(text),p.id+' booking and validity');
+    if(p.rooms!==undefined||variant.rooms!==undefined)assert(text(variant.rooms),p.id+' room and guest rules');
     if(variant.changes)assert(Array.isArray(variant.changes)&&variant.changes.length&&variant.changes.every(text),p.id+' announcement');
   }
   if(p.next){

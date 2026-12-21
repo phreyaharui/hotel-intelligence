@@ -33,7 +33,7 @@
     }
     return links;
   }
-  const practical={booking:'訂房與代訂',renewal:'保級與效期'};
+  const practical={booking:'訂房與代訂',rooms:'多房與同行',renewal:'保級與效期'};
   function conditions(p) {
     const section=box('dl','conditions');
     for(const [key,label] of Object.entries(practical)){
@@ -987,14 +987,14 @@
   function renderPairs() {
     const chosen=selected.map(s=>s.plan.tiers[s.index]);
     const content=box('div','pairs');
-    const fields=[['period','計算期間'],...Object.entries(columns),...Object.entries(practical)];
+    const fields=[['period','計算期間'],...Object.entries(columns),...Object.entries(practical).filter(([key])=>selected.some(s=>s.plan[key]))];
     if(selected.some(s=>s.plan.changes?.length))fields.push(['changes','已公告的制度異動']);
     for (const [key,label] of fields) {
       const row=box('div','pair');
       row.append(box('strong',null,label));
       selected.forEach(({plan},i)=>{
         const val=key==='changes' ? plan.changes?.join('\n\n') : (chosen[i][key]??plan[key]);
-        row.append(box('div',val?'':'dash',val||'—'));
+        row.append(box('div',val?'':'dash',val||(key==='rooms'?'未列多房規則':'—')));
       });
       content.append(row);
     }

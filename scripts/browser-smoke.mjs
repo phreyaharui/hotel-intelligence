@@ -433,7 +433,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    assert.equal(await page.locator('#brilliant select').inputValue(),'0');
    assert.equal(await page.locator('#brilliant .matrix .chosen th').textContent(),'Onyx');
    await page.locator('#brilliant > summary').click();
-   for(const id of ['seibu','brilliant','ambassador','i-prefer','shilla','taj','with-banyan','imperial','emaar','explorer','smith','tainan']){
+   for(const id of ['mgh','one-harmony','seibu','brilliant','ambassador','i-prefer','shilla','taj','with-banyan','imperial','emaar','explorer','smith','tainan']){
      const plan=plans.find(p=>p.id===id);
      if(!plan) continue;
      await q.fill(plan.name);
@@ -441,7 +441,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
      assert(await card.isVisible());
      await card.locator('summary').first().click();
      assert.equal(await card.locator('.art-story p').textContent(),plan.artwork.story);
-     assert.deepEqual(await card.locator('.conditions dd').allTextContents(),[plan.booking,plan.renewal]);
+     assert.deepEqual(await card.locator('.conditions dd').allTextContents(),[plan.booking,plan.rooms,plan.renewal].filter(Boolean));
      assert.deepEqual(await card.locator('.plan-changes p').allTextContents(),plan.changes||[]);
      assert.deepEqual(await card.locator('.art-story a').evaluateAll(links=>links.map(a=>a.getAttribute('href'))),plan.artwork.urls);
      assert.equal(await card.locator('select').inputValue(),'0');
@@ -467,7 +467,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    assert.equal(await page.locator('#picks .pick').last().locator('select').last().inputValue(),'0');
    await page.locator('#picks .pick').last().locator('select').last().selectOption({label:'Globalist'});
    assert((await page.locator('#cross').innerText()).includes('100,000'));
-   for(const key of ['booking','renewal']){
+   for(const key of ['booking','rooms','renewal']){
      const expected=['honors','hyatt'].map(id=>plans.find(p=>p.id===id)[key]);
      const values=await page.locator('.pair div').allTextContents();
      assert(expected.every(t=>values.includes(t)),'Compare '+key);
