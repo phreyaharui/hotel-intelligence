@@ -46,21 +46,6 @@ a{text-underline-offset:3px}
 .arrow{display:grid;place-items:center;width:28px;height:28px;color:var(--pine)}
 .arrow::before{content:"";width:9px;height:9px;border-bottom:1.6px solid;border-right:1.6px solid;transform:translateY(-3px) rotate(45deg)}
 .program[open] .arrow::before{transform:translateY(3px) rotate(225deg)}
-/* Miniature key cards use original architectural, landscape and fan motifs. */
-.pass{--ink:#28524a;--deep:#112b29;display:block;position:relative;isolation:isolate;width:100%;aspect-ratio:1.59;border-radius:7px;background:linear-gradient(123deg,var(--ink),var(--deep));color:#f5d89b;overflow:hidden;box-shadow:0 2px 4px #17241d21}
-.pass .border{position:absolute;inset:7% 5%;border:1px solid #eed59d78;border-radius:3px}
-.pass .sun{position:absolute;height:13%;aspect-ratio:1;left:15%;top:23%;border-radius:50%;background:#f4db9e}
-.pass .lines{position:absolute;bottom:-14%;right:-10%;width:80%;height:100%;background:repeating-radial-gradient(ellipse at 50% 100%,transparent 0 6%,currentColor 6.5% 7%,transparent 7.5% 11%);opacity:.77}
-.program:nth-child(3n+2) .lines,.pick:last-child .lines{width:136%;height:85%;bottom:0;right:-15%;background:repeating-radial-gradient(ellipse at 73% 160%,transparent 0 5.4%,currentColor 5.8% 6.1%,transparent 6.6% 8.4%)}
-.program:nth-child(3n) .lines{right:-6%;bottom:-20%;width:85%;height:112%;transform:rotate(45deg);background:repeating-linear-gradient(90deg,transparent 0 7%,currentColor 7.3% 8%,transparent 8.5% 12%),repeating-linear-gradient(0deg,transparent 0 7%,currentColor 7.3% 8%,transparent 8.5% 12%);opacity:.54}
-.pass-bonvoy,.pass-tokyu,.pass-leaders{--ink:#934957;--deep:#441927}
-.pass-honors,.pass-one-harmony,.pass-radisson{--ink:#395e86;--deep:#102543}
-.pass-hyatt,.pass-seibu,.pass-i-prefer{--ink:#357d77;--deep:#103e3c}
-.pass-ihg,.pass-lotte,.pass-jumeirah{--ink:#b26d40;--deep:#613526}
-.pass-accor,.pass-slh,.pass-mgh{--ink:#414c7a;--deep:#171f3c}
-.pass-fans,.pass-ambassador{--ink:#545457;--deep:#1d1e25}
-.pass-shangri-la,.pass-silks{--ink:#ae8749;--deep:#635132;color:#ffefbb}
-.pass-brilliant,.pass-discovery{--ink:#765580;--deep:#342239}
 .detail{padding:20px 24px}
 .intro,.footnote,.brand-scope,.sources{color:var(--muted);font-size:14px;line-height:1.6}
 .choose{gap:12px;margin:10px 0 16px;font-size:14px}
@@ -180,13 +165,75 @@ footer{line-height:1.7}
   }
 }
 @media(max-width:355px){
-  .pick{padding:5px}.picked .pass{display:none}
+  .pick{padding:5px}
   .selected-text{font-size:14px;padding-inline:5px;gap:3px;letter-spacing:-.012em}
   .pick>.select-wrap .selected-text{font-size:13px}
   .kind{font-size:13px}
 }
 
-/* The text-only preview has a heading and a disclosure arrow, with no artwork column. */
-.plan-head.compact-head{display:flex;justify-content:space-between;gap:12px;padding:14px 16px}
-.compact-head .plan-label{flex:1;min-width:0}
-.compact-head .arrow{flex:none}
+/* Membership card gallery and the compact programme index. */
+.pass{display:block;isolation:isolate;position:relative;aspect-ratio:1.6;width:100%;overflow:hidden;border-radius:9px;box-shadow:0 3px 7px #17241d1a,0 1px 2px #122f2820;line-height:0}
+.pass svg{display:block;width:100%;height:auto}
+#list .plan-head{grid-template-columns:138px minmax(205px,1fr) minmax(200px,1.2fr) 94px 28px;gap:20px}
+#list .program[open]>.plan-head{grid-template-columns:minmax(235px,28%) 1fr 110px 28px;gap:8px 26px}
+#list .program[open] .pass{grid-row:1/3;grid-column:1;border-radius:13px}
+#list .program[open] :is(.brief,.plan-label){grid-column:2}
+#list .program[open] .plan-label{grid-row:1;align-self:end}
+#list .program[open] .brief{grid-row:2;align-self:start}
+#list .program[open] .plan-meta{grid-row:1/3;grid-column:3}
+#list .program[open] .arrow{grid-row:1/3;grid-column:4}
+.presentation{display:flex;gap:12px;align-items:center;margin-bottom:18px;justify-content:space-between}
+.presentation p{margin:0;font-size:13px;line-height:1.55;color:#50645c}
+.layout-choices{display:flex;align-items:center;background:#e9ece6;gap:2px;border-radius:8px;flex:none;padding:3px}
+.layout-choices button{min-height:34px;line-height:1.5;padding:4px 17px;font-size:14px;border:0;background:none;color:#4b6059;border-radius:6px}
+.layout-choices button[aria-pressed=true]{background:white;box-shadow:0 1px 4px #193d3521;color:var(--pine);font-weight:600}
+#list.gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:19px;align-items:start}
+#list.gallery .program[open]{grid-column:1/-1}
+#list.gallery .program:not([open])>.plan-head{
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 10px;box-sizing:border-box;
+  background:#fff;padding:13px;align-items:center;grid-template-rows:auto auto;
+}
+#list.gallery .program:not([open]) .pass{grid-area:1/1/2/-1;border-radius:12px}
+#list.gallery .program:not([open]) .plan-label{grid-area:2/1;line-height:1.36;padding:0 4px 3px}
+#list.gallery .program:not([open]) .name{font-size:19px;letter-spacing:0}
+#list.gallery .program:not([open]) .owner{font-size:14px;margin-top:4px}
+#list.gallery .program:not([open]) .arrow{grid-area:2/2;margin-inline-end:5px;width:24px}
+#list.gallery .program:not([open]) :is(.brief,.plan-meta){display:none}
+#list.gallery .program:not([open]):hover{border-color:#9dac9e;box-shadow:0 5px 18px #1831280d}
+#list.gallery .program:not([open]):hover .arrow{color:var(--gold)}
+#list .program[open] .pass{align-self:center}
+#picks .picked .pass{width:min(44%,152px);display:block;border-radius:6px}
+#picks .picked{font-size:16px;line-height:1.5;gap:16px}
+@media(max-width:980px){
+ #list.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+ #list .plan-head,#list .program[open]>.plan-head{grid-template-columns:140px minmax(0,1fr) 82px 22px;gap:6px 16px;padding:16px}
+ #list .program[open]>.plan-head{grid-template-columns:minmax(200px,32%) minmax(0,1fr) 82px 22px}
+ #list .plan-head .pass,.plan-meta,.arrow{grid-row:1/3}
+ #list .plan-meta{grid-column:3}
+ #list .arrow{grid-column:4}
+ #list .brief{grid-column:2;font-size:14px}
+}
+@media(max-width:680px){
+ .presentation{gap:12px;margin-bottom:10px}
+ .presentation p{font-size:12px}
+ .layout-choices button{min-height:38px;padding-inline:12px}
+ #list .plan-head{grid-template-columns:minmax(0,1fr) 79px 16px;gap:9px;padding:14px}
+ #list .plan-head .pass{grid-column:2;grid-row:1}
+ #list .arrow{grid-column:3;grid-row:1}
+ #list .brief,#list .plan-meta{grid-column:1/-1}
+ #list .plan-meta{grid-row:3}
+ #list .program[open]>.plan-head{grid-template-columns:minmax(0,1fr) 22px;gap:10px 8px;padding:14px}
+ #list .program[open] .pass{grid-area:1/1/2/-1;max-width:350px;justify-self:center}
+ #list .program[open] .plan-label{grid-area:2/1}
+ #list .program[open] .arrow{grid-area:2/2}
+ #list .program[open] .plan-meta{grid-area:3/1/4/-1}
+ #list .program[open] .brief{display:none}
+ #picks .picked{display:grid;align-self:start;font-size:13px;gap:7px}
+ #picks .picked .pass{width:100%;max-width:176px}
+ #picks .pick{align-content:start}
+}
+@media(max-width:605px){
+ #list.gallery{grid-template-columns:minmax(0,1fr)}
+ #list.gallery .program:not([open])>.plan-head{padding:12px;gap:12px 8px}
+}
+@media(max-height:700px){#picks{position:static}}

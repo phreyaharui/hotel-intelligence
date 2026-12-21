@@ -7,9 +7,9 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>飯店集團會員制度｜Hotel Loyalty Guide</title>
   <link rel="stylesheet" href="style.css?v=20261221-members1">
-  <link rel="stylesheet" href="memberships.css?v=20261221-2">
+  <link rel="stylesheet" href="memberships.css?v=766182a70067">
   <script src="source-links.js?v=sec1" defer></script>
-  <script src="memberships.js?v=20261221-1" defer></script>
+  <script src="memberships.js?v=d82d36b7a52a" defer></script>
 </head>
 <body>
 <header>
@@ -51,7 +51,14 @@
       <div id="kinds" role="group" aria-label="會員計畫類別"></div>
       <span id="count" role="status" aria-live="polite"></span>
     </div>
-    <div id="list"></div>
+    <div class="presentation">
+      <p>卡面為原創示意，實際會籍以各計畫官方資料為準。</p>
+      <div class="layout-choices" role="group" aria-label="瀏覽方式">
+        <button type="button" id="galleryMode" aria-pressed="true">卡面</button>
+        <button type="button" id="rowMode" aria-pressed="false">清單</button>
+      </div>
+    </div>
+    <div id="list" class="gallery"></div>
     <div id="empty" hidden><p>找不到符合的計畫。可改用集團名稱，或查看其他類別。</p><button id="reset">清除篩選</button></div>
   </div>
   <div id="comparison" hidden>

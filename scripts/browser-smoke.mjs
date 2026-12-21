@@ -334,6 +334,12 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await page.locator('#list .program').first().waitFor();
    assert.equal(await page.locator('#list .program').count(),plans.length);
    assert.equal(await page.locator('#list .program[open]').count(),0);
+   assert.equal(await page.locator('#list.gallery .pass svg').count(),plans.length);
+   assert.equal(await page.locator('#slh .pass [id$="-brass"]').count(),1);
+   assert.equal(await page.locator('#leaders .pass [id$="-brass"]').count(),0);
+   await overflow();
+   await page.locator('#rowMode').click();
+   assert.equal(await page.locator('#rowMode').getAttribute('aria-pressed'),'true');
    if(opts.isMobile){
      const aligned=await page.locator('#list .plan-head').evaluateAll(rows=>rows.every(row=>{
        const left=row.getBoundingClientRect().left+parseFloat(getComputedStyle(row).paddingLeft);
@@ -341,6 +347,8 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
      }));
      assert(aligned,'Mobile program names, owners and summaries must share a left edge');
    }
+   await page.locator('#galleryMode').click();
+   assert.equal(await page.locator('#galleryMode').getAttribute('aria-pressed'),'true');
    const q=page.locator('#query');
    await q.fill('嘉佩樂');
    assert(await page.locator('#discovery').isVisible());
@@ -348,6 +356,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    assert.equal(await page.locator('#list .program:visible').count(),1);
    await page.locator('#honors > summary').click();
    await page.locator('#honors select').selectOption({label:'Diamond Reserve'});
+   assert.equal(await page.locator('#honors .pass text').last().textContent(),'Diamond Reserve');
    assert((await page.locator('#honors').innerText()).includes('18,000'));
    await overflow();
    await page.locator('#honors .small-compare').click();
