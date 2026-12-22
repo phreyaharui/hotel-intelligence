@@ -200,7 +200,8 @@
       "action": "查詢客房與房價",
       "channel": "飯店直訂",
       "firstStay": "2027-08-01",
-      "stayLabel": "首個可選日"
+      "stayLabel": "首個可選日",
+      "terms": "如需在 8 月前入住，可洽杭州館訂房部 mohgz-reservations@mohg.com 或致電 +86 132 1610 6819。"
     },
     "searchAliases": [
       "杭州文華東方酒店",
@@ -1822,7 +1823,8 @@
       "openingLabel": "預計開幕",
       "note": "2027 年先由萬豪營運，預計 2032 年初加入豪華精選。開賣日及開幕時適用的會員禮遇仍待公布。",
       "url": "https://www.onebangkok.com/en/press-media/pathom-house/",
-      "action": "查看開發商公告"
+      "action": "查看開發商公告",
+      "terms": "萬豪新館名錄列出的泰國業務部信箱為 sales.thailand@marriott.com。詢問時請註明 One Bangkok 的 PATHOM HOUSE。"
     },
     "searchAliases": [
       "曼谷 PATHOM HOUSE",
@@ -1914,6 +1916,10 @@
       [
         "萬豪烏布客房介紹",
         "https://www.marriott.com/en-gb/hotels/dpsuj-jw-marriott-bali-ubud-resort-and-spa/rooms/"
+      ],
+      [
+        "Agoda 烏布館房況",
+        "https://www.agoda.com/jw-marriott-bali-ubud-resort-spa/hotel/bali-id.html"
       ]
     ],
     "progress": "萬豪峇里島新館頁列 6 月，開幕名錄列第 2 季、102 間，萬豪亞太 12 月公告則列第 3 季、101 間。",
@@ -1928,7 +1934,8 @@
       "openingLabel": "暫定開幕",
       "note": "萬豪列出的時程有 6 月及第 3 季兩種。官網查詢 6 至 11 月，1 人住 1 晚與 2 人住 2 晚都沒有可選入住日。",
       "url": "https://www.marriott.com/en-us/hotels/dpsuj-jw-marriott-bali-ubud-resort-and-spa/overview/",
-      "action": "查看萬豪房價"
+      "action": "查看萬豪房價",
+      "terms": "Agoda 查詢 6 月 22 至 24 日，2 位成人住 1 間房，未列可訂房型。可致電烏布館 +62 361 2016688 詢問其他日期。"
     },
     "searchAliases": [
       "峇里島烏布 JW 萬豪度假村",
@@ -2032,7 +2039,8 @@
       "url": "https://casatuya.com/",
       "action": "查詢別墅房價",
       "channel": "飯店直訂",
-      "firstStay": "2027-07-01"
+      "firstStay": "2027-07-01",
+      "terms": "如需確認特定別墅房型或其他入住日期，可洽 reservations@casatuya.com。"
     },
     "searchAliases": [
       "峇里島 Casa Tuya",
@@ -2067,7 +2075,7 @@
       "checked": "2026-12-22",
       "localName": "拉達克 Rignas",
       "openingLabel": "預計開幕",
-      "note": "羅萊夏朵列出每晚 350 美元起、至少連住 2 晚。聯盟尚未列明開賣日期或可入住的房晚。",
+      "note": "羅萊夏朵預告 4 月開幕，16 間客房含 4 間套房。每晚參考價 350 美元起，須連住至少 2 晚，首個可訂日期待公布。",
       "url": "https://www.relaischateaux.com/us/about/press-room/relais-and-chateaux-welcomes-16-new-members/",
       "action": "羅萊夏朵公告",
       "minNights": 2
@@ -3560,9 +3568,10 @@
       "checked": "2026-12-22",
       "localName": "DON MAAGA MALDIVES",
       "openingLabel": "預計開幕",
-      "note": "可透過訂房部信箱 reservations@donmaaga.com 詢問住宿，首批可訂日期與房價待公布。",
+      "note": "飯店預告第 2 季開幕，尚未公布首批可訂日期及房價。",
       "url": "https://donmaaga.com/contact-us",
-      "action": "查看訂房部聯絡方式"
+      "action": "查看訂房部聯絡方式",
+      "terms": "可填寫官網洽詢表，或寄信至 reservations@donmaaga.com 詢問入住日期和別墅房型。"
     },
     "searchAliases": [
       "DON MAAGA MALDIVES",
@@ -3821,7 +3830,8 @@
       "openingLabel": "預計加入萬豪",
       "note": "萬豪官網明列尚未接受這間飯店的預訂。6 月為預告時程，開賣日期待公布。",
       "url": "https://www.marriott.com/en-us/hotels/dpsrb-the-royal-beach-seminyak-bali/overview/",
-      "action": "查看萬豪公告"
+      "action": "查看萬豪公告",
+      "terms": "如需確認水明漾館開賣日期，可致電 +62 361 730730。"
     },
     "searchAliases": [
       "峇里島水明漾 Royal Beach 傲途格精選度假村",
@@ -3868,7 +3878,8 @@
       "openingLabel": "暫定開幕",
       "note": "萬豪亞太公告及新館名錄分列第 1 季與第 2 季。尚未公布個人訂房開賣日。",
       "url": "https://www.marriott.com/en-us/marriott-brands/portfolio/openings",
-      "action": "查看萬豪新館名錄"
+      "action": "查看萬豪新館名錄",
+      "terms": "萬豪新館名錄提供印度業務部信箱 sales.india@marriott.com。詢問時請註明 The St. Regis New Delhi，同區還有另一間新館 Marriott Marquis。"
     },
     "searchAliases": [
       "新德里瑞吉酒店",
@@ -4072,7 +4083,8 @@
       "openingLabel": "預計開幕",
       "note": "米瑞莎新館已接受住宿洽詢。可聯絡訂房部 info@taruvillas.com，實際入住日期及房價待確認。",
       "url": "https://taruvillas.com/sri-lanka/contact-us/",
-      "action": "聯絡訂房部"
+      "action": "聯絡訂房部",
+      "terms": "可致電 +94 766 461 461，或在集團官網填寫需求。請註明欲入住 Mirissa 新館。"
     },
     "searchAliases": [
       "Taru Villas Mirissa",

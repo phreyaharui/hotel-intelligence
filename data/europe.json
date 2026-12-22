@@ -532,9 +532,9 @@
         "https://onemileatatime.com/news/rosewood-blue-palace-crete/"
       ]
     ],
-    "progress": "克里特島原 Blue Palace 改以瑰麗品牌營運，154 間住宿包含客房、套房與獨棟別墅。",
+    "progress": "克里特島原 Blue Palace 改以瑰麗品牌營運，154 間住宿包含客房、套房與別墅。瑰麗於 2026 年 12 月 1 日宣布開放夏季訂房。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "克里特大區",
     "formerName": "Blue Palace",
     "bookingStatus": "已開放訂房",
@@ -551,13 +551,12 @@
       "checked": "2026-12-22",
       "localName": "克里特島藍宮瑰麗度假村",
       "openingLabel": "預計換牌",
-      "note": "瑰麗於 2026 年 12 月 1 日宣布開放夏季訂房。旅遊媒體查到 7 月 15 日起的房價，首個入住日仍以飯店公告為準。",
+      "note": "瑰麗官網可選 7 月 15 至 16 日雙人入住的海景豪華房。Opening Celebration 含每日早餐及克里特島迎賓禮。",
       "url": "https://www.rosewoodhotels.com/en/blue-palace",
       "action": "查詢瑰麗房價",
       "channel": "飯店直訂",
-      "stayNote": "2027 年夏季",
-      "stayLabel": "可訂季節",
-      "terms": "客房預訂可洽 bluepalace.reservations@rosewoodhotels.com。"
+      "terms": "此查價範例須在訂房時全額預付。免費取消期限為入住日前 21 天的當地時間下午 2 點，逾期收取全額房費。其他日期請洽 bluepalace.reservations@rosewoodhotels.com。",
+      "sampleStay": "2027-07-15"
     },
     "searchAliases": [
       "克里特島藍宮瑰麗度假村",
@@ -565,7 +564,9 @@
       "克里特島",
       "伊羅達",
       "藍宮",
-      "Blue Palace Elounda"
+      "Blue Palace Elounda",
+      "Opening Celebration",
+      "Kerasma"
     ]
   },
   {
@@ -1019,7 +1020,8 @@
       "openingLabel": "預計重開",
       "note": "莊園因整修暫停營業，Belmond 預告 2027 年夏末重開。住宿和餐廳的預約時程須分別確認。",
       "url": "https://www.belmond.com/en/hotels/europe/uk/le-manoir-aux-quat-saisons-oxfordshire",
-      "action": "查看莊園公告"
+      "action": "查看莊園公告",
+      "terms": "可致電莊園 +44 1844 278 881，分別確認客房及餐廳恢復接單的日期。"
     },
     "bookingStatus": "訂房狀態待確認",
     "searchAliases": [
@@ -1159,6 +1161,10 @@
       [
         "換牌公告",
         "https://media.minorhotels.com/en-GLO/272679-minor-hotels-to-bring-minor-reserve-collection-to-the-uk-with-reimagining-of-london-s-iconic-dukes/"
+      ],
+      [
+        "Booking.com 原館訂房狀態",
+        "https://www.booking.com/hotel/gb/dukes.en-gb.html"
       ]
     ],
     "progress": "倫敦聖詹姆士區的 Dukes 整修後將加入 Minor Reserve Collection，預計 2027 年第 2 季重開。",
@@ -1179,7 +1185,7 @@
       "checked": "2026-12-22",
       "localName": "倫敦杜克斯酒店 Minor Reserve Collection",
       "openingLabel": "預計換牌",
-      "note": "聖詹姆士區原 Dukes London 整修後將加入 Minor Reserve Collection。尚未確認新品牌開始接待的日期。",
+      "note": "原館整修中，預計第 2 季以 Minor Reserve Collection 旗下飯店重開。Booking.com 的原館頁目前暫停接單，新館開賣日期待確認。",
       "url": "https://www.minorhotels.com/en/upcoming-openings/dukes-london-minor-reserve-collection",
       "action": "查看換牌計畫"
     },
@@ -1238,9 +1244,10 @@
       "checked": "2026-12-22",
       "localName": "威尼托 Villa Emo 別墅",
       "openingLabel": "預計開幕",
-      "note": "聯盟預告 5 月開放住宿。別墅參觀仍可安排，客房的入住日期待飯店公布。",
-      "url": "https://www.relaischateaux.com/us/about/press-room/relais-and-chateaux-welcomes-16-new-members/",
-      "action": "查看羅萊夏朵公告"
+      "note": "羅萊夏朵預告 5 月開放住宿，每晚參考價 525 美元起。別墅參觀與住宿分開預約，首個可訂房晚仍待確認。",
+      "url": "https://almae-collection.com/en/",
+      "action": "查看營運方聯絡方式",
+      "terms": "可向 Almae Collection 洽詢，信箱為 contact@almae-collection.com。請註明位於 Fanzolo 的 Villa Emo。"
     },
     "bookingStatus": "訂房狀態待確認"
   },
@@ -1269,6 +1276,10 @@
       [
         "住宿禮券效期及使用條件",
         "https://villacose.secretbox.fr/sejours/sejour-secret-privilege-1-nuit.html"
+      ],
+      [
+        "雙人住宿券及差額說明",
+        "https://www.secretbox.fr/villa-cose/sejour-secret-privilege-1-nuit.html"
       ]
     ],
     "progress": "預計 2027 年春季開幕，23 間客房含 6 間套房。飯店正在申請五星評鑑，接待 15 歲以上旅客。",
@@ -1301,7 +1312,7 @@
       "note": "飯店已推出住宿禮券，仍須另約入住日期。券面以 5 月 1 日估算效期，實際開幕日待公布。",
       "url": "https://magazine.villacose.com/fr/un-secret-a-offrir-la-boutique-officielle-de-la-villa-cose-ouvre-ses-portes/",
       "action": "查看住宿禮券說明",
-      "terms": "Secret Privilège 一晚住宿券自正式開幕起有效一年。訂房時須告知持券，房價高於 600 歐元的住宿抵用額時須補差額。飯店接待年滿 15 歲的旅客。"
+      "terms": "Secret Privilège 雙人一晚禮券含早餐，住宿抵用額 600 歐元。房價較高時須補差額，較低時餘額可在住宿期間抵用。禮券自正式開幕起有效一年，飯店接待年滿 15 歲的旅客。"
     },
     "bookingStatus": "訂房狀態待確認"
   },
@@ -1347,9 +1358,10 @@
       "checked": "2026-12-22",
       "localName": "波爾多格里薩克城堡飯店",
       "openingLabel": "預計開幕",
-      "note": "莊園預計 6 月迎賓。新飯店的 36 間客房分布於主堡和莊園聚落，實際可訂日期仍待公布。",
+      "note": "莊園預計 6 月開幕，羅萊夏朵列出每晚參考價 280 美元起。官網已受理客製化禮券訂購，實際住宿日期仍須另洽。",
       "url": "https://chateaudegrissac.com/",
-      "action": "查看莊園官網"
+      "action": "查看莊園聯絡方式",
+      "terms": "可寄信至 contacthotel@chateaudegrissac.com 詢問日期。主堡有 12 間客房與套房，另有 24 間位於莊園聚落。"
     },
     "bookingStatus": "訂房狀態待確認"
   },
@@ -1436,6 +1448,10 @@
       [
         "設計與在地文化",
         "https://www.theosorio.com/en/the-osorio/"
+      ],
+      [
+        "開幕專案及適用期間",
+        "https://www.theosorio.com/en/exclusive-offers/the-opening-edition/106/"
       ]
     ],
     "progress": "飯店與聯盟均預告 2027 年春季開幕，規劃 49 間客房與套房。",
@@ -1452,7 +1468,8 @@
       "里斯本奧索里奧酒店",
       "奧索里歐",
       "Lisboa",
-      "Lisbon"
+      "Lisbon",
+      "The Opening Edition"
     ],
     "alliance": "Preferred Hotels & Resorts",
     "allianceCollection": "L.V.X. Collection",
@@ -1462,16 +1479,22 @@
       "checked": "2026-12-17"
     },
     "booking": {
-      "status": "pending",
+      "status": "open",
       "checked": "2026-12-22",
       "localName": "里斯本奧索里奧酒店",
       "openingLabel": "預計開幕",
-      "note": "官網可填寫入住、退房日期與人數，送出後由飯店回覆。春季開幕後的房型與可訂日期仍待確認。",
-      "url": "https://www.theosorio.com/en/",
-      "action": "向飯店洽詢住宿",
-      "terms": "訂房部信箱為 reservations@theosorio.com。"
+      "note": "The Opening Edition 雙人連住至少 2 晚享房費 85 折，含每日早餐、迎賓禮及 The Well 使用權。房況須由飯店確認。",
+      "url": "https://www.theosorio.com/en/exclusive-offers/the-opening-edition/106/",
+      "action": "查看開幕專案",
+      "terms": "限新訂單，折扣僅適用於住宿費，原則上不可併用其他優惠。可在官網填寫住宿需求，或洽 reservations@theosorio.com。",
+      "channel": "開幕專案",
+      "salesEnd": "2027-04-01",
+      "firstStay": "2027-04-01",
+      "stayThrough": "2027-12-23",
+      "minNights": 2,
+      "stayLabel": "專案入住起日"
     },
-    "bookingStatus": "訂房狀態待確認"
+    "bookingStatus": "已開放訂房 · 開幕專案"
   },
   {
     "row": [
@@ -1594,7 +1617,7 @@
       "action": "查詢安納塔拉房價",
       "channel": "飯店及訂房平台",
       "sampleStay": "2027-04-10",
-      "terms": "4 月 10 日是查到房價的入住範例。若安排 4 月上旬入住，建議付款前向飯店確認整修進度和接待日期。"
+      "terms": "官網預付方案含每日早餐及泳池、水療區使用權，另計 5% 服務費及城市稅。若預計 4 月上旬入住，付款前可致電 +385 52 707 000 確認接待日期。"
     },
     "bookingStatus": "已開放訂房",
     "searchAliases": [
@@ -1663,9 +1686,10 @@
       "checked": "2026-12-22",
       "localName": "羅亞爾河畔 Hautes Roches 石窟酒店",
       "openingLabel": "預計重開",
-      "note": "新業主預計 9 月重開，接待年滿 14 歲的旅客。新館房價和可入住日期仍待確認。",
+      "note": "羅萊夏朵預告 9 月重開，共有 15 間客房，含 7 間套房。每晚參考價 410 美元起，實際可訂日期仍待確認。",
       "url": "https://www.relaischateaux.com/us/about/press-room/relais-and-chateaux-welcomes-16-new-members/",
-      "action": "查看羅萊夏朵公告"
+      "action": "查看羅萊夏朵公告",
+      "terms": "飯店接待年滿 14 歲的旅客。"
     },
     "bookingStatus": "訂房狀態待確認"
   },
@@ -1730,7 +1754,7 @@
       "note": "5 月 1 至 3 日可訂附陽台的海景豪華雙人房，另有海景套房。飯店接待年滿 8 歲的旅客。",
       "url": "https://www.booking.com/hotel/it/romeo-massa-lubrense.html",
       "action": "查看平台房價",
-      "terms": "以 2 位成人入住 1 間房查詢，可選含早餐方案。訂房部信箱為 reservations.ml@theromeocollection.com。",
+      "terms": "查價條件為 2 位成人入住 1 間房，可選含早餐方案。訂房部信箱為 reservations.ml@theromeocollection.com，電話為 +39 081 604 1580。",
       "channel": "Booking.com",
       "sampleStay": "2027-05-01"
     },
@@ -1763,9 +1787,9 @@
         "https://www.aethos.com/legal/fraud-prevention"
       ]
     ],
-    "progress": "Aethos 預告 2027 年 6 月開幕，確切日期尚未公布。",
+    "progress": "飯店預告 2027 年 6 月開幕，官網已提供 6 月 15 日起的房價。正式開幕日仍待公布。",
     "risk": "",
-    "checked": "2026-12-17",
+    "checked": "2026-12-22",
     "adminDivision1": "里斯本區",
     "searchAliases": [
       "Villa Helena",
@@ -1774,7 +1798,8 @@
       "里斯本別墅",
       "里斯本 Aethos 酒店",
       "Lisboa",
-      "Lisbon"
+      "Lisbon",
+      "Aethos Early Bird"
     ],
     "scopeReview": {
       "basis": "five-star",
@@ -1782,16 +1807,20 @@
       "checked": "2026-12-17"
     },
     "booking": {
-      "status": "pending",
+      "status": "open",
       "checked": "2026-12-22",
       "localName": "里斯本 Aethos 酒店",
       "openingLabel": "預計開幕",
-      "note": "官網預告 6 月開幕。訂房平台連 1 月都列出房價，且多個房型價格相同。實際接待日期與房價仍待館方確認。",
+      "note": "官網首個可選入住日為 6 月 15 日。雙人入住至 17 日可選附庭院豪華房，提供早鳥及彈性房價。",
       "url": "https://www.aethos.com/destinations/lisbon",
-      "action": "查看里斯本新館",
-      "terms": "可向里斯本館訂房部洽詢，信箱為 reservations.lisbon@aethos.com。"
+      "action": "查詢里斯本館房價",
+      "terms": "Aethos Early Bird 須至少提前 14 天預訂，訂房時付清全額，不可更改或取消。彈性方案 Best Flexible Rate 另有取消條款，稅費請以訂房頁為準。可洽 reservations.lisbon@aethos.com。",
+      "channel": "飯店直訂",
+      "firstStay": "2027-06-15",
+      "sampleStay": "2027-06-15",
+      "stayLabel": "首個可選日"
     },
-    "bookingStatus": "訂房狀態待確認"
+    "bookingStatus": "已開放訂房 · 飯店直訂"
   },
   {
     "row": [
@@ -1814,6 +1843,10 @@
       [
         "7 月入住日期報導",
         "https://www.travelextra.ie/hotel-pitrizza-to-rebrand-as-cheval-blanc-in-summer-2027/"
+      ],
+      [
+        "白馬莊園訂房部",
+        "https://www.chevalblanc.com/en/maison/pitrizza/contact/"
       ]
     ],
     "progress": "白馬莊園官網列明薩丁尼亞島 Pitrizza 館將於 2027 年夏季迎賓，距 Porto Cervo 約五公里。",
@@ -1835,8 +1868,9 @@
       "localName": "薩丁尼亞島 Pitrizza 白馬莊園",
       "openingLabel": "預計換牌",
       "note": "媒體報導 7 月 1 日起可入住。官網僅預告夏季開幕，查詢 2 位成人入住 1 間房時，6 至 9 月均未見可選日期。",
-      "url": "https://www.chevalblanc.com/en/maison/pitrizza/",
-      "action": "查看白馬莊園官網"
+      "url": "https://www.chevalblanc.com/en/maison/pitrizza/contact/",
+      "action": "聯絡 Pitrizza 訂房部",
+      "terms": "如需確認 7 月初的住宿，可直接洽詢 Pitrizza 訂房部 res.pitrizza@chevalblanc.com，或致電 +39 0789 930 111。"
     },
     "bookingStatus": "訂房狀態待確認",
     "searchAliases": [
@@ -2494,7 +2528,8 @@
       "action": "查詢飯店房價",
       "channel": "飯店直訂",
       "firstStay": "2027-05-01",
-      "stayLabel": "公告入住起日"
+      "stayLabel": "公告入住起日",
+      "terms": "整修期間餐廳與酒吧也暫停營業。如需確認重開後的設施與訂房安排，可致電 +420 266 112 233。"
     },
     "bookingStatus": "已開放訂房",
     "searchAliases": [
@@ -2841,7 +2876,8 @@
       "openingLabel": "預計重開",
       "note": "希爾頓預告 5 月開幕，官網明列目前尚未接受訂房。",
       "url": "https://www.hilton.com/en/hotels/zrhwfqq-waldhaus-flims-grand-resort-and-spa/hotel-location/",
-      "action": "查看希爾頓公告"
+      "action": "查看希爾頓公告",
+      "terms": "原館整修期間可洽 info@waldhaus-flims.ch 或致電 +41 81 928 48 48，確切重開日期仍待公布。"
     },
     "searchAliases": [
       "弗利姆斯 Waldhaus 大度假酒店",
@@ -3150,7 +3186,7 @@
       ]
     ],
     "risk": "",
-    "checked": "2026-12-17",
+    "checked": "2026-12-22",
     "row": [
       "The Encounter Amsterdam",
       "荷蘭",
@@ -3158,7 +3194,7 @@
       "The Encounter",
       "2027",
       "第 2 季 · 197 間",
-      "https://winhotels.com/contact-us/",
+      "https://www.winhotels.com/contact-us/",
       "新飯店"
     ],
     "adminDivision1": "北荷蘭省",
@@ -3184,8 +3220,9 @@
       "localName": "阿姆斯特丹 The Encounter 酒店",
       "openingLabel": "暫定開幕",
       "note": "營運方列第 2 季，設計團隊則預告夏季。新館的散客房價與首個入住日尚待確認。",
-      "url": "https://winhotels.com/",
-      "action": "查看營運方名錄"
+      "url": "https://www.winhotels.com/contact-us/",
+      "action": "查看單館聯絡方式",
+      "terms": "可寄信至 info@encounterhotel.com。飯店地址為 Vlierweg 30，隔壁 32 號是同集團的 The Link Aparthotel。"
     },
     "bookingStatus": "訂房狀態待確認"
   },
@@ -3358,7 +3395,7 @@
       "action": "透過 IHG 查房價",
       "channel": "IHG 官網",
       "sampleStay": "2027-07-12",
-      "terms": "IHG 館址為巴黎第 16 區 4–6 Rue Leroux。此次以 1 位成人入住 1 間房、連住 2 晚查詢。"
+      "terms": "以 1 位成人住 2 晚查價。請認明巴黎第 16 區 4–6 Rue Leroux，可洽 reservation@letriompheparis.com 確認換牌日期。"
     },
     "bookingStatus": "已開放訂房"
   },
@@ -3560,7 +3597,7 @@
       "note": "Rocco Forte 預告翡翠海岸新館夏季迎賓，可向集團洽詢。Aleni 的開賣與入住首日待確認。",
       "url": "https://www.roccofortehotels.com/hotels-and-resorts/costa-smeralda-sardinia/",
       "action": "查看 Rocco Forte 新館",
-      "terms": "集團洽詢信箱為 enquiries@roccofortehotels.com。"
+      "terms": "可寄信至 enquiries@roccofortehotels.com 或致電 +44 20 7321 2626，請註明翡翠海岸 Porto Cervo 的 Aleni。"
     },
     "bookingStatus": "訂房狀態待確認",
     "searchAliases": [
@@ -4112,7 +4149,8 @@
       "openingLabel": "預計重開",
       "note": "萬豪列出 6 月開幕計畫，單館頁明確標示尚未開放預訂。",
       "url": "https://www.marriott.com/en-us/hotels/milgl-grand-hotel-locarno-a-luxury-collection-hotel/overview/",
-      "action": "查看萬豪訂房狀態"
+      "action": "查看萬豪訂房狀態",
+      "terms": "飯店提供洽詢信箱 info.grandhotellocarno@arabella.com 及電話 +41 91 800 8000。"
     },
     "bookingStatus": "尚未開放訂房"
   },
@@ -4647,6 +4685,10 @@
       [
         "IHSP 開發案資料",
         "https://ihsp.pt/portfolio"
+      ],
+      [
+        "Agoda 拉哥斯新館",
+        "https://www.agoda.com/en-ca/conrad-meia-praia-algarve/hotel/lagos-pt.html"
       ]
     ],
     "checked": "2026-12-17",
@@ -4674,7 +4716,8 @@
       "openingLabel": "預計開幕",
       "note": "拉哥斯新館預計春季迎賓。既有 Conrad Algarve 位於 Quinta do Lago，兩館的訂房資訊不可混用。",
       "url": "https://stories.hilton.com/emea/releases/hilton-signs-conrad-meia-praia-algarve-a-new-luxury-beachfront-resort-in-portugals-algarve",
-      "action": "查看希爾頓公告"
+      "action": "查看希爾頓公告",
+      "terms": "Agoda 以 2 位成人查詢 6 月 22 至 24 日，拉哥斯新館未列可訂房型。其他日期及希爾頓直訂房況仍待確認。"
     },
     "bookingStatus": "訂房狀態待確認"
   },

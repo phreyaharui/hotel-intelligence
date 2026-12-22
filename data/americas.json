@@ -367,6 +367,10 @@
       [
         "查看瑰麗住宿方案",
         "https://www.rosewoodhotels.com/en/calistoga/offers"
+      ],
+      [
+        "Rosewood Escapes 住宿條款",
+        "https://www.rosewoodhotels.com/en/calistoga/offers/rosewood-escapes"
       ]
     ],
     "progress": "瑰麗在 2026 年 11 月 5 日開放預訂，公告列出最早可入住日。",
@@ -385,7 +389,8 @@
       "channel": "瑰麗官網",
       "salesStart": "2026-11-05",
       "firstStay": "2027-04-15",
-      "stayLabel": "公告入住起日"
+      "stayLabel": "公告入住起日",
+      "terms": "Rosewood Escapes 含每日雙人早餐，適用於 2027 年 12 月 31 日前抵達的旅客。部分日期除外，團體不適用，且不可與其他優惠併用。"
     },
     "searchAliases": [
       "卡利斯托加瑰麗酒店",
@@ -664,6 +669,10 @@
       [
         "查看四季度假村",
         "https://www.fourseasons.com/dominicanrepublic/"
+      ],
+      [
+        "度假村聯絡表單",
+        "https://www.fourseasons.com/dominicanrepublic/contact-us/"
       ]
     ],
     "progress": "四季將 Playa Esmeralda 度假村的開幕時程細化至 2027 年年中。",
@@ -676,8 +685,9 @@
       "localName": "多明尼加 Tropicalia 四季度假酒店",
       "openingLabel": "預計開幕",
       "note": "四季官網預告年中在 Playa Esmeralda 迎賓。度假村規劃 95 間客房，實際可訂日期仍待確認。",
-      "url": "https://www.fourseasons.com/dominicanrepublic/",
-      "action": "查看四季度假村"
+      "url": "https://www.fourseasons.com/dominicanrepublic/contact-us/",
+      "action": "向四季度假村洽詢",
+      "terms": "可透過四季的度假村聯絡表單洽詢住宿。館址位於 Miches 的 Playa Esmeralda 海灘。"
     },
     "bookingStatus": "訂房狀態待確認",
     "searchAliases": [
@@ -685,7 +695,9 @@
       "多明尼加四季",
       "多明尼加共和國",
       "翡翠海灘",
-      "Tropicalía"
+      "Tropicalía",
+      "Miches",
+      "Playa Esmeralda"
     ]
   },
   {
@@ -792,11 +804,15 @@
       [
         "前身報導",
         "https://www.costar.com/article/282554331/minor-hotels-exec-shares-plans-on-expansion-strategies-and-wellness-role-in-real-estate"
+      ],
+      [
+        "集團開幕時程更新",
+        "https://media.minorhotels.com/en-GLO/274400-minor-hotels-appoints-karin-kopano-as-managing-director-of-the-wolseley-hotel-new-york/"
       ]
     ],
-    "progress": "Minor Hotels 以 2027 年第二季為目標，原 The Chatwal 將改為 The Wolseley 在紐約的首館。",
+    "progress": "The Wolseley 紐約首館規劃 76 間客房與套房。集團開幕計畫與人事公告均列 2027 年第 2 季，單館頁則寫年初。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "紐約州",
     "formerName": "The Chatwal, New York",
     "ownerReview": {
@@ -812,7 +828,7 @@
       "checked": "2026-12-22",
       "localName": "紐約沃爾斯利酒店",
       "openingLabel": "預計重開",
-      "note": "原 The Chatwal 將改裝為 76 間客房及套房。Minor 預計第 2 季迎賓，單館完整訂房頁仍待上線。",
+      "note": "Minor 的紐約新館頁預告年初開幕，集團另列第 2 季。原 The Chatwal 整修後的首個可訂房晚仍待確認。",
       "url": "https://www.minorhotels.com/en/upcoming-openings/the-wolseley-hotel-new-york",
       "action": "查看紐約新館"
     },
@@ -1189,13 +1205,13 @@
   },
   {
     "row": [
-      "Fasano Península Punta del Este",
+      "Fasano Punta Del Este",
       "烏拉圭",
       "Punta del Este",
       "Fasano",
       "2027",
       "9 至 10 月 · 分區整修完工目標",
-      "https://fasano.com.br/en/hotel/fasano-peninsula/",
+      "https://fasano.com.br/en/hotel/fasano-punta-del-este",
       ""
     ],
     "official": true,
@@ -1224,11 +1240,15 @@
       [
         "工程團隊訪談",
         "https://cadenadelmar.uy/local/javier-azcurra-fasano-peninsula-la-primera-etapa-estara-pronta-a-fin-de-ano-la-inversion-supera-los-usd-130-millones-entre-ambas-fases-24857"
+      ],
+      [
+        "原 Fasano Península 專頁",
+        "https://fasano.com.br/en/hotel/fasano-peninsula/"
       ]
     ],
-    "progress": "原 Enjoy Punta del Este 易主後採分區施工，整修期間持續營業。開發團隊預計於 2027 年 9 至 10 月完成整體翻新，Fasano 尚未公布正式開幕日。",
+    "progress": "原 Enjoy Punta del Este 易主後分區整修，官網現以 Fasano Punta Del Este 接受住宿預訂。工程團隊預計於 2027 年 9 至 10 月完成整體翻新。",
     "risk": "",
-    "checked": "2026-12-17",
+    "checked": "2026-12-22",
     "adminDivision1": "馬爾多納多省",
     "formerName": "Enjoy Punta del Este",
     "ownerReview": {
@@ -1241,22 +1261,33 @@
       ]
     },
     "booking": {
-      "status": "pending",
+      "status": "open",
       "checked": "2026-12-22",
-      "localName": "埃斯特角城法薩諾半島酒店",
+      "localName": "埃斯特角城法薩諾酒店",
       "openingLabel": "預計整修完工",
-      "note": "原 Enjoy 飯店分區整修期間持續營業。9 至 10 月是整體翻新完工目標，以 Fasano 新館名入住的日期待確認。",
-      "url": "https://fasano.com.br/en/hotel/fasano-peninsula/",
-      "action": "查看法薩諾新館"
+      "note": "官網可訂 2 月 10 至 11 日的海景豪華房。原 Enjoy 飯店分區整修，9 至 10 月為整體翻新完工目標。",
+      "url": "https://fasano.com.br/en/hotel/fasano-punta-del-este",
+      "action": "查詢海濱館房價",
+      "channel": "飯店直訂",
+      "sampleStay": "2027-02-10",
+      "terms": "以 1 位成人住 1 晚查詢，所選方案須全額付款，變更或取消均不退款。請認明 Playa Mansa 的 Parada 4 海濱館，另有獨立的 Fasano Las Piedras。訂房信箱為 reservas@fasanopuntadeleste.com。"
     },
-    "bookingStatus": "訂房狀態待確認",
+    "bookingStatus": "已開放訂房 · 飯店直訂",
     "searchAliases": [
       "埃斯特角城法薩諾半島酒店",
       "埃斯特角",
       "東角城",
       "法薩諾",
       "法沙諾",
-      "Fasano Peninsula"
+      "Fasano Peninsula",
+      "Fasano Península",
+      "Playa Mansa",
+      "Parada 4",
+      "Conrad Punta del Este",
+      "埃斯特角城法薩諾酒店"
+    ],
+    "previousNames": [
+      "Fasano Península Punta del Este"
     ]
   },
   {
@@ -2874,9 +2905,10 @@
       "checked": "2026-12-22",
       "localName": "聖胡安麗思卡爾頓酒店",
       "openingLabel": "預計重開",
-      "note": "萬豪最新名錄已改列 6 月重開。單館頁已公布房型，尚未確認一般客房可預訂的日期。",
-      "url": "https://www.marriott.com/en-us/destinations/puerto-rico/new-hotels.mi",
-      "action": "查看萬豪最新時程"
+      "note": "萬豪預告 6 月重開。以 1 位成人入住 1 晚查詢，官網 6 至 11 月的房價日曆均未列出可選入住日。",
+      "url": "https://www.ritzcarlton.com/en/hotels/sjurz-the-ritz-carlton-san-juan/overview/",
+      "action": "查詢聖胡安館房價",
+      "terms": "飯店位於 Isla Verde 海灘，代碼為 SJURZ。可致電 +1 787 253 1700 確認其他人數或晚數的房況。"
     },
     "bookingStatus": "訂房狀態待確認",
     "searchAliases": [

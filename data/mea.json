@@ -16,6 +16,10 @@
       [
         "查看四季飯店頁",
         "https://www.fourseasons.com/madinah/"
+      ],
+      [
+        "麥地那館聯絡表單",
+        "https://www.fourseasons.com/madinah/contact-us/"
       ]
     ],
     "progress": "四季將麥地那館列為年中開幕，館址鄰近先知清真寺與 Rawdah 入口。",
@@ -28,8 +32,9 @@
       "localName": "麥地那四季酒店",
       "openingLabel": "預計開幕",
       "note": "四季已公布鄰近先知清真寺的館址，開幕時間為年中。官網尚未列出可選的入住日。",
-      "url": "https://www.fourseasons.com/madinah/",
-      "action": "查看四季飯店頁"
+      "url": "https://www.fourseasons.com/madinah/contact-us/",
+      "action": "向麥地那四季洽詢",
+      "terms": "可透過飯店聯絡表單詢問住宿日期，請註明希望入住的日期、人數與房間數。"
     },
     "bookingStatus": "訂房狀態待確認",
     "searchAliases": [
@@ -835,7 +840,7 @@
       "note": "本頁追蹤整修中的尼羅河翼。歷史主樓已可預訂，房名含「Palace Nile View」的是主樓河景套房。",
       "url": "https://www.mandarinoriental.com/en/aswan/old-cataract",
       "action": "查看主樓房型",
-      "terms": "尼羅河翼的訂房狀態待確認，7 月為全館完工目標。可洽 moasw-reservations@mohg.com。"
+      "terms": "7 月為全館完工目標。若想入住尼羅河翼，請向 moasw-reservations@mohg.com 確認房型。整修期間暫不提供 Fans of M.O. 會員禮遇。"
     },
     "bookingStatus": "訂房狀態待確認",
     "searchAliases": [
@@ -1180,7 +1185,7 @@
       "channel": "營運方預訂",
       "firstStay": "2027-04-01",
       "stayLabel": "首季入住起日",
-      "terms": "房價按每人每晚計算，另收每人每晚 100 美元的公園、保育及社區費。查詢空房時請選 Zambia 的 Musesenji River Camp。"
+      "terms": "2027 年 4 至 6 月及 11 月每人每晚 1,300 美元，7 至 10 月為 1,895 美元，另收每人每晚 100 美元的公園、保育及社區費。查房時請選 Zambia 的 Musesenji River Camp。"
     },
     "bookingStatus": "已開放訂房",
     "searchAliases": [
@@ -1291,6 +1296,10 @@
       [
         "營地開幕資料",
         "https://www.elewanacollection.com/ngorongoro-explorer/at-a-glance/"
+      ],
+      [
+        "聯住方案與適用館別",
+        "https://www.elewanacollection.com/special-offers/non-resident/explorer-combo-offers-explore-more-for-less"
       ]
     ],
     "progress": "Minor Hotels 於 2026 年 9 月公告，位於恩戈羅恩戈羅火山口東緣的旅宿預計 2027 年 6 月開業。",
@@ -1305,13 +1314,13 @@
       "checked": "2026-12-22",
       "localName": "Elewana 恩戈羅恩戈羅探索者旅館",
       "openingLabel": "預計開幕",
-      "note": "可洽訂兩館聯住專案。恩戈羅恩戈羅與塞倫蓋提兩館各連住 2 晚，住宿費依季節享 9 折或 95 折。",
-      "url": "https://www.elewanacollection.com/special-offers/explorer-combo-offers-explore-more-for-less",
-      "action": "查看兩館聯住專案",
+      "note": "兩館各連住 2 晚，綠季與平季的住宿費享 9 折，旺季與高峰期享 95 折。須同時確認恩戈羅恩戈羅和塞倫蓋提兩館房況。",
+      "url": "https://www.elewanacollection.com/special-offers/non-resident/explorer-combo-offers-explore-more-for-less",
+      "action": "查看 Explorer 聯住專案",
       "channel": "兩館聯住",
       "stayNote": "依兩館房況",
       "stayLabel": "可入住日期",
-      "terms": "另有 5 晚方案，恩戈羅恩戈羅連住 2 晚、塞倫蓋提連住 3 晚，免收塞倫蓋提第 3 晚房費。5 晚方案不適用於 2027 年 6 月 1 日至 10 月 31 日及 12 月 20 日至 2028 年 1 月 4 日。 兩種方案均不可與其他折扣併用。",
+      "terms": "另有住 5 晚付 4 晚方案。恩戈羅恩戈羅連住 2 晚、塞倫蓋提連住 3 晚，免收塞倫蓋提第 3 晚房費。此方案不適用於 2027 年 6 月 1 日至 10 月 31 日及 12 月 20 日至 2028 年 1 月 4 日。兩種方案均限住宿費，不可與其他折扣併用。",
       "minNights": 4
     },
     "bookingStatus": "已開放訂房",
@@ -1915,7 +1924,8 @@
       "openingLabel": "預計重開",
       "note": "四季預計夏季完成翻修並重開。原館沿用同一名稱，重開後首個可入住日期尚待確認。",
       "url": "https://www.fourseasons.com/beirut/",
-      "action": "查看四季重開資訊"
+      "action": "查看四季重開資訊",
+      "terms": "可致電貝魯特館 +961 1 761000，詢問翻修後的接待日期與客房安排。"
     },
     "bookingStatus": "訂房狀態待確認",
     "searchAliases": [
@@ -1975,10 +1985,10 @@
       "checked": "2026-12-22",
       "localName": "Wilderness 埃托沙營地",
       "openingLabel": "預計開幕",
-      "note": "官網已列出 6 月 1 日起每人每晚的費率，分全包及自駕含早晚餐兩種。特定日期能否訂房仍待確認。",
+      "note": "官網自 6 月 1 日起列出參考費率，實際房況須向營地確認。可選全包或自駕含早晚餐方案。",
       "url": "https://www.wildernessdestinations.com/africa/namibia/etosha/wilderness-etosha",
-      "action": "查看兩種住宿費率",
-      "terms": "全包房價含三餐、每天兩次活動及公園費。自駕方案不含午餐、飲料及活動，詢價時請指定方案。"
+      "action": "查看營地費率與方案",
+      "terms": "6 至 10 月官網參考價為每人每晚 1,445 美元，報價隨匯率調整。全包含三餐、每天兩次活動及公園費，自駕含早晚餐方案不含午餐、飲料及活動。"
     },
     "bookingStatus": "訂房狀態待確認",
     "searchAliases": [
@@ -2926,7 +2936,7 @@
       "channel": "飯店直訂",
       "firstStay": "2027-04-01",
       "stayLabel": "公告入住起日",
-      "terms": "請在 Ulusaba 的預訂頁選 Rock Lodge。若希望獨享 Cliff Lodge，可另詢包棟安排。"
+      "terms": "請在 Ulusaba 預訂頁選 Rock Lodge。攜帶未滿 12 歲的兒童，或希望包下 Cliff Lodge，可洽 enquiries@virginlimitededition.co.za。"
     },
     "bookingStatus": "已開放訂房",
     "searchAliases": [
@@ -2976,7 +2986,7 @@
       "channel": "營運方預訂",
       "firstStay": "2027-08-01",
       "stayLabel": "公告房價起日",
-      "terms": "全館 9 間套房，其中 1 間為家庭套房。入住 4 晚以上可洽詢長住優惠，實際房況由營運方確認。"
+      "terms": "9 間套房中有 1 間家庭套房，最多住 4 人。全包價含每日三餐與每天兩次探索活動，連住 4 晚以上可洽詢長住優惠。實際房況由營運方確認。"
     },
     "bookingStatus": "已開放訂房",
     "searchAliases": [
@@ -3417,9 +3427,10 @@
       "checked": "2026-12-22",
       "localName": "Discover Collection 勒莫莫度假村",
       "openingLabel": "預計開幕",
-      "note": "官網可送出日期及住宿需求，顯示的空房僅供參考。營運方會以電子郵件回覆能否確認訂房。",
+      "note": "訂房日曆從 2027 年 5 月起接受住宿洽詢。頁面顯示的空房僅供參考，須等館方以電子郵件確認。",
       "url": "https://www.discovercollection.com/book/",
-      "action": "查看住宿洽詢表"
+      "action": "查看住宿洽詢表",
+      "terms": "洽詢時請填寫入住與退房日期、成人及兒童人數。表單將 0 至 12 歲的旅客列為兒童。"
     },
     "bookingStatus": "訂房狀態待確認"
   },
@@ -3753,7 +3764,11 @@
       "桑給巴爾 ananea Baron 度假酒店",
       "桑吉巴島",
       "巴倫",
-      "巴隆"
+      "巴隆",
+      "Village Suites",
+      "Signature Swim-Up",
+      "W1Q",
+      "W2Q"
     ],
     "scopeReview": {
       "basis": "luxury",
@@ -3765,9 +3780,10 @@
       "checked": "2026-12-22",
       "localName": "桑給巴爾 ananea Baron 度假酒店",
       "openingLabel": "預計開幕",
-      "note": "夏季開幕的全包式度假村已列入旅行社產品目錄，尚未確認可訂的入住日期。家庭可留意 Village Suites，直通泳池的部分套房限成人入住。",
+      "note": "全包式度假村預計夏季開幕。旅行社已公布房型，實際可訂日期仍待確認。親子旅客可選擇 Village Suites。",
       "url": "https://baronhotels.com/ananea-baron-zanzibar/",
-      "action": "查看度假村房型"
+      "action": "查看度假村房型",
+      "terms": "可直接通往泳池的 Signature Swim-Up 專區限年滿 16 歲的旅客入住，旅行社列有 W1Q 與 W2Q 兩種房型代碼。"
     },
     "bookingStatus": "訂房狀態待確認"
   },

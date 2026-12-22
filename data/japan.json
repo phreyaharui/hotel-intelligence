@@ -363,6 +363,10 @@
       [
         "飯店官網",
         "https://sapporo.trunk-hotel.com/"
+      ],
+      [
+        "札幌館聯絡表單",
+        "https://sapporo.trunk-hotel.com/contact"
       ]
     ],
     "progress": "營運集團已公告 2027 年 9 月 17 日開幕，飯店設於札幌大樓 Sapporo Daibiru 的 10 至 18 樓。",
@@ -379,7 +383,10 @@
       "checked": "2026-12-22",
       "localName": "札幌 TRUNK(HOTEL)",
       "openingLabel": "預計開幕",
-      "note": "2026 年 8 月開始受理的是婚禮預約。一般客房的開賣日仍待公布。"
+      "note": "飯店確定 9 月 17 日開幕。2026 年 8 月起先受理婚禮預約，客房開賣日待公布。",
+      "url": "https://sapporo.trunk-hotel.com/contact",
+      "action": "向札幌館洽詢",
+      "terms": "可透過札幌館聯絡表單詢問住宿，需填寫姓名、電子郵件、電話與詢問內容。"
     },
     "bookingStatus": "訂房待確認"
   },
@@ -460,6 +467,10 @@
       [
         "橫濱市觀光協會",
         "https://business.yokohamajapan.com/media/ja/news/new/"
+      ],
+      [
+        "既有橫濱希爾頓酒店",
+        "https://www.hilton.com/en/hotels/hndhihi-hilton-yokohama/"
       ]
     ],
     "progress": "希爾頓將橫濱館列入 2027 年開幕計畫。橫濱市觀光協會早期規劃列為 5 月，實際開幕月份仍待品牌確認。",
@@ -469,14 +480,19 @@
     "searchAliases": [
       "橫濱康萊德酒店",
       "橫濱康萊德",
-      "コンラッド横浜"
+      "コンラッド横浜",
+      "北仲通",
+      "北仲通北"
     ],
     "booking": {
       "status": "pending",
       "checked": "2026-12-22",
       "localName": "橫濱康萊德酒店",
       "openingLabel": "預計開幕",
-      "note": "橫濱市觀光協會預估 5 月開幕。希爾頓僅列出年份，詳細訂房日期待公布。"
+      "note": "橫濱市觀光協會預估 5 月開幕。希爾頓僅列出年份，詳細訂房日期待公布。",
+      "url": "https://business.yokohamajapan.com/media/ja/news/new/",
+      "action": "查看橫濱開幕預告",
+      "terms": "預訂時請認明北仲通的「コンラッド横浜」。已營業的 Hilton Yokohama 位於港未來，兩館分開訂房。"
     },
     "bookingStatus": "訂房待確認"
   },
@@ -1034,12 +1050,13 @@
       "checked": "2026-12-22",
       "localName": "花と翳",
       "openingLabel": "正式開幕",
-      "note": "試營運首晚已列出房價，比正式開幕早 36 天。可透過飯店指定的 CHILLNN 平台預訂。",
+      "note": "4 月 26 日起試營運，6 月 1 日正式開幕。試營運首晚已有房價，可透過飯店指定的 CHILLNN 平台預訂。",
       "channel": "官方預訂",
       "url": "https://www.chillnn.com/ja/1a0d2369d833b6",
       "action": "查看房價",
       "salesStart": "2026-11-06",
-      "firstStay": "2027-04-26"
+      "firstStay": "2027-04-26",
+      "stayLabel": "試營運入住起日"
     }
   },
   {
@@ -1117,7 +1134,9 @@
       "checked": "2026-12-22",
       "localName": "千歲鶴雅",
       "openingLabel": "預計開幕",
-      "note": "開發商預計 9 月中旬開幕，尚未指定日期或公布客房預訂時程。"
+      "note": "北海道千歲的 THE NORTH RESORT 預計 9 月中旬開幕。飯店由鶴雅營運，客房開賣日與首個入住日待公布。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000001.000190731.html",
+      "action": "查看開發商公告"
     },
     "bookingStatus": "訂房待確認"
   },

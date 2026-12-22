@@ -20,6 +20,10 @@
       [
         "品牌全球開幕計畫",
         "https://stories.hilton.com/releases/hilton-luxury-sets-the-stage-for-2027"
+      ],
+      [
+        "Agoda 雪梨館房況",
+        "https://www.agoda.com/waldorf-astoria-sydney/hotel/sydney-au.html"
       ]
     ],
     "progress": "希爾頓規劃在雪梨環形碼頭開設澳洲首間華爾道夫。澳洲旅遊局列 220 間客房，其中 41 間為套房。",
@@ -33,7 +37,8 @@
       "openingLabel": "預計開幕",
       "note": "希爾頓預告第 3 季在環形碼頭迎賓。新館規劃 220 間客房，其中包含 41 間套房，首個可訂日期仍待確認。",
       "url": "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027",
-      "action": "查看希爾頓預告"
+      "action": "查看希爾頓預告",
+      "terms": "Agoda 以 2 位成人查詢 9 月 21 至 23 日，未列可訂房型。希爾頓直訂開賣日尚待確認。"
     },
     "bookingStatus": "訂房狀態待確認",
     "searchAliases": [
@@ -91,7 +96,8 @@
       "openingLabel": "預計換牌",
       "note": "希爾頓訂房網目前仍列 Imperial Hotel Gold Coast。第 3 季為 LXR 改裝亮相目標，換牌後的住宿日期待確認。",
       "url": "https://www.hilton.com/en/hotels/oololol-imperial-hotel-gold-coast/",
-      "action": "查看現行飯店頁"
+      "action": "查看現行飯店頁",
+      "terms": "如希望以 LXR 品牌入住，可向現館確認整修與換牌日期。訂房信箱為 oolol.reservations@hilton.com，電話為 +61 7 5509 8000。"
     },
     "bookingStatus": "訂房狀態待確認",
     "searchAliases": [
@@ -674,7 +680,7 @@
       "action": "查詢平台房價",
       "channel": "Booking.com",
       "sampleStay": "2027-05-01",
-      "terms": "官網開幕優惠另須至少連住 3 晚，與平台查價範例分開。官網列明須在 2026 年 12 月 31 日前預訂，實際適用房晚請先向飯店確認。"
+      "terms": "官網開幕優惠須在 2026 年 12 月 31 日前預訂，至少連住 3 晚。優惠頁所列期間為 2027 年 4 至 6 月及 10 月至 2028 年 3 月，與頁首開幕月份有出入。請先向飯店確認適用房晚。"
     },
     "searchAliases": [
       "拉羅湯加島 The Grand 度假村",
@@ -964,7 +970,7 @@
       "channel": "牧場直訂",
       "firstStay": "2027-05-01",
       "stayLabel": "公告入住起日",
-      "terms": "牧場建議至少安排 3 晚，選定住宿日期時請另確認交通與活動安排。"
+      "terms": "牧場建議至少安排 3 晚。整座牧場包場、交通與活動安排可洽 stay@bulloriver.com.au 或致電 +61 8 9168 7375。"
     },
     "searchAliases": [
       "布洛河牧場",

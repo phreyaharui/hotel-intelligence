@@ -614,6 +614,14 @@
       [
         "東森早期規劃",
         "https://www.etgroup.com.tw/?p=18265"
+      ],
+      [
+        "林口兩館開幕時程",
+        "https://money.udn.com/money/story/10871/9899751"
+      ],
+      [
+        "東森恩典大樓啟用計畫",
+        "https://www.etgroup.com.tw/?p=20013"
       ]
     ],
     "progress": "晶華預計 2027 年中在林口東森恩典大樓開設晶英酒店，與另行規劃的林口捷絲旅分屬兩館。",
@@ -626,14 +634,18 @@
     ],
     "searchAliases": [
       "晶華",
-      "Silks Linkou"
+      "Silks Linkou",
+      "恩典大樓",
+      "Grace Tower"
     ],
     "booking": {
       "status": "pending",
       "checked": "2026-12-22",
       "localName": "林口晶英酒店",
       "openingLabel": "預計開幕",
-      "note": "晶華在林口規劃晶英和捷絲旅兩館，晶英的客房預訂時間仍待公布。"
+      "note": "林口晶英與林口捷絲旅預計 2027 年中同步開幕。東森公告的 12 月底是恩典大樓啟用時程，飯店客房開賣日仍待公布。",
+      "url": "https://money.udn.com/money/story/10871/9899751",
+      "action": "查看林口兩館時程"
     },
     "bookingStatus": "訂房待確認"
   }
