@@ -425,3 +425,16 @@ nav[aria-label="主要導覽"]{border-bottom:1px solid #dce2da;padding-bottom:12
  .compact .book-facts>div{flex-wrap:wrap;gap:6px}
  .quick-inner{gap:10px}
 }
+
+
+/* Related directories: show within details, not as another main navigation row. */
+.related-guides[hidden]{display:none}
+.related-links,.related-plan{display:flex;align-items:flex-start;flex-wrap:wrap;gap:7px}
+.related-links a{display:inline-flex;align-items:center;min-height:38px;padding:6px 10px;border:1px solid #cfded4;border-radius:6px;background:#f5f8f3;color:#285c48;text-decoration:none;font-size:13px;line-height:1.45;overflow-wrap:anywhere}
+.related-links a:hover,.related-links a:focus-visible{background:#e7efe6;color:#153f37}
+.related-plan:empty{display:none}
+.related-hint{font-size:11px!important;line-height:1.5!important;margin:6px 0 0!important;color:#64766b}
+.brand-related{margin:8px 0 12px}
+.linked-brand-names .linked-brand{color:#285c48;text-decoration:underline;text-underline-offset:3px}
+.brand-entry[data-brand-id]{scroll-margin-top:12px}
+@media(max-width:520px){.related-links a{min-height:44px;max-width:100%}.related-links{gap:6px}}

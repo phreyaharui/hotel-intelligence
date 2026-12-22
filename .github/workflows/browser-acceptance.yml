@@ -2,7 +2,7 @@ name: Browser acceptance
 on:
   workflow_dispatch:
   push:
-    branches: [main, review/site-security-20261220, review/owner-continuity-20261217, review/luxury-openings-20261217, review/hotel-memberships-20261221]
+    branches: [main, review/site-security-20261220, review/owner-continuity-20261217, review/luxury-openings-20261217, review/hotel-memberships-20261221, review/dot-crosslinks-20261222]
     paths:
       - '.github/workflows/browser-acceptance.yml'
       - 'scripts/browser-smoke.mjs'
@@ -34,7 +34,7 @@ jobs:
           node --input-type=module <<'JS'
           import {readFileSync} from 'node:fs';
           const base = 'https://phreyaharui.github.io/hotel-intelligence/';
-          const files = ['index.html','brands.html','app.js','brands.js','source-links.js','legacy-guide.js','style.css','brands-guide.css','data/brands.json','memberships.html','memberships.js','memberships.css','data/memberships.json',...['taiwan','japan','korea','asia','europe','mea','americas','oceania'].map(region=>'data/'+region+'.json')];
+          const files = ['index.html','brands.html','app.js','brands.js','source-links.js','crosslinks.js','legacy-guide.js','style.css','brands-guide.css','data/brands.json','memberships.html','memberships.js','memberships.css','data/memberships.json',...['taiwan','japan','korea','asia','europe','mea','americas','oceania'].map(region=>'data/'+region+'.json')];
           const local = new Map(files.map(path=>[path,readFileSync(path)]));
           const deadline = Date.now()+5*60*1000;
           let mismatches = [];

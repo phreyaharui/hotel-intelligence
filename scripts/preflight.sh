@@ -5,6 +5,8 @@ python3 -B scripts/site_guard.py
 python3 -B scripts/test_guard.py
 node --check source-links.js
 node scripts/test-sources.cjs
+node --check crosslinks.js
+node scripts/test-crosslinks.cjs
 node --check app.js
 node --check brands.js
 node --check memberships.js

@@ -1,6 +1,6 @@
 const $=id=>document.getElementById(id);
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let groups=[],alliances=[];
+let groups=[],alliances=[],guideIndex=null,targetBrand='';
 const disclosureState=new Map();
 let disclosureMode='browse';
 function disclosure(key,defaultOpen=false){key=disclosureMode+'|'+key;return ' data-disclosure="'+esc(key)+'"'+((disclosureState.has(key)?disclosureState.get(key):defaultOpen)?' open':'')}
@@ -48,7 +48,7 @@ function brandLocation(b){
   if(first)return flag(b.debutCode)+esc((b.debutMultiple?'首批 · ':'首店 · ')+b.debutCountry);
   return flag(b.countryCode)+esc(b.countryCode?b.country:'發源地待確認');
 }
-function brandDetails(b,groupId){const m=brandMarket(b),tags=typeLabels(b);const line=(label,value)=>value?'<div class="brand-fact"><strong>'+esc(label)+'</strong><span>'+esc(value)+'</span></div>':'';return '<details class="brand-entry"'+disclosure(groupId+':brand:'+b.id)+'><summary><span class="brand-name">'+esc(b.name)+'</span><span class="brand-country">'+brandLocation(b)+'</span></summary><div class="brand-facts">'+line('品牌發源地',b.countryCode?b.country:'待確認')+line(b.debutMultiple?'首批據點':'首店所在地',b.debutCountry)+line('集團品牌分類',portfolioLabel(portfolioSegment(b,groupId),groupId)||'待確認')+line('官方品牌定位',officialPositionLabel(b.officialDevelopmentSegment))+line('品牌星等',b.officialStarPositioning||'未確認統一星等')+line('市場級距參考',b.recordKind==='operatingPlatform'?'不適用（營運平台）':marketLabel(b)+(b.officialMarketSegment?'（官方定位）':(m.key==='ultra'||b.editorialMarketTier)?'（本站編輯分類）':m.key==='other'&&m.basis.includes('跨級距')?'（跨級距）':m.basis==='STR品牌房價級距'?'（STR參考）':m.key!=='other'&&!b.chainScale?'（品牌定位）':''))+line('STR 房價級距',b.chainScale?b.chainScale+(b.chainScaleAsOf?'（'+b.chainScaleAsOf+'）':''):'未獨立確認')+line('STR 適用範圍',b.chainScaleScope==='品牌整體'?'':b.chainScaleScope)+(tags.length?'<div class="brand-type-tags">'+tags.map(t=>'<span class="brand-type-tag">'+esc(t)+'</span>').join('')+'</div>':'')+'</div><p>'+esc(b.description)+'</p><div class="brand-evidence">'+sourceLink(b.officialSegmentSource||b.source||b.positioningSource,'品牌資料來源')+(b.officialDevelopmentSegmentSource&&b.officialDevelopmentSegmentSource!==(b.officialSegmentSource||b.source||b.positioningSource)?' '+sourceLink(b.officialDevelopmentSegmentSource,'官方定位來源'):'')+' '+sourceLink(b.heritageSource,'品牌沿革與背景')+(b.chainScaleSource?sourceLink(b.chainScaleSource,'STR 級距來源'):'')+'</div></details>'}
+function brandDetails(b,groupId){const m=brandMarket(b),tags=typeLabels(b);const line=(label,value)=>value?'<div class="brand-fact"><strong>'+esc(label)+'</strong><span>'+esc(value)+'</span></div>':'';return '<details class="brand-entry" data-brand-id="'+esc(b.id)+'"'+disclosure(groupId+':brand:'+b.id,targetBrand===b.id)+'><summary><span class="brand-name">'+esc(b.name)+'</span><span class="brand-country">'+brandLocation(b)+'</span></summary><div class="brand-facts">'+line('品牌發源地',b.countryCode?b.country:'待確認')+line(b.debutMultiple?'首批據點':'首店所在地',b.debutCountry)+line('集團品牌分類',portfolioLabel(portfolioSegment(b,groupId),groupId)||'待確認')+line('官方品牌定位',officialPositionLabel(b.officialDevelopmentSegment))+line('品牌星等',b.officialStarPositioning||'未確認統一星等')+line('市場級距參考',b.recordKind==='operatingPlatform'?'不適用（營運平台）':marketLabel(b)+(b.officialMarketSegment?'（官方定位）':(m.key==='ultra'||b.editorialMarketTier)?'（本站編輯分類）':m.key==='other'&&m.basis.includes('跨級距')?'（跨級距）':m.basis==='STR品牌房價級距'?'（STR參考）':m.key!=='other'&&!b.chainScale?'（品牌定位）':''))+line('STR 房價級距',b.chainScale?b.chainScale+(b.chainScaleAsOf?'（'+b.chainScaleAsOf+'）':''):'未獨立確認')+line('STR 適用範圍',b.chainScaleScope==='品牌整體'?'':b.chainScaleScope)+(tags.length?'<div class="brand-type-tags">'+tags.map(t=>'<span class="brand-type-tag">'+esc(t)+'</span>').join('')+'</div>':'')+'</div><p>'+esc(b.description)+'</p>'+brandRelated(b.id)+'<div class="brand-evidence">'+sourceLink(b.officialSegmentSource||b.source||b.positioningSource,'品牌資料來源')+(b.officialDevelopmentSegmentSource&&b.officialDevelopmentSegmentSource!==(b.officialSegmentSource||b.source||b.positioningSource)?' '+sourceLink(b.officialDevelopmentSegmentSource,'官方定位來源'):'')+' '+sourceLink(b.heritageSource,'品牌沿革與背景')+(b.chainScaleSource?sourceLink(b.chainScaleSource,'STR 級距來源'):'')+'</div></details>'}
 const portfolioLabels={"Cultural luxury":"文化奢華","Boutique hot spring resorts":"精品溫泉度假","Urban resort":"城市度假","Luxury villas":"奢華別墅","Hostel":"青年旅館","City hotels":"城市旅宿","Heritage resorts":"歷史建築度假旅宿","Serviced apartments":"酒店式公寓","City boutique hotels":"都會精品酒店","Hot spring resorts":"溫泉度假酒店","Design boutique hotels":"精品設計酒店","Smart social hotels":"智慧社交旅店","Luxury":"奢華品牌","Premium":"高級品牌","Select":"精選服務型品牌","Midscale":"中階品牌","Economy":"經濟型品牌","Longer Stays":"長住型品牌","Luxury & Lifestyle":"奢華與生活風格","Lifestyle":"生活風格品牌","Inclusive Collection":"全包式度假系列","Classics":"經典品牌","Essentials":"精選服務型品牌群","Suites":"套房及長住品牌群","Exclusive Partners":"獨家合作品牌","Okura Hotels & Resorts":"大倉飯店及度假村","Nikko Hotels International":"日航國際飯店","Hotel JAL City":"日航都市飯店","Classic Upper Upscale":"經典高階高端","Classic luxury":"經典奢華","Urban lifestyle":"都市生活風格","Business":"商務飯店","Resort":"度假飯店","Homestay":"民宿及別墅","Wellness":"健康養生","Experiential leisure":"體驗式度假","Boutique luxury":"精品奢華","Heritage retreats (distribution partner)":"歷史文化旅宿（分銷合作）","Full service":"完整服務型","Select service":"精選服務型","Named collection":"特色飯店精選系列","Upscale":"高端品牌","Contemporary resort":"當代度假飯店","Hotel residences":"酒店式公寓","Design-led lifestyle":"設計生活風格","Compact functional hotels":"精簡機能型飯店","Minimalist wellbeing":"簡約健康養生旅宿","Comfort and familiarity":"居家舒適型飯店","Banyan Tree brand extension":"悅榕庄延伸系列","Angsana brand extension":"悅椿延伸系列","Collection brand — hotels, lodges and reserves":"飯店、山林旅宿及保護區精選系列","Collections":"精選系列","Outdoor hospitality":"戶外旅宿","Outdoor Collection / sub-brand":"戶外旅宿子品牌","Luxurious getaways":"奢華旅宿","Locally inspired":"在地生活風格","Premium experiences":"高級住宿體驗","Curated collections":"精選住宿系列","Spacious suites":"寬敞套房","Elevated essentials":"優質基本住宿","Vacation membership":"度假會籍","Ultra Luxury":"頂級奢華","Luxury collection":"奢華精選系列","Transformative luxury":"奢華身心體驗","Luxury boutique hotels":"奢華精品飯店","Upper Upscale":"高階高端","Luxury resorts":"奢華度假村","Luxury resort":"奢華度假村","Luxury lifestyle":"奢華生活風格","Midscale / Upper Midscale":"中階至中高階","Upscale / Upper Upscale":"高端至高階高端","Lifestyle Midscale":"中階生活風格","Eco-conscious lifestyle":"永續生活風格","Premium lifestyle":"高級生活風格","Lifestyle hotel":"生活風格飯店","Boutique hotels":"精品飯店","Masterpiece hotels":"傑作飯店系列","Five-star":"五星級品牌定位","Premium business":"高級商務飯店","Luxury all-inclusive":"奢華全包式度假村","Family all-inclusive":"家庭全包式度假村","Adults-only all-inclusive":"成人限定全包式度假村","Nature-inspired lifestyle":"自然導向生活風格","Collection of distinctive properties":"特色旅宿精選系列","Playful lifestyle":"趣味生活風格","Luxury hotels":"奢華飯店","Luxury (Tokyo flagship)":"奢華（東京旗艦）","Upscale lifestyle / select-service":"高端生活風格／精選服務型","Understated luxury":"低調奢華","Curated hotel collection":"特色飯店精選系列","Cultural hospitality":"文化特色旅宿","Upscale lifestyle":"高端生活風格","Luxury ecotourism and conservation":"奢華生態旅遊及保育","Luxury lodges and camps":"奢華山林旅宿及營地","Luxury safari camps":"奢華自然探索營地","Grand boutique luxury":"精品奢華","Community-focused lifestyle":"社群導向生活風格","Private all-inclusive resorts":"私人全包式度假村","Heritage retreats":"歷史文化特色旅宿","Vineyard hotel collection":"葡萄園飯店精選系列","Upper-middle-class lodging-focused hotel / standard series":"中高階住宿主體型飯店／一般系列","PREMIER Series / premium class":"PREMIER 高級系列","High-class lodging-focused hotel":"高級住宿主體型飯店","Next-generation lifestyle hotel":"新世代生活風格飯店","Premium arts and lifestyle":"高級藝術生活風格","Hotels and self-catering apartments":"飯店及自助式公寓","Camping and glamping":"露營及豪華露營","Flagship brand":"旗艦品牌","Full-service hotel":"完整服務型飯店","Refined casual hotel":"精緻休閒型飯店","Smart functional hotel":"智慧機能型飯店","Modern functional hotel":"現代機能型飯店","Distinctive Brand / Boutique lifestyle":"特色精品生活風格","Members-only resort hotel program":"會員制度假飯店","TOKYU BRAND HOTELS":"東急品牌飯店","DISTINCTIVE SELECTION":"特色品牌系列","Hotel Condominium":"酒店式公寓","MEMBERSHIP-TYPE RESORT":"會員制度假村","Own-brand hotels and resorts":"自有飯店及度假村"};
 function portfolioLabel(key,groupId){if(groupId==="LHI-GRP-00012"&&key==="Essentials")return "基本住宿品牌群";return portfolioLabels[key]||key;}
 function portfolioSegment(b,groupId){
@@ -65,6 +65,15 @@ const historyLabels={acquisition:'收購',joint_venture:'合資',rebranding:'更
 const relationLabels={subsidiary:'子公司',joint_venture:'合資企業',partnership:'合作關係'};
 // Link only to verified plans. A group may have several, including paid add-ons.
 let memberPlans = [];
+function brandPlanLinks(id){
+  const entry=guideIndex?.byId.get(id);
+  if(!entry)return '';
+  return guideIndex.plansFor(entry,memberPlans).map(p=>'<a href="'+esc(HotelLinks.planURL(p))+'">會員制度 · '+esc(p.name)+'</a>').join('');
+}
+function brandRelated(id){
+  const entry=guideIndex?.byId.get(id);if(!entry)return '';
+  return '<div class="related-links brand-related"><a href="'+esc(HotelLinks.openingURL(entry))+'">查詢此品牌開幕飯店</a><span class="related-plan" data-brand-plan="'+esc(id)+'">'+brandPlanLinks(id)+'</span></div>';
+}
 function membershipLinks(groupId) {
   return memberPlans.filter(p=>p.groups.includes(groupId)||p.alliance===groupId).map(p =>
     '<a class="guide-plan" href="memberships.html#'+encodeURIComponent(p.id)+'">會員制度 · '+esc(p.name)+' →</a>'
@@ -116,11 +125,11 @@ function render(){
   disclosureMode=nextMode;
   const result=groups.filter(g=>!selected||g.id===selected)
     .map(g=>({...g,brands:g.brands.filter(b=>
-      (!byDebut()||b.debutCode)&&(!country||originKey(byGroup?g:b)===country)&&
+      (!targetBrand||b.id===targetBrand)&&(!byDebut()||b.debutCode)&&(!country||originKey(byGroup?g:b)===country)&&
       (!market||(b.recordKind!=="operatingPlatform"&&brandMarket(b).key===market))&&
       (!type||brandTypes(b).includes(type))&&matchesBrandSearch(g,b,q)
     )})).filter(g=>g.brands.length);
-  const expandBrands=Boolean(q||market||type||country);
+  const expandBrands=Boolean(targetBrand||q||market||type||country);
   $('brandCount').textContent='顯示 '+result.length+' 個集團 · '+new Set(result.flatMap(g=>g.brands.map(b=>b.id||b.name))).size+(byDebut()?' 筆已查得首店或首批據點':' 筆品牌／系列及平台紀錄');
   renderAlliances(q,byDebut()||selected||market||type||country||taiwanQueries.has(q));
   $('brandResults').innerHTML=result.map(g=>'<details class="group-card group-expand"'+disclosure(g.id,Boolean(selected||expandBrands))+'><summary class="group-summary"><span class="group-country">'+flag(g.countryCode)+esc(g.country)+'</span><span class="group-name">'+esc(g.name)+'</span>'+(g.zh?'<span class="group-zh">'+esc(g.zh)+'</span>':'')+'<span class="group-action"><span>'+g.brands.length+' 筆紀錄 · '+(g.history||[]).length+' 筆沿革</span><span class="group-open-label"></span></span></summary><div class="group-content"><div data-plan-key="'+esc(g.id)+'">'+membershipLinks(g.id)+'</div><p>'+esc(g.description)+'</p>'+sourceLink(g.source,g.countryCode==='TW'?'集團官方資料':'集團官方品牌目錄')+sourceLink(g.heritageSource,'集團沿革來源')+historySection(g)+subgroupSection(g)+'<div class="brand-list">'+brandSections(g.brands,expandBrands,g.id)+'</div></div></details>').join('')||'<p>目前無符合條件的品牌。</p>'
@@ -138,12 +147,15 @@ function updateGuideDate(groups,heritageUpdated){
 async function load(){try{
  const planRequest=fetch('data/memberships.json',{cache:'no-cache'})
     .then(r=>r.ok?r.json():[]).catch(()=>[]);
- const r=await fetch('data/brands.json',{cache:'no-cache'});if(!r.ok)throw Error(r.status);const data=await r.json();groups=data.groups;alliances=data.alliances||[];updateGuideDate(groups,data.heritageUpdated);populateCountries();
+ const r=await fetch('data/brands.json',{cache:'no-cache'});if(!r.ok)throw Error(r.status);const data=await r.json();groups=data.groups;alliances=data.alliances||[];guideIndex=HotelLinks.createIndex(data);updateGuideDate(groups,data.heritageUpdated);populateCountries();
  const filter=$('groupFilter');
  filter.replaceChildren(new Option('所有集團',''),...groups.map(g=>new Option(g.zh||g.name,g.id)));
- const group=new URLSearchParams(location.search).get('group');
- if(groups.some(g=>g.id===group))filter.value=group;
+ const params=new URLSearchParams(location.search);
+ const group=params.get('group'),direct=guideIndex.byId.get(params.get('brand'));
+ if(direct&&(!group||group===direct.groupId)){targetBrand=direct.id;filter.value=direct.groupId;$('brandSearch').value=direct.name;}
+ else if(groups.some(g=>g.id===group))filter.value=group;
  render();
+ if(targetBrand){const el=Array.from(document.querySelectorAll('[data-brand-id]')).find(e=>e.dataset.brandId===targetBrand);if(el)requestAnimationFrame(()=>el.scrollIntoView({block:'start'}));}
  // Do not block the brand directory or reset its expanded state if this file is unavailable.
  const plans=await planRequest;
  if(Array.isArray(plans)){
@@ -152,8 +164,10 @@ async function load(){try{
    for(const slot of document.querySelectorAll('[data-plan-key]')){
      slot.innerHTML=membershipLinks(slot.dataset.planKey);
    }
+   for(const slot of document.querySelectorAll('[data-brand-plan]'))slot.innerHTML=brandPlanLinks(slot.dataset.brandPlan);
  }
 }catch(e){$('brandCount').textContent='資料載入失敗，請重新載入。';const b=document.createElement('button');b.textContent='重新載入';b.onclick=load;$('brandResults').replaceChildren(b)}}
-$('countryScope')?.addEventListener('change',()=>{populateCountries();render()});
-$('countryFilter')?.addEventListener('change',render);
-$('brandSearch').addEventListener('input',render);$('groupFilter').addEventListener('change',render);for(const [id,items] of [['marketFilter',categories],['typeFilter',productTypes]]){const el=$(id);if(el){for(const [key,label] of items)el.add(new Option(label,key));el.addEventListener('change',render)}}load();
+function renderFromControl(){targetBrand='';render()}
+$('countryScope')?.addEventListener('change',()=>{populateCountries();renderFromControl()});
+$('countryFilter')?.addEventListener('change',renderFromControl);
+$('brandSearch').addEventListener('input',renderFromControl);$('groupFilter').addEventListener('change',renderFromControl);for(const [id,items] of [['marketFilter',categories],['typeFilter',productTypes]]){const el=$(id);if(el){for(const [key,label] of items)el.add(new Option(label,key));el.addEventListener('change',renderFromControl)}}load();

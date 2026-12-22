@@ -1,6 +1,7 @@
 const $=id=>document.getElementById(id), groups=[{"key":"taiwan","label":"台灣","count":17,"official":16},{"key":"japan","label":"日本","count":41,"official":41},{"key":"korea","label":"韓國","count":9,"official":8},{"key":"asia","label":"其他亞洲","count":124,"official":124},{"key":"europe","label":"歐洲","count":123,"official":123},{"key":"mea","label":"中東與非洲","count":106,"official":105},{"key":"americas","label":"美洲","count":107,"official":105},{"key":"oceania","label":"大洋洲","count":29,"official":29}], cache=new Map();
 let records=[],shown=[],fav=[],page=1,bookState='',ready=false;
 const expandedHotels=new Set();
+let linkedBrand=null,linkIndex=null;
 const version=document.querySelector('script[src^="app.js"]')?.getAttribute('src')?.split('v=')[1]||'1';
 const pageSize=24;
 const states={all:'全部',open:'已開放',closed:'尚未開放',pending:'待確認',none:'開幕追蹤中'};
@@ -91,6 +92,7 @@ function hotelDetails(o){
     (!b?info('訂房資訊',o.bookingStatus):'')+
     info(b?.status==='open'?'預訂條件':'訂房洽詢',terms)+info('Formerly',o.formerName)+info('原開發案',o.originalDevelopment)+
     info('飯店聯盟',[o.alliance,o.allianceCollection].filter(Boolean).join(' · '))+info('品牌背景',o.profile)+
+    '<div class="fact related-guides" data-hotel-brand="'+esc(r[3])+'" hidden></div>'+
     '<div class="fact"><b>資料來源</b><div class="sources">'+sources+'</div></div>'+
     '<div class="dates">'+dates+'</div></div></details>';
 }
@@ -120,11 +122,26 @@ function card(o){
     (intro?'<p class="book-note">'+esc(intro)+'</p>':'')+
     '<div class="card-actions">'+hotelDetails(o)+action+'</div></article>';
 }
+async function loadRelatedGuides(d){
+  const slot=d.querySelector('[data-hotel-brand]');
+  if(!slot||slot.dataset.loaded)return;
+  slot.dataset.loaded='true';
+  try{
+    const {index,plans}=await HotelLinks.load();
+    const entry=index.exact(slot.dataset.hotelBrand);
+    if(!entry||!slot.isConnected)return;
+    const buttons=['<a href="'+esc(HotelLinks.brandURL(entry))+'">品牌指南 · '+esc(entry.name)+'</a>',
+      ...index.plansFor(entry,plans).map(p=>'<a href="'+esc(HotelLinks.planURL(p))+'">會員制度 · '+esc(p.name)+'</a>')];
+    slot.innerHTML='<b>相關指南</b><div class="related-links">'+buttons.join('')+'</div><p class="related-hint">會員禮遇以飯店實際加入計畫及適用條款為準。</p>';
+    slot.hidden=false;
+  }catch{delete slot.dataset.loaded}
+}
 function bindHotelCards(){
   for(const d of $('results').querySelectorAll('.hotel-detail')){
+    if(d.open)loadRelatedGuides(d);
     d.addEventListener('toggle',()=>{
       if(!d.isConnected)return;
-      if(d.open)expandedHotels.add(d.dataset.hotel);else expandedHotels.delete(d.dataset.hotel);
+      if(d.open){expandedHotels.add(d.dataset.hotel);loadRelatedGuides(d)}else expandedHotels.delete(d.dataset.hotel);
     });
   }
 }
@@ -168,7 +185,9 @@ function choices(){
   options('country',distinct(rows.map(o=>o.row[1])).sort(sortCountry),'所有國家／市場');
   const local=rows.filter(o=>!$('country').value||o.row[1]===$('country').value);
   options('adminDivision1',distinct(local.map(o=>o.adminDivision1)).sort(sortCountry),'所有行政區');
+  const previousBrand=$('brand').value;
   options('brand',distinct(local.map(o=>o.row[3])).sort(),'所有品牌');
+  if(linkedBrand){const value='@'+linkedBrand.id;$('brand').add(new Option(linkedBrand.name+'（品牌指南）',value));if(previousBrand===value)$('brand').value=value;}
 }
 function sortHotels(a,b){
   const place=()=>sortCountry(a.row[1],b.row[1]);
@@ -234,7 +253,7 @@ function showFilters(q,region,year,active){
   if(q)entries.push(['q','「'+q+'」']);
   if(region!=='overview')entries.push(['region',$('region').selectedOptions[0].textContent]);
   if(year)entries.push(['year',$('year').selectedOptions[0].textContent]);
-  for(const id of active)entries.push([id,id==='official'?'僅官方確認':$(id).value]);
+  for(const id of active)entries.push([id,id==='official'?'僅官方確認':id==='brand'?$(id).selectedOptions[0]?.textContent:$(id).value]);
   if($('favorites').checked)entries.push(['favorites','僅關注']);
   if(bookState&&bookState!=='all'){
     const statusLabel=$('bookStates').querySelector('[data-state="'+bookState+'"] span').textContent;
@@ -278,7 +297,7 @@ function render(){
     const r=o.row;
     return (region==='overview'||o.market===region)&&(!year||r[4]===year)&&
       (!$('country').value||r[1]===$('country').value)&&(!$('adminDivision1').value||o.adminDivision1===$('adminDivision1').value)&&
-      (!$('brand').value||r[3]===$('brand').value)&&(!$('official').checked||o.official)&&
+      (!$('brand').value||($('brand').value.startsWith('@')?linkIndex?.matches(r[3],$('brand').value.slice(1)):r[3]===$('brand').value))&&(!$('official').checked||o.official)&&
       (!$('favorites').checked||fav.includes(r[0]))&&(!$('openingType').value||openingType(o)===$('openingType').value)&&
       (!q||matchesHotel(o,q));
   });
@@ -344,6 +363,7 @@ $('moreFilters').onclick=()=>setAdvanced($('advanced').hidden);
 function readView(){
   const params=new URLSearchParams(location.search);
   const legacy=params.get('region')==='booking',area=legacy?params.get('area'):params.get('region');
+  linkedBrand=linkIndex?.byId.get(params.get('brandId'))||linkedBrand;
   const market=groups.find(g=>g.key===area);
   $('region').value=market?.key||'overview';
   $('year').value=params.get('year')??(legacy?'2027':'');
@@ -360,7 +380,7 @@ function readView(){
   if($('country').selectedIndex<0)$('country').value='';
   choices();
   for(const id of ['adminDivision1','brand','openingType']){
-    $(id).value=saved[id]||'';
+    $(id).value=id==='brand'?(params.get('brandId')&&linkedBrand?.id===params.get('brandId')?'@'+linkedBrand.id:params.get('brand')||saved[id]||''):saved[id]||'';
     if($(id).selectedIndex<0)$(id).value='';
   }
   setAdvanced(advanced.some(id=>id==='official'?$(id).checked:$(id).value));
@@ -375,6 +395,9 @@ function saveView(push=false){
       ['status',bookState],['country',$('country').value]]){
     if(value)params.set(key,value);else params.delete(key);
   }
+  const val=$('brand').value;
+  params.delete('brandId');params.delete('brand');
+  if(val.startsWith('@'))params.set('brandId',val.slice(1));else if(val)params.set('brand',val);
   const tracker={favorites:$('favorites').checked,official:$('official').checked};
   for(const id of ['q','adminDivision1','brand','openingType','sort'])tracker[id]=$(id).value;
   try{
@@ -411,6 +434,7 @@ async function refresh(){
     const lists=await Promise.all(groups.map(g=>load(g.key)));
     records=lists.flatMap((rows,i)=>rows.filter(o=>!o.outOfScope).map(o=>({...o,market:groups[i].key})));
     restoreRenamedFavorites(records);
+    if(new URLSearchParams(location.search).has('brandId')){try{linkIndex=(await HotelLinks.load()).index}catch{}}
     const updated=records.flatMap(o=>[o.checked,o.booking?.checked]).filter(Boolean).sort().pop();
     if(updated)$('lastUpdated').textContent='Last updated · '+bookDate(updated);
     ready=true;

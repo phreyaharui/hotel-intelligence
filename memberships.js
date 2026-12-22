@@ -890,7 +890,25 @@
     bar.append(box('span',null,'選擇會籍'),choice,compare);
     const foot=box('div','brand-scope');
     const brand=box('details','scope-list');
-    brand.append(box('summary',null,'代表品牌與館別'),box('p',null,p.brands.join('、')));
+    const brandNames=box('p','linked-brand-names',p.brands.join('、'));
+    brand.append(box('summary',null,'代表品牌與館別'),brandNames);
+    brand.addEventListener('toggle',async()=>{
+      if(!brand.open||brand.dataset.linked)return;
+      brand.dataset.linked='true';
+      try{
+        const {index}=await HotelLinks.load();
+        if(!brand.isConnected)return;
+        const parts=[];
+        p.brands.forEach((name,i)=>{
+          if(i)parts.push(document.createTextNode('、'));
+          const entry=index.exact(name);
+          if(entry&&p.groups?.includes(entry.groupId)){
+            const link=box('a','linked-brand',name);link.href=HotelLinks.brandURL(entry);parts.push(link);
+          }else parts.push(document.createTextNode(name));
+        });
+        brandNames.replaceChildren(...parts);
+      }catch{delete brand.dataset.linked}
+    });
     foot.append(brand);
     if (p.groups.length===1) {
       const link=box('a','group-link','查看集團與品牌 →');
