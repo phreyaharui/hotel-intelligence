@@ -3,7 +3,7 @@
 <meta name="referrer" content="no-referrer">
 <script src="legacy-guide.js?v=sec1"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>飯店開幕與訂房情報 · Hotel Intelligence</title>
-<link rel="stylesheet" href="style.css?v=20261222-link1"></head>
+<link rel="stylesheet" href="style.css?v=20261222-updates1"></head>
 <body class="hotel-site tracker">
 <header id="openingHero">
   <div class="mast">
@@ -60,16 +60,28 @@
     <div id="bookStates" role="group" aria-label="依訂房狀態篩選"></div>
     <p id="noCoverage" role="status" hidden>預計開幕日尚未到或仍待確認。<span>飯店可能在開幕前接受預訂。</span></p>
     <div id="applied" role="group" aria-label="已選條件" hidden></div>
-    <div id="startPrompt" role="status" hidden>
-      <svg viewBox="0 0 120 52" width="120" height="52" fill="none" stroke="currentColor" aria-hidden="true">
-        <path d="M2 26H28M92 26H118M60 1V9M60 43V51M35 26H43M77 26H85"/>
-        <circle cx="60" cy="26" r="21"/><circle cx="60" cy="26" r="16" stroke-dasharray="1 3.19"/>
-        <path d="M70 16L64 30L50 36L56 22Z" stroke="#356555" stroke-width="1.3"/>
-        <path d="M70 16L64 30L56 22Z" fill="#356555" stroke="none"/>
-      </svg>
-      <p>輸入關鍵字或選擇任一條件</p>
-      <span>點選「全部」即可瀏覽完整清單。</span>
-    </div>
+    <section id="startPrompt" aria-labelledby="latestUpdateHeading" hidden>
+      <!-- 最新發布摘要：每次實質異動上線時，依確認的變更內容替換日期、標題、摘要及連結。 -->
+      <div class="latest-update">
+        <div class="latest-update-lead">
+          <div class="latest-update-meta">
+            <h2 id="latestUpdateHeading"><span class="update-dot" aria-hidden="true"></span>最近更新</h2>
+            <time datetime="2026-12-22">2026.12.22</time>
+          </div>
+          <h3>飯店會員卡全面換新</h3>
+          <p>從品牌故事出發，重新描繪專屬卡面。</p>
+        </div>
+        <div class="latest-update-details">
+          <ul aria-label="本次更新內容">
+            <li><strong>36 個會員計畫</strong>：重新設計專屬燙金圖騰</li>
+            <li><strong>121 個會籍等級</strong>：各等級配色，方便辨別</li>
+            <li><strong>品牌故事</strong>：更新部分圖騰的歷史主題與來源</li>
+          </ul>
+          <a class="latest-update-link" href="memberships.html">查看新版會員制度</a>
+        </div>
+      </div>
+      <p class="start-hint">輸入關鍵字或選擇任一條件開始查詢；點選「全部」瀏覽完整清單。</p>
+    </section>
     <div class="result-line" id="resultLine" hidden>
       <span id="count" role="status" aria-live="polite"></span>
       <select id="sort" aria-label="排序"><option value="booking">已開放優先</option><option value="place">地區優先</option><option value="year">開幕年份優先</option></select>

@@ -16,6 +16,10 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
  const region=page.locator('#region'), year=page.locator('#year');
  const expectIdle=async()=>{
    await page.locator('#startPrompt').waitFor({state:'visible'});
+   assert(await page.locator('#latestUpdateHeading').isVisible());
+   assert.match(await page.locator('.latest-update time').getAttribute('datetime'),/^\d{4}-\d{2}-\d{2}$/);
+   const updateHref=await page.locator('.latest-update-link').getAttribute('href');
+   assert(updateHref&&new URL(updateHref,base).href.startsWith(base),'Update links must stay on the site');
    assert.equal(await page.locator('#results').innerHTML(),'');
    assert.equal(await page.locator('#pager button').count(),0);
    assert.equal(await page.locator('#bookStates [aria-pressed=true]').count(),0);
@@ -47,6 +51,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await expectIdle();
    const search=page.locator('#q');
    await search.fill('HOSHINOYA Asuka');await expectCount(1);
+   assert(!await page.locator('#startPrompt').isVisible());
    await search.fill('');await expectIdle();
    await search.fill('no-such-property-49872');await expectCount(0);
    assert(await page.locator('#clear').isVisible());
@@ -56,6 +61,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await page.locator('#resetFilters').click();await expectIdle();
    await page.locator('#bookStates [data-state=all]').click();
    await expectCount(data.length);
+   assert(!await page.locator('#startPrompt').isVisible());
    assert.equal(new URL(page.url()).searchParams.get('status'),'all');
    await page.goBack();await expectIdle();
    await page.goForward();await expectCount(data.length);

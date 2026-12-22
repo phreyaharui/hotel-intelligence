@@ -89,9 +89,36 @@ nav[aria-label="主要導覽"]{border-bottom:1px solid #dce2da;padding-bottom:12
 #bookStates [data-state=closed] span:before,.book-status.closed:before{background:#b37627}
 #bookStates [data-state=none] span:before,.book-status.none:before{background:transparent;box-shadow:inset 0 0 0 1px #79847c}
 #bookStates [aria-pressed=true] span:before{background:#ebd199}
-#startPrompt{text-align:center;padding:clamp(28px,5vw,52px) 0 clamp(14px,3vw,30px);color:var(--sub);font-size:13px}
-#startPrompt svg{display:block;margin:0 auto 13px;color:#aa905a}
-#startPrompt p{font:600 clamp(15px,2vw,18px)/1.65 var(--serif);color:var(--ink);margin:0 0 6px;text-wrap:balance}
+/* One compact release note appears only in the idle search state. */
+#startPrompt{display:block;margin:20px 0 0;padding:0;color:var(--ink);text-align:left}
+.latest-update{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center;gap:24px;border:1px solid #d9e0d7;border-left:3px solid #b49a64;border-radius:10px;background:#fffefb;padding:24px 26px;box-shadow:0 2px 8px #143e3508}
+.latest-update-lead,.latest-update-details{min-width:0}
+.latest-update-meta{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 10px}
+.latest-update-meta h2{display:flex;align-items:center;gap:8px;font:650 13px/1.4 system-ui;letter-spacing:.06em;color:var(--ink);padding:0;margin:0;border:0}
+.update-dot{width:7px;height:7px;border-radius:50%;background:#a58950;flex:none}
+.latest-update-meta time{font:500 12px/1.4 var(--numbers);font-variant-numeric:tabular-nums;color:var(--sub);border-left:1px solid #d9e0d7;padding-left:12px}
+.latest-update h3{font:600 clamp(21px,2.5vw,27px)/1.35 var(--serif);letter-spacing:.02em;margin:0 0 7px;color:var(--ink);overflow-wrap:anywhere}
+.latest-update-lead>p{font-size:14px;color:var(--sub);margin:0;line-height:1.6}
+.latest-update-details{border-left:1px solid #dce2d9;padding-left:26px;display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.latest-update ul{list-style:none;margin:0;padding:0;display:grid;gap:5px;font-size:14px;line-height:1.6;color:#365b50}
+.latest-update li{padding-left:13px;position:relative;overflow-wrap:anywhere}
+.latest-update li::before{content:"";position:absolute;left:0;top:.68em;width:4px;height:4px;border-radius:50%;background:#b49a64}
+.latest-update strong{color:var(--ink);font-weight:650}
+.latest-update-link{display:inline-flex;align-items:center;min-height:44px;margin:0;color:#fffdf8;background:#164b3e;border-radius:6px;font-size:13px;font-weight:600;padding:9px 14px;text-decoration:none}
+.latest-update-link:hover{background:#245a4a;color:#fffdf8}
+#startPrompt .start-hint{font-size:13px;line-height:1.6;color:var(--sub);text-align:center;margin:13px 0 0}
+@media(max-width:760px){
+ #startPrompt{margin-top:13px}
+ .latest-update{grid-template-columns:minmax(0,1fr);gap:10px;padding:14px 15px;border-radius:8px}
+ .latest-update-meta{margin-bottom:7px;gap:9px}
+ .latest-update-meta time{padding-left:9px}
+ .latest-update h3{font-size:21px;margin-bottom:3px}
+ .latest-update-lead>p{font-size:13px}
+ .latest-update-details{border-left:0;border-top:1px solid #e4e7df;padding:9px 0 0;gap:8px}
+ .latest-update ul{font-size:13px;gap:4px}
+ .latest-update-link{align-self:flex-start;min-height:44px;padding:7px 12px}
+ #startPrompt .start-hint{font-size:12px;margin-top:10px}
+}
 .result-line{margin:8px 0 6px;gap:18px}
 #count{font-size:13px;color:var(--sub);scroll-margin-top:18px;margin-right:auto}
 .tracker #sort,.tracker #export{font-size:13px}
