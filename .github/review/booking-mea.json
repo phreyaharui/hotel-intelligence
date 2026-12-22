@@ -501,12 +501,13 @@
     "state": "issue",
     "date": "2026-12-22",
     "due": "2026-12-29",
-    "note": "飯店官網列 2027 年，第三方頁無法重現 5 月 10 至 12 日有價房晚，保留原紀錄待複核。",
+    "note": "飯店訂房系統明列5月10日開幕，查5月10至12日雙人僅顯示替代館Terra；既有第三方房價尚待重新驗證。",
     "sources": [
+      "https://www.booking.com/hotel/za/mar-by-o-two-hotels.en-gb.html",
       "https://www.otwohotels.com/mar/",
-      "https://www.booking.com/hotel/za/mar-by-o-two-hotels.en-gb.html"
+      "https://mar.res.otwohotels.com/ibe/index.aspx?checkin=22/03/2027&lang=en-gb&nights=1&nono=1&propertyID=18527"
     ],
-    "hash": "d23319a78e0a2b63090e7a22d2989c7263693dc32afb24a69e9f7ca1d6642e8f"
+    "hash": "a747e0a2975ed050f4959226f52243b9e2f0c4f3d578b54db751a3fb7ee2753d"
   },
   "4f6d03b1c83e567a": {
     "state": "issue",

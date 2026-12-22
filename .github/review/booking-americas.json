@@ -429,13 +429,14 @@
     "state": "issue",
     "date": "2026-12-22",
     "due": "2026-12-29",
-    "note": "飯店確認1月19日開幕。希爾頓明示尚未接單，第三方房況本次未能複驗。",
+    "note": "12月21日旅遊媒體稱飯店直訂與第三方均已受理；本次直訂引擎停在載入，希爾頓明示尚未接單，未重現指定日期房價。",
     "sources": [
       "https://www.thealmerhotels.com.br/the-almer-porto-alegre",
-      "https://www.panrotas.com.br/hotelaria/mercado/2026/12/the-almer-nova-bandeira-de-luxo-da-ich-sera-inaugurada-em-janeiro-confira-detalhes_234482.html",
-      "https://www.hilton.com/en/hotels/poaamup-the-almer-porto-alegre/"
+      "https://www.hilton.com/en/hotels/poaamup-the-almer-porto-alegre/",
+      "https://reservas.thealmerhotels.com.br/",
+      "https://www.melhoresdestinos.com.br/the-almer-porto-alegre-inauguracao.html"
     ],
-    "hash": "5ff6a46f089d1ad30f663af8d3a47b95c435fe12da4173250ec2c213dd7f96d3"
+    "hash": "0e242a2671b853e0ca1fdff5ff67ce33564688de9af43567f35c235a21621ea3"
   },
   "4c978cf0bade6fcc": {
     "state": "done",

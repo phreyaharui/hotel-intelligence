@@ -792,7 +792,7 @@
     "official": true,
     "adminDivision1": "南澳州",
     "profile": "",
-    "progress": "原 Mayfair Hotel 改裝後將以金普頓品牌迎賓。IHG 公告列 2027 年第 1 季，當地媒體報導為 1 月 27 日，第三方已有當日房價。",
+    "progress": "原 Mayfair Hotel 改裝後將以金普頓品牌迎賓。IHG 公告列 2027 年第 1 季，當地媒體報導為 1 月 27 日。IHG 直訂已查得 1 月 27 日起的房價。",
     "links": [
       [
         "IHG 簽約公告",
@@ -805,6 +805,10 @@
       [
         "當地重開日期報導",
         "https://www.adelaidenow.com.au/news/south-australia/adelaides-mayfair-hotel-to-reopen-in-january-after-multimilliondollar-revamp-and-kimpton-rebrand/news-story/d48a70ef38ae9e4567b7d2c19a14a50f"
+      ],
+      [
+        "飯店直訂",
+        "https://www.ihg.com/kimptonhotels/hotels/us/en/adelaide/adlmf/hoteldetail"
       ]
     ],
     "checked": "2026-12-22",
@@ -823,12 +827,12 @@
       "checked": "2026-12-22",
       "localName": "阿得雷德金普頓梅菲爾酒店",
       "openingLabel": "預計重開",
-      "note": "IHG 預告第 1 季重開，當地媒體報導為 1 月 27 日。第三方曾列出 1 月 27 至 29 日雙人入住的房價。",
-      "url": "https://www.booking.com/hotel/au/kimpton-mayfair-hotel-adelaide-by-ihg.html",
-      "action": "查詢第三方房價",
-      "channel": "第三方",
+      "note": "IHG 預告第 1 季重開；當地媒體報導為 1 月 27 日。飯店直訂已查得 1 月 27 至 29 日、1 位成人的基本客房及其他房型房價；第三方先前亦曾顯示雙人房價。",
+      "url": "https://www.ihg.com/kimptonhotels/hotels/us/en/adelaide/adlmf/hoteldetail",
+      "action": "查詢飯店直訂房價",
+      "channel": "飯店直訂",
       "sampleStay": "2027-01-27",
-      "terms": "查價涵蓋基本客房及頂級客房。若要使用 IHG One Rewards 點數或會員房價，請另查 IHG 官網。"
+      "terms": "本次直訂查價為 1 位成人、兩晚，網站列現金會員優惠房價；實際房型、價格、取消條款及點數兌換依當時查詢為準。"
     },
     "bookingStatus": "已開放訂房",
     "searchAliases": [

@@ -115,15 +115,13 @@
     "hash": "c15a215dbef1f7f0edeeb68e53bb8df2541eb2f7a1cc9936a3d9f8f08b7462ee"
   },
   "530c7d01fff1aaf0": {
-    "state": "issue",
+    "state": "done",
     "date": "2026-12-22",
-    "due": "2026-12-29",
-    "note": "飯店預告首季迎賓，當地報導指1月27日。第三方房價本次未能複驗。",
+    "note": "IHG 直訂查2027年1月27至29日、1房1成人，9種房型含1 King Essential現金會員房價。原第三方查價仍為歷史紀錄。",
     "sources": [
-      "https://www.ihg.com/kimptonhotels/hotels/us/en/adelaide/adlmf/hoteldetail",
-      "https://www.adelaidenow.com.au/news/south-australia/adelaides-mayfair-hotel-to-reopen-in-january-after-multimilliondollar-revamp-and-kimpton-rebrand/news-story/d48a70ef38ae9e4567b7d2c19a14a50f"
+      "https://www.ihg.com/kimptonhotels/hotels/us/en/adelaide/adlmf/hoteldetail"
     ],
-    "hash": "7175b79c2ac409feb12cc489e5d47a0e4ee199f4960283d4487d1915665f81b9"
+    "hash": "b5b1ae4b18b28b1b6543a8228d82a4812d07ea43c5793b9d5d52ea38479f4231"
   },
   "7d34a6711f018530": {
     "state": "issue",
