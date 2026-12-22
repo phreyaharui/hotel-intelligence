@@ -13,17 +13,47 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
  const expectCount=async n=>{await page.waitForFunction(n=>document.querySelector('#count')?.textContent.includes('符合 '+n+' 間'),n)};
  const overflow=async()=>assert(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),'Horizontal page overflow');
  try{
- await check('homepage and navigation',async()=>{await page.goto(base,{waitUntil:'domcontentloaded'});await page.locator('#nav a[data-region=japan]').waitFor();assert((await page.locator('#stats').innerText()).includes(String(data.length)));await overflow();await page.screenshot({path:'browser-results/'+name+'-home.png',fullPage:true});assert.equal(await page.locator('#years button').first().innerText(),'全部');await page.locator('#years button').filter({hasText:/^2027$/}).click();await expectCount(data.filter(h=>h.row[4]==='2027').length);assert(await page.locator('#global').isChecked());await page.locator('#resetFilters').click();await expectCount(data.length);await page.locator('#global').uncheck();await page.locator('#official').check();await expectCount(data.filter(h=>h.official).length);});
- await check('Japan and filters',async()=>{await page.locator('#nav a[data-region=japan]').click();await expectCount(data.filter(h=>h.row[1]==='日本').length);await page.locator('#country').selectOption('日本');await page.locator('#adminDivision1').selectOption('東京都');await expectCount(data.filter(h=>h.row[1]==='日本'&&h.adminDivision1==='東京都').length);await page.locator('#resetFilters').click();await expectCount(data.filter(h=>h.row[1]==='日本').length);await page.locator('#years button').filter({hasText:/^2027 /}).click();await expectCount(data.filter(h=>h.row[1]==='日本'&&h.row[4]==='2027').length);await page.locator('#resetFilters').click();});
- await check('global search and pagination',async()=>{await page.locator('#nav a[data-region=overview]').click();await page.locator('#global').check();await expectCount(data.length);
+ const region=page.locator('#region'), year=page.locator('#year');
+ const showFilters=async()=>{
+   if(!await page.locator('#advanced').isVisible())await page.locator('#moreFilters').click();
+ };
+ await check('homepage and navigation',async()=>{
+   await page.goto(base,{waitUntil:'domcontentloaded'});
+   await expectCount(data.length);
+   assert((await page.locator('#stats').textContent()).includes(String(data.length)));
+   assert.equal(await page.locator('main #results').count(),1);
+   assert.equal(await page.locator('#bookingView, #bookResults, a[data-region=booking]').count(),0);
+   assert.equal(await region.inputValue(),'overview');
+   assert.equal(await year.inputValue(),'');
+   assert.equal(await page.locator('#advanced').isVisible(),false);
+   await overflow();
+   await page.screenshot({path:'browser-results/'+name+'-home.png',scale:'css'});
+   await year.selectOption('2027');await expectCount(data.filter(h=>h.row[4]==='2027').length);
+   await page.locator('#resetFilters').click();await expectCount(data.length);
+   await showFilters();await page.locator('#official').check();
+   await expectCount(data.filter(h=>h.official).length);
+ });
+ await check('Japan and filters',async()=>{
+   await page.locator('#resetFilters').click();
+   const japan=data.filter(h=>h.row[1]==='日本');
+   await region.selectOption('japan');await expectCount(japan.length);
+   await page.locator('#country').selectOption('日本');
+   await page.locator('#adminDivision1').selectOption('東京都');
+   await expectCount(japan.filter(h=>h.adminDivision1==='東京都').length);
+   await page.locator('#adminDivision1').selectOption('');
+   await expectCount(japan.length);
+   await year.selectOption('2027');await expectCount(japan.filter(h=>h.row[4]==='2027').length);
+   await page.locator('#resetFilters').click();await expectCount(data.length);
+ });
+ await check('global search and pagination',async()=>{
  const searchWidth=await page.locator('#q').evaluate(el=>el.getBoundingClientRect().width);
  assert(searchWidth>=240,'Hotel search is too narrow after loading all filter options: '+searchWidth);
  await overflow();
  await page.getByRole('button',{name:'下一頁'}).click();assert((await page.locator('#count').innerText()).includes('第 2 /'));await page.locator('#q').fill('HOSHINOYA Asuka');await expectCount(1);await page.locator('.hotel-detail summary').click();assert(await page.locator('.hotel-detail').evaluate(e=>e.open));assert(await page.locator('.hotel-detail a').first().getAttribute('href'));await overflow();});
- await check('favorites and CSV download',async()=>{await page.locator('.star').click();assert.equal(await page.locator('.star').getAttribute('aria-pressed'),'true');await page.reload({waitUntil:'domcontentloaded'});await page.locator('#favorites').check();await expectCount(1);assert((await page.locator('#results').innerText()).includes('HOSHINOYA Asuka'));const promise=page.waitForEvent('download');await page.locator('#export').click();const download=await promise;assert.equal(download.suggestedFilename(),'hotel-openings.csv');const file=await download.path();assert(readFileSync(file,'utf8').includes('HOSHINOYA Asuka'));await page.locator('.star').click();await expectCount(0);});
+ await check('favorites and CSV download',async()=>{await page.locator('.star').click();assert.equal(await page.locator('.star').getAttribute('aria-pressed'),'true');await page.reload({waitUntil:'domcontentloaded'});await expectCount(1);await page.locator('#resetFilters').click();await page.locator('#favorites').check();await expectCount(1);assert((await page.locator('#results').innerText()).includes('HOSHINOYA Asuka'));const promise=page.waitForEvent('download');await page.locator('#export').click();const download=await promise;assert.equal(download.suggestedFilename(),'hotel-openings.csv');const file=await download.path();assert(readFileSync(file,'utf8').includes('HOSHINOYA Asuka'));await page.locator('.star').click();await expectCount(0);});
  await check('owner continuity, former names and CSV',async()=>{
    await page.locator('#resetFilters').click();
-   await page.locator('#global').check();
+   await showFilters();
    await expectCount(data.length);
    await page.locator('#official').check();
    await expectCount(data.filter(h=>h.official).length);
@@ -74,7 +104,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
  });
  await check('investor changes, site history and project CSV',async()=>{
    await page.locator('#resetFilters').click();
-   await page.locator('#global').check();
+   await showFilters();
    await expectCount(data.length);
    const q=page.locator('#q');
    for(const [query,label] of [['Mode Paris Aparthotel','品牌轉換'],['Imperial Hua Hin Beach Resort','品牌轉換'],['Rydges Christchurch','改裝重開']]){
@@ -102,7 +132,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
  });
  await check('luxury openings, local names and accommodation counts',async()=>{
    await page.locator('#resetFilters').click();
-   await page.locator('#global').check();
+   await showFilters();
    await expectCount(data.length);
    const q=page.locator('#q');
    await page.locator('#country').selectOption('菲律賓');
@@ -123,14 +153,15 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await expectCount(1);
    const timing=await page.locator('.hotel-opening').innerText();
    assert.equal(timing,'2030 年 · 125 間');
+   assert((await page.locator('.hotel-card .book-note').innerText()).includes('125 戶'));
    await page.locator('.hotel-detail summary').click();
-   assert((await page.locator('.hotel-detail').innerText()).includes('125 戶'));
+   assert(await page.locator('.hotel-detail .sources a').first().isVisible());
    await overflow();
    await page.screenshot({path:'browser-results/'+name+'-luxury-opening.png',fullPage:true,scale:'css'});
  });
  await check('public opening dates and same-destination lodges',async()=>{
    await page.locator('#resetFilters').click();
-   await page.locator('#global').check();
+   await showFilters();
    await expectCount(data.length);
    const q=page.locator('#q');
    await q.fill('Arroyo Pescado');
@@ -155,7 +186,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
  });
  await check('phased openings, reservations and Luangwa camp locations',async()=>{
    await page.locator('#resetFilters').click();
-   await page.locator('#global').check();
+   await showFilters();
    await expectCount(data.length);
    const q=page.locator('#q');
    const timing=page.locator('.hotel-opening');
@@ -185,7 +216,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
  });
  await check('separate Lima addresses and hotel-only inventories',async()=>{
    await page.locator('#resetFilters').click();
-   await page.locator('#global').check();
+   await showFilters();
    await expectCount(data.length);
    const q=page.locator('#q');
    const type=page.locator('#openingType');
@@ -223,7 +254,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
  });
  await check('European independent hotels, alliances and former names',async()=>{
    await page.locator('#resetFilters').click();
-   await page.locator('#nav a[data-region=europe]').click();
+   await region.selectOption('europe');
    const q=page.locator('#q');
    const hotels=JSON.parse(readFileSync('data/europe.json','utf8')).filter(h=>!h.outOfScope);
    await expectCount(hotels.length);
@@ -257,8 +288,8 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
  });
  await check('new openings, mixed inventory and saved names',async()=>{
    await page.locator('#resetFilters').click();
-   await page.locator('#nav a[data-region=overview]').click();
-   await page.locator('#global').check();
+   await region.selectOption('overview');
+   await showFilters();
    await expectCount(data.length);
    const q=page.locator('#q');
    await q.fill('Essaouira');
@@ -269,7 +300,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await expectCount(1);
    assert((await page.locator('.hotel-opening').innerText()).includes('136 間客房與套房'));
    await page.locator('.hotel-detail summary').click();
-   assert((await page.locator('.hotel-detail').innerText()).includes('11 戶三房公寓'));
+   assert((await page.locator('.hotel-card').innerText()).includes('11 戶三房公寓'));
    await q.fill('Elatos Mountain Escape');
    await expectCount(1);
    assert((await page.locator('.hotel-card h3').innerText()).includes('Elatos Mountain Resort'));
@@ -279,7 +310,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    assert.equal(await page.locator('.hotel-card h3').innerText(),'The Mora Lhasa');
    await overflow();
  });
- await check('brand guide navigation and disclosures',async()=>{await page.locator('#guideLink').click();await page.waitForURL(/brands\.html/);await page.locator('.group-expand').first().waitFor();assert.equal(await page.locator('.group-expand').count(),brandData.groups.length);await page.screenshot({path:'browser-results/'+name+'-brands.png',fullPage:false,scale:'css'});const str=page.locator('#strGuide');assert(!(await str.evaluate(e=>e.open)));await str.locator('summary').click();assert(await str.evaluate(e=>e.open));assert.equal(await str.locator('dt').count(),6);assert((await str.innerText()).includes('Smith Travel Research'));assert.equal(await str.getByRole('link',{name:'STR 官方 Chain Scales 分類表'}).getAttribute('href'),'https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales');await overflow();await str.locator('summary').scrollIntoViewIfNeeded();await page.screenshot({path:'browser-results/'+name+'-str-guide.png',fullPage:false,scale:'css'});await str.locator('summary').click();assert(!(await str.evaluate(e=>e.open)));const group=page.locator('.group-expand').filter({has:page.locator('.group-name',{hasText:/^Accor$/})});await group.locator(':scope > summary').click();if(name==='desktop'){const width=await group.evaluate(e=>({card:e.getBoundingClientRect().width,directory:e.parentElement.getBoundingClientRect().width}));assert(width.card>=width.directory-2,'Expanded group must span directory width');}await overflow();const cat=group.locator('.brand-category').first();await cat.locator(':scope > summary').click();await cat.locator('.brand-entry summary').first().click();assert(await cat.locator('.brand-entry').first().evaluate(e=>e.open));const card=cat.locator('.brand-entry').first();const labels=await card.locator('.brand-fact strong').allTextContents();const requiredLabels=['品牌發源地','集團品牌分類','品牌星等','市場級距參考','STR 房價級距'];assert(requiredLabels.every(label=>labels.includes(label)),'Public card must separate portfolio, stars, market and STR');assert(labels.every(label=>[...requiredLabels,'STR 適用範圍','首店所在地','首批據點','官方品牌定位'].includes(label)),'Internal research fields must not appear on public cards');await card.locator('summary').scrollIntoViewIfNeeded();await page.screenshot({path:'browser-results/'+name+'-brand-card.png',fullPage:false,scale:'css'});await group.locator('.corporate-panel summary').first().click();assert(await group.locator('.corporate-panel').first().evaluate(e=>e.open));await page.locator('#brandSearch').fill('Raffles');assert(await page.locator('.brand-category[open]').count()>0);await page.locator('#brandSearch').fill('');assert(await group.evaluate(e=>e.open));assert(await cat.evaluate(e=>e.open));await overflow();await cat.locator('.brand-entry summary').first().scrollIntoViewIfNeeded();await page.screenshot({path:'browser-results/'+name+'-brands-expanded.png',fullPage:false,scale:'css'});await cat.locator(':scope > summary').click();assert(!(await cat.evaluate(e=>e.open)));await cat.locator(':scope > summary').click();assert(await cat.evaluate(e=>e.open));await group.locator(':scope > summary').click();assert(!(await group.evaluate(e=>e.open)));await page.getByRole('link',{name:'飯店開幕情報',exact:true}).click();await page.locator('#nav').waitFor();});
+ await check('brand guide navigation and disclosures',async()=>{await page.locator('#guideLink').click();await page.waitForURL(/brands\.html/);await page.locator('.group-expand').first().waitFor();assert.equal(await page.locator('.group-expand').count(),brandData.groups.length);await page.screenshot({path:'browser-results/'+name+'-brands.png',fullPage:false,scale:'css'});const str=page.locator('#strGuide');assert(!(await str.evaluate(e=>e.open)));await str.locator('summary').click();assert(await str.evaluate(e=>e.open));assert.equal(await str.locator('dt').count(),6);assert((await str.innerText()).includes('Smith Travel Research'));assert.equal(await str.getByRole('link',{name:'STR 官方 Chain Scales 分類表'}).getAttribute('href'),'https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales');await overflow();await str.locator('summary').scrollIntoViewIfNeeded();await page.screenshot({path:'browser-results/'+name+'-str-guide.png',fullPage:false,scale:'css'});await str.locator('summary').click();assert(!(await str.evaluate(e=>e.open)));const group=page.locator('.group-expand').filter({has:page.locator('.group-name',{hasText:/^Accor$/})});await group.locator(':scope > summary').click();if(name==='desktop'){const width=await group.evaluate(e=>({card:e.getBoundingClientRect().width,directory:e.parentElement.getBoundingClientRect().width}));assert(width.card>=width.directory-2,'Expanded group must span directory width');}await overflow();const cat=group.locator('.brand-category').first();await cat.locator(':scope > summary').click();await cat.locator('.brand-entry summary').first().click();assert(await cat.locator('.brand-entry').first().evaluate(e=>e.open));const card=cat.locator('.brand-entry').first();const labels=await card.locator('.brand-fact strong').allTextContents();const requiredLabels=['品牌發源地','集團品牌分類','品牌星等','市場級距參考','STR 房價級距'];assert(requiredLabels.every(label=>labels.includes(label)),'Public card must separate portfolio, stars, market and STR');assert(labels.every(label=>[...requiredLabels,'STR 適用範圍','首店所在地','首批據點','官方品牌定位'].includes(label)),'Internal research fields must not appear on public cards');await card.locator('summary').scrollIntoViewIfNeeded();await page.screenshot({path:'browser-results/'+name+'-brand-card.png',fullPage:false,scale:'css'});await group.locator('.corporate-panel summary').first().click();assert(await group.locator('.corporate-panel').first().evaluate(e=>e.open));await page.locator('#brandSearch').fill('Raffles');assert(await page.locator('.brand-category[open]').count()>0);await page.locator('#brandSearch').fill('');assert(await group.evaluate(e=>e.open));assert(await cat.evaluate(e=>e.open));await overflow();await cat.locator('.brand-entry summary').first().scrollIntoViewIfNeeded();await page.screenshot({path:'browser-results/'+name+'-brands-expanded.png',fullPage:false,scale:'css'});await cat.locator(':scope > summary').click();assert(!(await cat.evaluate(e=>e.open)));await cat.locator(':scope > summary').click();assert(await cat.evaluate(e=>e.open));await group.locator(':scope > summary').click();assert(!(await group.evaluate(e=>e.open)));await page.getByRole('link',{name:'開幕與訂房',exact:true}).click();await expectCount(data.length);});
  await check('legacy guide URL and runtime errors',async()=>{await page.goto(base+'?view=brands',{waitUntil:'domcontentloaded'});await page.waitForURL(/brands\.html/);await page.locator('.group-expand').first().waitFor();assert.deepEqual(errors,[]);});
  await check('brand guide update date',async()=>{
    const label=page.locator('header #lastUpdated.last-updated');
@@ -492,68 +523,93 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    assert.equal(await page.locator('#brandResults .group-expand').count(),1);
    assert.deepEqual(errors,[]);
  });
- await check('reservation tracker, channels, dates and filtered CSV',async()=>{
-   await page.goto(base,{waitUntil:'domcontentloaded'});
-   await page.locator('#nav a[data-region=booking]').click();
+ await check('combined hotel details, reservation dates and filtered CSV',async()=>{
+   await page.goto(base+'?region=booking',{waitUntil:'domcontentloaded'});
    const cohort=data.filter(o=>o.booking&&o.row[4]==='2027');
-   assert.equal(cohort.length,data.filter(o=>!o.outOfScope&&o.row[4]==='2027').length);
+   assert.equal(cohort.length,data.filter(o=>o.row[4]==='2027').length);
+   await expectCount(cohort.length);
+   assert.equal(await year.inputValue(),'2027');
    const opened=cohort.filter(o=>o.booking.status==='open');
-   const cards=page.locator('#bookResults .book-card');
-   await cards.first().waitFor();
-   assert.equal(await cards.count(),cohort.length);
+   const cards=page.locator('#results .hotel-card');
+   const selectState=key=>page.locator('#bookStates [data-state='+key+']').click();
    assert.equal(await page.locator('#bookStates [data-state=open] b').textContent(),String(opened.length));
-   await page.locator('#bookStates [data-state=open]').click();
-   assert.equal(await cards.count(),opened.length);
-   for(const o of opened){
-     const card=cards.filter({hasText:o.booking.localName});
-     assert.equal(await card.locator('.book-link').getAttribute('href'),o.booking.url);
-     for(const day of [o.booking.salesStart,o.booking.firstStay,o.booking.sampleStay].filter(Boolean)){
-       assert((await card.locator('dl').innerText()).includes(day.replaceAll('-','.')));
+   await selectState('open');await expectCount(opened.length);
+   const allVisible=async(expected,checkRates=false)=>{
+     const actual=[];
+     for(let i=0;i<Math.max(1,Math.ceil(expected.length/24));i++){
+       if(i)await page.getByRole('button',{name:'下一頁'}).click();
+       const rows=await cards.evaluateAll(nodes=>nodes.map(card=>({
+         name:card.querySelector('details').dataset.hotel,href:card.querySelector('.book-link')?.getAttribute('href'),
+         body:card.innerText,dates:card.querySelector('dl')?.innerText||'',
+         details:card.querySelector('details').textContent
+       })));
+       for(const r of rows){
+         actual.push(r.name);
+         const o=expected.find(h=>h.row[0]===r.name);
+         assert(o,'Wrong hotel '+r.name);
+         if(checkRates){
+           assert.equal(r.href,o.booking.url);
+           assert(r.body.includes(o.booking.localName)&&r.body.includes(o.booking.note));
+           for(const day of [o.booking.salesStart,o.booking.salesEnd,o.booking.firstStay,o.booking.sampleStay,o.booking.stayThrough].filter(Boolean)){
+             assert(r.dates.includes(day.replaceAll('-','.')),r.name+' '+day);
+           }
+           if(o.booking.terms)assert(r.details.includes(o.booking.terms));
+           assert(r.details.includes(o.progress));
+         }
+       }
+       await overflow();
      }
-   }
-   await overflow();
+     assert.deepEqual(actual.sort(),expected.map(o=>o.row[0]).sort());
+   };
+   await allVisible(opened,true);
    const download=page.waitForEvent('download');
-   await page.locator('#bookExport').click();
+   await page.locator('#export').click();
    const csv=readFileSync(await (await download).path(),'utf8');
-   assert(csv.includes('Booking Start')&&csv.includes('First Stay'));
+   assert(csv.includes('Booking Start')&&csv.includes('First Stay')&&csv.includes('Progress'));
    for(const o of opened)assert(csv.includes(o.row[0])&&csv.includes(o.booking.url));
    for(const o of cohort.filter(h=>h.booking.status!=='open'))assert(!csv.includes('"'+o.row[0]+'"'));
-   await page.locator('#bookReset').click();
+   await page.locator('#resetFilters').click();
    const areaSearch={europe:'Brach Roma',mea:'Mokolwane Plains',americas:'The Knox',oceania:'Bullo River Station'};
    for(const area of ['asia','europe','mea','americas','oceania']){
      const expected=JSON.parse(readFileSync('data/'+area+'.json','utf8')).filter(o=>!o.outOfScope&&o.row[4]==='2027');
      assert(expected.length>0&&expected.every(o=>o.booking?.checked&&o.booking?.url));
-     await page.locator('#bookCountry').selectOption(area);
-     assert.equal(await cards.count(),expected.length);
-     assert.equal(new URL(page.url()).searchParams.get('area'),area);
+     await page.goto(base+'?region=booking&area='+area,{waitUntil:'domcontentloaded'});
+     await expectCount(expected.length);
+     assert.equal(await region.inputValue(),area);
      if(areaSearch[area]){
        await page.reload({waitUntil:'domcontentloaded'});
-       await cards.first().waitFor();
-       assert.equal(await page.locator('#bookCountry').inputValue(),area);
-       assert.equal(await cards.count(),expected.length);
-       await page.locator('#bookSearch').fill(areaSearch[area]);
-       assert.equal(await cards.count(),1);
-       await page.locator('#bookSearch').fill('');
+       await expectCount(expected.length);
+       assert.equal(await region.inputValue(),area);
+       await page.locator('#q').fill(areaSearch[area]);
+       await expectCount(1);
+       await page.locator('#q').fill('');
      }
      for(const state of ['open','closed','pending']){
-       const names=expected.filter(o=>o.booking.status===state).map(o=>o.row[0]).sort();
-       await page.locator('#bookStates [data-state='+state+']').click();
-       const actual=await cards.locator('details').evaluateAll(nodes=>nodes.map(n=>n.dataset.hotel).sort());
-       assert.deepEqual(actual,names);
+       const group=expected.filter(o=>o.booking.status===state);
+       await selectState(state);
+       await expectCount(group.length);
+       await allVisible(group);
      }
-     await page.locator('#bookReset').click();
+     await page.locator('#resetFilters').click();
      assert.equal(new URL(page.url()).searchParams.has('area'),false);
-     assert.equal(await cards.count(),cohort.length);
+     await expectCount(data.length);
    }
-   await page.locator('#bookCountry').selectOption('韓國');
-   await page.locator('#bookYear').selectOption('TBA');
-   assert.equal(await cards.count(),data.filter(o=>o.booking&&o.row[1]==='韓國'&&o.row[4]==='TBA').length);
+   await page.goto(base+'?region=booking&area='+encodeURIComponent('韓國'),{waitUntil:'domcontentloaded'});
+   await expectCount(cohort.filter(h=>h.row[1]==='韓國').length);
+   assert.equal(await page.locator('#country').inputValue(),'韓國');
+   await year.selectOption('TBA');
+   const hotels=data.filter(o=>o.row[1]==='韓國'&&o.row[4]==='TBA');
+   await expectCount(hotels.length);
+   await selectState('pending');
+   await allVisible(hotels.filter(h=>h.booking?.status==='pending'));
+   await page.locator('#resetFilters').click();
+   await expectCount(data.length);
+   await selectState('none');
+   await expectCount(data.filter(h=>!h.booking).length);
+   assert.equal(await page.locator('.book-status.closed, .book-status.pending').count(),0);
    await overflow();
-   await page.locator('#bookingHero .return-link').click();
-   await page.locator('#nav').waitFor();
    assert.deepEqual(errors,[]);
  });
-
  }finally{await browser.close()}
 }
 import {writeFileSync} from 'node:fs';
