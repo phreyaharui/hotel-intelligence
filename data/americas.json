@@ -251,6 +251,10 @@
       [
         "飯店春季預告",
         "https://ca.linkedin.com/company/hyatt-vancouver-downtown-alberni"
+      ],
+      [
+        "現館官網與訂房聯絡方式",
+        "https://www.hyatt.com/hyatt-hotels/en-US/yvrph-hyatt-vancouver-downtown-alberni"
       ]
     ],
     "progress": "Brookfield 旗下公司收購原溫哥華香格里拉後，由凱悅接手營運。凱悅預計於 2027 年完成翻修並以柏悅品牌迎賓，確切日期待定。",
@@ -271,16 +275,18 @@
       "Shangri-La Hotel Vancouver",
       "溫哥華香格里拉",
       "溫哥華柏悅酒店",
-      "Alberni Street"
+      "Alberni Street",
+      "YVRPH"
     ],
     "booking": {
       "status": "pending",
       "checked": "2026-12-22",
       "localName": "溫哥華柏悅酒店",
       "openingLabel": "預計改裝完成",
-      "note": "現階段可用 Hyatt Vancouver Downtown Alberni 館名訂房。飯店預告春季改為柏悅，尚未公布以新品牌入住的確切日期。",
-      "url": "https://newsroom.hyatt.com/hyattvancouver",
-      "action": "查看過渡期間安排"
+      "note": "4 月 13 至 15 日可查到 Hyatt Vancouver Downtown Alberni 的房型。飯店預告春季換牌，仍須確認入住時是否已改為柏悅。",
+      "url": "https://www.hyatt.com/hyatt-hotels/en-US/yvrph-hyatt-vancouver-downtown-alberni",
+      "action": "查詢現館房價",
+      "terms": "如希望以柏悅品牌入住，可向現館確認換牌日期及翻修進度。訂房信箱為 reservations.yvrph@hyatt.com，電話為 +1 604 317 1234。"
     },
     "bookingStatus": "訂房狀態待確認"
   },
@@ -3376,10 +3382,10 @@
       "checked": "2026-12-22",
       "localName": "巴塔哥尼亞阿羅約佩斯卡多莊園",
       "openingLabel": "預計開幕",
-      "note": "一般旅客預計 3 月 1 日起入住，2 月日環食活動僅限特定團體。官網可洽詢 4 天或 7 天行程，空房需由莊園回覆。",
+      "note": "一般旅客預計 3 月 1 日起入住，2 月日環食活動僅限特定團體。官網接受 4 天或 7 天行程洽詢，送出表單後仍須等莊園確認。",
       "url": "https://www.theriverhousegroup.com/arroyo-pescado/",
       "action": "洽詢莊園行程",
-      "terms": "6 間客房最多接待 12 人。可寄日期、人數與活動偏好至 sales@theriverhousegroup.com，請莊園確認報價與房況。"
+      "terms": "全館 6 間房，最多接待 12 人。行程含三餐、飲品及 Esquel 機場來回接送，釣魚許可費另計。可將日期、人數及活動偏好寄至 sales@theriverhousegroup.com。"
     },
     "bookingStatus": "訂房狀態待確認"
   },

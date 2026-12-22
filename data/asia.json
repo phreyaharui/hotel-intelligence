@@ -311,16 +311,19 @@
       "checked": "2026-12-22",
       "localName": "曼谷素坤逸皇后公園康萊德酒店",
       "openingLabel": "預計開幕",
-      "note": "新館官網顯示「敬請期待」，開賣與首個可入住日期待確認。查詢時請認明 Queen’s Park，以免選到既有的曼谷康萊德。",
+      "note": "希爾頓單館頁仍顯示「敬請期待」，開賣日待公布。請認明 Queen’s Park，以免訂到既有的曼谷康萊德。",
       "url": "https://www.hilton.com/zh-hant/hotels/bkkqpci-conrad-bangkok-sukhumvit-queens-park/",
-      "action": "查看希爾頓新館"
+      "action": "查看希爾頓新館",
+      "terms": "新館位於素坤逸路 588 號，鄰近 BTS Phrom Phong 站。向希爾頓洽詢時可提供館別代碼 BKKQPCI。"
     },
     "searchAliases": [
       "曼谷素坤逸皇后公園康萊德酒店",
       "曼谷皇后公園康萊德",
       "曼谷素坤逸坤蔚皇后公園康萊德酒店",
       "Queen's Park",
-      "BKKQPCI"
+      "BKKQPCI",
+      "Phrom Phong",
+      "素坤逸路 588 號"
     ]
   },
   {
@@ -3609,9 +3612,10 @@
       "checked": "2026-12-22",
       "localName": "Amaraa Faru Maldives",
       "openingLabel": "預計開幕",
-      "note": "簽約時預估 3 月開幕，飯店官網尚未公布首批可訂房晚及全包式房價。",
+      "note": "簽約時曾預估 3 月開幕，度假村現列 2027 年，已公布全包方案內容，可訂日期與房價待確認。",
       "url": "https://info.atmospherecore.com/amaraafaru/",
-      "action": "查看度假村介紹"
+      "action": "查看度假村介紹",
+      "terms": "Amaraa Plan 含維拉納國際機場快艇接送，單程約 35 分鐘。住滿 4 晚才含指定特色餐廳用餐，水上日式餐廳 NAMI 另計。"
     },
     "searchAliases": [
       "Amaraa Faru Maldives",
@@ -3965,7 +3969,8 @@
       "openingLabel": "暫定開幕",
       "note": "亞太公告列 2027 年第 1 季，城市名錄仍列 2026 年 12 月。以 2 人住 2 晚查詢，2027 年 1 至 6 月未見可選入住日。",
       "url": "https://www.marriott.com/en-us/hotels/delmq-new-delhi-marriott-marquis/overview/",
-      "action": "查詢萬豪房價"
+      "action": "查詢萬豪房價",
+      "terms": "可致電飯店 +91 11 6555 5000 詢問房價。飯店位於機場城 Aerocity，官網註明未提供德里機場接駁車。"
     },
     "searchAliases": [
       "新德里萬豪侯爵酒店",
@@ -4013,9 +4018,10 @@
       "checked": "2026-12-22",
       "localName": "印尼 Balak 悅榕度假村",
       "openingLabel": "預計開幕",
-      "note": "集團已公布私人島嶼度假村計畫，首批可訂房晚與船班安排待公布。訂房時請留意峇里島 Buahan 是另一間飯店。",
+      "note": "度假村位於爪哇與蘇門答臘之間，僅能搭船抵達。首批可訂日期及接駁船班待公布。",
       "url": "https://news.groupbanyan.com/276358-banyan-group-unveils-two-new-destinations-for-banyan-tree-escape-in-indonesia-and-mexico/",
-      "action": "查看悅榕公告"
+      "action": "查看悅榕公告",
+      "terms": "洽詢時請指定印尼私人島嶼 Balak，並確認接駁碼頭及船班。峇里島的 Buahan 是同品牌另一間度假村。"
     },
     "searchAliases": [
       "印尼 Balak 悅榕度假村",
