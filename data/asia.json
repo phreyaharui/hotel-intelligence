@@ -15,7 +15,7 @@
     "links": [],
     "progress": "四季在新開幕清單列出上海新館，目標為 2028 年。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "上海市"
   },
   {
@@ -49,7 +49,19 @@
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "吉隆坡聯邦直轄區",
-    "bookingStatus": "官網可預訂 2026 年 12 月 28 日起的住宿。"
+    "bookingStatus": "官網可預訂 2026 年 12 月 28 日起的住宿。",
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "openingLabel": "預計開幕",
+      "localName": "吉隆坡康萊德酒店",
+      "firstStay": "2026-12-28",
+      "stayLabel": "官網接受入住起日",
+      "note": "希爾頓接受 2026 年 12 月 28 日起的住宿預訂。正式開幕日仍待公布。",
+      "channel": "飯店直訂",
+      "url": "https://www.hilton.com/en/hotels/kulskci-conrad-kuala-lumpur/",
+      "action": "查詢希爾頓房價"
+    }
   },
   {
     "row": [
@@ -58,7 +70,7 @@
       "富國島",
       "Conrad",
       "2027",
-      "年底",
+      "年底 · 208 間",
       "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027",
       ""
     ],
@@ -72,7 +84,7 @@
     ],
     "progress": "希爾頓 2027 年開幕清單列 208 間，早期東南亞發展公告則列 250 間。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "安江省",
     "bookingStatus": "訂房狀態待確認",
     "booking": {
@@ -109,7 +121,7 @@
     ],
     "progress": "希爾頓公布齋浦爾新館預計於 2027 年第 4 季迎賓。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "拉賈斯坦邦",
     "bookingStatus": "訂房狀態待確認",
     "booking": {
@@ -348,7 +360,7 @@
     ],
     "progress": "凱賓斯基已簽署烏布山區新度假村管理合約，目標 2027 年開幕。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "峇里省",
     "bookingStatus": "訂房狀態待確認",
     "booking": {
@@ -421,16 +433,21 @@
       "富國島",
       "LUX*",
       "2028",
-      "月份待定",
+      "第 1 季 · 集團目標",
       "https://www.luxresorts.com/en/vietnam/hotel/luxnamphuquoc",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "LUX* 官網將富國島度假村列入 2028 年開幕名單。",
+    "links": [
+      [
+        "集團開幕計畫",
+        "https://press.theluxcollective.com/en/press-releases/theluxcollective-next-chapter-of-global-growth"
+      ]
+    ],
+    "progress": "The Lux Collective 預計於 2028 年第 1 季在越南富國島開設水上度假村。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "安江省"
   },
   {
@@ -454,7 +471,7 @@
     ],
     "progress": "洲際酒店集團在 2026 年 12 月公布吉隆坡麗晶的開幕季節與房數。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "吉隆坡聯邦直轄區",
     "bookingStatus": "訂房狀態待確認",
     "booking": {
@@ -490,7 +507,7 @@
     "links": [],
     "progress": "文華東方於 2026 年 12 月公布蘭卡威度假村開發計畫，目標 2030 年開幕。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "吉打州"
   },
   {
@@ -579,7 +596,7 @@
     "links": [],
     "progress": "Kerzner 公布雙島開發計畫，規劃 270 間客房與 223 棟別墅及宅邸。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "Kaafu Atoll"
   },
   {
@@ -642,7 +659,7 @@
     "links": [],
     "progress": "安納塔拉公布 2028 年開幕。開發案共 216 個單位，包含客房、套房與住宅。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "峇里省"
   },
   {
@@ -739,9 +756,9 @@
     "official": true,
     "profile": "",
     "links": [],
-    "progress": "瑰麗單館頁列明南馬列環礁度假村預計於 2027 年開幕。",
+    "progress": "瑰麗預計於 2027 年在南馬列環礁開設度假村，規劃 120 棟沙灘及水上別墅。品牌估計從馬列搭乘遊艇約 35 分鐘，或搭水上飛機約 10 分鐘。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "Kaafu Atoll",
     "bookingStatus": "訂房狀態待確認",
     "booking": {
@@ -876,7 +893,7 @@
     "links": [],
     "progress": "Patina 在目的地清單列出三亞新館，目標於 2029 年開幕。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "海南省"
   },
   {
@@ -924,7 +941,7 @@
     ],
     "progress": "嘉佩樂官網已將深圳新館的開幕目標從 2027 年調整為 2029 年。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "廣東省"
   },
   {
@@ -1231,7 +1248,7 @@
     ],
     "progress": "Upper House 官網將深圳館列入 2027 年開幕計畫。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "廣東省",
     "bookingStatus": "訂房狀態待確認",
     "booking": {
@@ -1389,7 +1406,7 @@
     ],
     "progress": "萊佛士將在印度拉賈斯坦邦的倫滕波爾野生動物保護區附近設立度假村。雅高最新計畫將開幕時間調整為 2027 年底。",
     "risk": "",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "adminDivision1": "拉賈斯坦邦",
     "searchAliases": [
       "倫滕波爾",
@@ -1426,7 +1443,7 @@
     "links": [],
     "progress": "原 Hilton Hanoi Opera 改裝為華爾道夫，希爾頓預計於 2027 年重新迎賓。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "河內市",
     "formerName": "Hilton Hanoi Opera",
     "ownerReview": {
@@ -1468,7 +1485,7 @@
     "links": [],
     "progress": "萬豪新開幕名錄列出普吉島查龍灣度假村的預計開幕季度及房數。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "普吉府"
   },
   {
@@ -1529,7 +1546,7 @@
     "links": [],
     "progress": "Corinthia 公布 2028 年雙島開發計畫，73 間的數量只涵蓋較大的島嶼。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "Kaafu Atoll"
   },
   {
@@ -1572,7 +1589,7 @@
     ],
     "progress": "EIH 公告指出修復工程範圍擴大，預計延至 2028 年 9 月重新營業。",
     "risk": "DELAYED",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "西孟加拉邦"
   },
   {
@@ -1596,7 +1613,7 @@
     ],
     "progress": "AWC 已公布 LHONG 1919 河岸案的打樁工程，預計 2028 年開幕。與 One Bangkok 及 Asiatique 是三處不同基地。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "曼谷"
   },
   {
@@ -1713,7 +1730,7 @@
     ],
     "progress": "大倉日航將管理素坤逸路 38 巷、通羅站旁的新館，AWC 預計 2028 年開幕。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "曼谷"
   },
   {
@@ -2027,7 +2044,7 @@
     ],
     "progress": "旅宿方已公布開幕月份，並宣布加入 Relais & Châteaux。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "峇里省",
     "bookingStatus": "已開放訂房 · 飯店直訂",
     "booking": {
@@ -2067,7 +2084,7 @@
     "links": [],
     "progress": "Relais & Châteaux 公布新成員名單，列明預定開幕月份及客房數。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "拉達克聯邦直轄區",
     "bookingStatus": "訂房狀態待確認",
     "booking": {
@@ -2109,7 +2126,7 @@
     ],
     "progress": "Upper House 官網將西安館列入 2028 年開幕計畫。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "陝西省"
   },
   {
@@ -2128,7 +2145,7 @@
     "links": [],
     "progress": "洲際酒店集團公布成都麗晶簽約，預計於 2029 年第 3 季開幕。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "四川省"
   },
   {
@@ -2248,7 +2265,7 @@
     "links": [],
     "progress": "IHG 已簽署管理合約。度假村整修期間沿用原名，預計 2028 年底以洲際品牌重新開業。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "日惹特區",
     "formerName": "Mustika Yogyakarta Resort & Spa",
     "ownerReview": {
@@ -2275,7 +2292,7 @@
     "links": [],
     "progress": "希爾頓東南亞發展公告列出普吉島南端的海濱度假村，預計 2029 年開幕。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "普吉府"
   },
   {
@@ -2307,7 +2324,7 @@
     ],
     "progress": "AWC 收購 Le Concorde 後，暫以 Jubilee Prestige 營運，預計改裝後於 2028 年以 JW 萬豪品牌迎賓。",
     "risk": "",
-    "checked": "2026-12-17",
+    "checked": "2026-12-22",
     "adminDivision1": "曼谷",
     "formerName": "Jubilee Prestige Hotel Ratchadapisek",
     "ownerReview": {
@@ -2341,7 +2358,7 @@
     ],
     "progress": "原 Imperial Hua Hin Beach Resort 將改為金普頓。AWC 因鄰近王宮調整設計及工期，預計 2028 年第 3 季營運。",
     "risk": "",
-    "checked": "2026-12-17",
+    "checked": "2026-12-22",
     "adminDivision1": "巴蜀府",
     "formerName": "The Imperial Beach Resort Hotel",
     "ownerReview": {
@@ -2407,7 +2424,7 @@
     "links": [],
     "progress": "IHG 宣布金普頓進駐泰國攀牙府，海濱度假村規劃客房、套房與別墅。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "攀牙府"
   },
   {
@@ -2514,7 +2531,7 @@
     "links": [],
     "progress": "AWC 規劃將 River Garden 改建為 18 層的奢華飯店，擬採 Plaza Athénée 品牌，最終館名待定。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "曼谷"
   },
   {
@@ -2533,7 +2550,7 @@
     "links": [],
     "progress": "希爾頓宣布在峴港韓江的 Đảo Xanh 島規劃越南首間 LXR，預計 2028 年開幕。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "峴港市"
   },
   {
@@ -2552,7 +2569,7 @@
     "links": [],
     "progress": "希爾頓預計 2030 年於會安附近海岸開設康萊德度假村。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "峴港市"
   },
   {
@@ -2595,7 +2612,7 @@
     "links": [],
     "progress": "LUX* 規劃在廣東韶關南華寺與曹溪附近開設新館，目標於 2028 年開幕。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "廣東省"
   },
   {
@@ -2614,7 +2631,7 @@
     "links": [],
     "progress": "廣州雙塔開發案分別設置城市度假村與品牌住宅，飯店目標為 2028 年開幕。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "廣東省"
   },
   {
@@ -2638,7 +2655,7 @@
     ],
     "progress": "LUX* 已將天台山新館列入 2028 年開幕名單。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "浙江省"
   },
   {
@@ -2662,7 +2679,7 @@
     ],
     "progress": "雅高在 2026 年第 1 季品牌開發手冊中公布無錫館的房數與目標開幕年。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "江蘇省"
   },
   {
@@ -2686,7 +2703,7 @@
     ],
     "progress": "雅高簽約時預計 2028 年底開幕，2026 年第 1 季開發手冊已將目標改為 2029 年。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "拉賈斯坦邦"
   },
   {
@@ -2710,7 +2727,7 @@
     ],
     "progress": "寶格麗單館頁列出 43 間客房與套房及 40 棟獨立別墅，與早期公告的 84 間有差異。另有 100 棟品牌住宅。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "穆拉省"
   },
   {
@@ -2729,7 +2746,7 @@
     "links": [],
     "progress": "萬豪與 Özak GYO 已簽約，規劃在凱梅爾海岸開設全包式麗思卡爾頓度假村，住宿涵蓋客房、套房與別墅。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "安塔利亞省"
   },
   {
@@ -2826,7 +2843,7 @@
     ],
     "progress": "萬豪已簽約進駐虹口北外灘新地標。集團預計 2030 年推出首座都會型 Ritz-Carlton Reserve。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "上海市"
   },
   {
@@ -2860,9 +2877,9 @@
         "https://www.ttgasia.com/2026/11/18/melia-to-debut-me-brand-in-asia-with-bangkok-hotel/"
       ]
     ],
-    "progress": "此館原為 Hilton Sukhumvit Bangkok，2026 年 11 月由Meliá 集團接手。素坤逸 24 巷的 280 間客房預計於 2027 年底換上 ME 品牌。",
+    "progress": "此館原為 Hilton Sukhumvit Bangkok，2026 年 11 月由 Meliá 集團接手。素坤逸 24 巷的 280 間客房預計於 2027 年底換上 ME 品牌。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "曼谷",
     "formerName": "The Kasem House Bangkok Hotel Affiliated by Meliá",
     "previousNames": [
@@ -2927,7 +2944,7 @@
     ],
     "progress": "素坤逸 26 巷的 177 間客房原由希爾頓逸林營運。Meliá 集團於 2026 年 11 月接手，預計於 2027 年底正式掛上 Meliá 品牌。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "曼谷",
     "formerName": "The Hotel Bangkok Sukhumvit 26 Affiliated by Meliá",
     "previousNames": [
@@ -3087,7 +3104,7 @@
         "https://branch.cgn.net.cn/meeting/show.action?code=activity_home_detail&id=ff8080815c3eeb17015c423b72c40001&ifNew=0"
       ]
     ],
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "risk": "",
     "searchAliases": [
       "杭州西湖費爾蒙",
@@ -3145,7 +3162,7 @@
         "https://www.radissonhotels.com/en-us/corporate/media/press-releases/looking-ahead-radisson-collection-expands-in-key-destinations-in-2026-and-2027"
       ]
     ],
-    "checked": "2026-12-17",
+    "checked": "2026-12-22",
     "risk": "",
     "searchAliases": [
       "峇里島烏布",
@@ -3191,7 +3208,7 @@
         "https://www.travelweekly-asia.com/Travel-News/Hotel-News/Minor-Hotels-set-to-make-major-impact-in-India"
       ]
     ],
-    "checked": "2026-12-17",
+    "checked": "2026-12-22",
     "risk": "",
     "searchAliases": [
       "Kodagu",
@@ -3226,7 +3243,7 @@
         "https://media.minorhotels.com/en-GLO/270862-minor-hotels-strengthens-southern-india-presence-with-anantara-jadcherla-hyderabad-resort-signing/"
       ]
     ],
-    "checked": "2026-12-17",
+    "checked": "2026-12-22",
     "risk": "",
     "searchAliases": [
       "Hyderabad",
@@ -3261,7 +3278,7 @@
         "https://www.hotelowner.co.uk/310841-minor-hotels-expands-into-turkiye-with-aegean-retreat/"
       ]
     ],
-    "checked": "2026-12-17",
+    "checked": "2026-12-22",
     "risk": "",
     "searchAliases": [
       "Anantara Retreat Cesme",
@@ -3303,7 +3320,7 @@
         "https://www.travelwires.com/anantara-to-open-rebak-island-resort-in-langkawi-by-2030/"
       ]
     ],
-    "checked": "2026-12-17",
+    "checked": "2026-12-22",
     "risk": "",
     "searchAliases": [
       "浮羅交怡",
@@ -3339,7 +3356,7 @@
         "https://assets.group.accor.com/yrj0orc8tx24/2jHqLiFwwLrtkawBl5FNpm/879eb960b3b929179547fdc4a46f1284/Sofitel_Development_Brochure.pdf#page=13"
       ]
     ],
-    "checked": "2026-12-17",
+    "checked": "2026-12-22",
     "risk": "DELAYED",
     "searchAliases": [
       "齋浦爾索菲特",
@@ -3368,7 +3385,7 @@
     "links": [],
     "progress": "TUI 將 The Mora 的亞洲首館選在拉薩市區山坡上，可眺望布達拉宮。集團預計於 2027 年底前開幕。",
     "risk": "",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "adminDivision1": "西藏自治區",
     "searchAliases": [
       "西藏",
@@ -3537,7 +3554,7 @@
       "South Malé Atoll",
       "DON MAAGA",
       "2027",
-      "第 2 季",
+      "開幕季度待確認",
       "https://donmaaga.com/",
       ""
     ],
@@ -3553,7 +3570,7 @@
         "https://hoteliermaldives.com/six-six-private-islands-announces-development-of-6-resorts-in-maldives/"
       ]
     ],
-    "progress": "飯店官網預告於 2027 年第 2 季開幕。",
+    "progress": "度假村位於南馬列環礁。早期預告開幕時間為 2027 年第 2 季，實際迎賓日期待確認。",
     "risk": "",
     "checked": "2026-12-22",
     "adminDivision1": "Kaafu Atoll",
@@ -3568,7 +3585,7 @@
       "checked": "2026-12-22",
       "localName": "DON MAAGA MALDIVES",
       "openingLabel": "預計開幕",
-      "note": "飯店預告第 2 季開幕，尚未公布首批可訂日期及房價。",
+      "note": "飯店官網提供住宿洽詢管道，首個可預訂日期及房價待公布。",
       "url": "https://donmaaga.com/contact-us",
       "action": "查看訂房部聯絡方式",
       "terms": "可填寫官網洽詢表，或寄信至 reservations@donmaaga.com 詢問入住日期和別墅房型。"
@@ -3751,14 +3768,15 @@
       "openingLabel": "預定重開",
       "localName": "喀比 Centara Reserve 度假村",
       "salesStart": "2026-10-05",
-      "salesEnd": "2027-02-28",
+      "salesEnd": "2027-06-30",
       "firstStay": "2027-03-01",
       "sampleStay": "2027-03-01",
       "stayThrough": "2027-10-31",
       "stayLabel": "專案入住起日",
-      "note": "Founders’ Reserve 含早餐及碼頭往返接駁船。3 月 1 日住 1 晚、2 位成人，官網已列出一般及會員房價。",
+      "note": "Founders’ Reserve 開幕專案含每日早餐及碼頭與度假村之間的來回接駁船，僅適用新訂房。",
       "url": "https://www.centarahotelsresorts.com/centarareserve/crk/crk-opening",
-      "action": "查看開幕專案"
+      "action": "查看開幕專案",
+      "terms": "連住 3 晚可享每次住宿 1,500 泰銖抵用額，連住 5 晚為 5,000 泰銖，另含喀比機場至飯店雙人單程接送。抵用額限入住期間使用，房價另計稅金與服務費。"
     },
     "searchAliases": [
       "喀比 Centara Reserve 度假村",

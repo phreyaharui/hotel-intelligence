@@ -1,0 +1,66 @@
+{
+  "29ce3de2684cf84a": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "希爾頓單館頁預告 5 月開幕，明載目前未接受客房預訂。",
+    "sources": [
+      "https://www.hilton.com/zh-hant/hotels/tnnsasa-signia-tainan/"
+    ],
+    "hash": "7a0f36bb0db6b597ef77958f1f3a52379e43869154e646f402c6a7ccb3d04074"
+  },
+  "6df2a5db4c336166": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "興富發預估 2027 年完工開幕，仍待凱悅提供確切迎賓日期與訂房頁。",
+    "sources": [
+      "https://www.highwealth.com.tw/news_page.php?marketUid=Yr_oH_Gx2nD0ts_L_9csU",
+      "https://www.taichung.gov.tw/8868/8872/9962/3402323"
+    ],
+    "hash": "21418db006db65e970c9d1e4e8ff928fb1130d34e36f73a50ae53f913a8b77f7"
+  },
+  "b008d87dad62015c": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "館方確認元旦以新品牌迎賓，飯店直訂含 1 月及 2 月 4 至 10 日春節專案。",
+    "sources": [
+      "https://www.farglory-hotel.com.tw/news-detail/VC2027/",
+      "https://booking.farglory-hotel.com.tw/Farglory/FG-H/Package/Query?tags=86ef2e92-120a-4110-bfc4-a0249d5f66b6",
+      "https://www.farglory-hotel.com.tw/news-detail/2027CNY/"
+    ],
+    "hash": "f14e45c5c1f0c4bcb53eaccff96ec1ecef4942e856f0a60dcedf7ed047872dcd"
+  },
+  "c3564aaf79591833": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2026-12-29",
+    "note": "IHG 單館公告及福容營運計畫均列第 1 季。住宿券可售，仍無法從公告確認可訂房晚。",
+    "sources": [
+      "https://www.ihg.com/hualuxe/hotels/tw/zh/taipei/tpetc/hoteldetail",
+      "https://money.udn.com/money/story/5612/9664790",
+      "https://www.fullon-hotels.com.tw/tw/news-detail/5402/"
+    ],
+    "hash": "da706f46b8027e2a46a1972f44c5232a8f956ecaf56ca29858436f5b6725b61b"
+  },
+  "38751f633a2f97c5": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "承億受訪說明小琉球館預計第 4 季試營運，正式開幕與客房預訂日待確認。",
+    "sources": [
+      "https://udn.com/news/story/6839/9800124?from=udn-catebreaknews_ch2"
+    ],
+    "hash": "f6d1853a2fa77298c857413e1f4057e97f3b6757981a43359e4f239bb6c45b02"
+  },
+  "de5e8eb492be4b3b": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "晶華說明兩館預計年中同步開幕。東森大樓啟用日與客房開賣日分開追蹤。",
+    "sources": [
+      "https://money.udn.com/money/story/10871/9899751",
+      "https://www.etgroup.com.tw/?p=19821"
+    ],
+    "hash": "efc871ea93a00b92dcea2da4059133feafc5eb2475a3470a3b90fee8db873db6"
+  }
+}

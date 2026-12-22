@@ -15,7 +15,7 @@
     "links": [],
     "progress": "四季官網列出 2028 年開幕，飯店位於台北 101 對面。",
     "risk": "",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "adminDivision1": "臺北市"
   },
   {
@@ -309,7 +309,7 @@
     "links": [],
     "progress": "嘉佩樂官網列出墾丁預計於 2029 年開幕",
     "risk": "",
-    "checked": "2026-12-17",
+    "checked": "2026-12-22",
     "adminDivision1": "屏東縣"
   },
   {
@@ -403,11 +403,12 @@
       "checked": "2026-12-22",
       "localName": "洲至奢選花蓮遠雄悅來酒店",
       "openingLabel": "品牌轉換",
-      "note": "飯店官網的「山海尋秘」適用至 2027 年 1 月 31 日，另有春節專案。IHG 接單日待確認。",
+      "note": "飯店直訂的「山海尋秘」適用至 2027 年 1 月 31 日，「金羊報喜」春節專案適用於 2 月 4 至 10 日。IHG 接單日期待確認。",
       "channel": "飯店直訂",
       "url": "https://booking.farglory-hotel.com.tw/Farglory/FG-H/Package/Query?tags=86ef2e92-120a-4110-bfc4-a0249d5f66b6",
       "action": "飯店住房專案",
-      "stayNote": "依專案日期"
+      "stayNote": "依專案日期",
+      "terms": "春節專案如需花蓮車站或機場接駁，請至少在入住前 3 天向飯店預約。"
     },
     "bookingStatus": "已開放訂房 · 飯店直訂"
   },
@@ -436,7 +437,7 @@
     ],
     "progress": "台北國賓大飯店拆除後原址重建，由國賓與日本 Palace Hotel 合作經營。兩方公布的目標為 2028 年。",
     "risk": "",
-    "checked": "2026-12-17",
+    "checked": "2026-12-22",
     "adminDivision1": "臺北市",
     "redevelopedFrom": "Ambassador Hotel Taipei"
   },
@@ -522,7 +523,7 @@
     ],
     "progress": "新竹巨城旁的閒置旅館棟將由承億進駐。承億將開幕目標調整至 2028 年，客房數從約 150 間增至 168 間。",
     "risk": "DELAYED",
-    "checked": "2026-12-17",
+    "checked": "2026-12-22",
     "adminDivision1": "新竹市",
     "previousNames": [
       "承億酒店新竹"

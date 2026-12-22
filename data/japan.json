@@ -6,7 +6,7 @@
       "沖繩",
       "Four Seasons",
       "2027",
-      "第 4 季 · 開發商預估",
+      "第 4 季 · 開發商預估 · 127 間客房",
       "https://www.fourseasons.com/newopenings/",
       ""
     ],
@@ -16,6 +16,10 @@
       [
         "Berjaya 季報（第 13 頁）",
         "https://www.berjaya.com/pdf/bproperty/quarterly-reports/bprop_q1_2027.pdf#page=14"
+      ],
+      [
+        "Berjaya 集團 2026 年報",
+        "https://www.berjaya.com/pdf/bcorp/annual-reports/bjcorp26.pdf#page=19"
       ]
     ],
     "progress": "四季官網列出 2027 年開幕。開發商 Berjaya 預計第 4 季完工開幕，規劃 127 間度假飯店客房，另有公寓與私人別墅。",
@@ -123,14 +127,14 @@
       "廣島",
       "Andaz",
       "2027",
-      "235間",
+      "235 間",
       "https://newsroom.hyatt.com/102725-Hyatt-Announces-Plans-for-Andaz-Hiroshima",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [],
-    "progress": "凱悅與竹中工務店關係企業簽署管理合約，預計 2027 年進駐廣島市中心的再開發大樓。",
+    "progress": "凱悅與竹中工務店關係企業簽署管理合約，預計於 2027 年在廣島市中心開設安達仕酒店。飯店位於再開發大樓的 21 至 31 樓。",
     "risk": "",
     "checked": "2026-12-22",
     "adminDivision1": "廣島縣",
@@ -164,7 +168,7 @@
     "links": [],
     "progress": "凱悅預計 2028 年在箱根仙石原開設日本首間 Alila，規劃 60 間客房，含 11 間套房。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "神奈川縣"
   },
   {
@@ -183,7 +187,7 @@
     "links": [],
     "progress": "安縵官網列出二世谷度假村於 2030 年開幕。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "北海道"
   },
   {
@@ -239,7 +243,7 @@
     ],
     "progress": "京都岡崎的麗晶酒店已於 2025 年動工，IHG 預計 2028 年開幕。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "京都府"
   },
   {
@@ -339,7 +343,7 @@
     ],
     "progress": "雅高與 J-Will Partners 公布簽約，預計 2028 年初開幕。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "北海道"
   },
   {
@@ -443,7 +447,7 @@
     ],
     "progress": "Upper House 官網列明澀谷新館預計 2029 年開幕。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "東京都"
   },
   {
@@ -517,7 +521,7 @@
     ],
     "progress": "萊佛士日本首館將進駐濱松町世界貿易中心大樓重建案。品牌與開發商皆列 2028 年開幕。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "東京都"
   },
   {
@@ -536,7 +540,7 @@
     "links": [],
     "progress": "希爾頓已簽約進駐神戶市役所二號館重建案，預計 2030 年開幕。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "兵庫縣"
   },
   {
@@ -555,7 +559,7 @@
     "links": [],
     "progress": "希爾頓已簽約在箱根強羅開設溫泉度假飯店，預計 2028 年夏季開幕。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "神奈川縣"
   },
   {
@@ -579,7 +583,7 @@
     ],
     "progress": "希爾頓已公布宮島口新館名稱，預計 2028 年在廣島縣瀨戶內海畔開幕。",
     "risk": "",
-    "checked": "2026-12-17",
+    "checked": "2026-12-22",
     "adminDivision1": "廣島縣",
     "previousNames": [
       "LXR Hotels & Resorts, Miyajimaguchi"
@@ -655,7 +659,7 @@
     ],
     "progress": "澀谷道玄坂二丁目的新館預計於 2027 年竣工，2028 年開幕。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "東京都"
   },
   {
@@ -679,7 +683,7 @@
     ],
     "progress": "GENTLE 旗下首間 GRAND GENTLE 將進駐直通神戶三宮站的雙塔一期大樓，設有頂樓無邊際泳池，可眺望六甲山與瀨戶內海。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "兵庫縣",
     "previousNames": [
       "TRUNK(HOTEL) KOBE"
@@ -821,7 +825,7 @@
     "links": [],
     "progress": "T&G 將在大阪北濱營運這間都市奢華飯店，規劃頂樓泳池與酒吧，客房平均約 40 平方公尺。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "大阪府"
   },
   {
@@ -849,7 +853,7 @@
     ],
     "progress": "Columbia Works 與 T&G 已簽訂奢華飯店委託營運協議。T&G 預計 2030 年開幕，尚未公布品牌與館名。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "東京都"
   },
   {
@@ -873,7 +877,7 @@
     ],
     "progress": "洲際酒店集團在輕井澤規劃溫泉度假飯店，客房與 Villa 合計 58 間。",
     "risk": "",
-    "checked": "2026-12-17",
+    "checked": "2026-12-22",
     "adminDivision1": "長野縣"
   },
   {
@@ -897,7 +901,7 @@
     ],
     "progress": "札幌柏悅位於大通公園附近，凱悅在 2026 年的開幕計畫中列出 2029 年迎賓。",
     "risk": "",
-    "checked": "2026-12-17",
+    "checked": "2026-12-22",
     "adminDivision1": "北海道"
   },
   {
@@ -923,9 +927,9 @@
         "https://newsroom.hyatt.com/2024-december-5-theUnboundCollectionbyHyattbrandtobeintroducedToJapansAncientCapitalofNara"
       ]
     ],
-    "progress": "「ホテル 寧 奈良」位於奈良公園入口，距近鐵奈良站步行約 2 分鐘。凱悅預計 2030 年開幕。",
+    "progress": "「ホテル 寧 奈良」位於奈良公園入口，距近鐵奈良站步行約 2 分鐘。凱悅預計 2030 年開幕，JR 東海則以日本 2030 會計年度為目標。",
     "risk": "",
-    "checked": "2026-12-17",
+    "checked": "2026-12-22",
     "adminDivision1": "奈良縣"
   },
   {
@@ -949,7 +953,7 @@
     ],
     "progress": "橫濱皇家花園酒店整修後將保留原名，加入萬豪豪華精選。日方公布的會計年度涵蓋 2028 年 4 月至 2029 年 3 月。",
     "risk": "",
-    "checked": "2026-12-17",
+    "checked": "2026-12-22",
     "adminDivision1": "神奈川縣",
     "formerName": "Yokohama Royal Park Hotel",
     "ownerReview": {
@@ -985,7 +989,7 @@
     ],
     "progress": "有馬川畔的溫泉飯店，客房面積均達 40 平方公尺。集團官網已將開幕時間由 2 月調整為 8 月。",
     "risk": "DELAYED",
-    "checked": "2026-12-17",
+    "checked": "2026-12-22",
     "adminDivision1": "兵庫縣"
   },
   {
@@ -1009,7 +1013,7 @@
     ],
     "progress": "飯店位於上強羅，預計 2028 年 9 月完工，12 月底開幕。",
     "risk": "",
-    "checked": "2026-12-17",
+    "checked": "2026-12-22",
     "adminDivision1": "神奈川縣"
   },
   {
@@ -1161,7 +1165,7 @@
     ],
     "progress": "「レジーナリゾート那須」位於日光國立公園內，可攜犬入住。東京建物於 2026 年 11 月動工。",
     "risk": "",
-    "checked": "2026-12-17",
+    "checked": "2026-12-22",
     "adminDivision1": "栃木縣"
   },
   {
@@ -1213,7 +1217,7 @@
         "https://media.minorhotels.com/en-GLO/252105-royal-minor-and-list-development-sign-first-anantara-project-in-japan/"
       ]
     ],
-    "checked": "2026-12-17",
+    "checked": "2026-12-22",
     "risk": "",
     "searchAliases": [
       "Anantara Retreat Karuizawa",

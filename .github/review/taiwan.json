@@ -1,0 +1,175 @@
+{
+  "29ce3de2684cf84a": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "希爾頓單館頁預告 5 月開幕，明載目前未接受客房預訂。",
+    "sources": [
+      "https://www.hilton.com/zh-hant/hotels/tnnsasa-signia-tainan/"
+    ],
+    "hash": "26e101fe4d13c7c1a440bc935ea98d2889f4fc2e139310da171d224146df1ab5"
+  },
+  "6df2a5db4c336166": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "興富發預估 2027 年完工開幕，仍待凱悅提供確切迎賓日期與訂房頁。",
+    "sources": [
+      "https://www.highwealth.com.tw/news_page.php?marketUid=Yr_oH_Gx2nD0ts_L_9csU",
+      "https://www.taichung.gov.tw/8868/8872/9962/3402323"
+    ],
+    "hash": "5986ec5f99f69f422aadfac2554287080dec45b4b9ea27562bddf4822728c830"
+  },
+  "b008d87dad62015c": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "館方確認元旦以新品牌迎賓，飯店直訂含 1 月及 2 月 4 至 10 日春節專案。",
+    "sources": [
+      "https://www.farglory-hotel.com.tw/news-detail/VC2027/",
+      "https://www.farglory-hotel.com.tw/news-detail/2027CNY/"
+    ],
+    "hash": "ee442f8bd0162c6b051a1f0c62c678e5cf085ab2e1374472ab54129a16af9c23"
+  },
+  "c3564aaf79591833": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "IHG 單館公告及福容營運計畫均列第 1 季。住宿券可售，仍無法從公告確認可訂房晚。",
+    "sources": [
+      "https://www.ihg.com/hualuxe/hotels/tw/zh/taipei/tpetc/hoteldetail",
+      "https://money.udn.com/money/story/5612/9664790",
+      "https://www.fullon-hotels.com.tw/tw/news-detail/5402/"
+    ],
+    "hash": "69178bd91fd6faffe1e6209f415a497e6a008b751fa1adc673b4cb8e731eebf4"
+  },
+  "38751f633a2f97c5": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "承億受訪說明小琉球館預計第 4 季試營運，正式開幕與客房預訂日待確認。",
+    "sources": [
+      "https://udn.com/news/story/6839/9800124?from=udn-catebreaknews_ch2"
+    ],
+    "hash": "7d3fca15272898e4bc599f4cfb4f751db4d6171d29ff635585cec58a4d4f2aff"
+  },
+  "de5e8eb492be4b3b": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "晶華說明兩館預計年中同步開幕。東森大樓啟用日與客房開賣日分開追蹤。",
+    "sources": [
+      "https://money.udn.com/money/story/10871/9899751",
+      "https://www.etgroup.com.tw/?p=19821"
+    ],
+    "hash": "5d2d01b6bb23d09d0f0d58f91dca31a8a9ab1ee0956ffa8bd3a281e5e4476c07"
+  },
+  "ce31134943d8812f": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "承億主管受訪改列 2028 年及 168 間，優先於先前 2027 年底試營運預估。",
+    "sources": [
+      "https://www.feg.com.tw/tw/news/news_detail.aspx?id=12311",
+      "https://udn.com/news/story/6839/9800124?from=udn-catebreaknews_ch2"
+    ],
+    "hash": "765d0e092d8e98feac8fe9c7e5f3c27c4076d0ca4c204034cb60dd8e5e7731b7"
+  },
+  "f0a0f848ffa0bed6": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "業者受訪時仍未動工。尚缺新的工程與迎賓日期。",
+    "sources": [
+      "https://udn.com/news/story/6839/9800124?from=udn-catebreaknews_ch2"
+    ],
+    "hash": "3b255854de2ed23e0f748fcede2620ed84830ed2850df0426517e2b054bfce0b"
+  },
+  "6934d2856a6e44ae": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "四季官網列 2028 年，基地位於台北 101 對面。",
+    "sources": [
+      "https://www.fourseasons.com/newopenings/"
+    ],
+    "hash": "fe977f95af9666c9862584dcda10973da8beaab8956708b028ca1ea91391bf54"
+  },
+  "2ae86264aed99a9b": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "開發案可確認樓層配置，媒體報導的 2027 年仍待凱悅公布。",
+    "sources": [
+      "https://www.theskytaipei.com/project",
+      "https://www.harpersbazaar.com/tw/life/trips/g74459792/2027-new-hotels-opening-in-taiwan/"
+    ],
+    "hash": "9783454af2033634fe57fc15e766fdc8c0a33938d90436550a1eafd328623c09"
+  },
+  "85af322eaf2ab349": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "建案列安達仕，但集團尚未確認媒體所稱的 2027 年。",
+    "sources": [
+      "https://www.theskytaipei.com/project",
+      "https://www.harpersbazaar.com/tw/life/trips/g74459792/2027-new-hotels-opening-in-taiwan/"
+    ],
+    "hash": "a07c1b9e37b187ec7a46a8caa8e27e5f3399b6438329ed8dcc31134059a7c0db"
+  },
+  "8c0a6e2e3da14ef2": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "市府資料可追蹤工程，未能確認 JW 萬豪迎賓日期。",
+    "sources": [
+      "https://www.taichung.gov.tw/8868/8872/9962/3402323"
+    ],
+    "hash": "76f24821aca1453196d7726e0198cbb27afe9a660853fe165e21ecab3a557e5d"
+  },
+  "0861fa1c6f0d49bc": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "12 月 8 日的展延案仍待審查，後續時程待確認。",
+    "sources": [
+      "https://www.d-one.com.tw/",
+      "https://www.taichung.gov.tw/8868/8872/9962/3402323",
+      "https://www.diyida.com.tw/html/news/news20261208.html"
+    ],
+    "hash": "33ae48d5c65a9bdace650b5290aea054908e98f9b1ac1512fa583afa51172e31"
+  },
+  "0bbb982c59081149": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "開發商確認工程，媒體所列 2027 年尚待品牌證實。",
+    "sources": [
+      "https://www.highwealth.com.tw/news_page.php?marketUid=Yr_oH_Gx2nD0ts_L_9csU"
+    ],
+    "hash": "6fb171c4c9882bbac41ce90795885b4276ecf908465da6a553685231bf4e171d"
+  },
+  "6b85fa5b59fd4555": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "嘉佩樂列墾丁為 2029 年開幕計畫。",
+    "sources": [
+      "https://capellahotels.com/en"
+    ],
+    "hash": "d3ab7f183fd2550d890f033a64bc5d2f6c7ca4f7d1ed1bc3082ae9d6b4413902"
+  },
+  "8a7227bd0026aa08": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "雙子星工程進度可追蹤，萬豪館名及迎賓日仍待公布。",
+    "sources": [
+      "https://house.udn.com/house/amp/story/123590/9167998",
+      "https://www.taipeitwins.com/tw/introduction/fivestarhotel/",
+      "https://www.honhui-group.com/tw/project/1/detail"
+    ],
+    "hash": "4b4a91354fa92f813d624e8e235312c235588a037362e797f6f0211cbec10441"
+  },
+  "407a5585707d631d": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "國賓原址重建，預計 2028 年迎賓，規劃 106 間。",
+    "sources": [
+      "https://en.palacehoteltokyo.com/news/palace-hotel-brand-announces-international-expansion/"
+    ],
+    "hash": "70f3511483833a0fc31d5826e61ff065fed8cf65398bdf08ba49e7219f92dbaf"
+  }
+}

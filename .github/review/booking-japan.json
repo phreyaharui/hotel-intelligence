@@ -1,0 +1,99 @@
+{
+  "0d7ae2a079f8694f": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "四季列 2027 年，開發商年報將開幕目標列在第 4 季。仍待飯店公布開賣日期。",
+    "sources": [
+      "https://www.fourseasons.com/newopenings/",
+      "https://www.berjaya.com/pdf/bproperty/quarterly-reports/bprop_q1_2027.pdf#page=14",
+      "https://www.berjaya.com/pdf/bcorp/annual-reports/bjcorp26.pdf#page=19"
+    ],
+    "hash": "62ff4f334400eaefd9e5b8a0b48bbedb29906985cb310b9224d94f17d65df2d0"
+  },
+  "62866458610ffeeb": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "希爾頓預計秋季開幕，197 間，尚待單館訂房日期。",
+    "sources": [
+      "https://stories.hilton.com/apac/releases/hilton-luxury-sets-the-stage-for-2027"
+    ],
+    "hash": "09ec0e614e1b3cf1daf6dca6f13dd10a306ef4cb305cce1a57fdbdc37a7376f7"
+  },
+  "064c418364d1a00a": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "星野公告 2026 年 9 月 25 日開始受理住宿預訂，2027 年 7 月 22 日開幕。",
+    "sources": [
+      "https://hoshinoresorts.com/en/news/09/2026/220408/",
+      "https://hoshinoresorts.com/zh_tw/hotels/hoshinoyaasuka/roomsearch/"
+    ],
+    "hash": "52cddff49ef896fc17314ca081641a034025bd3f18d9d7f5e8a361cd548fbd8f"
+  },
+  "4d4802b04b94b3eb": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "凱悅公告 2027 年、235 間，仍須等待住宿預訂開始日。",
+    "sources": [
+      "https://newsroom.hyatt.com/102725-Hyatt-Announces-Plans-for-Andaz-Hiroshima"
+    ],
+    "hash": "679eb5b58a585bdc036d8385c1032f7c6a419a972c0e0626eb4e896322a9fe35"
+  },
+  "1b7740ddbdfac8af": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "營運方確認 9 月 17 日開幕、107 間。現有婚禮預約不代表已接受散客訂房。",
+    "sources": [
+      "https://www.tgn.co.jp/news/post/577/",
+      "https://sapporo.trunk-hotel.com/",
+      "https://sapporo.trunk-hotel.com/contact"
+    ],
+    "hash": "89c7dc0c095b10d8cead7fc1b77ff5d922d7d817d57414072fada56576d1b46c"
+  },
+  "4f333e375bb71b80": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "觀光協會預估 5 月，希爾頓公告列 2027 年，首批客房仍待開賣。",
+    "sources": [
+      "https://stories.hilton.com/releases/hilton-to-expand-luxury-portfolio-in-japan-with-conrad-yokohama",
+      "https://business.yokohamajapan.com/media/ja/news/new/"
+    ],
+    "hash": "753d75e9aa17d894858318e8012414378ab0a13d5373b9a4a3a3c1f5bd724083"
+  },
+  "aa5443b447b5c69f": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "水星公告 11 月 6 日起接受預訂，4 月 26 日試營運，6 月 1 日正式開幕。",
+    "sources": [
+      "https://suisei-inc.com/news/9l2mkuub2u-k/",
+      "https://www.chillnn.com/ja/1a0d2369d833b6"
+    ],
+    "hash": "259d74626c8bef880ca8abeb7fb151e38b9508115c44a9352d87254b758f9bae"
+  },
+  "b05e20a23ddebe34": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "水星公布 19 間、秋季開幕，取代先前春季預估。尚待可訂日期。",
+    "sources": [
+      "https://suisei-inc.com/news/hx3kl0lmgm/",
+      "https://prtimes.jp/main/html/rd/p/000000070.000061216.html"
+    ],
+    "hash": "4ccd58009fece429d00ef185715b9fc6e93d0df8c418c888aa8881d5d3bda04b"
+  },
+  "47442b7521e49986": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "開發方列 9 月中旬，鶴雅經營園區內的住宿。客房開賣日期待確認。",
+    "sources": [
+      "https://prtimes.jp/main/html/rd/p/000000001.000190731.html",
+      "https://www.the-north.co.jp/wp/wp-content/uploads/2026/11/membership_2027a.pdf"
+    ],
+    "hash": "d6cef4c7cda2fc0af53b46333b84d8e1ee638dc789791b98ef476ac8c1d9e455"
+  }
+}

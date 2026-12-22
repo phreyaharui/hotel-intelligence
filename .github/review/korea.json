@@ -1,0 +1,96 @@
+{
+  "465930a3b976de29": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "新聞及專案均指向 1 月 11 日，專案適用至 3 月 31 日，額度每房每次住宿只給一次。",
+    "sources": [
+      "https://www.banyantree.com/south-korea/busan",
+      "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065574978694275"
+    ],
+    "hash": "0177ceccbf4ca4bc86587ca5167b0abf453a5ed1b423828735aad13abd44d543"
+  },
+  "88a66f3bcebfc593": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "韓媒披露施工優先協商對象。原訂 2025 年已過，未見可靠新日期。",
+    "sources": [
+      "https://www.ihgplc.com/news-and-media/news-releases/2022/intercontinental-hotels-and-resorts-to-pioneer-luxury-hospitality-in-pyeongtaek",
+      "https://m.newspic.kr/view.html?cp=l1NnR32T&nid=2026091716531261906&pn=695"
+    ],
+    "hash": "4c0e8fe979d483fc2af6b1bf7df9c2b88d4b93fd7a4040699e0d8653ee7000a3"
+  },
+  "c3f365ca6fb119c1": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "早期資料列 2027 年，單館公告未列開幕日及訂房日。",
+    "sources": [
+      "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/rosewood-seoul-to-bring-a-new-urban-landmark-to-the-dynamic-city/",
+      "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/discovery-awaits-as-rosewood-unveils-a-new-chapter/"
+    ],
+    "hash": "c51affc5c911385fcd2ec281af48923658e43dfaec44e1880add2e5afee5de56"
+  },
+  "cc5acbf9ea892032": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "品牌列 2030 年，規劃 128 間客房。",
+    "sources": [
+      "https://press.mandarinoriental.com/mo-seoul/?lang=eng"
+    ],
+    "hash": "a095f4ec64f1a4f9118214629319587132e928549cd090eba2aba139f6694e2d"
+  },
+  "a1478841ff0f707b": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "依公告追蹤 2028 年目標，承攬合約期限不足以確認開幕月。",
+    "sources": [
+      "https://kind.krx.co.kr/external/2025/10/15/000351/20251015000985/10002.htm",
+      "https://baumcm.co.kr/eng/project/project_view.php?page=1&prdcode=2510150021"
+    ],
+    "hash": "b863c22dbd8e6a513867d4672dc4ebbaad649f68adafc3bbaeed37e12e771d8f"
+  },
+  "c628208146161483": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "韓國媒體所列 2029 年為開發目標，保留報導標示。",
+    "sources": [
+      "https://www.etnews.com/20241210000239",
+      "https://www.newsis.com/view/NISX20241214_0002996871"
+    ],
+    "hash": "b56a450ba16af52d37040b889199f3eba5d3d481db6f6b7ac0eb96e7eb32aa79"
+  },
+  "454c23a04a9215a0": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "品牌證實計畫且接受消息登記，迎賓及訂房日未定。",
+    "sources": [
+      "https://www.aman.com/aman-seoul",
+      "https://www.shinsegaegroupnewsroom.com/shinsegae-property-to-build-aman-seoul/"
+    ],
+    "hash": "9401efd06e3f9e133184e125b459820ef52551341b3fe83ed79dfb095bd45c5e"
+  },
+  "e42f2e5dacf37594": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "韓媒列整修後於 2029 年重開，確切日期待定。",
+    "sources": [
+      "https://biz.chosun.com/en/en-retail/2026/11/20/QDZHTNQKNZEZFB5WXM6SXCGATU/"
+    ],
+    "hash": "a97c32e9b44ab035ad91e6c54b0a818b74858a56f53d422eab14b716dd29d1c8"
+  },
+  "f38c046a7e5d5fc0": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "2027 年 3 月預計動工，2029 年為完工目標。入住日期未定。",
+    "sources": [
+      "https://www.gfez.go.kr/prog/bbsArticle/BBSMSTR_000000000063/view.do?mno=sub04_0303&nttId=B000000025840Jh8vA7w",
+      "https://www.cms.gfez.go.kr/kor/index.do",
+      "https://biz.heraldcorp.com/article/10965878"
+    ],
+    "hash": "5b717db152e5cd066ac8c484f147a7228130b104362257cc3f0d6c0c43141413"
+  }
+}

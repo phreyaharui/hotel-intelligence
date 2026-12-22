@@ -1,0 +1,491 @@
+{
+  "a12d354a73c29117": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "四季列入2027年新館。須另查客房開賣日，住宅銷售不列入。",
+    "sources": [
+      "https://www.fourseasons.com/newopenings/"
+    ],
+    "hash": "7c18d921c1b73cc027678b2904ccf4b8a88b75b19a05c6c7164ec4c230b91f8b"
+  },
+  "7e1f84305a4b3436": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "四季確認2027年翻修重開，原館查價入口未給重開房晚。",
+    "sources": [
+      "https://www.fourseasons.com/newopenings/",
+      "https://www.fourseasons.com/santabarbara/"
+    ],
+    "hash": "a2043262b1d2560478647e15060215cf3ac809773d73964fdf8d900cab1eba13"
+  },
+  "dc746eb23e6875b7": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "希爾頓列初春迎賓、176間客房，未列訂房起日。",
+    "sources": [
+      "https://stories.hilton.com/releases/new-hilton-openings-in-2027"
+    ],
+    "hash": "49e24a64f9a4a2f1b524a5b829182a2347fa253157e964f0c344d0b78aa6a126"
+  },
+  "6555850d2efbaff3": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "凱悅最新規劃改列2027年。原址仍以現有凱悅館名營運，尚待柏悅首晚。",
+    "sources": [
+      "https://newsroom.hyatt.com/parkhyattcomporta",
+      "https://www.hyatt.com/hyatt-hotels/en-US/yvrph-hyatt-vancouver-downtown-alberni",
+      "https://newsroom.hyatt.com/hyattvancouver"
+    ],
+    "hash": "6a27d64f9e47b199c58c1e481aef5d22eec997dff73a6fcde13754eb33d10f10"
+  },
+  "4f47e77367b51013": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "凱悅確認首季迎賓及155間客房，單館頁明示已接受預訂。",
+    "sources": [
+      "https://newsroom.hyatt.com/MexicoOpenings2026",
+      "https://www.hyatt.com/park-hyatt/en-US/mexph-park-hyatt-mexico-city-polanco"
+    ],
+    "hash": "0a392dde805f771c7443a3487b0eddfe4c62d472ea03d02d4d2ff73f9afd8cfa"
+  },
+  "41db405f68714b01": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "瑰麗公告確認4月15日起可入住，單館頁已有住宿專案。",
+    "sources": [
+      "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/a-new-chapter-unfolds-on-calistoga-s-ridgeline/",
+      "https://www.rosewoodhotels.com/en/calistoga/offers",
+      "https://www.rosewoodhotels.com/en/calistoga/offers/rosewood-escapes"
+    ],
+    "hash": "78003e1abcb50edee87f10f324d1631d1b8043987bc2dd324b05f604d59b880d"
+  },
+  "b54cb0b370849980": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "品牌仍列2027年。當地報導指飯店2028年開幕，住宅頁也列2028年初，需分查兩者日期。",
+    "sources": [
+      "https://auberge.com/the-birdsall/",
+      "https://www.houstonchronicle.com/chronicle-125/article/houston-hotels-are-expanding-beyond-traditional-22344088.php",
+      "https://auberge.com/about-us/"
+    ],
+    "hash": "eb231b7e9069c7ad7f4713d3e36a208d6ec9cdc8b221ac951626eb07d6d7c4c6"
+  },
+  "788525e3d059665d": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "品牌公告已接受1月29日起住宿預訂，飯店與住宅分列。",
+    "sources": [
+      "https://auberge.com/the-knox",
+      "https://auberge.com/press/the-knox-accepting-reservations/"
+    ],
+    "hash": "d942c316c60bd00ff4138fac39b22d5314daca676c1ff0406cc95f639322f5f1"
+  },
+  "730016512cc698a5": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "希爾頓列海灘館冬季迎賓。須查改裝後新館日期，避開市中心同品牌館。",
+    "sources": [
+      "https://stories.hilton.com/releases/new-hilton-openings-in-2027"
+    ],
+    "hash": "d3e1399e60be1340f6c53608bd4ba841c18d1d21cab326cd3b29c9a021af4ab5"
+  },
+  "0827b7b0af4d1679": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "四季將貝里斯私人島嶼列入2027年計畫，飯店住房尚待確認。",
+    "sources": [
+      "https://www.fourseasons.com/newopenings/"
+    ],
+    "hash": "b4fc59b6b8ee8ae0b189d80ba3454c41456bbed0c617da13880d9be825351d03"
+  },
+  "55b8ccf823245a7a": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "四季單館頁明列2027年年中迎賓，尚無首個可訂房晚。",
+    "sources": [
+      "https://www.fourseasons.com/newopenings/",
+      "https://www.fourseasons.com/dominicanrepublic/"
+    ],
+    "hash": "2bf5f6b0f7005a79bd15047cc37d7ca8edd465cbbe542530ec6648090a274aee"
+  },
+  "7f1958380f9fa95d": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "貝爾蒙公告規劃2027年開幕，未列開賣日。",
+    "sources": [
+      "https://mediahub.belmond.com/a-legend-in-the-makingmilaroca-a-belmond-hotel-rivieranayarit-opening-2025/?lang=en"
+    ],
+    "hash": "e3e8425da798eb8baec45470abac1925b6aeb4f9c1a6c9b2da7739e540bb77e0"
+  },
+  "90d118bc41b415ee": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "品牌確認2027年開幕。俱樂部和住宅資訊無法確定飯店實際接單日。",
+    "sources": [
+      "https://auberge.com/shell-bay/"
+    ],
+    "hash": "c001f9ce0edc153b5be9c8d08d36b824901ca27f0545625b97986478087ead3d"
+  },
+  "4024d5328fc535a6": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "集團最新公告列第2季，單館頁仍寫年初，各管道尚待確認首晚。",
+    "sources": [
+      "https://media.minorhotels.com/en-GLO/274283-new-minor-hotels-openings-in-2027/",
+      "https://www.minorhotels.com/en/upcoming-openings/the-wolseley-hotel-new-york",
+      "https://media.minorhotels.com/en-GLO/274400-minor-hotels-appoints-karin-kopano-as-managing-director-of-the-wolseley-hotel-new-york/"
+    ],
+    "hash": "b090ec4517599890f514e5937ba8894985dff180698cc3e20352da1fc7ab76c0"
+  },
+  "4585c1c35acc3888": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "飯店與業主均列秋季開幕。單館頁接受留資，尚未確認房晚。",
+    "sources": [
+      "https://www.nellhotels.com/new-york",
+      "https://aspen.com/articles/the-nell-new-york-unveils-design-vision/"
+    ],
+    "hash": "a638dc4c3e9e652b7027f7f8cc98f5bf511bd7c07af4759f2d5e9a5e400a153f"
+  },
+  "226c8bd181423f6c": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "飯店聯盟列春季開幕、20棟住宿，單館頁明示可預訂春季起房晚。",
+    "sources": [
+      "https://preferredhotels.com/bulletin/preferred-hotels-resorts-revels-its-new-independent-hotel-openings-2027",
+      "https://preferredhotels.com/hotels/us-virgin-islands/the-botany"
+    ],
+    "hash": "097b968315ba7924c3a93f6b23edfcac9596725d15ca58efc55a3e7288c94e70"
+  },
+  "28e90db40e768cac": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "新館明列1月開幕，接受包場洽訂。原址的品牌隸屬已開始調整，勿假設兩館並營。",
+    "sources": [
+      "https://aniprivateresorts.com/ani-shoal-bay/",
+      "https://aniprivateresorts.com/reservations/"
+    ],
+    "hash": "3d9d2f316a160502338fef4b942f1473474384a197b136a58215c04a087a9892"
+  },
+  "569e6693637869e6": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "開發案列春季迎賓，業界媒體確認4月1日起接受預訂。",
+    "sources": [
+      "https://www.turksandcaicosresidences.com/",
+      "https://www.hyatt.com/andaz/en-US/plsaz-andaz-turks-and-caicos-at-grace-bay",
+      "https://www.paxnews.com/news/hotel/andaz-turks-caicos-accepting-reservations-april-2027-stays/"
+    ],
+    "hash": "b643f9542b74c5e8259411e0cdfcc9be387f6a5f6d36ef938606af4bf9e4bfff"
+  },
+  "6fe5a03ed808625e": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "品牌確認2027年、飯店聯盟列秋季。住宅銷售與客房需分開確認。",
+    "sources": [
+      "https://www.pendry.com/media/pendry-barbados-tops-off-resort-and-residences-ahead-of-2027-opening/",
+      "https://www.pendry.com/barbados/",
+      "https://preferredhotels.com/bulletin/preferred-hotels-resorts-revels-its-new-independent-hotel-openings-2027"
+    ],
+    "hash": "1d1c418c9d3b4273f961a27b4b319f191e3ff81a3fdecd2b981f5a90c391efab"
+  },
+  "8b9fabb781d9420d": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "業主受訪估10月，另有跨年檔期說法。官網有訂房入口，未核實可售日期。",
+    "sources": [
+      "https://www.uruguayxxi.gub.uy/en/news/article/the-summer-season-is-getting-underway-with-new-partners-for-marca-pais-uruguay/",
+      "https://ciprianiresorts.com/about/",
+      "https://www.subrayado.com.uy/cipriani-se-reunio-orsi-estimo-que-la-obra-terminara-abril-o-mayo-y-el-complejo-abrira-octubre-2027-n1016178",
+      "https://mediospublicos.uy/cipriani-postergo-la-apertura-del-hotel-casino-san-rafael/"
+    ],
+    "hash": "e5c8f91dd508b0549176e6bfd3a4d377c1ec60f56a2546ebcda8303846333a5e"
+  },
+  "aee591d51d560b72": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "官網已接受訂房。業者稱9至10月為分區整修完工目標，非首次開幕。",
+    "sources": [
+      "https://fasano.com.br/en/hotel/fasano-punta-del-este",
+      "https://cadenadelmar.uy/local/javier-azcurra-fasano-peninsula-la-primera-etapa-estara-pronta-a-fin-de-ano-la-inversion-supera-los-usd-130-millones-entre-ambas-fases-24857",
+      "https://fasano.com.br/en/hotel/fasano-peninsula/"
+    ],
+    "hash": "bf0a14ae64781df0ce76a8fcd8b8d55adefc55adbd1b3a75c97078dcab369a79"
+  },
+  "352083b80c993e3e": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "品牌公告2027年及145間客房，單館頁仍列開發中，未確認可售房晚。",
+    "sources": [
+      "https://www.montage.com/destinations/puntamita/",
+      "https://www.pendry.com/media/montage-and-pendry-punta-mita-officially-break-ground-in-nayarit/"
+    ],
+    "hash": "1ada24ee53ce833ab40c392adfee480e4f5bbb82bfb6c8443cdbe012a9d3f583"
+  },
+  "dd5d8a9e3f740f7c": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "品牌公告2027年修復開幕、35間套房，尚未取得新館訂房證據。",
+    "sources": [
+      "https://mediahub.belmond.com/2024-hot-news-from-the-legendary-world-of-belmond/"
+    ],
+    "hash": "4e0b401ef17d050042201141f9e193c7e88107452f67ebe8e15111628c6eb082"
+  },
+  "4cca28dcbfc6d0e0": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "萬豪列2027年，飯店代表估夏季開幕，住宅另售，尚無客房開賣日期。",
+    "sources": [
+      "https://www.prnewswire.com/news-releases/beyond-the-stay-marriott-internationals-luxury-group-envisions-a-new-era-of-luxury-defined-by-belonging-302954875.html",
+      "https://www.aol.com/articles/much-awaited-detroit-edition-hotel-231039000.html",
+      "https://bedrockdetroit.com/press-releases/bedrock-unveils-the-residences-at-the-detroit-edition-in-the-hudsons-detroit"
+    ],
+    "hash": "ad3d3afee179b84817fb0098d2e9a003d7eca029b30df24a51da2661b7be030b"
+  },
+  "d1fe8bc10363edc0": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "單館頁列2027年開幕，未列可訂房晚。",
+    "sources": [
+      "https://www.pendry.com/mexico-city/"
+    ],
+    "hash": "5b96ccb156558ae768215607f3cc03f1b5e0c17acff6bb42d94752fbc5c7fa2b"
+  },
+  "40e49799a046e234": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "希爾頓區域開幕時程明列2027年，未提供首個入住日。",
+    "sources": [
+      "https://stories.hilton.com/releases/hilton-expands-lxr-hotels-resorts-in-costa-rica-marave-manuel-antonio-signing",
+      "https://stories.hilton.com/releases/hilton-waldorf-astoria-san-miguel-de-allende-signing"
+    ],
+    "hash": "96f7504c8d5415e03528963d84eae4174e066fb3132b4e9062b098fd778e0e4d"
+  },
+  "37619f7420dbf7c4": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "單館頁與封頂公告均列2027年，尚未確認客房訂房日。",
+    "sources": [
+      "https://www.pendry.com/tampa/",
+      "https://www.pendry.com/media/pendry-tampa-celebrates-topping-off-of-hotel-and-pendry-residences/"
+    ],
+    "hash": "f9c77e0e39f32368e4dbff08e7ced64a239bc1d8bca4b2e6e237cb892a42e493"
+  },
+  "c7fea1dc257d4af0": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "希爾頓接單日期已更新至1月13日起。舊新聞稿所列1月1日不再適用。",
+    "sources": [
+      "https://stories.hilton.com/releases/signia-hilton-naples-grande-beach-resort-to-debut-five-new-culinary-concepts",
+      "https://www.hilton.com/en/hotels/apfsasa-signia-naples-grande-beach-resort/",
+      "https://stories.hilton.com/releases/naples-grande-beach-resort-to-debut-as-signia-hilton"
+    ],
+    "hash": "20d682cd214aee7e2f2cd4348ac3a3c89cd5bc1c3a82ba444506a513def5e8a6"
+  },
+  "9935fa382dfae33e": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "萬豪名錄列3月迎賓。當地媒體確認5月起房晚已可預訂，首個可訂日待定。",
+    "sources": [
+      "https://www.marriott.com/en-us/destinations/united-states/michigan/detroit/new-hotels.mi",
+      "https://www.marriott.com/en-us/hotels/dtwjd-jw-marriott-detroit-water-square/overview/"
+    ],
+    "hash": "749f643a3b953395c5b21ae492bcceef70491b74fbaf8fd80429a1dbf5676b12"
+  },
+  "292b2036e052fcdf": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "飯店明列2月重開，媒體查得2月1日起有現金及點數房價。",
+    "sources": [
+      "https://www.ritzcarlton.com/en/hotels/miazl-the-ritz-carlton-bal-harbour-miami/overview/",
+      "https://www.ritzcarlton.com/en/hotels/miazl-the-ritz-carlton-bal-harbour-miami/overview/renovation/",
+      "https://thepointsguy.com/news/ritz-carlton-bal-harbour-miami-reopening"
+    ],
+    "hash": "a81c66b9a101906dbf68ea346fbe13fe426b2c0020abd9ccfce875511833490e"
+  },
+  "6bd7739238f1e1ef": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "原館確認秋季以瑞吉品牌亮相，施工期部分房型開放，換牌後入住日仍待核實。",
+    "sources": [
+      "https://pelicanhill.com/the-next-chapter/",
+      "https://www.prnewswire.com/news-releases/beyond-the-stay-marriott-internationals-luxury-group-envisions-a-new-era-of-luxury-defined-by-belonging-302954875.html"
+    ],
+    "hash": "ccb6edae8fc6ee01ede8061009baf35a7ad755fc42920cd0362593b88b29f3b1"
+  },
+  "4aa057e1de49cdb1": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "萬豪確認翻修後2027年換為瑞吉，目前仍以原度假村名稱接單。",
+    "sources": [
+      "https://www.prnewswire.com/news-releases/marriott-international-signs-agreement-to-bring-st-regis-hotels--resorts-to-kapalua-bay-hawaii-302713857.html",
+      "https://www.marriott.com/en-us/hotels/oggxr-the-resort-at-kapalua-bay-maui/overview/",
+      "https://www.prnewswire.com/news-releases/beyond-the-stay-marriott-internationals-luxury-group-envisions-a-new-era-of-luxury-defined-by-belonging-302954875.html"
+    ],
+    "hash": "e55175e62542adf844fdc5d0e3ad0ae34f2ba98db89ee4f1f01b2eb4c7021f37"
+  },
+  "7063df748fd934a5": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "萬豪列入2027年豪華精選，飯店頁仍提供重開通知登記。",
+    "sources": [
+      "https://www.prnewswire.com/news-releases/beyond-the-stay-marriott-internationals-luxury-group-envisions-a-new-era-of-luxury-defined-by-belonging-302954875.html",
+      "https://www.plantersinn.com/",
+      "https://www.plantersinn.com/contact-us.htm"
+    ],
+    "hash": "35efe69e5cf3a3668aeb1ad950f6c18b8ce3065419d9f4e4960bffeeabcd7a10"
+  },
+  "d20942316b0dc395": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "萬豪列墨西哥城2027年開幕，單館名錄未提供預訂日或換牌證據。",
+    "sources": [
+      "https://www.prnewswire.com/news-releases/beyond-the-stay-marriott-internationals-luxury-group-envisions-a-new-era-of-luxury-defined-by-belonging-302954875.html",
+      "https://www.editionhotels.com/coming-soon/"
+    ],
+    "hash": "2ed175daf9dc921b7a415b509feebe7c1d433e823b149cde584c30d3fdc3f80f"
+  },
+  "6d09c9c196c8b7c7": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "萬豪列2027年於格雷斯灣開設瑞吉，尚無可售首晚。",
+    "sources": [
+      "https://www.prnewswire.com/news-releases/new-year-new-destinations-marriott-internationals-luxury-openings-across-the-caribbean--latin-america-in-2027-302961357.html"
+    ],
+    "hash": "e6113b95cd9fb38ff45b84961454d143c451ada2c9be83b4e220edc6c13a0d86"
+  },
+  "b6f1e31ef8699e40": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "萬豪宣布2027年開設66間客房的豪華精選度假村，待核新館訂房。",
+    "sources": [
+      "https://www.prnewswire.com/news-releases/new-year-new-destinations-marriott-internationals-luxury-openings-across-the-caribbean--latin-america-in-2027-302961357.html",
+      "https://www.prnewswire.com/news-releases/beyond-the-stay-marriott-internationals-luxury-group-envisions-a-new-era-of-luxury-defined-by-belonging-302954875.html"
+    ],
+    "hash": "0b54b094c743d60b05f508facc1a9dcae94e3a7932c83bef762b6146fec0f946"
+  },
+  "6db5d1f2ce78c13d": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "萬豪新館名錄列6月重開，單館頁尚未確認可訂日。",
+    "sources": [
+      "https://www.marriott.com/en-us/destinations/puerto-rico/new-hotels.mi",
+      "https://www.ritzcarlton.com/en/hotels/sjurz-the-ritz-carlton-san-juan/overview/"
+    ],
+    "hash": "80f482d7379a5b536f67e410beefcc7fd9d4c5ada82c45198157e3254cf24de9"
+  },
+  "b48b7dcdca534d39": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "業主年報與簡報列2027年，品牌頁仍列即將開幕。",
+    "sources": [
+      "https://www.nobuhotels.com/hotel-collection/plaza-athenee-nobu-hotel-new-york/",
+      "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=104",
+      "https://hub.optiwise.io/storage/8/presentation/2026/20260514-awc-oppday-1q2026.pdf#page=23"
+    ],
+    "hash": "20cdcb0ff15f8bae88456da13a7a243a25ece11b89917571315a4209cab7212d"
+  },
+  "9d5fcb037807b156": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "一般開放日為3月1日，官網接受行程詢價，條款要求訂金及書面確認，仍待核實可訂檔期。",
+    "sources": [
+      "https://www.theriverhousegroup.com/arroyo-pescado/",
+      "https://www.theriverhousegroup.com/booking-policies",
+      "https://www.theriverhousegroup.com/programs"
+    ],
+    "hash": "fa39655de4de247403faf9313497ff0667e299cee355ae170f0f0088d526bc45"
+  },
+  "fd817138cb418a92": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2026-12-29",
+    "note": "飯店確認1月19日開幕。希爾頓明示尚未接單，第三方房況本次未能複驗。",
+    "sources": [
+      "https://www.thealmerhotels.com.br/the-almer-porto-alegre",
+      "https://www.panrotas.com.br/hotelaria/mercado/2026/12/the-almer-nova-bandeira-de-luxo-da-ich-sera-inaugurada-em-janeiro-confira-detalhes_234482.html",
+      "https://www.hilton.com/en/hotels/poaamup-the-almer-porto-alegre/"
+    ],
+    "hash": "5ff6a46f089d1ad30f663af8d3a47b95c435fe12da4173250ec2c213dd7f96d3"
+  },
+  "4c978cf0bade6fcc": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "品牌公告12月首批入住及已接受預訂，另3間套房為後續階段。",
+    "sources": [
+      "https://www.abercrombiekent.com/press-releases/samkani-camp-an-aandk-sanctuary-opens-for-bookings-on-bolivias-uyuni-salt-flats"
+    ],
+    "hash": "16e4cffbb2ef997684f8d2d69da472777889c81f9b31c92dbad90ca200869a73"
+  },
+  "8e49063eaadbc26f": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "開發商估2027年末至2028年初開幕，跨年風險和首個可訂房晚需續查。",
+    "sources": [
+      "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-to-bring-its-pioneering-intercontinental-brand-to-ecuador",
+      "https://www.forbes.com.ec/brandvoice/samborondon-escenario-llegada-marca-hotelera-intercontinental-n78515/amp"
+    ],
+    "hash": "abcce3113c9e83659014515286b3413a354908fd0d9ea3381ef88c94b7c8a3f6"
+  },
+  "268f66db5db75bee": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "開發商公告2027年及120間客房，工程完工與正式接待日期仍需分開核實。",
+    "sources": [
+      "https://srresidencespapagayo.com/the-st-regis-papagayo-resort-in-costa-rica-breaks-ground/"
+    ],
+    "hash": "aa46b26a9686d0bf9dee5080586d228b40c616a97d721f5611d19e70151bc87b"
+  },
+  "0fe5b244d9059078": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "當地報導為2027年，另有旅宿業媒體列2028年，尚無一致時程或訂房日。",
+    "sources": [
+      "https://www.iprofesional.com/vinos/453667-una-tradicional-bodega-de-mendoza-alojara-un-hotel-de-alta-gama.amp",
+      "https://hotevia.info/wyndham-hotels-resorts-desarrolla-en-mendoza-nuevo-proyecto-roca-winery-san-rafael-a-registry-collection-hotel-spa/"
+    ],
+    "hash": "74b237685a6c3a5d305ba6878c2f9d76994381844253a1fce369822dd1d6c160"
+  },
+  "ce11b4ffefa61477": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "雅高列春季開幕、345間客房，尚無全包住宿開賣日。",
+    "sources": [
+      "https://press.accor.com/the-world-awaits-accor-unveils-some-of-its-most-notable-2027-hotel-openings/?lang=eng"
+    ],
+    "hash": "c1e17aa399ac867df42877559a11abeef877b096455c8a8dc9c1274748443b14"
+  }
+}

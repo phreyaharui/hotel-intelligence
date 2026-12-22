@@ -1,0 +1,58 @@
+{
+  "465930a3b976de29": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "新聞及專案均指向 1 月 11 日，專案適用至 3 月 31 日，額度每房每次住宿只給一次。",
+    "sources": [
+      "https://www.banyantree.com/south-korea/busan",
+      "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065574978694275",
+      "https://www.banyantree.com/south-korea/busan/offers/first-discovery-package"
+    ],
+    "hash": "2b6f690b9887d8517eef0e94439ad044255972451e19d1349faa681adc1f166e"
+  },
+  "88a66f3bcebfc593": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "韓媒披露施工優先協商對象。原訂 2025 年已過，未見可靠新日期。",
+    "sources": [
+      "https://www.ihgplc.com/news-and-media/news-releases/2022/intercontinental-hotels-and-resorts-to-pioneer-luxury-hospitality-in-pyeongtaek",
+      "https://m.newspic.kr/view.html?cp=l1NnR32T&nid=2026091716531261906&pn=695"
+    ],
+    "hash": "2e96f7248b7ef864d5a60e66ebac9999c167f86b68c70d93f1a362c5956d6874"
+  },
+  "c3f365ca6fb119c1": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "早期資料列 2027 年，單館公告未列開幕日及訂房日。",
+    "sources": [
+      "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/rosewood-seoul-to-bring-a-new-urban-landmark-to-the-dynamic-city/",
+      "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/discovery-awaits-as-rosewood-unveils-a-new-chapter/"
+    ],
+    "hash": "9429182179bb2d1cc420cf64c3af943aceb10c93eabae51ae6548869cef47086"
+  },
+  "454c23a04a9215a0": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "品牌證實計畫且接受消息登記，迎賓及訂房日未定。",
+    "sources": [
+      "https://www.aman.com/aman-seoul",
+      "https://www.shinsegaegroupnewsroom.com/shinsegae-property-to-build-aman-seoul/"
+    ],
+    "hash": "81a08587c98956e745e2c20168e8cb067c71838060473e8c7fe6f08a5ecd5f9c"
+  },
+  "f38c046a7e5d5fc0": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "2027 年 3 月預計動工，2029 年為完工目標。入住日期未定。",
+    "sources": [
+      "https://www.gfez.go.kr/prog/bbsArticle/BBSMSTR_000000000063/view.do?mno=sub04_0303&nttId=B000000025840Jh8vA7w",
+      "https://www.cms.gfez.go.kr/kor/index.do",
+      "https://biz.heraldcorp.com/article/10965878"
+    ],
+    "hash": "73a84c87b38b1950160f90d5f75ac2f8b0c6a0d5042a3ce96798b7d9e2b8981a"
+  }
+}
