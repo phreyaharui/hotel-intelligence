@@ -86,6 +86,9 @@ nav[aria-label="主要導覽"]{border-bottom:1px solid #dce2da;padding-bottom:12
 #bookStates [data-state=closed] span:before,.book-status.closed:before{background:#b37627}
 #bookStates [data-state=none] span:before,.book-status.none:before{background:transparent;box-shadow:inset 0 0 0 1px #79847c}
 #bookStates [aria-pressed=true] span:before{background:#ebd199}
+#startPrompt{text-align:center;padding:clamp(28px,5vw,52px) 0 clamp(14px,3vw,30px);color:var(--sub);font-size:13px}
+#startPrompt svg{display:block;margin:0 auto 13px;color:#aa905a}
+#startPrompt p{font:600 clamp(15px,2vw,18px)/1.65 var(--serif);color:var(--ink);margin:0 0 6px;text-wrap:balance}
 .result-line{margin:8px 0 6px;gap:18px}
 #count{font-size:13px;color:var(--sub);scroll-margin-top:18px;margin-right:auto}
 .tracker #sort,.tracker #export{font-size:13px}

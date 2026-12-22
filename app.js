@@ -1,5 +1,5 @@
 const $=id=>document.getElementById(id), groups=[{"key":"taiwan","label":"台灣","count":17,"official":16},{"key":"japan","label":"日本","count":41,"official":41},{"key":"korea","label":"韓國","count":9,"official":8},{"key":"asia","label":"其他亞洲","count":124,"official":124},{"key":"europe","label":"歐洲","count":123,"official":123},{"key":"mea","label":"中東與非洲","count":106,"official":105},{"key":"americas","label":"美洲","count":107,"official":105},{"key":"oceania","label":"大洋洲","count":29,"official":29}], cache=new Map();
-let records=[],shown=[],fav=[],page=1,bookState='all',ready=false;
+let records=[],shown=[],fav=[],page=1,bookState='',ready=false;
 const expandedHotels=new Set();
 const version=document.querySelector('script[src^="app.js"]')?.getAttribute('src')?.split('v=')[1]||'1';
 const pageSize=24;
@@ -142,7 +142,7 @@ for(const [key,label] of Object.entries(states)){
   btn.innerHTML='<span>'+label+'</span><b>–</b>';
   btn.disabled=true;
   btn.onclick=()=>{
-    if(bookState===key)return;
+    if(btn.getAttribute('aria-pressed')==='true')return;
     bookState=key;page=1;render();saveView(true);
   };
   $('bookStates').append(btn);
@@ -172,6 +172,9 @@ function render(){
   const q=$('q').value.trim(),region=$('region').value,year=$('year').value;
   const active=advanced.filter(id=>id==='official'?$(id).checked:$(id).value);
   $('filterCount').textContent=active.length||'';
+  // An explicit choice of All is different from a fresh visit with no filters.
+  const filtered=q||region!=='overview'||year||active.length||$('favorites').checked;
+  const selected=bookState||(filtered?'all':'');
   const base=records.filter(o=>{
     const r=o.row;
     return (region==='overview'||o.market===region)&&(!year||r[4]===year)&&
@@ -184,11 +187,21 @@ function render(){
     const key=btn.dataset.state;
     const count=key==='all'?base.length:base.filter(o=>stateOf(o)===key).length;
     btn.querySelector('b').textContent=count;
-    btn.setAttribute('aria-pressed',String(key===bookState));
+    btn.setAttribute('aria-pressed',String(key===selected));
     btn.disabled=false;
     btn.hidden=key==='none'&&!count&&bookState!==key;
   }
-  shown=base.filter(o=>bookState==='all'||stateOf(o)===bookState).sort(sortHotels);
+  $('startPrompt').hidden=!!selected;
+  $('resultLine').hidden=!selected;
+  $('pager').replaceChildren();
+  if(!selected){
+    shown=[];
+    $('count').textContent='';
+    $('export').disabled=true;
+    $('results').replaceChildren();
+    return;
+  }
+  shown=base.filter(o=>selected==='all'||stateOf(o)===selected).sort(sortHotels);
   const max=Math.max(1,Math.ceil(shown.length/pageSize));
   page=Math.max(1,Math.min(page,max));
   const visible=shown.slice((page-1)*pageSize,page*pageSize);
@@ -198,7 +211,6 @@ function render(){
     '<div class="empty">沒有符合條件的飯店。<button id="clear" type="button">清除所有篩選</button></div>';
   if($('clear'))$('clear').onclick=()=>{reset();$('q').focus()};
   bindHotelCards();
-  $('pager').replaceChildren();
   if(max>1){
     for(const [label,delta] of [['上一頁',-1],['下一頁',1]]){
       const button=document.createElement('button');
@@ -223,7 +235,7 @@ function readView(){
   $('year').value=params.get('year')??(legacy?'2027':'');
   if($('year').selectedIndex<0)$('year').value='';
   const state=params.get('status');
-  bookState=Object.hasOwn(states,state)?state:'all';
+  bookState=Object.hasOwn(states,state)?state:'';
   const saved=history.state?.tracker||{};
   $('q').value=saved.q||'';
   $('favorites').checked=!!saved.favorites;
@@ -246,7 +258,7 @@ function saveView(push=false){
   const params=target.searchParams;
   params.delete('area');
   for(const [key,value] of [['region',$('region').value==='overview'?'':$('region').value],['year',$('year').value],
-      ['status',bookState==='all'?'':bookState],['country',$('country').value]]){
+      ['status',bookState],['country',$('country').value]]){
     if(value)params.set(key,value);else params.delete(key);
   }
   const tracker={favorites:$('favorites').checked,official:$('official').checked};
@@ -261,12 +273,13 @@ function reset(){
   $('region').value='overview';
   for(const id of ['q','year','country','adminDivision1','brand','openingType'])$(id).value='';
   for(const id of ['official','favorites'])$(id).checked=false;
-  $('sort').value='booking';bookState='all';page=1;
+  $('sort').value='booking';bookState='';page=1;
   choices();render();saveView(true);
 }
 $('resetFilters').onclick=()=>reset();
 for(const id of ['q','year','region','sort','favorites',...advanced]){
   $(id).addEventListener(id==='q'?'input':'change',()=>{
+    if(id!=='sort'&&bookState==='all')bookState='';
     if(id==='region')$('country').value='';
     if(id==='region'||id==='country'){
       $('adminDivision1').value='';$('brand').value='';choices();
@@ -292,6 +305,8 @@ async function refresh(){
   }catch(error){
     ready=false;
     console.error('Unable to load hotel data',error);
+    $('startPrompt').hidden=true;
+    $('resultLine').hidden=false;
     $('count').textContent='資料載入失敗，請重試。';
     const retry=document.createElement('button');retry.textContent='重新載入';retry.onclick=refresh;
     $('results').replaceChildren(retry);

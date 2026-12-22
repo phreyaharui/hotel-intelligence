@@ -14,12 +14,21 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
  const overflow=async()=>assert(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),'Horizontal page overflow');
  try{
  const region=page.locator('#region'), year=page.locator('#year');
+ const expectIdle=async()=>{
+   await page.locator('#startPrompt').waitFor({state:'visible'});
+   assert.equal(await page.locator('#results').innerHTML(),'');
+   assert.equal(await page.locator('#pager button').count(),0);
+   assert.equal(await page.locator('#bookStates [aria-pressed=true]').count(),0);
+   assert.equal(await page.locator('#bookStates [data-state=all] b').textContent(),String(data.length));
+   assert(!await page.locator('#sort').isVisible());
+   assert(!await page.locator('#export').isVisible()&&await page.locator('#export').isDisabled());
+ };
  const showFilters=async()=>{
    if(!await page.locator('#advanced').isVisible())await page.locator('#moreFilters').click();
  };
  await check('homepage and navigation',async()=>{
    await page.goto(base,{waitUntil:'domcontentloaded'});
-   await expectCount(data.length);
+   await expectIdle();
    assert((await page.locator('#stats').textContent()).includes(String(data.length)));
    assert.equal(await page.locator('main #results').count(),1);
    assert.equal(await page.locator('#bookingView, #bookResults, a[data-region=booking]').count(),0);
@@ -29,12 +38,33 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await overflow();
    await page.screenshot({path:'browser-results/'+name+'-home.png',scale:'css'});
    await year.selectOption('2027');await expectCount(data.filter(h=>h.row[4]==='2027').length);
-   await page.locator('#resetFilters').click();await expectCount(data.length);
+   await page.locator('#resetFilters').click();await expectIdle();
    await showFilters();await page.locator('#official').check();
    await expectCount(data.filter(h=>h.official).length);
  });
+ await check('idle view, explicit selections and clear',async()=>{
+   await page.locator('#resetFilters').click();
+   await expectIdle();
+   const search=page.locator('#q');
+   await search.fill('HOSHINOYA Asuka');await expectCount(1);
+   await search.fill('');await expectIdle();
+   await search.fill('no-such-property-49872');await expectCount(0);
+   assert(await page.locator('#clear').isVisible());
+   await page.locator('#clear').click();await expectIdle();
+   await page.locator('#bookStates [data-state=open]').click();
+   await expectCount(data.filter(h=>h.booking?.status==='open').length);
+   await page.locator('#resetFilters').click();await expectIdle();
+   await page.locator('#bookStates [data-state=all]').click();
+   await expectCount(data.length);
+   assert.equal(new URL(page.url()).searchParams.get('status'),'all');
+   await page.goBack();await expectIdle();
+   await page.goForward();await expectCount(data.length);
+   await year.selectOption('2027');await expectCount(data.filter(h=>h.row[4]==='2027').length);
+   await year.selectOption('');await expectIdle();
+ });
  await check('Japan and filters',async()=>{
    await page.locator('#resetFilters').click();
+   await showFilters();
    const japan=data.filter(h=>h.row[1]==='日本');
    await region.selectOption('japan');await expectCount(japan.length);
    await page.locator('#country').selectOption('日本');
@@ -43,9 +73,10 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await page.locator('#adminDivision1').selectOption('');
    await expectCount(japan.length);
    await year.selectOption('2027');await expectCount(japan.filter(h=>h.row[4]==='2027').length);
-   await page.locator('#resetFilters').click();await expectCount(data.length);
+   await page.locator('#resetFilters').click();await expectIdle();
  });
  await check('global search and pagination',async()=>{
+ await page.locator('#bookStates [data-state=all]').click();await expectCount(data.length);
  const searchWidth=await page.locator('#q').evaluate(el=>el.getBoundingClientRect().width);
  assert(searchWidth>=240,'Hotel search is too narrow after loading all filter options: '+searchWidth);
  await overflow();
@@ -54,7 +85,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
  await check('owner continuity, former names and CSV',async()=>{
    await page.locator('#resetFilters').click();
    await showFilters();
-   await expectCount(data.length);
+   await expectIdle();
    await page.locator('#official').check();
    await expectCount(data.filter(h=>h.official).length);
    await page.locator('#official').uncheck();
@@ -83,7 +114,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    assert(csv.includes('Opening Type')&&csv.includes('Tayih Landis Hotel Tainan')&&csv.includes('改裝重開')&&!csv.includes('品牌轉換'));
    await page.screenshot({path:'browser-results/'+name+'-hotel.png',fullPage:true});
    await page.locator('#resetFilters').click();
-   await expectCount(data.length);
+   await expectIdle();
    assert.equal(await type.inputValue(),'');
    await q.fill('Farglory Hotel Hualien');
    await expectCount(1);
@@ -105,7 +136,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
  await check('investor changes, site history and project CSV',async()=>{
    await page.locator('#resetFilters').click();
    await showFilters();
-   await expectCount(data.length);
+   await expectIdle();
    const q=page.locator('#q');
    for(const [query,label] of [['Mode Paris Aparthotel','品牌轉換'],['Imperial Hua Hin Beach Resort','品牌轉換'],['Rydges Christchurch','改裝重開']]){
      await q.fill(query);
@@ -133,7 +164,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
  await check('luxury openings, local names and accommodation counts',async()=>{
    await page.locator('#resetFilters').click();
    await showFilters();
-   await expectCount(data.length);
+   await expectIdle();
    const q=page.locator('#q');
    await page.locator('#country').selectOption('菲律賓');
    await expectCount(data.filter(h=>h.row[1]==='菲律賓').length);
@@ -162,7 +193,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
  await check('public opening dates and same-destination lodges',async()=>{
    await page.locator('#resetFilters').click();
    await showFilters();
-   await expectCount(data.length);
+   await expectIdle();
    const q=page.locator('#q');
    await q.fill('Arroyo Pescado');
    await expectCount(1);
@@ -187,7 +218,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
  await check('phased openings, reservations and Luangwa camp locations',async()=>{
    await page.locator('#resetFilters').click();
    await showFilters();
-   await expectCount(data.length);
+   await expectIdle();
    const q=page.locator('#q');
    const timing=page.locator('.hotel-opening');
    await page.locator('#country').selectOption('玻利維亞');
@@ -217,7 +248,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
  await check('separate Lima addresses and hotel-only inventories',async()=>{
    await page.locator('#resetFilters').click();
    await showFilters();
-   await expectCount(data.length);
+   await expectIdle();
    const q=page.locator('#q');
    const type=page.locator('#openingType');
    const titles=page.locator('.hotel-card h3');
@@ -290,7 +321,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await page.locator('#resetFilters').click();
    await region.selectOption('overview');
    await showFilters();
-   await expectCount(data.length);
+   await expectIdle();
    const q=page.locator('#q');
    await q.fill('Essaouira');
    await expectCount(2);
@@ -310,7 +341,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    assert.equal(await page.locator('.hotel-card h3').innerText(),'The Mora Lhasa');
    await overflow();
  });
- await check('brand guide navigation and disclosures',async()=>{await page.locator('#guideLink').click();await page.waitForURL(/brands\.html/);await page.locator('.group-expand').first().waitFor();assert.equal(await page.locator('.group-expand').count(),brandData.groups.length);await page.screenshot({path:'browser-results/'+name+'-brands.png',fullPage:false,scale:'css'});const str=page.locator('#strGuide');assert(!(await str.evaluate(e=>e.open)));await str.locator('summary').click();assert(await str.evaluate(e=>e.open));assert.equal(await str.locator('dt').count(),6);assert((await str.innerText()).includes('Smith Travel Research'));assert.equal(await str.getByRole('link',{name:'STR 官方 Chain Scales 分類表'}).getAttribute('href'),'https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales');await overflow();await str.locator('summary').scrollIntoViewIfNeeded();await page.screenshot({path:'browser-results/'+name+'-str-guide.png',fullPage:false,scale:'css'});await str.locator('summary').click();assert(!(await str.evaluate(e=>e.open)));const group=page.locator('.group-expand').filter({has:page.locator('.group-name',{hasText:/^Accor$/})});await group.locator(':scope > summary').click();if(name==='desktop'){const width=await group.evaluate(e=>({card:e.getBoundingClientRect().width,directory:e.parentElement.getBoundingClientRect().width}));assert(width.card>=width.directory-2,'Expanded group must span directory width');}await overflow();const cat=group.locator('.brand-category').first();await cat.locator(':scope > summary').click();await cat.locator('.brand-entry summary').first().click();assert(await cat.locator('.brand-entry').first().evaluate(e=>e.open));const card=cat.locator('.brand-entry').first();const labels=await card.locator('.brand-fact strong').allTextContents();const requiredLabels=['品牌發源地','集團品牌分類','品牌星等','市場級距參考','STR 房價級距'];assert(requiredLabels.every(label=>labels.includes(label)),'Public card must separate portfolio, stars, market and STR');assert(labels.every(label=>[...requiredLabels,'STR 適用範圍','首店所在地','首批據點','官方品牌定位'].includes(label)),'Internal research fields must not appear on public cards');await card.locator('summary').scrollIntoViewIfNeeded();await page.screenshot({path:'browser-results/'+name+'-brand-card.png',fullPage:false,scale:'css'});await group.locator('.corporate-panel summary').first().click();assert(await group.locator('.corporate-panel').first().evaluate(e=>e.open));await page.locator('#brandSearch').fill('Raffles');assert(await page.locator('.brand-category[open]').count()>0);await page.locator('#brandSearch').fill('');assert(await group.evaluate(e=>e.open));assert(await cat.evaluate(e=>e.open));await overflow();await cat.locator('.brand-entry summary').first().scrollIntoViewIfNeeded();await page.screenshot({path:'browser-results/'+name+'-brands-expanded.png',fullPage:false,scale:'css'});await cat.locator(':scope > summary').click();assert(!(await cat.evaluate(e=>e.open)));await cat.locator(':scope > summary').click();assert(await cat.evaluate(e=>e.open));await group.locator(':scope > summary').click();assert(!(await group.evaluate(e=>e.open)));await page.getByRole('link',{name:'開幕與訂房',exact:true}).click();await expectCount(data.length);});
+ await check('brand guide navigation and disclosures',async()=>{await page.locator('#guideLink').click();await page.waitForURL(/brands\.html/);await page.locator('.group-expand').first().waitFor();assert.equal(await page.locator('.group-expand').count(),brandData.groups.length);await page.screenshot({path:'browser-results/'+name+'-brands.png',fullPage:false,scale:'css'});const str=page.locator('#strGuide');assert(!(await str.evaluate(e=>e.open)));await str.locator('summary').click();assert(await str.evaluate(e=>e.open));assert.equal(await str.locator('dt').count(),6);assert((await str.innerText()).includes('Smith Travel Research'));assert.equal(await str.getByRole('link',{name:'STR 官方 Chain Scales 分類表'}).getAttribute('href'),'https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales');await overflow();await str.locator('summary').scrollIntoViewIfNeeded();await page.screenshot({path:'browser-results/'+name+'-str-guide.png',fullPage:false,scale:'css'});await str.locator('summary').click();assert(!(await str.evaluate(e=>e.open)));const group=page.locator('.group-expand').filter({has:page.locator('.group-name',{hasText:/^Accor$/})});await group.locator(':scope > summary').click();if(name==='desktop'){const width=await group.evaluate(e=>({card:e.getBoundingClientRect().width,directory:e.parentElement.getBoundingClientRect().width}));assert(width.card>=width.directory-2,'Expanded group must span directory width');}await overflow();const cat=group.locator('.brand-category').first();await cat.locator(':scope > summary').click();await cat.locator('.brand-entry summary').first().click();assert(await cat.locator('.brand-entry').first().evaluate(e=>e.open));const card=cat.locator('.brand-entry').first();const labels=await card.locator('.brand-fact strong').allTextContents();const requiredLabels=['品牌發源地','集團品牌分類','品牌星等','市場級距參考','STR 房價級距'];assert(requiredLabels.every(label=>labels.includes(label)),'Public card must separate portfolio, stars, market and STR');assert(labels.every(label=>[...requiredLabels,'STR 適用範圍','首店所在地','首批據點','官方品牌定位'].includes(label)),'Internal research fields must not appear on public cards');await card.locator('summary').scrollIntoViewIfNeeded();await page.screenshot({path:'browser-results/'+name+'-brand-card.png',fullPage:false,scale:'css'});await group.locator('.corporate-panel summary').first().click();assert(await group.locator('.corporate-panel').first().evaluate(e=>e.open));await page.locator('#brandSearch').fill('Raffles');assert(await page.locator('.brand-category[open]').count()>0);await page.locator('#brandSearch').fill('');assert(await group.evaluate(e=>e.open));assert(await cat.evaluate(e=>e.open));await overflow();await cat.locator('.brand-entry summary').first().scrollIntoViewIfNeeded();await page.screenshot({path:'browser-results/'+name+'-brands-expanded.png',fullPage:false,scale:'css'});await cat.locator(':scope > summary').click();assert(!(await cat.evaluate(e=>e.open)));await cat.locator(':scope > summary').click();assert(await cat.evaluate(e=>e.open));await group.locator(':scope > summary').click();assert(!(await group.evaluate(e=>e.open)));await page.getByRole('link',{name:'開幕與訂房',exact:true}).click();await expectIdle();});
  await check('legacy guide URL and runtime errors',async()=>{await page.goto(base+'?view=brands',{waitUntil:'domcontentloaded'});await page.waitForURL(/brands\.html/);await page.locator('.group-expand').first().waitFor();assert.deepEqual(errors,[]);});
  await check('brand guide update date',async()=>{
    const label=page.locator('header #lastUpdated.last-updated');
@@ -592,7 +623,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
      }
      await page.locator('#resetFilters').click();
      assert.equal(new URL(page.url()).searchParams.has('area'),false);
-     await expectCount(data.length);
+     await expectIdle();
    }
    await page.goto(base+'?region=booking&area='+encodeURIComponent('韓國'),{waitUntil:'domcontentloaded'});
    await expectCount(cohort.filter(h=>h.row[1]==='韓國').length);
@@ -603,7 +634,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await selectState('pending');
    await allVisible(hotels.filter(h=>h.booking?.status==='pending'));
    await page.locator('#resetFilters').click();
-   await expectCount(data.length);
+   await expectIdle();
    await selectState('none');
    await expectCount(data.filter(h=>!h.booking).length);
    assert.equal(await page.locator('.book-status.closed, .book-status.pending').count(),0);

@@ -3,7 +3,7 @@
 <meta name="referrer" content="no-referrer">
 <script src="legacy-guide.js?v=sec1"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>飯店開幕與訂房情報 · Hotel Intelligence</title>
-<link rel="stylesheet" href="style.css?v=20261222-channels1"></head>
+<link rel="stylesheet" href="style.css?v=20261222-select1"></head>
 <body class="tracker">
 <header id="openingHero">
   <div class="mast">
@@ -31,7 +31,7 @@
 </header>
 <main>
   <nav class="primary-nav" aria-label="主要導覽">
-    <a class="active" aria-current="page" id="openingLink" href="./?v=20261222-channels1">開幕與訂房</a>
+    <a class="active" aria-current="page" id="openingLink" href="./?v=20261222-select1">開幕與訂房</a>
     <a id="guideLink" href="brands.html?v=1.03">集團及品牌指南</a>
     <a href="memberships.html">會員制度</a>
   </nav>
@@ -58,7 +58,17 @@
     </div>
     <div class="facet-title"><h2>訂房狀態</h2><button type="button" id="resetFilters">重設篩選</button></div>
     <div id="bookStates" role="group" aria-label="依訂房狀態篩選"></div>
-    <div class="result-line">
+    <div id="startPrompt" role="status" hidden>
+      <svg viewBox="0 0 120 52" width="120" height="52" fill="none" stroke="currentColor" aria-hidden="true">
+        <path d="M2 26H28M92 26H118M60 1V9M60 43V51M35 26H43M77 26H85"/>
+        <circle cx="60" cy="26" r="21"/><circle cx="60" cy="26" r="16" stroke-dasharray="1 3.19"/>
+        <path d="M70 16L64 30L50 36L56 22Z" stroke="#356555" stroke-width="1.3"/>
+        <path d="M70 16L64 30L56 22Z" fill="#356555" stroke="none"/>
+      </svg>
+      <p>輸入關鍵字或選擇任一條件</p>
+      <span>點選「全部」即可瀏覽完整清單。</span>
+    </div>
+    <div class="result-line" id="resultLine" hidden>
       <span id="count" role="status" aria-live="polite"></span>
       <select id="sort" aria-label="排序"><option value="booking">已開放優先</option><option value="place">地區優先</option><option value="year">開幕年份優先</option></select>
       <button id="export" type="button" disabled><svg width="15" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M10 1V13M5 8L10 13L15 8M2 12V17H18V12"/></svg>匯出 CSV</button>
@@ -80,5 +90,5 @@
   </div>
 </main>
 <script src="source-links.js?v=sec1" defer></script>
-<script src="app.js?v=20261222-channels1" defer></script>
+<script src="app.js?v=20261222-select1" defer></script>
 </body></html>
