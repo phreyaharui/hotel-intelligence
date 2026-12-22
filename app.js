@@ -1,5 +1,6 @@
 const $=id=>document.getElementById(id), groups=[{"key":"taiwan","label":"台灣","count":17,"official":16},{"key":"japan","label":"日本","count":41,"official":41},{"key":"korea","label":"韓國","count":9,"official":8},{"key":"asia","label":"其他亞洲","count":124,"official":124},{"key":"europe","label":"歐洲","count":123,"official":123},{"key":"mea","label":"中東與非洲","count":106,"official":105},{"key":"americas","label":"美洲","count":107,"official":105},{"key":"oceania","label":"大洋洲","count":29,"official":29}], cache=new Map();
 let records=[],shown=[],fav=[],page=1,bookState='',ready=false;
+let visibleRows=[],splitHotel='';
 const expandedHotels=new Set();
 let linkedBrand=null,linkIndex=null;
 const version=document.querySelector('script[src^="app.js"]')?.getAttribute('src')?.split('v=')[1]||'1';
@@ -79,25 +80,26 @@ function stayFacts(b){
   const limit=b.noRoomsBefore?'<p class="book-limit">IHG 顯示 '+esc(bookDate(b.noRoomsBefore))+' 前無房</p>':'';
   return (facts.length?'<dl class="book-facts">'+facts.join('')+'</dl>':'')+limit;
 }
-function hotelDetails(o){
+function hotelDetails(o,full=false){
   const r=o.row,b=o.booking;
   const info=(key,value)=>value?'<div class="fact"><b>'+key+'</b><p>'+esc(value)+'</p></div>':'';
   const links=[[o.official?'官方來源':'旅遊資訊來源',r[6]],...(o.links||[])];
   const sources=links.map(([label,href])=>sourceLink(href,label)).filter(Boolean).join(' ');
   const terms=b?.terms;
   const dates='開幕資料更新 '+esc(bookDate(o.checked))+(b?' · 訂房查詢 '+esc(bookDate(b.checked)):'');
-  return '<details class="hotel-detail" data-hotel="'+esc(r[0])+'"'+(expandedHotels.has(r[0])?' open':'')+'>'+
-    '<summary><span class="detail-closed">追蹤詳情</span><span class="detail-open">收合詳情</span></summary>'+
-    '<div class="hotel-detail-body">'+info('最新進度',b?o.progress:'')+
+  const heading=full?'<div class="hotel-detail split-expanded"><h4>追蹤詳情</h4>':
+    '<details class="hotel-detail" data-hotel="'+esc(r[0])+'"'+(expandedHotels.has(r[0])?' open':'')+'>'+
+    '<summary><span class="detail-closed">追蹤詳情</span><span class="detail-open">收合詳情</span></summary>';
+  return heading+'<div class="hotel-detail-body">'+info('最新進度',b?o.progress:'')+
     (!b?info('訂房資訊',o.bookingStatus):'')+
     info(b?.status==='open'?'預訂條件':'訂房洽詢',terms)+info('Formerly',o.formerName)+info('原開發案',o.originalDevelopment)+
     info('飯店聯盟',[o.alliance,o.allianceCollection].filter(Boolean).join(' · '))+info('品牌背景',o.profile)+
     '<div class="fact related-guides" data-hotel-brand="'+esc(r[3])+'" hidden></div>'+
     '<div class="fact"><b>資料來源</b><div class="sources">'+sources+'</div></div>'+
-    '<div class="dates">'+dates+'</div></div></details>';
+    '<div class="dates">'+dates+'</div></div>'+(full?'</div>':'</details>');
 }
 const expandedRows=new Set();
-function card(o){
+function card(o,full=false){
   const r=o.row,b=o.booking,selected=fav.includes(r[0]),type=openingType(o),status=stateOf(o);
   const local=b?.localName,hasLocal=local&&local!==r[0];
   const title=hasLocal?'<div class="local">'+esc(local)+'</div>':'';
@@ -113,14 +115,14 @@ function card(o){
   const brand=[r[0],local,o.romanizedName].includes(r[3])?'':'<span>'+esc(r[3])+'</span>';
   const open=expandedRows.has(r[0]);
   return '<article class="hotel-card '+status+(open?' row-open':'')+'">'+
-    '<button class="row-toggle" type="button" aria-expanded="'+open+'" aria-label="飯店摘要與詳情 · '+esc(local||r[0])+'"></button>'+
+    (full?'':'<button class="row-toggle" type="button" aria-expanded="'+open+'" aria-label="飯店摘要與詳情 · '+esc(local||r[0])+'"></button>')+
     '<div class="hotel-top"><div class="hotel-tags"><span class="book-status '+status+'">'+esc(badge)+'</span>'+tags+'</div>'+
     '<button type="button" class="star" aria-label="關注 '+esc(r[0])+'" aria-pressed="'+selected+'" data-name="'+esc(r[0])+'">'+(selected?'★':'☆')+'</button></div>'+
     '<div class="name">'+title+'<h3>'+esc(r[0])+'</h3>'+romanized+'</div>'+
     '<div class="where"><span>'+esc(locationText(o))+'</span>'+brand+'</div>'+
     '<div class="plan"><div class="opening-line"><span>'+esc(label)+'</span><strong class="hotel-opening">'+esc(timing)+'</strong></div>'+stayFacts(b)+'</div>'+
     (intro?'<p class="book-note">'+esc(intro)+'</p>':'')+
-    '<div class="card-actions">'+hotelDetails(o)+action+'</div></article>';
+    '<div class="card-actions">'+(full?action+hotelDetails(o,true):hotelDetails(o)+action)+'</div></article>';
 }
 async function loadRelatedGuides(d){
   const slot=d.querySelector('[data-hotel-brand]');
@@ -137,7 +139,7 @@ async function loadRelatedGuides(d){
   }catch{delete slot.dataset.loaded}
 }
 function bindHotelCards(){
-  for(const d of $('results').querySelectorAll('.hotel-detail')){
+  for(const d of $('results').querySelectorAll('details.hotel-detail')){
     if(d.open)loadRelatedGuides(d);
     d.addEventListener('toggle',()=>{
       if(!d.isConnected)return;
@@ -145,7 +147,52 @@ function bindHotelCards(){
     });
   }
 }
+function splitRow(o,i){
+  const r=o.row,b=o.booking,status=stateOf(o),local=b?.localName;
+  return '<button type="button" class="split-row" data-split-index="'+i+'" aria-controls="splitDetail" aria-pressed="'+(r[0]===splitHotel)+'">'+
+    '<span class="split-row-top"><span class="book-status '+status+'">'+esc(stateLabel(status,r[4]))+'</span>'+
+    '<span class="split-fav" '+(fav.includes(r[0])?'':'hidden')+' aria-label="已關注">★</span></span>'+
+    '<span class="split-name">'+esc(local||r[0])+'</span>'+
+    (local&&local!==r[0]?'<span class="split-english">'+esc(r[0])+'</span>':'')+
+    '<span class="split-location">'+esc(locationText(o))+'</span>'+
+    '<span class="split-date">'+esc(timingText(o))+'</span></button>';
+}
+function selectSplit(index){
+  const hotel=visibleRows[index],panel=$('splitDetail');
+  if(!hotel||!panel)return;
+  splitHotel=hotel.row[0];
+  for(const button of $('splitRows').children)button.setAttribute('aria-pressed',String(Number(button.dataset.splitIndex)===index));
+  panel.innerHTML=card(hotel,true);
+  panel.setAttribute('aria-label','飯店詳情 · '+(hotel.booking?.localName||hotel.row[0]));
+  panel.scrollTop=0;
+  loadRelatedGuides(panel);
+}
+function renderResults(visible){
+  const results=$('results');
+  if(results.classList.contains('split')&&visible.length){
+    if(!visible.some(o=>o.row[0]===splitHotel))splitHotel=visible[0].row[0];
+    const index=visible.findIndex(o=>o.row[0]===splitHotel);
+    results.innerHTML='<div class="split-list"><div class="split-list-title"><strong>飯店清單</strong><span>本頁 '+visible.length+' 間</span></div><div id="splitRows" role="group" aria-label="選擇飯店">'+visible.map(splitRow).join('')+'</div></div>'+
+      '<div id="splitDetail" role="region" aria-label="飯店詳情" tabindex="0"></div>';
+    selectSplit(index);
+    // Keep a retained selection in view without scrolling the outer page.
+    const rows=$('splitRows'),selected=rows.children[index];
+    rows.scrollTop=Math.max(0,selected.getBoundingClientRect().top-rows.getBoundingClientRect().top-rows.clientHeight/3);
+    return;
+  }
+  const emptyWatch=$('favorites').checked&&!fav.length;
+  const empty=emptyWatch?'還沒有關注的飯店。點選飯店旁的 ☆ 即可加入。':'沒有符合條件的飯店。';
+  results.innerHTML=visible.map(o=>card(o)).join('')||
+    '<div class="empty">'+empty+'<button id="clear" type="button">'+(emptyWatch?'取消僅關注':'清除所有篩選')+'</button></div>';
+  if($('clear'))$('clear').onclick=()=>{
+    if(emptyWatch)$('favorites').click();else reset();
+    $('q').focus();
+  };
+  bindHotelCards();
+}
 $('results').addEventListener('click',event=>{
+  const select=event.target.closest('[data-split-index]');
+  if(select){selectSplit(Number(select.dataset.splitIndex));return;}
   const row=event.target.closest('.hotel-card');
   if(row&&$('results').classList.contains('compact')&&!event.target.closest('a,.star,details')&&
       (event.target.closest('.row-toggle')||!row.classList.contains('row-open'))){
@@ -163,6 +210,8 @@ $('results').addEventListener('click',event=>{
   if($('favorites').checked){render();return}
   btn.textContent=selected?'☆':'★';
   btn.setAttribute('aria-pressed',String(!selected));
+  const listRow=$('splitRows')?.querySelector('[aria-pressed=true] .split-fav');
+  if(listRow)listRow.hidden=selected;
 });
 const summary=[['已收錄',groups.reduce((sum,g)=>sum+g.count,0)],['官方來源',groups.reduce((sum,g)=>sum+g.official,0)],['媒體資訊',groups.reduce((sum,g)=>sum+g.count-g.official,0)],['有資料市場',85]];
 $('stats').textContent=summary.map(([key,value])=>key+' '+value).join('　·　');
@@ -201,25 +250,44 @@ function sortHotels(a,b){
   return priority()||place()||year()||stay(a).localeCompare(stay(b));
 }
 // One set of cards powers both views, including watch buttons and open details.
-const layoutKey='hotel-layout-v1';
+const layoutKey='hotel-layout-v1',desktopLayoutKey='hotel-desktop-layout-v1';
+const wide=matchMedia('(min-width:1100px)');
+let baseLayout='cards',desktopLayout='';
+try{
+  baseLayout=localStorage.getItem(layoutKey)==='list'?'list':'cards';
+  const saved=localStorage.getItem(desktopLayoutKey);
+  if(['cards','list','split'].includes(saved))desktopLayout=saved;
+}catch{}
 function setLayout(value,preserve=false){
-  const list=value==='list';
-  const results=$('results');
+  const layout=(!wide.matches&&value==='split')?baseLayout:value;
+  const list=layout==='list',split=layout==='split';
+  const results=$('results'),wasSplit=results.classList.contains('split');
   const top=$('quickBar').hidden?0:$('quickBar').offsetHeight;
-  const anchor=preserve&&top&&Array.from(results.children).find(el=>el.getBoundingClientRect().bottom>top+12);
+  const anchor=preserve&&top&&!split&&!wasSplit&&Array.from(results.children).find(el=>el.getBoundingClientRect().bottom>top+12);
   results.classList.toggle('compact',list);
+  results.classList.toggle('split',split);
   for(const button of document.querySelectorAll('[data-layout]')){
-    button.setAttribute('aria-pressed',String(button.dataset.layout===(list?'list':'cards')));
+    button.setAttribute('aria-pressed',String(button.dataset.layout===layout));
+  }
+  if(ready&&!$('resultLine').hidden&&wasSplit!==split){
+    renderResults(visibleRows);
+    if(preserve&&(top||split))$('resultLine').scrollIntoView({block:'start'});
   }
   if(anchor)anchor.scrollIntoView({block:'start'});
-  if(preserve)try{localStorage.setItem(layoutKey,list?'list':'cards')}catch{}
+  if(preserve)try{
+    if(wide.matches){desktopLayout=layout;localStorage.setItem(desktopLayoutKey,layout)}
+    else{baseLayout=layout;localStorage.setItem(layoutKey,layout)}
+  }catch{}
+  if(ready)scheduleQuickBar();
 }
 for(const button of document.querySelectorAll('[data-layout]')){
   button.onclick=()=>{
     if(button.getAttribute('aria-pressed')!=='true')setLayout(button.dataset.layout,true);
   };
 }
-try{setLayout(localStorage.getItem(layoutKey))}catch{setLayout('cards')}
+function responsiveLayout(){setLayout(wide.matches?(desktopLayout||baseLayout):baseLayout)}
+wide.addEventListener('change',responsiveLayout);
+responsiveLayout();
 
 function refreshQuickBar(){
   const navBottom=Math.max(0,document.querySelector('.primary-nav').getBoundingClientRect().bottom);
@@ -323,7 +391,7 @@ function render(){
   $('resultLine').hidden=!selected;
   $('pager').replaceChildren();
   if(!selected){
-    shown=[];
+    shown=[];visibleRows=[];splitHotel='';
     $('count').textContent='';
     $('export').disabled=true;
     $('results').replaceChildren();
@@ -332,19 +400,11 @@ function render(){
   shown=base.filter(o=>selected==='all'||stateOf(o)===selected).sort(sortHotels);
   const max=Math.max(1,Math.ceil(shown.length/pageSize));
   page=Math.max(1,Math.min(page,max));
-  const visible=shown.slice((page-1)*pageSize,page*pageSize);
+  visibleRows=shown.slice((page-1)*pageSize,page*pageSize);
   $('count').textContent='符合 '+shown.length+' 間'+(max>1?' · 第 '+page+' / '+max+' 頁':'');
   $('quickCount').textContent=$('count').textContent;
   $('export').disabled=!shown.length;
-  const emptyWatch=$('favorites').checked&&!fav.length;
-  const empty=emptyWatch?'還沒有關注的飯店。點選飯店旁的 ☆ 即可加入。':'沒有符合條件的飯店。';
-  $('results').innerHTML=visible.map(card).join('')||
-    '<div class="empty">'+empty+'<button id="clear" type="button">'+(emptyWatch?'取消僅關注':'清除所有篩選')+'</button></div>';
-  if($('clear'))$('clear').onclick=()=>{
-    if(emptyWatch)$('favorites').click();else reset();
-    $('q').focus();
-  };
-  bindHotelCards();
+  renderResults(visibleRows);
   if(max>1){
     for(const [label,delta] of [['上一頁',-1],['下一頁',1]]){
       const button=document.createElement('button');

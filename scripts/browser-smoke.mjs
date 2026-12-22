@@ -108,6 +108,61 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await overflow();
    await page.locator('#resetFilters').click();await expectIdle();
  });
+ await check('desktop split view and mobile fallback',async()=>{
+   await page.locator('#resetFilters').click();await expectIdle();
+   await page.locator('#bookStates [data-state=all]').click();await expectCount(data.length);
+   const mode=page.locator('#resultLine [data-layout=split]');
+   if(name==='mobile'){
+     assert(!await mode.isVisible());
+     await page.evaluate(()=>localStorage.setItem('hotel-desktop-layout-v1','split'));
+     await page.reload({waitUntil:'domcontentloaded'});await expectCount(data.length);
+     assert(!await mode.isVisible()&&await page.locator('#splitDetail').count()===0);
+     assert.equal(await page.locator('.hotel-card').count(),24);
+     await page.evaluate(()=>localStorage.removeItem('hotel-desktop-layout-v1'));
+   }else{
+     await mode.click();await page.locator('#splitDetail').waitFor();
+     const rows=page.locator('#splitRows .split-row'),panel=page.locator('#splitDetail');
+     assert.equal(await rows.count(),24);
+     assert.equal(await panel.locator('.hotel-card').count(),1);
+     assert(await panel.locator('.split-expanded .sources a').first().isVisible());
+     const left=await rows.first().boundingBox(),right=await panel.boundingBox();
+     assert(left.x+left.width<right.x,'Details must be to the right of the list');
+     const title=await panel.locator('h3').innerText();
+     await rows.nth(1).click();
+     assert.notEqual(await panel.locator('h3').innerText(),title);
+     assert.equal(await rows.nth(1).getAttribute('aria-pressed'),'true');
+     const star=panel.locator('.star');
+     await star.click();assert.equal(await star.getAttribute('aria-pressed'),'true');
+     assert(await rows.nth(1).locator('.split-fav').isVisible());
+     await star.click();assert(!await rows.nth(1).locator('.split-fav').isVisible());
+     await page.locator('#q').fill('Six Senses Bali');await expectCount(1);
+     assert.equal(await rows.count(),1);
+     assert.equal(await panel.locator('h3').innerText(),'Six Senses Bali');
+     assert(await panel.locator('.book-link').isVisible());
+     assert(await panel.locator('.book-facts').isVisible());
+     await panel.locator('.related-guides').waitFor({state:'visible'});
+     await overflow();
+     await page.screenshot({path:'browser-results/desktop-split.png',scale:'css'});
+     await page.reload({waitUntil:'domcontentloaded'});await expectCount(1);
+     assert.equal(await mode.getAttribute('aria-pressed'),'true');
+     await page.setViewportSize({width:390,height:844});
+     await page.locator('#splitDetail').waitFor({state:'detached'});
+     assert(!await mode.isVisible()&&await page.locator('.hotel-card').count()===1);
+     await overflow();
+     await page.setViewportSize({width:1440,height:900});
+     await page.locator('#splitDetail').waitFor();
+     await page.locator('#q').fill('no-such-property-49872');await expectCount(0);
+     assert(!await panel.count()&&await page.locator('#clear').isVisible());
+     await page.locator('#clear').click();await expectIdle();
+     await page.locator('#bookStates [data-state=all]').click();await expectCount(data.length);
+     await page.locator('#pager button').last().click();
+     assert((await page.locator('#count').innerText()).includes('第 2 /'));
+     assert.equal(await rows.count(),24);
+     await page.locator('#resultLine [data-layout=cards]').click();
+     assert(!await panel.count()&&await page.locator('.hotel-card').count()===24);
+   }
+   await page.locator('#resetFilters').click();await expectIdle();
+ });
  await check('Japan and filters',async()=>{
    await page.locator('#resetFilters').click();
    await showFilters();

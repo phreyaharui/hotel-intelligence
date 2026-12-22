@@ -484,3 +484,34 @@ nav[aria-label="主要導覽"]{border-bottom:1px solid #dce2da;padding-bottom:12
  .hotel-site:is(.brands,.memberships) .primary-nav{grid-template-columns:minmax(0,1.05fr) minmax(0,1.45fr) minmax(0,.85fr) 44px;gap:2px}
   .hotel-site .primary-nav .nav-search{width:44px}
 }
+
+/* Desktop-only master/detail layout; the phone retains its original modes. */
+.view-switch .desktop-layout{display:none}
+@media(min-width:1100px){
+ .view-switch .desktop-layout{display:inline-flex}
+ #results.split{grid-template-columns:minmax(300px,.82fr) minmax(0,1.48fr);gap:16px;align-items:start}
+ .split-list,#splitDetail{height:max(340px,calc(100dvh - 150px));min-width:0;border:1px solid var(--rule);border-radius:12px;background:white}
+ .split-list{display:flex;flex-direction:column;overflow:hidden}
+ .split-list-title{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;background:#e9eee7;border-bottom:1px solid var(--rule);font-size:14px;color:#365c50}
+ .split-list-title span{font-weight:400;font-size:12px}
+ #splitRows{flex:1;min-height:0;overflow-y:auto;scrollbar-gutter:stable}
+ .split-row{display:flex;flex-direction:column;align-items:flex-start;gap:4px;width:100%;min-width:0;text-align:left;border:0;border-bottom:1px solid #e4e9e2;border-radius:0;background:white;padding:13px 17px;overflow-wrap:anywhere}
+ .split-row:hover{background:#f6f8f4}
+ .split-row[aria-pressed=true]{background:#e9f1e8;box-shadow:inset 4px 0 #27604d}
+ .split-row:focus-visible{outline-offset:-4px}
+ .split-row:last-child{border-bottom:0}
+ .split-row-top{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%}
+ .split-fav{color:#aa7d29;font-size:16px}
+ .split-name{font:600 17px/1.38 var(--serif);color:var(--ink)}
+ .split-english{font:14px/1.35 Georgia,serif;color:var(--sub)}
+ .split-location,.split-date{font-size:13px;line-height:1.4;color:var(--sub)}
+ .split-date{font-weight:600;color:#365c50}
+ #splitDetail{overflow-y:auto;scrollbar-gutter:stable}
+ #results.split #splitDetail .hotel-card{border:0;border-radius:0;box-shadow:none;padding:20px 24px 14px;gap:12px}
+ #results.split .name .local,#results.split .name h3:not(.local+h3){font-size:25px}
+ #results.split .hotel-card .hotel-opening{font-size:17px}
+ #results.split .book-note,#results.split .hotel-detail-body{font-size:15px}
+ #results.split .book-link{position:static;display:flex;justify-content:center;width:100%;max-width:none;background:#245b4b;color:white;border-radius:7px;padding:8px 14px;margin:14px 0 16px;text-align:center}
+ #results.split .split-expanded h4{font-size:15px;color:var(--green);margin:0 0 7px}
+ #results.split :is(.split-row,#splitDetail button,#splitDetail a){scroll-margin-top:8px}
+}
