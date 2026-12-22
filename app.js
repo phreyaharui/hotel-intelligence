@@ -3,7 +3,7 @@ let records=[],shown=[],fav=[],page=1,bookState='',ready=false;
 const expandedHotels=new Set();
 const version=document.querySelector('script[src^="app.js"]')?.getAttribute('src')?.split('v=')[1]||'1';
 const pageSize=24;
-const states={all:'全部',open:'已開放',closed:'尚未開放',pending:'待確認',none:'未標示'};
+const states={all:'全部',open:'已開放',closed:'尚未開放',pending:'待確認',none:'開幕追蹤中'};
 const stateOf=o=>o.booking?.status||'none';
 const showYear=state=>state==='open'||state==='closed';
 const stateLabel=(state,year)=>(showYear(state)&&/^\d{4}$/.test(year)?year+' ':'')+states[state];
@@ -112,7 +112,7 @@ function card(o){
   const open=expandedRows.has(r[0]);
   return '<article class="hotel-card '+status+(open?' row-open':'')+'">'+
     '<button class="row-toggle" type="button" aria-expanded="'+open+'" aria-label="飯店摘要與詳情 · '+esc(local||r[0])+'"></button>'+
-    '<div class="hotel-top"><div class="hotel-tags"><span class="book-status '+status+'">'+esc(b?'':'訂房狀態')+esc(badge)+'</span>'+tags+'</div>'+
+    '<div class="hotel-top"><div class="hotel-tags"><span class="book-status '+status+'">'+esc(badge)+'</span>'+tags+'</div>'+
     '<button type="button" class="star" aria-label="關注 '+esc(r[0])+'" aria-pressed="'+selected+'" data-name="'+esc(r[0])+'">'+(selected?'★':'☆')+'</button></div>'+
     '<div class="name">'+title+'<h3>'+esc(r[0])+'</h3>'+romanized+'</div>'+
     '<div class="where"><span>'+esc(locationText(o))+'</span>'+brand+'</div>'+
@@ -298,7 +298,7 @@ function render(){
   }
   showFilters(q,region,year,active);
   $('bookStates').hidden=!!noCoverage;
-  $('noCoverage').hidden=!noCoverage;
+  $('noCoverage').hidden=!noCoverage&&selected!=='none';
   $('startPrompt').hidden=!!selected;
   $('resultLine').hidden=!selected;
   $('pager').replaceChildren();

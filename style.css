@@ -78,7 +78,7 @@ nav[aria-label="主要導覽"]{border-bottom:1px solid #dce2da;padding-bottom:12
 #resetFilters:hover,#export:hover{text-decoration:underline}
 #bookStates{display:flex;gap:10px}
 #bookStates button{flex:1;min-width:0;display:flex;justify-content:space-between;align-items:center;gap:5px;padding:13px 19px;color:#36574d;border-color:var(--rule);font-size:15px}
-#bookStates button:is([data-state=open],[data-state=closed]){min-width:max-content;white-space:nowrap}
+#bookStates button:is([data-state=open],[data-state=closed],[data-state=none]){min-width:max-content;white-space:nowrap}
 .tracker .kicker span,.byline .last-updated,#bookStates span,#count,#quickCount,.hotel-opening,.book-status{font-variant-numeric:lining-nums tabular-nums}
 #bookStates b{font:500 27px/1.16 var(--numbers);font-variant-numeric:lining-nums tabular-nums;letter-spacing:-.02em;color:var(--ink)}
 #bookStates [aria-pressed=true]{background:#184a3f;border-color:#184a3f;color:white}
@@ -240,6 +240,8 @@ nav[aria-label="主要導覽"]{border-bottom:1px solid #dce2da;padding-bottom:12
 #advanced select{border-color:#cad7cb}
 #advanced label{padding:0 6px}
 .tools,#resultLine{scroll-margin-top:12px}
+#bookStates:not([hidden]) + #noCoverage{margin-top:10px}
+#noCoverage span{display:inline-block}
 #noCoverage{color:var(--sub);background:#eef1eb;padding:10px 14px;border-radius:7px;margin:0;font-size:14px}
 #applied{display:flex;align-items:center;gap:0 6px;flex-wrap:wrap;padding-top:8px}
 #applied button{display:inline-flex;align-items:center;gap:9px;max-width:100%;padding:6px 10px;font-size:13px;line-height:1.5;color:#204e43;background:#e5ede5;background-clip:padding-box;border:solid transparent;border-width:5px 0;border-radius:12px}
@@ -307,7 +309,7 @@ nav[aria-label="主要導覽"]{border-bottom:1px solid #dce2da;padding-bottom:12
  .facet-title{margin:2px 0}
  #bookStates{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
  #bookStates button{grid-column:span 2;padding:8px 2px;gap:4px;font-size:13px}
- #bookStates button:is([data-state=open],[data-state=closed]){min-width:0;padding-inline:1px}
+ #bookStates button:is([data-state=open],[data-state=closed],[data-state=none]){min-width:0;padding-inline:1px}
  #bookStates button:is([data-state=pending],[data-state=none]){grid-column:span 3;flex-direction:row;gap:10px;padding:5px 2px}
  #bookStates button:is([data-state=pending],[data-state=none]) b{font-size:20px}
  #bookStates:has([data-state=none][hidden]){grid-template-columns:1fr 1fr}
