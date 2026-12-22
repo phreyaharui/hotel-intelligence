@@ -560,6 +560,8 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    assert.equal(cohort.length,data.filter(o=>o.row[4]==='2027').length);
    await expectCount(cohort.length);
    assert.equal(await year.inputValue(),'2027');
+   const openTag=page.locator('#bookStates [data-state=open] span');
+   assert.equal(await openTag.textContent(),'2027 已開放');
    const closedTag=page.locator('#bookStates [data-state=closed] span');
    assert.equal(await closedTag.textContent(),'2027 尚未開放');
    const opened=cohort.filter(o=>o.booking.status==='open');
@@ -573,6 +575,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
        if(i)await page.getByRole('button',{name:'下一頁'}).click();
        const rows=await cards.evaluateAll(nodes=>nodes.map(card=>({
          name:card.querySelector('details').dataset.hotel,href:card.querySelector('.book-link')?.getAttribute('href'),
+         badge:card.querySelector('.book-status').textContent,
          body:card.innerText,dates:card.querySelector('dl')?.innerText||'',
          details:card.querySelector('details').textContent
        })));
@@ -581,6 +584,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
          const o=expected.find(h=>h.row[0]===r.name);
          assert(o,'Wrong hotel '+r.name);
          if(checkRates){
+           assert.equal(r.badge,'2027 已開放'+(o.booking.channel?' · '+o.booking.channel:''));
            assert.equal(r.href,o.booking.url);
            assert(r.body.includes(o.booking.localName)&&r.body.includes(o.booking.note));
            for(const day of [o.booking.salesStart,o.booking.salesEnd,o.booking.firstStay,o.booking.sampleStay,o.booking.stayThrough].filter(Boolean)){
@@ -608,6 +612,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    assert.equal(tags.length,await cards.count());
    assert(tags.every(t=>t==='2027 尚未開放'));
    await year.selectOption('2028');
+   assert.equal(await openTag.textContent(),'2028 已開放');
    assert.equal(await closedTag.textContent(),'2028 尚未開放');
    await page.locator('#resetFilters').click();
    const areaSearch={europe:'Brach Roma',mea:'Mokolwane Plains',americas:'The Knox',oceania:'Bullo River Station'};
