@@ -481,20 +481,26 @@
     "hotelday":{"VIP 會員":"champagne"},
     "tainan":{"老爺友人":"jade","老爺家人":"champagne"},
   };
-  function pass(p,index=p.featured) {
-    const icon=box('span','pass pass-'+p.id);
-    icon.setAttribute('aria-hidden','true');
+  function cardColors(p,index=p.featured) {
     const level=p.tiers[index].name;
-    const [mark,sub,main,shadow,kind,type]=editions[p.id]||[p.name,'','29584b','0e2827','',2];
+    const [, ,main,shadow]=editions[p.id]||[p.name,'','29584b','0e2827','',2];
     const rank=(index+1)/p.tiers.length;
     // Explicit names maintain intended colors when tier lists change.
     const assignment=index===0?'':tierEditions[p.id]?.[level];
     // A newly added tier remains visually distinguishable until a named color is assigned.
     const fallback=['bronze','teal','diamond','platinum','obsidian','rose','royal'][Math.max(0,index-1)%7];
     const tone=index===0?null:tierColors[assignment||fallback];
-    const foil='e8c98c';
     const pigment=tone?mix(tone[0],main,.10):mix(main,'b5c4b9',.13*(1-rank));
     const base=tone?mix(tone[1],shadow,.08):mix(shadow,'52695f',.11*(1-rank));
+    return {pigment,base,assignment};
+  }
+  function pass(p,index=p.featured) {
+    const icon=box('span','pass pass-'+p.id);
+    icon.setAttribute('aria-hidden','true');
+    const level=p.tiers[index].name;
+    const [mark,sub,,,kind,type]=editions[p.id]||[p.name,'','29584b','0e2827','',2];
+    const {pigment,base,assignment}=cardColors(p,index);
+    const foil='e8c98c';
     const id='edition-'+(++uid)+'-';
     const svg=svgNode('svg',{viewBox:'0 0 480 300','aria-hidden':'true',focusable:'false','data-palette':pigment+'-'+base,'data-tier-color':index===0?'brand':assignment||'fallback'},icon);
     const defs=svgNode('defs',{},svg);
@@ -590,7 +596,12 @@
     const body = box('div','detail');
     const intro = box('div','intro');
     intro.append(box('span',null,p.kind+'　·　'+p.period));
-    const compare = action('用此會籍比較','small-compare',() => openCompare(compare,p,Number(tierPicker.value)));
+    let current=initialTier;
+    const compare = action('用此會籍比較','small-compare',() => openCompare(compare,p,current));
+    const tierSwitches=box('div','tier-switches');
+    tierSwitches.setAttribute('role','group');
+    tierSwitches.setAttribute('aria-label',p.name+' 會籍等級');
+    const tierButtons=[];
     const matrix = box('table','matrix');
     matrix.setAttribute('aria-label',p.name+' 各級會員權益');
     const row = matrix.createTHead().insertRow();
@@ -602,18 +613,29 @@
     const facts = box('dl','facts');
     function highlight(i) {
       const item=cards.get(p.id);
+      current=i;
       item.preferred=i;
       paintCard(item,p,i);
+      tierButtons.forEach((b,k)=>b.setAttribute('aria-pressed',String(k===i)));
       [...rows.rows].forEach((r,k)=>r.classList.toggle('chosen',i===k));
       facts.replaceChildren();
       for (const [key,label] of Object.entries(columns)) {
         facts.append(box('dt',null,label),box('dd',null,p.tiers[i][key]||'—'));
       }
     }
-    const tierPicker=selector(p.name+' 會籍等級',p.tiers.map((t,i)=>[i,t.name]),initialTier,v=>{
-      const item=cards.get(p.id);
-      item.manual=Number(v);
-      highlight(item.manual);
+    p.tiers.forEach((tier,i)=>{
+      const button=action(tier.name,'tier-choice',()=>{
+        cards.get(p.id).manual=i;
+        choose(i);
+      });
+      button.dataset.index=i;
+      button.setAttribute('aria-pressed','false');
+      const swatch=svgNode('svg',{viewBox:'0 0 16 16',width:16,height:16,'aria-hidden':'true',focusable:'false'},null);
+      const {pigment,base}=cardColors(p,i);
+      svgNode('rect',{x:1,y:1,width:14,height:14,rx:4,fill:'#'+pigment,stroke:'#'+base,'stroke-width':1},swatch);
+      button.prepend(swatch);
+      tierButtons.push(button);
+      tierSwitches.append(button);
     });
     single.append(facts);
     for (const tier of p.tiers) {
@@ -626,14 +648,11 @@
         if (!tier[key]) cell.className='dash';
       }
     }
-    function choose(i) {
-      tierPicker.value=i;
-      choice.lastChild.textContent=p.tiers[i].name;
-      highlight(i);
-    }
-    const bar=box('div','choose');
-    const choice=wrapPicker(tierPicker);
-    bar.append(box('span',null,'選擇會籍'),choice,compare);
+    function choose(i) {highlight(i);}
+    const bar=box('div','choose tier-control');
+    const controlHead=box('div','tier-control-head');
+    controlHead.append(box('span','tier-control-label','選擇會籍'),compare);
+    bar.append(controlHead,tierSwitches);
     const foot=box('div','brand-scope');
     const brand=box('details','scope-list');
     const brandNames=box('p','linked-brand-names',p.brands.join('、'));
@@ -657,13 +676,14 @@
     });
     foot.append(brand);
     if (p.groups.length===1) {
-      const link=box('a','group-link','查看集團與品牌 →');
+      const link=box('a','group-link','查看集團與品牌');
       link.href='brands.html?group='+encodeURIComponent(p.groups[0]);
       foot.append(link);
     }
     const help=box('div','footnote','「—」表示未列為該級固定禮遇。升等、酒廊及延遲退房請一併核對下方限制。');
+    body.append(intro,bar);
     if(p.artwork)body.append(artStory(p));
-    body.append(intro,bar,matrix,single,help);
+    body.append(matrix,single,help);
     if(p.changes?.length)body.append(changes(p));
     body.append(conditions(p),terms(p),foot);
     choose(initialTier);
@@ -748,6 +768,11 @@
     card.root.open=true;
     requestAnimationFrame(()=>card.root.scrollIntoView({block:'start'}));
   }
+  $('navSearch')?.addEventListener('click',()=>{
+    if(!$('comparison').hidden)closeCompare();
+    $('query').focus({preventScroll:true});
+    document.querySelector('.toolbar').scrollIntoView({block:'start'});
+  });
   function renderPairs() {
     const chosen=selected.map(s=>s.plan.tiers[s.index]);
     const content=box('div','pairs');

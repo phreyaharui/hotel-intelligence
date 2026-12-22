@@ -264,3 +264,22 @@ footer{line-height:1.7}
  .memberships .presentation{gap:8px}
  .memberships .presentation p{font-size:13px}
 }
+
+/* Direct tier switching: full name and original palette, not just a color cue. */
+.program,#empty,#comparison{scroll-margin-top:calc(var(--sticky-nav-height) + 12px)}
+#picks{top:var(--sticky-nav-height)}
+.choose.tier-control{display:flex;flex-direction:column;align-items:stretch;gap:8px;margin:10px 0 15px}
+.tier-control-head{display:flex;align-items:center;gap:10px;justify-content:space-between}
+.tier-control-label{color:var(--pine);font-size:14px;font-weight:650}
+.tier-switches{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+.tier-choice{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:8px 11px;background:#fff;border:1px solid #d7dfd5;border-radius:7px;color:#34594b;line-height:1.35;font-size:14px;font-weight:500;text-align:start;max-width:100%;overflow-wrap:anywhere}
+.tier-choice svg{flex:none;display:block}
+.tier-choice[aria-pressed=true]{background:#e7efe6;color:var(--pine);border-color:#80a393;box-shadow:inset 0 -2px #ad894d;font-weight:650}
+.tier-choice:hover{background:#f1f5ee}
+.tier-choice[aria-pressed=true]:hover{background:#e7efe6}
+@media(max-width:680px){
+ .tier-switches{gap:5px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .tier-choice{justify-content:flex-start;font-size:13px;padding:8px 8px}
+ .tier-control-head .small-compare{font-size:13px}
+ .tier-choice:last-child:nth-child(odd){grid-column:1/-1}
+}

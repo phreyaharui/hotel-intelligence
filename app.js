@@ -222,8 +222,9 @@ for(const button of document.querySelectorAll('[data-layout]')){
 try{setLayout(localStorage.getItem(layoutKey))}catch{setLayout('cards')}
 
 function refreshQuickBar(){
+  const navBottom=Math.max(0,document.querySelector('.primary-nav').getBoundingClientRect().bottom);
   $('quickBar').hidden=$('resultLine').hidden||!shown.length||
-    $('resultLine').getBoundingClientRect().bottom>0||$('pager').getBoundingClientRect().bottom<0;
+    $('resultLine').getBoundingClientRect().bottom>navBottom||$('pager').getBoundingClientRect().bottom<navBottom;
 }
 let pendingScroll=false;
 function scheduleQuickBar(){

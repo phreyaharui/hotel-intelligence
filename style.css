@@ -465,3 +465,22 @@ nav[aria-label="主要導覽"]{border-bottom:1px solid #dce2da;padding-bottom:12
 .linked-brand-names .linked-brand{color:#285c48;text-decoration:underline;text-underline-offset:3px}
 .brand-entry[data-brand-id]{scroll-margin-top:12px}
 @media(max-width:520px){.related-links a{min-height:44px;max-width:100%}.related-links{gap:6px}}
+
+/* Keep page changes within reach while preserving the existing result quick bar. */
+.hotel-site{--sticky-nav-height:56px}
+.hotel-site .primary-nav{position:sticky;top:0;z-index:31;min-height:var(--sticky-nav-height);align-items:stretch;background:#f7f6f1}
+.hotel-site .primary-nav .nav-search{display:flex;align-items:center;justify-content:center;gap:6px;margin-left:auto;align-self:center;padding:8px 12px;min-height:44px;background:transparent;border:1px solid var(--rule);color:var(--green);border-radius:7px;font-size:13px;white-space:nowrap;font-weight:600}
+.hotel-site .primary-nav .nav-search:hover{background:#e8eee7}
+#quickBar{top:var(--sticky-nav-height);padding-top:0}
+.tools,#resultLine,.guide-filters,.memberships .toolbar,.brand-entry[data-brand-id]{scroll-margin-top:calc(var(--sticky-nav-height) + 12px)}
+#results .hotel-card,#results :is(button,summary,a),#pager button{scroll-margin-top:calc(var(--sticky-nav-height) + 68px)}
+@media(max-width:760px){
+ .hotel-site{--sticky-nav-height:48px}
+ .hotel-site:is(.brands,.memberships) .primary-nav{grid-template-columns:minmax(0,1.05fr) minmax(0,1.45fr) minmax(0,.85fr) 44px;gap:3px}
+ .hotel-site .primary-nav .nav-search{margin-left:0;padding:0;width:44px;min-height:44px}
+ .hotel-site .primary-nav .nav-search span{display:none}
+}
+@media(max-width:340px){
+ .hotel-site:is(.brands,.memberships) .primary-nav{grid-template-columns:minmax(0,1.05fr) minmax(0,1.45fr) minmax(0,.85fr) 44px;gap:2px}
+  .hotel-site .primary-nav .nav-search{width:44px}
+}

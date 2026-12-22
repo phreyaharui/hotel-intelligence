@@ -76,7 +76,7 @@ function brandRelated(id){
 }
 function membershipLinks(groupId) {
   return memberPlans.filter(p=>p.groups.includes(groupId)||p.alliance===groupId).map(p =>
-    '<a class="guide-plan" href="memberships.html#'+encodeURIComponent(p.id)+'">會員制度 · '+esc(p.name)+' →</a>'
+    '<a class="guide-plan" href="memberships.html#'+encodeURIComponent(p.id)+'">會員制度 · '+esc(p.name)+'</a>'
   ).join('');
 }
 function sourceLink(source,label='資料來源'){return sourceAddress(source)?'<a class="corporate-source" href="'+esc(source)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+' ↗</a>':''}
@@ -112,6 +112,34 @@ function populateCountries(){
   filter.replaceChildren(new Option('所有國家／地區',''),...entries.map(([code,name])=>new Option(name,code)));
   filter.value=names.has(previous)?previous:'';
 }
+// Preview examples are chosen only from the current filtered records.
+const previewExamples={
+  'LHI-GRP-00001':['Raffles','Fairmont','Sofitel'],
+  'LHI-GRP-00010':['Waldorf Astoria','Conrad','LXR Hotels & Resorts'],
+  'LHI-GRP-00011':['Park Hyatt','Andaz','Alila'],
+  'LHI-GRP-00012':['InterContinental','Regent','Six Senses'],
+  'LHI-GRP-00017':['Ritz-Carlton','St. Regis','JW Marriott'],
+  'LHI-GRP-00019':['Anantara','Avani','NH Collection'],
+  'LHI-GRP-00027':['Radisson Collection','Radisson Blu','Radisson RED'],
+  'LHI-GRP-00039':['Shangri-La','Kerry Hotels','JEN'],
+  'LHI-GRP-00042':['Taj','Vivanta','SeleQtions'],
+  'LHI-GRP-00053':['Baglioni','Le Blanc Spa Resorts','Palace Resorts'],
+  'LHI-GRP-00073':['Banyan Tree','Angsana','Garrya'],
+  'LHI-GRP-00075':['The Prince','Grand Prince Hotel','Prince Hotel']
+};
+function brandPreview(g){
+  const brands=g.brands.filter(b=>b.recordKind!=='operatingPlatform');
+  const preferred=(previewExamples[g.id]||[]).map(name=>brands.find(b=>b.name===name)).filter(Boolean);
+  const examples=[...new Map([...preferred,...brands].map(b=>[b.name,b])).values()].slice(0,3);
+  if(!examples.length)return '';
+  const rest=Math.max(0,brands.length-examples.length);
+  return '<span class="group-preview"><span class="group-preview-label">收錄品牌</span><span class="group-preview-names">'+examples.map(b=>'<span class="group-preview-name">'+esc(b.name)+'</span>').join('')+(rest?'<span class="group-preview-more">＋'+rest+'</span>':'')+'</span></span>';
+}
+$('navSearch')?.addEventListener('click',()=>{
+  const search=$('brandSearch');
+  search.focus({preventScroll:true});
+  document.querySelector('.guide-filters').scrollIntoView({block:'start'});
+});
 function render(){
   rememberDisclosures();
   const q=$('brandSearch').value.trim().toLowerCase(),selected=$('groupFilter').value;
@@ -132,7 +160,7 @@ function render(){
   const expandBrands=Boolean(targetBrand||q||market||type||country);
   $('brandCount').textContent='顯示 '+result.length+' 個集團 · '+new Set(result.flatMap(g=>g.brands.map(b=>b.id||b.name))).size+(byDebut()?' 筆已查得首店或首批據點':' 筆品牌／系列及平台紀錄');
   renderAlliances(q,byDebut()||selected||market||type||country||taiwanQueries.has(q));
-  $('brandResults').innerHTML=result.map(g=>'<details class="group-card group-expand"'+disclosure(g.id,Boolean(selected||expandBrands))+'><summary class="group-summary"><span class="group-country">'+flag(g.countryCode)+esc(g.country)+'</span><span class="group-name">'+esc(g.name)+'</span>'+(g.zh?'<span class="group-zh">'+esc(g.zh)+'</span>':'')+'<span class="group-action"><span>'+g.brands.length+' 筆紀錄 · '+(g.history||[]).length+' 筆沿革</span><span class="group-open-label"></span></span></summary><div class="group-content"><div data-plan-key="'+esc(g.id)+'">'+membershipLinks(g.id)+'</div><p>'+esc(g.description)+'</p>'+sourceLink(g.source,g.countryCode==='TW'?'集團官方資料':'集團官方品牌目錄')+sourceLink(g.heritageSource,'集團沿革來源')+historySection(g)+subgroupSection(g)+'<div class="brand-list">'+brandSections(g.brands,expandBrands,g.id)+'</div></div></details>').join('')||'<p>目前無符合條件的品牌。</p>'
+  $('brandResults').innerHTML=result.map(g=>'<details class="group-card group-expand"'+disclosure(g.id,Boolean(selected||expandBrands))+'><summary class="group-summary"><span class="group-country">'+flag(g.countryCode)+esc(g.country)+'</span><span class="group-name">'+esc(g.name)+'</span>'+(g.zh?'<span class="group-zh">'+esc(g.zh)+'</span>':'')+brandPreview(g)+'<span class="group-action"><span>'+g.brands.length+' 筆紀錄 · '+(g.history||[]).length+' 筆沿革</span><span class="group-open-label"></span></span></summary><div class="group-content"><div data-plan-key="'+esc(g.id)+'">'+membershipLinks(g.id)+'</div><p>'+esc(g.description)+'</p>'+sourceLink(g.source,g.countryCode==='TW'?'集團官方資料':'集團官方品牌目錄')+sourceLink(g.heritageSource,'集團沿革來源')+historySection(g)+subgroupSection(g)+'<div class="brand-list">'+brandSections(g.brands,expandBrands,g.id)+'</div></div></details>').join('')||'<p>目前無符合條件的品牌。</p>'
 }
 function updateGuideDate(groups,heritageUpdated){
   let latest=/^\d{4}-\d{2}-\d{2}$/.test(heritageUpdated)?heritageUpdated:'';

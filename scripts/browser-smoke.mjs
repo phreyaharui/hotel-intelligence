@@ -88,6 +88,8 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await watch.click();await toggle.click();await overflow();
    await page.evaluate(()=>window.scrollTo(0,1400));
    await toolbar.waitFor({state:'visible'});
+   const sticky=await page.locator('.primary-nav').boundingBox(), quick=await toolbar.boundingBox();
+   assert(sticky.y>=-1&&sticky.y<=2&&quick.y>=sticky.y+sticky.height-1,'Navigation and result toolbar must not overlap');
    await mode('quickBar','cards').click();
    assert.equal(await mode('resultLine','cards').getAttribute('aria-pressed'),'true');
    await page.locator('#quickSearch').click();
@@ -388,6 +390,28 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await overflow();
  });
  await check('brand guide navigation and disclosures',async()=>{await page.locator('#guideLink').click();await page.waitForURL(/brands\.html/);await page.locator('.group-expand').first().waitFor();assert.equal(await page.locator('.group-expand').count(),brandData.groups.length);await page.screenshot({path:'browser-results/'+name+'-brands.png',fullPage:false,scale:'css'});const str=page.locator('#strGuide');assert(!(await str.evaluate(e=>e.open)));await str.locator('summary').click();assert(await str.evaluate(e=>e.open));assert.equal(await str.locator('dt').count(),6);assert((await str.innerText()).includes('Smith Travel Research'));assert.equal(await str.getByRole('link',{name:'STR 官方 Chain Scales 分類表'}).getAttribute('href'),'https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales');await overflow();await str.locator('summary').scrollIntoViewIfNeeded();await page.screenshot({path:'browser-results/'+name+'-str-guide.png',fullPage:false,scale:'css'});await str.locator('summary').click();assert(!(await str.evaluate(e=>e.open)));const group=page.locator('.group-expand').filter({has:page.locator('.group-name',{hasText:/^Accor$/})});await group.locator(':scope > summary').click();if(name==='desktop'){const width=await group.evaluate(e=>({card:e.getBoundingClientRect().width,directory:e.parentElement.getBoundingClientRect().width}));assert(width.card>=width.directory-2,'Expanded group must span directory width');}await overflow();const cat=group.locator('.brand-category').first();await cat.locator(':scope > summary').click();await cat.locator('.brand-entry summary').first().click();assert(await cat.locator('.brand-entry').first().evaluate(e=>e.open));const card=cat.locator('.brand-entry').first();const labels=await card.locator('.brand-fact strong').allTextContents();const requiredLabels=['品牌發源地','集團品牌分類','品牌星等','市場級距參考','STR 房價級距'];assert(requiredLabels.every(label=>labels.includes(label)),'Public card must separate portfolio, stars, market and STR');assert(labels.every(label=>[...requiredLabels,'STR 適用範圍','首店所在地','首批據點','官方品牌定位'].includes(label)),'Internal research fields must not appear on public cards');await card.locator('summary').scrollIntoViewIfNeeded();await page.screenshot({path:'browser-results/'+name+'-brand-card.png',fullPage:false,scale:'css'});await group.locator('.corporate-panel summary').first().click();assert(await group.locator('.corporate-panel').first().evaluate(e=>e.open));await page.locator('#brandSearch').fill('Raffles');assert(await page.locator('.brand-category[open]').count()>0);await page.locator('#brandSearch').fill('');assert(await group.evaluate(e=>e.open));assert(await cat.evaluate(e=>e.open));await overflow();await cat.locator('.brand-entry summary').first().scrollIntoViewIfNeeded();await page.screenshot({path:'browser-results/'+name+'-brands-expanded.png',fullPage:false,scale:'css'});await cat.locator(':scope > summary').click();assert(!(await cat.evaluate(e=>e.open)));await cat.locator(':scope > summary').click();assert(await cat.evaluate(e=>e.open));await group.locator(':scope > summary').click();assert(!(await group.evaluate(e=>e.open)));await page.getByRole('link',{name:'開幕與訂房',exact:true}).click();await expectIdle();});
+ await check('collapsed brand summaries and sticky search',async()=>{
+   await page.goto(base+'brands.html',{waitUntil:'domcontentloaded'});
+   await page.locator('.group-expand').first().waitFor();
+   const accor=page.locator('.group-expand').filter({has:page.locator('.group-name',{hasText:/^Accor$/})});
+   assert.deepEqual(await accor.locator('.group-preview-name').allTextContents(),['Raffles','Fairmont','Sofitel']);
+   const snapshots=await page.locator('.group-expand').evaluateAll(cards=>cards.map(card=>({
+     name:card.querySelector('.group-name').textContent,
+     names:[...card.querySelectorAll('.group-preview-name')].map(el=>el.textContent)
+   })));
+   for(const item of snapshots){
+     const g=brandData.groups.find(x=>x.name===item.name);
+     assert(g&&item.names.length<=3&&item.names.every(n=>g.brands.some(b=>b.name===n&&b.recordKind!=='operatingPlatform')));
+   }
+   await page.evaluate(()=>window.scrollTo(0,1400));
+   await page.waitForFunction(()=>Math.abs(document.querySelector('.primary-nav').getBoundingClientRect().top)<2);
+   await page.locator('#navSearch').click();
+   assert(await page.locator('#brandSearch').evaluate(e=>e===document.activeElement));
+   await page.locator('#brandSearch').fill('Raffles');
+   assert((await accor.locator('.group-preview-name').allTextContents()).includes('Raffles'));
+   await overflow();
+   await page.locator('#brandSearch').fill('');
+ });
  await check('legacy guide URL and runtime errors',async()=>{await page.goto(base+'?view=brands',{waitUntil:'domcontentloaded'});await page.waitForURL(/brands\.html/);await page.locator('.group-expand').first().waitFor();assert.deepEqual(errors,[]);});
  await check('brand guide update date',async()=>{
    const label=page.locator('header #lastUpdated.last-updated');
@@ -530,6 +554,10 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    }
    await page.locator('#galleryMode').click();
    assert.equal(await page.locator('#galleryMode').getAttribute('aria-pressed'),'true');
+   await page.evaluate(()=>window.scrollTo(0,1400));
+   await page.waitForFunction(()=>Math.abs(document.querySelector('.primary-nav').getBoundingClientRect().top)<2);
+   await page.locator('#navSearch').click();
+   assert(await page.locator('#query').evaluate(e=>e===document.activeElement));
    const q=page.locator('#query');
    await page.locator('#compare').click();
    assert.deepEqual(await page.locator('#picks .pick-tier select').evaluateAll(els=>els.map(el=>el.value)),['0','0']);
@@ -538,7 +566,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await page.locator('#brilliant > summary').click();
    assert.equal(await page.locator('#brilliant .pass text').last().textContent(),'Sapphire');
    await q.fill('');
-   assert.equal(await page.locator('#brilliant select').inputValue(),'0');
+   assert.equal(await page.locator('#brilliant .tier-choice[aria-pressed=true]').getAttribute('data-index'),'0');
    assert.equal(await page.locator('#brilliant .matrix .chosen th').textContent(),'Onyx');
    await page.locator('#brilliant > summary').click();
    for(const id of plans.map(p=>p.id)){
@@ -552,15 +580,21 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
      assert.deepEqual(await card.locator('.conditions dd').allTextContents(),[plan.booking,plan.rooms,plan.renewal].filter(Boolean));
      assert.deepEqual(await card.locator('.plan-changes p').allTextContents(),plan.changes||[]);
      assert.deepEqual(await card.locator('.art-story a').evaluateAll(links=>links.map(a=>a.getAttribute('href'))),plan.artwork.urls);
-     assert.equal(await card.locator('select').inputValue(),'0');
+     assert.equal(await card.locator('.tier-choice[aria-pressed=true]').getAttribute('data-index'),'0');
+     assert.equal(await card.locator('.tier-choice').count(),plan.tiers.length);
      assert.equal(await card.locator('.matrix .chosen th').textContent(),plan.tiers[0].name);
      const palettes=[];
      for(const [i,tier] of plan.tiers.entries()){
-       await card.locator('select').selectOption({label:tier.name});
+       await card.locator('.tier-choice[data-index="'+i+'"]').click();
+       assert.equal(await card.locator('.tier-choice[aria-pressed=true]').getAttribute('data-index'),String(i));
+       assert.equal(await card.locator('.matrix .chosen th').textContent(),tier.name);
+       assert.deepEqual(await card.locator('.facts dd').allTextContents(),['requirement','earn','breakfast','lounge','upgrade','checkout'].map(key=>tier[key]||'—'));
        assert.equal(await card.locator('.pass text').last().textContent(),tier.name);
        const svg=card.locator('.pass svg');
        assert.notEqual(await svg.getAttribute('data-tier-color'),'fallback',id+' needs a named tier color');
-       palettes.push(await svg.getAttribute('data-palette'));
+       const palette=await svg.getAttribute('data-palette');
+       assert.equal(await card.locator('.tier-choice[data-index="'+i+'"] svg rect').getAttribute('fill'),'#'+palette.split('-')[0]);
+       palettes.push(palette);
      }
      assert.equal(new Set(palettes).size,plan.tiers.length,id+' tier colors are unique');
      await overflow();
@@ -571,7 +605,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await q.fill('Waldorf Astoria');
    assert.equal(await page.locator('#list .program:visible').count(),1);
    await page.locator('#honors > summary').click();
-   await page.locator('#honors select').selectOption({label:'Diamond Reserve'});
+   await page.locator('#honors .tier-choice').filter({hasText:'Diamond Reserve'}).click();
    assert.equal(await page.locator('#honors .pass text').last().textContent(),'Diamond Reserve');
    assert((await page.locator('#honors').innerText()).includes('18,000'));
    await overflow();

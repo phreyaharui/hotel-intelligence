@@ -20,3 +20,14 @@
 }
 
 small.alliance-count{letter-spacing:0;color:#667970}
+
+/* Quiet portfolio previews on collapsed directory cards. */
+.group-preview{display:flex;flex-direction:column;gap:4px;min-width:0;color:#52655d;margin-top:3px}
+.group-preview-label{font-size:11px;letter-spacing:.06em;color:#6b8074;font-weight:500}
+.group-preview-names{display:flex;flex-wrap:wrap;align-items:baseline;gap:5px 7px;font-size:13px;line-height:1.45}
+.group-preview-name{overflow-wrap:anywhere;min-width:0;color:#355849}
+.group-preview-name+.group-preview-name::before{content:"·";color:#aa905a;margin-right:7px}
+.group-preview-more{color:#6d7e75;white-space:nowrap;font-variant-numeric:tabular-nums;font-size:12px}
+.group-expand[open] .group-preview{display:none}
+@media(min-width:761px){.group-expand:not([open])>.group-summary{min-height:204px}}
+@media(max-width:760px){.group-expand:not([open])>.group-summary{min-height:0}.group-preview{margin-top:0}}
