@@ -1,5 +1,30 @@
 # 網站發布與復原
 
+## 接續查核
+
+先看 [PROGRESS.md](../PROGRESS.md) 與目前工作分支。每次只取一個範圍和需要的欄位。以下指令在專案根目錄使用 Node 22 以上執行，離線讀取資料。外部資訊仍需另查原始公告。
+
+| 工作 | 指令 |
+| --- | --- |
+| 列出所有範圍的即時待查數 | `node scripts/review.cjs summary` |
+| 讀取單一範圍，預設列 5 筆 | `node scripts/review.cjs next SCOPE --limit 5` |
+| 依識別碼讀取項目與編號來源 | `node scripts/review.cjs show SCOPE:ID` |
+| 列出下一頁來源或讀取單筆全文 | `show SCOPE:ID --offset 5 --limit 5` 或 `show SCOPE:ID --data` |
+| 登記已查核，保留所用網址 | `node scripts/review.cjs record SCOPE:ID done --source 1` |
+| 記錄疑點與選填複查日 | `node scripts/review.cjs record SCOPE:ID issue --note "兩份公告日期不同" --due YYYY-MM-DD` |
+| 將每週連線異常對回項目 | `node scripts/review.cjs alerts SCOPE` |
+| 重新產生交接表 | `node scripts/review.cjs refresh`，可附單一範圍代碼 |
+
+用進度表中的代碼替換 SCOPE，ID 從 next 取得。日期以台北時間為準。預設略過本月已有整筆查核日的項目，次月重新列出。可用 `--all` 瀏覽全部，或指定 `next SCOPE --round YYYY-MM-DD` 從該日另開一輪，續查時沿用同一天。新一輪只略過自起始日以來用 record 登記過的項目。變動與到期疑點優先。只在已查閱證據後登記 done，部分完成可用 issue 留下待查範圍。疑點若未填複查日會持續列出。
+
+先更新需要修正的站內資料，再用 show 核對來源編號。可重複指定 `--source`，新增來源須先依發布流程存入對應資料。用 `--date YYYY-MM-DD` 可指定實際查核日。指定 `--due` 可提前或延後該項下一次複查，不影響另外要求的全站檢查。record 只寫入 `.github/review/<範圍>.json` 及進度表，網站資料和前台的更新日不會隨之更動。每筆保留最新結果、查核時的內容摘要值與證據網址，歷次變動由 Git 保存。儲存庫公開，請勿填入旅客資料、憑證或私人備註。
+
+登記後的內容或網址變動會回到待查清單。更名或移除項目時，核對舊識別碼、搬移或結清原紀錄，避免遺留無法對應的查核結果。將資料、查核檔及進度表放在同一工作分支。結束一批時，更新進度表上方的交接文字，執行 refresh 和既有發布檢查。preflight 會驗證識別碼、日期、來源及登記格式，在 Actions 寫出最新統計，若表格落後則提示更新。
+
+alerts 只讀取專案根目錄的 `source-review.json`，取自每週 Actions 的 source-review 產物。注意報告日期與輪查批次。連線結果不修改查核日或發布內容。
+
+飯店開幕採用 checked，訂房採用 booking.checked。訂房涵蓋 2027 年有效項目及其他年份已有 booking 的項目。其他年份若要擴大訂房追蹤，請同步調整範圍與測試。篩選可加 `--year 2027` 或 `--status pending`。改名時保留 previousNames 且最早名稱放第一筆。品牌定位、星等或集團沿革的局部日期不套用到整筆品牌。
+
 ## 發布
 
 1. 從最新的 main 建立工作分支。修改資料後執行 `sh scripts/preflight.sh`，需有 Node 22 以上及 Python 3.11 以上。
