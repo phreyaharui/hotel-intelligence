@@ -270,8 +270,10 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await q.fill('Rugari Lodge');
    await expectCount(1);
    assert((await timing.innerText()).includes('2028 年初'));
+   assert.equal(await page.locator('.book-status').innerText(),'2028 尚未開放');
+   assert((await page.locator('.book-note').innerText()).includes('2027 年初開放訂房'));
    await page.locator('.hotel-detail summary').click();
-   assert((await page.locator('.hotel-detail').innerText()).includes('2027 年初開放預訂'));
+   assert((await page.locator('.hotel-detail').innerText()).includes('2028 年初迎賓'));
    await q.fill('Fish Eagle Lagoon');
    await expectCount(1);
    assert.equal(await page.locator('.hotel-card h3').innerText(),'Achikunda Luxury Camp');
