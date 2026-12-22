@@ -518,15 +518,31 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    for(const o of opened)assert(csv.includes(o.row[0])&&csv.includes(o.booking.url));
    for(const o of cohort.filter(h=>h.booking.status!=='open'))assert(!csv.includes('"'+o.row[0]+'"'));
    await page.locator('#bookReset').click();
-   const asia=JSON.parse(readFileSync('data/asia.json','utf8')).filter(o=>!o.outOfScope&&o.booking&&o.row[4]==='2027');
-   await page.locator('#bookCountry').selectOption('asia');
-   assert.equal(await cards.count(),asia.length);
-   for(const state of ['open','closed','pending']){
-     const expected=asia.filter(o=>o.booking.status===state);
-     await page.locator('#bookStates [data-state='+state+']').click();
+   for(const area of ['asia','europe']){
+     const expected=JSON.parse(readFileSync('data/'+area+'.json','utf8')).filter(o=>!o.outOfScope&&o.row[4]==='2027');
+     assert(expected.length>0&&expected.every(o=>o.booking?.checked&&o.booking?.url));
+     await page.locator('#bookCountry').selectOption(area);
      assert.equal(await cards.count(),expected.length);
+     assert.equal(new URL(page.url()).searchParams.get('area'),area);
+     if(area==='europe'){
+       await page.reload({waitUntil:'domcontentloaded'});
+       await cards.first().waitFor();
+       assert.equal(await page.locator('#bookCountry').inputValue(),area);
+       assert.equal(await cards.count(),expected.length);
+       await page.locator('#bookSearch').fill('Brach Roma');
+       assert.equal(await cards.count(),1);
+       await page.locator('#bookSearch').fill('');
+     }
+     for(const state of ['open','closed','pending']){
+       const names=expected.filter(o=>o.booking.status===state).map(o=>o.row[0]).sort();
+       await page.locator('#bookStates [data-state='+state+']').click();
+       const actual=await cards.locator('details').evaluateAll(nodes=>nodes.map(n=>n.dataset.hotel).sort());
+       assert.deepEqual(actual,names);
+     }
+     await page.locator('#bookReset').click();
+     assert.equal(new URL(page.url()).searchParams.has('area'),false);
+     assert.equal(await cards.count(),cohort.length);
    }
-   await page.locator('#bookReset').click();
    await page.locator('#bookCountry').selectOption('韓國');
    await page.locator('#bookYear').selectOption('TBA');
    assert.equal(await cards.count(),data.filter(o=>o.booking&&o.row[1]==='韓國'&&o.row[4]==='TBA').length);

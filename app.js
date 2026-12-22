@@ -2,8 +2,16 @@ const $=id=>document.getElementById(id), groups=[{"key":"taiwan","label":"台灣
 
 // Only reviewed properties have a structured booking entry. Missing data
 // outside the reviewed markets does not establish a reservation status.
-const bookingMarkets=['taiwan','japan','korea','asia'];
-let otherAsia=new Set();
+const bookingMarkets=['taiwan','japan','korea','asia','europe'];
+const bookingAreas=new Map([['asia','其他亞洲'],['europe','歐洲全區']]);
+const areaHotels=new Map();
+function syncBookArea(){
+  if(region!=='booking')return;
+  const target=new URL(location.href),area=$('bookCountry').value;
+  if(area)target.searchParams.set('area',area);
+  else target.searchParams.delete('area');
+  if(target.href!==location.href)history.replaceState(history.state,'',target);
+}
 const bookingStates={all:'全部',open:'已開放',closed:'尚未開放',pending:'待確認'};
 let bookState='all';
 const bookDate=value=>value?value.replaceAll('-','.'):'待確認';
@@ -16,7 +24,7 @@ function bookOpening(o){
   const phase=t.split(' · ')[0].replace(/試營運|換牌/g,'');
   if(/^[上下]半年/.test(phase))return y+' 年'+phase;
   if(/^年(初|中|底)/.test(phase))return y+phase;
-  if(/^(第\s*\d\s*季|\d+\s*月|[春夏秋冬]季)/.test(phase))return y+' 年 '+phase;
+  if(/^(第\s*\d\s*季|\d+\s*月|[春夏秋冬][季初末])/.test(phase))return y+' 年 '+phase;
   return y+' 年';
 }
 function bookLink(b){
@@ -97,7 +105,8 @@ function startBooking(){
   for(const id of ['bookYear','bookCountry','bookSearch','bookFavorites']){
     $(id).addEventListener(id==='bookSearch'?'input':'change',renderBookings);
   }
-  $('bookReset').onclick=()=>{resetBooking();renderBookings()};
+  $('bookCountry').addEventListener('change',syncBookArea);
+  $('bookReset').onclick=()=>{resetBooking();syncBookArea();renderBookings()};
   $('bookExport').onclick=()=>$('export').click();
 }
 function renderBookings(){
@@ -105,7 +114,8 @@ function renderBookings(){
   const normal=s=>s.normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase().replace(/[’'‘]/g,'').replaceAll('臺','台').replaceAll('莊','庄').replace(/[\s()\-－・,，]/g,'');
   const q=normal($('bookSearch').value);
   const country=$('bookCountry').value,year=$('bookYear').value;
-  const base=records.filter(o=>o.booking&&(!country||(country==='asia'?otherAsia.has(o):o.row[1]===country))&&(!year||o.row[4]===year)&&
+  const area=areaHotels.get(country);
+  const base=records.filter(o=>o.booking&&(!country||(area?area.has(o):o.row[1]===country))&&(!year||o.row[4]===year)&&
     (!$('bookFavorites').checked||fav.includes(o.row[0]))&&
     normal([...o.row.slice(0,6),o.adminDivision1,o.formerName,o.booking.localName,o.booking.channel,openingType(o),...(o.previousNames||[]),...(o.searchAliases||[])].join(' ')).includes(q));
   for(const btn of $('bookStates').children){
@@ -137,14 +147,15 @@ async function refreshBookings(ticket){
   try{
     const markets=await Promise.all(bookingMarkets.map(load));
     if(ticket!==seq)return;
-    otherAsia=new Set(markets[bookingMarkets.indexOf('asia')]);
+    for(const key of bookingAreas.keys())areaHotels.set(key,new Set(markets[bookingMarkets.indexOf(key)]));
     const rows=markets.flat();
     records=rows.filter(o=>!o.outOfScope&&o.booking);
     restoreRenamedFavorites(rows);
-    const selectedArea=$('bookCountry').value;
+    const selectedArea=new URLSearchParams(location.search).get('area')||'';
     options('bookCountry',[...new Set(records.map(o=>o.row[1]))].sort(sortCountry),'全部地區');
-    $('bookCountry').add(new Option('其他亞洲','asia'),1);
-    if(selectedArea==='asia')$('bookCountry').value=selectedArea;
+    let position=1;
+    for(const [key,label] of bookingAreas)$('bookCountry').add(new Option(label,key),position++);
+    if([...$('bookCountry').options].some(option=>option.value===selectedArea))$('bookCountry').value=selectedArea;
     const latest=records.map(o=>o.booking.checked).sort().pop();
     $('bookingAsOf').textContent='更新 '+bookDate(latest);
     loading=false;renderBookings();

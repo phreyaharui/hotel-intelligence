@@ -34,7 +34,23 @@
         "https://zia-deutschland.de/fileadmin/zia/ZIA-Publikationen/Fr%C3%BChjahrsgutachten/2025/Fruehjahrsgutachten-2025__1_.pdf#page=155",
         "https://press.fourseasons.com/news-releases/2025/new-four-seasons-in-berlin/?c=t"
       ]
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "柏林四季酒店",
+      "openingLabel": "預計重開",
+      "note": "四季列入 2027 年開幕名錄，原 Hotel de Rome 將整修。新館尚未公布可預訂的房晚。",
+      "url": "https://www.fourseasons.com/newopenings/",
+      "action": "四季新館名錄"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "柏林四季酒店",
+      "Berlin Mitte",
+      "米特區",
+      "羅馬飯店"
+    ]
   },
   {
     "row": [
@@ -53,6 +69,14 @@
       [
         "四季接手公告",
         "https://press.fourseasons.com/news-releases/2025/new-four-seasons-in-gstaad/"
+      ],
+      [
+        "查看四季專案",
+        "https://www.fourseasons.com/gstaad/offers/discover-gstaad-15-off/"
+      ],
+      [
+        "含早住宿方案",
+        "https://www.fourseasons.com/gstaad/offers/bed-and-breakfast/"
       ]
     ],
     "progress": "四季已任命總經理，飯店全面整修後將以四季品牌於 2027 年夏季迎賓。",
@@ -68,7 +92,29 @@
         "https://gstaadconfidential.com/premium/park-gstaad-sold-to-greek-shipowner-george-procopiou",
         "https://latribunedelhotellerie.com/park-gstaad-procopiou-bertarelli-cession/"
       ]
-    }
+    },
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "格施塔德公園四季酒店",
+      "openingLabel": "預計重開",
+      "note": "Discover Gstaad 含每日雙人自助早餐，指定日期享含早房價 85 折。",
+      "url": "https://www.fourseasons.com/gstaad/offers/discover-gstaad-15-off/",
+      "action": "查看四季專案",
+      "channel": "開幕專案",
+      "firstStay": "2027-06-11",
+      "stayThrough": "2028-03-11",
+      "stayLabel": "專案入住起日",
+      "terms": "限指定房晚，含房內迷你吧的無酒精飲料及點心。部分日期不適用，不能與其他優惠併用。"
+    },
+    "bookingStatus": "已開放訂房",
+    "searchAliases": [
+      "格施塔德公園四季酒店",
+      "格斯塔德",
+      "格施塔德",
+      "格斯達",
+      "Discover Gstaad"
+    ]
   },
   {
     "row": [
@@ -174,15 +220,43 @@
         "https://stories.hilton.com/releases/waldorf-astoria-london-admiralty-arch-opens-for-reservations"
       ],
       [
-        "倫敦訂房清單",
-        "https://www.hilton.com/en/locations/united-kingdom/london/?WT.mc_id=zINDA0EMEA1MB2PSH3Paid_ggl4ACBI_Brand_Destination5dkt6MULTIBR7EN8i81487387_121126570_21565493716&f-brandCodes=HI%2CDT%2CQQ%2CHP%2CGI%2CCH%2CPY%2CPE%2CND&gclsrc=aw.ds"
+        "希爾頓倫敦訂房清單",
+        "https://www.hilton.com/en/locations/united-kingdom/london/?displayCurrency=USD"
+      ],
+      [
+        "查看希爾頓房價",
+        "https://www.hilton.com/zh-hant/hotels/lonenwa-waldorf-astoria-london-admiralty-arch/"
+      ],
+      [
+        "希爾頓最新可訂日期",
+        "https://www.hilton.com/en/locations/united-kingdom/london/piccadilly-circus/spa/"
       ]
     ],
     "progress": "希爾頓與 Reuben Brothers 修復海軍拱門，預計 2027 年初以華爾道夫品牌開業。",
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "英格蘭",
-    "bookingStatus": "希爾頓訂房頁列出 2027 年 2 月 1 日起的住宿。"
+    "bookingStatus": "已開放訂房",
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "倫敦海軍拱門華爾道夫酒店",
+      "openingLabel": "預計開幕",
+      "note": "希爾頓最初公告 3 月 1 日起可入住，訂房清單已提前至 2 月 1 日。部分訂房平台較晚才有房價，請優先查詢希爾頓官網。",
+      "url": "https://www.hilton.com/zh-hant/hotels/lonenwa-waldorf-astoria-london-admiralty-arch/",
+      "action": "查看希爾頓房價",
+      "channel": "希爾頓官網",
+      "salesStart": "2026-06-17",
+      "firstStay": "2027-02-01"
+    },
+    "searchAliases": [
+      "倫敦海軍拱門華爾道夫酒店",
+      "海軍部拱門",
+      "海軍部拱門華爾道夫",
+      "特拉法加廣場",
+      "Trafalgar Square",
+      "LONENWA"
+    ]
   },
   {
     "row": [
@@ -201,13 +275,35 @@
       [
         "希爾頓訂房頁",
         "https://www.hilton.com/en/locations/greece/central-corfu-and-diapontia-islands/conrad-hotels/"
+      ],
+      [
+        "查詢科孚島房價",
+        "https://www.hilton.com/en/hotels/cfumoci-conrad-corfu/"
       ]
     ],
     "progress": "度假村位於科孚島南岸，希爾頓公布 136 間客房、套房與別墅的開幕計畫。",
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "愛奧尼亞群島大區",
-    "bookingStatus": "希爾頓開放預訂 2027 年 5 月 15 日起的住宿。"
+    "bookingStatus": "已開放訂房",
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "科孚島康萊德度假村",
+      "openingLabel": "預計開幕",
+      "note": "希爾頓接受 5 月 15 日起的預訂。5 月 15 至 17 日可查到附私人泳池的花園景豪華特大床房。",
+      "url": "https://www.hilton.com/en/hotels/cfumoci-conrad-corfu/",
+      "action": "查詢科孚島房價",
+      "channel": "希爾頓官網",
+      "firstStay": "2027-05-15"
+    },
+    "searchAliases": [
+      "科孚島康萊德度假村",
+      "克基拉",
+      "科孚",
+      "CFUMOCI",
+      "Corfu Greece"
+    ]
   },
   {
     "row": [
@@ -216,18 +312,43 @@
       "倫敦",
       "Auberge",
       "2027",
-      "2 月 1 日",
+      "春季 · 102 間",
       "https://auberge.com/press/cambridge-house-london-now-accepting-reservations/",
       "歷史建築改建"
     ],
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "Auberge 公布倫敦皮卡迪利街 Cambridge House 開幕日期，私人俱樂部另有開放時程。",
+    "links": [
+      [
+        "查詢客房與房價",
+        "https://auberge.com/cambridge-house/"
+      ]
+    ],
+    "progress": "Auberge 於 2026 年 9 月 15 日宣布開放訂房，最新公告預告春季開幕。皮卡迪利街的私人俱樂部預計稍後開放。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "英格蘭",
-    "bookingStatus": "已開放預訂 2027 年 2 月 1 日起的住宿。"
+    "bookingStatus": "已開放訂房",
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "倫敦劍橋府 Cambridge House",
+      "openingLabel": "預計開幕",
+      "note": "Auberge 於 2026 年 9 月 15 日公告，已接受 2027 年 4 月 1 日起的住宿預訂。4 月 3 至 6 日可查到 House Queen 房價。",
+      "url": "https://auberge.com/cambridge-house/",
+      "action": "查詢客房與房價",
+      "channel": "飯店直訂",
+      "firstStay": "2027-04-01",
+      "stayLabel": "公告入住起日"
+    },
+    "searchAliases": [
+      "倫敦劍橋府 Cambridge House",
+      "Mayfair",
+      "Piccadilly",
+      "梅費爾",
+      "皮卡迪利",
+      "劍橋之家"
+    ]
   },
   {
     "row": [
@@ -294,7 +415,22 @@
     "progress": "瑰麗單館頁列出 2027 年開幕，將改建 Via Veneto 上義大利國家勞工銀行的原總部。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "拉吉歐大區"
+    "adminDivision1": "拉吉歐大區",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "羅馬瑰麗酒店",
+      "openingLabel": "預計開幕",
+      "note": "威尼托大道新館預告 2027 年迎賓，尚未公布開賣日及可入住日期。",
+      "url": "https://www.rosewoodhotels.com/en/rome",
+      "action": "瑰麗新館介紹"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "羅馬瑰麗酒店",
+      "Via Veneto",
+      "威尼托大道"
+    ]
   },
   {
     "row": [
@@ -327,7 +463,23 @@
         "https://www.klgates.com/KL-Gates-Advises-Zetland-Capital-Partners-in-Acquisition-of-Minority-Stake-of-The-Grand-Hotel-Imperiale-Resort-Spa-in-Como-3-24-2025",
         "https://press.accor.com/raffles-hotels-amp-resorts-to-debut-an-enchanted-resort-on-the-shores-of-lake-como/?lang=eng"
       ]
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "科莫湖萊佛士酒店",
+      "openingLabel": "預計重開",
+      "note": "莫爾特拉西奧原 Grand Hotel Imperiale 正改建，萊佛士尚未公布新館房價及首個入住日。",
+      "url": "https://www.raffles.com/opening-soon/",
+      "action": "萊佛士開幕名錄"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "科莫湖萊佛士酒店",
+      "科莫湖",
+      "莫爾特拉西奧",
+      "Como"
+    ]
   },
   {
     "row": [
@@ -370,13 +522,22 @@
     ],
     "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "查詢瑰麗房價",
+        "https://www.rosewoodhotels.com/en/blue-palace"
+      ],
+      [
+        "夏季訂房日曆報導",
+        "https://onemileatatime.com/news/rosewood-blue-palace-crete/"
+      ]
+    ],
     "progress": "克里特島原 Blue Palace 改以瑰麗品牌營運，154 間住宿包含客房、套房與獨棟別墅。",
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "克里特大區",
     "formerName": "Blue Palace",
-    "bookingStatus": "瑰麗於 2026 年 12 月 1 日宣布開放預訂 2027 年夏季住宿。",
+    "bookingStatus": "已開放訂房",
     "ownerReview": {
       "continuity": "same",
       "checked": "2026-12-17",
@@ -384,7 +545,28 @@
         "https://phaea.com/wp-content/uploads/2025/02/PHAEA-Sustainability-Report-2023.pdf#page=8",
         "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/rosewood-hotels-and-resorts-embraces-mediterranean-living-with-the/"
       ]
-    }
+    },
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "克里特島藍宮瑰麗度假村",
+      "openingLabel": "預計換牌",
+      "note": "瑰麗於 2026 年 12 月 1 日宣布開放夏季訂房。旅遊媒體查到 7 月 15 日起的房價，首個入住日仍以飯店公告為準。",
+      "url": "https://www.rosewoodhotels.com/en/blue-palace",
+      "action": "查詢瑰麗房價",
+      "channel": "飯店直訂",
+      "stayNote": "2027 年夏季",
+      "stayLabel": "可訂季節",
+      "terms": "客房預訂可洽 bluepalace.reservations@rosewoodhotels.com。"
+    },
+    "searchAliases": [
+      "克里特島藍宮瑰麗度假村",
+      "Crete",
+      "克里特島",
+      "伊羅達",
+      "藍宮",
+      "Blue Palace Elounda"
+    ]
   },
   {
     "row": [
@@ -439,6 +621,24 @@
     "adminDivision1": "布列塔尼大區",
     "previousNames": [
       "La Citadelle Vauban"
+    ],
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "貝勒島沃邦城堡 Emblems Collection",
+      "openingLabel": "預計開幕",
+      "note": "雅高預告年中開幕。堡壘參觀行程與飯店住宿分開受理，尚未確認客房可訂日期。",
+      "url": "https://www.emblemscollection.com/hotel/la-citadelle-vauban/",
+      "action": "雅高新館介紹"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "貝勒島沃邦城堡 Emblems Collection",
+      "Belle Ile",
+      "Le Palais",
+      "貝勒島",
+      "美麗島",
+      "布列塔尼"
     ]
   },
   {
@@ -466,6 +666,10 @@
       [
         "原館與地址",
         "https://guide.michelin.com/en/hotels-stays/serrano/furnirussi-tenuta-8065"
+      ],
+      [
+        "查看房型與洽詢",
+        "https://www.emblemscollection.com/masseria-furnirussi/"
       ]
     ],
     "progress": "原 Furnirussi Tenuta 整修後加入 Emblems Collection。雅高原訂 2026 年中開幕，營運方 AG Hotels 現列 2027 年 3 月。",
@@ -484,7 +688,26 @@
         "https://press.accor.com/emblems-collection-expands-in-italy-with-three-new-properties/?lang=eng",
         "https://forbes.it/eccellenza/furnirussi/"
       ]
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "普利亞 Masseria Furnirussi 莊園",
+      "openingLabel": "預計開幕",
+      "note": "官網可指定房型提出預訂需求，尚未確認加入 Emblems 後的首個可訂房晚。",
+      "url": "https://www.emblemscollection.com/masseria-furnirussi/",
+      "action": "查看房型與洽詢",
+      "terms": "訂房專線為 +39 06 87811803。"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "普利亞 Masseria Furnirussi 莊園",
+      "塞拉諾",
+      "普利亞",
+      "萊切",
+      "Lecce",
+      "Puglia"
+    ]
   },
   {
     "row": [
@@ -511,6 +734,10 @@
       [
         "品牌單館頁",
         "https://www.emblemscollection.com/it/hotel/palazzo-sozzini-malavolti/"
+      ],
+      [
+        "查看客房與洽詢",
+        "https://www.emblemscollection.com/palazzo-sozzini-malavolti/stay/superior-room-one-king-bed/"
       ]
     ],
     "progress": "西恩納的文藝復興宅邸將改建為 38 間客房的飯店。營運方 AG Hotels 列出 3 月，雅高最新計畫則列 2027 年中，確切開幕日尚未確定。",
@@ -519,6 +746,24 @@
     "adminDivision1": "托斯卡尼大區",
     "previousNames": [
       "Palazzo Sozzini Malavolti"
+    ],
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "西恩納 Palazzo Sozzini Malavolti 宮殿酒店",
+      "openingLabel": "暫定開幕",
+      "note": "AG Hotels 列 3 月，雅高預告年中。可向訂房部詢問房型，確切入住日期待確認。",
+      "url": "https://www.emblemscollection.com/palazzo-sozzini-malavolti/stay/superior-room-one-king-bed/",
+      "action": "查看客房與洽詢",
+      "terms": "訂房信箱為 reservations@palazzosozzinimalavolti.com。"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "西恩納 Palazzo Sozzini Malavolti 宮殿酒店",
+      "西恩納",
+      "錫耶納",
+      "托斯卡尼",
+      "Toscana"
     ]
   },
   {
@@ -568,7 +813,24 @@
         "https://press.accor.com/emblems-collection-expands-in-italy-with-three-new-properties/?lang=eng",
         "https://www.aggroupitaly.it/news-press/https-en-ilsole24ore-com-art-for-ag-group-doubling-turnover-through-integrated-strategy-ai97nhz"
       ]
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "佩魯賈 Relais San Clemente 莊園",
+      "openingLabel": "暫定重開",
+      "note": "營運方以 3 月為重開目標。官網可提出住宿需求，尚未確認翻修後的可訂日期。",
+      "url": "https://www.emblemscollection.com/relais-san-clemente/",
+      "action": "查看房型與洽詢",
+      "terms": "可致電 +39 06 87811803 詢問入住安排。"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "佩魯賈 Relais San Clemente 莊園",
+      "佩魯賈",
+      "佩魯吉亞",
+      "翁布里亞"
+    ]
   },
   {
     "row": [
@@ -745,7 +1007,26 @@
     "progress": "Belmond 的 2027 年計畫列明牛津郡莊園整修後將於夏末重新迎賓。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "英格蘭"
+    "adminDivision1": "英格蘭",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "牛津郡貝爾蒙四季莊園",
+      "openingLabel": "預計重開",
+      "note": "莊園因整修暫停營業，Belmond 預告 2027 年夏末重開。住宿和餐廳的預約時程須分別確認。",
+      "url": "https://www.belmond.com/en/hotels/europe/uk/le-manoir-aux-quat-saisons-oxfordshire",
+      "action": "查看莊園公告"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "牛津郡 Belmond 四季莊園",
+      "牛津郡",
+      "牛津",
+      "牛津四季莊園",
+      "Le Manoir aux Quat Saisons",
+      "Raymond Blanc",
+      "牛津郡貝爾蒙四季莊園"
+    ]
   },
   {
     "row": [
@@ -764,6 +1045,14 @@
       [
         "接手及整修公告",
         "https://press.mandarinoriental.com/mandarin-oriental-announces-its-first-mountain-resort-in-cortina-italy/?lang=eng"
+      ],
+      [
+        "查看訂房通知",
+        "https://www.mandarinoriental.com/de/cortina/cristallo/contact-us"
+      ],
+      [
+        "飯店英文官網",
+        "https://www.mandarinoriental.com/en/cortina/cristallo"
       ]
     ],
     "progress": "文華東方已任命總經理，接手整修歷史飯店 Hotel Cristallo，目標於 2027 年重新開業。",
@@ -778,7 +1067,25 @@
         "https://www.hvs.com/article/9479-in-focus-cortina-dampezzo-italy",
         "https://press.mandarinoriental.com/mandarin-oriental-announces-its-first-mountain-resort-in-cortina-italy/?lang=eng"
       ]
-    }
+    },
+    "booking": {
+      "status": "closed",
+      "checked": "2026-12-22",
+      "localName": "科爾蒂納水晶文華東方酒店",
+      "openingLabel": "預計重開",
+      "note": "文華東方預告 2027 年初開始受理訂房，可先登記接收通知。飯店尚未公布確切開賣日與重開日。",
+      "url": "https://www.mandarinoriental.com/de/cortina/cristallo/contact-us",
+      "action": "查看訂房聯絡方式",
+      "terms": "訂房部信箱為 mocor-reservations@mohg.com。"
+    },
+    "bookingStatus": "尚未開放訂房",
+    "searchAliases": [
+      "科爾蒂納水晶文華東方酒店",
+      "科爾蒂納",
+      "柯提納",
+      "多洛米蒂",
+      "Cortina d’Ampezzo"
+    ]
   },
   {
     "row": [
@@ -797,12 +1104,35 @@
       [
         "六善開幕名單",
         "https://www.sixsenses.com/en/corporate/media-center/press-releases/2026/new-openings-in-2027/"
+      ],
+      [
+        "查看六善新館",
+        "https://www.sixsenses.com/en/new-openings/quexigal-palace"
       ]
     ],
     "progress": "IHG 確認 2027 年春季開幕。61 間客房分布於 16 世紀西班牙王室莊園主宮與附屬建築。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "卡斯提亞-雷昂自治區"
+    "adminDivision1": "卡斯提亞-雷昂自治區",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "克西加爾宮六善酒店",
+      "openingLabel": "預計開幕",
+      "note": "西班牙王室莊園預計春季開幕，可向六善訂房部洽詢。首個能預訂的房晚仍待確認。",
+      "url": "https://www.sixsenses.com/en/new-openings/quexigal-palace",
+      "action": "查看六善新館",
+      "terms": "訂房信箱為 reservations-quexigal@sixsenses.com。"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "克西加爾宮六善酒店",
+      "塞夫雷羅斯",
+      "馬德里近郊",
+      "Ávila",
+      "阿維拉",
+      "奎希加爾宮"
+    ]
   },
   {
     "row": [
@@ -839,7 +1169,23 @@
         "https://www.seventides.com/blog/seven-tides-celebrates-two-decades-of-quality-real-estate-development/amp/",
         "https://media.minorhotels.com/en-GLO/272679-minor-hotels-to-bring-minor-reserve-collection-to-the-uk-with-reimagining-of-london-s-iconic-dukes/"
       ]
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "倫敦杜克斯酒店 Minor Reserve Collection",
+      "openingLabel": "預計換牌",
+      "note": "聖詹姆士區原 Dukes London 整修後將加入 Minor Reserve Collection。尚未確認新品牌開始接待的日期。",
+      "url": "https://www.minorhotels.com/en/upcoming-openings/dukes-london-minor-reserve-collection",
+      "action": "查看換牌計畫"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "倫敦杜克斯酒店 Minor Reserve Collection",
+      "公爵酒店",
+      "St James",
+      "聖詹姆士"
+    ]
   },
   {
     "row": [
@@ -876,9 +1222,23 @@
       "維內托",
       "羅萊夏朵",
       "Relais & Chateaux",
-      "Relais and Chateaux"
+      "Relais and Chateaux",
+      "威尼托 Villa Emo 別墅",
+      "埃莫別墅",
+      "范佐洛",
+      "帕拉迪奧"
     ],
-    "alliance": "Relais & Châteaux"
+    "alliance": "Relais & Châteaux",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "威尼托 Villa Emo 別墅",
+      "openingLabel": "預計開幕",
+      "note": "聯盟預告 5 月開放住宿。別墅參觀仍可安排，客房的入住日期待飯店公布。",
+      "url": "https://www.relaischateaux.com/us/about/press-room/relais-and-chateaux-welcomes-16-new-members/",
+      "action": "查看羅萊夏朵公告"
+    },
+    "bookingStatus": "訂房狀態待確認"
   },
   {
     "row": [
@@ -910,14 +1270,27 @@
       "阿爾薩斯",
       "羅萊夏朵",
       "Relais & Chateaux",
-      "Relais and Chateaux"
+      "Relais and Chateaux",
+      "科爾馬 Villa Cose 酒店",
+      "柯爾瑪",
+      "科瑪"
     ],
     "alliance": "Relais & Châteaux",
     "scopeReview": {
       "basis": "five-star",
       "source": "https://magazine.villacose.com/fr/a-propos/",
       "checked": "2026-12-17"
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "科爾馬 Villa Cose 酒店",
+      "openingLabel": "預計開幕",
+      "note": "預告春季開幕，接待年滿 15 歲的旅客。聯盟公布參考房價，尚未確認可訂房晚。",
+      "url": "https://www.relaischateaux.com/us/about/press-room/relais-and-chateaux-welcomes-16-new-members/",
+      "action": "查看羅萊夏朵公告"
+    },
+    "bookingStatus": "訂房狀態待確認"
   },
   {
     "row": [
@@ -949,9 +1322,23 @@
       "多爾多涅河",
       "羅萊夏朵",
       "Relais & Chateaux",
-      "Relais and Chateaux"
+      "Relais and Chateaux",
+      "波爾多格里薩克城堡飯店",
+      "格里薩克城堡",
+      "普里尼亞克",
+      "Bordeaux"
     ],
-    "alliance": "Relais & Châteaux"
+    "alliance": "Relais & Châteaux",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "波爾多格里薩克城堡飯店",
+      "openingLabel": "預計開幕",
+      "note": "莊園預計 6 月迎賓。新飯店的 36 間客房分布於主堡和莊園聚落，實際可訂日期仍待公布。",
+      "url": "https://chateaudegrissac.com/",
+      "action": "查看莊園官網"
+    },
+    "bookingStatus": "訂房狀態待確認"
   },
   {
     "row": [
@@ -974,6 +1361,10 @@
       [
         "九間套房",
         "https://wielewaal.com/boutique-hotel"
+      ],
+      [
+        "莊園預約時程",
+        "https://www.bcbgmagazine.nl/restaurant/restaurant/24062/exclusief-jan-sobecki-onthult-drie-gastronomische-concepten-in-landhuis-de-wielewaal"
       ]
     ],
     "progress": "聯盟預告 2027 年 3 月開幕，莊園官網與聯盟名錄均列 9 間套房。",
@@ -987,9 +1378,29 @@
       "Eindhoven",
       "羅萊夏朵",
       "Relais & Chateaux",
-      "Relais and Chateaux"
+      "Relais and Chateaux",
+      "恩荷芬 De Wielewaal 莊園",
+      "恩荷芬",
+      "恩德霍芬",
+      "飛利浦莊園",
+      "德維勒瓦爾",
+      "Arboretum",
+      "Illume"
     ],
-    "alliance": "Relais & Châteaux"
+    "alliance": "Relais & Châteaux",
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "恩荷芬 De Wielewaal 莊園",
+      "openingLabel": "預計開幕",
+      "note": "3 月 2 至 4 日可訂 Zilverlinde Suite。若向莊園預訂週三至週六的住宿，且提前超過半年，須搭配指定餐廳晚餐。",
+      "url": "https://wielewaal.com/boutique-hotel",
+      "action": "預訂莊園套房",
+      "channel": "飯店及訂房平台",
+      "terms": "可搭配 Arboretum 或 Illume 晚餐。若想單訂住宿，請直接向莊園洽詢。各平台的專案條件可能不同。",
+      "sampleStay": "2027-03-02"
+    },
+    "bookingStatus": "已開放訂房"
   },
   {
     "row": [
@@ -1024,7 +1435,11 @@
       "Alfama",
       "璞富騰",
       "Preferred Hotels and Resorts",
-      "LVX Collection"
+      "LVX Collection",
+      "里斯本奧索里奧酒店",
+      "奧索里歐",
+      "Lisboa",
+      "Lisbon"
     ],
     "alliance": "Preferred Hotels & Resorts",
     "allianceCollection": "L.V.X. Collection",
@@ -1032,7 +1447,18 @@
       "basis": "luxury",
       "source": "https://www.theosorio.com/en/",
       "checked": "2026-12-17"
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "里斯本奧索里奧酒店",
+      "openingLabel": "預計開幕",
+      "note": "官網可填寫入住、退房日期與人數，送出後由飯店回覆。春季開幕後的房型與可訂日期仍待確認。",
+      "url": "https://www.theosorio.com/en/",
+      "action": "向飯店洽詢住宿",
+      "terms": "訂房部信箱為 reservations@theosorio.com。"
+    },
+    "bookingStatus": "訂房狀態待確認"
   },
   {
     "row": [
@@ -1055,6 +1481,14 @@
       [
         "飯店官網",
         "https://www.minorhotels.com/en/destinations/slovenia/portoroz/hotel-palace-portoroz-minor-reserve-collection"
+      ],
+      [
+        "官網預付方案",
+        "https://www.anantara.com/en/hotel-palace-portoroz-minor-reserve-collection/offers/advance-purchase"
+      ],
+      [
+        "官網彈性方案",
+        "https://www.anantara.com/en/hotel-palace-portoroz/offers/best-flexible-rate"
       ]
     ],
     "progress": "原凱賓斯基宮殿飯店整修後加入 Minor Reserve Collection，斯洛維尼亞旅遊局也公布了春季重開計畫。",
@@ -1069,7 +1503,29 @@
         "https://mkgroup.rs/en/vesti/mk-group-brings-prestigious-global-brand-minor-hotels-to-croatia-and-slovenia/",
         "https://www.slovenia.info/en/press-centre/news-of-the-tourism-press-agency/41313-hotel-palace-portoroz-to-become-the-world-s-first-minor-reserve-collection-property"
       ]
-    }
+    },
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "波爾托羅日宮殿飯店",
+      "openingLabel": "預計換牌",
+      "note": "官網已列出預付與彈性方案。Booking.com 以新館名提供 5 月 1 至 3 日雙人房價，重開首日仍待確認。",
+      "url": "https://www.minorhotels.com/en/destinations/slovenia/portoroz/hotel-palace-portoroz-minor-reserve-collection",
+      "action": "查看官方房價",
+      "channel": "飯店及訂房平台",
+      "sampleStay": "2027-05-01",
+      "terms": "官網預付方案標示不可退款，另列訂房後 24 小時內可取消。不同管道的取消期限請依各自的訂房條款確認。"
+    },
+    "bookingStatus": "已開放訂房",
+    "searchAliases": [
+      "波爾托羅日宮殿飯店",
+      "波爾托羅茲",
+      "波托羅茲",
+      "波爾托羅日",
+      "Portoroz",
+      "Obala 45",
+      "Hotel Palace Portoroz"
+    ]
   },
   {
     "row": [
@@ -1092,6 +1548,14 @@
       [
         "原館與換牌規劃",
         "https://www.slovenia.info/en/press-centre/news-of-the-tourism-press-agency/36862-portoroz-s-hotel-palace-to-be-managed-by-minor-hotels"
+      ],
+      [
+        "GHA DISCOVERY 可選日期",
+        "https://www.ghadiscovery.com/anantara/anantara-adriatic-istria-resort"
+      ],
+      [
+        "官網預付方案",
+        "https://www.anantara.com/en/adriatic-istria-resort/offers/advance-purchase"
       ]
     ],
     "progress": "既有度假村整修後將以安納塔拉品牌重新迎賓，成為品牌在克羅埃西亞的首座度假村。",
@@ -1106,7 +1570,29 @@
         "https://mkgroup.rs/en/vesti/mk-group-brings-prestigious-global-brand-minor-hotels-to-croatia-and-slovenia/",
         "https://www.slovenia.info/en/press-centre/news-of-the-tourism-press-agency/36862-portoroz-s-hotel-palace-to-be-managed-by-minor-hotels"
       ]
-    }
+    },
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "伊斯特拉亞得里亞海安納塔拉度假村",
+      "openingLabel": "預計換牌",
+      "note": "Booking.com 可查到 4 月 10 至 12 日雙人房價，GHA DISCOVERY 則提示 4 月 15 日起再查。兩個管道的日期不同。",
+      "url": "https://www.minorhotels.com/en/destinations/croatia/umag/anantara-adriatic-istria-resort",
+      "action": "查詢安納塔拉房價",
+      "channel": "飯店及訂房平台",
+      "sampleStay": "2027-04-10",
+      "terms": "4 月 10 日是查到房價的入住範例。若安排 4 月上旬入住，建議付款前向飯店確認整修進度和接待日期。"
+    },
+    "bookingStatus": "已開放訂房",
+    "searchAliases": [
+      "伊斯特拉亞得里亞海安納塔拉度假村",
+      "伊斯特拉",
+      "薩武德里亞",
+      "Savudrija",
+      "Umag",
+      "烏馬格",
+      "Alberi 300 A"
+    ]
   },
   {
     "row": [
@@ -1142,7 +1628,11 @@
       "Jacques Garcia",
       "羅萊夏朵",
       "Relais & Chateaux",
-      "Relais and Chateaux"
+      "Relais and Chateaux",
+      "羅亞爾河畔 Hautes Roches 石窟酒店",
+      "羅什科爾邦",
+      "羅亞爾河谷",
+      "Loire"
     ],
     "alliance": "Relais & Châteaux",
     "formerName": "Les Hautes Roches",
@@ -1154,7 +1644,17 @@
         "https://www.pappers.fr/entreprise/hautes-roches-pavillon-des-vues-100106137",
         "https://www.relaischateaux.com/us/about/press-room/relais-and-chateaux-welcomes-16-new-members/"
       ]
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "羅亞爾河畔 Hautes Roches 石窟酒店",
+      "openingLabel": "預計重開",
+      "note": "新業主預計 9 月重開，接待年滿 14 歲的旅客。新館房價和可入住日期仍待確認。",
+      "url": "https://www.relaischateaux.com/us/about/press-room/relais-and-chateaux-welcomes-16-new-members/",
+      "action": "查看羅萊夏朵公告"
+    },
+    "bookingStatus": "訂房狀態待確認"
   },
   {
     "row": [
@@ -1181,6 +1681,18 @@
       [
         "開幕報導",
         "https://www.euronews.com/2026/11/20/new-hotels-in-europe-in-2027-the-most-anticipated-openings-and-reopenings"
+      ],
+      [
+        "飯店住宿須知",
+        "https://theromeocollection.com/massa-lubrense/en/faq/"
+      ],
+      [
+        "客房專案",
+        "https://theromeocollection.com/massa-lubrense/en/exclusive-offers/"
+      ],
+      [
+        "Booking.com 房型與房價",
+        "https://www.booking.com/hotel/it/romeo-massa-lubrense.html"
       ]
     ],
     "progress": "規劃 63 間客房與套房。旅遊媒體報導 2027 年 5 月 1 日迎賓，餐廳與水療中心也預告同日開放。",
@@ -1191,8 +1703,25 @@
       "ROMEO Collection",
       "索倫托半島",
       "索倫托",
-      "Sorrento"
-    ]
+      "Sorrento",
+      "索倫托半島 ROMEO Massa Lubrense 酒店",
+      "馬薩盧布倫塞",
+      "Massa Lubrense",
+      "羅密歐"
+    ],
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "索倫托半島 ROMEO Massa Lubrense 酒店",
+      "openingLabel": "預告開幕",
+      "note": "5 月 1 至 3 日可訂附陽台的海景豪華雙人房，另有海景套房。飯店接待年滿 8 歲的旅客。",
+      "url": "https://www.booking.com/hotel/it/romeo-massa-lubrense.html",
+      "action": "查看平台房價",
+      "terms": "以 2 位成人入住 1 間房查詢，可選含早餐方案。訂房部信箱為 reservations.ml@theromeocollection.com。",
+      "channel": "Booking.com",
+      "sampleStay": "2027-05-01"
+    },
+    "bookingStatus": "已開放訂房"
   },
   {
     "row": [
@@ -1215,6 +1744,10 @@
       [
         "別墅與會員俱樂部",
         "https://www.aethos.com/it/destinations/lisbon"
+      ],
+      [
+        "里斯本館官方聯絡方式",
+        "https://www.aethos.com/legal/fraud-prevention"
       ]
     ],
     "progress": "Aethos 預告 2027 年 6 月開幕，確切日期尚未公布。",
@@ -1225,13 +1758,27 @@
       "Villa Helena",
       "Estefânia",
       "Estefania",
-      "里斯本別墅"
+      "里斯本別墅",
+      "里斯本 Aethos 酒店",
+      "Lisboa",
+      "Lisbon"
     ],
     "scopeReview": {
       "basis": "five-star",
       "source": "https://www.aethos.com/it/destinations/lisbon",
       "checked": "2026-12-17"
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "里斯本 Aethos 酒店",
+      "openingLabel": "預計開幕",
+      "note": "官網預告 6 月開幕。訂房平台連 1 月都列出房價，且多個房型價格相同。實際接待日期與房價仍待館方確認。",
+      "url": "https://www.aethos.com/destinations/lisbon",
+      "action": "查看里斯本新館",
+      "terms": "可向里斯本館訂房部洽詢，信箱為 reservations.lisbon@aethos.com。"
+    },
+    "bookingStatus": "訂房狀態待確認"
   },
   {
     "row": [
@@ -1246,7 +1793,16 @@
     ],
     "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "開幕日期報導",
+        "https://www.hotelflock.com/news/cheval-blanc-pitrizza-sardinia-summer-2027-64-keys-dior-spa-private-pool-villas"
+      ],
+      [
+        "7 月入住日期報導",
+        "https://www.travelextra.ie/hotel-pitrizza-to-rebrand-as-cheval-blanc-in-summer-2027/"
+      ]
+    ],
     "progress": "白馬莊園官網列明薩丁尼亞島 Pitrizza 館將於 2027 年夏季迎賓，距 Porto Cervo 約五公里。",
     "risk": "",
     "checked": "2026-12-16",
@@ -1259,7 +1815,26 @@
         "https://www.jll.com/en-uk/newsroom/jll-has-supported-qatar-investment-authority-qia-on-the-rebran",
         "https://www.consorziocostasmeralda.com/accordo-tra-smeralda-holding-e-lvmh-per-la-gestione-degli-hotel-pitrizza-e-romazzino/"
       ]
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "薩丁尼亞島 Pitrizza 白馬莊園",
+      "openingLabel": "預計換牌",
+      "note": "媒體報導 7 月 1 日起可入住。官網僅預告夏季開幕，查詢 2 位成人入住 1 間房時，6 至 9 月均未見可選日期。",
+      "url": "https://www.chevalblanc.com/en/maison/pitrizza/",
+      "action": "查看白馬莊園官網"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "薩丁尼亞島 Pitrizza 白馬莊園",
+      "薩丁島",
+      "薩丁尼亞",
+      "翡翠海岸",
+      "切爾沃港",
+      "Sardinia",
+      "Costa Smeralda"
+    ]
   },
   {
     "row": [
@@ -1357,7 +1932,25 @@
     "progress": "Rocco Forte 與 Capri Group 將那不勒斯的 Palazzo Caravita di Sirignano 改建為五星級飯店。集團年度報告維持 2027 年目標。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "坎帕尼亞大區"
+    "adminDivision1": "坎帕尼亞大區",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "拿坡里 Palazzo Sirignano 酒店",
+      "openingLabel": "預計開幕",
+      "note": "Rocco Forte 已公布那不勒斯新館計畫，尚未確認開放訂房日與首個可入住日期。",
+      "url": "https://press.roccofortehotels.com/rocco-forte-hotels-and-capri-group-sign-a-management-agreement-for-palazzo-sirignano-in-naples/?lang=en",
+      "action": "查看品牌公告"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "拿坡里 Palazzo Sirignano 酒店",
+      "拿坡里",
+      "那不勒斯",
+      "Naples",
+      "Napoli",
+      "Palazzo Caravita di Sirignano"
+    ]
   },
   {
     "row": [
@@ -1418,7 +2011,24 @@
         "https://prodea.gr/strapi/uploads/Prodea_INVEL_Press_Release_Cortina_ef528d0f24.pdf#page=1",
         "https://press.accor.com/accor-invel-real-estate-and-prodea-investments-announce-the-signing-of-hotel-bellevue-cortina-dampezzo-emblems-collection/?lang=eng"
       ]
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "科爾蒂納 Bellevue 酒店",
+      "openingLabel": "預計重開",
+      "note": "Emblems 官網已將重開年份改為 2027 年。原 Bellevue 館名下的房況無法確認新館入住日。",
+      "url": "https://www.emblemscollection.com/hotel/hotel-bellevue/",
+      "action": "查看雅高新館"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "科爾蒂納 Bellevue 酒店",
+      "多洛米蒂",
+      "柯提納",
+      "科爾蒂納",
+      "貝爾維尤"
+    ]
   },
   {
     "row": [
@@ -1493,12 +2103,33 @@
       [
         "六善開幕公告",
         "https://www.sixsenses.com/en/corporate/media-center/press-releases/2026/new-openings-in-2027/"
+      ],
+      [
+        "查看六善新館",
+        "https://www.sixsenses.com/en/new-openings/milan"
       ]
     ],
     "progress": "IHG 在 2026 年 12 月公布米蘭館開幕季節與房數，飯店位於 Brera 街區。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "倫巴底大區"
+    "adminDivision1": "倫巴底大區",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "米蘭六善酒店",
+      "openingLabel": "預計開幕",
+      "note": "布雷拉區新館預計夏季開幕，六善已提供訂房部聯絡方式，尚未公布可訂房晚。",
+      "url": "https://www.sixsenses.com/en/new-openings/milan",
+      "action": "查看六善新館",
+      "terms": "訂房信箱為 reservations-milan@sixsenses.com。"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "米蘭六善酒店",
+      "布雷拉",
+      "Brera",
+      "Milano"
+    ]
   },
   {
     "row": [
@@ -1517,7 +2148,24 @@
     "progress": "Maybourne 公布巴黎聖日耳曼德佩新館預計於 2027 年開幕，規劃 50 間套房及 51 間客房。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "法蘭西島大區"
+    "adminDivision1": "法蘭西島大區",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "巴黎聖日耳曼 Maybourne 酒店",
+      "openingLabel": "預計開幕",
+      "note": "品牌預告左岸新館於 2027 年迎賓，巴黎館的首個入住日及房價待確認。",
+      "url": "https://www.maybourne.com/en/about-us/press-releases/the-maybourne-saint-germain",
+      "action": "查看 Maybourne 公告"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "巴黎聖日耳曼 Maybourne 酒店",
+      "聖哲曼",
+      "巴黎左岸",
+      "Saint-Germain-des-Prés",
+      "梅伯恩"
+    ]
   },
   {
     "row": [
@@ -1572,11 +2220,39 @@
       [
         "雅高 2027 年開幕計畫",
         "https://press.accor.com/the-world-awaits-accor-unveils-some-of-its-most-notable-2027-hotel-openings/?lang=eng"
+      ],
+      [
+        "查詢 Delano 房價",
+        "https://delanohotels.com/london/"
+      ],
+      [
+        "訂房平台房型",
+        "https://www.booking.com/hotel/gb/delano-london.html"
       ]
     ],
     "progress": "雅高品牌頁改列 2027 年初，倫敦首間 Delano 鄰近肯辛頓花園，規劃 67 間客房與套房。",
     "risk": "",
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "倫敦 Delano 酒店",
+      "openingLabel": "預計開幕",
+      "note": "Booking.com 可查到 1 月 5 至 7 日的庭院景豪華特大床房，官網另有 3 月 15 至 17 日的 Interior Room 房價。",
+      "url": "https://delanohotels.com/london/",
+      "action": "查詢 Delano 房價",
+      "channel": "飯店及訂房平台",
+      "sampleStay": "2027-01-05",
+      "terms": "兩次均以 2 位成人入住 1 間房查詢。1 月 5 日為平台有房價的日期，實際開幕日仍待公布。"
+    },
+    "bookingStatus": "已開放訂房",
+    "searchAliases": [
+      "倫敦 Delano 酒店",
+      "倫敦德拉諾",
+      "海德公園",
+      "Hyde Park",
+      "Kensington Gardens"
+    ]
   },
   {
     "row": [
@@ -1596,6 +2272,22 @@
       [
         "原址與改裝計畫",
         "https://marriott.pressarea.com/en/news/11062026/st.-regis-hotels-resorts-prepares-for-its-highly-anticipated-mayfair-debut-with-the-opening-of-the-st.-regis-london"
+      ],
+      [
+        "查詢萬豪房價",
+        "https://www.marriott.com/en-gb/hotels/lonxr-the-st-regis-london/overview/"
+      ],
+      [
+        "萬豪連住專案",
+        "https://www.marriott.com/en-gb/offers/stay-longer-on-us-off-251918/lonxr-the-st-regis-london"
+      ],
+      [
+        "Booking.com 房型與房價",
+        "https://www.booking.com/hotel/gb/the-st-regis-london.html"
+      ],
+      [
+        "倫敦瑞吉開放訂房報導",
+        "https://travellingforbusiness.co.uk/news/st-regis-london-sets-march-2027-opening-after-years-of-delays/"
       ]
     ],
     "progress": "萬豪原訂 2026 年秋季開幕，倫敦新館名錄已改列 2027 年 3 月。原 The Westbury 翻修後規劃 193 間客房，含 66 間套房。",
@@ -1609,7 +2301,28 @@
         "https://assets.publishing.service.gov.uk/media/60251e27e90e0705566713b9/Mr_A_Williams_v_The_Westbury_Hotel_Limited_-_Judgment.pdf#page=4",
         "https://briggsandforrester.co.uk/briggs-forrester-living-undertaking-works-to-luxury-5-westbury-mayfair-hotel-london/"
       ]
-    }
+    },
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "倫敦瑞吉酒店",
+      "openingLabel": "預計換牌",
+      "note": "3 月 16 至 18 日可訂豪華特大床房。訂房頁的中文館名可能仍顯示舊稱 The Westbury，請核對地址 37 Conduit Street。",
+      "url": "https://www.booking.com/hotel/gb/the-st-regis-london.html",
+      "action": "查看平台房價",
+      "channel": "Booking.com",
+      "sampleStay": "2027-03-16",
+      "terms": "以 2 位成人入住 1 間房查詢。4 月 12 至 14 日也可選 St. Regis 套房。萬豪官網與平台的可售房型可能不同。"
+    },
+    "bookingStatus": "已開放訂房",
+    "searchAliases": [
+      "倫敦瑞吉酒店",
+      "LONXR",
+      "Mayfair",
+      "梅費爾",
+      "S6058",
+      "Conduit Street"
+    ]
   },
   {
     "row": [
@@ -1628,7 +2341,25 @@
     "links": [],
     "progress": "Oetker Hotels 將於原址重建飯店，規劃 78 間附露台或庭院的客房與套房。",
     "risk": "",
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "聖特羅佩 Le Mas Bellevue 酒店",
+      "openingLabel": "預計重開",
+      "note": "官網已提供電子郵件預訂管道。6 月為開幕計畫，尚未確認哪些日期已接受訂房。",
+      "url": "https://www.oetkerhotels.com/hotels/le-mas-bellevue-saint-tropez/",
+      "action": "洽詢住宿",
+      "terms": "可透過 reservations.mbv@oetkerhotels.com 詢問房價和日期，訂房須由館方確認。"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "聖特羅佩 Le Mas Bellevue 酒店",
+      "蔚藍海岸",
+      "聖特羅佩",
+      "聖托佩",
+      "Oetker Collection"
+    ]
   },
   {
     "row": [
@@ -1671,13 +2402,27 @@
       "Monte-Carlo One – Hotels & Residences",
       "摩納哥",
       "庫爾舍維勒",
-      "Herzog & de Meuron"
+      "Herzog & de Meuron",
+      "庫爾舍維勒 Monte-Carlo One 酒店",
+      "庫爾雪維勒",
+      "阿爾卑斯山",
+      "Jardin Alpin"
     ],
     "scopeReview": {
       "basis": "five-star",
       "source": "https://www.montecarlosbm-corporate.com/brands/hotels/",
       "checked": "2026-12-17"
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "庫爾舍維勒 Monte-Carlo One 酒店",
+      "openingLabel": "預計重開",
+      "note": "新館位於 Courchevel 1850 的 Jardin Alpin，預計年底開幕。滑雪季首批住宿日期待公布。",
+      "url": "https://www.montecarlosbm-corporate.com/brands/hotels/",
+      "action": "集團飯店名錄"
+    },
+    "bookingStatus": "訂房狀態待確認"
   },
   {
     "row": [
@@ -1705,6 +2450,10 @@
       [
         "收購公告",
         "https://www.kempinski.com/en/press-room/kempinski-group-announces-the-acquisition-of-augustine-hotel-prague"
+      ],
+      [
+        "飯店重開與訂房公告",
+        "https://www.augustinehotelprague.com/en/restaurants-bars/augustine-restaurant"
       ]
     ],
     "progress": "凱賓斯基已收購 Augustine。原館曾加入萬豪豪華精選，預計自 2027 年 1 月 3 日起停業整修，於春季重新開幕。",
@@ -1721,7 +2470,27 @@
         "https://www.kempinski.com/en/press-room/kempinski-group-announces-the-acquisition-of-augustine-hotel-prague",
         "https://www.augustinehotelprague.com/en"
       ]
-    }
+    },
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "布拉格奧古斯丁凱賓斯基酒店",
+      "openingLabel": "預計重開",
+      "note": "原館自 1 月 3 日起閉館整修。館方已接受 5 月 1 日起的住宿預訂，訂房頁可能仍顯示 Augustine Hotel, Prague。",
+      "url": "https://www.augustinehotelprague.com/en",
+      "action": "查詢飯店房價",
+      "channel": "飯店直訂",
+      "firstStay": "2027-05-01",
+      "stayLabel": "公告入住起日"
+    },
+    "bookingStatus": "已開放訂房",
+    "searchAliases": [
+      "布拉格奧古斯丁凱賓斯基酒店",
+      "奧古斯丁",
+      "奧古斯汀",
+      "Letenska",
+      "Augustine Hotel Prague"
+    ]
   },
   {
     "row": [
@@ -2043,7 +2812,7 @@
     ],
     "adminDivision1": "格勞賓登州",
     "formerName": "Waldhaus Flims Wellness Resort & Spa",
-    "bookingStatus": "希爾頓官網尚未開放預訂。",
+    "bookingStatus": "尚未開放訂房",
     "ownerReview": {
       "continuity": "changed",
       "checked": "2026-12-17",
@@ -2051,7 +2820,22 @@
         "https://www.schweizerhof-flims.ch/fileadmin/user_upload/PDFs/Hotel_Allgemein/Congedi-Laax-Winter-web-Doppelseiten-Wi-2024-25.pdf#page=12",
         "https://waldhaus-flims.ch/"
       ]
-    }
+    },
+    "booking": {
+      "status": "closed",
+      "checked": "2026-12-22",
+      "localName": "弗利姆斯 Waldhaus 大度假酒店",
+      "openingLabel": "預計重開",
+      "note": "希爾頓預告 5 月開幕，官網明列目前尚未接受訂房。",
+      "url": "https://www.hilton.com/en/hotels/zrhwfqq-waldhaus-flims-grand-resort-and-spa/hotel-location/",
+      "action": "查看希爾頓公告"
+    },
+    "searchAliases": [
+      "弗利姆斯 Waldhaus 大度假酒店",
+      "弗利姆斯",
+      "佛利姆斯",
+      "ZRHWFQQ"
+    ]
   },
   {
     "official": true,
@@ -2131,7 +2915,25 @@
       "https://www.anantara.com/en/royal-vila-vicosa-resort",
       "歷史建築改建"
     ],
-    "adminDivision1": "埃武拉區"
+    "adminDivision1": "埃武拉區",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "維拉維索薩皇家安納塔拉度假村",
+      "openingLabel": "預計開幕",
+      "note": "阿連特茹修道院改建案預告 2027 年迎賓。住宿與住宅分開計算，度假村房價待公布。",
+      "url": "https://www.anantara.com/en/royal-vila-vicosa-resort",
+      "action": "安納塔拉新館介紹"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "維拉維索薩皇家安納塔拉度假村",
+      "維拉維索薩",
+      "維索薩",
+      "Vila Vicosa",
+      "阿連特茹",
+      "Alentejo"
+    ]
   },
   {
     "official": true,
@@ -2216,13 +3018,26 @@
       "卡薩雷斯",
       "Lanserhof Group",
       "太陽海岸",
-      "馬貝拉"
+      "馬貝拉",
+      "馬貝拉 Lanserhof 療養度假村",
+      "馬貝亞",
+      "西班牙蘭瑟霍夫"
     ],
     "scopeReview": {
       "basis": "luxury",
       "source": "https://www.altamarcam.com/lanserhof-prepares-for-global-expansion-with-a-e95-million-capital-injection-from-altamarcam-and-king-street/",
       "checked": "2026-12-17"
-    }
+    },
+    "booking": {
+      "status": "closed",
+      "checked": "2026-12-22",
+      "localName": "馬貝拉 Lanserhof 療養度假村",
+      "openingLabel": "預計開幕",
+      "note": "官網開放登記開賣通知，尚未開始接受住宿預訂。園區內 Finca Cortesin 原有飯店另行訂房。",
+      "url": "https://lanserhof.com/en/lanserhof-marbella",
+      "action": "登記開賣通知"
+    },
+    "bookingStatus": "尚未開放訂房"
   },
   {
     "official": true,
@@ -2340,13 +3155,26 @@
       "WIN Hotels",
       "The Encounter Hotel",
       "Vlierweg 30",
-      "Concrete Amsterdam"
+      "Concrete Amsterdam",
+      "阿姆斯特丹 The Encounter 酒店",
+      "阿姆斯特丹北區",
+      "Amsterdam Noord"
     ],
     "scopeReview": {
       "basis": "five-star",
       "source": "https://concreteamsterdam.nl/projects/the-encounter/",
       "checked": "2026-12-17"
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "阿姆斯特丹 The Encounter 酒店",
+      "openingLabel": "暫定開幕",
+      "note": "營運方列第 2 季，設計團隊則預告夏季。新館的散客房價與首個入住日尚待確認。",
+      "url": "https://winhotels.com/",
+      "action": "查看營運方名錄"
+    },
+    "bookingStatus": "訂房狀態待確認"
   },
   {
     "profile": "這是 Aedes 自行經營的第二間飯店。Frida Escobedo 設計新建築，讓它與阿姆斯特爾河畔的老屋相連。Studioilse 統籌室內設計，Roman & Williams 則為客房營造有別於街坊餐酒館的安靜氛圍。",
@@ -2371,13 +3199,27 @@
       "阿姆斯特爾河",
       "Studioilse",
       "Frida Escobedo",
-      "皇家卡雷劇院"
+      "皇家卡雷劇院",
+      "阿姆斯特丹 Amstel 111 酒店",
+      "阿姆斯特爾",
+      "Amsterdam",
+      "Amstel River"
     ],
     "scopeReview": {
       "basis": "luxury",
       "source": "https://www.aedes.co/en/our-places/amstel-111/",
       "checked": "2026-12-17"
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "阿姆斯特丹 Amstel 111 酒店",
+      "openingLabel": "預計開幕",
+      "note": "開發商列出 2027 年開幕計畫，尚未提供可選的住宿日期。請留意阿姆斯特爾河畔有其他近似館名。",
+      "url": "https://www.aedes.co/en/our-places/amstel-111/",
+      "action": "查看開發計畫"
+    },
+    "bookingStatus": "訂房狀態待確認"
   },
   {
     "profile": "Kimmo 與 Taru 夫妻在芬蘭湖區共同籌建這座小型奢華莊園。芬蘭建築事務所 JKMM 從建築、室內到景觀一併規劃，將套房、餐廳與桑拿融入湖畔森林。全館可接待 22 位旅客。",
@@ -2406,13 +3248,27 @@
       "芬蘭湖區",
       "JKMM",
       "蘭塔薩爾米",
-      "Lakeland Finland"
+      "Lakeland Finland",
+      "芬蘭湖區 Kotona 莊園",
+      "科托納",
+      "Saimaa"
     ],
     "scopeReview": {
       "basis": "luxury",
       "source": "https://jkmm.fi/work/kotona-manor/",
       "checked": "2026-12-17"
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "芬蘭湖區 Kotona 莊園",
+      "openingLabel": "預計開幕",
+      "note": "官網已將開幕年份更新為 2027 年，提供莊園聯絡方式，套房開賣時間仍待公布。",
+      "url": "https://kotonamanor.com/",
+      "action": "查看莊園官網",
+      "terms": "莊園信箱為 home@kotonamanor.com。"
+    },
+    "bookingStatus": "訂房狀態待確認"
   },
   {
     "row": [
@@ -2435,6 +3291,14 @@
       [
         "IHG 館址與房數",
         "https://www.ihg.com/vignettecollection/hotels/us/en/paris/parpt/hoteldetail/meetings-events"
+      ],
+      [
+        "透過 IHG 查房價",
+        "https://www.ihg.com/vignettecollection/hotels/gb/en/paris/parpt/hoteldetail"
+      ],
+      [
+        "訂房平台館址",
+        "https://www.booking.com/hotel/fr/mode-paris-aparthotel.html"
       ]
     ],
     "progress": "原 Mode Paris 現以 Maison Triomphe Paris 營業。IHG 預計於 2027 年第 2 季將飯店納入洲至奢選，訂房頁另使用 Hotel Paris Triomphe 館名。",
@@ -2463,8 +3327,27 @@
       "Mode Paris Aparthotel",
       "Le Triomphe Paris",
       "Hotel Paris Triomphe",
-      "Maison Triomphe Paris"
-    ]
+      "Maison Triomphe Paris",
+      "巴黎凱旋門 Maison Triomphe 洲至奢選酒店",
+      "PARPT",
+      "巴黎凱旋門",
+      "Rue Leroux",
+      "香榭麗舍",
+      "Vignette Collection Hotel Paris Triomphe"
+    ],
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "巴黎凱旋門 Maison Triomphe 洲至奢選酒店",
+      "openingLabel": "預計換牌",
+      "note": "IHG 以 Hotel Paris Triomphe 受理訂房。7 月 12 至 14 日可查到 1 King Standard 房價，換牌首日待確認。",
+      "url": "https://www.ihg.com/vignettecollection/hotels/gb/en/paris/parpt/hoteldetail",
+      "action": "透過 IHG 查房價",
+      "channel": "IHG 官網",
+      "sampleStay": "2027-07-12",
+      "terms": "IHG 館址為巴黎第 16 區 4–6 Rue Leroux。此次以 1 位成人入住 1 間房、連住 2 晚查詢。"
+    },
+    "bookingStatus": "已開放訂房"
   },
   {
     "row": [
@@ -2498,7 +3381,16 @@
     ],
     "official": true,
     "profile": "Evok Collection 將原本在巴黎與威尼斯經營的 Nolinski 帶到法國蔚藍海岸。加桑新館以度假家庭為主，客房與套房附設露台，兒童與青少年各有活動空間，戶外另有網球與板式網球場。",
-    "links": [],
+    "links": [
+      [
+        "查詢房型與房價",
+        "https://www.evokcollection.com/nolinski-golfe-de-saint-tropez/"
+      ],
+      [
+        "Evok 訂房公告",
+        "https://www.linkedin.com/posts/evokcollection_evokcollection-nolinski-sainttropez-activity-7491055567520661504-EcPV"
+      ]
+    ],
     "progress": "Evok 公布新館位於通往聖特羅佩的加桑，規劃 55 間客房與套房，預計 2027 年 4 月迎賓。",
     "risk": "",
     "checked": "2026-12-17",
@@ -2507,8 +3399,25 @@
       "Evok Collection",
       "聖特羅佩灣",
       "加桑",
-      "Saint Tropez"
-    ]
+      "Saint Tropez",
+      "聖特羅佩灣 Nolinski 酒店",
+      "Mas de Chastelas",
+      "蔚藍海岸",
+      "Gassin",
+      "Saint-Tropez"
+    ],
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "聖特羅佩灣 Nolinski 酒店",
+      "openingLabel": "預計開幕",
+      "note": "Evok 已宣布接受 4 月起的預訂。Booking.com 可查到 4 月 28 至 29 日的附露台豪華客房，首個可入住日期待確認。",
+      "url": "https://www.evokcollection.com/nolinski-golfe-de-saint-tropez/",
+      "action": "查詢房型與房價",
+      "channel": "飯店及訂房平台",
+      "sampleStay": "2027-04-28"
+    },
+    "bookingStatus": "已開放訂房"
   },
   {
     "row": [
@@ -2543,14 +3452,29 @@
       "Hotel Raphael Champs-Elysees",
       "巴黎拉斐爾",
       "立鼎世",
-      "LHW"
+      "LHW",
+      "巴黎香榭麗舍拉斐爾酒店",
+      "香榭麗舍",
+      "香榭麗榭",
+      "Avenue Kléber"
     ],
     "alliance": "The Leading Hotels of the World",
     "scopeReview": {
       "basis": "five-star",
       "source": "https://www.raphael-hotel.com/",
       "checked": "2026-12-17"
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "巴黎香榭麗舍拉斐爾酒店",
+      "openingLabel": "預計重開",
+      "note": "飯店目前閉館整修，立鼎世預告春季重開。可向訂房部洽詢，尚未確認可訂房晚。",
+      "url": "https://www.raphael-hotel.com/",
+      "action": "查看飯店官網",
+      "terms": "客房訂房信箱為 reservation@raphael-hotel.com。"
+    },
+    "bookingStatus": "訂房狀態待確認"
   },
   {
     "row": [
@@ -2610,7 +3534,27 @@
         "https://press.roccofortehotels.com/sixth-street-and-rocco-forte-hotels-announce-a-new-hotel-in-porto-cervo-sardinia/?lang=en",
         "https://www.roccofortehotels.com/hotels-and-resorts/costa-smeralda-sardinia/"
       ]
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "薩丁尼亞島 Aleni 酒店",
+      "openingLabel": "預計重開",
+      "note": "Rocco Forte 預告翡翠海岸新館夏季迎賓，可向集團洽詢。Aleni 的開賣與入住首日待確認。",
+      "url": "https://www.roccofortehotels.com/hotels-and-resorts/costa-smeralda-sardinia/",
+      "action": "查看 Rocco Forte 新館",
+      "terms": "集團洽詢信箱為 enquiries@roccofortehotels.com。"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "薩丁尼亞島 Aleni 酒店",
+      "薩丁島",
+      "薩丁尼亞",
+      "翡翠海岸",
+      "切爾沃港",
+      "Sardinia",
+      "Costa Smeralda"
+    ]
   },
   {
     "row": [
@@ -2780,6 +3724,22 @@
     },
     "previousNames": [
       "Elatos Mountain Escape, Emblems Collection"
+    ],
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "帕納索斯山 Elatos 度假村",
+      "openingLabel": "預計重開",
+      "note": "雅高預告年底重開，獨立木屋與飯店客房的可訂日期均待確認。",
+      "url": "https://www.emblemscollection.com/hotel/elatos-resort/",
+      "action": "查看山區度假村"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "帕納索斯山 Elatos 度假村",
+      "Parnassus",
+      "帕納索斯山",
+      "艾拉托斯"
     ]
   },
   {
@@ -2817,7 +3777,24 @@
         "https://mhvgroup.com/wp-content/uploads/2025/04/2024-MHV-Signed-Consolidated-Financial-statements.pdf#page=22",
         "https://press.accor.com/mgallery-collection-expands-further-in-greece-with-a-new-seaside-retreat-in-porto-heli/?lang=eng"
       ]
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "波爾圖海利 Aliis 美憬閣度假村",
+      "openingLabel": "預計換牌",
+      "note": "原 Nikki Beach 度假村整修後將改以美憬閣品牌營運。雅高尚未公布新館首批可訂房晚。",
+      "url": "https://press.accor.com/mgallery-collection-expands-further-in-greece-with-a-new-seaside-retreat-in-porto-heli/?lang=eng",
+      "action": "查看雅高公告"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "波爾圖海利 Aliis 美憬閣度假村",
+      "波爾圖海利",
+      "Porto Cheli",
+      "波多赫利",
+      "美憬閣"
+    ]
   },
   {
     "row": [
@@ -2891,14 +3868,28 @@
       "Hôtel du Dôme",
       "科隆大教堂",
       "Althoff Hotels",
-      "LHW"
+      "LHW",
+      "科隆大教堂 Althoff 酒店",
+      "Köln",
+      "Cologne",
+      "阿爾特霍夫"
     ],
     "alliance": "The Leading Hotels of the World",
     "scopeReview": {
       "basis": "luxury",
       "source": "https://www.althoffcollection.com/en/althoff-dom-hotel",
       "checked": "2026-12-17"
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "科隆大教堂 Althoff 酒店",
+      "openingLabel": "預計重開",
+      "note": "官網仍列即將開幕，立鼎世預告春季重開。客房開賣及首個入住日期待確認。",
+      "url": "https://www.althoffcollection.com/en/althoff-dom-hotel",
+      "action": "查看飯店官網"
+    },
+    "bookingStatus": "訂房狀態待確認"
   },
   {
     "row": [
@@ -2955,7 +3946,24 @@
     "progress": "麗笙宣布將在 Alcalá 街的複合用途建築開設奢華飯店，預計 2027 年迎賓。正式館名待確認。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "馬德里自治區"
+    "adminDivision1": "馬德里自治區",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "馬德里麗笙精選酒店",
+      "openingLabel": "預計開幕",
+      "note": "麗笙預告阿爾卡拉街新館於 2027 年迎賓。館名尚待確認，查詢時請留意品牌和街道。",
+      "url": "https://www.radissonhotels.com/en-us/corporate/media/press-releases/Madrid-welcomes-the-exceptional-as-Radisson-Collection-debuts-in-the-heart-of-the-capital",
+      "action": "查看麗笙公告"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "馬德里麗笙精選酒店",
+      "Alcalá",
+      "阿爾卡拉街",
+      "Madrid",
+      "麗笙精選"
+    ]
   },
   {
     "row": [
@@ -3070,8 +4078,25 @@
     },
     "searchAliases": [
       "洛迦諾大飯店",
-      "Lake Maggiore"
-    ]
+      "Lake Maggiore",
+      "洛迦諾大飯店豪華精選水療酒店",
+      "MILGL",
+      "洛卡諾",
+      "洛迦諾",
+      "穆拉爾托",
+      "馬焦雷湖",
+      "馬焦雷"
+    ],
+    "booking": {
+      "status": "closed",
+      "checked": "2026-12-22",
+      "localName": "洛迦諾大飯店豪華精選水療酒店",
+      "openingLabel": "預計重開",
+      "note": "萬豪列出 6 月開幕計畫，單館頁明確標示尚未開放預訂。",
+      "url": "https://www.marriott.com/en-us/hotels/milgl-grand-hotel-locarno-a-luxury-collection-hotel/overview/",
+      "action": "查看萬豪訂房狀態"
+    },
+    "bookingStatus": "尚未開放訂房"
   },
   {
     "row": [
@@ -3115,8 +4140,22 @@
     },
     "searchAliases": [
       "Guadalmina Marbella",
-      "馬貝拉豪華精選"
-    ]
+      "馬貝拉豪華精選",
+      "馬貝拉 Guadalmina 豪華精選酒店",
+      "瓜達爾米納",
+      "馬貝拉",
+      "馬貝亞"
+    ],
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "馬貝拉 Guadalmina 豪華精選酒店",
+      "openingLabel": "預計換牌",
+      "note": "萬豪預告第 3 季換牌。原 Guadalmina 的房況無法確認新品牌的可入住日期。",
+      "url": "https://marriott-international.pressarea.com/de/pressrelease/details/26631",
+      "action": "查看萬豪開幕計畫"
+    },
+    "bookingStatus": "訂房狀態待確認"
   },
   {
     "row": [
@@ -3156,8 +4195,22 @@
     },
     "searchAliases": [
       "W Milano",
-      "米蘭 W 飯店"
-    ]
+      "米蘭 W 飯店",
+      "米蘭 W 酒店",
+      "Corso Giacomo Matteotti",
+      "馬泰奧蒂大道",
+      "W 米蘭"
+    ],
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "米蘭 W 酒店",
+      "openingLabel": "預計重開",
+      "note": "萬豪預告第 4 季開幕，尚未確認馬泰奧蒂大道新館的開賣與首個入住日期。",
+      "url": "https://marriott-international.pressarea.com/de/pressrelease/details/26631",
+      "action": "查看萬豪開幕計畫"
+    },
+    "bookingStatus": "訂房狀態待確認"
   },
   {
     "row": [
@@ -3188,8 +4241,22 @@
     "adminDivision1": "英格蘭",
     "searchAliases": [
       "曼徹斯特 W 飯店",
-      "St. Michael’s Manchester"
-    ]
+      "St. Michael’s Manchester",
+      "曼徹斯特 W 酒店",
+      "曼城",
+      "Manchester",
+      "曼徹斯特"
+    ],
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "曼徹斯特 W 酒店",
+      "openingLabel": "預計開幕",
+      "note": "萬豪列第 3 季，開發商預告下半年。飯店 170 間客房的訂房日期待公布，品牌住宅另計。",
+      "url": "https://www.st-michaels.com/stay",
+      "action": "查看開發商公告"
+    },
+    "bookingStatus": "訂房狀態待確認"
   },
   {
     "row": [
@@ -3311,6 +4378,10 @@
       [
         "動工與定位",
         "https://press.accor.com/groundbreaking-ceremony-for-sofitel-dublin-airport-a-new-era-of-luxury-hospitality-in-ireland/?lang=eng"
+      ],
+      [
+        "Booking.com 房型與房價",
+        "https://www.booking.com/hotel/ie/sofitel-dublin-airport.html"
       ]
     ],
     "checked": "2026-12-21",
@@ -3319,13 +4390,30 @@
       "都柏林機場索菲特",
       "Swords",
       "Fingal",
-      "Dublin Airport Terminal 2"
+      "Dublin Airport Terminal 2",
+      "都柏林機場索菲特酒店",
+      "B7B8",
+      "都柏林第二航廈",
+      "索菲特"
     ],
     "scopeReview": {
       "basis": "both",
       "source": "https://all.accor.com/hotel/B7B8/index.en.shtml",
       "checked": "2026-12-17"
-    }
+    },
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "都柏林機場索菲特酒店",
+      "openingLabel": "預計開幕",
+      "note": "6 月 1 至 3 日可訂高級雙床房與高級特大床房。飯店以空橋連通第二航廈，實際開幕日仍待公布。",
+      "url": "https://www.booking.com/hotel/ie/sofitel-dublin-airport.html",
+      "action": "查看平台房價",
+      "channel": "Booking.com",
+      "sampleStay": "2027-06-01",
+      "terms": "以 2 位成人入住 1 間房查詢。7 月 15 至 17 日亦有房價，其他日期請依所選房型查詢。"
+    },
+    "bookingStatus": "已開放訂房"
   },
   {
     "row": [
@@ -3358,13 +4446,26 @@
       "Maison Rivoli",
       "巴黎里沃利街",
       "126 Rue de Rivoli",
-      "麗笙精選巴黎"
+      "麗笙精選巴黎",
+      "巴黎里沃利 Maison Rivoli 麗笙精選酒店",
+      "巴黎里沃利",
+      "Rivoli"
     ],
     "scopeReview": {
       "basis": "luxury",
       "source": "https://www.radissonhotels.com/en-us/corporate/media/press-releases/looking-ahead-radisson-collection-expands-in-key-destinations-in-2026-and-2027",
       "checked": "2026-12-17"
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "巴黎里沃利 Maison Rivoli 麗笙精選酒店",
+      "openingLabel": "預計開幕",
+      "note": "新館位在里沃利街 126 號，預告冬季開幕。確切月份及可預訂日期仍待公布。",
+      "url": "https://www.radissonhotels.com/en-us/corporate/media/press-releases/looking-ahead-radisson-collection-expands-in-key-destinations-in-2026-and-2027",
+      "action": "查看麗笙開幕計畫"
+    },
+    "bookingStatus": "訂房狀態待確認"
   },
   {
     "row": [
@@ -3396,13 +4497,27 @@
       "Seljalandsfoss Horizons Hotel",
       "Suðurland",
       "David Pitt",
-      "Davíð Pitt"
+      "Davíð Pitt",
+      "塞里雅蘭瀑布 Seljalandsfoss Horizons 新館",
+      "穀倉新館",
+      "冰島南岸",
+      "Seljaland"
     ],
     "scopeReview": {
       "basis": "luxury",
       "source": "https://seljalandsfoss.is/the-new-hotel/",
       "checked": "2026-12-17"
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "塞里雅蘭瀑布 Seljalandsfoss Horizons 新館",
+      "openingLabel": "預計開幕",
+      "note": "園區 5 月 25 至 27 日可查到別墅、公寓與套房，尚無法確認其中包含 3 月預計開幕的穀倉新館。",
+      "url": "https://seljalandsfoss.is/the-new-hotel/",
+      "action": "查看飯店新館"
+    },
+    "bookingStatus": "訂房狀態待確認"
   },
   {
     "row": [
@@ -3518,13 +4633,27 @@
       "阿爾加維康萊德",
       "拉哥斯",
       "梅亞海灘",
-      "Meia Praia Beach"
+      "Meia Praia Beach",
+      "阿爾加維梅亞海灘康萊德度假村",
+      "Lagos Portugal",
+      "Meia Praia",
+      "拉古什"
     ],
     "scopeReview": {
       "basis": "both",
       "source": "https://ihsp.pt/portfolio",
       "checked": "2026-12-17"
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "阿爾加維梅亞海灘康萊德度假村",
+      "openingLabel": "預計開幕",
+      "note": "拉哥斯新館預計春季迎賓。既有 Conrad Algarve 位於 Quinta do Lago，兩館的訂房資訊不可混用。",
+      "url": "https://stories.hilton.com/emea/releases/hilton-signs-conrad-meia-praia-algarve-a-new-luxury-beachfront-resort-in-portugals-algarve",
+      "action": "查看希爾頓公告"
+    },
+    "bookingStatus": "訂房狀態待確認"
   },
   {
     "row": [
@@ -3553,13 +4682,27 @@
       "La Casa dels Artistes",
       "Hotel Arts Barcelona",
       "巴塞隆納藝術酒店",
-      "Casa dels Artistes Barcelona"
+      "Casa dels Artistes Barcelona",
+      "巴塞隆納 Casa dels Artistes 套房酒店",
+      "藝術家之家",
+      "麗思卡爾頓",
+      "麗池卡爾登"
     ],
     "scopeReview": {
       "basis": "luxury",
       "source": "https://marriott-international.pressarea.com/de/pressrelease/details/26631",
       "checked": "2026-12-17"
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "巴塞隆納 Casa dels Artistes 套房酒店",
+      "openingLabel": "預計開幕",
+      "note": "位於 Hotel Arts Barcelona 頂層。現有藝術酒店的一般客房可另外預訂，新館 60 間套房的開賣日期待確認。",
+      "url": "https://marriott-international.pressarea.com/de/pressrelease/details/26631",
+      "action": "查看萬豪新館公告"
+    },
+    "bookingStatus": "訂房狀態待確認"
   },
   {
     "row": [
@@ -3608,16 +4751,29 @@
       "羅馬",
       "Brach",
       "2027",
-      "第 1 季 · 58 間",
+      "春季 · 60 間",
       "https://www.evokcollection.com/press/brach-roma-opening-2027/",
       "歷史建築改建"
     ],
     "official": true,
     "adminDivision1": "拉吉歐大區",
     "profile": "飯店前身是台伯河畔一所約 5,000 平方公尺的學校，距離人民廣場僅約 100 公尺。Philippe Starck 擔任藝術總監，將校舍改造成有露台客房、庭院餐廳和室內運動空間的城市旅宿。",
-    "progress": "Evok Collection 預告 2027 年第 1 季開幕，五星級規劃共 58 間客房與套房。",
-    "links": [],
-    "checked": "2026-12-17",
+    "progress": "Evok 早期公告預估第 1 季、58 間，最新飯店官網改列 2027 年春季，規劃 57 間客房與 3 間套房。",
+    "links": [
+      [
+        "查看羅馬館訂房",
+        "https://www.evokcollection.com/brach-roma/"
+      ],
+      [
+        "客房與套房",
+        "https://www.evokcollection.com/brach-roma/rooms-suites/"
+      ],
+      [
+        "羅馬館直訂日曆",
+        "https://reservations.brachroma.com/book/dates-of-stay"
+      ]
+    ],
+    "checked": "2026-12-22",
     "risk": "",
     "searchAliases": [
       "Brach Rome",
@@ -3625,13 +4781,30 @@
       "人民廣場",
       "Piazza del Popolo",
       "Philippe Starck",
-      "Rome"
+      "Rome",
+      "羅馬 Brach 酒店",
+      "羅馬布拉赫",
+      "Brach 羅馬"
     ],
     "scopeReview": {
       "basis": "five-star",
       "source": "https://www.evokcollection.com/press/brach-roma-opening-2027/",
       "checked": "2026-12-17"
-    }
+    },
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "羅馬 Brach 酒店",
+      "openingLabel": "預計開幕",
+      "note": "羅馬館直訂日曆從 5 月 15 日起顯示房價，15 至 17 日可選 Superior Room 的純住宿彈性房價。",
+      "url": "https://reservations.brachroma.com/book/dates-of-stay",
+      "action": "查詢羅馬館房價",
+      "channel": "飯店直訂",
+      "firstStay": "2027-05-15",
+      "stayLabel": "首個可選日",
+      "terms": "以 2 位成人入住 1 間房查詢。此方案須提供信用卡，另收稅費，取消期限請依所選方案確認。"
+    },
+    "bookingStatus": "已開放訂房"
   },
   {
     "row": [
@@ -3670,7 +4843,11 @@
       "奧維耶托",
       "Pellicano Hotels Italy",
       "La Badia Estate",
-      "Umbria"
+      "Umbria",
+      "奧爾維耶托 La Badia 修道院酒店",
+      "巴迪亞",
+      "翁布里亞",
+      "La Badia di Orvieto"
     ],
     "scopeReview": {
       "basis": "luxury",
@@ -3686,7 +4863,17 @@
         "https://www.orvietonews.it/cultura/2025/07/25/nuova-vita-per-la-badia-pellicano-hotel-italy-acquisisce-l-antico-complesso-apertura-nel-2027-116430.html",
         "https://www.icastelli.net/en/hotel-la-badia-di-orvieto"
       ]
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "奧爾維耶托 La Badia 修道院酒店",
+      "openingLabel": "預計重開",
+      "note": "集團已列其他三間義大利飯店的 2027 年營業日期。La Badia 仍顯示即將開幕，尚未列出可訂房晚。",
+      "url": "https://www.pellicanohotels.com/it/discover-also/nuove-aperture/la-badia.html?lang=en",
+      "action": "查看飯店開幕計畫"
+    },
+    "bookingStatus": "訂房狀態待確認"
   },
   {
     "row": [
