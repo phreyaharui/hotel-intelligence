@@ -506,7 +506,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    assert.deepEqual(shown,plans.map(p=>[p.id,'0',p.tiers[0].name]));
    const designs=await page.locator('#list .pass [data-art]').evaluateAll(nodes=>nodes.map(n=>n.childElementCount?n.dataset.art:''));
    assert(designs.every(Boolean) && new Set(designs).size===plans.length,'Every program needs a distinct illustration');
-   for(const [id,art] of Object.entries({seibu:'moon-bamboo',brilliant:'porcelain',ambassador:'airliner','i-prefer':'quill',ihg:'great-sign'})){
+   for(const [id,art] of Object.entries({seibu:'kihinkan',brilliant:'victorian-lift',ambassador:'belem-stamp','i-prefer':'twelve-windows',ihg:'great-sign'})){
      assert.equal(await page.locator('#'+id+' .pass [data-art]').getAttribute('data-art'),art);
    }
    assert.equal(await page.locator('#slh .pass [id$="-brass"]').count(),1);
@@ -535,7 +535,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    assert.equal(await page.locator('#brilliant select').inputValue(),'0');
    assert.equal(await page.locator('#brilliant .matrix .chosen th').textContent(),'Onyx');
    await page.locator('#brilliant > summary').click();
-   for(const id of ['mgh','one-harmony','seibu','brilliant','ambassador','i-prefer','shilla','taj','with-banyan','imperial','emaar','explorer','smith','tainan']){
+   for(const id of plans.map(p=>p.id)){
      const plan=plans.find(p=>p.id===id);
      if(!plan) continue;
      await q.fill(plan.name);
@@ -548,8 +548,15 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
      assert.deepEqual(await card.locator('.art-story a').evaluateAll(links=>links.map(a=>a.getAttribute('href'))),plan.artwork.urls);
      assert.equal(await card.locator('select').inputValue(),'0');
      assert.equal(await card.locator('.matrix .chosen th').textContent(),plan.tiers[0].name);
-     await card.locator('select').selectOption({label:plan.tiers.at(-1).name});
-     assert.equal(await card.locator('.pass text').last().textContent(),plan.tiers.at(-1).name);
+     const palettes=[];
+     for(const [i,tier] of plan.tiers.entries()){
+       await card.locator('select').selectOption({label:tier.name});
+       assert.equal(await card.locator('.pass text').last().textContent(),tier.name);
+       const svg=card.locator('.pass svg');
+       assert.notEqual(await svg.getAttribute('data-tier-color'),'fallback',id+' needs a named tier color');
+       palettes.push(await svg.getAttribute('data-palette'));
+     }
+     assert.equal(new Set(palettes).size,plan.tiers.length,id+' tier colors are unique');
      await overflow();
      await card.locator('summary').first().click();
    }
