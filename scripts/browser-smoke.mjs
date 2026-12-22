@@ -496,6 +496,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await page.goto(base,{waitUntil:'domcontentloaded'});
    await page.locator('#nav a[data-region=booking]').click();
    const cohort=data.filter(o=>o.booking&&o.row[4]==='2027');
+   assert.equal(cohort.length,data.filter(o=>!o.outOfScope&&o.row[4]==='2027').length);
    const opened=cohort.filter(o=>o.booking.status==='open');
    const cards=page.locator('#bookResults .book-card');
    await cards.first().waitFor();
@@ -518,18 +519,19 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    for(const o of opened)assert(csv.includes(o.row[0])&&csv.includes(o.booking.url));
    for(const o of cohort.filter(h=>h.booking.status!=='open'))assert(!csv.includes('"'+o.row[0]+'"'));
    await page.locator('#bookReset').click();
-   for(const area of ['asia','europe','mea']){
+   const areaSearch={europe:'Brach Roma',mea:'Mokolwane Plains',americas:'The Knox',oceania:'Bullo River Station'};
+   for(const area of ['asia','europe','mea','americas','oceania']){
      const expected=JSON.parse(readFileSync('data/'+area+'.json','utf8')).filter(o=>!o.outOfScope&&o.row[4]==='2027');
      assert(expected.length>0&&expected.every(o=>o.booking?.checked&&o.booking?.url));
      await page.locator('#bookCountry').selectOption(area);
      assert.equal(await cards.count(),expected.length);
      assert.equal(new URL(page.url()).searchParams.get('area'),area);
-     if(area==='europe'||area==='mea'){
+     if(areaSearch[area]){
        await page.reload({waitUntil:'domcontentloaded'});
        await cards.first().waitFor();
        assert.equal(await page.locator('#bookCountry').inputValue(),area);
        assert.equal(await cards.count(),expected.length);
-       await page.locator('#bookSearch').fill(area==='europe'?'Brach Roma':'Mokolwane Plains');
+       await page.locator('#bookSearch').fill(areaSearch[area]);
        assert.equal(await cards.count(),1);
        await page.locator('#bookSearch').fill('');
      }

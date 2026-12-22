@@ -16,7 +16,24 @@
     "progress": "四季將飯店與私人住宅列入 2027 年開幕計畫。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "佛羅里達州"
+    "adminDivision1": "佛羅里達州",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "傑克遜維爾四季酒店",
+      "openingLabel": "預計開幕",
+      "note": "四季已將佛州新館列入 2027 年開幕名單，尚未公布客房預訂日期。同案私人住宅另行銷售。",
+      "url": "https://www.fourseasons.com/newopenings/",
+      "action": "查看四季開幕名單"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "傑克遜維爾四季酒店",
+      "傑克森維爾",
+      "傑克遜維爾",
+      "佛州",
+      "Florida"
+    ]
   },
   {
     "row": [
@@ -31,11 +48,34 @@
     ],
     "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "查看四季度假村",
+        "https://www.fourseasons.com/santabarbara/"
+      ]
+    ],
     "progress": "四季確認將重新開放既有度假村，更新客房、餐廳與泳池。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "加利福尼亞州"
+    "adminDivision1": "加利福尼亞州",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "聖塔芭芭拉比爾特摩四季度假酒店",
+      "openingLabel": "預計重開",
+      "note": "四季預計於 2027 年重開這間海濱度假村。原館頁面仍有查價按鈕，翻修後可入住的日期待確認。",
+      "url": "https://www.fourseasons.com/santabarbara/",
+      "action": "查看四季度假村"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "聖塔芭芭拉比爾特摩四季度假酒店",
+      "聖巴巴拉",
+      "聖塔芭芭拉",
+      "聖塔巴巴拉",
+      "蒙特西托",
+      "Montecito"
+    ]
   },
   {
     "row": [
@@ -163,7 +203,24 @@
     "progress": "希爾頓預計在密西根中央車站內開設 NoMad，時程為 2027 年初春。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "密西根州"
+    "adminDivision1": "密西根州",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "底特律密西根中央車站 NoMad 酒店",
+      "openingLabel": "預計開幕",
+      "note": "希爾頓預計初春在密西根中央車站內開設 176 間客房。尚未確認客房或點數住宿的開放日期。",
+      "url": "https://stories.hilton.com/releases/new-hilton-openings-in-2027",
+      "action": "查看希爾頓預告"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "底特律密西根中央車站 NoMad 酒店",
+      "密西根中央車站",
+      "密歇根中央車站",
+      "Detroit",
+      "Corktown"
+    ]
   },
   {
     "row": [
@@ -190,6 +247,10 @@
       [
         "收購報導",
         "https://www.costar.com/article/876977796/shangri-la-vancouver-to-become-hyatt-property-following-sale"
+      ],
+      [
+        "飯店春季預告",
+        "https://ca.linkedin.com/company/hyatt-vancouver-downtown-alberni"
       ]
     ],
     "progress": "Brookfield 旗下公司收購原溫哥華香格里拉後，由凱悅接手營運。凱悅預計於 2027 年完成翻修並以柏悅品牌迎賓，確切日期待定。",
@@ -208,8 +269,20 @@
     "searchAliases": [
       "Shangri-La Vancouver",
       "Shangri-La Hotel Vancouver",
-      "溫哥華香格里拉"
-    ]
+      "溫哥華香格里拉",
+      "溫哥華柏悅酒店",
+      "Alberni Street"
+    ],
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "溫哥華柏悅酒店",
+      "openingLabel": "預計改裝完成",
+      "note": "現階段可用 Hyatt Vancouver Downtown Alberni 館名訂房。飯店預告春季改為柏悅，尚未公布以新品牌入住的確切日期。",
+      "url": "https://newsroom.hyatt.com/hyattvancouver",
+      "action": "查看過渡期間安排"
+    },
+    "bookingStatus": "訂房狀態待確認"
   },
   {
     "row": [
@@ -232,6 +305,14 @@
       [
         "飯店訂房與房型說明",
         "https://www.hyatt.com/park-hyatt/en-US/mexph-park-hyatt-mexico-city-polanco/faqs"
+      ],
+      [
+        "查詢柏悅房價",
+        "https://www.hyatt.com/park-hyatt/en-US/mexph-park-hyatt-mexico-city-polanco"
+      ],
+      [
+        "訂房平台房型",
+        "https://www.booking.com/hotel/mx/park-hyatt-mexico-city.html"
       ]
     ],
     "progress": "飯店位於波蘭科區，鄰近查普爾特佩克公園。凱悅預計於 2027 年第 1 季迎賓，全館 155 間客房中有 38 間套房。",
@@ -242,9 +323,26 @@
       "墨西哥城柏悅",
       "墨西哥城波蘭科柏悅",
       "Ciudad de México",
-      "Chapultepec"
+      "Chapultepec",
+      "墨西哥城波蘭科柏悅酒店",
+      "波蘭科",
+      "MEXPH",
+      "墨西哥市柏悅"
     ],
-    "bookingStatus": "官網已接受 2027 年 3 月 1 日起的住宿預訂。"
+    "bookingStatus": "已開放訂房",
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "墨西哥城波蘭科柏悅酒店",
+      "openingLabel": "預計開幕",
+      "note": "凱悅官網已接受 3 月 1 日起的住宿預訂，當日也查到公園景特大雙人床房。",
+      "url": "https://www.hyatt.com/park-hyatt/en-US/mexph-park-hyatt-mexico-city-polanco",
+      "action": "查詢柏悅房價",
+      "channel": "凱悅官網",
+      "firstStay": "2027-03-01",
+      "stayLabel": "公告入住起日",
+      "terms": "可透過凱悅訂房管道或洽 ParkHyattMexicoCity@hyatt.com。適用房價可累積或兌換 World of Hyatt 點數。"
+    }
   },
   {
     "row": [
@@ -259,12 +357,39 @@
     ],
     "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "查看瑰麗住宿方案",
+        "https://www.rosewoodhotels.com/en/calistoga/offers"
+      ]
+    ],
     "progress": "瑰麗在 2026 年 11 月 5 日開放預訂，公告列出最早可入住日。",
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "加利福尼亞州",
-    "bookingStatus": "已開放 2027 年 4 月 15 日起的住宿預訂。"
+    "bookingStatus": "已開放訂房",
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "卡利斯托加瑰麗酒店",
+      "openingLabel": "預計開幕",
+      "note": "瑰麗於 2026 年 11 月 5 日宣布開放納帕谷新館預訂，首批住宿從 2027 年 4 月 15 日開始。",
+      "url": "https://www.rosewoodhotels.com/en/calistoga/offers",
+      "action": "查看瑰麗住宿方案",
+      "channel": "瑰麗官網",
+      "salesStart": "2026-11-05",
+      "firstStay": "2027-04-15",
+      "stayLabel": "公告入住起日"
+    },
+    "searchAliases": [
+      "卡利斯托加瑰麗酒店",
+      "卡利斯托加",
+      "卡里斯托加",
+      "納帕谷",
+      "那帕谷",
+      "Napa Valley",
+      "Napa"
+    ]
   },
   {
     "row": [
@@ -279,11 +404,33 @@
     ],
     "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "查看休士頓新館",
+        "https://auberge.com/the-birdsall/"
+      ]
+    ],
     "progress": "Auberge 的新館名錄將休士頓 The Birdsall 列於 2027 年。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "德克薩斯州"
+    "adminDivision1": "德克薩斯州",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "休士頓 The Birdsall 酒店",
+      "openingLabel": "預計開幕",
+      "note": "Auberge 預告新館將於 River Oaks 開幕。官網可洽詢住宅，尚未公布飯店可預訂的房晚。",
+      "url": "https://auberge.com/the-birdsall/",
+      "action": "查看休士頓新館"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "休士頓 The Birdsall 酒店",
+      "休斯頓",
+      "休士頓",
+      "River Oaks",
+      "德州"
+    ]
   },
   {
     "row": [
@@ -292,17 +439,51 @@
       "Dallas",
       "Auberge",
       "2027",
-      "預計開幕",
+      "1 月 29 日 · 140 間",
       "https://auberge.com/about-us/",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "Auberge 將達拉斯 The Knox 飯店與住宅列於 2027 年。",
+    "links": [
+      [
+        "查詢 The Knox 房價",
+        "https://auberge.com/the-knox"
+      ],
+      [
+        "開放訂房公告",
+        "https://auberge.com/press/the-knox-accepting-reservations/"
+      ],
+      [
+        "住宿優惠",
+        "https://auberge.com/the-knox/offers/"
+      ]
+    ],
+    "progress": "Auberge 公布達拉斯新館自 2027 年 1 月 29 日起接受入住。飯店有 140 間客房及套房，另設 48 戶私人住宅。",
     "risk": "",
-    "checked": "2026-12-16",
-    "adminDivision1": "德克薩斯州"
+    "checked": "2026-12-22",
+    "adminDivision1": "德克薩斯州",
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "達拉斯 The Knox 酒店",
+      "openingLabel": "預計開幕",
+      "note": "Auberge 已開放 1 月 29 日起的住宿預訂。飯店有 140 間客房及套房，同案 48 戶私人住宅另計。",
+      "url": "https://auberge.com/the-knox",
+      "action": "查詢 The Knox 房價",
+      "channel": "Auberge 官網",
+      "salesStart": "2026-10-15",
+      "firstStay": "2027-01-29",
+      "stayLabel": "公告入住起日"
+    },
+    "bookingStatus": "已開放訂房",
+    "searchAliases": [
+      "達拉斯 The Knox 酒店",
+      "諾克斯",
+      "達拉斯",
+      "Knox Street",
+      "Dallas Texas"
+    ]
   },
   {
     "row": [
@@ -343,7 +524,25 @@
         "https://www.costar.com/article/1481236270/reuben-brothers-acquires-w-south-beach-for-400-million?edition=us",
         "https://stories.hilton.com/releases/waldorf-astoria-hotels-resorts-to-debut-in-miami-beach"
       ]
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "邁阿密海灘華爾道夫酒店",
+      "openingLabel": "預計重開",
+      "note": "原 W South Beach 預計冬季改裝重開。此處追蹤海灘館，與邁阿密市中心另建的華爾道夫分開訂房。",
+      "url": "https://stories.hilton.com/releases/waldorf-astoria-hotels-resorts-to-debut-in-miami-beach",
+      "action": "查看海灘館公告"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "邁阿密海灘華爾道夫酒店",
+      "邁阿密南灘",
+      "南海灘",
+      "邁阿密海灘",
+      "W 南灘",
+      "邁阿密華爾道夫"
+    ]
   },
   {
     "row": [
@@ -419,7 +618,24 @@
     "progress": "四季將 Caye Chapel 的度假村與住宅列入 2027 年開幕計畫。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "貝里斯區"
+    "adminDivision1": "貝里斯區",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "貝里斯教堂島四季度假酒店",
+      "openingLabel": "預計開幕",
+      "note": "四季已公布 Caye Chapel 私人島嶼度假村計畫。官網的住宅資訊尚無法確認飯店首個可訂房晚。",
+      "url": "https://www.fourseasons.com/newopenings/",
+      "action": "查看四季開幕名單"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "貝里斯教堂島四季度假酒店",
+      "貝里斯四季",
+      "伯利茲",
+      "查佩爾島",
+      "Belize"
+    ]
   },
   {
     "row": [
@@ -438,12 +654,33 @@
       [
         "品牌年度預告",
         "https://press.fourseasons.com/news-releases/2026/where-to-travel-in-2027/"
+      ],
+      [
+        "查看四季度假村",
+        "https://www.fourseasons.com/dominicanrepublic/"
       ]
     ],
     "progress": "四季將 Playa Esmeralda 度假村的開幕時程細化至 2027 年年中。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "埃爾塞沃省"
+    "adminDivision1": "埃爾塞沃省",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "多明尼加 Tropicalia 四季度假酒店",
+      "openingLabel": "預計開幕",
+      "note": "四季官網預告年中在 Playa Esmeralda 迎賓。度假村規劃 95 間客房，實際可訂日期仍待確認。",
+      "url": "https://www.fourseasons.com/dominicanrepublic/",
+      "action": "查看四季度假村"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "多明尼加 Tropicalia 四季度假酒店",
+      "多明尼加四季",
+      "多明尼加共和國",
+      "翡翠海灘",
+      "Tropicalía"
+    ]
   },
   {
     "row": [
@@ -467,7 +704,24 @@
     "progress": "Belmond 新聞稿標題及內文均列出 2027 年。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "納亞里特州"
+    "adminDivision1": "納亞里特州",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "納亞里特海岸 Milaroca 貝爾蒙酒店",
+      "openingLabel": "預計開幕",
+      "note": "貝爾蒙公布 2027 年開幕計畫，尚未列出可入住日期。查詢時請指定太平洋岸的 Milaroca。",
+      "url": "https://mediahub.belmond.com/a-legend-in-the-makingmilaroca-a-belmond-hotel-rivieranayarit-opening-2025/?lang=en",
+      "action": "查看貝爾蒙公告"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "納亞里特海岸 Milaroca 貝爾蒙酒店",
+      "貝夢德",
+      "貝爾蒙德",
+      "納亞里特",
+      "米拉羅卡"
+    ]
   },
   {
     "row": [
@@ -491,7 +745,25 @@
     "progress": "Auberge 公布飯店位於 Hallandale Beach，預計 2027 年迎賓。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "佛羅里達州"
+    "adminDivision1": "佛羅里達州",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "佛州貝殼灣俱樂部度假酒店",
+      "openingLabel": "預計開幕",
+      "note": "Hallandale Beach 新館規劃於 2027 年迎賓。俱樂部會籍與住宅均有獨立洽詢管道，飯店客房開賣日待確認。",
+      "url": "https://auberge.com/shell-bay/",
+      "action": "查看 Shell Bay"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "佛州貝殼灣俱樂部度假酒店",
+      "哈倫代爾海灘",
+      "哈蘭代爾海灘",
+      "佛羅里達",
+      "貝殼灣",
+      "Shell Bay Resort"
+    ]
   },
   {
     "row": [
@@ -528,7 +800,23 @@
         "https://www.hotelmanagement.net/development/minor-hotels-launches-wolseley-hotels-nyc-flagship",
         "https://nypost.com/2026/10/07/business/londons-posh-wolseley-heads-for-nyc-latest-in-growing-wave-of-fancy-uk-clubs-hitting-manhattan/"
       ]
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "紐約沃爾斯利酒店",
+      "openingLabel": "預計重開",
+      "note": "原 The Chatwal 將改裝為 76 間客房及套房。Minor 預計第 2 季迎賓，單館完整訂房頁仍待上線。",
+      "url": "https://www.minorhotels.com/en/upcoming-openings/the-wolseley-hotel-new-york",
+      "action": "查看紐約新館"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "紐約沃爾斯利酒店",
+      "紐約沃斯利",
+      "沃斯利",
+      "Wolseley New York"
+    ]
   },
   {
     "row": [
@@ -552,7 +840,24 @@
     "progress": "營運方 Aspen Hospitality 與飯店官網均預告 2027 年秋季於洛克斐勒中心開幕。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "紐約州"
+    "adminDivision1": "紐約州",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "紐約 The Nell 酒店",
+      "openingLabel": "預計開幕",
+      "note": "洛克斐勒中心新館已開放洽詢，預計秋季迎賓。尚未確認個人訂房日期，請與亞斯本的 The Little Nell 分開查詢。",
+      "url": "https://www.nellhotels.com/new-york",
+      "action": "查看紐約館"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "紐約 The Nell 酒店",
+      "洛克斐勒中心",
+      "洛克菲勒中心",
+      "Rockefeller Center",
+      "紐約奈爾酒店"
+    ]
   },
   {
     "row": [
@@ -571,13 +876,38 @@
       [
         "單館訂房資訊",
         "https://preferredhotels.com/hotels/us-virgin-islands/the-botany"
+      ],
+      [
+        "媒體查價紀錄",
+        "https://www.caribjournal.com/2026/11/22/st-thomas-botany-preferred/"
       ]
     ],
     "progress": "Preferred Hotels & Resorts 公布 2027 年春季開幕，館頁已接受春季起的預訂。",
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "Saint Thomas",
-    "bookingStatus": "已開放 2027 年春季起的住宿預訂。"
+    "bookingStatus": "已開放訂房",
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "聖湯瑪斯島 The Botany 度假村",
+      "openingLabel": "預計開幕",
+      "note": "Preferred 已接受春季起的預訂。Caribbean Journal 查到 3 月 1 日起可入住，並有 I Prefer 會員房價。",
+      "url": "https://preferredhotels.com/hotels/us-virgin-islands/the-botany",
+      "action": "查看 Preferred 房價",
+      "channel": "Preferred",
+      "firstStay": "2027-03-01",
+      "stayLabel": "媒體查得起日",
+      "terms": "飯店僅公布春季開幕。若行程安排在 3 月初，請先確認所選別墅的可入住日期。"
+    },
+    "searchAliases": [
+      "聖湯瑪斯島 The Botany 度假村",
+      "聖托馬斯",
+      "聖湯瑪斯",
+      "Botany Bay",
+      "St Thomas",
+      "美屬維爾京群島"
+    ]
   },
   {
     "row": [
@@ -596,12 +926,38 @@
       [
         "品牌據點",
         "https://aniprivateresorts.com/reservations/"
+      ],
+      [
+        "包場費率及條款",
+        "https://aniprivateresorts.com/wp-content/uploads/2026/12/ani-shoal-bay-rates-2026-2028.pdf"
       ]
     ],
     "progress": "ÀNI 官網公布開幕月份，Shoal Bay 與既有 Little Bay 據點分別營運。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": ""
+    "adminDivision1": "",
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "安圭拉 ÀNI 肖爾灣私人度假村",
+      "openingLabel": "預計開幕",
+      "note": "只接受整座度假村包場，每次接待一組旅客。官網已列出 Shoal Bay 的包場費率與訂金規則，請向訂房團隊確認檔期。",
+      "url": "https://aniprivateresorts.com/reservations/",
+      "action": "洽詢包場訂房",
+      "channel": "私人包場",
+      "stayLabel": "可入住日期",
+      "stayNote": "依包場檔期",
+      "minNights": 5,
+      "terms": "冬季一般日期至少 5 晚，夏季至少 7 晚，節慶與逾越節另有規定。確認預訂需支付 30% 訂金，請洽 reservations@aniprivateresorts.com。"
+    },
+    "bookingStatus": "已開放訂房",
+    "searchAliases": [
+      "安圭拉 ÀNI 肖爾灣私人度假村",
+      "安圭拉包棟",
+      "肖爾灣",
+      "沙洲灣",
+      "ANI Shoal Bay"
+    ]
   },
   {
     "row": [
@@ -668,13 +1024,42 @@
       [
         "預訂日期報導",
         "https://onemileatatime.com/news/andaz-turks-caicos-grace-bay/"
+      ],
+      [
+        "入住日期報導",
+        "https://www.paxnews.com/news/hotel/andaz-turks-caicos-accepting-reservations-april-2027-stays/"
+      ],
+      [
+        "訂房平台房型",
+        "https://www.booking.com/hotel/tc/andaz-turks-and-caicos-at-grace-bay.html"
       ]
     ],
     "progress": "開發案官網列為 2027 年春季，媒體查到 4 月 1 日起可訂房。",
     "risk": "",
     "checked": "2026-12-16",
     "adminDivision1": "Providenciales",
-    "bookingStatus": "媒體報導可預訂 2027 年 4 月 1 日起的住宿，實際日期以凱悅訂房系統為準。"
+    "bookingStatus": "已開放訂房",
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "格雷斯灣安達仕度假酒店",
+      "openingLabel": "預計開幕",
+      "note": "多家媒體報導凱悅已把首批入住日期提前至 4 月 1 日。Booking.com 另查到 7 月 6 日入住的海景房。",
+      "url": "https://www.hyatt.com/andaz/en-US/plsaz-andaz-turks-and-caicos-at-grace-bay",
+      "action": "查詢凱悅房價",
+      "channel": "凱悅官網",
+      "firstStay": "2027-04-01",
+      "stayLabel": "媒體查得起日",
+      "terms": "各訂房平台釋出的房晚不同。4 月行程請先向凱悅確認，7 月 6 日為雙人入住兩晚的查價範例。"
+    },
+    "searchAliases": [
+      "格雷斯灣安達仕度假酒店",
+      "土克凱可安達仕",
+      "特克斯和凱科斯",
+      "普羅維登西亞萊斯",
+      "葛瑞絲灣",
+      "PLSAZ"
+    ]
   },
   {
     "row": [
@@ -720,8 +1105,23 @@
     ],
     "searchAliases": [
       "巴貝多彭德里",
-      "St. Peter Barbados"
-    ]
+      "St. Peter Barbados",
+      "巴貝多 Pendry 度假酒店",
+      "巴巴多斯",
+      "斯佩茨敦",
+      "聖彼得區",
+      "Barbados"
+    ],
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "巴貝多 Pendry 度假酒店",
+      "openingLabel": "預計開幕",
+      "note": "海濱新館預計秋季迎賓，規劃 80 間客房及套房。現有銷售資訊涵蓋私人住宅與碼頭泊位，客房日期待確認。",
+      "url": "https://www.pendry.com/barbados/",
+      "action": "查看 Pendry 新館"
+    },
+    "bookingStatus": "訂房狀態待確認"
   },
   {
     "row": [
@@ -748,6 +1148,10 @@
       [
         "建築設計",
         "https://www.rvapc.com/works/cipriani-resort-residences-casino-punta-del-este/"
+      ],
+      [
+        "查看飯店訂房說明",
+        "https://ciprianiresorts.com/about/"
       ]
     ],
     "progress": "烏拉圭官方確認在原 Hotel San Rafael 基地重建。業者受訪時預計 2027 年 4 至 5 月完工，10 月開幕。",
@@ -756,6 +1160,25 @@
     "adminDivision1": "馬爾多納多省",
     "previousNames": [
       "Cipriani Punta del Este"
+    ],
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "埃斯特角城奇普里亞尼度假酒店",
+      "openingLabel": "預計開幕",
+      "note": "官網已有查房入口與訂房聯絡方式，業者受訪時預估 10 月開幕。目前尚未確認可售房晚。",
+      "url": "https://ciprianiresorts.com/about/",
+      "action": "查看飯店訂房說明",
+      "terms": "客房洽詢請寄至 reservations@ciprianipunta.com。官網列明訂房需信用卡擔保，取消規則依房價方案而定。"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "埃斯特角城奇普里亞尼度假酒店",
+      "埃斯特角",
+      "東角城",
+      "奇普里亞尼",
+      "聖拉斐爾",
+      "Hotel San Rafael"
     ]
   },
   {
@@ -810,7 +1233,25 @@
         "https://www.portada.com.uy/fasano-peninsula-avanza-hacia-2027-con-menos-habitaciones-nuevos-restaurantes-mall-y-centro-de-convenciones-100018",
         "https://cadenadelmar.uy/local/javier-azcurra-fasano-peninsula-la-primera-etapa-estara-pronta-a-fin-de-ano-la-inversion-supera-los-usd-130-millones-entre-ambas-fases-24857"
       ]
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "埃斯特角城法薩諾半島酒店",
+      "openingLabel": "預計整修完工",
+      "note": "原 Enjoy 飯店分區整修期間持續營業。9 至 10 月是整體翻新完工目標，以 Fasano 新館名入住的日期待確認。",
+      "url": "https://fasano.com.br/en/hotel/fasano-peninsula/",
+      "action": "查看法薩諾新館"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "埃斯特角城法薩諾半島酒店",
+      "埃斯特角",
+      "東角城",
+      "法薩諾",
+      "法沙諾",
+      "Fasano Peninsula"
+    ]
   },
   {
     "row": [
@@ -914,11 +1355,32 @@
       [
         "品牌名錄",
         "https://www.montage.com/destinations/"
+      ],
+      [
+        "查看 Montage 新館",
+        "https://www.montage.com/destinations/puntamita/"
       ]
     ],
     "progress": "開發商 DINE 年報將 Montage 排在 2027 年底，與鄰近的 Pendry 分期營運。",
     "risk": "",
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "蓬塔米塔 Montage 度假酒店",
+      "openingLabel": "預計開幕",
+      "note": "開發商以年底為度假村開幕目標。Montage 和附近的 Pendry 分期營運，尚未確認本館首個可訂日期。",
+      "url": "https://www.montage.com/destinations/puntamita/",
+      "action": "查看 Montage 新館"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "蓬塔米塔 Montage 度假酒店",
+      "蓬塔米塔",
+      "蓬塔米達",
+      "蒙太奇",
+      "Punta de Mita"
+    ]
   },
   {
     "row": [
@@ -1247,7 +1709,25 @@
         "https://mediahub.belmond.com/leader-in-luxury-travel-forges-ahead-with-long-term-strategy-encompassing-selective-expansion-exceptional-experiences-and-a-laser-focus-on-its-brand-environmental-and-social-initiatives-end-of-2023-m/",
         "https://mediahub.belmond.com/2024-hot-news-from-the-legendary-world-of-belmond/"
       ]
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "尤加敦 Katanchel 貝爾蒙酒店",
+      "openingLabel": "預計重開",
+      "note": "莊園修復後規劃 35 間套房。舊館 Hacienda Katanchel 的住宿紀錄無法確認新館是否已開放預訂。",
+      "url": "https://mediahub.belmond.com/2024-hot-news-from-the-legendary-world-of-belmond/",
+      "action": "查看貝爾蒙公告"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "尤加敦 Katanchel 貝爾蒙酒店",
+      "尤卡坦",
+      "尤加敦",
+      "貝夢德",
+      "卡坦切爾",
+      "Yucatán"
+    ]
   },
   {
     "row": [
@@ -1355,7 +1835,24 @@
     ],
     "progress": "開發案位於 Hudson’s Detroit 大樓。當地旅遊局列為 2027 年，飯店代表進一步透露目標為夏季。",
     "risk": "",
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "底特律艾迪遜酒店",
+      "openingLabel": "預計開幕",
+      "note": "Hudson’s Detroit 大樓內的飯店以夏季迎賓為目標。品牌住宅另售，客房開賣日期還未確認。",
+      "url": "https://www.prnewswire.com/news-releases/beyond-the-stay-marriott-internationals-luxury-group-envisions-a-new-era-of-luxury-defined-by-belonging-302954875.html",
+      "action": "查看萬豪開幕名單"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "底特律艾迪遜酒店",
+      "底特律艾迪遜",
+      "底特律艾迪森",
+      "Hudson’s Detroit",
+      "底特律 EDITION"
+    ]
   },
   {
     "row": [
@@ -1492,7 +1989,22 @@
     "links": [],
     "progress": "Pendry 已在單館頁公布 2027 年開幕，另規劃 20 戶品牌住宅。",
     "risk": "",
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "墨西哥城 Pendry 酒店",
+      "openingLabel": "預計開幕",
+      "note": "官網預告 2027 年開幕，飯店規劃 114 間客房，另有 20 戶私人住宅。尚未確認可預訂日期。",
+      "url": "https://www.pendry.com/mexico-city/",
+      "action": "查看 Pendry 新館"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "墨西哥城 Pendry 酒店",
+      "墨西哥市",
+      "Ciudad de México"
+    ]
   },
   {
     "row": [
@@ -1516,7 +2028,23 @@
     ],
     "progress": "希爾頓公布拉丁美洲新館時程，聖米格爾德阿連德華爾道夫預計 2027 年開幕。",
     "risk": "",
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "聖米格爾德阿連德華爾道夫酒店",
+      "openingLabel": "預計開幕",
+      "note": "希爾頓已列出墨西哥新館的開幕年份，尚未公布訂房日。請以 San Miguel de Allende 查詢，避免與坎昆館混淆。",
+      "url": "https://stories.hilton.com/releases/hilton-expands-lxr-hotels-resorts-in-costa-rica-marave-manuel-antonio-signing",
+      "action": "查看希爾頓公告"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "聖米格爾德阿連德華爾道夫酒店",
+      "聖米格爾",
+      "聖米格爾德阿連德",
+      "聖米格爾德阿涅德"
+    ]
   },
   {
     "row": [
@@ -1630,7 +2158,23 @@
       "https://www.pendry.com/tampa/",
       ""
     ],
-    "adminDivision1": "佛羅里達州"
+    "adminDivision1": "佛羅里達州",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "坦帕 Pendry 酒店",
+      "openingLabel": "預計開幕",
+      "note": "飯店大樓已封頂，官網仍列 2027 年開幕。河岸新館的客房與套房開賣日尚未確認。",
+      "url": "https://www.pendry.com/tampa/",
+      "action": "查看坦帕新館"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "坦帕 Pendry 酒店",
+      "坦帕灣",
+      "坦帕河濱步道",
+      "Tampa Riverwalk"
+    ]
   },
   {
     "official": true,
@@ -1663,6 +2207,14 @@
       [
         "住宿預訂公告",
         "https://stories.hilton.com/releases/naples-grande-beach-resort-to-debut-as-signia-hilton"
+      ],
+      [
+        "查詢希爾頓房價",
+        "https://www.hilton.com/en/hotels/apfsasa-signia-naples-grande-beach-resort/"
+      ],
+      [
+        "最新可訂入住日",
+        "https://www.hilton.com/en/locations/usa/florida/naples/signia-hilton/"
       ]
     ],
     "risk": "",
@@ -1680,7 +2232,7 @@
     ],
     "adminDivision1": "佛羅里達州",
     "formerName": "Naples Grande Beach Resort",
-    "bookingStatus": "已開放 2027 年 1 月 1 日起的住宿預訂。",
+    "bookingStatus": "已開放訂房",
     "ownerReview": {
       "continuity": "same",
       "checked": "2026-12-17",
@@ -1688,7 +2240,29 @@
         "https://hendersonpark.com/our-strategies/north-american-value-add-opportunistic-projects/",
         "https://www.asianhospitality.com/conversions/"
       ]
-    }
+    },
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "佛州那不勒斯格蘭德希爾頓 Signia 度假村",
+      "openingLabel": "預計換牌",
+      "note": "希爾頓訂房頁已將首個入住日從原公告的 1 月 1 日調整至 1 月 13 日。",
+      "url": "https://www.hilton.com/en/hotels/apfsasa-signia-naples-grande-beach-resort/",
+      "action": "查詢希爾頓房價",
+      "channel": "希爾頓官網",
+      "firstStay": "2027-01-13",
+      "stayLabel": "官網入住起日",
+      "terms": "開幕加碼活動另有日期限制。1 月 15 日至 7 月 15 日符合活動資格的住宿滿 3 晚，可額外獲得 5,000 點 Hilton Honors 點數。請確認所選方案有列出此優惠。"
+    },
+    "searchAliases": [
+      "佛州那不勒斯格蘭德希爾頓 Signia 度假村",
+      "佛州那不勒斯",
+      "拿坡里",
+      "那不勒斯格蘭德",
+      "佛羅里達",
+      "Naples Grande",
+      "APFSASA"
+    ]
   },
   {
     "row": [
@@ -1711,12 +2285,37 @@
       [
         "集團公告",
         "https://www.prnewswire.com/news-releases/beyond-the-stay-marriott-internationals-luxury-group-envisions-a-new-era-of-luxury-defined-by-belonging-302954875.html"
+      ],
+      [
+        "查詢平台房價",
+        "https://www.booking.com/hotel/us/jw-marriott-detroit-water-square.html"
       ]
     ],
     "progress": "萬豪底特律新館名錄列出 3 月，單館頁確認飯店以空橋連接 Huntington Place。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "密西根州"
+    "adminDivision1": "密西根州",
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "底特律水廣場 JW 萬豪酒店",
+      "openingLabel": "預計開幕",
+      "note": "萬豪預告 3 月開幕。Booking.com 已查到 5 月 2 日至 4 日雙人入住的市景與河景房，首個可訂日期仍待確認。",
+      "url": "https://www.booking.com/hotel/us/jw-marriott-detroit-water-square.html",
+      "action": "查詢平台房價",
+      "channel": "Booking.com",
+      "sampleStay": "2027-05-02",
+      "terms": "此日期為一般客房查價範例。團體或會議訂房請另向飯店確認合約房量及入住日期。"
+    },
+    "bookingStatus": "已開放訂房",
+    "searchAliases": [
+      "底特律水廣場 JW 萬豪酒店",
+      "底特律 JW 萬豪",
+      "Water Square",
+      "亨廷頓會展中心",
+      "Huntington Place",
+      "DTWJD"
+    ]
   },
   {
     "row": [
@@ -1731,11 +2330,45 @@
     ],
     "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "官方翻修公告",
+        "https://www.ritzcarlton.com/en/hotels/miazl-the-ritz-carlton-bal-harbour-miami/overview/renovation/"
+      ],
+      [
+        "重開訂房報導",
+        "https://thepointsguy.com/news/ritz-carlton-bal-harbour-miami-reopening"
+      ],
+      [
+        "訂房平台房型",
+        "https://www.booking.com/hotel/us/the-ritz-carlton-bal-harbour.html"
+      ]
+    ],
     "progress": "飯店官網預告將於 2027 年 2 月重新迎賓，翻修範圍包括客房、餐飲及休閒設施。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "佛羅里達州"
+    "adminDivision1": "佛羅里達州",
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "邁阿密巴爾港麗思卡爾頓酒店",
+      "openingLabel": "預計重開",
+      "note": "飯店預告 2 月重開，The Points Guy 報導可從 2 月 1 日入住。Booking.com 另查到 3 月 15 日起兩晚的海景雙臥套房。",
+      "url": "https://www.ritzcarlton.com/en/hotels/miazl-the-ritz-carlton-bal-harbour-miami/overview/",
+      "action": "查詢麗思卡爾頓房價",
+      "channel": "飯店直訂",
+      "firstStay": "2027-02-01",
+      "stayLabel": "媒體查得起日",
+      "terms": "2 月的日期來自媒體查價，官網翻修公告僅列出月份。請以所選日期及房型的實際報價為準。"
+    },
+    "bookingStatus": "已開放訂房",
+    "searchAliases": [
+      "邁阿密巴爾港麗思卡爾頓酒店",
+      "邁阿密巴爾港",
+      "巴爾港",
+      "麗茲卡爾頓",
+      "MIAZL"
+    ]
   },
   {
     "row": [
@@ -1768,7 +2401,25 @@
         "https://www.irvinecompany.com/press-release/marriott-to-manage-resort-at-pelican-hill/",
         "https://pelicanhill.com/press/resort-at-pelican-hill-announces-management-agreement-with-marriott-international/"
       ]
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "鵜鶘山瑞吉莊園度假酒店",
+      "openingLabel": "預計換牌",
+      "note": "原度假村分區施工，仍可預訂部分獨棟客房。預計秋季換牌，指定以瑞吉品牌入住的日期待確認。",
+      "url": "https://pelicanhill.com/the-next-chapter/",
+      "action": "查看分區施工安排"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "鵜鶘山瑞吉莊園度假酒店",
+      "鵜鶘山",
+      "紐波特海灘",
+      "新港灘",
+      "加州",
+      "Pelican Hill Resort"
+    ]
   },
   {
     "row": [
@@ -1809,7 +2460,26 @@
         "https://www.prnewswire.com/news-releases/marriott-international-signs-agreement-to-bring-st-regis-hotels--resorts-to-kapalua-bay-hawaii-302713857.html",
         "https://lionsheadcp.com/"
       ]
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "茂宜島卡帕魯亞瑞吉莊園",
+      "openingLabel": "預計換牌",
+      "note": "萬豪目前以 The Resort at Kapalua Bay 館名接單。翻修完成後才會換牌，尚未確認適用瑞吉服務的首個房晚。",
+      "url": "https://www.marriott.com/en-us/hotels/oggxr-the-resort-at-kapalua-bay-maui/overview/",
+      "action": "查看現行館名"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "茂宜島卡帕魯亞瑞吉莊園",
+      "毛伊島",
+      "夏威夷",
+      "卡帕魯亞灣",
+      "卡帕魯瓦",
+      "Montage Kapalua Bay",
+      "OGGXR"
+    ]
   },
   {
     "row": [
@@ -1828,6 +2498,10 @@
       [
         "飯店翻修公告",
         "https://www.plantersinn.com/"
+      ],
+      [
+        "團體訂房說明",
+        "https://www.plantersinn.com/contact-us.htm"
       ]
     ],
     "progress": "Planters Inn 已加入 Luxury Collection。既有飯店正在整修，萬豪列入 2027 年迎賓名單。",
@@ -1842,7 +2516,26 @@
         "https://hotelbusiness.com/crystal-creek-capital-acquires-planters-inn/",
         "https://www.plantersinn.com/"
       ]
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "查爾斯頓 Planters Inn 豪華精選酒店",
+      "openingLabel": "預計重開",
+      "note": "飯店已加入豪華精選，官網正接受重開通知登記。目前尚未確認整修後的可訂日期。",
+      "url": "https://www.plantersinn.com/",
+      "action": "查看重開通知",
+      "terms": "需要 5 間以上客房須直接洽飯店團體訂房。可寄至 reservations@plantersinn.com。"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "查爾斯頓 Planters Inn 豪華精選酒店",
+      "查爾斯頓",
+      "查爾斯敦",
+      "普蘭特斯",
+      "種植園旅館",
+      "法國區"
+    ]
   },
   {
     "row": [
@@ -1952,7 +2645,24 @@
     "progress": "萬豪已公布墨西哥城 2027 年開幕計畫，尚未確認是否由其他飯店換牌。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "墨西哥城"
+    "adminDivision1": "墨西哥城",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "墨西哥城艾迪遜酒店",
+      "openingLabel": "預計開幕",
+      "note": "萬豪將墨西哥城列入 EDITION 的開幕名單，尚未公布可預訂的客房日期。",
+      "url": "https://www.prnewswire.com/news-releases/beyond-the-stay-marriott-internationals-luxury-group-envisions-a-new-era-of-luxury-defined-by-belonging-302954875.html",
+      "action": "查看萬豪開幕名單"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "墨西哥城艾迪遜酒店",
+      "墨西哥市",
+      "墨西哥城艾迪森",
+      "墨西哥城 EDITION",
+      "Ciudad de México"
+    ]
   },
   {
     "row": [
@@ -2019,7 +2729,24 @@
     "progress": "萬豪公布飯店規劃 164 間客房及 31 間套房，預計 2027 年開幕。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "Providenciales"
+    "adminDivision1": "Providenciales",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "土克凱可瑞吉度假酒店",
+      "openingLabel": "預計開幕",
+      "note": "瑞吉預計在格雷斯灣迎賓，規劃 164 間客房及 31 間套房。同海灣麗思卡爾頓的房價僅適用於既有館。",
+      "url": "https://www.prnewswire.com/news-releases/new-year-new-destinations-marriott-internationals-luxury-openings-across-the-caribbean--latin-america-in-2027-302961357.html",
+      "action": "查看萬豪新館計畫"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "土克凱可瑞吉度假酒店",
+      "格雷斯灣",
+      "特克斯和凱科斯",
+      "土克凱可群島瑞吉",
+      "Providenciales"
+    ]
   },
   {
     "row": [
@@ -2090,7 +2817,24 @@
     "progress": "萬豪在加勒比海及拉丁美洲開幕公告中列出這座 66 間客房的海濱度假村。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "拉阿爾塔格拉西亞省"
+    "adminDivision1": "拉阿爾塔格拉西亞省",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "蓬塔卡納 Serena 豪華精選度假酒店",
+      "openingLabel": "預計開幕",
+      "note": "萬豪已公布這座 66 間客房的海濱度假村。查詢請認明 Luxury Collection，目前尚未確認可訂日期。",
+      "url": "https://www.prnewswire.com/news-releases/new-year-new-destinations-marriott-internationals-luxury-openings-across-the-caribbean--latin-america-in-2027-302961357.html",
+      "action": "查看萬豪開幕公告"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "蓬塔卡納 Serena 豪華精選度假酒店",
+      "蓬塔卡納",
+      "蓬塔卡娜",
+      "賽蓮娜",
+      "多明尼加共和國"
+    ]
   },
   {
     "row": [
@@ -2099,7 +2843,7 @@
       "Isla Verde",
       "Ritz-Carlton",
       "2027",
-      "5 月 · 翻修重開",
+      "6 月 · 翻修重開",
       "https://www.marriott.com/en-us/destinations/puerto-rico/new-hotels.mi",
       "翻修重開"
     ],
@@ -2115,10 +2859,28 @@
         "https://www.prnewswire.com/news-releases/new-year-new-destinations-marriott-internationals-luxury-openings-across-the-caribbean--latin-america-in-2027-302961357.html"
       ]
     ],
-    "progress": "萬豪波多黎各新館名錄列出 5 月，飯店位於卡羅萊納市的 Isla Verde。",
+    "progress": "萬豪波多黎各新館名錄已將重開月份由 5 月調整為 2027 年 6 月。飯店位於卡羅萊納市的 Isla Verde 海灘。",
     "risk": "",
-    "checked": "2026-12-16",
-    "adminDivision1": "卡羅萊納市"
+    "checked": "2026-12-22",
+    "adminDivision1": "卡羅萊納市",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "聖胡安麗思卡爾頓酒店",
+      "openingLabel": "預計重開",
+      "note": "萬豪最新名錄已改列 6 月重開。單館頁已公布房型，尚未確認一般客房可預訂的日期。",
+      "url": "https://www.marriott.com/en-us/destinations/puerto-rico/new-hotels.mi",
+      "action": "查看萬豪最新時程"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "聖胡安麗思卡爾頓酒店",
+      "聖胡安",
+      "聖胡安麗茲卡爾頓",
+      "波多黎各麗思卡爾頓",
+      "卡羅萊納",
+      "SJURZ"
+    ]
   },
   {
     "row": [
@@ -2261,7 +3023,25 @@
         "https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202306%2F1523NWS160620231828590552E.pdf#page=7",
         "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=340"
       ]
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "紐約雅典娜廣場 Nobu 酒店",
+      "openingLabel": "預計換牌",
+      "note": "曼哈頓上東城原館正改裝為 Nobu，品牌官網仍列為即將開幕。查詢時請認明東 64 街的紐約館。",
+      "url": "https://www.nobuhotels.com/hotel-collection/plaza-athenee-nobu-hotel-new-york/",
+      "action": "查看 Nobu 新館"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "紐約雅典娜廣場 Nobu 酒店",
+      "雅典娜廣場",
+      "雅典娜廣場飯店",
+      "上東城",
+      "Upper East Side",
+      "East 64th Street"
+    ]
   },
   {
     "row": [
@@ -2580,13 +3360,28 @@
       "巴塔哥尼亞",
       "巴塔哥尼亞莊園",
       "埃斯克爾",
-      "Chubut"
+      "Chubut",
+      "巴塔哥尼亞阿羅約佩斯卡多莊園",
+      "阿羅約佩斯卡多",
+      "巴塔哥尼亞私人莊園",
+      "飛蠅釣"
     ],
     "scopeReview": {
       "basis": "luxury",
       "source": "https://www.theriverhousegroup.com/arroyo-pescado/",
       "checked": "2026-12-17"
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "巴塔哥尼亞阿羅約佩斯卡多莊園",
+      "openingLabel": "預計開幕",
+      "note": "一般旅客預計 3 月 1 日起入住，2 月日環食活動僅限特定團體。官網可洽詢 4 天或 7 天行程，空房需由莊園回覆。",
+      "url": "https://www.theriverhousegroup.com/arroyo-pescado/",
+      "action": "洽詢莊園行程",
+      "terms": "6 間客房最多接待 12 人。可寄日期、人數與活動偏好至 sales@theriverhousegroup.com，請莊園確認報價與房況。"
+    },
+    "bookingStatus": "訂房狀態待確認"
   },
   {
     "row": [
@@ -2611,6 +3406,14 @@
       [
         "PANROTAS 專訪",
         "https://www.panrotas.com.br/hotelaria/mercado/2026/12/the-almer-nova-bandeira-de-luxo-da-ich-sera-inaugurada-em-janeiro-confira-detalhes_234482.html"
+      ],
+      [
+        "查詢平台房價",
+        "https://www.booking.com/hotel/br/the-almer-porto-alegre.html"
+      ],
+      [
+        "希爾頓直訂狀態",
+        "https://www.hilton.com/en/hotels/poaamup-the-almer-porto-alegre/"
       ]
     ],
     "checked": "2026-12-17",
@@ -2618,13 +3421,31 @@
     "searchAliases": [
       "阿雷格里港",
       "愉港",
-      "Porto Alegre Country Club"
+      "Porto Alegre Country Club",
+      "阿雷格里港 The Almer 酒店",
+      "阿列格雷港",
+      "快樂港",
+      "Tapestry Collection",
+      "POAAMUP"
     ],
     "scopeReview": {
       "basis": "luxury",
       "source": "https://www.thealmerhotels.com.br/sobre-nos",
       "checked": "2026-12-17"
-    }
+    },
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "阿雷格里港 The Almer 酒店",
+      "openingLabel": "預計開幕",
+      "note": "Booking.com 已查到 1 月 19 日起兩晚的豪華雙床房。希爾頓官網仍註明尚未接單，請依預訂管道確認。",
+      "url": "https://www.booking.com/hotel/br/the-almer-porto-alegre.html",
+      "action": "查詢平台房價",
+      "channel": "Booking.com",
+      "sampleStay": "2027-01-19",
+      "terms": "查價範例為 2 位成人，1 月 21 日退房。若需希爾頓會員房價或點數住宿，請另查希爾頓的可訂日期。"
+    },
+    "bookingStatus": "已開放訂房"
   },
   {
     "row": [
@@ -2772,14 +3593,33 @@
       "Uyuni Salt Flats",
       "烏尤尼鹽沼",
       "天空之鏡",
-      "Potosí"
+      "Potosí",
+      "烏尤尼鹽湖 Samkani 奢華營地",
+      "薩姆卡尼",
+      "烏尤尼",
+      "Uyuni",
+      "Abercrombie & Kent"
     ],
     "scopeReview": {
       "basis": "luxury",
       "source": "https://www.abercrombiekent.com/sanctuary/samkani-camp-bolivia",
       "checked": "2026-12-17"
     },
-    "bookingStatus": "營運商已開放預訂。"
+    "bookingStatus": "已開放訂房",
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "烏尤尼鹽湖 Samkani 奢華營地",
+      "openingLabel": "預計開幕",
+      "note": "A&K 已開放預訂，費率從 12 月 1 日起算。首期僅有 2 間 Airstream 拖車套房，其餘 3 間預計隔年 2 月加入。",
+      "url": "https://www.abercrombiekent.com/stays/latin-america-camps-riverboats/samkani-camp-bolivia",
+      "action": "查看房價與空房",
+      "channel": "營運方預訂",
+      "firstStay": "2027-12-01",
+      "stayLabel": "公告房價起日",
+      "minNights": 2,
+      "terms": "至少連住 2 晚。雙人同住時按每人每晚計價，含烏尤尼機場來回接送。實際開放房晚請洽營地。"
+    }
   },
   {
     "row": [
@@ -2810,13 +3650,24 @@
       "InterContinental Samborondón",
       "Samborondon",
       "桑博龍東",
-      "Guayas"
+      "Guayas",
+      "瓜雅基爾"
     ],
     "scopeReview": {
       "basis": "luxury",
       "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-to-bring-its-pioneering-intercontinental-brand-to-ecuador",
       "checked": "2026-12-17"
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "瓜亞基爾洲際酒店",
+      "openingLabel": "預計開幕",
+      "note": "開發商預估第 4 季至 2028 年初迎賓，實際開幕可能跨年。飯店位於 Samborondón，尚未公布首個可訂房晚。",
+      "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-to-bring-its-pioneering-intercontinental-brand-to-ecuador",
+      "action": "查看洲際開發公告"
+    },
+    "bookingStatus": "訂房狀態待確認"
   },
   {
     "row": [
@@ -2847,13 +3698,28 @@
       "Golfo de Papagayo",
       "Guanacaste",
       "帕帕加約瑞吉",
-      "巴帕加約灣"
+      "巴帕加約灣",
+      "帕帕加約灣瑞吉度假酒店",
+      "帕帕加約",
+      "巴巴加約",
+      "Papagayo",
+      "哥斯大黎加瑞吉"
     ],
     "scopeReview": {
       "basis": "luxury",
       "source": "https://srresidencespapagayo.com/the-st-regis-papagayo-resort-in-costa-rica-breaks-ground/",
       "checked": "2026-12-17"
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "帕帕加約灣瑞吉度假酒店",
+      "openingLabel": "預計開幕",
+      "note": "開發商已公布飯店的 120 間客房及套房。143 戶品牌住宅另行銷售，尚未確認飯店接單日期。",
+      "url": "https://srresidencespapagayo.com/the-st-regis-papagayo-resort-in-costa-rica-breaks-ground/",
+      "action": "查看度假村工程"
+    },
+    "bookingStatus": "訂房狀態待確認"
   },
   {
     "row": [
@@ -3002,14 +3868,14 @@
       "San Rafael",
       "Registry Collection Hotels",
       "2027",
-      "媒體預估",
+      "媒體預估 · 另有 2028 年報導",
       "https://www.iprofesional.com/vinos/453667-una-tradicional-bodega-de-mendoza-alojara-un-hotel-de-alta-gama.amp",
       ""
     ],
     "official": false,
     "adminDivision1": "門多薩省",
     "profile": "",
-    "progress": "當地媒體報導，Roca 家族將在聖拉斐爾酒莊開設溫德姆旗下 Registry Collection Hotels 度假酒店，預計 2027 年迎賓。客房及別墅數量待確認。",
+    "progress": "Roca 家族規劃在聖拉斐爾酒莊開設溫德姆旗下 Registry Collection Hotels 度假酒店。當地媒體預估 2027 年，另有報導指向 2028 年，開幕時程仍待確認。",
     "links": [
       [
         "當地旅遊媒體報導",
@@ -3018,22 +3884,40 @@
       [
         "溫德姆品牌定位",
         "https://corporate.wyndhamhotels.com/news-releases/wyndham-expands-global-luxury-portfolio-through-strategic-partnership-with-hotelrez-hotels-resorts/"
+      ],
+      [
+        "另一開幕年份報導",
+        "https://hotevia.info/wyndham-hotels-resorts-desarrolla-en-mendoza-nuevo-proyecto-roca-winery-san-rafael-a-registry-collection-hotel-spa/"
       ]
     ],
-    "checked": "2026-12-17",
+    "checked": "2026-12-22",
     "risk": "",
     "searchAliases": [
       "Roca Winery San Rafael Hotel & Spa",
       "Bodega Roca",
       "聖拉斐爾",
       "San Rafael Mendoza",
-      "Roca Winery, a Registry Collection Hotel & Spa"
+      "Roca Winery, a Registry Collection Hotel & Spa",
+      "聖拉斐爾羅卡酒莊度假酒店",
+      "羅卡酒莊",
+      "Alfredo Roca",
+      "門多薩"
     ],
     "scopeReview": {
       "basis": "luxury",
       "source": "https://corporate.wyndhamhotels.com/news-releases/wyndham-expands-global-luxury-portfolio-through-strategic-partnership-with-hotelrez-hotels-resorts/",
       "checked": "2026-12-17"
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "聖拉斐爾羅卡酒莊度假酒店",
+      "openingLabel": "媒體預估開幕",
+      "note": "當地媒體列 2027 年，另有報導列 2028 年。飯店開幕與客房預訂日期仍待確認。",
+      "url": "https://www.iprofesional.com/vinos/453667-una-tradicional-bodega-de-mendoza-alojara-un-hotel-de-alta-gama.amp",
+      "action": "查看當地報導"
+    },
+    "bookingStatus": "訂房狀態待確認"
   },
   {
     "row": [
@@ -3163,12 +4047,27 @@
     "searchAliases": [
       "Rixos Cancún",
       "Cancún",
-      "坎昆里克索斯"
+      "坎昆里克索斯",
+      "坎昆里克索斯全包式度假酒店",
+      "坎昆",
+      "坎康",
+      "坎昆瑞克索斯",
+      "Rixos 坎昆"
     ],
     "scopeReview": {
       "basis": "luxury",
       "source": "https://ennismore.com/brands/rixos/",
       "checked": "2026-12-21"
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "坎昆里克索斯全包式度假酒店",
+      "openingLabel": "預計開幕",
+      "note": "雅高預告 Rixos 美洲首館春季在坎昆開幕，規劃 345 間客房。全包住宿的可訂日期尚未確認。",
+      "url": "https://press.accor.com/the-world-awaits-accor-unveils-some-of-its-most-notable-2027-hotel-openings/?lang=eng",
+      "action": "查看雅高開幕名單"
+    },
+    "bookingStatus": "訂房狀態待確認"
   }
 ]

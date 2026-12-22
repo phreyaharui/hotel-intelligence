@@ -25,7 +25,24 @@
     "progress": "希爾頓規劃在雪梨環形碼頭開設澳洲首間華爾道夫。澳洲旅遊局列 220 間客房，其中 41 間為套房。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "新南威爾斯州"
+    "adminDivision1": "新南威爾斯州",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "雪梨華爾道夫酒店",
+      "openingLabel": "預計開幕",
+      "note": "希爾頓預告第 3 季在環形碼頭迎賓。新館規劃 220 間客房，其中包含 41 間套房，首個可訂日期仍待確認。",
+      "url": "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027",
+      "action": "查看希爾頓預告"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "雪梨華爾道夫酒店",
+      "雪梨華爾道夫",
+      "悉尼",
+      "環形碼頭",
+      "Circular Quay"
+    ]
   },
   {
     "row": [
@@ -66,7 +83,25 @@
         "https://stories.hilton.com/releases/lxr-hotels-resorts-debuts-in-australia-new-signing-in-south-east-queensland",
         "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027"
       ]
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "黃金海岸 LXR 度假酒店",
+      "openingLabel": "預計換牌",
+      "note": "希爾頓訂房網目前仍列 Imperial Hotel Gold Coast。第 3 季為 LXR 改裝亮相目標，換牌後的住宿日期待確認。",
+      "url": "https://www.hilton.com/en/hotels/oololol-imperial-hotel-gold-coast/",
+      "action": "查看現行飯店頁"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "黃金海岸 LXR 度假酒店",
+      "黃金海岸帝國酒店",
+      "黃金海岸范思哲",
+      "凡賽斯",
+      "Palazzo Versace",
+      "Imperial Hotel Gold Coast"
+    ]
   },
   {
     "row": [
@@ -120,8 +155,23 @@
     },
     "searchAliases": [
       "Noah’s Hotel Christchurch",
-      "Noah's Hotel Christchurch"
-    ]
+      "Noah's Hotel Christchurch",
+      "基督城喜來登酒店",
+      "克賴斯特徹奇",
+      "基督城喜來登",
+      "Christchurch Sheraton"
+    ],
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "基督城喜來登酒店",
+      "openingLabel": "預計重開",
+      "note": "萬豪新館公告列第 3 季，會議名錄仍列第 4 季。一般客房尚未確認可訂日期。",
+      "url": "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
+      "action": "查看萬豪開幕計畫",
+      "terms": "會議與團體需求可洽萬豪業務團隊 sales.australia@marriott.com，請註明 Sheraton Christchurch。"
+    },
+    "bookingStatus": "訂房狀態待確認"
   },
   {
     "row": [
@@ -166,7 +216,28 @@
         "https://abr.business.gov.au/ABN/View?id=26113608414",
         "https://www.emirates.com/media-centre/emirates-and-marriott-international-to-bring-first-ever-ritz-carlton-lodge-globally-to-australias-wolgan-valley/"
       ]
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "沃根谷阿聯酋麗思卡爾頓山莊",
+      "openingLabel": "預計重開",
+      "note": "大藍山保育區的原 One&Only 將以麗思卡爾頓山莊重開。萬豪列有 40 棟住宿，首個可訂房晚尚待確認。",
+      "url": "https://www.marriott.com/meeting-event-hotels/group-reservations/anzp-meetings",
+      "action": "查看萬豪聯絡資料",
+      "terms": "指定入住日期與房型可直接洽 wolganvalley@ritzcarlton.com。"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "沃根谷阿聯酋麗思卡爾頓山莊",
+      "沃爾根谷",
+      "沃根谷",
+      "大藍山",
+      "藍山",
+      "Greater Blue Mountains",
+      "One and Only",
+      "麗茲卡爾頓"
+    ]
   },
   {
     "row": [
@@ -234,7 +305,24 @@
     "progress": "皇后鎮官方旅遊機構列為 2027 年底開幕。萬豪與 PHC Queenstown 簽約，規劃可眺望瓦卡蒂普湖的新建度假飯店。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "奧塔哥大區"
+    "adminDivision1": "奧塔哥大區",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "皇后鎮瑞吉酒店",
+      "openingLabel": "預計開幕",
+      "note": "皇后鎮旅遊機構預告年底迎賓，新館規劃 145 間客房，可眺望瓦卡蒂普湖。尚未確認一般訂房或點數住宿的開放日期。",
+      "url": "https://marketing.queenstownnz.nz/acton/media/44251/qcb-newsletter-mar-2026",
+      "action": "查看皇后鎮旅遊公告"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "皇后鎮瑞吉酒店",
+      "皇后鎮瑞吉",
+      "瓦卡蒂普湖",
+      "Queenstown",
+      "Lake Wakatipu"
+    ]
   },
   {
     "row": [
@@ -267,7 +355,27 @@
         "https://pacificbeachcomber.com/wp-content/uploads/2022/07/PBSC-Sustainability-ESG-Report-2022.pdf#page=9",
         "https://www.ihgplc.com/en/news-and-media/news-releases/2026/regent-hotels-and-resorts-to-debut-in-french-polynesia-with-signing-of-regent-bora-bora"
       ]
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "波拉波拉島麗晶度假酒店",
+      "openingLabel": "預計重開",
+      "note": "原洲際已停業整修，IHG 預告年底以麗晶品牌重開。84 棟水上別墅尚未公布可以確認入住的日期。",
+      "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/regent-hotels-and-resorts-to-debut-in-french-polynesia-with-signing-of-regent-bora-bora?cm_mmc=social_own-_-re-_-glo-_-qe-_-ev-_-fb",
+      "action": "查看麗晶換牌公告"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "波拉波拉島麗晶度假酒店",
+      "波拉波拉",
+      "博拉博拉",
+      "大溪地",
+      "法屬波利尼西亞",
+      "塔希提",
+      "波拉波拉洲際",
+      "Thalasso"
+    ]
   },
   {
     "row": [
@@ -294,12 +402,34 @@
       [
         "紐西蘭開幕名錄",
         "https://www.travelmonitor.com.au/new-zealand-lines-up-hotel-openings-for-2027/"
+      ],
+      [
+        "皇后鎮旅宿介紹",
+        "https://www.queenstownnz.co.nz/stories/post/whats-new-in-queenstowns-business-events-scene/"
       ]
     ],
     "progress": "戶田建設列 2027 年，皇后鎮旅遊機構的工程資料列年底。新館鄰近 Kamana Lakehouse，分開計算。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "奧塔哥大區"
+    "adminDivision1": "奧塔哥大區",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "皇后鎮 NOCTIS 奢華別墅",
+      "openingLabel": "預計開幕",
+      "note": "新館與 Kamana Lakehouse 分開營運。預計年底開放 10 棟別墅，請以 NOCTIS 名稱洽詢住宿日期。",
+      "url": "https://www.noctisresort.co.nz/",
+      "action": "查看 NOCTIS 官網"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "皇后鎮 NOCTIS 奢華別墅",
+      "瓦卡蒂普湖",
+      "皇后鎮別墅",
+      "Queenstown",
+      "Fernhill",
+      "卡瑪納"
+    ]
   },
   {
     "row": [
@@ -308,7 +438,7 @@
       "Denarau Island",
       "JW Marriott",
       "2027",
-      "第 1 季 · 282 間",
+      "2 月 · 282 間",
       "https://fhta.com.fj/jw-marriott-to-debut-in-fiji-through-conversion-of-westin-denarau/",
       "品牌轉換"
     ],
@@ -329,9 +459,9 @@
         "https://fhta.com.fj/business/westin-denarau-island/"
       ]
     ],
-    "progress": "簽約公告以 Westin Fiji Golf Resort & Spa 稱呼原館。目標為 2027 年第 1 季，萬豪名錄曾列 2 月。部分餐飲及水療設施將稍晚開放。",
+    "progress": "萬豪斐濟名錄列出 2027 年 2 月。原威斯汀翻修後將以 JW 萬豪品牌迎賓，Coco Village 及 Serein 成人泳池等設施預計稍晚開放。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "formerName": "The Westin Denarau Island Resort & Spa",
     "previousNames": [
       "The Westin Fiji Golf Resort & Spa",
@@ -344,7 +474,27 @@
         "https://myfnpf.com.fj/hotel-properties/",
         "https://fhta.com.fj/jw-marriott-to-debut-in-fiji-through-conversion-of-westin-denarau/"
       ]
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "斐濟 JW 萬豪度假酒店",
+      "openingLabel": "預計換牌",
+      "note": "萬豪斐濟名錄列 2 月開幕。原訂 2026 年 12 月開放預訂，目前尚未確認可售房晚。部分餐廳與泳池將稍晚開放。",
+      "url": "https://www.marriott.com/en-us/hotels/nanjw-jw-marriott-fiji-resort-and-spa/overview/",
+      "action": "查看萬豪房型",
+      "terms": "若希望使用 Serein 成人泳池或 Coco Village，請向飯店確認入住期間的開放項目。"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "斐濟 JW 萬豪度假酒店",
+      "丹娜拉島",
+      "丹那勞島",
+      "斐濟威斯汀",
+      "Westin Fiji",
+      "NANJW",
+      "斐濟萬豪"
+    ]
   },
   {
     "row": [
@@ -493,7 +643,7 @@
       "Rarotonga",
       "The Grand Resort",
       "2027",
-      "61 間套房 · 月份待確認",
+      "5 月 · 61 間套房",
       "https://www.grandrarotonga.com/resort",
       ""
     ],
@@ -504,12 +654,36 @@
       [
         "優惠與入住期間",
         "https://www.grandrarotonga.com/copy-of-specials"
+      ],
+      [
+        "查詢平台房價",
+        "https://www.booking.com/hotel/ck/the-grand-resort-rarotonga.html"
       ]
     ],
-    "progress": "官網頁首改列 2027 年 5 月，優惠內文仍有 4 月起入住的方案。暫不採用舊版 4 月 1 日作為正式開幕日。",
+    "progress": "官網頁首列出 2027 年 5 月開幕，訂房平台已出現 5 月 1 日入住的房價。官網優惠頁另列 4 月起的適用期間，確切開幕日待確認。",
     "risk": "",
-    "checked": "2026-12-16",
-    "bookingStatus": "官網已提供訂房入口，實際開幕日待確認。"
+    "checked": "2026-12-22",
+    "bookingStatus": "已開放訂房",
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "拉羅湯加島 The Grand 度假村",
+      "openingLabel": "預計開幕",
+      "note": "成人限定。官網頁首預告 5 月開幕，Booking.com 查到 5 月 1 日起兩晚的雙臥套房。官網優惠頁仍有 4 月舊日期。",
+      "url": "https://www.booking.com/hotel/ck/the-grand-resort-rarotonga.html",
+      "action": "查詢平台房價",
+      "channel": "Booking.com",
+      "sampleStay": "2027-05-01",
+      "terms": "官網開幕優惠另須至少連住 3 晚，與平台查價範例分開。官網列明須在 2026 年 12 月 31 日前預訂，實際適用房晚請先向飯店確認。"
+    },
+    "searchAliases": [
+      "拉羅湯加島 The Grand 度假村",
+      "拉羅湯加",
+      "拉洛東加",
+      "拉羅東加",
+      "拉羅湯加島",
+      "Cook Islands"
+    ]
   },
   {
     "row": [
@@ -567,12 +741,35 @@
       [
         "市府旅宿名錄",
         "https://atparramatta.com/business/hotels-visitor-economy/a-new-era-premium-stays"
+      ],
+      [
+        "萬豪會議名錄",
+        "https://www.marriott.com/meeting-event-hotels/group-reservations/anzp-meetings"
       ]
     ],
     "checked": "2026-12-16",
     "risk": "",
     "previousNames": [
       "Sydney Marriott Hotel, Parramatta"
+    ],
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "雪梨帕拉馬塔萬豪酒店",
+      "openingLabel": "預計開幕",
+      "note": "萬豪新館與會議名錄均列第 4 季迎賓。飯店位在 One City Square，尚未確認一般客房的可訂日期。",
+      "url": "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
+      "action": "查看萬豪新館公告"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "雪梨帕拉馬塔萬豪酒店",
+      "帕拉馬塔",
+      "巴拉馬打",
+      "帕拉瑪塔",
+      "悉尼",
+      "One City Square",
+      "Sydney Parramatta"
     ]
   },
   {
@@ -582,21 +779,29 @@
       "阿得雷德",
       "Kimpton",
       "2027",
-      "第 1 季 · 170 間",
+      "1 月 27 日 · 媒體報導",
       "https://www.ihg.com/kimptonhotels/hotels/us/en/adelaide/adlmf/hoteldetail",
       "改裝重開"
     ],
     "official": true,
     "adminDivision1": "南澳州",
     "profile": "",
-    "progress": "原 Mayfair Hotel 位於 King William Street 的歷史建築內，整修後將掛上金普頓品牌。IHG 的單館公告列 2027 年第 1 季。",
+    "progress": "原 Mayfair Hotel 改裝後將以金普頓品牌迎賓。IHG 公告列 2027 年第 1 季，當地媒體報導為 1 月 27 日，同日已有平台房價。",
     "links": [
       [
         "IHG 簽約公告",
         "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-and-ark-capital-unveil-kimpton-mayfair-adelaide"
+      ],
+      [
+        "查詢平台房價",
+        "https://www.booking.com/hotel/au/kimpton-mayfair-hotel-adelaide-by-ihg.html"
+      ],
+      [
+        "當地重開日期報導",
+        "https://www.adelaidenow.com.au/news/south-australia/adelaides-mayfair-hotel-to-reopen-in-january-after-multimilliondollar-revamp-and-kimpton-rebrand/news-story/d48a70ef38ae9e4567b7d2c19a14a50f"
       ]
     ],
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "risk": "",
     "formerName": "The Mayfair Hotel Adelaide",
     "ownerReview": {
@@ -606,7 +811,29 @@
         "https://announcements.asx.com.au/asxpdf/20260224/pdf/06wn31z715b1fb.pdf#page=27",
         "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-and-ark-capital-unveil-kimpton-mayfair-adelaide"
       ]
-    }
+    },
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "阿得雷德金普頓梅菲爾酒店",
+      "openingLabel": "預計重開",
+      "note": "當地媒體報導 1 月 27 日重開。Booking.com 已查到同日入住、1 月 29 日退房的雙人房價。",
+      "url": "https://www.booking.com/hotel/au/kimpton-mayfair-hotel-adelaide-by-ihg.html",
+      "action": "查詢平台房價",
+      "channel": "Booking.com",
+      "sampleStay": "2027-01-27",
+      "terms": "查價涵蓋基本客房及頂級客房。若要使用 IHG One Rewards 點數或會員房價，請另查 IHG 官網。"
+    },
+    "bookingStatus": "已開放訂房",
+    "searchAliases": [
+      "阿得雷德金普頓梅菲爾酒店",
+      "阿德雷德",
+      "阿德萊德",
+      "梅費爾",
+      "美菲爾",
+      "阿得雷德金普頓",
+      "ADLMF"
+    ]
   },
   {
     "row": [
@@ -634,7 +861,25 @@
       ]
     ],
     "checked": "2026-12-16",
-    "risk": ""
+    "risk": "",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "坎培拉 Crystalbrook Aurora 酒店",
+      "openingLabel": "預計開幕",
+      "note": "Garema Place 新館官網目前提供意向登記。集團其他飯店的促銷日期無法確認本館已開始接單。",
+      "url": "https://www.crystalbrookcollection.com/canberra",
+      "action": "查看新館登記頁"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "坎培拉 Crystalbrook Aurora 酒店",
+      "坎培拉",
+      "坎培拉極光",
+      "坎貝拉",
+      "Garema Place",
+      "堪培拉"
+    ]
   },
   {
     "row": [
@@ -658,7 +903,27 @@
       ]
     ],
     "checked": "2026-12-16",
-    "risk": ""
+    "risk": "",
+    "booking": {
+      "status": "closed",
+      "checked": "2026-12-22",
+      "localName": "坎培拉 Eco Suites 湖畔圓頂套房",
+      "openingLabel": "預計開幕",
+      "note": "官網寫明即將開放訂房，目前可登記通知或購買禮券。3 間圓頂套房的入住日尚未公布。",
+      "url": "https://www.ecosuitescanberra.com.au/",
+      "action": "查看開賣通知",
+      "terms": "可先登記接收開賣通知。若有指定日期，請等官網公布可訂房晚後再安排行程。"
+    },
+    "bookingStatus": "尚未開放訂房",
+    "searchAliases": [
+      "坎培拉 Eco Suites 湖畔圓頂套房",
+      "坎培拉",
+      "坎貝拉",
+      "堪培拉",
+      "伯利格里芬湖",
+      "Lake Burley Griffin",
+      "圓頂帳篷"
+    ]
   },
   {
     "row": [
@@ -687,7 +952,28 @@
     ],
     "checked": "2026-12-16",
     "risk": "",
-    "bookingStatus": "業者已開放 2027 年住宿預訂。"
+    "bookingStatus": "已開放訂房",
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "布洛河牧場",
+      "openingLabel": "預計重開",
+      "note": "牧場已接受 5 月 1 日重開後的住宿預訂，僅有 12 間客房。房價含三餐、點心及飲品，亦可洽詢包場。",
+      "url": "https://www.bulloriver.com.au/",
+      "action": "查詢牧場住宿",
+      "channel": "牧場直訂",
+      "firstStay": "2027-05-01",
+      "stayLabel": "公告入住起日",
+      "terms": "牧場建議至少安排 3 晚，選定住宿日期時請另確認交通與活動安排。"
+    },
+    "searchAliases": [
+      "布洛河牧場",
+      "布魯河牧場",
+      "布洛河",
+      "北領地",
+      "北澳",
+      "Bullo River"
+    ]
   },
   {
     "row": [
@@ -708,11 +994,40 @@
       [
         "帳篷與整修項目",
         "https://www.salsalis.com.au/accommodation/"
+      ],
+      [
+        "查看營地訂房頁",
+        "https://www.salsalis.com.au/make-a-booking/"
       ]
     ],
     "checked": "2026-12-16",
     "risk": "",
-    "bookingStatus": "業者已開放 2027 年住宿預訂。"
+    "bookingStatus": "已開放訂房",
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "寧格魯礁 Sal Salis 奢華營地",
+      "openingLabel": "預計重開",
+      "note": "營地已接受新一季預訂，預計 3 月下旬重開。每次至少連住 2 晚，尚未公布確切首個入住日。",
+      "url": "https://www.salsalis.com.au/make-a-booking/",
+      "action": "查看營地訂房頁",
+      "channel": "營地直訂",
+      "stayLabel": "預計迎賓時段",
+      "stayNote": "3 月下旬",
+      "minNights": 2,
+      "terms": "住宿含帳篷、餐飲、指定導覽與浮潛活動，以及 Learmonth 機場來回陸路接送。請配合航班時間預約接送。"
+    },
+    "searchAliases": [
+      "寧格魯礁 Sal Salis 奢華營地",
+      "寧格魯珊瑚礁",
+      "寧哥路",
+      "寧加洛",
+      "寧格魯",
+      "西澳",
+      "埃克斯茅斯",
+      "Exmouth",
+      "Ningaloo"
+    ]
   },
   {
     "row": [
@@ -873,6 +1188,14 @@
       [
         "雅高開幕計畫",
         "https://press.accor.com/the-world-awaits-accor-unveils-some-of-its-most-notable-2027-hotel-openings/?lang=eng"
+      ],
+      [
+        "查看四晚專案",
+        "https://finetravel.co.nz/offers/fiji-sofitel-vatu-talei-resort-opening-special"
+      ],
+      [
+        "訂房平台房型",
+        "https://www.booking.com/hotel/fj/sofitel-fiji-vatu-talei-resort.html"
       ]
     ],
     "checked": "2026-12-21",
@@ -881,13 +1204,34 @@
       "丹娜拉島",
       "丹那勞島",
       "斐濟索菲特",
-      "Sofitel Vatu Talei"
+      "Sofitel Vatu Talei",
+      "斐濟瓦圖塔雷索菲特度假酒店",
+      "瓦圖塔雷",
+      "C7C5",
+      "Fine Travel"
     ],
     "scopeReview": {
       "basis": "luxury",
       "source": "https://press.accor.com/the-world-awaits-accor-unveils-some-of-its-most-notable-2027-hotel-openings/?lang=eng",
       "checked": "2026-12-17"
-    }
+    },
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "斐濟瓦圖塔雷索菲特度假酒店",
+      "openingLabel": "預計開幕",
+      "note": "紐西蘭 Fine Travel 提供 3 月 1 日至 5 月 31 日的 4 晚專案。Booking.com 另查到 5 月 1 日入住的套房。",
+      "url": "https://finetravel.co.nz/offers/fiji-sofitel-vatu-talei-resort-opening-special",
+      "action": "查看四晚專案",
+      "channel": "開幕專案",
+      "salesEnd": "2027-01-31",
+      "firstStay": "2027-03-01",
+      "stayLabel": "專案入住起日",
+      "stayThrough": "2027-05-31",
+      "minNights": 4,
+      "terms": "專案須於 2027 年 5 月 31 日前完成住宿，含每日早餐及楠迪機場來回接送，不含機票。房價依日期、房型及人數而異，請向旅行社確認適用資格與空房。"
+    },
+    "bookingStatus": "已開放訂房"
   },
   {
     "row": [
@@ -896,7 +1240,7 @@
       "獵人谷",
       "Laval",
       "2027",
-      "下半年 · 65 棟別墅",
+      "冬季 · 65 棟別墅",
       "https://belmogroup.com/belmo-group-expands-with-luxury-hunter-valley-hotel/",
       ""
     ],
@@ -906,24 +1250,42 @@
       [
         "新南威爾斯州旅遊局",
         "https://www.destinationnsw.com.au/newsroom/new-luxury-resort-for-the-hunter-valley"
+      ],
+      [
+        "查看新館登記頁",
+        "https://www.lavalhuntervalley.com.au/"
       ]
     ],
-    "progress": "度假村由 HVL Hotels 開發，委託 Belmo Group 管理，預計 2027 年下半年開幕。",
+    "progress": "單館官網預告於 2027 年澳洲冬季迎賓。HVL Hotels 開發的 65 棟別墅位於 Pokolbin 葡萄園，交由 Belmo Group 管理。",
     "risk": "",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "adminDivision1": "新南威爾斯州",
     "searchAliases": [
       "Pokolbin",
       "獵人谷",
       "Ben Ean",
       "Lindeman Estate",
-      "波高爾賓"
+      "波高爾賓",
+      "獵人谷 Laval 度假村",
+      "亨特谷",
+      "拉瓦爾",
+      "Hunter Valley"
     ],
     "scopeReview": {
       "basis": "luxury",
       "source": "https://belmogroup.com/belmo-group-expands-with-luxury-hunter-valley-hotel/",
       "checked": "2026-12-21"
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "獵人谷 Laval 度假村",
+      "openingLabel": "預計開幕",
+      "note": "單館官網預告澳洲冬季開幕，目前可登記接收消息。65 棟葡萄園別墅的訂房日期仍待確認。",
+      "url": "https://www.lavalhuntervalley.com.au/",
+      "action": "查看新館登記頁"
+    },
+    "bookingStatus": "訂房狀態待確認"
   },
   {
     "row": [

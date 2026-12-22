@@ -2,8 +2,8 @@ const $=id=>document.getElementById(id), groups=[{"key":"taiwan","label":"台灣
 
 // Only reviewed properties have a structured booking entry. Missing data
 // outside the reviewed markets does not establish a reservation status.
-const bookingMarkets=['taiwan','japan','korea','asia','europe','mea'];
-const bookingAreas=new Map([['asia','其他亞洲'],['europe','歐洲全區'],['mea','中東與非洲']]);
+const bookingMarkets=groups.map(g=>g.key);
+const bookingAreas=new Map([['asia','其他亞洲'],['europe','歐洲全區'],['mea','中東與非洲'],['americas','美洲全區'],['oceania','大洋洲全區']]);
 const areaHotels=new Map();
 function syncBookArea(){
   if(region!=='booking')return;
@@ -22,6 +22,7 @@ function bookOpening(o){
   const day=t.match(/^(\d{1,2})\s*月\s*(\d{1,2})\s*日/);
   if(day)return y+'.'+day[1].padStart(2,'0')+'.'+day[2].padStart(2,'0');
   const phase=t.split(' · ')[0].replace(/試營運|換牌/g,'');
+  if(/^(?:初春|\d+\s*至\s*\d+\s*月)$/.test(phase))return y+' 年 '+phase;
   if(/^[上下]半年/.test(phase))return y+' 年'+phase;
   if(/^年(初|中|底)/.test(phase))return y+phase;
   if(/^(第\s*\d\s*季|\d+\s*月|[春夏秋冬][季初末])/.test(phase))return y+' 年 '+phase;
@@ -35,7 +36,7 @@ function bookFacts(o,includeOpening=true){
   const b=o.booking,offer=b.channel==='開幕專案';
   const facts=[];
   if(includeOpening)facts.push([b.openingLabel,bookOpening(o)]);
-  if(offer&&b.salesStart&&b.salesEnd&&b.firstStay&&b.stayThrough){
+  if(offer&&b.salesEnd&&b.firstStay&&b.stayThrough){
     const head=includeOpening?'<div class="book-timing">'+esc(b.openingLabel)+'<strong>'+esc(bookOpening(o))+'</strong></div>':'';
     const periods=[['專案開賣',b.salesStart],['訂房截止',b.salesEnd],['專案入住起日',b.firstStay],['專案入住迄日',b.stayThrough]];
     return head+'<dl class="book-facts book-periods">'+periods.map(([k,v])=>'<div><dt>'+k+'</dt><dd>'+esc(bookDate(v))+'</dd></div>').join('')+'</dl>';
