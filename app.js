@@ -5,6 +5,7 @@ const version=document.querySelector('script[src^="app.js"]')?.getAttribute('src
 const pageSize=24;
 const states={all:'全部',open:'已開放',closed:'尚未開放',pending:'待確認',none:'未標示'};
 const stateOf=o=>o.booking?.status||'none';
+const closedLabel=year=>(/^\d{4}$/.test(year)?year+' ':'')+states.closed;
 const bookDate=s=>s?.replaceAll('-','.')||'';
 const advanced=['country','adminDivision1','brand','openingType','official'];
 const watchKey='hotel-fav-v3';
@@ -97,7 +98,7 @@ function card(o){
   const local=b?.localName,hasLocal=local&&local!==r[0];
   const title=hasLocal?'<div class="local">'+esc(local)+'</div>':'';
   const romanized=o.romanizedName&&o.romanizedName!==r[0]?'<div class="romanized">'+esc(o.romanizedName)+'</div>':'';
-  const badge=states[status]+(status==='open'&&b.channel?' · '+b.channel:'');
+  const badge=status==='closed'?closedLabel(r[4]):states[status]+(status==='open'&&b.channel?' · '+b.channel:'');
   const action=b?.action&&b?.url?sourceLink(b.url,b.action,'book-link'):sourceLink(r[6],o.official?'官方公告':'查看來源','book-link');
   const tags='<span class="tag'+(o.official?'':' reported')+'">'+(o.official?'OFFICIAL':'REPORTED')+'</span>'+
     (o.risk?'<span class="risk">'+esc(o.risk)+'</span>':'')+
@@ -185,7 +186,13 @@ function render(){
   });
   for(const btn of $('bookStates').children){
     const key=btn.dataset.state;
-    const count=key==='all'?base.length:base.filter(o=>stateOf(o)===key).length;
+    const matching=key==='all'?base:base.filter(o=>stateOf(o)===key);
+    const count=matching.length;
+    if(key==='closed'){
+      const firstYear=matching[0]?.row[4];
+      const commonYear=matching.every(o=>o.row[4]===firstYear)?firstYear:'';
+      btn.querySelector('span').textContent=closedLabel(year||commonYear);
+    }
     btn.querySelector('b').textContent=count;
     btn.setAttribute('aria-pressed',String(key===selected));
     btn.disabled=false;

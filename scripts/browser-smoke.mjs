@@ -560,6 +560,8 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    assert.equal(cohort.length,data.filter(o=>o.row[4]==='2027').length);
    await expectCount(cohort.length);
    assert.equal(await year.inputValue(),'2027');
+   const closedTag=page.locator('#bookStates [data-state=closed] span');
+   assert.equal(await closedTag.textContent(),'2027 尚未開放');
    const opened=cohort.filter(o=>o.booking.status==='open');
    const cards=page.locator('#results .hotel-card');
    const selectState=key=>page.locator('#bookStates [data-state='+key+']').click();
@@ -599,6 +601,14 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    assert(csv.includes('Booking Start')&&csv.includes('First Stay')&&csv.includes('Progress'));
    for(const o of opened)assert(csv.includes(o.row[0])&&csv.includes(o.booking.url));
    for(const o of cohort.filter(h=>h.booking.status!=='open'))assert(!csv.includes('"'+o.row[0]+'"'));
+   const closed=cohort.filter(o=>o.booking.status==='closed');
+   await selectState('closed');await expectCount(closed.length);
+   await allVisible(closed);
+   const tags=await page.locator('.book-status.closed').allTextContents();
+   assert.equal(tags.length,await cards.count());
+   assert(tags.every(t=>t==='2027 尚未開放'));
+   await year.selectOption('2028');
+   assert.equal(await closedTag.textContent(),'2028 尚未開放');
    await page.locator('#resetFilters').click();
    const areaSearch={europe:'Brach Roma',mea:'Mokolwane Plains',americas:'The Knox',oceania:'Bullo River Station'};
    for(const area of ['asia','europe','mea','americas','oceania']){
