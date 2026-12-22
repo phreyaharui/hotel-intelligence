@@ -1029,6 +1029,10 @@
     refresh();
     return col;
   }
+  // Keep the two selectors accessible as the comparison table scrolls.
+  new IntersectionObserver(([entry])=>{
+    $('picks').classList.toggle('condensed',entry.boundingClientRect.bottom<0);
+  }).observe($('title'));
   function openCompare(trigger,plan,index) {
     lastTrigger=trigger;
     const primary=plan||byId('bonvoy')||plans[0];

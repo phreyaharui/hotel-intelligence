@@ -3,8 +3,8 @@
 <meta name="referrer" content="no-referrer">
 <script src="legacy-guide.js?v=sec1"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>飯店開幕與訂房情報 · Hotel Intelligence</title>
-<link rel="stylesheet" href="style.css?v=20261222-booking-year1"></head>
-<body class="tracker">
+<link rel="stylesheet" href="style.css?v=20261222-view1"></head>
+<body class="hotel-site tracker">
 <header id="openingHero">
   <div class="mast">
     <div class="kicker">HOTEL INTELLIGENCE <span>2027 – 2030</span></div>
@@ -31,7 +31,7 @@
 </header>
 <main>
   <nav class="primary-nav" aria-label="主要導覽">
-    <a class="active" aria-current="page" id="openingLink" href="./?v=20261222-booking-year1">開幕與訂房</a>
+    <a class="active" aria-current="page" id="openingLink" href="./?v=20261222-view1">開幕與訂房</a>
     <a id="guideLink" href="brands.html?v=1.03">集團及品牌指南</a>
     <a href="memberships.html">會員制度</a>
   </nav>
@@ -58,6 +58,8 @@
     </div>
     <div class="facet-title"><h2>訂房狀態</h2><button type="button" id="resetFilters">重設篩選</button></div>
     <div id="bookStates" role="group" aria-label="依訂房狀態篩選"></div>
+    <p id="noCoverage" hidden>此年份的飯店尚未標示訂房狀態。</p>
+    <div id="applied" role="group" aria-label="已選條件" hidden></div>
     <div id="startPrompt" role="status" hidden>
       <svg viewBox="0 0 120 52" width="120" height="52" fill="none" stroke="currentColor" aria-hidden="true">
         <path d="M2 26H28M92 26H118M60 1V9M60 43V51M35 26H43M77 26H85"/>
@@ -71,7 +73,26 @@
     <div class="result-line" id="resultLine" hidden>
       <span id="count" role="status" aria-live="polite"></span>
       <select id="sort" aria-label="排序"><option value="booking">已開放優先</option><option value="place">地區優先</option><option value="year">開幕年份優先</option></select>
-      <button id="export" type="button" disabled><svg width="15" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M10 1V13M5 8L10 13L15 8M2 12V17H18V12"/></svg>匯出 CSV</button>
+      <button id="export" aria-label="匯出 CSV" title="匯出 CSV" type="button" disabled><svg width="15" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M10 1V13M5 8L10 13L15 8M2 12V17H18V12"/></svg><span>匯出 CSV</span></button>
+      <div class="view-switch" role="group" aria-label="顯示模式">
+        <button type="button" data-layout="cards" aria-label="卡片" title="卡片" aria-pressed="true"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>卡片</span></button>
+        <button type="button" data-layout="list" aria-label="清單" title="清單" aria-pressed="false"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"><path d="M4 5h1m4 0h11M4 12h1m4 0h11M4 19h1m4 0h11"/></svg><span>清單</span></button>
+      </div>
+    </div>
+    <div id="quickBar" role="group" aria-label="快速工具" hidden>
+      <div class="quick-inner">
+        <button type="button" id="quickSearch"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>搜尋</button>
+        <button type="button" id="quickFilter"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"><path d="M3 7h4m5 0h9M3 17h9m5 0h4"/><circle cx="9.5" cy="7" r="2.5"/><circle cx="14.5" cy="17" r="2.5"/></svg>篩選</button>
+        <span id="quickCount"></span>
+        <div class="view-switch" role="group" aria-label="顯示模式">
+        <button type="button" data-layout="cards" aria-label="卡片" title="卡片" aria-pressed="true"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>卡片</span></button>
+        <button type="button" data-layout="list" aria-label="清單" title="清單" aria-pressed="false"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"><path d="M4 5h1m4 0h11M4 12h1m4 0h11M4 19h1m4 0h11"/></svg><span>清單</span></button>
+      </div>
+        <button type="button" id="backTop" aria-label="返回頂端" title="返回頂端"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"><path d="M5 4h14m-7 4v13m-6-7 6-6 6 6"/></svg></button>
+      </div>
+    </div>
+    <div class="list-head" aria-hidden="true">
+      <span>飯店名稱</span><span>所在地與品牌</span><span>開幕時程</span><span>訂房狀態</span><span>關注</span><span>詳情</span>
     </div>
     <div id="results" aria-busy="true"></div>
     <div id="pager" class="pager"></div>
@@ -90,5 +111,5 @@
   </div>
 </main>
 <script src="source-links.js?v=sec1" defer></script>
-<script src="app.js?v=20261222-booking-year1" defer></script>
+<script src="app.js?v=20261222-view1" defer></script>
 </body></html>

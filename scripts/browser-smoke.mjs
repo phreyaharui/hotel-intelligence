@@ -62,6 +62,44 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await year.selectOption('2027');await expectCount(data.filter(h=>h.row[4]==='2027').length);
    await year.selectOption('');await expectIdle();
  });
+ await check('compact rows, quick controls and individual filters',async()=>{
+   const mode=(group,layout)=>page.locator('#'+group+' [data-layout='+layout+']');
+   const first=page.locator('.hotel-card').first();
+   const toolbar=page.locator('#quickBar');
+   await page.locator('#bookStates [data-state=open]').click();
+   const open=data.filter(h=>h.booking?.status==='open');
+   await expectCount(open.length);
+   assert.equal(await page.locator('[data-remove=status] span').textContent(),
+     await page.locator('#bookStates [data-state=open] span').textContent());
+   await mode('resultLine','list').click();
+   const toggle=first.locator('.row-toggle'),watch=first.locator('.star');
+   assert(!await first.locator('.book-link').isVisible());
+   await toggle.click();
+   assert.equal(await toggle.getAttribute('aria-expanded'),'true');
+   assert(await first.locator('.book-link').isVisible());
+   await watch.click();
+   assert.equal(await watch.getAttribute('aria-pressed'),'true');
+   await watch.click();await toggle.click();await overflow();
+   await page.evaluate(()=>window.scrollTo(0,1400));
+   await toolbar.waitFor({state:'visible'});
+   await mode('quickBar','cards').click();
+   assert.equal(await mode('resultLine','cards').getAttribute('aria-pressed'),'true');
+   await page.locator('#quickSearch').click();
+   await toolbar.waitFor({state:'hidden'});
+   assert(await page.locator('#q').evaluate(el=>el===document.activeElement));
+   await page.evaluate(()=>window.scrollTo(0,1400));
+   await page.locator('#quickFilter').click();
+   assert(await page.locator('#advanced').isVisible());
+   await year.selectOption('2027');await region.selectOption('europe');
+   await page.locator('#country').selectOption('法國');
+   await page.locator('#moreFilters').click();
+   await page.locator('#applied [data-remove=country]').click();
+   assert.equal(await region.inputValue(),'europe');
+   assert.equal(await year.inputValue(),'2027');
+   assert.equal(await page.locator('#bookStates [data-state=open]').getAttribute('aria-pressed'),'true');
+   await overflow();
+   await page.locator('#resetFilters').click();await expectIdle();
+ });
  await check('Japan and filters',async()=>{
    await page.locator('#resetFilters').click();
    await showFilters();
@@ -536,6 +574,12 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    }
    await overflow();
    await page.screenshot({path:'browser-results/'+name+'-membership-comparison.png',fullPage:true,scale:'css'});
+   await page.evaluate(()=>window.scrollTo(0,1100));
+   await page.locator('#picks.condensed').waitFor({state:'visible'});
+   assert.equal(await page.locator('#picks select:visible').count(),4);
+   assert(!await page.locator('#picks .picked').first().isVisible());
+   await page.evaluate(()=>window.scrollTo(0,0));
+   await page.locator('#picks .picked').first().waitFor({state:'visible'});
    await page.locator('#back').click();
    assert.equal(await q.inputValue(),'Waldorf Astoria');
    await q.fill('no-results-check');
@@ -614,6 +658,10 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await year.selectOption('2028');
    assert.equal(await openTag.textContent(),'2028 已開放');
    assert.equal(await closedTag.textContent(),'2028 尚未開放');
+   if(!data.some(o=>o.row[4]==='2028'&&o.booking?.status)){
+     assert(await page.locator('#noCoverage').isVisible());
+     assert(!await page.locator('#bookStates').isVisible());
+   }
    await page.locator('#resetFilters').click();
    const areaSearch={europe:'Brach Roma',mea:'Mokolwane Plains',americas:'The Knox',oceania:'Bullo River Station'};
    for(const area of ['asia','europe','mea','americas','oceania']){
