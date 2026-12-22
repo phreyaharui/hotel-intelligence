@@ -492,6 +492,41 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    assert.equal(await page.locator('#brandResults .group-expand').count(),1);
    assert.deepEqual(errors,[]);
  });
+ await check('reservation tracker, channels, dates and filtered CSV',async()=>{
+   await page.goto(base,{waitUntil:'domcontentloaded'});
+   await page.locator('#nav a[data-region=booking]').click();
+   const cohort=data.filter(o=>o.booking&&o.row[4]==='2027');
+   const opened=cohort.filter(o=>o.booking.status==='open');
+   const cards=page.locator('#bookResults .book-card');
+   await cards.first().waitFor();
+   assert.equal(await cards.count(),cohort.length);
+   assert.equal(await page.locator('#bookStates [data-state=open] b').textContent(),String(opened.length));
+   await page.locator('#bookStates [data-state=open]').click();
+   assert.equal(await cards.count(),opened.length);
+   for(const o of opened){
+     const card=cards.filter({hasText:o.booking.localName});
+     assert.equal(await card.locator('.book-link').getAttribute('href'),o.booking.url);
+     for(const day of [o.booking.salesStart,o.booking.firstStay].filter(Boolean)){
+       assert((await card.locator('dl').innerText()).includes(day.replaceAll('-','.')));
+     }
+   }
+   await overflow();
+   const download=page.waitForEvent('download');
+   await page.locator('#bookExport').click();
+   const csv=readFileSync(await (await download).path(),'utf8');
+   assert(csv.includes('Booking Start')&&csv.includes('First Stay'));
+   for(const o of opened)assert(csv.includes(o.row[0])&&csv.includes(o.booking.url));
+   for(const o of cohort.filter(h=>h.booking.status!=='open'))assert(!csv.includes('"'+o.row[0]+'"'));
+   await page.locator('#bookReset').click();
+   await page.locator('#bookCountry').selectOption('韓國');
+   await page.locator('#bookYear').selectOption('TBA');
+   assert.equal(await cards.count(),data.filter(o=>o.booking&&o.row[1]==='韓國'&&o.row[4]==='TBA').length);
+   await overflow();
+   await page.locator('#bookingHero .return-link').click();
+   await page.locator('#nav').waitFor();
+   assert.deepEqual(errors,[]);
+ });
+
  }finally{await browser.close()}
 }
 import {writeFileSync} from 'node:fs';

@@ -59,7 +59,7 @@
     ],
     "progress": "原大億麗緻酒店於 2020 年歇業。國泰人壽將原址改租給福泰飯店集團，整修後引進希爾頓世家品牌。希爾頓官網預計 2027 年 5 月開幕。",
     "risk": "",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "adminDivision1": "臺南市",
     "formerName": "Tayih Landis Hotel Tainan",
     "bookingStatus": "尚未開放訂房",
@@ -78,7 +78,16 @@
       "大億麗緻",
       "台南大億麗緻酒店",
       "Signia by Hilton Tainan"
-    ]
+    ],
+    "booking": {
+      "status": "closed",
+      "checked": "2026-12-22",
+      "localName": "台南希爾頓世家酒店",
+      "openingLabel": "預計開幕",
+      "note": "希爾頓中、英文官網均明列目前尚未接受客房預訂。",
+      "url": "https://www.hilton.com/zh-hant/hotels/tnnsasa-signia-tainan/",
+      "action": "希爾頓公告"
+    }
   },
   {
     "row": [
@@ -143,7 +152,7 @@
       "台中西屯區",
       "Andaz",
       "2027",
-      "興富發預估 · 月份未定",
+      "月份待定 · 興富發預估",
       "https://www.hyatt.com/development/explore-hotels/",
       ""
     ],
@@ -165,11 +174,25 @@
     ],
     "progress": "興富發副總經理於 2026 年 6 月表示，預計 2027 年完工開幕。凱悅開發名單列有此案，確切日期待公布。",
     "risk": "",
-    "checked": "2026-12-17",
+    "checked": "2026-12-22",
     "adminDivision1": "臺中市",
     "previousNames": [
       "Andaz Taichung"
-    ]
+    ],
+    "searchAliases": [
+      "台中安達仕酒店",
+      "台中安達仕",
+      "臺中安達仕",
+      "Andaz Taichung"
+    ],
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "台中安達仕酒店",
+      "openingLabel": "預計開幕",
+      "note": "興富發預估 2027 年開幕。工程完工後，仍須等飯店公布接待旅客的日期。"
+    },
+    "bookingStatus": "訂房待確認"
   },
   {
     "row": [
@@ -323,7 +346,7 @@
   },
   {
     "row": [
-      "Hualien Farglory Hotel, Vignette Collection",
+      "Farglory Hotel Hualien, Vignette Collection",
       "台灣",
       "花蓮",
       "Vignette Collection",
@@ -336,17 +359,25 @@
     "profile": "",
     "links": [
       [
-        "IHG",
-        "https://www.ihg.com/vignettecollection/hotels/us/en/hualien/hunbo/hoteldetail"
+        "IHG 中文官網",
+        "https://www.ihg.com/vignettecollection/hotels/tw/zh/hualien/hunbo/hoteldetail"
       ],
       [
         "加盟公告",
         "https://www.farglory-hotel.com.tw/news-detail/20261130/"
+      ],
+      [
+        "山海尋秘",
+        "https://www.farglory-hotel.com.tw/news-detail/2026Q4/"
+      ],
+      [
+        "春節住房專案",
+        "https://www.farglory-hotel.com.tw/news-detail/2027CNY/"
       ]
     ],
     "progress": "遠雄悅來大飯店加盟洲際酒店集團旗下的洲至奢選，預計 2027 年 1 月 1 日以新品牌迎賓。",
     "risk": "",
-    "checked": "2026-12-17",
+    "checked": "2026-12-22",
     "adminDivision1": "花蓮縣",
     "formerName": "Farglory Hotel Hualien",
     "ownerReview": {
@@ -360,8 +391,25 @@
     "searchAliases": [
       "遠雄悅來大飯店",
       "洲至奢選花蓮遠雄悅來酒店",
-      "花蓮遠雄悅來"
-    ]
+      "花蓮遠雄悅來",
+      "Farglory Hotel Hualien",
+      "IHG"
+    ],
+    "previousNames": [
+      "Hualien Farglory Hotel, Vignette Collection"
+    ],
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "洲至奢選花蓮遠雄悅來酒店",
+      "openingLabel": "品牌轉換",
+      "note": "飯店官網的「山海尋秘」適用至 2027 年 1 月 31 日，另有春節專案。IHG 接單日待確認。",
+      "channel": "飯店直訂",
+      "url": "https://booking.farglory-hotel.com.tw/Farglory/FG-H/Package/Query?tags=86ef2e92-120a-4110-bfc4-a0249d5f66b6",
+      "action": "飯店住房專案",
+      "stayNote": "依專案日期"
+    },
+    "bookingStatus": "已開放訂房 · 飯店直訂"
   },
   {
     "row": [
@@ -413,12 +461,32 @@
       [
         "福容開幕計畫",
         "https://money.udn.com/money/story/5612/9664790"
+      ],
+      [
+        "福容旅展票券適用條件",
+        "https://www.fullon-hotels.com.tw/tw/news-detail/5402/"
       ]
     ],
-    "progress": "台北福容華邑酒店位於大龍峒，鄰近捷運圓山站。福容預計 2027 年第 1 季開幕。",
+    "progress": "IHG 預告 2027 年第 1 季開幕。福容旅展住宿券須等飯店實際營運後才能使用。",
     "risk": "",
-    "checked": "2026-12-17",
-    "adminDivision1": "臺北市"
+    "checked": "2026-12-22",
+    "adminDivision1": "臺北市",
+    "searchAliases": [
+      "台北福容華邑酒店",
+      "台北華邑",
+      "福容華邑",
+      "IHG"
+    ],
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "台北福容華邑酒店",
+      "openingLabel": "預計開幕",
+      "note": "IHG 顯示 2027 年 8 月 30 日前無空房，當天也未查到可售房價。首個可訂日期仍待確認。",
+      "url": "https://www.ihg.com/hualuxe/hotels/tw/zh/taipei/tpetc/hoteldetail",
+      "action": "IHG 飯店頁"
+    },
+    "bookingStatus": "訂房待確認"
   },
   {
     "row": [
@@ -476,8 +544,21 @@
     ],
     "progress": "承億在小琉球西南側興建 10 間海景 Villa，預計 2027 年第 4 季試營運，正式開幕日待公布。",
     "risk": "DELAYED",
-    "checked": "2026-12-17",
-    "adminDivision1": "屏東縣"
+    "checked": "2026-12-22",
+    "adminDivision1": "屏東縣",
+    "searchAliases": [
+      "曇-聽琉嶼",
+      "聽琉嶼",
+      "承億"
+    ],
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "曇－聽琉嶼",
+      "openingLabel": "試營運",
+      "note": "承億規劃第 4 季試營運，能否預訂試營運期間的客房仍待公布。"
+    },
+    "bookingStatus": "訂房待確認"
   },
   {
     "row": [
@@ -532,11 +613,23 @@
     ],
     "progress": "晶華預計 2027 年中在林口東森恩典大樓開設晶英酒店，與另行規劃的林口捷絲旅分屬兩館。",
     "risk": "",
-    "checked": "2026-12-17",
+    "checked": "2026-12-22",
     "adminDivision1": "新北市",
     "previousNames": [
       "林口晶英薈旅",
       "Silks X 晶英薈旅"
-    ]
+    ],
+    "searchAliases": [
+      "晶華",
+      "Silks Linkou"
+    ],
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "林口晶英酒店",
+      "openingLabel": "預計開幕",
+      "note": "晶華在林口規劃晶英和捷絲旅兩館，晶英的客房預訂時間仍待公布。"
+    },
+    "bookingStatus": "訂房待確認"
   }
 ]

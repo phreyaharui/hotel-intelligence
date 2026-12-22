@@ -6,17 +6,36 @@
       "沖繩",
       "Four Seasons",
       "2027",
-      "月份待定",
+      "第 4 季 · 開發商預估",
       "https://www.fourseasons.com/newopenings/",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "四季最新開幕名錄仍列 2027 年，客房預訂時程待公布。",
+    "links": [
+      [
+        "Berjaya 季報（第 13 頁）",
+        "https://www.berjaya.com/pdf/bproperty/quarterly-reports/bprop_q1_2027.pdf#page=14"
+      ]
+    ],
+    "progress": "四季官網列出 2027 年開幕。開發商 Berjaya 預計第 4 季完工開幕，規劃 127 間度假飯店客房，另有公寓與私人別墅。",
     "risk": "",
-    "checked": "2026-12-16",
-    "adminDivision1": "沖繩縣"
+    "checked": "2026-12-22",
+    "adminDivision1": "沖繩縣",
+    "searchAliases": [
+      "沖繩四季度假酒店",
+      "沖繩四季",
+      "Four Seasons Okinawa",
+      "恩納"
+    ],
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "沖繩四季度假酒店",
+      "openingLabel": "預計開幕",
+      "note": "開發商 Berjaya 預估第 4 季開幕，四季官網僅列出年份。"
+    },
+    "bookingStatus": "訂房待確認"
   },
   {
     "row": [
@@ -25,7 +44,7 @@
       "東京",
       "Waldorf Astoria",
       "2027",
-      "秋季 · 197間",
+      "秋季 · 197 間",
       "https://stories.hilton.com/apac/releases/hilton-luxury-sets-the-stage-for-2027",
       ""
     ],
@@ -34,8 +53,22 @@
     "links": [],
     "progress": "希爾頓公布東京日本橋華爾道夫預計於 2027 年秋季開幕。",
     "risk": "",
-    "checked": "2026-12-16",
-    "adminDivision1": "東京都"
+    "checked": "2026-12-22",
+    "adminDivision1": "東京都",
+    "searchAliases": [
+      "東京日本橋華爾道夫酒店",
+      "東京華爾道夫",
+      "東京日本橋華爾道夫",
+      "ウォルドーフ・アストリア東京日本橋"
+    ],
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "東京日本橋華爾道夫酒店",
+      "openingLabel": "預計開幕",
+      "note": "希爾頓公布秋季開幕計畫，尚未列出客房預訂起日。"
+    },
+    "bookingStatus": "訂房待確認"
   },
   {
     "row": [
@@ -44,18 +77,44 @@
       "明日香",
       "HOSHINOYA",
       "2027",
-      "7月22日 · 35間",
+      "7 月 22 日 · 35 間",
       "https://hoshinoresorts.com/en/news/09/2026/220408/",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "星野集團公布開幕日為 2027 年 7 月 22 日，2026 年 9 月 25 日起接受預約。",
+    "links": [
+      [
+        "日文房價日曆",
+        "https://hoshinoresorts.com/ja/hotels/hoshinoyaasuka/roomsearch/"
+      ]
+    ],
+    "progress": "星野集團在奈良縣明日香村開設第十間虹夕諾雅，預定於 2027 年 7 月 22 日迎賓。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "adminDivision1": "奈良縣",
-    "bookingStatus": "已開放預約"
+    "bookingStatus": "已開放訂房 · 星野官網",
+    "searchAliases": [
+      "虹夕諾雅 飛鳥",
+      "星野集團",
+      "星のや飛鳥",
+      "虹夕諾雅飛鳥",
+      "星野飛鳥",
+      "明日香",
+      "奈良"
+    ],
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "虹夕諾雅 飛鳥",
+      "openingLabel": "開幕日",
+      "note": "星野集團官網已列出開幕首晚房價。選好人數和住宿晚數，即可查看各日房價。",
+      "channel": "星野官網",
+      "url": "https://hoshinoresorts.com/zh_tw/hotels/hoshinoyaasuka/roomsearch/",
+      "action": "查詢空房",
+      "salesStart": "2026-09-25",
+      "firstStay": "2027-07-22"
+    }
   },
   {
     "row": [
@@ -73,8 +132,21 @@
     "links": [],
     "progress": "凱悅與竹中工務店關係企業簽署管理合約，預計 2027 年進駐廣島市中心的再開發大樓。",
     "risk": "",
-    "checked": "2026-12-16",
-    "adminDivision1": "廣島縣"
+    "checked": "2026-12-22",
+    "adminDivision1": "廣島縣",
+    "searchAliases": [
+      "廣島安達仕酒店",
+      "アンダーズ広島",
+      "廣島安達仕"
+    ],
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "廣島安達仕酒店",
+      "openingLabel": "預計開幕",
+      "note": "凱悅確認進駐廣島市中心，尚未列出開賣日或首個可入住日期。"
+    },
+    "bookingStatus": "訂房待確認"
   },
   {
     "row": [
@@ -277,7 +349,7 @@
       "札幌",
       "TRUNK",
       "2027",
-      "9月17日 · 107間",
+      "9 月 17 日 · 107 間",
       "https://www.tgn.co.jp/news/post/577/",
       ""
     ],
@@ -287,12 +359,29 @@
       [
         "品牌開發計畫",
         "https://www.trunk-base.com/development/"
+      ],
+      [
+        "飯店官網",
+        "https://sapporo.trunk-hotel.com/"
       ]
     ],
     "progress": "營運集團已公告 2027 年 9 月 17 日開幕，飯店設於札幌大樓 Sapporo Daibiru 的 10 至 18 樓。",
     "risk": "",
-    "checked": "2026-12-16",
-    "adminDivision1": "北海道"
+    "checked": "2026-12-22",
+    "adminDivision1": "北海道",
+    "searchAliases": [
+      "札幌 TRUNK(HOTEL)",
+      "札幌TRUNK",
+      "TRUNK Sapporo"
+    ],
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "札幌 TRUNK(HOTEL)",
+      "openingLabel": "預計開幕",
+      "note": "2026 年 8 月開始受理的是婚禮預約。一般客房的開賣日仍待公布。"
+    },
+    "bookingStatus": "訂房待確認"
   },
   {
     "row": [
@@ -357,7 +446,7 @@
       "橫濱",
       "Conrad",
       "2027",
-      "月份待定",
+      "5 月 · 觀光協會預估",
       "https://stories.hilton.com/releases/hilton-to-expand-luxury-portfolio-in-japan-with-conrad-yokohama",
       ""
     ],
@@ -367,12 +456,29 @@
       [
         "2026年希爾頓官方更新",
         "https://stories.hilton.com/releases/hilton-luxury-growth-in-japan-signing-of-conrad-kobe"
+      ],
+      [
+        "橫濱市觀光協會",
+        "https://business.yokohamajapan.com/media/ja/news/new/"
       ]
     ],
-    "progress": "希爾頓在 2026 年公布神戶簽約案時，再次列出橫濱康萊德預計於 2027 年開幕。",
+    "progress": "希爾頓將橫濱館列入 2027 年開幕計畫。橫濱市觀光協會早期規劃列為 5 月，實際開幕月份仍待品牌確認。",
     "risk": "",
-    "checked": "2026-12-16",
-    "adminDivision1": "神奈川縣"
+    "checked": "2026-12-22",
+    "adminDivision1": "神奈川縣",
+    "searchAliases": [
+      "橫濱康萊德酒店",
+      "橫濱康萊德",
+      "コンラッド横浜"
+    ],
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "橫濱康萊德酒店",
+      "openingLabel": "預計開幕",
+      "note": "橫濱市觀光協會預估 5 月開幕。希爾頓僅列出年份，詳細訂房日期待公布。"
+    },
+    "bookingStatus": "訂房待確認"
   },
   {
     "row": [
@@ -911,9 +1017,30 @@
     ],
     "progress": "由日本橋濱町兩棟既有大樓改建，預計 4 月 26 日試營運、6 月 1 日正式開幕。",
     "risk": "",
-    "checked": "2026-12-17",
+    "checked": "2026-12-22",
     "adminDivision1": "東京都",
-    "bookingStatus": "已開放預約"
+    "bookingStatus": "已開放訂房 · 官方預訂",
+    "romanizedName": "Hana to Kage",
+    "searchAliases": [
+      "hana to kage",
+      "花與翳",
+      "花と影",
+      "東京日本橋",
+      "浜町",
+      "水星"
+    ],
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "花と翳",
+      "openingLabel": "正式開幕",
+      "note": "試營運首晚已列出房價，比正式開幕早 36 天。可透過飯店指定的 CHILLNN 平台預訂。",
+      "channel": "官方預訂",
+      "url": "https://www.chillnn.com/ja/1a0d2369d833b6",
+      "action": "查看房價",
+      "salesStart": "2026-11-06",
+      "firstStay": "2027-04-26"
+    }
   },
   {
     "row": [
@@ -940,8 +1067,21 @@
     ],
     "progress": "那霸東町天使館舊址的小型奢華飯店。座波商會與水星將預計開幕時間由春季調整為秋季。",
     "risk": "DELAYED",
-    "checked": "2026-12-17",
-    "adminDivision1": "沖繩縣"
+    "checked": "2026-12-22",
+    "adminDivision1": "沖繩縣",
+    "searchAliases": [
+      "那霸 NAPHA KWANYA",
+      "座波商會",
+      "水星"
+    ],
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "那霸 NAPHA KWANYA",
+      "openingLabel": "預計開幕",
+      "note": "品牌已公布飯店名稱與秋季開幕計畫，客房開賣日待公布。"
+    },
+    "bookingStatus": "訂房待確認"
   },
   {
     "row": [
@@ -956,11 +1096,30 @@
     ],
     "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "園區開發計畫",
+        "https://www.the-north.co.jp/wp/wp-content/uploads/2026/11/membership_2027a.pdf"
+      ]
+    ],
     "progress": "THE NORTH RESORT 位於北海道千歲川流域，園區內的飯店由鶴雅集團營運。",
     "risk": "",
-    "checked": "2026-12-17",
-    "adminDivision1": "北海道"
+    "checked": "2026-12-22",
+    "adminDivision1": "北海道",
+    "searchAliases": [
+      "千歲鶴雅",
+      "THE NORTH RESORT",
+      "鶴雅",
+      "ザ・ノースリゾート"
+    ],
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "千歲鶴雅",
+      "openingLabel": "預計開幕",
+      "note": "開發商預計 9 月中旬開幕，尚未指定日期或公布客房預訂時程。"
+    },
+    "bookingStatus": "訂房待確認"
   },
   {
     "row": [
