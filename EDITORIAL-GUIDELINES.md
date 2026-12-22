@@ -33,6 +33,12 @@ See the [17 December luxury openings review](audit/2026-12-17/luxury-openings.md
 ## Evidence and maintenance
 Retain research notes and original sources; distinguish verified evidence from uncertainty. Preserve existing brand IDs, classifications and references. Do not add or delete hotel opening records solely to support a brand narrative. Separate data validation, public deployment, browser tests and visual review.
 
+## Public reservation channels
+
+Use 飯店直訂 for direct reservations through a hotel, its brand, or its designated booking engine. Use 第三方 for third-party sellers and 飯店直訂／第三方 when both channels are confirmed. An external booking engine alone does not imply third-party distribution. Keep alliance membership information separate.
+
+Omit seller names from public labels, booking notes, terms, action text, source captions and exported descriptions. Preserve original URLs and distinguish each channel's rates, availability and terms. For a third-party opening offer, use 第三方 as the channel with 開幕專案 in 'booking.offerType' so the offer dates retain their meaning.
+
 ## Traditional Chinese terminology
 Use natural Taiwan hospitality industry phrasing, not literal English calques. Hotel Collection: 精選飯店系列／精選飯店品牌; luxury collection (generic): 奢華飯店精選系列; specialty stays: 特色住宿系列; lifestyle collection: 生活風格精選系列. Preserve established official brand names and original English. Use 匯集 when describing the act of bringing properties together. Do not replace legitimate terms such as 集合住宅. Editorial terminology does not alter brand category, chain scale, or ownership.
 

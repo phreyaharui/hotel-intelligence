@@ -7,6 +7,21 @@ const rows=stats.flatMap(x=>x.rows),active=stats.flatMap(x=>x.active);
 const validUrl=x=>typeof x==='string'&&/^https:\/\/[^\s]+$/i.test(x);
 const unique=(xs,label)=>assert.equal(new Set(xs).size,xs.length,label);
 for(const h of rows){assert(Array.isArray(h.row)&&h.row.length===8,'Invalid hotel row');assert(h.row[0]&&h.row[1]&&h.row[3]&&validUrl(h.row[6]),'Missing hotel fields: '+h.row[0]);assert(/^\d{4}-\d{2}-\d{2}$/.test(h.checked),'Invalid checked date: '+h.row[0]);assert(typeof h.official==='boolean');}
+// Keep seller names out of visible booking copy and exports. Retain real source URLs.
+const sellerName=/\b(?:booking\s*\.\s*com|agoda|expedia|trip\.com|fine\s*travel)\b/i;
+for(const h of active){
+  const b=h.booking;
+  if(!b)continue;
+  const copy=[h.bookingStatus,h.progress,b.channel,b.note,b.terms,b.action,...(h.links||[]).map(([label])=>label)];
+  assert(!copy.some(s=>s&&sellerName.test(s)),'Use 第三方 in public reservation text: '+h.row[0]);
+  assert(!['官方預訂','飯店及訂房平台'].includes(b.channel),'Use the standard booking channel: '+h.row[0]);
+  if(b.status==='open'&&b.url){
+    const host=new URL(b.url).hostname;
+    if(/(?:^|\.)(?:booking\.com|agoda\.com|expedia\.com|trip\.com|finetravel\.co\.nz)$/i.test(host)){
+      assert(['第三方','飯店直訂／第三方'].includes(b.channel),'Incorrect third-party channel: '+h.row[0]);
+    }
+  }
+}
 // Old names are searchable even where the opening type has not been established.
 for(const h of rows){
   const [name]=h.row, type=h.row[7], review=h.ownerReview;

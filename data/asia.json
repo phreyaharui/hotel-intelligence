@@ -1918,7 +1918,7 @@
         "https://www.marriott.com/en-gb/hotels/dpsuj-jw-marriott-bali-ubud-resort-and-spa/rooms/"
       ],
       [
-        "Agoda 烏布館房況",
+        "第三方房況（烏布館）",
         "https://www.agoda.com/jw-marriott-bali-ubud-resort-spa/hotel/bali-id.html"
       ]
     ],
@@ -1935,7 +1935,7 @@
       "note": "萬豪列出的時程有 6 月及第 3 季兩種。官網查詢 6 至 11 月，1 人住 1 晚與 2 人住 2 晚都沒有可選入住日。",
       "url": "https://www.marriott.com/en-us/hotels/dpsuj-jw-marriott-bali-ubud-resort-and-spa/overview/",
       "action": "查看萬豪房價",
-      "terms": "Agoda 查詢 6 月 22 至 24 日，2 位成人住 1 間房，未列可訂房型。可致電烏布館 +62 361 2016688 詢問其他日期。"
+      "terms": "透過第三方查詢 6 月 22 至 24 日，2 位成人住 1 間房，未列可訂房型。可致電烏布館 +62 361 2016688 詢問其他日期。"
     },
     "searchAliases": [
       "峇里島烏布 JW 萬豪度假村",
@@ -1980,7 +1980,7 @@
         "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-and-harilela-group-announce-the-haris-three-hotels-will-join-luxury-collection-brand-vignette-collection"
       ]
     },
-    "bookingStatus": "已開放訂房 · IHG 官網",
+    "bookingStatus": "已開放訂房 · 飯店直訂",
     "booking": {
       "status": "open",
       "checked": "2026-12-22",
@@ -1989,7 +1989,7 @@
       "note": "1 月 19 日起更名為 The Hari。IHG 訂房畫面可能仍顯示 Holiday Inn，該日起的房價適用於新館名。",
       "url": "https://www.ihg.com/holidayinn/hotels/gb/en/singapore/sinpv/hoteldetail",
       "action": "透過 IHG 訂房",
-      "channel": "IHG 官網",
+      "channel": "飯店直訂",
       "firstStay": "2027-01-19",
       "stayLabel": "新館名適用"
     },
@@ -3508,11 +3508,11 @@
         "https://ttgchina.com/2026/12/11/%E4%B8%8A%E6%B5%B7%E4%BD%98%E5%B1%B1%E4%B8%96%E8%8C%82%E6%B4%B2%E9%99%85%E9%85%92%E5%BA%972027%E5%B9%B4%E5%BD%92%E5%85%A5%E5%B8%8C%E5%B0%94%E9%A1%BF%E4%BD%93%E7%B3%BB/"
       ]
     },
-    "bookingStatus": "已開放訂房 · 希爾頓官網",
+    "bookingStatus": "已開放訂房 · 飯店直訂",
     "booking": {
       "status": "open",
       "checked": "2026-12-22",
-      "channel": "希爾頓官網",
+      "channel": "飯店直訂",
       "openingLabel": "營運轉換",
       "localName": "上海佘山世茂深坑酒店",
       "firstStay": "2027-01-01",

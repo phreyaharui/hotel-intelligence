@@ -22,7 +22,7 @@
         "https://stories.hilton.com/releases/hilton-luxury-sets-the-stage-for-2027"
       ],
       [
-        "Agoda 雪梨館房況",
+        "第三方房況（雪梨館）",
         "https://www.agoda.com/waldorf-astoria-sydney/hotel/sydney-au.html"
       ]
     ],
@@ -38,7 +38,7 @@
       "note": "希爾頓預告第 3 季在環形碼頭迎賓。新館規劃 220 間客房，其中包含 41 間套房，首個可訂日期仍待確認。",
       "url": "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027",
       "action": "查看希爾頓預告",
-      "terms": "Agoda 以 2 位成人查詢 9 月 21 至 23 日，未列可訂房型。希爾頓直訂開賣日尚待確認。"
+      "terms": "以 2 位成人透過第三方查詢 9 月 21 至 23 日，未列可訂房型。希爾頓直訂開賣日尚待確認。"
     },
     "bookingStatus": "訂房狀態待確認",
     "searchAliases": [
@@ -662,11 +662,11 @@
         "https://www.grandrarotonga.com/copy-of-specials"
       ],
       [
-        "查詢平台房價",
+        "查詢第三方房價",
         "https://www.booking.com/hotel/ck/the-grand-resort-rarotonga.html"
       ]
     ],
-    "progress": "官網頁首列出 2027 年 5 月開幕，訂房平台已出現 5 月 1 日入住的房價。官網優惠頁另列 4 月起的適用期間，確切開幕日待確認。",
+    "progress": "官網頁首列出 2027 年 5 月開幕，第三方已列出 5 月 1 日入住的房價。官網優惠頁另列 4 月起的適用期間，確切開幕日待確認。",
     "risk": "",
     "checked": "2026-12-22",
     "bookingStatus": "已開放訂房",
@@ -675,10 +675,10 @@
       "checked": "2026-12-22",
       "localName": "拉羅湯加島 The Grand 度假村",
       "openingLabel": "預計開幕",
-      "note": "成人限定。官網頁首預告 5 月開幕，Booking.com 查到 5 月 1 日起兩晚的雙臥套房。官網優惠頁仍有 4 月舊日期。",
+      "note": "成人限定。官網頁首預告 5 月開幕，透過第三方可查到 5 月 1 日起連住兩晚的雙臥套房。官網優惠頁仍有 4 月舊日期。",
       "url": "https://www.booking.com/hotel/ck/the-grand-resort-rarotonga.html",
-      "action": "查詢平台房價",
-      "channel": "Booking.com",
+      "action": "查詢第三方房價",
+      "channel": "第三方",
       "sampleStay": "2027-05-01",
       "terms": "官網開幕優惠須在 2026 年 12 月 31 日前預訂，至少連住 3 晚。優惠頁所列期間為 2027 年 4 至 6 月及 10 月至 2028 年 3 月，與頁首開幕月份有出入。請先向飯店確認適用房晚。"
     },
@@ -792,14 +792,14 @@
     "official": true,
     "adminDivision1": "南澳州",
     "profile": "",
-    "progress": "原 Mayfair Hotel 改裝後將以金普頓品牌迎賓。IHG 公告列 2027 年第 1 季，當地媒體報導為 1 月 27 日，同日已有平台房價。",
+    "progress": "原 Mayfair Hotel 改裝後將以金普頓品牌迎賓。IHG 公告列 2027 年第 1 季，當地媒體報導為 1 月 27 日，第三方已有當日房價。",
     "links": [
       [
         "IHG 簽約公告",
         "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-and-ark-capital-unveil-kimpton-mayfair-adelaide"
       ],
       [
-        "查詢平台房價",
+        "查詢第三方房價",
         "https://www.booking.com/hotel/au/kimpton-mayfair-hotel-adelaide-by-ihg.html"
       ],
       [
@@ -823,10 +823,10 @@
       "checked": "2026-12-22",
       "localName": "阿得雷德金普頓梅菲爾酒店",
       "openingLabel": "預計重開",
-      "note": "當地媒體報導 1 月 27 日重開。Booking.com 已查到同日入住、1 月 29 日退房的雙人房價。",
+      "note": "當地媒體報導 1 月 27 日重開。第三方已列出同日入住、1 月 29 日退房的雙人房價。",
       "url": "https://www.booking.com/hotel/au/kimpton-mayfair-hotel-adelaide-by-ihg.html",
-      "action": "查詢平台房價",
-      "channel": "Booking.com",
+      "action": "查詢第三方房價",
+      "channel": "第三方",
       "sampleStay": "2027-01-27",
       "terms": "查價涵蓋基本客房及頂級客房。若要使用 IHG One Rewards 點數或會員房價，請另查 IHG 官網。"
     },
@@ -1196,11 +1196,11 @@
         "https://press.accor.com/the-world-awaits-accor-unveils-some-of-its-most-notable-2027-hotel-openings/?lang=eng"
       ],
       [
-        "查看四晚專案",
+        "查看第三方四晚專案",
         "https://finetravel.co.nz/offers/fiji-sofitel-vatu-talei-resort-opening-special"
       ],
       [
-        "訂房平台房型",
+        "第三方房型",
         "https://www.booking.com/hotel/fj/sofitel-fiji-vatu-talei-resort.html"
       ]
     ],
@@ -1226,16 +1226,17 @@
       "checked": "2026-12-22",
       "localName": "斐濟瓦圖塔雷索菲特度假酒店",
       "openingLabel": "預計開幕",
-      "note": "紐西蘭 Fine Travel 提供 3 月 1 日至 5 月 31 日的 4 晚專案。Booking.com 另查到 5 月 1 日入住的套房。",
+      "note": "紐西蘭旅行社提供 3 月 1 日至 5 月 31 日的 4 晚專案。另有第三方列出 5 月 1 日可入住的套房。",
       "url": "https://finetravel.co.nz/offers/fiji-sofitel-vatu-talei-resort-opening-special",
-      "action": "查看四晚專案",
-      "channel": "開幕專案",
+      "action": "查看第三方四晚專案",
+      "channel": "第三方",
       "salesEnd": "2027-01-31",
       "firstStay": "2027-03-01",
       "stayLabel": "專案入住起日",
       "stayThrough": "2027-05-31",
       "minNights": 4,
-      "terms": "專案須於 2027 年 5 月 31 日前完成住宿，含每日早餐及楠迪機場來回接送，不含機票。房價依日期、房型及人數而異，請向旅行社確認適用資格與空房。"
+      "terms": "專案須於 2027 年 5 月 31 日前完成住宿，含每日早餐及楠迪機場來回接送，不含機票。房價依日期、房型及人數而異，請向旅行社確認適用資格與空房。",
+      "offerType": "開幕專案"
     },
     "bookingStatus": "已開放訂房"
   },

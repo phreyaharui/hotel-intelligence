@@ -317,7 +317,7 @@
         "https://www.hyatt.com/park-hyatt/en-US/mexph-park-hyatt-mexico-city-polanco"
       ],
       [
-        "訂房平台房型",
+        "第三方房型",
         "https://www.booking.com/hotel/mx/park-hyatt-mexico-city.html"
       ]
     ],
@@ -344,7 +344,7 @@
       "note": "凱悅官網已接受 3 月 1 日起的住宿預訂，當日也查到公園景特大雙人床房。",
       "url": "https://www.hyatt.com/park-hyatt/en-US/mexph-park-hyatt-mexico-city-polanco",
       "action": "查詢柏悅房價",
-      "channel": "凱悅官網",
+      "channel": "飯店直訂",
       "firstStay": "2027-03-01",
       "stayLabel": "公告入住起日",
       "terms": "可透過凱悅訂房管道或洽 ParkHyattMexicoCity@hyatt.com。適用房價可累積或兌換 World of Hyatt 點數。"
@@ -386,7 +386,7 @@
       "note": "瑰麗於 2026 年 11 月 5 日宣布開放納帕谷新館預訂，首批住宿從 2027 年 4 月 15 日開始。",
       "url": "https://www.rosewoodhotels.com/en/calistoga/offers",
       "action": "查看瑰麗住宿方案",
-      "channel": "瑰麗官網",
+      "channel": "飯店直訂",
       "salesStart": "2026-11-05",
       "firstStay": "2027-04-15",
       "stayLabel": "公告入住起日",
@@ -482,7 +482,7 @@
       "note": "Auberge 已開放 1 月 29 日起的住宿預訂。飯店有 140 間客房及套房，同案 48 戶私人住宅另計。",
       "url": "https://auberge.com/the-knox",
       "action": "查詢 The Knox 房價",
-      "channel": "Auberge 官網",
+      "channel": "飯店直訂",
       "salesStart": "2026-10-15",
       "firstStay": "2027-01-29",
       "stayLabel": "公告入住起日"
@@ -914,10 +914,10 @@
       "checked": "2026-12-22",
       "localName": "聖湯瑪斯島 The Botany 度假村",
       "openingLabel": "預計開幕",
-      "note": "Preferred 已接受春季起的預訂。Caribbean Journal 查到 3 月 1 日起可入住，並有 I Prefer 會員房價。",
+      "note": "飯店聯盟官網已接受春季起的預訂。Caribbean Journal 查到 3 月 1 日起可入住，並有 I Prefer 會員房價。",
       "url": "https://preferredhotels.com/hotels/us-virgin-islands/the-botany",
-      "action": "查看 Preferred 房價",
-      "channel": "Preferred",
+      "action": "查看聯盟房價",
+      "channel": "聯盟官網",
       "firstStay": "2027-03-01",
       "stayLabel": "媒體查得起日",
       "terms": "飯店僅公布春季開幕。若行程安排在 3 月初，請先確認所選別墅的可入住日期。"
@@ -1052,7 +1052,7 @@
         "https://www.paxnews.com/news/hotel/andaz-turks-caicos-accepting-reservations-april-2027-stays/"
       ],
       [
-        "訂房平台房型",
+        "第三方房型",
         "https://www.booking.com/hotel/tc/andaz-turks-and-caicos-at-grace-bay.html"
       ]
     ],
@@ -1066,13 +1066,13 @@
       "checked": "2026-12-22",
       "localName": "格雷斯灣安達仕度假酒店",
       "openingLabel": "預計開幕",
-      "note": "多家媒體報導凱悅已把首批入住日期提前至 4 月 1 日。Booking.com 另查到 7 月 6 日入住的海景房。",
+      "note": "多家媒體報導凱悅已把首批入住日期提前至 4 月 1 日。另可透過第三方查到 7 月 6 日入住的海景房。",
       "url": "https://www.hyatt.com/andaz/en-US/plsaz-andaz-turks-and-caicos-at-grace-bay",
       "action": "查詢凱悅房價",
-      "channel": "凱悅官網",
+      "channel": "飯店直訂",
       "firstStay": "2027-04-01",
       "stayLabel": "媒體查得起日",
-      "terms": "各訂房平台釋出的房晚不同。4 月行程請先向凱悅確認，7 月 6 日為雙人入住兩晚的查價範例。"
+      "terms": "各管道釋出的房晚不同。4 月行程請先向凱悅確認，7 月 6 日為雙人入住兩晚的查價範例。"
     },
     "searchAliases": [
       "格雷斯灣安達仕度假酒店",
@@ -2286,7 +2286,7 @@
       "note": "希爾頓訂房頁已將首個入住日從原公告的 1 月 1 日調整至 1 月 13 日。",
       "url": "https://www.hilton.com/en/hotels/apfsasa-signia-naples-grande-beach-resort/",
       "action": "查詢希爾頓房價",
-      "channel": "希爾頓官網",
+      "channel": "飯店直訂",
       "firstStay": "2027-01-13",
       "stayLabel": "官網入住起日",
       "terms": "開幕加碼活動另有日期限制。1 月 15 日至 7 月 15 日符合活動資格的住宿滿 3 晚，可額外獲得 5,000 點 Hilton Honors 點數。請確認所選方案有列出此優惠。"
@@ -2324,7 +2324,7 @@
         "https://www.prnewswire.com/news-releases/beyond-the-stay-marriott-internationals-luxury-group-envisions-a-new-era-of-luxury-defined-by-belonging-302954875.html"
       ],
       [
-        "查詢平台房價",
+        "查詢第三方房價",
         "https://www.booking.com/hotel/us/jw-marriott-detroit-water-square.html"
       ]
     ],
@@ -2337,10 +2337,10 @@
       "checked": "2026-12-22",
       "localName": "底特律水廣場 JW 萬豪酒店",
       "openingLabel": "預計開幕",
-      "note": "萬豪預告 3 月開幕。Booking.com 已查到 5 月 2 日至 4 日雙人入住的市景與河景房，首個可訂日期仍待確認。",
+      "note": "萬豪預告 3 月開幕。透過第三方可查到 5 月 2 至 4 日雙人入住的市景房與河景房，首個可訂日期仍待確認。",
       "url": "https://www.booking.com/hotel/us/jw-marriott-detroit-water-square.html",
-      "action": "查詢平台房價",
-      "channel": "Booking.com",
+      "action": "查詢第三方房價",
+      "channel": "第三方",
       "sampleStay": "2027-05-02",
       "terms": "此日期為一般客房查價範例。團體或會議訂房請另向飯店確認合約房量及入住日期。"
     },
@@ -2377,7 +2377,7 @@
         "https://thepointsguy.com/news/ritz-carlton-bal-harbour-miami-reopening"
       ],
       [
-        "訂房平台房型",
+        "第三方房型",
         "https://www.booking.com/hotel/us/the-ritz-carlton-bal-harbour.html"
       ]
     ],
@@ -2390,7 +2390,7 @@
       "checked": "2026-12-22",
       "localName": "邁阿密巴爾港麗思卡爾頓酒店",
       "openingLabel": "預計重開",
-      "note": "飯店預告 2 月重開，The Points Guy 報導可從 2 月 1 日入住。Booking.com 另查到 3 月 15 日起兩晚的海景雙臥套房。",
+      "note": "飯店預告 2 月重開，The Points Guy 報導可從 2 月 1 日入住。第三方另有 3 月 15 日起連住兩晚的海景雙臥套房。",
       "url": "https://www.ritzcarlton.com/en/hotels/miazl-the-ritz-carlton-bal-harbour-miami/overview/",
       "action": "查詢麗思卡爾頓房價",
       "channel": "飯店直訂",
@@ -3446,7 +3446,7 @@
         "https://www.panrotas.com.br/hotelaria/mercado/2026/12/the-almer-nova-bandeira-de-luxo-da-ich-sera-inaugurada-em-janeiro-confira-detalhes_234482.html"
       ],
       [
-        "查詢平台房價",
+        "查詢第三方房價",
         "https://www.booking.com/hotel/br/the-almer-porto-alegre.html"
       ],
       [
@@ -3476,10 +3476,10 @@
       "checked": "2026-12-22",
       "localName": "阿雷格里港 The Almer 酒店",
       "openingLabel": "預計開幕",
-      "note": "Booking.com 已查到 1 月 19 日起兩晚的豪華雙床房。希爾頓官網仍註明尚未接單，請依預訂管道確認。",
+      "note": "透過第三方可查到 1 月 19 日起連住兩晚的豪華雙床房。希爾頓官網仍註明尚未接單，請依預訂管道確認。",
       "url": "https://www.booking.com/hotel/br/the-almer-porto-alegre.html",
-      "action": "查詢平台房價",
-      "channel": "Booking.com",
+      "action": "查詢第三方房價",
+      "channel": "第三方",
       "sampleStay": "2027-01-19",
       "terms": "查價範例為 2 位成人，1 月 21 日退房。若需希爾頓會員房價或點數住宿，請另查希爾頓的可訂日期。"
     },

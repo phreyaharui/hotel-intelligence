@@ -242,10 +242,10 @@
       "checked": "2026-12-22",
       "localName": "倫敦海軍拱門華爾道夫酒店",
       "openingLabel": "預計開幕",
-      "note": "希爾頓最初公告 3 月 1 日起可入住，訂房清單已提前至 2 月 1 日。部分訂房平台較晚才有房價，請優先查詢希爾頓官網。",
+      "note": "希爾頓最初公告 3 月 1 日起可入住，訂房清單已提前至 2 月 1 日。部分第三方管道較晚才有房價，請優先查詢希爾頓官網。",
       "url": "https://www.hilton.com/zh-hant/hotels/lonenwa-waldorf-astoria-london-admiralty-arch/",
       "action": "查看希爾頓房價",
-      "channel": "希爾頓官網",
+      "channel": "飯店直訂",
       "salesStart": "2026-06-17",
       "firstStay": "2027-02-01"
     },
@@ -294,7 +294,7 @@
       "note": "希爾頓接受 5 月 15 日起的預訂。5 月 15 至 17 日可查到附私人泳池的花園景豪華特大床房。",
       "url": "https://www.hilton.com/en/hotels/cfumoci-conrad-corfu/",
       "action": "查詢科孚島房價",
-      "channel": "希爾頓官網",
+      "channel": "飯店直訂",
       "firstStay": "2027-05-15"
     },
     "searchAliases": [
@@ -1163,7 +1163,7 @@
         "https://media.minorhotels.com/en-GLO/272679-minor-hotels-to-bring-minor-reserve-collection-to-the-uk-with-reimagining-of-london-s-iconic-dukes/"
       ],
       [
-        "Booking.com 原館訂房狀態",
+        "第三方訂房狀態（原館）",
         "https://www.booking.com/hotel/gb/dukes.en-gb.html"
       ]
     ],
@@ -1185,7 +1185,7 @@
       "checked": "2026-12-22",
       "localName": "倫敦杜克斯酒店 Minor Reserve Collection",
       "openingLabel": "預計換牌",
-      "note": "原館整修中，預計第 2 季以 Minor Reserve Collection 旗下飯店重開。Booking.com 的原館頁目前暫停接單，新館開賣日期待確認。",
+      "note": "原館整修中，預計第 2 季以 Minor Reserve Collection 旗下飯店重開。第三方的原館頁面目前暫停接單，新館開賣日期待確認。",
       "url": "https://www.minorhotels.com/en/upcoming-openings/dukes-london-minor-reserve-collection",
       "action": "查看換牌計畫"
     },
@@ -1421,8 +1421,8 @@
       "note": "3 月 2 至 4 日可訂 Zilverlinde Suite。若向莊園預訂週三至週六的住宿，且提前超過半年，須搭配指定餐廳晚餐。",
       "url": "https://wielewaal.com/boutique-hotel",
       "action": "預訂莊園套房",
-      "channel": "飯店及訂房平台",
-      "terms": "可搭配 Arboretum 或 Illume 晚餐。若想單訂住宿，請直接向莊園洽詢。各平台的專案條件可能不同。",
+      "channel": "飯店直訂／第三方",
+      "terms": "可搭配 Arboretum 或 Illume 晚餐。若想單訂住宿，請直接向莊園洽詢。各管道的專案條件可能不同。",
       "sampleStay": "2027-03-02"
     },
     "bookingStatus": "已開放訂房"
@@ -1545,10 +1545,10 @@
       "checked": "2026-12-22",
       "localName": "波爾托羅日宮殿飯店",
       "openingLabel": "預計換牌",
-      "note": "官網已列出預付與彈性方案。Booking.com 以新館名提供 5 月 1 至 3 日雙人房價，重開首日仍待確認。",
+      "note": "官網已列出預付與彈性方案。第三方以新館名提供 5 月 1 至 3 日雙人房價，重開首日仍待確認。",
       "url": "https://www.minorhotels.com/en/destinations/slovenia/portoroz/hotel-palace-portoroz-minor-reserve-collection",
       "action": "查看官方房價",
-      "channel": "飯店及訂房平台",
+      "channel": "飯店直訂／第三方",
       "sampleStay": "2027-05-01",
       "terms": "官網預付方案標示不可退款，另列訂房後 24 小時內可取消。不同管道的取消期限請依各自的訂房條款確認。"
     },
@@ -1612,10 +1612,10 @@
       "checked": "2026-12-22",
       "localName": "伊斯特拉亞得里亞海安納塔拉度假村",
       "openingLabel": "預計換牌",
-      "note": "Booking.com 可查到 4 月 10 至 12 日雙人房價，GHA DISCOVERY 則提示 4 月 15 日起再查。兩個管道的日期不同。",
+      "note": "透過第三方可查到 4 月 10 至 12 日雙人房價，GHA DISCOVERY 則提示 4 月 15 日起再查。",
       "url": "https://www.minorhotels.com/en/destinations/croatia/umag/anantara-adriatic-istria-resort",
       "action": "查詢安納塔拉房價",
-      "channel": "飯店及訂房平台",
+      "channel": "飯店直訂／第三方",
       "sampleStay": "2027-04-10",
       "terms": "官網預付方案含每日早餐及泳池、水療區使用權，另計 5% 服務費及城市稅。若預計 4 月上旬入住，付款前可致電 +385 52 707 000 確認接待日期。"
     },
@@ -1728,7 +1728,7 @@
         "https://theromeocollection.com/massa-lubrense/en/exclusive-offers/"
       ],
       [
-        "Booking.com 房型與房價",
+        "第三方房型與房價",
         "https://www.booking.com/hotel/it/romeo-massa-lubrense.html"
       ]
     ],
@@ -1753,9 +1753,9 @@
       "openingLabel": "預告開幕",
       "note": "5 月 1 至 3 日可訂附陽台的海景豪華雙人房，另有海景套房。飯店接待年滿 8 歲的旅客。",
       "url": "https://www.booking.com/hotel/it/romeo-massa-lubrense.html",
-      "action": "查看平台房價",
+      "action": "查詢第三方房價",
       "terms": "查價條件為 2 位成人入住 1 間房，可選含早餐方案。訂房部信箱為 reservations.ml@theromeocollection.com，電話為 +39 081 604 1580。",
-      "channel": "Booking.com",
+      "channel": "第三方",
       "sampleStay": "2027-05-01"
     },
     "bookingStatus": "已開放訂房"
@@ -2273,7 +2273,7 @@
         "https://delanohotels.com/london/"
       ],
       [
-        "訂房平台房型",
+        "第三方房型",
         "https://www.booking.com/hotel/gb/delano-london.html"
       ]
     ],
@@ -2285,12 +2285,12 @@
       "checked": "2026-12-22",
       "localName": "倫敦 Delano 酒店",
       "openingLabel": "預計開幕",
-      "note": "Booking.com 可查到 1 月 5 至 7 日的庭院景豪華特大床房，官網另有 3 月 15 至 17 日的 Interior Room 房價。",
+      "note": "透過第三方可查到 1 月 5 至 7 日的庭院景豪華特大床房，官網另有 3 月 15 至 17 日的 Interior Room 房價。",
       "url": "https://delanohotels.com/london/",
       "action": "查詢 Delano 房價",
-      "channel": "飯店及訂房平台",
+      "channel": "飯店直訂／第三方",
       "sampleStay": "2027-01-05",
-      "terms": "兩次均以 2 位成人入住 1 間房查詢。1 月 5 日為平台有房價的日期，實際開幕日仍待公布。"
+      "terms": "兩次均以 2 位成人入住 1 間房查詢。1 月 5 日是透過第三方查到的入住日期，實際開幕日仍待公布。"
     },
     "bookingStatus": "已開放訂房",
     "searchAliases": [
@@ -2329,7 +2329,7 @@
         "https://www.marriott.com/en-gb/offers/stay-longer-on-us-off-251918/lonxr-the-st-regis-london"
       ],
       [
-        "Booking.com 房型與房價",
+        "第三方房型與房價",
         "https://www.booking.com/hotel/gb/the-st-regis-london.html"
       ],
       [
@@ -2356,10 +2356,10 @@
       "openingLabel": "預計換牌",
       "note": "3 月 16 至 18 日可訂豪華特大床房。訂房頁的中文館名可能仍顯示舊稱 The Westbury，請核對地址 37 Conduit Street。",
       "url": "https://www.booking.com/hotel/gb/the-st-regis-london.html",
-      "action": "查看平台房價",
-      "channel": "Booking.com",
+      "action": "查詢第三方房價",
+      "channel": "第三方",
       "sampleStay": "2027-03-16",
-      "terms": "以 2 位成人入住 1 間房查詢。4 月 12 至 14 日也可選 St. Regis 套房。萬豪官網與平台的可售房型可能不同。"
+      "terms": "以 2 位成人入住 1 間房查詢。4 月 12 至 14 日也可選 St. Regis 套房。萬豪官網與第三方的可售房型可能不同。"
     },
     "bookingStatus": "已開放訂房",
     "searchAliases": [
@@ -3347,7 +3347,7 @@
         "https://www.ihg.com/vignettecollection/hotels/gb/en/paris/parpt/hoteldetail"
       ],
       [
-        "訂房平台館址",
+        "第三方館址資訊",
         "https://www.booking.com/hotel/fr/mode-paris-aparthotel.html"
       ]
     ],
@@ -3393,7 +3393,7 @@
       "note": "IHG 以 Hotel Paris Triomphe 受理訂房。7 月 12 至 14 日可查到 1 King Standard 房價，換牌首日待確認。",
       "url": "https://www.ihg.com/vignettecollection/hotels/gb/en/paris/parpt/hoteldetail",
       "action": "透過 IHG 查房價",
-      "channel": "IHG 官網",
+      "channel": "飯店直訂",
       "sampleStay": "2027-07-12",
       "terms": "以 1 位成人住 2 晚查價。請認明巴黎第 16 區 4–6 Rue Leroux，可洽 reservation@letriompheparis.com 確認換牌日期。"
     },
@@ -3461,10 +3461,10 @@
       "checked": "2026-12-22",
       "localName": "聖特羅佩灣 Nolinski 酒店",
       "openingLabel": "預計開幕",
-      "note": "Evok 已宣布接受 4 月起的預訂。Booking.com 可查到 4 月 28 至 29 日的附露台豪華客房，首個可入住日期待確認。",
+      "note": "Evok 已宣布接受 4 月起的預訂。第三方可查到 4 月 28 至 29 日的附露台豪華客房，首個可入住日期待確認。",
       "url": "https://www.evokcollection.com/nolinski-golfe-de-saint-tropez/",
       "action": "查詢房型與房價",
-      "channel": "飯店及訂房平台",
+      "channel": "飯店直訂／第三方",
       "sampleStay": "2027-04-28"
     },
     "bookingStatus": "已開放訂房"
@@ -4436,7 +4436,7 @@
         "https://press.accor.com/groundbreaking-ceremony-for-sofitel-dublin-airport-a-new-era-of-luxury-hospitality-in-ireland/?lang=eng"
       ],
       [
-        "Booking.com 房型與房價",
+        "第三方房型與房價",
         "https://www.booking.com/hotel/ie/sofitel-dublin-airport.html"
       ]
     ],
@@ -4464,8 +4464,8 @@
       "openingLabel": "預計開幕",
       "note": "6 月 1 至 3 日可訂高級雙床房與高級特大床房。飯店以空橋連通第二航廈，實際開幕日仍待公布。",
       "url": "https://www.booking.com/hotel/ie/sofitel-dublin-airport.html",
-      "action": "查看平台房價",
-      "channel": "Booking.com",
+      "action": "查詢第三方房價",
+      "channel": "第三方",
       "sampleStay": "2027-06-01",
       "terms": "以 2 位成人入住 1 間房查詢。7 月 15 至 17 日亦有房價，其他日期請依所選房型查詢。"
     },
@@ -4687,7 +4687,7 @@
         "https://ihsp.pt/portfolio"
       ],
       [
-        "Agoda 拉哥斯新館",
+        "第三方房況（拉哥斯新館）",
         "https://www.agoda.com/en-ca/conrad-meia-praia-algarve/hotel/lagos-pt.html"
       ]
     ],
@@ -4717,7 +4717,7 @@
       "note": "拉哥斯新館預計春季迎賓。既有 Conrad Algarve 位於 Quinta do Lago，兩館的訂房資訊不可混用。",
       "url": "https://stories.hilton.com/emea/releases/hilton-signs-conrad-meia-praia-algarve-a-new-luxury-beachfront-resort-in-portugals-algarve",
       "action": "查看希爾頓公告",
-      "terms": "Agoda 以 2 位成人查詢 6 月 22 至 24 日，拉哥斯新館未列可訂房型。其他日期及希爾頓直訂房況仍待確認。"
+      "terms": "以 2 位成人透過第三方查詢 6 月 22 至 24 日，拉哥斯新館未列可訂房型。其他日期及希爾頓直訂房況仍待確認。"
     },
     "bookingStatus": "訂房狀態待確認"
   },

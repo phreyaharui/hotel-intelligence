@@ -63,7 +63,7 @@ function sourceLink(href,label,cls=''){
 }
 function stayFacts(b){
   if(!b)return '';
-  const offer=b.channel==='開幕專案';
+  const offer=b.channel==='開幕專案'||b.offerType==='開幕專案';
   const fact=(key,value)=>value?'<div><dt>'+esc(key)+'</dt><dd>'+esc(value)+'</dd></div>':'';
   const facts=[
     fact(offer?'專案開賣':'開賣日期',bookDate(b.salesStart)),
