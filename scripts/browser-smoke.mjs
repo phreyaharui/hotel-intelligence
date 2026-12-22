@@ -518,18 +518,18 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    for(const o of opened)assert(csv.includes(o.row[0])&&csv.includes(o.booking.url));
    for(const o of cohort.filter(h=>h.booking.status!=='open'))assert(!csv.includes('"'+o.row[0]+'"'));
    await page.locator('#bookReset').click();
-   for(const area of ['asia','europe']){
+   for(const area of ['asia','europe','mea']){
      const expected=JSON.parse(readFileSync('data/'+area+'.json','utf8')).filter(o=>!o.outOfScope&&o.row[4]==='2027');
      assert(expected.length>0&&expected.every(o=>o.booking?.checked&&o.booking?.url));
      await page.locator('#bookCountry').selectOption(area);
      assert.equal(await cards.count(),expected.length);
      assert.equal(new URL(page.url()).searchParams.get('area'),area);
-     if(area==='europe'){
+     if(area==='europe'||area==='mea'){
        await page.reload({waitUntil:'domcontentloaded'});
        await cards.first().waitFor();
        assert.equal(await page.locator('#bookCountry').inputValue(),area);
        assert.equal(await cards.count(),expected.length);
-       await page.locator('#bookSearch').fill('Brach Roma');
+       await page.locator('#bookSearch').fill(area==='europe'?'Brach Roma':'Mokolwane Plains');
        assert.equal(await cards.count(),1);
        await page.locator('#bookSearch').fill('');
      }

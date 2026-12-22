@@ -12,11 +12,31 @@
     ],
     "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "查看四季飯店頁",
+        "https://www.fourseasons.com/madinah/"
+      ]
+    ],
     "progress": "四季將麥地那館列為年中開幕，館址鄰近先知清真寺與 Rawdah 入口。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "麥地那省"
+    "adminDivision1": "麥地那省",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "麥地那四季酒店",
+      "openingLabel": "預計開幕",
+      "note": "四季已公布鄰近先知清真寺的館址，開幕時間為年中。官網尚未列出可選的入住日。",
+      "url": "https://www.fourseasons.com/madinah/",
+      "action": "查看四季飯店頁"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "麥地那四季酒店",
+      "麥迪納",
+      "Medina"
+    ]
   },
   {
     "row": [
@@ -35,7 +55,22 @@
     "progress": "四季在吉達濱海大道的飯店與私人住宅共同開發，開幕名錄列 2027 年底。住宅未另計。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "麥加省"
+    "adminDivision1": "麥加省",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "吉達濱海大道四季酒店",
+      "openingLabel": "預計開幕",
+      "note": "飯店與私人住宅同案開發。四季將飯店列在年底開幕名單，客房預訂日期待公布。",
+      "url": "https://www.fourseasons.com/newopenings/",
+      "action": "查看四季開幕名單"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "吉達濱海大道四季酒店",
+      "吉達四季",
+      "Jeddah Corniche"
+    ]
   },
   {
     "row": [
@@ -164,7 +199,22 @@
     "progress": "IHG 12 月 1 日公告確認吉達濱海大道的麗晶酒店，182 間客房中含 5 間頂樓套房。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "麥加省"
+    "adminDivision1": "麥加省",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "吉達濱海大道麗晶酒店",
+      "openingLabel": "預計開幕",
+      "note": "IHG 預計冬季迎賓，182 間客房中含 5 間頂樓套房。尚無可確認的首個住宿日。",
+      "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-prepares-for-a-landmark-year-of-regent-and-six-senses-openings",
+      "action": "查看 IHG 公告"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "吉達濱海大道麗晶酒店",
+      "吉達麗晶",
+      "Regent Jeddah"
+    ]
   },
   {
     "row": [
@@ -188,7 +238,23 @@
     "progress": "1 Hotels 開發名錄列 2027 年。開發商公布 325 間客房及品牌首度進駐當地的計畫。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "利雅德省"
+    "adminDivision1": "利雅德省",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "德拉伊耶 1 Hotel",
+      "openingLabel": "預計開幕",
+      "note": "品牌將這間 325 房的新館列入開幕計畫，尚未公布訂房日期。",
+      "url": "https://www.1hotels.com/sprouting-soon",
+      "action": "查看品牌開幕名單"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "德拉伊耶 1 Hotel",
+      "德拉伊雅",
+      "迪里耶",
+      "利雅德"
+    ]
   },
   {
     "row": [
@@ -239,6 +305,22 @@
     "adminDivision1": "杜拜酋長國",
     "previousNames": [
       "Baccarat Hotel Dubai"
+    ],
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "杜拜巴卡拉酒店",
+      "openingLabel": "預計開幕",
+      "note": "開發商將杜拜市中心新館列為 2027 年項目。品牌住宅的銷售資訊無法確認飯店是否已接單。",
+      "url": "https://www.baccarathotels.com/hotels-residences",
+      "action": "查看巴卡拉名錄"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "杜拜巴卡拉酒店",
+      "杜拜百家樂酒店",
+      "杜拜巴卡拉特",
+      "Downtown Dubai"
     ]
   },
   {
@@ -397,6 +479,23 @@
     "adminDivision1": "利雅德省",
     "previousNames": [
       "Corinthia Diriyah Gate"
+    ],
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "德拉伊耶科林西亞酒店",
+      "openingLabel": "預計開幕",
+      "note": "品牌以利雅德列出此案，開發商則標示為德拉伊耶。尚未公布客房開賣日。",
+      "url": "https://www.corinthia.com/en-gb/development/our-portfolio/",
+      "action": "查看品牌開發名單"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "德拉伊耶科林西亞酒店",
+      "利雅德",
+      "Riyadh",
+      "德拉伊雅",
+      "迪里耶"
     ]
   },
   {
@@ -472,7 +571,24 @@
     "progress": "Oberoi 於 2026 年 9 月 28 日公告，目標在 2027 年第 1 季迎賓，預計為 Wadi Safar 首家開幕的飯店。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "利雅德省"
+    "adminDivision1": "利雅德省",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "瓦迪薩法歐貝羅伊 Sukoonvilas 度假村",
+      "openingLabel": "預計開幕",
+      "note": "歐貝羅伊已上線單館介紹，仍標示「即將開幕」。第 1 季是預計迎賓時間，實際可入住日期待確認。",
+      "url": "https://www.oberoihotels.com/hotels-in-wadisafar-sukoonvilas-resort/",
+      "action": "查看歐貝羅伊官網"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "瓦迪薩法歐貝羅伊 Sukoonvilas 度假村",
+      "歐柏羅伊",
+      "Wadi Safar",
+      "瓦迪薩法爾",
+      "利雅德"
+    ]
   },
   {
     "row": [
@@ -491,7 +607,23 @@
     "progress": "凱悅 2024 年簽約公告將 Jaumur 的兩館列為 2027 年開幕，合計 350 間。尚未查到更新的單館時程。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "塔布克省"
+    "adminDivision1": "塔布克省",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "賈穆爾碼頭安達仕酒店",
+      "openingLabel": "原訂開幕",
+      "note": "凱悅原訂 2027 年開幕，225 間客房面向碼頭。同區另有柏悅，兩館均未確認接單日期。",
+      "url": "https://newsroom.hyatt.com/2024-09-30-Hyatt-Announces-Plans-for-Two-Hotels-in-Magna%2C-NEOMs-Luxury-Coastal-Destination",
+      "action": "查看凱悅簽約公告"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "賈穆爾碼頭安達仕酒店",
+      "NEOM",
+      "Magna",
+      "賈穆爾安達仕"
+    ]
   },
   {
     "row": [
@@ -519,7 +651,24 @@
     "progress": "開發商已區分 AMAALA 各飯店的開業日期。Clinique La Prairie 仍列 2027 年。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "塔布克省"
+    "adminDivision1": "塔布克省",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "AMAALA Clinique La Prairie 健康度假村",
+      "openingLabel": "預計開幕",
+      "note": "AMAALA 分館陸續開業，Clinique La Prairie 仍列在 2027 年計畫。住宿與療程可預約日期待確認。",
+      "url": "https://www.amaala.com/en/resorts/clinique-la-prairie-health-resort-amaala",
+      "action": "查看度假村介紹"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "AMAALA Clinique La Prairie 健康度假村",
+      "阿瑪拉",
+      "CLP",
+      "拉普雷里",
+      "Clinique La Prairie Health Resort"
+    ]
   },
   {
     "row": [
@@ -538,7 +687,23 @@
     "progress": "四季將 Madinaty 新館列為 2027 年開幕，飯店及同案私人住宅合計一案。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "開羅省"
+    "adminDivision1": "開羅省",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "馬迪納提新開羅首都四季酒店",
+      "openingLabel": "預計開幕",
+      "note": "四季開幕名錄列出 Madinaty 新館。查詢時請指定新館，以免訂到開羅市區的四季。",
+      "url": "https://www.fourseasons.com/newopenings/",
+      "action": "查看四季開幕名單"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "馬迪納提新開羅首都四季酒店",
+      "新開羅四季",
+      "新首都",
+      "New Cairo"
+    ]
   },
   {
     "row": [
@@ -557,7 +722,23 @@
     "progress": "新館位於盧克索，可眺望尼羅河及帝王谷，與 Winter Palace 的翻修換牌案分開追蹤。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "盧克索省"
+    "adminDivision1": "盧克索省",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "盧克索四季酒店",
+      "openingLabel": "預計開幕",
+      "note": "可眺望尼羅河與帝王谷的四季新館尚未公布訂房日期。同城冬宮酒店的 7 月重開時程僅適用於文華東方。",
+      "url": "https://www.fourseasons.com/newopenings/",
+      "action": "查看四季開幕名單"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "盧克索四季酒店",
+      "路克索",
+      "樂蜀",
+      "勒克瑟"
+    ]
   },
   {
     "row": [
@@ -590,7 +771,24 @@
         "https://talaatmoustafa.com/upload/Executive%20managment%20report%20for%20the%20financial%20year%20ended%2031%20December%202025.pdf#page=8",
         "https://press.mandarinoriental.com/mo-luxor-aswan-nile-cruise/?lang=eng"
       ]
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "盧克索冬宮文華東方酒店",
+      "openingLabel": "預計重開",
+      "note": "冬宮正進行全館修復，預計 7 月重開。舊索菲特館名下的房型與房價不適用於重開後的住宿。",
+      "url": "https://press.mandarinoriental.com/mo-luxor-aswan-nile-cruise/?lang=eng",
+      "action": "查看文華東方公告"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "盧克索冬宮文華東方酒店",
+      "路克索冬宮",
+      "樂蜀冬宮",
+      "冬宮飯店",
+      "Sofitel Winter Palace"
+    ]
   },
   {
     "row": [
@@ -609,6 +807,10 @@
       [
         "雅高原館名錄",
         "https://sofitel.accor.com/content/dam/brands/sof/global-marketing/brand-identity/offers-2026/inspired-escapes/2601_mkt_0058.pdf#page=3"
+      ],
+      [
+        "查看主樓房型",
+        "https://www.mandarinoriental.com/en/aswan/old-cataract"
       ]
     ],
     "progress": "文華東方自 2026 年 5 月接手管理。尼羅河翼翻修期間，歷史主樓繼續接待旅客。全館預計於 2027 年 7 月完成翻修。",
@@ -623,7 +825,28 @@
         "https://talaatmoustafa.com/upload/Executive%20managment%20report%20for%20the%20financial%20year%20ended%2031%20December%202025.pdf#page=8",
         "https://press.mandarinoriental.com/mo-luxor-aswan-nile-cruise/?lang=eng"
       ]
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "亞斯文老瀑布文華東方酒店",
+      "openingLabel": "預計整修完工",
+      "note": "本頁追蹤整修中的尼羅河翼。歷史主樓已可預訂，房名含「Palace Nile View」的是主樓河景套房。",
+      "url": "https://www.mandarinoriental.com/en/aswan/old-cataract",
+      "action": "查看主樓房型",
+      "terms": "尼羅河翼的訂房狀態待確認，7 月為全館完工目標。可洽 moasw-reservations@mohg.com。"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "亞斯文老瀑布文華東方酒店",
+      "阿斯旺",
+      "亞斯旺",
+      "阿斯萬",
+      "老卡塔拉特",
+      "Palace",
+      "Nile Wing",
+      "尼羅河翼"
+    ]
   },
   {
     "row": [
@@ -642,7 +865,23 @@
     "progress": "凱悅 2024 年簽約公告將 Jaumur 的兩館列為 2027 年開幕，合計 350 間。尚未查到更新的單館時程。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "塔布克省"
+    "adminDivision1": "塔布克省",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "賈穆爾柏悅酒店",
+      "openingLabel": "原訂開幕",
+      "note": "原簽約公告規劃 125 間客房，尚未公布入住日期。查詢請指定 Park Hyatt Jaumur，以區別碼頭旁的安達仕。",
+      "url": "https://newsroom.hyatt.com/2024-09-30-Hyatt-Announces-Plans-for-Two-Hotels-in-Magna%2C-NEOMs-Luxury-Coastal-Destination",
+      "action": "查看凱悅簽約公告"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "賈穆爾柏悅酒店",
+      "NEOM",
+      "Magna",
+      "賈穆爾柏悅飯店"
+    ]
   },
   {
     "row": [
@@ -666,7 +905,23 @@
     "progress": "大倉於 2022 年 12 月公布面向 Al Mouj Golf 的度假飯店計畫，原訂 2027 年，後續施工與迎賓日期待更新。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "馬斯喀特省"
+    "adminDivision1": "馬斯喀特省",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "馬斯開特大倉度假酒店",
+      "openingLabel": "原訂開幕",
+      "note": "大倉於 2022 年公布面向 Al Mouj Golf 的 150 房計畫。尚未確認開幕月份及可預訂日期。",
+      "url": "https://okura.com/press/20221205-the-okura-resort-muscat-to-open-in-2027/",
+      "action": "查看大倉公告"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "馬斯開特大倉度假酒店",
+      "馬斯喀特",
+      "馬斯凱特",
+      "Al Mouj"
+    ]
   },
   {
     "row": [
@@ -681,11 +936,41 @@
     ],
     "official": true,
     "profile": "Vestige Collection 旗下小型自然度假旅宿，位於卡拉哈里沙丘地區；正式星級及業主待查證。",
-    "links": [],
+    "links": [
+      [
+        "聯絡營地訂房",
+        "https://vestigecollection.com/xaudum/contact/"
+      ],
+      [
+        "開放訂房公告",
+        "https://www.hospitalitynet.org/announcement/41015055/vestige-namibia-to-welcome-guests-at-vestige-xaudum-from-15-march-2027-with-reservations-now-open"
+      ]
+    ],
     "progress": "Vestige 公布在 Khaudum 國家公園設置六間套房的野生動物旅宿，官網列明迎賓日期。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "東卡萬戈區"
+    "adminDivision1": "東卡萬戈區",
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "Vestige 豪杜姆野奢旅宿",
+      "openingLabel": "預計開幕",
+      "note": "已接受 3 月 15 日起入住的預訂。營地位於豪杜姆國家公園，僅有 6 間套房。",
+      "url": "https://vestigecollection.com/xaudum/contact/",
+      "action": "聯絡營地訂房",
+      "channel": "營地直訂",
+      "firstStay": "2027-03-15",
+      "stayLabel": "公告入住起日",
+      "terms": "可將入住日期與人數寄至 reservations-namibia@vestigecollection.com，向營地確認空房及接送安排。"
+    },
+    "bookingStatus": "已開放訂房",
+    "searchAliases": [
+      "Vestige 豪杜姆野奢旅宿",
+      "考杜姆",
+      "卡烏杜姆",
+      "Khaudum",
+      "納米比亞"
+    ]
   },
   {
     "row": [
@@ -713,7 +998,24 @@
     "progress": "四季將桑給巴爾東岸度假村列於 2027 年底，為品牌在坦尚尼亞的第二處據點。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "桑給巴爾中南區"
+    "adminDivision1": "桑給巴爾中南區",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "桑給巴爾四季度假酒店",
+      "openingLabel": "預計開幕",
+      "note": "四季規劃年底在桑給巴爾東岸迎賓。坦尚尼亞另一間四季位於塞倫蓋提，兩館的住宿日期分開查詢。",
+      "url": "https://www.fourseasons.com/newopenings/",
+      "action": "查看四季開幕名單"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "桑給巴爾四季度假酒店",
+      "桑吉巴",
+      "桑吉巴島",
+      "桑給巴爾島",
+      "Zanzibar"
+    ]
   },
   {
     "row": [
@@ -737,7 +1039,23 @@
     "progress": "萊佛士開幕名錄列 2027 年，開發商亦將此館列入下一批開幕名單。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "利雅德省"
+    "adminDivision1": "利雅德省",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "德拉伊耶萊佛士酒店",
+      "openingLabel": "預計開幕",
+      "note": "萊佛士與開發商均列入新館名單，目前只公布開幕年份，尚未確認接受訂房的日期。",
+      "url": "https://www.raffles.com/opening-soon/",
+      "action": "查看萊佛士開幕名單"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "德拉伊耶萊佛士酒店",
+      "利雅德",
+      "德拉伊雅",
+      "迪里耶"
+    ]
   },
   {
     "row": [
@@ -756,7 +1074,23 @@
     "progress": "希爾頓將在卡薩布蘭卡 Triangle d’Or 街區引進 LXR。原址為 Les Arènes de Casablanca，並非舊飯店換牌。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "卡薩布蘭卡-塞塔特大區"
+    "adminDivision1": "卡薩布蘭卡-塞塔特大區",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "卡薩布蘭卡 Casa Alba 酒店",
+      "openingLabel": "預計開幕",
+      "note": "希爾頓預告 LXR 新館將落腳 Triangle d’Or 街區。查詢請認明 Casa Alba，尚未確認首個可訂房晚。",
+      "url": "https://stories.hilton.com/emea/releases/hilton-luxury-sets-the-stage-for-2027",
+      "action": "查看希爾頓公告"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "卡薩布蘭卡 Casa Alba 酒店",
+      "卡薩布蘭加",
+      "LXR",
+      "Triangle d’Or"
+    ]
   },
   {
     "row": [
@@ -820,12 +1154,41 @@
       [
         "營地介紹",
         "https://wetu.com/iBrochure/en/Information/444177/musesenji_river_camp/Why-Stay-Here"
+      ],
+      [
+        "查詢營地空房",
+        "https://kerdowneybotswana.com/trade-partners/"
+      ],
+      [
+        "訂房開放資訊",
+        "https://www.thenewstays.com/hotel/musesenji-river-camp/"
       ]
     ],
     "progress": "Ker & Downey Zambia 公布開幕日為 2027 年 4 月 1 日，營地最多接待 14 位旅客。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "路沙卡省"
+    "adminDivision1": "路沙卡省",
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "穆塞森吉河營地",
+      "openingLabel": "預計開幕",
+      "note": "營地已開放預訂，首季從 4 月 1 日開始。官網列出 4 月至 11 月的住宿費率，7 月至 10 月適用旺季價。",
+      "url": "https://kerdowneybotswana.com/trade-partners/",
+      "action": "查詢營地空房",
+      "channel": "營運方預訂",
+      "firstStay": "2027-04-01",
+      "stayLabel": "首季入住起日",
+      "terms": "房價按每人每晚計算，另收每人每晚 100 美元的公園、保育及社區費。查詢空房時請選 Zambia 的 Musesenji River Camp。"
+    },
+    "bookingStatus": "已開放訂房",
+    "searchAliases": [
+      "穆塞森吉河營地",
+      "下贊比西國家公園",
+      "下尚比西河",
+      "贊比西河",
+      "Ker & Downey Zambia"
+    ]
   },
   {
     "row": [
@@ -869,11 +1232,38 @@
     ],
     "official": true,
     "profile": "",
-    "links": [],
+    "links": [
+      [
+        "查看肯亞住宿專案",
+        "https://greatplainsconservation.com/special-safari-offers/"
+      ]
+    ],
     "progress": "Great Plains 現行單館頁列明 2027 年 6 月 1 日，早期聖誕節目標已更新。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "卡賈多郡"
+    "adminDivision1": "卡賈多郡",
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "尚波萊野奢旅宿",
+      "openingLabel": "預計重開",
+      "note": "Great Plains 在肯亞的住四晚付三晚方案納入 Shompole，重開日起適用。免費房晚仍須支付公園費和保育費。",
+      "url": "https://greatplainsconservation.com/special-safari-offers/",
+      "action": "查看肯亞住宿專案",
+      "channel": "開幕專案",
+      "firstStay": "2027-06-01",
+      "stayThrough": "2027-12-19",
+      "stayLabel": "專案入住起日",
+      "terms": "同一營地至少入住 4 晚，適用一般美元房價，不能與其他優惠併用。請洽 reservations@greatplainsconservation.com。",
+      "minNights": 4
+    },
+    "bookingStatus": "已開放訂房",
+    "searchAliases": [
+      "尚波萊野奢旅宿",
+      "雄波萊",
+      "大裂谷",
+      "Great Plains"
+    ]
   },
   {
     "row": [
@@ -892,6 +1282,14 @@
       [
         "集團年度開幕計畫",
         "https://media.minorhotels.com/en-GLO/274283-new-minor-hotels-openings-in-2027/"
+      ],
+      [
+        "查看兩館聯住專案",
+        "https://www.elewanacollection.com/special-offers/explorer-combo-offers-explore-more-for-less"
+      ],
+      [
+        "營地開幕資料",
+        "https://www.elewanacollection.com/ngorongoro-explorer/at-a-glance/"
       ]
     ],
     "progress": "Minor Hotels 於 2026 年 9 月公告，位於恩戈羅恩戈羅火山口東緣的旅宿預計 2027 年 6 月開業。",
@@ -900,6 +1298,28 @@
     "adminDivision1": "阿魯沙區",
     "previousNames": [
       "Ngorongoro Explorer Lodge"
+    ],
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "Elewana 恩戈羅恩戈羅探索者旅館",
+      "openingLabel": "預計開幕",
+      "note": "可洽訂兩館聯住專案。恩戈羅恩戈羅與塞倫蓋提兩館各連住 2 晚，住宿費依季節享 9 折或 95 折。",
+      "url": "https://www.elewanacollection.com/special-offers/explorer-combo-offers-explore-more-for-less",
+      "action": "查看兩館聯住專案",
+      "channel": "兩館聯住",
+      "stayNote": "依兩館房況",
+      "stayLabel": "可入住日期",
+      "terms": "另有 5 晚方案，恩戈羅恩戈羅連住 2 晚、塞倫蓋提連住 3 晚，免收塞倫蓋提第 3 晚房費。5 晚方案不適用於 2027 年 6 月 1 日至 10 月 31 日及 12 月 20 日至 2028 年 1 月 4 日。 兩種方案均不可與其他折扣併用。",
+      "minNights": 4
+    },
+    "bookingStatus": "已開放訂房",
+    "searchAliases": [
+      "Elewana 恩戈羅恩戈羅探索者旅館",
+      "恩戈隆戈羅",
+      "Explorer Combo",
+      "塞倫蓋提",
+      "Serengeti Explorer"
     ]
   },
   {
@@ -948,7 +1368,24 @@
         "https://www.diriyahcompany.sa/en/hospitality"
       ]
     ],
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "瓦迪薩法澈笛酒店",
+      "openingLabel": "預計開幕",
+      "note": "澈笛公布 2027 年開幕計畫，尚未列出可預訂日期。鄰近的歐貝羅伊度假村有獨立開幕時程。",
+      "url": "https://www.chedihotels.com/wadi-safar/",
+      "action": "查看澈笛飯店頁"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "瓦迪薩法澈笛酒店",
+      "瓦迪薩法爾",
+      "利雅德",
+      "德拉伊耶",
+      "The Chedi"
+    ]
   },
   {
     "row": [
@@ -1013,9 +1450,32 @@
       [
         "投資人簡報",
         "https://investors.wynnresorts.com/static-files/1f5a74d9-073a-4eda-9959-a4ac8a41cf45#page=16"
+      ],
+      [
+        "查看永利訂房說明",
+        "https://wynnalmarjanisland.com/rooms-and-suites"
       ]
     ],
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "booking": {
+      "status": "closed",
+      "checked": "2026-12-22",
+      "localName": "永利阿爾馬詹島度假村",
+      "openingLabel": "預計開幕",
+      "note": "永利官網明確說明，接近開幕時才會開放客房預訂。目前可登記接收空房與開賣通知。",
+      "url": "https://wynnalmarjanisland.com/rooms-and-suites",
+      "action": "查看永利訂房說明",
+      "terms": "9 月為預計開幕月份，訂房開放日尚未公布。"
+    },
+    "bookingStatus": "尚未開放訂房",
+    "searchAliases": [
+      "永利阿爾馬詹島度假村",
+      "永利馬詹島",
+      "拉斯海瑪",
+      "哈伊馬角",
+      "Ras Al Khaimah",
+      "RAK"
+    ]
   },
   {
     "row": [
@@ -1094,9 +1554,30 @@
       [
         "舊開發名錄",
         "https://www.corinthia.com/en-gb/development/our-portfolio/"
+      ],
+      [
+        "查看格萬島飯店頁",
+        "https://www.corinthia.com/en-gb/gewan-island/hotel/"
       ]
     ],
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "格萬島科林西亞酒店",
+      "openingLabel": "預計開幕",
+      "note": "品牌最新公告以年初開幕為目標。島上的高爾夫球場已有預約服務，飯店客房開賣日仍待確認。",
+      "url": "https://www.corinthia.com/en-gb/gewan-island/hotel/",
+      "action": "查看格萬島飯店頁"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "格萬島科林西亞酒店",
+      "多哈",
+      "Doha",
+      "蓋萬島",
+      "格灣島"
+    ]
   },
   {
     "row": [
@@ -1120,7 +1601,23 @@
         "https://www.minorhotels.com/en/upcoming-openings"
       ]
     ],
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "沙迦安納塔拉度假酒店",
+      "openingLabel": "預計開幕",
+      "note": "沙迦海濱新館規劃 110 間客房及套房。官網已列出新館，尚未確認可預訂房晚。",
+      "url": "https://www.anantara.com/en/sharjah",
+      "action": "查看沙迦新館"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "沙迦安納塔拉度假酒店",
+      "沙加",
+      "沙爾迦",
+      "沙迦安納塔拉"
+    ]
   },
   {
     "row": [
@@ -1144,7 +1641,24 @@
         "https://www.minorhotels.com/en/upcoming-openings"
       ]
     ],
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "班達爾海蘭安納塔拉度假酒店",
+      "openingLabel": "預計開幕",
+      "note": "阿曼新館規劃客房、度假屋與別墅共 121 個住宿單位。各房型的開賣日期仍待確認。",
+      "url": "https://www.anantara.com/en/bandar-al-khairan",
+      "action": "查看安納塔拉新館"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "班達爾海蘭安納塔拉度假酒店",
+      "班達海蘭",
+      "馬斯開特",
+      "馬斯喀特",
+      "Bandar Khayran"
+    ]
   },
   {
     "row": [
@@ -1180,7 +1694,23 @@
         "https://www.geonames.org/7284275"
       ]
     ],
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "桑給巴爾安納塔拉度假酒店",
+      "openingLabel": "預計開幕",
+      "note": "飯店官網列 2027 年，另有品牌資料列 2028 年。套房、公寓及別墅的首個可訂日期尚未確認。",
+      "url": "https://www.anantara.com/en/zanzibar",
+      "action": "查看桑給巴爾新館"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "桑給巴爾安納塔拉度假酒店",
+      "桑吉巴",
+      "桑給巴爾島",
+      "安納塔拉桑吉巴"
+    ]
   },
   {
     "row": [
@@ -1370,8 +1900,27 @@
     "progress": "四季將既有的貝魯特館列為 2027 年夏季重新開業，沿用原品牌。",
     "risk": "",
     "profile": "",
-    "links": [],
-    "checked": "2026-12-16"
+    "links": [
+      [
+        "查看四季重開資訊",
+        "https://www.fourseasons.com/beirut/"
+      ]
+    ],
+    "checked": "2026-12-16",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "貝魯特四季酒店",
+      "openingLabel": "預計重開",
+      "note": "四季預計夏季完成翻修並重開。原館沿用同一名稱，重開後首個可入住日期尚待確認。",
+      "url": "https://www.fourseasons.com/beirut/",
+      "action": "查看四季重開資訊"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "貝魯特四季酒店",
+      "貝魯特四季飯店"
+    ]
   },
   {
     "row": [
@@ -1419,7 +1968,26 @@
         "https://www.wildernessdestinations.com/africa/namibia/etosha/wilderness-etosha"
       ]
     ],
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "Wilderness 埃托沙營地",
+      "openingLabel": "預計開幕",
+      "note": "官網已列出 6 月 1 日起每人每晚的費率，分全包及自駕含早晚餐兩種。特定日期能否訂房仍待確認。",
+      "url": "https://www.wildernessdestinations.com/africa/namibia/etosha/wilderness-etosha",
+      "action": "查看兩種住宿費率",
+      "terms": "全包房價含三餐、每天兩次活動及公園費。自駕方案不含午餐、飲料及活動，詢價時請指定方案。"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "Wilderness 埃托沙營地",
+      "艾托沙",
+      "埃托夏",
+      "艾托夏",
+      "霍巴特雷",
+      "Etosha National Park"
+    ]
   },
   {
     "row": [
@@ -1591,7 +2159,27 @@
       ]
     ],
     "checked": "2026-12-16",
-    "bookingStatus": "業者已開放預訂。"
+    "bookingStatus": "已開放訂房",
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "馬普拉野奢旅館",
+      "openingLabel": "預計重開",
+      "note": "營運方已接受 3 月 1 日重開後的住宿預訂。全館 12 間套房，其中 2 間可安排為家庭相連房。",
+      "url": "https://desertdelta.com/camps/mapula/",
+      "action": "查看營地與訂房",
+      "channel": "營地直訂",
+      "firstStay": "2027-03-01",
+      "stayLabel": "公告入住起日",
+      "terms": "有相連房需求請於訂房時提出。若希望搭船遊覽三角洲，行前請向營地確認當季水位與活動安排。"
+    },
+    "searchAliases": [
+      "馬普拉野奢旅館",
+      "馬普拉營地",
+      "奧卡萬戈",
+      "歐卡萬哥",
+      "奧卡萬哥"
+    ]
   },
   {
     "row": [
@@ -1615,7 +2203,30 @@
         "https://naturalselection.travel/special-offer/mokolwane-plains-opening-offer/"
       ]
     ],
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "莫科爾瓦內平原營地",
+      "openingLabel": "預計開幕",
+      "note": "指定期間入住享半價，限新訂單。預訂時請選 Mokolwane Plains，同區另有名稱相近的 Mokolwane 營地。",
+      "url": "https://naturalselection.travel/special-offer/mokolwane-plains-opening-offer/",
+      "action": "查看半價專案",
+      "channel": "開幕專案",
+      "firstStay": "2027-07-13",
+      "stayThrough": "2027-07-31",
+      "stayLabel": "專案入住起日",
+      "terms": "可用專案頁的表單或洽 reservations@naturalselection.travel 詢問房況。7 月 31 日為專案適用的最後一天，官網未列訂房截止日。"
+    },
+    "bookingStatus": "已開放訂房",
+    "searchAliases": [
+      "莫科爾瓦內平原營地",
+      "莫科瓦內",
+      "奧卡萬戈",
+      "歐卡萬哥",
+      "奧卡萬哥",
+      "Natural Selection"
+    ]
   },
   {
     "row": [
@@ -1721,7 +2332,24 @@
     ],
     "progress": "IHG 與 KAFD 在 2024 年公布的開幕目標為 2027 年 1 月。未找到更新的單館公告，僅保留原訂年份。",
     "risk": "",
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "利雅德阿布都拉國王金融區麗晶酒店",
+      "openingLabel": "原訂開幕",
+      "note": "IHG 簽約時原訂 1 月開幕。尚未確認這間 250 房的麗晶何時接單，同區另有洲際酒店計畫。",
+      "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2024/regent-and-intercontinental-hotels-to-open-in-the-king-abdullah-financial-district-kafd",
+      "action": "查看 IHG 簽約公告"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "利雅德阿布都拉國王金融區麗晶酒店",
+      "利雅德麗晶",
+      "阿卜杜拉國王金融區",
+      "King Abdullah Financial District",
+      "利雅德 KAFD"
+    ]
   },
   {
     "row": [
@@ -1745,7 +2373,24 @@
     ],
     "progress": "IHG 與 KAFD 在 2024 年公布的開幕目標為 2027 年 1 月。未找到更新的單館公告，僅保留原訂年份。",
     "risk": "",
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "利雅德阿布都拉國王金融區洲際酒店",
+      "openingLabel": "原訂開幕",
+      "note": "原簽約時程為 1 月，400 房的新館尚未確認訂房日期。查詢請認明 KAFD，以免訂到市區既有的利雅德洲際。",
+      "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2024/regent-and-intercontinental-hotels-to-open-in-the-king-abdullah-financial-district-kafd",
+      "action": "查看 IHG 簽約公告"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "利雅德阿布都拉國王金融區洲際酒店",
+      "利雅德洲際",
+      "阿卜杜拉國王金融區",
+      "King Abdullah Financial District",
+      "利雅德 KAFD"
+    ]
   },
   {
     "row": [
@@ -1788,12 +2433,33 @@
       [
         "施工進度",
         "https://gondwana-collection.com/news/full-steam-ahead-for-the-admiral-in-walvis-bay"
+      ],
+      [
+        "查看飯店與訂房入口",
+        "https://gondwana-collection.com/accommodation/the-admiral-walvisbay"
       ]
     ],
     "progress": "Gondwana 已公布鯨灣港潟湖畔新館動土及施工進度，開幕與完工目標均為 2027 年 12 月。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "埃龍戈區"
+    "adminDivision1": "埃龍戈區",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "鯨灣港海軍上將酒店",
+      "openingLabel": "預計開幕",
+      "note": "Gondwana 已提供新館的訂房入口，預計 12 月開幕。尚未確認有房價的住宿日期。",
+      "url": "https://gondwana-collection.com/accommodation/the-admiral-walvisbay",
+      "action": "查看飯店與訂房入口"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "鯨灣港海軍上將酒店",
+      "瓦爾維斯灣",
+      "沃爾維斯灣",
+      "火鶴潟湖",
+      "Flamingo Lagoon"
+    ]
   },
   {
     "row": [
@@ -1812,12 +2478,37 @@
       [
         "單館公告",
         "https://media.minorhotels.com/en-GLO/275554-elewana-to-open-first-rwanda-property-in-2027/"
+      ],
+      [
+        "查看營地最新公告",
+        "https://www.elewanacollection.com/newsletters/november-2026"
+      ],
+      [
+        "營地詢價方式",
+        "https://atta.travel/resource/elewana-collection-announces-first-property-in-rwanda--elewana-lake-kivumba-akagera.html"
       ]
     ],
     "progress": "Minor Hotels 年度開幕計畫列出面向 Kivumba 湖的 Elewana 營地，將安排阿卡蓋拉國家公園的野生動物觀察活動。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "東部省"
+    "adminDivision1": "東部省",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "Elewana 阿卡蓋拉基文巴湖營地",
+      "openingLabel": "預計開幕",
+      "note": "營運方已提供 11 間套房的費率洽詢服務，預計第 4 季迎賓。尚未確認首個可訂日期。",
+      "url": "https://www.elewanacollection.com/newsletters/november-2026",
+      "action": "查看營地最新公告",
+      "terms": "可向 reservations@elewana.com 索取房價，請註明 Lake Kivumba Akagera、入住日期及人數。"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "Elewana 阿卡蓋拉基文巴湖營地",
+      "阿卡格拉",
+      "基文巴湖",
+      "Akagera National Park"
+    ]
   },
   {
     "row": [
@@ -2037,7 +2728,23 @@
       ]
     ],
     "checked": "2026-12-16",
-    "risk": ""
+    "risk": "",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "拉斯哈德澈笛度假酒店",
+      "openingLabel": "預計開幕",
+      "note": "阿曼東岸新館規劃 250 間客房。澈笛已列出開幕年份，尚無可確認的訂房日期。",
+      "url": "https://www.chedihotels.com/destinations/",
+      "action": "查看澈笛開幕名單"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "拉斯哈德澈笛度假酒店",
+      "拉斯艾爾哈德",
+      "Ras al-Hadd",
+      "哈德角"
+    ]
   },
   {
     "row": [
@@ -2065,7 +2772,23 @@
       ]
     ],
     "checked": "2026-12-16",
-    "risk": ""
+    "risk": "",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "巴林比拉傑蒂沃利度假酒店",
+      "openingLabel": "預計開幕",
+      "note": "集團預計第 3 季開幕，飯店規劃 100 間客房。請認明 Tivoli，鄰近的 Avani 有獨立訂房安排。",
+      "url": "https://www.tivolihotels.com/en/tivoli-bilaj-al-jazayer-bahrain",
+      "action": "查看蒂沃利新館"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "巴林比拉傑蒂沃利度假酒店",
+      "巴林蒂沃利",
+      "比拉傑阿爾賈扎耶爾",
+      "提沃利"
+    ]
   },
   {
     "row": [
@@ -2089,7 +2812,24 @@
       ]
     ],
     "checked": "2026-12-16",
-    "risk": ""
+    "risk": "",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "特拉維夫六善酒店",
+      "openingLabel": "預計開幕",
+      "note": "六善已提供訂房聯絡信箱，尚未確認可入住日期。飯店規劃 140 間客房，另有 55 戶私人住宅。",
+      "url": "https://www.sixsenses.com/en/new-openings/tel-aviv",
+      "action": "查看六善聯絡方式",
+      "terms": "客房洽詢可寄至 reservations-telaviv@sixsenses.com。"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "特拉維夫六善酒店",
+      "特拉維夫六善",
+      "台拉維夫",
+      "Rothschild Boulevard"
+    ]
   },
   {
     "row": [
@@ -2146,22 +2886,56 @@
       "Sabi Sand",
       "Virgin Limited Edition",
       "2027",
-      "4 月 · 翻修重開",
+      "4 月 1 日 · 翻修重開",
       "https://www.virginlimitededition.com/ulusaba",
       "翻修重開"
     ],
     "official": true,
     "adminDivision1": "普馬蘭加省",
     "profile": "",
-    "progress": "Virgin Limited Edition 分兩期重開 Ulusaba，Safari Lodge 目標為 2026 年 12 月，Rock Lodge 為 2027 年 4 月。",
+    "progress": "Ulusaba 分兩期重開。Safari Lodge 已於 2026 年 12 月 16 日恢復營運，Rock Lodge 預計於 2027 年 4 月 1 日重開。",
     "links": [
       [
         "園區改建公告",
         "https://www.virginlimitededition.com/ulusaba/faqs/"
+      ],
+      [
+        "查詢 Rock Lodge",
+        "https://www.virginlimitededition.com/ulusaba/lodges/rock-lodge/"
+      ],
+      [
+        "分期重開日期",
+        "https://apta-africa.org/2026/12/18/ulusaba-safari-lodge-reopens-in-the-sabi-sand-after-full-redesign/"
+      ],
+      [
+        "營運方訂房公告",
+        "https://www.virginlimitededition.com/trade-and-press/press-releases/virgin-limited-edition-announces-a-complete-re-design-of-ulusaba/"
       ]
     ],
-    "checked": "2026-12-16",
-    "risk": ""
+    "checked": "2026-12-22",
+    "risk": "",
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "烏魯薩巴岩石旅館",
+      "openingLabel": "預計重開",
+      "note": "Rock Lodge 開放預訂，預計 4 月 1 日重開。同園區的 Safari Lodge 已於 2026 年 12 月 16 日先行迎賓。",
+      "url": "https://www.virginlimitededition.com/ulusaba/lodges/rock-lodge/",
+      "action": "查詢 Rock Lodge",
+      "channel": "飯店直訂",
+      "firstStay": "2027-04-01",
+      "stayLabel": "公告入住起日",
+      "terms": "請在 Ulusaba 的預訂頁選 Rock Lodge。若希望獨享 Cliff Lodge，可另詢包棟安排。"
+    },
+    "bookingStatus": "已開放訂房",
+    "searchAliases": [
+      "烏魯薩巴岩石旅館",
+      "烏魯薩巴",
+      "薩比沙",
+      "薩比森",
+      "Sabi Sands",
+      "Cliff Lodge"
+    ]
   },
   {
     "row": [
@@ -2182,10 +2956,36 @@
       [
         "套房規劃",
         "https://www.andbeyond.com/lodge-editorial/xaranna-okavango-delta-lodge/accommodation/"
+      ],
+      [
+        "重開訂房消息",
+        "https://traveltalkmedia.com.au/safari-lodge-to-reopen-after-major-rebuild/"
       ]
     ],
     "checked": "2026-12-16",
-    "risk": ""
+    "risk": "",
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "&Beyond 薩拉納奧卡萬戈三角洲旅館",
+      "openingLabel": "預計重開",
+      "note": "翻修後的旅館已接受預訂，8 月 1 日起列有房價。一般套房按兩人入住時的每人每晚計價，家庭套房則按整間計價。",
+      "url": "https://www.andbeyond.com/lodge-editorial/xaranna-okavango-delta-lodge/accommodation/",
+      "action": "查看重開房價",
+      "channel": "營運方預訂",
+      "firstStay": "2027-08-01",
+      "stayLabel": "公告房價起日",
+      "terms": "全館 9 間套房，其中 1 間為家庭套房。入住 4 晚以上可洽詢長住優惠，實際房況由營運方確認。"
+    },
+    "bookingStatus": "已開放訂房",
+    "searchAliases": [
+      "&Beyond 薩拉納奧卡萬戈三角洲旅館",
+      "&Beyond Xaranna",
+      "薩拉納",
+      "歐卡萬哥",
+      "奧卡萬哥",
+      "沙拉納"
+    ]
   },
   {
     "row": [
@@ -2363,7 +3163,24 @@
     "progress": "萬豪已將赫茲利亞列入 W Hotels 的 2027 年開幕計畫。",
     "risk": "",
     "checked": "2026-12-16",
-    "adminDivision1": "特拉維夫區"
+    "adminDivision1": "特拉維夫區",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "赫茲利亞 W 飯店",
+      "openingLabel": "預計開幕",
+      "note": "萬豪已列入 W 品牌開幕計畫。地點在赫茲利亞，尚未公布單館訂房日期。",
+      "url": "https://www.prnewswire.com/news-releases/beyond-the-stay-marriott-internationals-luxury-group-envisions-a-new-era-of-luxury-defined-by-belonging-302954875.html",
+      "action": "查看萬豪開幕計畫"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "searchAliases": [
+      "赫茲利亞 W 飯店",
+      "荷茲利亞",
+      "海爾茲利亞",
+      "Herzliya W",
+      "W Hotel Herzliya"
+    ]
   },
   {
     "row": [
@@ -2395,13 +3212,27 @@
     "searchAliases": [
       "Radisson Collection Resort, Marsa Alam Port Phoenice",
       "馬薩阿拉姆",
-      "紅海麗笙精選"
+      "紅海麗笙精選",
+      "馬薩阿拉姆腓尼基港麗笙精選酒店",
+      "馬沙阿拉姆",
+      "Port Phoenice",
+      "麗笙典藏"
     ],
     "scopeReview": {
       "basis": "luxury",
       "source": "https://www.radissonhotels.com/en-us/corporate/development-opportunities/our-brands/radisson-collection",
       "checked": "2026-12-17"
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "馬薩阿拉姆腓尼基港麗笙精選酒店",
+      "openingLabel": "預計開幕",
+      "note": "麗笙最新開幕計畫列 2027 年。紅海沿岸新館規劃 294 間客房，實際可預訂日期仍待確認。",
+      "url": "https://www.radissonhotels.com/en-us/corporate/media/press-releases/looking-ahead-radisson-collection-expands-in-key-destinations-in-2026-and-2027",
+      "action": "查看麗笙開幕名單"
+    },
+    "bookingStatus": "訂房狀態待確認"
   },
   {
     "row": [
@@ -2492,6 +3323,14 @@
       [
         "非洲旅遊協會重建公告",
         "https://atta.travel/resource/andbeyond-ngorongoro-crater-lodge--tanzania--re-opens-december-2027.html"
+      ],
+      [
+        "查看七晚行程",
+        "https://www.andbeyond.com/offers/drive-me-around-tanzania/"
+      ],
+      [
+        "套房與分段房價",
+        "https://www.andbeyond.com/lodge-editorial/ngorongoro-crater-lodge/accommodation/"
       ]
     ],
     "checked": "2026-12-17",
@@ -2500,13 +3339,30 @@
       "&Beyond Ngorongoro Crater Lodge",
       "恩戈羅恩戈羅火山口",
       "恩戈隆戈羅",
-      "恩戈羅恩戈羅火山口旅館"
+      "恩戈羅恩戈羅火山口旅館",
+      "&Beyond 恩戈羅恩戈羅火山口旅館",
+      "恩戈羅恩戈羅火山口飯店",
+      "Drive Me Around Tanzania"
     ],
     "scopeReview": {
       "basis": "luxury",
       "source": "https://www.andbeyond.com/our-lodges/africa/tanzania/ngorongoro/andbeyond-ngorongoro-crater-lodge/",
       "checked": "2026-12-17"
-    }
+    },
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "&Beyond 恩戈羅恩戈羅火山口旅館",
+      "openingLabel": "預計重開",
+      "note": "12 月 15 日起，可在坦尚尼亞 7 晚行程中加價入住此館。此前安排的是合作旅宿。",
+      "url": "https://www.andbeyond.com/offers/drive-me-around-tanzania/",
+      "action": "查看七晚行程",
+      "channel": "行程加購",
+      "firstStay": "2027-12-15",
+      "stayLabel": "行程加購起日",
+      "terms": "7 晚為整段行程的住宿晚數。請向營運方確認在火山口旅館的晚數及加價金額。官網另列 12 月 15 日至 20 日、21 日至 31 日的房價。"
+    },
+    "bookingStatus": "已開放訂房"
   },
   {
     "row": [
@@ -2531,6 +3387,10 @@
       [
         "Hospitality Net 開幕公告",
         "https://www.hospitalitynet.org/announcement/41015585/discover-collection-to-open-its-first-property-discover-collection-lemomo-in-kenya-may-2027"
+      ],
+      [
+        "查看住宿洽詢表",
+        "https://www.discovercollection.com/book/"
       ]
     ],
     "checked": "2026-12-17",
@@ -2540,13 +3400,27 @@
       "安博塞利",
       "安波塞利",
       "吉力馬札羅山",
-      "Kajiado"
+      "Kajiado",
+      "Discover Collection 勒莫莫度假村",
+      "雷莫莫",
+      "吉力馬扎羅山",
+      "Kitenden"
     ],
     "scopeReview": {
       "basis": "luxury",
       "source": "https://atta.travel/resource/discover-collection-to-open-nine-villa-safari-retreat-near-amboseli-in-may-2027.html",
       "checked": "2026-12-17"
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "Discover Collection 勒莫莫度假村",
+      "openingLabel": "預計開幕",
+      "note": "官網可送出日期及住宿需求，顯示的空房僅供參考。營運方會以電子郵件回覆能否確認訂房。",
+      "url": "https://www.discovercollection.com/book/",
+      "action": "查看住宿洽詢表"
+    },
+    "bookingStatus": "訂房狀態待確認"
   },
   {
     "row": [
@@ -2606,13 +3480,28 @@
       "Marrakesh",
       "馬拉喀什",
       "馬拉克什",
-      "馬拉喀什莊園"
+      "馬拉喀什莊園",
+      "維珍馬拉喀什莊園（暫名）",
+      "Virgin Marrakech",
+      "維珍馬拉喀什",
+      "維珍限量版",
+      "維珍限量版馬拉喀什莊園"
     ],
     "scopeReview": {
       "basis": "luxury",
       "source": "https://www.virginlimitededition.com/our-collection/marrakech",
       "checked": "2026-12-17"
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "維珍馬拉喀什莊園（暫名）",
+      "openingLabel": "預計開幕",
+      "note": "原計畫 2026 年 9 月開賣，莊園官網仍請旅客等候日期公告。首期規劃 22 間客房，尚未確認接單。",
+      "url": "https://www.virginlimitededition.com/our-collection/marrakech",
+      "action": "查看莊園最新消息"
+    },
+    "bookingStatus": "訂房狀態待確認"
   },
   {
     "row": [
@@ -2787,6 +3676,10 @@
       [
         "品牌旗下兩館",
         "https://www.otwohotels.com/"
+      ],
+      [
+        "查詢 Booking.com 房價",
+        "https://www.booking.com/hotel/za/mar-by-o-two-hotels.en-gb.html"
       ]
     ],
     "checked": "2026-12-17",
@@ -2797,13 +3690,30 @@
       "O Two Mar",
       "Mouille Point",
       "Cape Town",
-      "3 Surrey Place"
+      "3 Surrey Place",
+      "開普敦 O’Two Mar 酒店",
+      "開普敦海濱",
+      "開普頓",
+      "Mar by O’Two"
     ],
     "scopeReview": {
       "basis": "luxury",
       "source": "https://www.otwohotels.com/mar/",
       "checked": "2026-12-17"
-    }
+    },
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-22",
+      "localName": "開普敦 O’Two Mar 酒店",
+      "openingLabel": "預計開幕",
+      "note": "Booking.com 查到 5 月 10 日至 12 日雙人入住 2 晚的豪華海景房。這是有房價的範例，最早入住日待確認。",
+      "url": "https://www.booking.com/hotel/za/mar-by-o-two-hotels.en-gb.html",
+      "action": "查詢 Booking.com 房價",
+      "channel": "Booking.com",
+      "sampleStay": "2027-05-10",
+      "terms": "請核對地址 3 Surrey Place 及館名 Mar。同一房型可能有不同取消與付款條件，請以選定的房價方案為準。"
+    },
+    "bookingStatus": "已開放訂房"
   },
   {
     "row": [
@@ -2824,6 +3734,10 @@
       [
         "Baron 度假村官網",
         "https://baronhotels.com/ananea-baron-zanzibar/"
+      ],
+      [
+        "旅行社產品頁",
+        "https://www.its.de/hotel/ananea-baron-zanzibar-12xGMz"
       ]
     ],
     "checked": "2026-12-17",
@@ -2833,13 +3747,27 @@
       "Baron Zanzibar",
       "桑吉巴",
       "桑給巴爾島",
-      "Zanzibar"
+      "Zanzibar",
+      "桑給巴爾 ananea Baron 度假酒店",
+      "桑吉巴島",
+      "巴倫",
+      "巴隆"
     ],
     "scopeReview": {
       "basis": "luxury",
       "source": "https://baronhotels.com/ananea-baron-zanzibar/",
       "checked": "2026-12-17"
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "桑給巴爾 ananea Baron 度假酒店",
+      "openingLabel": "預計開幕",
+      "note": "夏季開幕的全包式度假村已列入旅行社產品目錄，尚未確認可訂的入住日期。家庭可留意 Village Suites，直通泳池的部分套房限成人入住。",
+      "url": "https://baronhotels.com/ananea-baron-zanzibar/",
+      "action": "查看度假村房型"
+    },
+    "bookingStatus": "訂房狀態待確認"
   },
   {
     "row": [
@@ -2864,13 +3792,26 @@
       "Mogador",
       "澈笛索維拉",
       "索維拉澈笛",
-      "Essaouira Morocco"
+      "Essaouira Morocco",
+      "索維拉澈笛度假酒店",
+      "索維拉澈笛酒店",
+      "索維拉切迪"
     ],
     "scopeReview": {
       "basis": "luxury",
       "source": "https://chedihospitality.com/chedi-hospitality-debuts-in-morocco-with-signing-of-two-hotels-in-essaouira-on-the-atlantic-coast/",
       "checked": "2026-12-21"
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "索維拉澈笛度假酒店",
+      "openingLabel": "預計開幕",
+      "note": "莫加多爾度假區的澈笛規劃約 270 間客房及海灘俱樂部。尚未公布客房開賣日期。",
+      "url": "https://chedihospitality.com/chedi-hospitality-debuts-in-morocco-with-signing-of-two-hotels-in-essaouira-on-the-atlantic-coast/",
+      "action": "查看澈笛雙館公告"
+    },
+    "bookingStatus": "訂房狀態待確認"
   },
   {
     "row": [
@@ -2894,13 +3835,26 @@
       "莫加多爾",
       "Mogador",
       "澈笛",
-      "索維拉精品飯店"
+      "索維拉精品飯店",
+      "索維拉澈笛 Origins 精品酒店",
+      "索維拉澈笛精品酒店",
+      "澈笛起源"
     ],
     "scopeReview": {
       "basis": "luxury",
       "source": "https://chedihospitality.com/chedi-hospitality-debuts-in-morocco-with-signing-of-two-hotels-in-essaouira-on-the-atlantic-coast/",
       "checked": "2026-12-21"
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "索維拉澈笛 Origins 精品酒店",
+      "openingLabel": "預計開幕",
+      "note": "這間 33 間套房的 Origins 與同區大型澈笛度假酒店分開營運。兩館目前均僅公布開幕年份。",
+      "url": "https://chedihospitality.com/chedi-hospitality-debuts-in-morocco-with-signing-of-two-hotels-in-essaouira-on-the-atlantic-coast/",
+      "action": "查看澈笛雙館公告"
+    },
+    "bookingStatus": "訂房狀態待確認"
   },
   {
     "row": [
@@ -2932,12 +3886,26 @@
     "searchAliases": [
       "SO Jeddah",
       "SO/ Hotel & Residences Jeddah",
-      "Jeddah Tahlia"
+      "Jeddah Tahlia",
+      "吉達 SO/ 酒店",
+      "吉達 SO",
+      "吉達SO",
+      "SO 吉達酒店"
     ],
     "scopeReview": {
       "basis": "luxury",
       "source": "https://ennismore.com/stories/so-is-set-to-make-a-stylish-debut-in-jeddah/",
       "checked": "2026-12-21"
-    }
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-22",
+      "localName": "吉達 SO/ 酒店",
+      "openingLabel": "預計開幕",
+      "note": "雅高已將開幕目標延至 2027 年底。飯店共 136 間客房及套房，另有 11 戶公寓。客房預訂日期待確認。",
+      "url": "https://press.accor.com/the-world-awaits-accor-unveils-some-of-its-most-notable-2027-hotel-openings/?lang=eng",
+      "action": "查看雅高開幕名單"
+    },
+    "bookingStatus": "訂房狀態待確認"
   }
 ]

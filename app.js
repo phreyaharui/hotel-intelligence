@@ -2,8 +2,8 @@ const $=id=>document.getElementById(id), groups=[{"key":"taiwan","label":"台灣
 
 // Only reviewed properties have a structured booking entry. Missing data
 // outside the reviewed markets does not establish a reservation status.
-const bookingMarkets=['taiwan','japan','korea','asia','europe'];
-const bookingAreas=new Map([['asia','其他亞洲'],['europe','歐洲全區']]);
+const bookingMarkets=['taiwan','japan','korea','asia','europe','mea'];
+const bookingAreas=new Map([['asia','其他亞洲'],['europe','歐洲全區'],['mea','中東與非洲']]);
 const areaHotels=new Map();
 function syncBookArea(){
   if(region!=='booking')return;
