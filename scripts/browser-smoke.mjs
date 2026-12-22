@@ -506,7 +506,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    for(const o of opened){
      const card=cards.filter({hasText:o.booking.localName});
      assert.equal(await card.locator('.book-link').getAttribute('href'),o.booking.url);
-     for(const day of [o.booking.salesStart,o.booking.firstStay].filter(Boolean)){
+     for(const day of [o.booking.salesStart,o.booking.firstStay,o.booking.sampleStay].filter(Boolean)){
        assert((await card.locator('dl').innerText()).includes(day.replaceAll('-','.')));
      }
    }
@@ -517,6 +517,15 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    assert(csv.includes('Booking Start')&&csv.includes('First Stay'));
    for(const o of opened)assert(csv.includes(o.row[0])&&csv.includes(o.booking.url));
    for(const o of cohort.filter(h=>h.booking.status!=='open'))assert(!csv.includes('"'+o.row[0]+'"'));
+   await page.locator('#bookReset').click();
+   const asia=JSON.parse(readFileSync('data/asia.json','utf8')).filter(o=>!o.outOfScope&&o.booking&&o.row[4]==='2027');
+   await page.locator('#bookCountry').selectOption('asia');
+   assert.equal(await cards.count(),asia.length);
+   for(const state of ['open','closed','pending']){
+     const expected=asia.filter(o=>o.booking.status===state);
+     await page.locator('#bookStates [data-state='+state+']').click();
+     assert.equal(await cards.count(),expected.length);
+   }
    await page.locator('#bookReset').click();
    await page.locator('#bookCountry').selectOption('韓國');
    await page.locator('#bookYear').selectOption('TBA');

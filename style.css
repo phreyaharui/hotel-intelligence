@@ -226,3 +226,11 @@ body.booking-mode{background:#f6f5ef;color:#183f37}
 .book-grid{align-items:start}
 .book-card:has(details:not([open])){align-self:stretch}
 .book-card:has(details[open]){align-self:start}
+
+.book-limit{color:#6d491b;background:#faf2df;border-left:3px solid #b08a4d;border-radius:3px;font-size:13px;line-height:1.6;font-weight:600;padding:5px 9px;margin:9px 0 1px;overflow-wrap:anywhere}
+.book-note{overflow-wrap:anywhere}
+
+.book-facts.book-periods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:9px;padding:0 12px}
+.book-facts.book-periods div{border:0;padding:8px 0}
+.book-facts.book-periods div:nth-child(n+3){border-top:1px solid #d5ded4}
+.book-facts.book-periods dd{margin-top:1px}
