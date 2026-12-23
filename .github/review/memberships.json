@@ -194,23 +194,25 @@
     "state": "issue",
     "date": "2026-12-23",
     "due": "2027-01-23",
-    "note": "第五晚兌換折抵第一晚或平均房價，官方條款表述仍不一致。",
+    "note": "2026/11/30 正式規則第 2.2.21 條為首晚點數與28天，第6.2條為平均每晚與28個工作天，待官方明確確認。",
     "sources": [
       "https://www.jumeirah.com/en/loyalty/help-and-support/terms-and-conditions/programme-rules",
       "https://www.jumeirah.com/en/loyalty/tier-benefits"
     ],
-    "hash": "dfbcdf5c116f8e9da465f1038dddbca386481ee97cdd6fa06f5c5a2df1d3dccc"
+    "hash": "32fe7cb59927da9bb5734d437bf71afbadc2f60fde76976361d58c6f41734e61"
   },
   "taj": {
     "state": "issue",
     "date": "2026-12-23",
     "due": "2027-01-23",
-    "note": "Tree of Life 指定館別與各等級禮遇適用範圍在正式條款有差異；已核實參與館別按個別規則積點。",
+    "note": "現行 Tree of Life 直訂專案已確認指定館點數回饋；部分館別及各級升等券/餐飲/水療禮遇適用仍需核對。",
     "sources": [
-      "https://www.tajhotels.com/en-in/taj-innercircle/faqs",
-      "https://treeofliferesorts.com/offers/cyber-monday-offer/"
+      "https://assets.tajhotels.com/en-in/neupass-terms-and-conditions/neupass-terms-and-conditions.pdf",
+      "https://www.tajhotels.com/en-in/taj-innercircle/terms-and-conditions",
+      "https://treeofliferesorts.com/offers/cyber-monday-offer/",
+      "https://treeofliferesorts.com/offers/december-to-remember/"
     ],
-    "hash": "c12891c7658b2d618fd3890af2628058bcc554c6cb0628e729d8732374d89860"
+    "hash": "ba7253ee45d2e02527be6a958d8d6f4e64ed44f41cdda8ca8c2f2912845f9e7f"
   },
   "with-banyan": {
     "state": "done",
@@ -259,7 +261,7 @@
     "state": "issue",
     "date": "2026-12-23",
     "due": "2027-01-23",
-    "note": "官方分級簡表和條款對 Indulged 美金門檻是否含恰好 6,000 元仍不一致。",
+    "note": "正式條款 §5.1.3 為滿 USD6000，§7.2.2/7.3.2-3 為超過 USD6000，精確等值仍須官方確認。",
     "sources": [
       "https://slh.com/about-slh/our-club/",
       "https://slh.com/about-slh/slh-club-terms-and-conditions"
@@ -270,12 +272,14 @@
     "state": "issue",
     "date": "2026-12-23",
     "due": "2027-01-23",
-    "note": "官方現行條款與 FAQ 對保級週期表述不同；已依正式條款整理，保留實際帳戶到期日提醒。",
+    "note": "正式條款以入會週年及下一會員年度為準，FAQ 按升級後12月；鈦金降級正式條款明列銀級但FAQ也列金級。保留實際帳戶到期及等級提醒。",
     "sources": [
+      "https://iprefer.com/membership",
+      "https://iprefer.com/faq",
       "https://es.iprefer.com/faq",
       "https://preferredtravelgroup.com/legal/i-prefer-program-terms"
     ],
-    "hash": "3888622971e35e4a4d582a20d433e9a6bb3331a395fafd1c9c1bc44645d26f68"
+    "hash": "f6e1b42486fad599d028ed9f469d2ed19547e7a7b9a0bc9536e14461fce1d604"
   },
   "imperial": {
     "state": "done",
@@ -358,27 +362,26 @@
     "state": "issue",
     "date": "2026-12-23",
     "due": "2027-01-23",
-    "note": "官網會員金級門檻在會員頁及 FAQ 顯示不同；正式條款未列數值。已補住房與升等限制。",
+    "note": "正式完整會籍表 Gold 30,000；FAQ 自相重疊且指向完整表，採主表並保留帳戶資格提醒。",
     "sources": [
       "https://www.ubyemaar.com/en-ae/u-by-emaar-benefits/",
-      "https://www.ubyemaar.com/en-ae/our-credit-cards/"
+      "https://www.ubyemaar.com/en-ae/faq/",
+      "https://www.ubyemaar.com/en-ae/terms-and-conditions/"
     ],
-    "hash": "13f8364695e7833fe1d4692a52c80eec79068f4241a990a1e23ccb6f4e882772"
+    "hash": "9e8d915d25baba49ebce036aa206b7e6688ad92289fcb5c8197068c91245ec17"
   },
   "explorer": {
     "state": "issue",
     "date": "2026-12-23",
     "due": "2027-01-23",
-    "note": "UAE 品牌排除與兩家 Raffles 三晚使用例外仍存在官方頁面差異。",
+    "note": "阿聯酋 2026/10/30 同一官方表品牌排除與 Raffles Dubai、The Palm 三晚館別規定並存；兩館是否可用須以會員訂房及官方確認。",
     "sources": [
       "https://www.accorplus.com/hotel-benefits/stay-plus-benefit/",
       "https://help.accorplus.com/hc/en-au/articles/60520132514969-How-do-two-Stay-Plus-FREE-Nights-work",
-      "https://help.accorplus.com/hc/en-au/articles/60380341421593-When-will-I-receive-30-status-nights-with-the-ALL-Accor-Explorer-programme",
-      "https://all.accor.com/a/en/loyalty-program/subscription-program/sales-conditions.html",
       "https://www.accorplus.com/stay-benefit-variations/",
-      "https://www.accorplus.com/participating-countries/"
+      "https://www.accorplus.com/ae/stay-benefit-variations/"
     ],
-    "hash": "052a31fee61d624f733fd6e97567f58de221f8b94153ebaad7b4e6b1ce962618"
+    "hash": "9361f03ffbc4892b6f71757af92c9cf6e8e1c36b357500b29c3e6f2fe5605349"
   },
   "hotelday": {
     "state": "done",
@@ -532,16 +535,17 @@
     "hash": "3c0d3565545c6e5d567744244d005c45e0c9463a56334b89f7bdb8015eede8f7"
   },
   "humble-life": {
-    "state": "issue",
+    "state": "done",
     "date": "2026-12-23",
     "due": "2027-01-01",
-    "note": "2026 公開禮遇可確認；App 會籍升等金額及部分邀請制等級未公開，需續查。",
+    "note": "",
     "sources": [
       "https://www.muhotels.com/zh-tw/pages/364",
       "https://www.muhotels.com/zh-tw/news/899",
-      "https://www.muhotels.com/zh-tw/news/901"
+      "https://www.muhotels.com/zh-tw/news/901",
+      "https://drive.google.com/file/d/148rctR3EcrBqID4e9-xhoAhFDzjSNsv8/view?usp=sharing"
     ],
-    "hash": "c7680adc12930ec78e59ddccc38d85b60bb686fe72dc02a4851ac3efff4dd578"
+    "hash": "fb79120c7703dd27c8065486c440a937d4da68198a4f81195d2edd6dd5af5e9c"
   },
   "melia-rewards": {
     "state": "done",

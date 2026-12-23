@@ -787,7 +787,7 @@
     "onyx-rewards":{"Sapphire":"sapphire","Gold":"champagne","Platinum":"platinum"},
     "select-guest":{"Insider":"sapphire","Champion":"bronze","ICON":"obsidian"},
     "club-itc":{"Silver":"steel","Gold":"champagne","Platinum":"platinum","Platinum Select":"royal"},
-    "humble-life":{"銀曜級":"steel","金曜級":"champagne","鈦曜級":"titanium"},
+    "humble-life":{"銀曜級":"steel","金曜級":"champagne","鈦曜級":"titanium","鑽石級":"obsidian"},
     "dusit-gold":{"Gold":"champagne","Platinum":"platinum"},
     "ascott-star":{"Silver":"steel","Gold":"champagne","Platinum":"platinum"},
     "jr-hotel":{"Gold（金卡）":"champagne"},
