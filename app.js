@@ -4,7 +4,7 @@ let visibleRows=[],splitHotel='';
 let linkedBrand=null,linkIndex=null,hotelTimeline=Object.create(null);
 const version=document.querySelector('script[src^="app.js"]')?.getAttribute('src')?.split('v=')[1]||'1';
 const pageSize=24;
-const states={all:'全部',open:'已開放',closed:'尚未開放',pending:'待確認',none:'開幕追蹤中'};
+const states={all:'全部',open:'已開放訂房',closed:'尚未開放訂房',pending:'待確認',none:'開幕追蹤中'};
 const stateOf=o=>o.booking?.status||'none';
 const showYear=state=>state==='open'||state==='closed';
 const stateLabel=(state,year)=>(showYear(state)&&/^\d{4}$/.test(year)?year+' ':'')+states[state];

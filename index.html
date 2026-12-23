@@ -75,7 +75,7 @@
           <ul aria-label="本次更新內容">
             <li><strong>品牌檢視</strong>：獨立品牌卡片、隸屬集團及市場定位</li>
             <li><strong>共用篩選</strong>：保留國家、集團、級距及住宿型態</li>
-            <li><strong>飯店沿革</strong>：亞洲及歐洲379間飯店仍可查詢來源事件</li>
+            <li><strong>訂房狀態</strong>：標籤清楚標示已開放訂房／尚未開放訂房</li>
           </ul>
           <a class="latest-update-link" href="brands.html">瀏覽集團及品牌指南</a>
         </div>
@@ -84,7 +84,7 @@
     </section>
     <div class="result-line" id="resultLine" hidden>
       <span id="count" role="status" aria-live="polite"></span>
-      <select id="sort" aria-label="排序"><option value="booking">已開放優先</option><option value="place">地區優先</option><option value="year">開幕年份優先</option></select>
+      <select id="sort" aria-label="排序"><option value="booking">已開放訂房優先</option><option value="place">地區優先</option><option value="year">開幕年份優先</option></select>
       <button id="export" aria-label="匯出 CSV" title="匯出 CSV" type="button" disabled><svg width="15" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M10 1V13M5 8L10 13L15 8M2 12V17H18V12"/></svg><span>匯出 CSV</span></button>
       <div class="view-switch" role="group" aria-label="顯示模式">
         <button type="button" data-layout="cards" aria-label="卡片" title="卡片" aria-pressed="true"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>卡片</span></button>
@@ -115,8 +115,8 @@
         <div id="stats"></div>
         <p>收錄奢華及五星級飯店的開幕、品牌轉換與重新開業計畫。未開幕飯店依公布的定位收錄，實際星級以開幕後評定為準。</p>
         <p>OFFICIAL 表示品牌、開發商或主管機關已公布計畫。REPORTED 表示消息來自媒體。開幕計畫與訂房狀態分別確認。</p>
-        <p><b>已開放</b>　可透過飯店直訂、第三方或指定專案預訂。飯店或品牌官網指定的訂房系統也算飯店直訂。</p>
-        <p><b>尚未開放</b>　飯店已明確表示尚未接受預訂。</p>
+        <p><b>已開放訂房</b>　可透過飯店直訂、第三方或指定專案預訂。飯店或品牌官網指定的訂房系統也算飯店直訂。</p>
+        <p><b>尚未開放訂房</b>　飯店已明確表示尚未接受預訂。</p>
         <p><b>待確認</b>　已查詢訂房資訊，但目前仍無法確認能否預訂。</p>
         <p><b>開幕追蹤中</b>　本站目前追蹤開幕進度，尚未將這些飯店歸入上述三種訂房狀態。即使預計開幕日還沒到，或開幕日期仍待確認，飯店也可能提前接受預訂。</p>
         <p>「已查到房價」是查詢時可見的住宿日期，最早入住日可能不同。實際房況與條款以訂房管道為準。</p>
@@ -135,5 +135,5 @@
 </dialog>
 <script src="source-links.js?v=sec1" defer></script>
 <script src="crosslinks.js?v=20261222-link1" defer></script>
-<script src="app.js?v=20261223-history1" defer></script>
+<script src="app.js?v=20261223-bookingtag1" defer></script>
 </body></html>

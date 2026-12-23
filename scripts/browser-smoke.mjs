@@ -393,7 +393,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await q.fill('Rugari Lodge');
    await expectCount(1);
    assert((await timing.innerText()).includes('2028 年初'));
-   assert.equal(await page.locator('.book-status').innerText(),'2028 尚未開放');
+   assert.equal(await page.locator('.book-status').innerText(),'2028 尚未開放訂房');
    assert((await page.locator('.book-note').innerText()).includes('2027 年初開放訂房'));
    await openHotel();
    assert((await dialog.locator('.hotel-detail').innerText()).includes('2028 年初迎賓'));await closeHotel();
@@ -942,9 +942,9 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await expectCount(cohort.length);
    assert.equal(await year.inputValue(),'2027');
    const openTag=page.locator('#bookStates [data-state=open] span');
-   assert.equal(await openTag.textContent(),'2027 已開放');
+   assert.equal(await openTag.textContent(),'2027 已開放訂房');
    const closedTag=page.locator('#bookStates [data-state=closed] span');
-   assert.equal(await closedTag.textContent(),'2027 尚未開放');
+   assert.equal(await closedTag.textContent(),'2027 尚未開放訂房');
    const opened=cohort.filter(o=>o.booking.status==='open');
    const cards=page.locator('#results .hotel-card');
    const selectState=key=>page.locator('#bookStates [data-state='+key+']').click();
@@ -964,7 +964,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
          const o=expected.find(h=>h.row[0]===r.name);
          assert(o,'Wrong hotel '+r.name);
          if(checkRates){
-           assert.equal(r.badge,'2027 已開放'+(o.booking.channel?' · '+o.booking.channel:''));
+           assert.equal(r.badge,'2027 已開放訂房'+(o.booking.channel?' · '+o.booking.channel:''));
            assert.equal(r.href,o.booking.url);
            assert(r.body.includes(o.booking.localName)&&r.body.includes(o.booking.note));
            for(const day of [o.booking.salesStart,o.booking.salesEnd,o.booking.firstStay,o.booking.sampleStay,o.booking.stayThrough].filter(Boolean)){
@@ -993,10 +993,10 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await allVisible(closed);
    const tags=await page.locator('.book-status.closed').allTextContents();
    assert.equal(tags.length,await cards.count());
-   assert(tags.every(t=>t==='2027 尚未開放'));
+   assert(tags.every(t=>t==='2027 尚未開放訂房'));
    await year.selectOption('2028');
-   assert.equal(await openTag.textContent(),'2028 已開放');
-   assert.equal(await closedTag.textContent(),'2028 尚未開放');
+   assert.equal(await openTag.textContent(),'2028 已開放訂房');
+   assert.equal(await closedTag.textContent(),'2028 尚未開放訂房');
    if(!data.some(o=>o.row[4]==='2028'&&o.booking?.status)){
      assert(await page.locator('#noCoverage').isVisible());
      assert(!await page.locator('#bookStates').isVisible());
