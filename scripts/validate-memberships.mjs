@@ -61,6 +61,22 @@ for (const p of plans) {
     references++;
   }
 }
+// The separate editorial file must not change benefit audit hashes.
+const stories=JSON.parse(read('data/loyalty-stories.json'));
+const storyIds=new Set();
+let namingCount=0;
+for(const story of stories){
+  assert(ids.has(story.id)&&!storyIds.has(story.id),'Unknown or repeated editorial plan: '+story.id);
+  storyIds.add(story.id);
+  assert(text(story.caption)&&text(story.history)&&validDay(story.checked),story.id+' heritage');
+  if(story.naming!==undefined){assert(text(story.naming),story.id+' naming');namingCount++;}
+  assert(story.sources?.length>0&&story.sources.length<=4,story.id+' story sources');
+  for (const source of story.sources) {
+    const url=new URL(source.url);
+    assert(text(source.label)&&url.protocol==='https:'&&!url.username&&!url.password&&!url.port,story.id+' heritage source');
+  }
+}
+console.log({verifiedStories:storyIds.size,verifiedNaming:namingCount});
 for (const name of ['index.html','brands.html','memberships.html']) {
   const nav=read(name).match(/<nav[^>]*aria-label="主要導覽"[^>]*>(.*?)<\/nav>/s)?.[1]||'';
   assert.equal((nav.match(/aria-current="page"/g)||[]).length,1,name);

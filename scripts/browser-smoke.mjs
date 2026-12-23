@@ -793,6 +793,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await page.locator('nav a[href="memberships.html"]').click();
    await page.locator('#list .program').first().waitFor();
    assert.equal(await page.locator('#list .program').count(),plans.length);
+   const heritage=new Map(JSON.parse(readFileSync('data/loyalty-stories.json','utf8')).map(s=>[s.id,s]));
    const loyalty=page.locator('#loyaltyDialog');
    const openPlan=async(card)=>{await card.locator('.plan-head').click();await loyalty.waitFor({state:'visible'});assert(await loyalty.evaluate(e=>e.open));};
    const closePlan=async()=>{await loyalty.locator('#loyaltyDialogClose').click();await loyalty.waitFor({state:'hidden'});};
@@ -894,6 +895,28 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
      assert(await card.isVisible());
      await openPlan(card);
      assert.equal(await loyalty.locator('.art-story p').textContent(),plan.artwork.story);
+     const history=heritage.get(id),storyBlock=loyalty.locator('.program-history');
+     assert.equal(await storyBlock.count(),history?1:0,id+' validated story visibility');
+     if(history){
+       assert.equal(await storyBlock.evaluate(e=>e.open),false,id+' history collapsed initially');
+       await storyBlock.locator('summary').click();
+       assert.equal(await storyBlock.evaluate(e=>e.open),true);
+       assert.equal(await storyBlock.locator('.history-caption').textContent(),history.caption);
+       assert.equal(await storyBlock.locator('.history-narrative').textContent(),history.history);
+       assert.equal(await storyBlock.locator('.history-naming').count(),history.naming?1:0);
+       if(history.naming){
+         assert.equal(await storyBlock.locator('.history-naming p').textContent(),history.naming);
+         await checkChineseFace(storyBlock.locator('.history-naming p'));
+       }
+       assert.deepEqual(await storyBlock.locator('.history-sources a').evaluateAll(links=>links.map(a=>a.getAttribute('href'))),history.sources.map(x=>x.url));
+       await checkChineseFace(storyBlock.locator('.history-narrative'));
+       await checkChineseFace(storyBlock.locator('.history-label strong'));
+       assert(await loyalty.locator('#loyaltyDialogContent').evaluate(e=>e.scrollWidth<=e.clientWidth+2));
+       if(id==='fans')await page.screenshot({path:'browser-results/'+name+'-membership-history.png',scale:'css'});
+       await storyBlock.locator('summary').click();
+       assert.equal(await storyBlock.evaluate(e=>e.open),false);
+     }
+
      assert.deepEqual(await loyalty.locator('.conditions dd').allTextContents(),[plan.booking,plan.rooms,plan.renewal].filter(Boolean));
      assert.deepEqual(await loyalty.locator('.plan-changes p').allTextContents(),plan.changes||[]);
      assert.deepEqual(await loyalty.locator('.art-story a').evaluateAll(links=>links.map(a=>a.getAttribute('href'))),plan.artwork.urls);

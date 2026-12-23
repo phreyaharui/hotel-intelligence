@@ -20,6 +20,7 @@
     return b;
   }
   let plans = [], category = '', lastTrigger, selected = [], activeCard=null, compareReturn=null;
+  let programStories = new Map();
   const modal=$('loyaltyDialog'), modalContent=$('loyaltyDialogContent'), modalClose=$('loyaltyDialogClose');
   const cards = new Map();
   const byId = id => plans.find(p => p.id === id);
@@ -937,6 +938,35 @@
     aside.append(heading,box('p',null,p.artwork.story));
     return aside;
   }
+  function programHistory(p) {
+    const story=programStories.get(p.id);
+    if(!story)return null;
+    const detail=box('details','program-history');
+    const summary=box('summary','history-summary');
+    const label=box('span','history-label');
+    label.append(box('strong',null,'會籍沿革與命名由來'),box('span','history-caption',story.caption));
+    summary.append(label,box('span','history-toggle'));
+    summary.lastElementChild.setAttribute('aria-hidden','true');
+    const content=box('div','history-content');
+    content.append(box('p','history-narrative',story.history));
+    if(story.naming) {
+      const naming=box('div','history-naming');
+      naming.append(box('strong',null,'命名寓意'),box('p',null,story.naming));
+      content.append(naming);
+    }
+    const sources=box('div','history-sources');
+    sources.append(box('span',null,'資料來源'));
+    for(const entry of story.sources) {
+      const url=sourceAddress(entry.url);
+      if(!url)continue;
+      const link=box('a',null,entry.label);
+      link.href=url;link.target='_blank';link.rel='noopener noreferrer';
+      sources.append(link);
+    }
+    content.append(sources);
+    detail.append(summary,content);
+    return detail;
+  }
   function buildDetail(p,initialTier) {
     const body = box('div','detail');
     const intro = box('div','intro');
@@ -1032,6 +1062,8 @@
     const help=box('div','footnote','「—」表示未列為該級固定禮遇。升等、酒廊及延遲退房請一併核對下方限制。');
     body.append(hero,bar);
     if(p.artwork)body.append(artStory(p));
+    const history=programHistory(p);
+    if(history)body.append(history);
     body.append(matrix,single,help);
     if(p.changes?.length)body.append(changes(p));
     body.append(conditions(p),terms(p),foot);
@@ -1225,7 +1257,11 @@
   async function load() {
     $('status').textContent='載入會員資料中…';
     try {
-      const r=await fetch('data/memberships.json',{cache:'no-cache'});
+      const [r,stories]=await Promise.all([
+        fetch('data/memberships.json',{cache:'no-cache'}),
+        fetch('data/loyalty-stories.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[])
+      ]);
+      programStories=new Map(Array.isArray(stories)?stories.map(s=>[s.id,s]):[]);
       if(!r.ok)throw Error('membership data');
       plans=currentPlans(await r.json());
       if(!Array.isArray(plans)||!plans.length)throw Error('membership format');

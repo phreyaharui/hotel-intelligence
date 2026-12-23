@@ -298,3 +298,31 @@ footer{line-height:1.7}
    names, membership tiers and card text use the bundled Hotel TC sans face. */
 .memberships .name.loyalty-latin,.memberships #loyaltyDialogTitle.loyalty-latin{font-family:var(--serif)}
 .memberships .tier-choice,.memberships .matrix,.memberships .facts,.memberships .picked,.memberships .conditions,.memberships .pair,.memberships .selected-text,.memberships .loyalty-dialog button,.memberships .loyalty-dialog select,.memberships #picks select{font-family:var(--sans)}
+
+
+/* Verified programme heritage is distinct from the original card-art story.
+   Keep the benefits a single tap away by leaving this editorial section collapsed. */
+.program-history{margin:12px 0;border:1px solid #cbd8cb;border-radius:10px;background:#f8faf5;color:var(--pine);font-family:var(--sans);overflow:hidden}
+.history-summary{min-height:48px;padding:11px 14px;display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;list-style:none}
+.history-summary::-webkit-details-marker{display:none}
+.history-summary:focus-visible{outline:2px solid var(--pine);outline-offset:-4px;border-radius:8px}
+.history-label{min-width:0;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.history-label strong{font-size:14px;line-height:1.5}
+.history-caption{font-size:13px;color:var(--muted);line-height:1.5;overflow-wrap:anywhere}
+.history-toggle{flex:none;width:28px;height:28px;display:grid;place-items:center;border-radius:6px;border:1px solid #b8c9bc;background:#fff;font:600 21px/1 var(--sans);color:var(--pine)}
+.history-toggle::after{content:"+"}
+.program-history[open] .history-toggle::after{content:"−"}
+.program-history[open] .history-summary{border-bottom:1px solid #dce3d9}
+.history-content{padding:13px 16px 15px;background:#fff;font-size:14px;line-height:1.75;overflow-wrap:anywhere}
+.history-narrative,.history-naming p{margin:0}
+.history-naming{padding:10px 12px;margin:12px 0;border-left:3px solid #b29155;background:#f9f6ed;border-radius:0 6px 6px 0}
+.history-naming strong{font-size:13px;color:#6c5227}
+.history-sources{display:flex;gap:5px 12px;flex-wrap:wrap;align-items:baseline;border-top:1px solid #e2e8df;padding-top:9px;margin-top:12px;font-size:12px;color:var(--muted)}
+.history-sources a{color:var(--pine);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:680px){
+ .history-summary{min-height:52px;padding:9px 10px}
+ .history-label{display:grid;gap:2px}
+ .history-caption{font-size:12px}
+ .history-content{padding:12px;font-size:14px}
+ .history-sources{gap:6px 10px}
+}

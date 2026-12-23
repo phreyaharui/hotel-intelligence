@@ -2,6 +2,8 @@
 
 ## 交接
 
+- 2026 年 12 月 23 日會員沿革：62 項全數初查，49 項已有可核對的官方發布、年報、會員文件或品牌主管專訪，獨立存於 [data/loyalty-stories.json](data/loyalty-stories.json)。有明確命名說明才填 naming，未查到沿革或命名證據不以一般品牌歷史或推測補齊。未收錄 13 項：ambassador、omo、oberoi、monte-carlo、hotelday、tainan、caesar-tw、lux-private、como-club、sani-rewards、aethos-members、dusit-gold、kaya-club。原有全部會員門檻、禮遇與六項待釐清問題不受影響。
+
 - 2026 年 12 月 23 日會員制度重查：比對原有 36 項、補充 26 項，現有 62 項及 212 個等級。依正式條款和公告分辨現行、已公告異動與館別例外。逐筆查核紀錄見 [.github/review/memberships.json](.github/review/memberships.json)，後續取得寒舍生活正式會員規範，已釐清等級門檻與邀請制鑽石；6 項仍有官方條款或館別適用差異；先核實半島臻伴、Maxx Royalty、Walkerhill 及其他待查會員計畫再擴充。
 
 - [2026 年 12 月 23 日美洲逐館沿革與開幕查核](audit/2026-12-23/americas.md)：原 107 間逐館查證、新增 10 間，全球 582 間有效項目完整收錄實際沿革。

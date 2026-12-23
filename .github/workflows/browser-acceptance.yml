@@ -2,7 +2,7 @@ name: Browser acceptance
 on:
   workflow_dispatch:
   push:
-    branches: [main, review/site-security-20261220, review/owner-continuity-20261217, review/luxury-openings-20261217, review/hotel-memberships-20261221, review/dot-crosslinks-20261222, review/dot-card-collection-20261222, review/dot-home-updates-20261222, review/dot-ui-20261222, review/dot-split-20261222, review/dot-modal-20261223, review/dot-history-20261223, review/dot-brandmodal-20261223, review/dot-loyaltymodal-20261223, review/dot-branddual-20261223, review/dot-brandfacts-20261223, review/dot-oceania-history-20261223, review/dot-africa-history-20261223, review/dot-americas-history-20261223, review/dot-hotel-loyalty-audit-20261223, review/dot-hotel-loyalty-seven-20261223]
+    branches: [main, review/site-security-20261220, review/owner-continuity-20261217, review/luxury-openings-20261217, review/hotel-memberships-20261221, review/dot-crosslinks-20261222, review/dot-card-collection-20261222, review/dot-home-updates-20261222, review/dot-ui-20261222, review/dot-split-20261222, review/dot-modal-20261223, review/dot-history-20261223, review/dot-brandmodal-20261223, review/dot-loyaltymodal-20261223, review/dot-branddual-20261223, review/dot-brandfacts-20261223, review/dot-oceania-history-20261223, review/dot-africa-history-20261223, review/dot-americas-history-20261223, review/dot-hotel-loyalty-audit-20261223, review/dot-hotel-loyalty-seven-20261223, review/dot-loyalty-stories-20261223]
     paths:
       - '.github/workflows/browser-acceptance.yml'
       - 'scripts/browser-smoke.mjs'
@@ -37,7 +37,7 @@ jobs:
           node --input-type=module <<'JS'
           import {readFileSync,readdirSync} from 'node:fs';
           const base = 'https://phreyaharui.github.io/hotel-intelligence/';
-          const files = ['index.html','brands.html','app.js','brands.js','source-links.js','crosslinks.js','legacy-guide.js','style.css','brands-guide.css','data/brands.json','data/hotel-history.json','memberships.html','memberships.js','memberships.css','data/memberships.json',...['taiwan','japan','korea','asia','europe','mea','americas','oceania'].map(region=>'data/'+region+'.json')];
+          const files = ['index.html','brands.html','app.js','brands.js','source-links.js','crosslinks.js','legacy-guide.js','style.css','brands-guide.css','data/brands.json','data/hotel-history.json','memberships.html','memberships.js','memberships.css','data/memberships.json','data/loyalty-stories.json',...['taiwan','japan','korea','asia','europe','mea','americas','oceania'].map(region=>'data/'+region+'.json')];
           files.push(...readdirSync('fonts').filter(name=>name.endsWith('.woff2')).map(name=>'fonts/'+name));
           const local = new Map(files.map(path=>[path,readFileSync(path)]));
           const deadline = Date.now()+5*60*1000;
