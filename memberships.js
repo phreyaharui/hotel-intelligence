@@ -1,6 +1,10 @@
 'use strict';
 (() => {
   const $ = id => document.getElementById(id);
+  // East Asian titles and card engravings must use the same bundled sans font
+  // as the rest of the Chinese UI, rather than a platform serif fallback.
+  const hasEastAsian = value => /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}]/u.test(value);
+  const cardSans = '"Hotel TC", "Noto Sans TC", "Noto Sans CJK TC", "Microsoft JhengHei", "PingFang TC", system-ui, sans-serif';
   const columns = {requirement:'會籍門檻',earn:'點數與回饋',breakfast:'早餐',lounge:'行政酒廊',upgrade:'客房升等',checkout:'延遲退房'};
   const normalize = value => value.normalize('NFKD').replace(/[\p{M}\p{P}\p{Z}\s]/gu,'').toLowerCase().replaceAll('臺','台');
   const box = (tag, cls, txt) => {
@@ -533,7 +537,7 @@
     svgNode('path',{d:'M19 42V26Q19 19 26 19H42 M438 19H454Q461 19 461 26V42 M19 258V274Q19 281 26 281H42 M438 281H454Q461 281 461 274V258',
       fill:'none',stroke:metal,'stroke-width':1.2,'stroke-linecap':'round',opacity:.95},svg);
     function textLine(txt,y,size,spacing,serif,weight,color,max){
-      const el=svgNode('text',{x:34,y,fill:color,'font-family':serif?'Georgia, Times New Roman, Noto Serif TC, serif':'Arial, Helvetica Neue, sans-serif','font-size':size,'letter-spacing':spacing,'font-weight':weight},svg);
+      const el=svgNode('text',{x:34,y,fill:color,'font-family':hasEastAsian(txt)?cardSans:serif?'Georgia, Times New Roman, serif':'Arial, Helvetica Neue, sans-serif','font-size':size,'letter-spacing':spacing,'font-weight':weight},svg);
       el.textContent=txt;
       // Prevent long English and Chinese labels from entering the engraved motif.
       const approx=[...txt].reduce((n,c)=>n+(/[\u3000-\u9fff]/u.test(c)?size:(/[MW]/.test(c)?size*.83:/[ilI .]/.test(c)?size*.3:size*.56))+spacing,0);
@@ -708,7 +712,7 @@
     head.setAttribute('aria-haspopup','dialog');
     head.setAttribute('aria-controls','loyaltyDialog');
     const label=box('span','plan-label');
-    label.append(box('span','name',p.name),box('span','owner',p.owner));
+    label.append(box('span',hasEastAsian(p.name)?'name':'name loyalty-latin',p.name),box('span','owner',p.owner));
     const brief=box('span','brief',p.summary);
     const kind=box('span','plan-meta');
     kind.append(box('span','type',p.kind),box('span','tier-count',p.tiers.length>1?p.tiers.length+' 個等級':'單一會籍'));
@@ -726,6 +730,7 @@
     if(modal.open)closePlan(false);
     activeCard=card;
     $('loyaltyDialogTitle').textContent=card.plan.name;
+    $('loyaltyDialogTitle').classList.toggle('loyalty-latin',!hasEastAsian(card.plan.name));
     $('loyaltyDialogOwner').textContent=card.plan.owner;
     const detail=buildDetail(card.plan,card.preferred);
     modalContent.replaceChildren(detail.body);

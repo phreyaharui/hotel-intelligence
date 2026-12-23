@@ -27,7 +27,7 @@ a{text-underline-offset:3px}
 .plan-head::-webkit-details-marker{display:none}
 .plan-head:hover{background:#fcfcf8}
 .plan-label,.name,.owner,.matched,.type,.tier-count{display:block;min-width:0}
-.name{font:normal clamp(21px,2.16vw,26px)/1.16 var(--serif);letter-spacing:-.012em;color:#143930;text-wrap:balance;overflow-wrap:break-word}
+.name{font:normal clamp(21px,2.16vw,26px)/1.16 var(--sans);letter-spacing:-.012em;color:#143930;text-wrap:balance;overflow-wrap:break-word}
 .owner,.matched{font-size:14px;margin-top:5px;color:var(--muted);line-height:1.45}
 .matched{color:var(--gold);font-size:13px}
 .matched:empty{display:none}
@@ -266,7 +266,7 @@ footer{line-height:1.7}
 #list.gallery .program .plan-label{grid-area:2/1/3/-1}
 .loyalty-dialog{width:min(1080px,calc(100vw - 32px))}
 .loyalty-dialog-heading{min-width:0;display:grid;gap:3px;overflow-wrap:anywhere}
-#loyaltyDialogTitle{font:normal clamp(19px,2vw,26px)/1.2 var(--serif);color:var(--pine)}
+#loyaltyDialogTitle{font:normal clamp(19px,2vw,26px)/1.2 var(--sans);color:var(--pine)}
 #loyaltyDialogOwner{font-size:13px;font-weight:500;color:var(--muted)}
 .loyalty-dialog .detail{padding:20px 24px 24px}
 .loyalty-hero{display:grid;grid-template-columns:minmax(0,310px) minmax(0,1fr);gap:22px;align-items:center;margin-bottom:16px}
@@ -293,3 +293,8 @@ footer{line-height:1.7}
  .loyalty-hero .intro{font-size:13px}
  .loyalty-hero .brief{font-size:14px;margin-top:4px}
 }
+
+/* Preserve deliberate Latin brand typography; Chinese and mixed-script program
+   names, membership tiers and card text use the bundled Hotel TC sans face. */
+.memberships .name.loyalty-latin,.memberships #loyaltyDialogTitle.loyalty-latin{font-family:var(--serif)}
+.memberships .tier-choice,.memberships .matrix,.memberships .facts,.memberships .picked,.memberships .conditions,.memberships .pair,.memberships .selected-text,.memberships .loyalty-dialog button,.memberships .loyalty-dialog select,.memberships #picks select{font-family:var(--sans)}

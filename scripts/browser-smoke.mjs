@@ -8,8 +8,8 @@ const data=regions.flatMap(k=>JSON.parse(readFileSync('data/'+k+'.json','utf8'))
 const brandData=JSON.parse(readFileSync('data/brands.json','utf8'));
 mkdirSync('browser-results',{recursive:true});
 const report=[];
-for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,height:900}}],['mobile',webkit,{viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:3}]]){
- const browser=await engine.launch();const ctx=await browser.newContext({...opts,acceptDownloads:true});const page=await ctx.newPage();const errors=[];page.on('pageerror',e=>errors.push(e.message));
+for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,height:900}}],['mobile',process.env.HOTEL_SMOKE_MOBILE_CHROMIUM==='1'?chromium:webkit,{viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:3}]]){
+ const browser=await engine.launch(engine===chromium&&process.env.CHROMIUM_PATH?{executablePath:process.env.CHROMIUM_PATH}:{});const ctx=await browser.newContext({...opts,acceptDownloads:true});const page=await ctx.newPage();const errors=[];page.on('pageerror',e=>errors.push(e.message));
  const check=async(label,fn)=>{try{await fn();report.push({name,label,pass:true});console.log(name,label,'PASS')}catch(e){report.push({name,label,pass:false,error:e.message});console.log(name,label,'FAIL',e.message);await page.screenshot({path:'browser-results/'+name+'-failure-'+report.length+'.png'}).catch(()=>{})}};
  const expectCount=async n=>{await page.waitForFunction(n=>document.querySelector('#count')?.textContent.includes('符合 '+n+' 間'),n)};
  const dialog=page.locator('#hotelDialog'), detail=dialog.locator('.hotel-detail');
@@ -798,6 +798,19 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    const closePlan=async()=>{await loyalty.locator('#loyaltyDialogClose').click();await loyalty.waitFor({state:'hidden'});};
    assert(!await loyalty.isVisible());
    assert.equal(await page.locator('#list.gallery .pass svg').count(),plans.length);
+   const checkChineseFace=async node=>{
+     const font=await node.evaluate(async e=>{
+       const family=getComputedStyle(e).fontFamily;
+       const han=[...e.textContent].filter(c=>/\p{Script=Han}/u.test(c)).join('');
+       if(han){await document.fonts.load(getComputedStyle(e).fontWeight+' 20px "Hotel TC"',han);await document.fonts.ready}
+       return {family,han,ready:!han||document.fonts.check(getComputedStyle(e).fontWeight+' 20px "Hotel TC"',han)};
+     });
+     assert.match(font.family,/^"?Hotel TC"?[, ]/,'Chinese must use bundled sans first');
+     assert(font.ready,'Chinese font must finish loading');
+   };
+   await checkChineseFace(page.locator('#silks .name'));
+   await checkChineseFace(page.locator('#tainan .name'));
+   assert.match(await page.locator('#bonvoy .name').evaluate(e=>getComputedStyle(e).fontFamily),/^Georgia/,'Latin brand title preserves original typography');
    const shown=await page.locator('#list .program').evaluateAll(nodes=>nodes.map(el=>[
      el.id,el.querySelector('.plan-head').dataset.tier,Array.from(el.querySelectorAll('.pass text')).at(-1).textContent
    ]));
@@ -864,6 +877,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
      assert.equal(await loyalty.locator('.tier-choice[aria-pressed=true]').getAttribute('data-index'),'0');
      assert.equal(await loyalty.locator('.tier-choice').count(),plan.tiers.length);
      assert.equal(await loyalty.locator('.matrix .chosen th').textContent(),plan.tiers[0].name);
+     if(/\p{Script=Han}/u.test(plan.name))await checkChineseFace(loyalty.locator('#loyaltyDialogTitle'));
      const palettes=[];
      for(const [i,tier] of plan.tiers.entries()){
        await loyalty.locator('.tier-choice[data-index="'+i+'"]').click();
@@ -871,6 +885,11 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
        assert.equal(await loyalty.locator('.matrix .chosen th').textContent(),tier.name);
        assert.deepEqual(await loyalty.locator('.facts dd').allTextContents(),['requirement','earn','breakfast','lounge','upgrade','checkout'].map(key=>tier[key]||'—'));
        assert.equal(await loyalty.locator('.pass text').last().textContent(),tier.name);
+       if(/\p{Script=Han}/u.test(tier.name)){
+         await checkChineseFace(loyalty.locator('.pass text').last());
+         await checkChineseFace(loyalty.locator('.tier-choice[aria-pressed=true]'));
+         await checkChineseFace(loyalty.locator('.matrix .chosen th'));
+       }
        const svg=loyalty.locator('.pass svg');
        assert.notEqual(await svg.getAttribute('data-tier-color'),'fallback',id+' needs a named tier color');
        const palette=await svg.getAttribute('data-palette');
