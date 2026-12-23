@@ -290,6 +290,18 @@
     "checked": "2026-12-23"
   },
   {
+    "id": "ambassador",
+    "caption": "2004 · 六洲俱樂部傳承",
+    "history": "洲際酒店集團於 2004 年 1 月 13 日宣布將 Six Continents Club 更名為 InterContinental Ambassador，整合至當時的 Priority Club Rewards，讓會員保留洲際品牌的專屬待客禮遇，同時使用共同的會員號碼及回饋計畫。",
+    "sources": [
+      {
+        "label": "洲際集團 2004 年新聞發布",
+        "url": "https://www.hospitalitynet.org/news/4018236/intercontinental-hotels-group-renames-six-continents-club-six-continents-club-becomes-intercontinental-ambassador"
+      }
+    ],
+    "checked": "2026-12-23"
+  },
+  {
     "id": "discovery",
     "caption": "2010 · 獨立品牌的共同計畫",
     "history": "GHA DISCOVERY 於 2010 年推出，協助聯盟內獨立飯店品牌以共同制度拓展國際旅客。2021 年改版加入 DISCOVERY Dollars，讓回饋價值更容易理解，並擴充在當地飯店消費與體驗的機會。",
@@ -430,6 +442,22 @@
       {
         "label": "Accor Plus 官方沿革",
         "url": "https://www.accorplus.com/about/"
+      }
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "id": "hotelday",
+    "caption": "2023 · 公告暫停會員點數服務",
+    "history": "承億文旅原有夢想卡及 VIP 會員。因組織調整，官方自 2023 年 5 月 1 日暫停註冊及累點，並於同年 7 月提醒一般住房贈點須於 8 月 31 日前使用。既有 VIP 儲值點數不受該次到期影響。",
+    "sources": [
+      {
+        "label": "承億文旅官方會員條款",
+        "url": "https://hotelday.com.tw/%E6%9C%83%E5%93%A1%E6%A2%9D%E6%AC%BE/"
+      },
+      {
+        "label": "2023 年會員公告",
+        "url": "https://hotelday.com.tw/202307notice/"
       }
     ],
     "checked": "2026-12-23"

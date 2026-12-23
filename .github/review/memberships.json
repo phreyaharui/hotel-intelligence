@@ -384,13 +384,16 @@
     "hash": "9361f03ffbc4892b6f71757af92c9cf6e8e1c36b357500b29c3e6f2fe5605349"
   },
   "hotelday": {
-    "state": "done",
+    "state": "issue",
+    "lastDone": "2026-12-23",
     "date": "2026-12-23",
-    "note": "",
+    "note": "官方 2023/5/1 暫停註冊與住宿贈點；舊 FAQ 仍列舊制，未找到恢復公告。保留歷史會籍，現行新辦及回饋不作承諾。",
     "sources": [
-      "https://hotelday.com.tw/%E6%9C%83%E5%93%A1qa/"
+      "https://hotelday.com.tw/%E6%9C%83%E5%93%A1%E6%A2%9D%E6%AC%BE/",
+      "https://hotelday.com.tw/202307notice/",
+      "https://custmer.hotelday.com.tw/member/login.php"
     ],
-    "hash": "87bd2319b916985300afac58df98342302cc3bd191b3b9a59c38c25b47d9e0fc"
+    "hash": "6e121bee3a744fbe0cdb015d8e2e322ceef2e29343b562acb0e46ba73b6a7c3a"
   },
   "tainan": {
     "state": "done",
