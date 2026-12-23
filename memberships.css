@@ -23,11 +23,9 @@ a{text-underline-offset:3px}
 #list{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
 .program,#empty,#comparison{scroll-margin-top:16px}
 .program,.pair-notes details,#empty{background:white;border:1px solid var(--line);border-radius:12px;min-width:0}
-.program[open]{border-color:#9ab4a4;box-shadow:0 3px 14px #18312808}
 .plan-head{display:grid;text-align:start;grid-template-columns:98px minmax(220px,1fr) minmax(245px,1.25fr) 96px 28px;gap:22px;align-items:center;padding:20px 24px;border-radius:11px;list-style:none}
 .plan-head::-webkit-details-marker{display:none}
 .plan-head:hover{background:#fcfcf8}
-.program[open] .plan-head{background:#f9fbf8;border-radius:11px 11px 0 0;border-bottom:1px solid var(--line)}
 .plan-label,.name,.owner,.matched,.type,.tier-count{display:block;min-width:0}
 .name{font:normal clamp(21px,2.16vw,26px)/1.16 var(--serif);letter-spacing:-.012em;color:#143930;text-wrap:balance;overflow-wrap:break-word}
 .owner,.matched{font-size:14px;margin-top:5px;color:var(--muted);line-height:1.45}
@@ -39,9 +37,6 @@ a{text-underline-offset:3px}
 #ambassador .type{background:#f6ebd6;color:#805816}
 :is(#leaders,#i-prefer,#slh,#discovery) .type{background:#e8eef5;color:#345070}
 .tier-count{padding-left:8px}
-.arrow{display:grid;place-items:center;width:28px;height:28px;color:var(--pine)}
-.arrow::before{content:"";width:9px;height:9px;border-bottom:1.6px solid;border-right:1.6px solid;transform:translateY(-3px) rotate(45deg)}
-.program[open] .arrow::before{transform:translateY(3px) rotate(225deg)}
 .detail{padding:20px 24px}
 .art-story{padding:9px 14px 12px;margin:0 0 16px;background:#faf8f2;border-inline-start:2px solid #c6a56b;border-radius:0 6px 6px 0}
 .art-heading,.art-credits{display:flex;align-items:center;gap:0 14px;flex-wrap:wrap}
@@ -110,7 +105,6 @@ footer{line-height:1.7}
   .plan-head{grid-template-columns:minmax(0,1fr) 58px 18px;gap:10px 12px;padding:16px}
   .plan-head .pass{grid-column:2;grid-row:1;border-radius:5px}
   .plan-label{grid-column:1;grid-row:1}.name{font-size:21px}.owner,.matched{font-size:13px;margin-top:3px}
-  .arrow{grid-column:3;grid-row:1;width:18px}
   .brief{grid-column:1/-1;line-height:1.55}
   .plan-meta{grid-column:1/-1;grid-row:3;flex-direction:row;align-items:center;gap:8px;font-size:12px}
   .type{padding:2px 7px}.tier-count{padding-left:0}
@@ -174,20 +168,12 @@ footer{line-height:1.7}
 .pass{display:block;isolation:isolate;position:relative;aspect-ratio:1.6;width:100%;overflow:hidden;border-radius:9px;box-shadow:0 3px 7px #17241d1a,0 1px 2px #122f2820;line-height:0}
 .pass svg{display:block;width:100%;height:auto}
 #list .plan-head{grid-template-columns:138px minmax(205px,1fr) minmax(200px,1.2fr) 94px 28px;gap:20px}
-#list .program[open]>.plan-head{grid-template-columns:minmax(235px,28%) 1fr 110px 28px;gap:8px 26px}
-#list .program[open] .pass{grid-row:1/3;grid-column:1;border-radius:13px}
-#list .program[open] :is(.brief,.plan-label){grid-column:2}
-#list .program[open] .plan-label{grid-row:1;align-self:end}
-#list .program[open] .brief{grid-row:2;align-self:start}
-#list .program[open] .plan-meta{grid-row:1/3;grid-column:3}
-#list .program[open] .arrow{grid-row:1/3;grid-column:4}
 .presentation{display:flex;gap:12px;align-items:center;margin-bottom:18px;justify-content:space-between}
 .presentation p{margin:0;font-size:13px;line-height:1.55;color:#50645c}
 .layout-choices{display:flex;align-items:center;background:#e9ece6;gap:2px;border-radius:8px;flex:none;padding:3px}
 .layout-choices button{min-height:34px;line-height:1.5;padding:4px 17px;font-size:14px;border:0;background:none;color:#4b6059;border-radius:6px}
 .layout-choices button[aria-pressed=true]{background:white;box-shadow:0 1px 4px #193d3521;color:var(--pine);font-weight:600}
 #list.gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:19px;align-items:start}
-#list.gallery .program[open]{grid-column:1/-1}
 #list.gallery .program:not([open])>.plan-head{
   display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 10px;box-sizing:border-box;
   background:#fff;padding:13px;align-items:center;grid-template-rows:auto auto;
@@ -196,20 +182,14 @@ footer{line-height:1.7}
 #list.gallery .program:not([open]) .plan-label{grid-area:2/1;line-height:1.36;padding:0 4px 3px}
 #list.gallery .program:not([open]) .name{font-size:19px;letter-spacing:0}
 #list.gallery .program:not([open]) .owner{font-size:14px;margin-top:4px}
-#list.gallery .program:not([open]) .arrow{grid-area:2/2;margin-inline-end:5px;width:24px}
 #list.gallery .program:not([open]) :is(.brief,.plan-meta){display:none}
 #list.gallery .program:not([open]):hover{border-color:#9dac9e;box-shadow:0 5px 18px #1831280d}
-#list.gallery .program:not([open]):hover .arrow{color:var(--gold)}
-#list .program[open] .pass{align-self:center}
 #picks .picked .pass{width:min(44%,152px);display:block;border-radius:6px}
 #picks .picked{font-size:16px;line-height:1.5;gap:16px}
 @media(max-width:980px){
  #list.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
- #list .plan-head,#list .program[open]>.plan-head{grid-template-columns:140px minmax(0,1fr) 82px 22px;gap:6px 16px;padding:16px}
- #list .program[open]>.plan-head{grid-template-columns:minmax(200px,32%) minmax(0,1fr) 82px 22px}
  #list .plan-head .pass,.plan-meta,.arrow{grid-row:1/3}
  #list .plan-meta{grid-column:3}
- #list .arrow{grid-column:4}
  #list .brief{grid-column:2;font-size:14px}
 }
 @media(max-width:680px){
@@ -218,15 +198,8 @@ footer{line-height:1.7}
  .layout-choices button{min-height:38px;padding-inline:12px}
  #list .plan-head{grid-template-columns:minmax(0,1fr) 79px 16px;gap:9px;padding:14px}
  #list .plan-head .pass{grid-column:2;grid-row:1}
- #list .arrow{grid-column:3;grid-row:1}
  #list .brief,#list .plan-meta{grid-column:1/-1}
  #list .plan-meta{grid-row:3}
- #list .program[open]>.plan-head{grid-template-columns:minmax(0,1fr) 22px;gap:10px 8px;padding:14px}
- #list .program[open] .pass{grid-area:1/1/2/-1;max-width:350px;justify-self:center}
- #list .program[open] .plan-label{grid-area:2/1}
- #list .program[open] .arrow{grid-area:2/2}
- #list .program[open] .plan-meta{grid-area:3/1/4/-1}
- #list .program[open] .brief{display:none}
  #picks .picked{display:grid;align-self:start;font-size:13px;gap:7px}
  #picks .picked .pass{width:100%;max-width:176px}
  #picks .pick{align-content:start}
@@ -282,4 +255,41 @@ footer{line-height:1.7}
  .tier-choice{justify-content:flex-start;font-size:13px;padding:8px 8px}
  .tier-control-head .small-compare{font-size:13px}
  .tier-choice:last-child:nth-child(odd){grid-column:1/-1}
+}
+
+/* The gallery never expands; details live in a single responsive native dialog. */
+#list .program{padding:0;overflow:visible}
+#list .plan-head{width:100%;border:0;grid-template-columns:138px minmax(0,1fr) minmax(0,1.2fr) 94px;gap:20px;background:white}
+#list .plan-head:hover{background:#fcfcf8}
+#list .plan-head:focus-visible{outline-offset:-4px}
+#list.gallery .program>.plan-head{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto;gap:14px 10px}
+#list.gallery .program .plan-label{grid-area:2/1/3/-1}
+.loyalty-dialog{width:min(1080px,calc(100vw - 32px))}
+.loyalty-dialog-heading{min-width:0;display:grid;gap:3px;overflow-wrap:anywhere}
+#loyaltyDialogTitle{font:normal clamp(19px,2vw,26px)/1.2 var(--serif);color:var(--pine)}
+#loyaltyDialogOwner{font-size:13px;font-weight:500;color:var(--muted)}
+.loyalty-dialog .detail{padding:20px 24px 24px}
+.loyalty-hero{display:grid;grid-template-columns:minmax(0,310px) minmax(0,1fr);gap:22px;align-items:center;margin-bottom:16px}
+.loyalty-art .pass{border-radius:12px}
+.loyalty-period{display:block;font-weight:650;color:var(--pine)}
+.loyalty-hero p{margin:8px 0 0}
+.loyalty-dialog .art-story{margin-top:16px}
+.loyalty-dialog .detail .matrix{background:white}
+@media(max-width:980px){
+ #list .plan-head{grid-template-columns:140px minmax(0,1fr) 82px;gap:6px 16px;padding:16px}
+ #list .plan-head .pass,#list .plan-meta{grid-row:1/3}
+ #list .plan-meta{grid-column:3}
+ .loyalty-hero{grid-template-columns:minmax(0,250px) minmax(0,1fr)}
+}
+@media(max-width:680px){
+ #list .plan-head{grid-template-columns:minmax(0,1fr) 79px;gap:9px;padding:14px}
+ #list .plan-head .pass{grid-column:2;grid-row:1}
+ #list .plan-meta{grid-column:1/-1;grid-row:3}
+ #list .brief{grid-column:1/-1;grid-row:2}
+ .loyalty-dialog{width:calc(100vw - 20px)}
+ .loyalty-dialog .detail{padding:14px 14px 20px}
+ .loyalty-hero{grid-template-columns:minmax(0,1fr);gap:12px;margin-bottom:10px}
+ .loyalty-art{width:min(100%,290px);margin-inline:auto}
+ .loyalty-hero .intro{font-size:13px}
+ .loyalty-hero .brief{font-size:14px;margin-top:4px}
 }

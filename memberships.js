@@ -15,7 +15,8 @@
     b.addEventListener('click',fn);
     return b;
   }
-  let plans = [], category = '', lastTrigger, selected = [];
+  let plans = [], category = '', lastTrigger, selected = [], activeCard=null, compareReturn=null;
+  const modal=$('loyaltyDialog'), modalContent=$('loyaltyDialogContent'), modalClose=$('loyaltyDialogClose');
   const cards = new Map();
   const byId = id => plans.find(p => p.id === id);
 
@@ -595,7 +596,10 @@
   function buildDetail(p,initialTier) {
     const body = box('div','detail');
     const intro = box('div','intro');
-    intro.append(box('span',null,p.kind+'　·　'+p.period));
+    intro.append(box('span','loyalty-period',p.kind+'　·　'+p.period),box('p','brief',p.summary));
+    const hero=box('div','loyalty-hero');
+    const art=box('div','loyalty-art');
+    hero.append(art,intro);
     let current=initialTier;
     const compare = action('用此會籍比較','small-compare',() => openCompare(compare,p,current));
     const tierSwitches=box('div','tier-switches');
@@ -616,6 +620,7 @@
       current=i;
       item.preferred=i;
       paintCard(item,p,i);
+      art.replaceChildren(pass(p,i));
       tierButtons.forEach((b,k)=>b.setAttribute('aria-pressed',String(k===i)));
       [...rows.rows].forEach((r,k)=>r.classList.toggle('chosen',i===k));
       facts.replaceChildren();
@@ -681,13 +686,13 @@
       foot.append(link);
     }
     const help=box('div','footnote','「—」表示未列為該級固定禮遇。升等、酒廊及延遲退房請一併核對下方限制。');
-    body.append(intro,bar);
+    body.append(hero,bar);
     if(p.artwork)body.append(artStory(p));
     body.append(matrix,single,help);
     if(p.changes?.length)body.append(changes(p));
     body.append(conditions(p),terms(p),foot);
     choose(initialTier);
-    return {body,choose};
+    return {body,choose,compare};
   }
   function paintCard(card,p,i){
     if(card.head.dataset.tier===String(i))return;
@@ -696,38 +701,51 @@
     card.head.setAttribute('aria-label',p.name+' · '+p.owner+' · '+p.tiers[i].name+' · 會籍權益');
   }
   function makeCard(p) {
-    const root=box('details','program');
+    const root=box('article','program');
     root.id=p.id;
-    const head=box('summary','plan-head');
+    const head=box('button','plan-head');
+    head.type='button';
+    head.setAttribute('aria-haspopup','dialog');
+    head.setAttribute('aria-controls','loyaltyDialog');
     const label=box('span','plan-label');
     label.append(box('span','name',p.name),box('span','owner',p.owner));
     const brief=box('span','brief',p.summary);
     const kind=box('span','plan-meta');
     kind.append(box('span','type',p.kind),box('span','tier-count',p.tiers.length>1?p.tiers.length+' 個等級':'單一會籍'));
     const matched=box('span','matched');
-    const arrow=box('span','arrow');
-    arrow.setAttribute('aria-hidden','true');
-    head.append(box("span"),label,brief,kind,arrow);
+    head.append(box("span"),label,brief,kind);
     label.append(matched);
     root.append(head);
-    const record={root,matched,head,detail:null,preferred:p.featured,manual:p.featured,
-      ensure() {
-        if (!this.detail) {
-          this.detail=buildDetail(p,this.preferred);
-          this.root.append(this.detail.body);
-        }
-      }};
-    head.addEventListener('click',()=>record.ensure());
+    const record={root,matched,head,plan:p,preferred:p.featured,manual:p.featured};
+    head.addEventListener('click',()=>openPlan(record));
     paintCard(record,p,p.featured);
-    root.addEventListener('toggle',()=>{
-      if(root.open)record.ensure();
-      if(root.open&&$('list').classList.contains('gallery')){
-        requestAnimationFrame(()=>{if(root.open&&!root.hidden&&!$('catalogue').hidden)root.scrollIntoView({block:'start'})});
-      }
-    });
     cards.set(p.id,record);
     return root;
   }
+  function openPlan(card, restoreScroll=0, restoreCompare=false) {
+    if(modal.open)closePlan(false);
+    activeCard=card;
+    $('loyaltyDialogTitle').textContent=card.plan.name;
+    $('loyaltyDialogOwner').textContent=card.plan.owner;
+    const detail=buildDetail(card.plan,card.preferred);
+    modalContent.replaceChildren(detail.body);
+    modal.showModal();
+    modalContent.scrollTop=restoreScroll;
+    (restoreCompare?detail.compare:modalClose).focus({preventScroll:true});
+  }
+  function closePlan(restoreFocus=true) {
+    const card=activeCard;
+    activeCard=null;
+    if(modal.open)modal.close();
+    modalContent.replaceChildren();
+    if(restoreFocus)card?.head.focus({preventScroll:true});
+  }
+  modalClose.addEventListener('click',()=>closePlan());
+  modal.addEventListener('cancel',e=>{e.preventDefault();closePlan()});
+  modal.addEventListener('close',()=>{if(!modal.open&&activeCard)closePlan()});
+  let backdropDown=false;
+  modal.addEventListener('pointerdown',e=>{backdropDown=e.target===modal});
+  modal.addEventListener('click',e=>{if(backdropDown&&e.target===modal)closePlan();backdropDown=false});
   function filter() {
     const q=normalize($('query').value);
     let count=0;
@@ -747,7 +765,7 @@
       if(display!==card.preferred) {
         card.preferred=display;
         paintCard(card,p,display);
-        card.detail?.choose(display);
+
       }
     }
     for(const btn of $('kinds').children) btn.setAttribute('aria-pressed',String(btn.value===category));
@@ -762,14 +780,14 @@
   function scrollToPlan() {
     const card=cards.get(location.hash.slice(1));
     if(!card) return;
-    if(!$('comparison').hidden) closeCompare();
+    if(!$('comparison').hidden) closeCompare(false);
+    if(modal.open)closePlan(false);
     reset();
-    card.ensure();
-    card.root.open=true;
-    requestAnimationFrame(()=>card.root.scrollIntoView({block:'start'}));
+    card.root.scrollIntoView({block:'start'});
+    openPlan(card);
   }
   $('navSearch')?.addEventListener('click',()=>{
-    if(!$('comparison').hidden)closeCompare();
+    if(!$('comparison').hidden)closeCompare(false);
     $('query').focus({preventScroll:true});
     document.querySelector('.toolbar').scrollIntoView({block:'start'});
   });
@@ -823,7 +841,11 @@
     $('picks').classList.toggle('condensed',entry.boundingClientRect.bottom<0);
   }).observe($('title'));
   function openCompare(trigger,plan,index) {
-    lastTrigger=trigger;
+    const card=activeCard;
+    compareReturn=card?{card,scroll:modalContent.scrollTop,pageY:window.scrollY}:null;
+    lastTrigger=card?card.head:trigger;
+    if(card)closePlan(false);
+    $('back').textContent=card?'返回會員介紹':'返回會員列表';
     const primary=plan||byId('bonvoy')||plans[0];
     if (plan||!selected.length) {
       const alt=selected.find(s=>s.plan!==primary)?.plan||plans.find(p=>p!==primary)||primary;
@@ -836,11 +858,18 @@
     $('title').focus({preventScroll:true});
     $('comparison').scrollIntoView({block:'start'});
   }
-  function closeCompare() {
+  function closeCompare(reopen=true) {
+    const previous=compareReturn;
+    compareReturn=null;
     $('comparison').hidden=true;
     $('catalogue').hidden=false;
-    lastTrigger?.focus({preventScroll:true});
-    (lastTrigger?.closest('.program')||$('catalogue')).scrollIntoView({block:'start'});
+    if(previous&&reopen){
+      window.scrollTo(0,previous.pageY);
+      openPlan(previous.card,previous.scroll,true);
+    }else{
+      lastTrigger?.focus({preventScroll:true});
+      (lastTrigger?.closest('.program')||$('catalogue')).scrollIntoView({block:'start'});
+    }
   }
   function currentPlans(data,now=new Date()){
     // One Taiwan calendar date for eligibility, programme switches and guide links.
@@ -873,7 +902,7 @@
       $('query').addEventListener('input',filter);
       $('reset').addEventListener('click',()=>{reset();$('query').focus()});
       $('compare').addEventListener('click',()=>openCompare($('compare')));
-      $('back').addEventListener('click',closeCompare);
+      $('back').addEventListener('click',()=>closeCompare());
       window.addEventListener('hashchange',scrollToPlan);
       filter();
       $('catalogue').hidden=false;
