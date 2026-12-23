@@ -99,7 +99,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
  await check('source-backed hotel milestones in modal and desktop split',async()=>{
    await page.locator('#resetFilters').click();await expectIdle();
    const q=page.locator('#q');
-   for(const [query,key] of [['Farglory Hotel Hualien','Farglory Hotel Hualien, Vignette Collection'],['Elounda Hills','1 Hotel & Homes Elounda Hills']]){
+   for(const [query,key] of [['Farglory Hotel Hualien','Farglory Hotel Hualien, Vignette Collection'],['Elounda Hills','1 Hotel & Homes Elounda Hills'],['QT Parramatta','QT Parramatta']]){
      await q.fill(query);await expectCount(1);
      await openHotel();
      const timeline=dialog.locator('.hotel-history');
@@ -110,18 +110,18 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
      assert.equal(await timeline.locator('li').count(),histories[key].events.length);
      const links=await timeline.locator('.hotel-event-source').evaluateAll(els=>els.map(el=>el.href));
      assert.deepEqual(links,histories[key].events.map(e=>new URL(e.source).href));
-     assert((await timeline.innerText()).includes(key.startsWith('Farglory')?'2002':'2030'));
+     assert((await timeline.innerText()).includes(key.startsWith('Farglory')?'2002':key==='QT Parramatta'?'2027':'2030'));
      assert(await timeline.locator('.hotel-history-hint').isVisible());
      await overflow();
      await timeline.locator('summary').scrollIntoViewIfNeeded();
-     await page.screenshot({path:'browser-results/'+name+(key.startsWith('Farglory')?'-farglory':'-elounda')+'-history.png',scale:'css'});
+     await page.screenshot({path:'browser-results/'+name+(key.startsWith('Farglory')?'-farglory':key==='QT Parramatta'?'-qt-parramatta':'-elounda')+'-history.png',scale:'css'});
      await closeHotel();
    }
    if(name==='desktop'){
      await page.locator('#resultLine [data-layout=split]').click();
      const panel=page.locator('#splitDetail');const h=panel.locator('.hotel-history');
      assert(await h.isVisible());await h.locator('summary').click();
-     assert.equal(await h.locator('li').count(),histories['1 Hotel & Homes Elounda Hills'].events.length);
+     assert.equal(await h.locator('li').count(),histories['QT Parramatta'].events.length);
      await overflow();await page.locator('#resultLine [data-layout=cards]').click();
    }
    await page.locator('#resetFilters').click();await expectIdle();

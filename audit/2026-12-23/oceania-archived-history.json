@@ -1,0 +1,50 @@
+{
+  "Kimpton Hotel Teneriffe": {
+    "checked": "2026-12-23",
+    "events": [
+      {
+        "date": "2024-05-01",
+        "type": "簽約／開幕目標",
+        "summary": "IHG 與 Kokoda Property 宣布 Teneriffe Banks 的 Kimpton，預計 2028 年。",
+        "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2024/ihg-boosts-luxury-portfolio-in-brisbane-with-signing-of-kimpton-in-trendy-teneriffe"
+      },
+      {
+        "date": "2025-09-18",
+        "type": "用地交付",
+        "summary": "開發商公布已完成 Teneriffe Banks 河岸用地交割，酒店為綜合開發核心。",
+        "source": "https://www.kokodaproperty.com.au/teneriffe-banks-site-settlement/"
+      },
+      {
+        "date": "2025-10-30",
+        "type": "開幕目標更新",
+        "summary": "IHG 另一份正式 Kimpton Mayfair Adelaide 新聞稿提及 Kimpton Teneriffe 將於2031年開業，與早期2028年不同；開發商2028年起分期交樓並非酒店開業日期。",
+        "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-and-ark-capital-unveil-kimpton-mayfair-adelaide"
+      },
+      {
+        "date": "2025-12-04",
+        "type": "承包商／交付目標",
+        "summary": "Kokoda 公布 Versatile Construction 任承包商，計畫2025年12月施工、自2028年分期交付；非酒店正式開業日。",
+        "source": "https://www.kokodaproperty.com.au/teneriffe-banks-builder-appointment/"
+      },
+      {
+        "date": null,
+        "type": "現行開發規劃",
+        "summary": "開發商投資頁現列171間五星級 Kimpton，原品牌155間目標有差異；未見酒店新版開幕日期。",
+        "source": "https://kokodacapital.com.au/projects/",
+        "observed": "2026-12-23"
+      }
+    ],
+    "previousReview": {
+      "state": "issue",
+      "date": "2026-12-22",
+      "due": "2027-01-04",
+      "note": "洲際集團列2028年，營運團隊列2027年。開發商稱2028年起分期交付。",
+      "sources": [
+        "https://www.ihgplc.com/en/news-and-media/news-releases/2024/ihg-boosts-luxury-portfolio-in-brisbane-with-signing-of-kimpton-in-trendy-teneriffe",
+        "https://www.kokodaproperty.com.au/teneriffe-banks-builder-appointment/",
+        "https://refinerygroup.com.au/venues/"
+      ],
+      "hash": "1f82f0abfb8b4b0cfa7d8e973e1e1148136cb5be0ce630c7b4e0a7f1baed2c8f"
+    }
+  }
+}
