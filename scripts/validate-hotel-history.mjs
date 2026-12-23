@@ -18,7 +18,7 @@ for(const [name,record] of Object.entries(history)){
   assert(source(e.source),name+' unsafe or missing source');
  }
 }
-for(const k of ['taiwan','japan','korea','asia','europe','oceania','mea']){
+for(const k of regions){
  for(const o of groups[k])assert(Object.hasOwn(history,o.row[0]),'Missing timeline '+o.row[0]);
 }
 const e=history['Farglory Hotel Hualien, Vignette Collection'].events;
