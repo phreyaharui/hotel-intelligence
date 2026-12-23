@@ -1,9 +1,9 @@
 <!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'; form-action 'none'; worker-src 'none'; script-src 'self'; script-src-attr 'none'; style-src 'self'; img-src 'self'; connect-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'; form-action 'none'; worker-src 'none'; script-src 'self'; script-src-attr 'none'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'">
 <meta name="referrer" content="no-referrer">
 <script src="legacy-guide.js?v=sec1"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>飯店開幕與訂房情報 · Hotel Intelligence</title>
-<link rel="stylesheet" href="style.css?v=20261222-split1"></head>
+<link rel="stylesheet" href="style.css?v=20261223-modal1"></head>
 <body class="hotel-site tracker">
 <header id="openingHero">
   <div class="mast">
@@ -66,18 +66,18 @@
         <div class="latest-update-lead">
           <div class="latest-update-meta">
             <h2 id="latestUpdateHeading"><span class="update-dot" aria-hidden="true"></span>最近更新</h2>
-            <time datetime="2026-12-22">2026.12.22</time>
+            <time datetime="2026-12-23">2026.12.23</time>
           </div>
-          <h3>桌機新增雙欄檢視</h3>
-          <p>清單與飯店詳情同時顯示，方便連續查詢。</p>
+          <h3>全站字型與飯店介紹更新</h3>
+          <p>統一中文顯示，點選飯店即可開啟完整介紹。</p>
         </div>
         <div class="latest-update-details">
           <ul aria-label="本次更新內容">
-            <li><strong>雙欄模式</strong>：點選左側飯店，即可在右側閱讀完整資訊</li>
-            <li><strong>原有模式</strong>：卡片及清單仍可自由切換</li>
-            <li><strong>手機版</strong>：維持原有單欄操作</li>
+            <li><strong>中文字型</strong>：採用思源黑體，手機與桌機顯示一致</li>
+            <li><strong>飯店介紹</strong>：點選卡片或清單，直接開啟介紹視窗</li>
+            <li><strong>桌機雙欄</strong>：保留清單與詳情並排模式</li>
           </ul>
-          <a class="latest-update-link" href="./?status=all">瀏覽飯店，於桌機選取雙欄</a>
+          <a class="latest-update-link" href="./?status=all">瀏覽飯店</a>
         </div>
       </div>
       <p class="start-hint">輸入關鍵字或選擇任一條件開始查詢；點選「全部」瀏覽完整清單。</p>
@@ -127,7 +127,13 @@
     <footer>開幕與訂房資訊以飯店及各訂房管道最新公告為準。關注清單儲存在本機瀏覽器。<div class="site-version">Hotel Intelligence · Created by Raven Teng</div></footer>
   </div>
 </main>
+<dialog id="hotelDialog" class="hotel-dialog" aria-label="飯店介紹">
+  <div class="hotel-dialog-shell">
+    <div class="hotel-dialog-header"><span>飯店介紹 <small>HOTEL DETAILS</small></span><button id="hotelDialogClose" type="button" aria-label="關閉飯店介紹" autofocus>×</button></div>
+    <div id="hotelDialogContent" class="hotel-dialog-content"></div>
+  </div>
+</dialog>
 <script src="source-links.js?v=sec1" defer></script>
 <script src="crosslinks.js?v=20261222-link1" defer></script>
-<script src="app.js?v=20261222-split1" defer></script>
+<script src="app.js?v=20261223-modal1" defer></script>
 </body></html>

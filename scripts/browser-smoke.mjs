@@ -11,6 +11,14 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
  const browser=await engine.launch();const ctx=await browser.newContext({...opts,acceptDownloads:true});const page=await ctx.newPage();const errors=[];page.on('pageerror',e=>errors.push(e.message));
  const check=async(label,fn)=>{try{await fn();report.push({name,label,pass:true});console.log(name,label,'PASS')}catch(e){report.push({name,label,pass:false,error:e.message});console.log(name,label,'FAIL',e.message);await page.screenshot({path:'browser-results/'+name+'-failure-'+report.length+'.png'}).catch(()=>{})}};
  const expectCount=async n=>{await page.waitForFunction(n=>document.querySelector('#count')?.textContent.includes('符合 '+n+' 間'),n)};
+ const dialog=page.locator('#hotelDialog'), detail=dialog.locator('.hotel-detail');
+ const openHotel=async(card=page.locator('#results [data-hotel-card]').first())=>{
+   const trigger=card.locator('.row-toggle');
+   if(await trigger.isVisible())await trigger.click();else await card.locator('.detail-trigger').click();
+   await dialog.waitFor({state:'visible'});
+   assert(await dialog.evaluate(el=>el.open));
+ };
+ const closeHotel=async()=>{if(await dialog.isVisible())await dialog.locator('#hotelDialogClose').click();await dialog.waitFor({state:'hidden'});};
  const overflow=async()=>assert(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),'Horizontal page overflow');
  try{
  const region=page.locator('#region'), year=page.locator('#year');
@@ -68,6 +76,25 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await year.selectOption('2027');await expectCount(data.filter(h=>h.row[4]==='2027').length);
    await year.selectOption('');await expectIdle();
  });
+ await check('clickable hotel cards, modal focus and local Chinese fonts',async()=>{
+   await page.locator('#resetFilters').click();await expectIdle();
+   await page.locator('#q').fill('Six Senses Bali');await expectCount(1);
+   const card=page.locator('#results [data-hotel-card]').first();
+   await card.locator('.name').click();await dialog.waitFor({state:'visible'});
+   assert(await dialog.locator('.book-facts').isVisible());
+   assert(await dialog.locator('.sources a').first().isVisible());
+   assert.equal(await dialog.locator('h3').innerText(),'Six Senses Bali');
+   assert(await dialog.locator('#hotelDialogClose').evaluate(el=>el===document.activeElement));
+   const fonts=await page.evaluate(async()=>{await document.fonts.ready;return [...document.fonts].filter(f=>f.family==='Hotel TC'||f.family==='"Hotel TC"').map(f=>f.status)});
+   assert(fonts.includes('loaded'),'Bundled Chinese font did not load');
+   assert(!await page.locator('body').evaluate(el=>getComputedStyle(el).fontFamily.includes('PMingLiU')));
+   await overflow();
+   await page.screenshot({path:'browser-results/'+name+'-hotel-modal.png',scale:'css'});
+   if(name==='desktop'){await page.keyboard.press('Escape');await dialog.waitFor({state:'hidden'});}else await closeHotel();
+   assert(await card.locator('.detail-trigger').evaluate(el=>el===document.activeElement));
+   await card.locator('.star').click();assert(!await dialog.isVisible());await card.locator('.star').click();
+   await page.locator('#resetFilters').click();await expectIdle();
+ });
  await check('compact rows, quick controls and individual filters',async()=>{
    const mode=(group,layout)=>page.locator('#'+group+' [data-layout='+layout+']');
    const first=page.locator('.hotel-card').first();
@@ -81,11 +108,13 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    const toggle=first.locator('.row-toggle'),watch=first.locator('.star');
    assert(!await first.locator('.book-link').isVisible());
    await toggle.click();
-   assert.equal(await toggle.getAttribute('aria-expanded'),'true');
-   assert(await first.locator('.book-link').isVisible());
-   await watch.click();
+   await dialog.waitFor({state:'visible'});
+   assert.equal(await toggle.getAttribute('aria-haspopup'),'dialog');
+   assert(await dialog.locator('.book-link').isVisible());
+   await dialog.locator('.star').click();
    assert.equal(await watch.getAttribute('aria-pressed'),'true');
-   await watch.click();await toggle.click();await overflow();
+   await dialog.locator('.star').click();
+   await closeHotel();assert(await toggle.evaluate(el=>el===document.activeElement));await overflow();
    await page.evaluate(()=>window.scrollTo(0,1400));
    await toolbar.waitFor({state:'visible'});
    const sticky=await page.locator('.primary-nav').boundingBox(), quick=await toolbar.boundingBox();
@@ -181,7 +210,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
  const searchWidth=await page.locator('#q').evaluate(el=>el.getBoundingClientRect().width);
  assert(searchWidth>=240,'Hotel search is too narrow after loading all filter options: '+searchWidth);
  await overflow();
- await page.getByRole('button',{name:'下一頁'}).click();assert((await page.locator('#count').innerText()).includes('第 2 /'));await page.locator('#q').fill('HOSHINOYA Asuka');await expectCount(1);await page.locator('.hotel-detail summary').click();assert(await page.locator('.hotel-detail').evaluate(e=>e.open));assert(await page.locator('.hotel-detail a').first().getAttribute('href'));await overflow();});
+ await page.getByRole('button',{name:'下一頁'}).click();assert((await page.locator('#count').innerText()).includes('第 2 /'));await page.locator('#q').fill('HOSHINOYA Asuka');await expectCount(1);await openHotel();assert(await detail.locator('a').first().getAttribute('href'));await overflow();await closeHotel();});
  await check('favorites and CSV download',async()=>{await page.locator('.star').click();assert.equal(await page.locator('.star').getAttribute('aria-pressed'),'true');await page.reload({waitUntil:'domcontentloaded'});await expectCount(1);await page.locator('#resetFilters').click();await page.locator('#favorites').check();await expectCount(1);assert((await page.locator('#results').innerText()).includes('HOSHINOYA Asuka'));const promise=page.waitForEvent('download');await page.locator('#export').click();const download=await promise;assert.equal(download.suggestedFilename(),'hotel-openings.csv');const file=await download.path();assert(readFileSync(file,'utf8').includes('HOSHINOYA Asuka'));await page.locator('.star').click();await expectCount(0);});
  await check('owner continuity, former names and CSV',async()=>{
    await page.locator('#resetFilters').click();
@@ -205,8 +234,8 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await expectCount(1);
    assert.equal(await page.locator('.conversion').count(),0);
    assert.equal(await page.locator('.opening-type').innerText(),'改裝重開');
-   await page.locator('.hotel-detail summary').click();
-   assert((await page.locator('.hotel-detail').innerText()).includes('Tayih Landis Hotel Tainan'));
+   await openHotel();
+   assert((await dialog.locator('.hotel-detail').innerText()).includes('Tayih Landis Hotel Tainan'));await closeHotel();
    await overflow();
    const downloadPromise=page.waitForEvent('download');
    await page.locator('#export').click();
@@ -230,8 +259,8 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
      await q.fill(pending.row[0]);
      await expectCount(1);
      assert.equal(await page.locator('.opening-type').count(),0);
-     await page.locator('.hotel-detail summary').click();
-     assert((await page.locator('.hotel-detail').innerText()).includes(pending.formerName));
+     await openHotel();
+     assert((await dialog.locator('.hotel-detail').innerText()).includes(pending.formerName));await closeHotel();
    }
  });
  await check('investor changes, site history and project CSV',async()=>{
@@ -248,9 +277,9 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await expectCount(1);
    assert.equal(await page.locator('.hotel-card h3').innerText(),'Pendry Barbados');
    assert.equal(await page.locator('.opening-type').count(),0);
-   await page.locator('.hotel-detail summary').click();
-   const detail=await page.locator('.hotel-detail').innerText();
-   assert(detail.includes('原開發案')&&detail.includes('Port Ferdinand')&&!detail.includes('Formerly'));
+   await openHotel();
+   const detail=await dialog.locator('.hotel-detail').innerText();
+   assert(detail.includes('原開發案')&&detail.includes('Port Ferdinand')&&!detail.includes('Formerly'));await closeHotel();
    const download=page.waitForEvent('download');
    await page.locator('#export').click();
    const csv=readFileSync(await (await download).path(),'utf8');
@@ -286,10 +315,10 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    const timing=await page.locator('.hotel-opening').innerText();
    assert.equal(timing,'2030 年 · 125 間');
    assert((await page.locator('.hotel-card .book-note').innerText()).includes('125 戶'));
-   await page.locator('.hotel-detail summary').click();
-   assert(await page.locator('.hotel-detail .sources a').first().isVisible());
+   await openHotel();
+   assert(await dialog.locator('.hotel-detail .sources a').first().isVisible());
    await overflow();
-   await page.screenshot({path:'browser-results/'+name+'-luxury-opening.png',fullPage:true,scale:'css'});
+   await page.screenshot({path:'browser-results/'+name+'-luxury-opening.png',fullPage:true,scale:'css'});await closeHotel();
  });
  await check('public opening dates and same-destination lodges',async()=>{
    await page.locator('#resetFilters').click();
@@ -326,8 +355,8 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await q.fill('Salar de Uyuni');
    await expectCount(1);
    assert((await timing.innerText()).includes('2027 年 12 月 · 首期 2 間套房'));
-   await page.locator('.hotel-detail summary').click();
-   assert((await page.locator('.hotel-detail').innerText()).includes('2028 年 2 月'));
+   await openHotel();
+   assert((await dialog.locator('.hotel-detail').innerText()).includes('2028 年 2 月'));await closeHotel();
    await overflow();
    await page.locator('#resetFilters').click();
    await q.fill('Rugari Lodge');
@@ -335,8 +364,8 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    assert((await timing.innerText()).includes('2028 年初'));
    assert.equal(await page.locator('.book-status').innerText(),'2028 尚未開放');
    assert((await page.locator('.book-note').innerText()).includes('2027 年初開放訂房'));
-   await page.locator('.hotel-detail summary').click();
-   assert((await page.locator('.hotel-detail').innerText()).includes('2028 年初迎賓'));
+   await openHotel();
+   assert((await dialog.locator('.hotel-detail').innerText()).includes('2028 年初迎賓'));await closeHotel();
    await q.fill('Fish Eagle Lagoon');
    await expectCount(1);
    assert.equal(await page.locator('.hotel-card h3').innerText(),'Achikunda Luxury Camp');
@@ -396,17 +425,17 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await q.fill('Relais & Châteaux');
    await expectCount(members.length);
    const villa=page.locator('.hotel-card').filter({hasText:'Villa Emo'});
-   await villa.locator('summary').click();
-   assert((await villa.locator('.hotel-detail').innerText()).includes('Almae Collection'));
-   assert((await villa.locator('.hotel-detail').innerText()).includes('Relais & Châteaux'));
+   await openHotel(villa);
+   assert((await dialog.locator('.hotel-detail').innerText()).includes('Almae Collection'));
+   assert((await dialog.locator('.hotel-detail').innerText()).includes('Relais & Châteaux'));await closeHotel();
    await overflow();
    await q.fill('L.V.X. Collection');
    await expectCount(1);
    assert.equal(await page.locator('.hotel-card h3').innerText(),'The Osório Hotel');
-   await page.locator('.hotel-detail summary').click();
-   const detail=await page.locator('.hotel-detail').innerText();
+   await openHotel();
+   const detail=await dialog.locator('.hotel-detail').innerText();
    assert(detail.includes('Preferred Hotels & Resorts')&&detail.includes('阿爾法瑪'));
-   assert(!detail.includes('Review'));
+   assert(!detail.includes('Review'));await closeHotel();
    await overflow();
    await q.fill('Les Hautes Roches');
    await expectCount(1);
@@ -433,8 +462,8 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await q.fill('SO/ Jeddah');
    await expectCount(1);
    assert((await page.locator('.hotel-opening').innerText()).includes('136 間客房與套房'));
-   await page.locator('.hotel-detail summary').click();
-   assert((await page.locator('.hotel-card').innerText()).includes('11 戶三房公寓'));
+   await openHotel();
+   assert((await dialog.locator('.hotel-card').innerText()).includes('11 戶三房公寓'));await closeHotel();
    await q.fill('Elatos Mountain Escape');
    await expectCount(1);
    assert((await page.locator('.hotel-card h3').innerText()).includes('Elatos Mountain Resort'));
@@ -708,10 +737,9 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await page.locator('#q').fill('Park Hyatt Taipei');
    await expectCount(1);
    const hotel=page.locator('.hotel-card').filter({has:page.locator('h3',{hasText:'Park Hyatt Taipei'})});
-   if(await hotel.locator('.row-toggle').isVisible())await hotel.locator('.row-toggle').click();
-   await hotel.locator('.hotel-detail summary').click();
-   const guide=hotel.getByRole('link',{name:'品牌指南 · Park Hyatt'});
-   const member=hotel.getByRole('link',{name:'會員制度 · World of Hyatt'});
+   await openHotel(hotel);
+   const guide=dialog.getByRole('link',{name:'品牌指南 · Park Hyatt'});
+   const member=dialog.getByRole('link',{name:'會員制度 · World of Hyatt'});
    await guide.waitFor();await member.waitFor();
    assert.equal(await guide.getAttribute('href'),'brands.html?group=LHI-GRP-00011&brand=LHI-BRD-00058');
    assert.equal(await member.getAttribute('href'),'memberships.html#hyatt');
@@ -761,12 +789,11 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
      for(let i=0;i<Math.max(1,Math.ceil(expected.length/24));i++){
        if(i)await page.getByRole('button',{name:'下一頁'}).click();
        const rows=await cards.evaluateAll(nodes=>nodes.map(card=>({
-         name:card.querySelector('details').dataset.hotel,href:card.querySelector('.book-link')?.getAttribute('href'),
+         name:card.dataset.hotelCard,href:card.querySelector('.book-link')?.getAttribute('href'),
          badge:card.querySelector('.book-status').textContent,
-         body:card.innerText,dates:card.querySelector('dl')?.innerText||'',
-         details:card.querySelector('details').textContent
+         body:card.innerText,dates:card.querySelector('dl')?.innerText||''
        })));
-       for(const r of rows){
+       for(const [rowIndex,r] of rows.entries()){
          actual.push(r.name);
          const o=expected.find(h=>h.row[0]===r.name);
          assert(o,'Wrong hotel '+r.name);
@@ -777,8 +804,11 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
            for(const day of [o.booking.salesStart,o.booking.salesEnd,o.booking.firstStay,o.booking.sampleStay,o.booking.stayThrough].filter(Boolean)){
              assert(r.dates.includes(day.replaceAll('-','.')),r.name+' '+day);
            }
-           if(o.booking.terms)assert(r.details.includes(o.booking.terms));
-           assert(r.details.includes(o.progress));
+           await openHotel(cards.nth(rowIndex));
+           const details=await dialog.locator('.hotel-detail').textContent();
+           if(o.booking.terms)assert(details.includes(o.booking.terms));
+           assert(details.includes(o.progress));
+           await closeHotel();
          }
        }
        await overflow();

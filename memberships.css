@@ -29,7 +29,7 @@ a{text-underline-offset:3px}
 .plan-head:hover{background:#fcfcf8}
 .program[open] .plan-head{background:#f9fbf8;border-radius:11px 11px 0 0;border-bottom:1px solid var(--line)}
 .plan-label,.name,.owner,.matched,.type,.tier-count{display:block;min-width:0}
-.name{font:normal clamp(21px,2.16vw,26px)/1.16 Georgia,"Noto Serif TC",serif;letter-spacing:-.012em;color:#143930;text-wrap:balance;overflow-wrap:break-word}
+.name{font:normal clamp(21px,2.16vw,26px)/1.16 var(--serif);letter-spacing:-.012em;color:#143930;text-wrap:balance;overflow-wrap:break-word}
 .owner,.matched{font-size:14px;margin-top:5px;color:var(--muted);line-height:1.45}
 .matched{color:var(--gold);font-size:13px}
 .matched:empty{display:none}

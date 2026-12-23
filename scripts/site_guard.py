@@ -66,7 +66,7 @@ class Page(HTMLParser):
                 expected = {"default-src": "'none'", "base-uri": "'none'", "object-src": "'none'",
                             "frame-src": "'none'", "form-action": "'none'", "worker-src": "'none'",
                             "script-src": "'self'" if PAGES[self.path] else "'none'",
-                            "script-src-attr": "'none'", "style-src": "'self'",
+                            "script-src-attr": "'none'", "style-src": "'self'", "font-src": "'self'",
                             "img-src": EXTRA_IMAGES.get(self.path, "'self'"), "connect-src": CONNECT}
                 pieces = [part.strip().split(None, 1) for part in attrs['content'].split(';') if part.strip()]
                 require(len(pieces) == len(expected) and dict(pieces) == expected, 'Unexpected CSP')

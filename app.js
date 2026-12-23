@@ -1,7 +1,6 @@
 const $=id=>document.getElementById(id), groups=[{"key":"taiwan","label":"台灣","count":17,"official":16},{"key":"japan","label":"日本","count":41,"official":41},{"key":"korea","label":"韓國","count":9,"official":8},{"key":"asia","label":"其他亞洲","count":124,"official":124},{"key":"europe","label":"歐洲","count":123,"official":123},{"key":"mea","label":"中東與非洲","count":106,"official":105},{"key":"americas","label":"美洲","count":107,"official":105},{"key":"oceania","label":"大洋洲","count":29,"official":29}], cache=new Map();
 let records=[],shown=[],fav=[],page=1,bookState='',ready=false;
 let visibleRows=[],splitHotel='';
-const expandedHotels=new Set();
 let linkedBrand=null,linkIndex=null;
 const version=document.querySelector('script[src^="app.js"]')?.getAttribute('src')?.split('v=')[1]||'1';
 const pageSize=24;
@@ -87,18 +86,15 @@ function hotelDetails(o,full=false){
   const sources=links.map(([label,href])=>sourceLink(href,label)).filter(Boolean).join(' ');
   const terms=b?.terms;
   const dates='開幕資料更新 '+esc(bookDate(o.checked))+(b?' · 訂房查詢 '+esc(bookDate(b.checked)):'');
-  const heading=full?'<div class="hotel-detail split-expanded"><h4>追蹤詳情</h4>':
-    '<details class="hotel-detail" data-hotel="'+esc(r[0])+'"'+(expandedHotels.has(r[0])?' open':'')+'>'+
-    '<summary><span class="detail-closed">追蹤詳情</span><span class="detail-open">收合詳情</span></summary>';
+  const heading='<div class="hotel-detail split-expanded"><h4>追蹤詳情</h4>';
   return heading+'<div class="hotel-detail-body">'+info('最新進度',b?o.progress:'')+
     (!b?info('訂房資訊',o.bookingStatus):'')+
     info(b?.status==='open'?'預訂條件':'訂房洽詢',terms)+info('Formerly',o.formerName)+info('原開發案',o.originalDevelopment)+
     info('飯店聯盟',[o.alliance,o.allianceCollection].filter(Boolean).join(' · '))+info('品牌背景',o.profile)+
     '<div class="fact related-guides" data-hotel-brand="'+esc(r[3])+'" hidden></div>'+
     '<div class="fact"><b>資料來源</b><div class="sources">'+sources+'</div></div>'+
-    '<div class="dates">'+dates+'</div></div>'+(full?'</div>':'</details>');
+    '<div class="dates">'+dates+'</div></div>'+'</div>';
 }
-const expandedRows=new Set();
 function card(o,full=false){
   const r=o.row,b=o.booking,selected=fav.includes(r[0]),type=openingType(o),status=stateOf(o);
   const local=b?.localName,hasLocal=local&&local!==r[0];
@@ -113,16 +109,15 @@ function card(o,full=false){
   const label=b?.openingLabel==='品牌轉換'?'預計換牌':b?.openingLabel||(type==='品牌轉換'?'預計換牌':type?'預計重開':'預計開幕');
   const intro=b?.note||o.progress;
   const brand=[r[0],local,o.romanizedName].includes(r[3])?'':'<span>'+esc(r[3])+'</span>';
-  const open=expandedRows.has(r[0]);
-  return '<article class="hotel-card '+status+(open?' row-open':'')+'">'+
-    (full?'':'<button class="row-toggle" type="button" aria-expanded="'+open+'" aria-label="飯店摘要與詳情 · '+esc(local||r[0])+'"></button>')+
+  return '<article class="hotel-card '+status+'"'+(full?'':' data-hotel-card="'+esc(r[0])+'"')+'> '+
+    (full?'':'<button class="row-toggle" type="button" aria-haspopup="dialog" aria-controls="hotelDialog" aria-label="查看飯店介紹 · '+esc(local||r[0])+'"></button>')+
     '<div class="hotel-top"><div class="hotel-tags"><span class="book-status '+status+'">'+esc(badge)+'</span>'+tags+'</div>'+
     '<button type="button" class="star" aria-label="關注 '+esc(r[0])+'" aria-pressed="'+selected+'" data-name="'+esc(r[0])+'">'+(selected?'★':'☆')+'</button></div>'+
     '<div class="name">'+title+'<h3>'+esc(r[0])+'</h3>'+romanized+'</div>'+
     '<div class="where"><span>'+esc(locationText(o))+'</span>'+brand+'</div>'+
     '<div class="plan"><div class="opening-line"><span>'+esc(label)+'</span><strong class="hotel-opening">'+esc(timing)+'</strong></div>'+stayFacts(b)+'</div>'+
     (intro?'<p class="book-note">'+esc(intro)+'</p>':'')+
-    '<div class="card-actions">'+(full?action+hotelDetails(o,true):hotelDetails(o)+action)+'</div></article>';
+    '<div class="card-actions">'+(full?action+hotelDetails(o,true):'<button type="button" class="detail-trigger" aria-haspopup="dialog" aria-controls="hotelDialog">查看介紹</button>'+action)+'</div></article>';
 }
 async function loadRelatedGuides(d){
   const slot=d.querySelector('[data-hotel-brand]');
@@ -138,15 +133,39 @@ async function loadRelatedGuides(d){
     slot.hidden=false;
   }catch{delete slot.dataset.loaded}
 }
-function bindHotelCards(){
-  for(const d of $('results').querySelectorAll('details.hotel-detail')){
-    if(d.open)loadRelatedGuides(d);
-    d.addEventListener('toggle',()=>{
-      if(!d.isConnected)return;
-      if(d.open){expandedHotels.add(d.dataset.hotel);loadRelatedGuides(d)}else expandedHotels.delete(d.dataset.hotel);
-    });
-  }
+const hotelDialog=$('hotelDialog'),dialogContent=$('hotelDialogContent');
+let dialogReturnFocus=null,backdropDown=false;
+function openHotelDialog(hotel,trigger){
+  if(!hotel)return;
+  dialogReturnFocus=trigger;
+  hotelDialog.setAttribute('aria-label','飯店介紹 · '+(hotel.booking?.localName||hotel.row[0]));
+  dialogContent.innerHTML=card(hotel,true);
+  if(!hotelDialog.open)hotelDialog.showModal();
+  dialogContent.scrollTop=0;
+  $('hotelDialogClose').focus({preventScroll:true});
+  loadRelatedGuides(dialogContent);
 }
+function finishHotelDialog(){
+  dialogContent.replaceChildren();
+  const trigger=dialogReturnFocus;
+  dialogReturnFocus=null;
+  if(trigger?.isConnected)trigger.focus({preventScroll:true});
+  else $('q').focus({preventScroll:true});
+}
+function closeHotelDialog(){
+  if(hotelDialog.open)hotelDialog.close();
+  finishHotelDialog();
+}
+$('hotelDialogClose').addEventListener('click',closeHotelDialog);
+hotelDialog.addEventListener('cancel',event=>{event.preventDefault();closeHotelDialog();});
+hotelDialog.addEventListener('pointerdown',event=>{backdropDown=event.target===hotelDialog});
+hotelDialog.addEventListener('click',event=>{
+  if(backdropDown&&event.target===hotelDialog)closeHotelDialog();
+  backdropDown=false;
+  const btn=event.target.closest('.star');
+  if(btn)toggleFavorite(btn.dataset.name);
+});
+hotelDialog.addEventListener('close',()=>{if(!hotelDialog.open&&dialogContent.childElementCount)finishHotelDialog();});
 function splitRow(o,i){
   const r=o.row,b=o.booking,status=stateOf(o),local=b?.localName;
   return '<button type="button" class="split-row" data-split-index="'+i+'" aria-controls="splitDetail" aria-pressed="'+(r[0]===splitHotel)+'">'+
@@ -188,30 +207,32 @@ function renderResults(visible){
     if(emptyWatch)$('favorites').click();else reset();
     $('q').focus();
   };
-  bindHotelCards();
+}
+function toggleFavorite(name){
+  const selected=fav.includes(name);
+  fav=selected?fav.filter(n=>n!==name):[...fav,name];
+  try{localStorage.setItem(watchKey,JSON.stringify(fav))}catch{}
+  for(const btn of document.querySelectorAll('.star')){
+    if(btn.dataset.name!==name)continue;
+    btn.textContent=selected?'☆':'★';
+    btn.setAttribute('aria-pressed',String(!selected));
+  }
+  const listRow=$('splitRows')?.querySelector('[aria-pressed=true] .split-fav');
+  if(listRow&&splitHotel===name)listRow.hidden=selected;
+  if($('favorites').checked)render();
 }
 $('results').addEventListener('click',event=>{
   const select=event.target.closest('[data-split-index]');
   if(select){selectSplit(Number(select.dataset.splitIndex));return;}
-  const row=event.target.closest('.hotel-card');
-  if(row&&$('results').classList.contains('compact')&&!event.target.closest('a,.star,details')&&
-      (event.target.closest('.row-toggle')||!row.classList.contains('row-open'))){
-    const name=row.querySelector('.star').dataset.name;
-    const open=row.classList.toggle('row-open');
-    if(open)expandedRows.add(name);else expandedRows.delete(name);
-    row.querySelector('.row-toggle').setAttribute('aria-expanded',String(open));
-    return;
-  }
   const btn=event.target.closest('.star');
-  if(!btn)return;
-  const name=btn.dataset.name,selected=fav.includes(name);
-  fav=selected?fav.filter(n=>n!==name):[...fav,name];
-  try{localStorage.setItem(watchKey,JSON.stringify(fav))}catch{}
-  if($('favorites').checked){render();return}
-  btn.textContent=selected?'☆':'★';
-  btn.setAttribute('aria-pressed',String(!selected));
-  const listRow=$('splitRows')?.querySelector('[aria-pressed=true] .split-fav');
-  if(listRow)listRow.hidden=selected;
+  if(btn){toggleFavorite(btn.dataset.name);return;}
+  const row=event.target.closest('[data-hotel-card]');
+  if(!row||event.target.closest('a'))return;
+  const trigger=event.target.closest('.detail-trigger,.row-toggle');
+  if(event.target.closest('button')&&!trigger)return;
+  if(!trigger&&window.getSelection()?.toString())return;
+  const hotel=visibleRows.find(o=>o.row[0]===row.dataset.hotelCard);
+  openHotelDialog(hotel,trigger||row.querySelector($('results').classList.contains('compact')?'.row-toggle':'.detail-trigger'));
 });
 const summary=[['已收錄',groups.reduce((sum,g)=>sum+g.count,0)],['官方來源',groups.reduce((sum,g)=>sum+g.official,0)],['媒體資訊',groups.reduce((sum,g)=>sum+g.count-g.official,0)],['有資料市場',85]];
 $('stats').textContent=summary.map(([key,value])=>key+' '+value).join('　·　');
