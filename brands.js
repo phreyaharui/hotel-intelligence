@@ -1,6 +1,6 @@
 const $=id=>document.getElementById(id);
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let groups=[],alliances=[],guideIndex=null,targetBrand='',visibleGroups=[];
+let groups=[],alliances=[],guideIndex=null,targetBrand='',visibleGroups=[],directoryView='group';
 const disclosureState=new Map();
 let disclosureMode='browse';
 function disclosure(key,defaultOpen=false){key=disclosureMode+'|'+key;return ' data-disclosure="'+esc(key)+'"'+((disclosureState.has(key)?disclosureState.get(key):defaultOpen)?' open':'')}
@@ -94,6 +94,27 @@ function matchesBrandSearch(g,b,q){
     b.tier,b.description,b.marketPosition,b.accommodationType,b.chainScale,marketLabel(b),...typeLabels(b)]
     .join(' ').toLowerCase().includes(q);
 }
+// Brand mode searches direct labels and identities, not a whole group's historical prose.
+function compactQuery(value){return String(value||'').normalize('NFKD').replace(/[\p{M}\p{P}\p{Z}\s]/gu,'').toLowerCase().replaceAll('臺','台')}
+function namesOf(b){return [b.name,...(b.aliases||[])]}
+function matchesDirectBrand(g,b,q){
+  if(!q)return true;
+  if(taiwanQueries.has(q))return b.countryCode==='TW';
+  const term=compactQuery(q);
+  if(!term)return false;
+  return [...namesOf(b),g.name,g.zh,...(g.aliases||[]),b.country,b.debutCountry,g.country,
+    b.marketPosition,b.officialMarketSegment,b.officialDevelopmentSegment,b.accommodationType,b.chainScale,marketLabel(b),...typeLabels(b)]
+    .some(value=>compactQuery(value).includes(term));
+}
+function directMatchRank(b,q){
+  const term=compactQuery(q);
+  if(!term)return 0;
+  const names=namesOf(b).map(compactQuery);
+  if(names.includes(term))return 0;
+  if(names.some(name=>name.startsWith(term)))return 1;
+  if(names.some(name=>name.includes(term)))return 2;
+  return 3;
+}
 function byGroupOrigin(){return $('countryScope')?.value==='group'}
 function byDebut(){return $('countryScope')?.value==='debut'}
 function originKey(record){return (byDebut()?record.debutCode:record.countryCode)||'unknown'}
@@ -146,6 +167,23 @@ let activeGroup=null,returnToCard=null,groupScroll=0,lastBrand='',showAllBrands=
 function groupButton(g){
   return '<article class="group-card group-expand" data-group-id="'+esc(g.id)+'" data-brand-ids="'+esc(g.brands.map(b=>b.id).join(' '))+'"><button type="button" class="group-summary group-select" aria-haspopup="dialog" aria-controls="guideDialog"><span class="group-country">'+flag(g.countryCode)+esc(g.country)+'</span><span class="group-name">'+esc(g.name)+'</span>'+(g.zh?'<span class="group-zh">'+esc(g.zh)+'</span>':'')+brandPreview(g)+'<span class="group-action"><span>'+g.brands.length+' 筆紀錄 · '+(g.history||[]).length+' 筆沿革</span><span>查看集團</span></span></button></article>';
 }
+function directBrandCard(g,b){
+  const platform=b.recordKind==='operatingPlatform';
+  return '<article class="direct-brand-card" data-group-id="'+esc(g.id)+'" data-brand-ids="'+esc(b.id)+'"><button type="button" class="direct-brand-select" data-brand-id="'+esc(b.id)+'" aria-haspopup="dialog" aria-controls="guideDialog">'+
+    '<span class="direct-brand-origin">'+brandLocation(b)+'</span><span class="direct-brand-name">'+esc(b.name)+'</span>'+
+    '<span class="direct-brand-owner">'+esc(g.zh?g.zh+' · '+g.name:g.name)+'</span><span class="direct-brand-market">'+esc(platform?'營運平台（非住宿品牌）':marketLabel(b))+'</span></button></article>';
+}
+function setDirectoryView(view){
+  if(!['group','brand'].includes(view))return;
+  directoryView=view;
+  $('groupView').setAttribute('aria-pressed',String(view==='group'));
+  $('brandView').setAttribute('aria-pressed',String(view==='brand'));
+  $('brandSearch').placeholder=view==='brand'?'搜尋品牌、集團、國家或定位':'搜尋集團、品牌、國家或企業沿革';
+  $('brandSearch').setAttribute('aria-label',$('brandSearch').placeholder);
+  render();
+}
+$('groupView').addEventListener('click',()=>setDirectoryView('group'));
+$('brandView').addEventListener('click',()=>setDirectoryView('brand'));
 function groupContent(g){
   const full=groups.find(x=>x.id===g.id)||g;
   const brands=showAllBrands?full.brands:g.brands;
@@ -222,10 +260,10 @@ guideDialog.addEventListener('click',event=>{
   const b=full.brands.find(b=>b.id===button.dataset.brandId);if(b)showBrand(b);
 });
 $('brandResults').addEventListener('click',event=>{
-  const button=event.target.closest('.group-select');if(!button)return;
+  const button=event.target.closest('.group-select,.direct-brand-select');if(!button)return;
   const id=button.closest('[data-group-id]')?.dataset.groupId;
   const g=visibleGroups.find(g=>g.id===id);
-  if(g)openGroup(g,button);
+  if(g)openGroup(g,button,button.dataset.brandId||'');
 });
 function render(){
   rememberDisclosures();
@@ -233,7 +271,7 @@ function render(){
   const market=$('marketFilter')?.value||'',type=$('typeFilter')?.value||'';
   const country=$('countryFilter')?.value||'',byGroup=byGroupOrigin();
   const originMode=country?'|'+(byGroup?'group':byDebut()?'debut':'brand')+'-country:'+country:'';
-  const nextMode=(q?'search:'+q:selected?'group:'+selected:'browse')+'|market:'+market+'|type:'+type+originMode;
+  const nextMode=(q?'search:'+q:selected?'group:'+selected:'browse')+'|view:'+directoryView+'|market:'+market+'|type:'+type+originMode;
   if(nextMode!==disclosureMode){
     for(const key of disclosureState.keys())if(key.startsWith('search:'))disclosureState.delete(key);
   }
@@ -242,12 +280,17 @@ function render(){
     .map(g=>({...g,brands:g.brands.filter(b=>
       (!targetBrand||b.id===targetBrand)&&(!byDebut()||b.debutCode)&&(!country||originKey(byGroup?g:b)===country)&&
       (!market||(b.recordKind!=="operatingPlatform"&&brandMarket(b).key===market))&&
-      (!type||brandTypes(b).includes(type))&&matchesBrandSearch(g,b,q)
+      (!type||brandTypes(b).includes(type))&&(directoryView==='brand'?matchesDirectBrand(g,b,q):matchesBrandSearch(g,b,q))
     )})).filter(g=>g.brands.length);
   $('brandCount').textContent='顯示 '+result.length+' 個集團 · '+new Set(result.flatMap(g=>g.brands.map(b=>b.id||b.name))).size+(byDebut()?' 筆已查得首店或首批據點':' 筆品牌／系列及平台紀錄');
-  renderAlliances(q,byDebut()||selected||market||type||country||taiwanQueries.has(q));
+  renderAlliances(q,directoryView==='brand'||byDebut()||selected||market||type||country||taiwanQueries.has(q));
   visibleGroups=result;
-  $('brandResults').innerHTML=result.map(groupButton).join('')||'<p>目前無符合條件的品牌。</p>'
+  const root=$('brandResults');
+  root.classList.toggle('brand-directory',directoryView==='brand');
+  if(directoryView==='brand'){
+    const entries=result.flatMap(g=>g.brands.map(b=>({g,b}))).sort((a,b)=>directMatchRank(a.b,q)-directMatchRank(b.b,q)||a.b.name.localeCompare(b.b.name,'en')||a.g.name.localeCompare(b.g.name,'en'));
+    root.innerHTML=entries.map(({g,b})=>directBrandCard(g,b)).join('')||'<p>目前無符合條件的品牌。</p>';
+  }else root.innerHTML=result.map(groupButton).join('')||'<p>目前無符合條件的品牌。</p>';
 }
 function updateGuideDate(groups,heritageUpdated){
   let latest=/^\d{4}-\d{2}-\d{2}$/.test(heritageUpdated)?heritageUpdated:'';

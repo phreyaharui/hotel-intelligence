@@ -2,7 +2,7 @@
 <html lang="zh-Hant"><head><meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'; form-action 'none'; worker-src 'none'; script-src 'self'; script-src-attr 'none'; style-src 'self'; font-src 'self'; img-src 'self' https://flagcdn.com/w40/; connect-src 'self'">
 <meta name="referrer" content="no-referrer">
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>Hotel Group & Brand Guide</title><link rel="stylesheet" href="style.css?v=20261223-modal1"><link rel="stylesheet" href="brands-guide.css?v=20261223-brandmodal1"></head><body class="hotel-site brands">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Hotel Group & Brand Guide</title><link rel="stylesheet" href="style.css?v=20261223-modal1"><link rel="stylesheet" href="brands-guide.css?v=20261223-branddual1"></head><body class="hotel-site brands">
 <header>
   <div class="mast">
     <div class="kicker">HOTEL INTELLIGENCE <span>BRAND GUIDE</span></div>
@@ -35,6 +35,13 @@
     <a href="memberships.html">會員制度</a>
     <button type="button" class="nav-search" id="navSearch" aria-label="返回搜尋與篩選" title="返回搜尋與篩選"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>搜尋</span></button>
   </nav>
+  <div class="guide-view-bar">
+    <span id="guideViewLabel">瀏覽方式</span>
+    <div class="guide-view-switch" role="group" aria-labelledby="guideViewLabel">
+      <button type="button" id="groupView" aria-pressed="true">集團</button>
+      <button type="button" id="brandView" aria-pressed="false">品牌</button>
+    </div>
+  </div>
   <div class="filters guide-filters"><input type="search" id="brandSearch" aria-label="搜尋集團、品牌、國家或企業沿革" placeholder="搜尋集團、品牌、國家或企業沿革">
 <div class="guide-origin">
   <select id="countryScope" aria-label="國家／地區篩選依據">
@@ -53,4 +60,4 @@
 </dialog>
 <script src="source-links.js?v=sec1" defer></script>
 <script src="crosslinks.js?v=20261222-link1" defer></script>
-<script src="brands.js?v=20261223-brandmodal1" defer></script></body></html>
+<script src="brands.js?v=20261223-branddual1" defer></script></body></html>
