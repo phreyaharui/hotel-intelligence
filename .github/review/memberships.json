@@ -1,0 +1,673 @@
+{
+  "bonvoy": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://www.marriott.com/en-gb/loyalty/member-benefits.mi",
+      "https://www.marriott.com/en-us/loyalty/terms/default.mi",
+      "https://help.marriott.com/s/article/marriott-bonvoy-points-can-i-earn",
+      "https://www.marriott.com/brands/studiores.mi",
+      "https://www.marriott.com/loyalty/terms/default.mi",
+      "https://help.marriott.com/s/article/outdoor-collection-marriott-bonvoy"
+    ],
+    "hash": "f6dc743e261a853c4a3014fd0e6ae8f22b5f98a121c281e28b85938e274e591b"
+  },
+  "honors": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://www.hilton.com/en/help-center/hilton-honors-benefits/tiers-and-benefits/",
+      "https://www.hilton.com/en/hilton-honors/terms/",
+      "https://stories.hilton.com/releases/hilton-launches-undergraduate-by-hilton"
+    ],
+    "hash": "401fb65caaa9f2049dd009d9e4b56fb834cc9840c155e227ff1e57b47649d927"
+  },
+  "hyatt": {
+    "state": "done",
+    "date": "2026-12-23",
+    "due": "2027-01-01",
+    "note": "",
+    "sources": [
+      "https://world.hyatt.com/content/gp/en/tiers-and-benefits.html",
+      "https://world.hyatt.com/content/gp/en/rewards/world-of-hyatt-enhancements.html",
+      "https://www.hyatt.com/help/terms/world-of-hyatt",
+      "https://newsroom.hyatt.com/worldofhyatt2027",
+      "https://world.hyatt.com/content/gp/en/landing/bunkhouse.html",
+      "https://world.hyatt.com/content/gp/en/landing/the-standard.html",
+      "https://newsroom.hyatt.com/wheelsuptowakeup",
+      "https://newsroom.hyatt.com/2026-march-25-bahiaprincipejoinsworldofhyatt"
+    ],
+    "hash": "bc31cb453ea326eae65eae892e95b81482ab388f9e52a75d968974506127588e"
+  },
+  "ihg": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://www.ihg.com/onerewards/content/gb/en/tier-benefits",
+      "https://www.ihg.com/content/us/en/customer-care/member-tc"
+    ],
+    "hash": "6f6797e83e27c685394f0a565e1c077cf2901bfffdb94d3fc362d0bddb3916e0"
+  },
+  "accor": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://all.accor.com/loyalty-program/cards-status-benefits-details/index.en.shtml",
+      "https://all.accor.com/a/en/offers/americas/come-for-the-stay.html"
+    ],
+    "hash": "89fdef40d77d1efb3ce05f5f1374b29183a00be98b43ab2dff33cbaaceec7ca2"
+  },
+  "shangri-la": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://www.shangri-la.com/corporate/shangrilacircle/membership-benefits/",
+      "https://www.shangri-la.com/en/songteikyoto/shangrila/offers/"
+    ],
+    "hash": "a817f62620841b469ef9fe77d1ab366d56603125a77c88f2e5a01fc48ac4b75a"
+  },
+  "one-harmony": {
+    "state": "done",
+    "date": "2026-12-23",
+    "due": "2027-01-01",
+    "note": "",
+    "sources": [
+      "https://oneharmony.okura.com/zh-hant/benefits/",
+      "https://oneharmony.okura.com/ja/terms-and-conditions/",
+      "https://oneharmony.okura.com/ja/benefits/"
+    ],
+    "hash": "3f1bfda61f61b06055d8e4965612e2ae5227d9ae2dfb73f008ea7e911731b549"
+  },
+  "mgh": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://www.mitsuifudosan-hotelmanagement.com/mgh-rewards-club/tw/",
+      "https://www.mitsuifudosan-hotelmanagement.com/mgh-rewards-club/eng/stage.html",
+      "https://mitsui-shopping-park.com/en/msppoint/membersprogram/mfgroup/index.html?tab=tab2"
+    ],
+    "hash": "09291b155674884e154b5c5d4e0fa05448c0454d71d21a43a1e87654fd83eb3f"
+  },
+  "seibu": {
+    "state": "done",
+    "date": "2026-12-23",
+    "due": "2027-02-01",
+    "note": "",
+    "sources": [
+      "https://www.seibuprince.com/loyalty/support/tokuyaku",
+      "https://www.seibuprince.com/loyalty/member-store-list?updatelang=yes",
+      "https://www.seibuprince.com/book-direct"
+    ],
+    "hash": "efbead480d4deae09d2a709ad3200815c623a08f5e6f3f1b81852d7f5f3824ed"
+  },
+  "tokyu": {
+    "state": "done",
+    "date": "2026-12-23",
+    "due": "2027-03-01",
+    "note": "",
+    "sources": [
+      "https://www.tokyuhotels.co.jp/tcm/index.html",
+      "https://www.tokyuhotels.co.jp/loyalty/index.html"
+    ],
+    "hash": "411fff9594e1e2a7b4ce7af76cacda187f2fac63e078862272d704273fb62d7a"
+  },
+  "lotte": {
+    "state": "done",
+    "date": "2026-12-23",
+    "due": "2027-01-01",
+    "note": "",
+    "sources": [
+      "https://www.lottehotel.com/global/en/membership/rewards",
+      "https://www.lottehotel.com/global/en/membership/rewards/benefits/member",
+      "https://app.lottehotel.com/global/en/terms/privilege-rewards-terms"
+    ],
+    "hash": "1aefb4e43f84c8eaabd53bc06a5b2bd11957ed9c9226137521e274652fbb4576"
+  },
+  "shilla": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://www.shillahotels.com/en/shillahotels/hub/membership/rewards/intro.do",
+      "https://www.shillahotels.com/en/shillahotels/hub/membership/rewards/benefit.do",
+      "https://www.shillahotels.com/ko/shillahotels/hub/terms/rewards.do"
+    ],
+    "hash": "fd66e885b38a1586ece488cab6c21802b3962cb03126d7976ffff1a56ac62489"
+  },
+  "silks": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://event.silkshotelgroup.com/Home/Loyalty",
+      "https://member.silkshotelgroup.com/Campaign/FAQ?LayoutID=03db9796-e6c5-4d46-9bbb-7d632ff222ea",
+      "https://member.silkshotelgroup.com/Campaign/Index/SPYJ",
+      "https://member.silkshotelgroup.com/Campaign/Index/SPTK",
+      "https://member.silkshotelgroup.com/Campaign/Index/JSXMD",
+      "https://member.silkshotelgroup.com/Campaign/Index/JSJX",
+      "https://member.silkshotelgroup.com/Campaign/Index/JSSC",
+      "https://member.silkshotelgroup.com/Campaign/Index/JS"
+    ],
+    "hash": "5b8c5cd2e75db2697f927d800a0df31637d2d924d8d226fd25a3b519db70b5fb"
+  },
+  "fans": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://www.mandarinoriental.com/zh-hk/fans-of-mo/terms-conditions/benefits",
+      "https://www.oberoihotels.com/omo-alliance-offer/",
+      "https://www.mandarinoriental.com/en/fans-of-mo/faq"
+    ],
+    "hash": "acc83251d5331bac9af57f562bebec68e1a78a03c390b5b89e2aea8208ad0042"
+  },
+  "brilliant": {
+    "state": "done",
+    "date": "2026-12-23",
+    "due": "2027-01-12",
+    "note": "",
+    "sources": [
+      "https://www.brilliantbylangham.com/tc/member-benefits",
+      "https://www.brilliantbylangham.com/en/programme-terms-conditions",
+      "https://www.brilliantbylangham.com/tc/programme-updates"
+    ],
+    "hash": "00d7b10563abae7d737737f8dd04dd7e010571ed4bc9ec1929f6d1f2ddcdcec8"
+  },
+  "radisson": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://www.radissonhotels.com/zh-tw/rewards/benefits",
+      "https://www.radissonhotels.com/en-us/terms-and-conditions",
+      "https://www.radissonhotels.com/en-us/rewards"
+    ],
+    "hash": "f349d5702b85309e6482c5f6f96c819eff9a04f7e43de92d7511edf68b02626f"
+  },
+  "jumeirah": {
+    "state": "issue",
+    "date": "2026-12-23",
+    "due": "2027-01-23",
+    "note": "第五晚兌換折抵第一晚或平均房價，官方條款表述仍不一致。",
+    "sources": [
+      "https://www.jumeirah.com/en/loyalty/help-and-support/terms-and-conditions/programme-rules",
+      "https://www.jumeirah.com/en/loyalty/tier-benefits"
+    ],
+    "hash": "dfbcdf5c116f8e9da465f1038dddbca386481ee97cdd6fa06f5c5a2df1d3dccc"
+  },
+  "taj": {
+    "state": "issue",
+    "date": "2026-12-23",
+    "due": "2027-01-23",
+    "note": "Tree of Life 指定館別與各等級禮遇適用範圍在正式條款有差異；已核實參與館別按個別規則積點。",
+    "sources": [
+      "https://www.tajhotels.com/en-in/taj-innercircle/faqs",
+      "https://treeofliferesorts.com/offers/cyber-monday-offer/"
+    ],
+    "hash": "c12891c7658b2d618fd3890af2628058bcc554c6cb0628e729d8732374d89860"
+  },
+  "with-banyan": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://www.withbanyan.com/member-benefits",
+      "https://www.withbanyan.com/terms-conditions",
+      "https://www.withbanyan.com/faq"
+    ],
+    "hash": "be40b60195b12a3e678db55586c5e773534f496af21ee530dd289d72d9025146"
+  },
+  "ambassador": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://www.ihg.com/intercontinental/content/us/en/ambassador/terms-conditions.html"
+    ],
+    "hash": "f5fca185926bdb92f60ff876d42dafd2dc40ce4513e5fab2d70c7f9aa78c6eae"
+  },
+  "discovery": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://ghadiscoverysupport.ghadiscovery.com/hc/en-gb/articles/50387057049108-What-are-the-membership-tiers-in-GHA-DISCOVERY-and-their-exclusive-benefits",
+      "https://www.ghadiscovery.com/Terms-Conditions",
+      "https://www.ghadiscovery.com/NUO",
+      "https://www.ghadiscovery.com/complimentary-breakfast/titanium-members",
+      "https://ghadiscoverysupport.ghadiscovery.com/hc/en-gb/articles/55247568343188-If-I-book-multiple-rooms-do-both-rooms-receive-complimentary-breakfast-and-tier-benefits",
+      "https://media.minorhotels.com/en-GLO/278131-minor-hotels-makes-discovery-dollars-easier-to-use-with-online-redemption/"
+    ],
+    "hash": "61e0bbcba24fcf2c5864f8e5122af51c7aa4595148ad9b4a501bc9a06cee8ea1"
+  },
+  "leaders": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://www.lhw.com/leaders-club/compare-benefits"
+    ],
+    "hash": "51e953f000e17d12f5c5f509bfa629369d59e9e5f7761691f2571d12b3136503"
+  },
+  "slh": {
+    "state": "issue",
+    "date": "2026-12-23",
+    "due": "2027-01-23",
+    "note": "官方分級簡表和條款對 Indulged 美金門檻是否含恰好 6,000 元仍不一致。",
+    "sources": [
+      "https://slh.com/about-slh/our-club/",
+      "https://slh.com/about-slh/slh-club-terms-and-conditions"
+    ],
+    "hash": "0393c920f701a84a4e6fb8434f3fc208fbe97f325c97edab59e376a86987a58b"
+  },
+  "i-prefer": {
+    "state": "issue",
+    "date": "2026-12-23",
+    "due": "2027-01-23",
+    "note": "官方現行條款與 FAQ 對保級週期表述不同；已依正式條款整理，保留實際帳戶到期日提醒。",
+    "sources": [
+      "https://es.iprefer.com/faq",
+      "https://preferredtravelgroup.com/legal/i-prefer-program-terms"
+    ],
+    "hash": "3888622971e35e4a4d582a20d433e9a6bb3331a395fafd1c9c1bc44645d26f68"
+  },
+  "imperial": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://www.imperialhotel.co.jp/en/iclub"
+    ],
+    "hash": "f1c931ed0b6ec0569014705087846cd006036d367f59eeb3406646b163071745"
+  },
+  "palace": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://www.palacehotel.co.jp/thepalaceclub/"
+    ],
+    "hash": "ca7070e2f04c25a3188c229fb8203a7d5a9804c4c066ea9c738ae5e3f74a363d"
+  },
+  "omo": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://hoshinoresorts.com/ja/sp/faq/omopoints/about/",
+      "https://hoshinoresorts.com/ja/sp/omopointstermsandconditions/"
+    ],
+    "hash": "97949a490dfb472794eb97f8f03b75a42b28d2e05c7be292547785b071f04604"
+  },
+  "oberoi": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://www.oberoihotels.com/oberoi-one/login-new-2/"
+    ],
+    "hash": "b909aa4f8c6874cd32119d8c05ed4149ac9af12853ae4689e27a14869d7b3ae1"
+  },
+  "mission": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://www.1hotels.com/mission/faq",
+      "https://www.1hotels.com/mission/terms-conditions"
+    ],
+    "hash": "ef8bed2fa6254a4a1d1a97d16f9a7f5b80881eb1003ee49a04b1ce8f9e765b6b"
+  },
+  "smith": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://www.mrandmrssmith.com/about-us/club-benefits",
+      "https://www.mrandmrssmith.com/membership-terms"
+    ],
+    "hash": "53a148ff689571445fed928de70c1905418bf2786198c442c38c5ec5a8dcb498"
+  },
+  "relais": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://support.relaischateaux.com/hc/en-us/articles/360030191512-Is-my-stay-history-taken-into-account-by-Relais-Ch%C3%A2teaux",
+      "https://support.relaischateaux.com/hc/en-us/articles/360030517491-What-are-the-benefits-reserved-for-guests-who-have-subscribed-to-the-Relais-Ch%C3%A2teaux-Guest-Recognition-Programme"
+    ],
+    "hash": "d6af6f99d56973e54c21ce0459976d806b5429f88003eecc2ab0fea9e0bdde29"
+  },
+  "monte-carlo": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://www.montecarlosbm.com/en/loyalty-programme/benefits-with-every-loyalty-status",
+      "https://www.montecarlosbm.com/en/my-monte-carlo/benefits-platinum-status"
+    ],
+    "hash": "0165ab049734bd5f76f34c51afa8053ff884e7cc506f9078baacec1e9a8b1f4d"
+  },
+  "emaar": {
+    "state": "issue",
+    "date": "2026-12-23",
+    "due": "2027-01-23",
+    "note": "官網會員金級門檻在會員頁及 FAQ 顯示不同；正式條款未列數值。已補住房與升等限制。",
+    "sources": [
+      "https://www.ubyemaar.com/en-ae/u-by-emaar-benefits/",
+      "https://www.ubyemaar.com/en-ae/our-credit-cards/"
+    ],
+    "hash": "13f8364695e7833fe1d4692a52c80eec79068f4241a990a1e23ccb6f4e882772"
+  },
+  "explorer": {
+    "state": "issue",
+    "date": "2026-12-23",
+    "due": "2027-01-23",
+    "note": "UAE 品牌排除與兩家 Raffles 三晚使用例外仍存在官方頁面差異。",
+    "sources": [
+      "https://www.accorplus.com/hotel-benefits/stay-plus-benefit/",
+      "https://help.accorplus.com/hc/en-au/articles/60520132514969-How-do-two-Stay-Plus-FREE-Nights-work",
+      "https://help.accorplus.com/hc/en-au/articles/60380341421593-When-will-I-receive-30-status-nights-with-the-ALL-Accor-Explorer-programme",
+      "https://all.accor.com/a/en/loyalty-program/subscription-program/sales-conditions.html",
+      "https://www.accorplus.com/stay-benefit-variations/",
+      "https://www.accorplus.com/participating-countries/"
+    ],
+    "hash": "052a31fee61d624f733fd6e97567f58de221f8b94153ebaad7b4e6b1ce962618"
+  },
+  "hotelday": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://hotelday.com.tw/%E6%9C%83%E5%93%A1qa/"
+    ],
+    "hash": "87bd2319b916985300afac58df98342302cc3bd191b3b9a59c38c25b47d9e0fc"
+  },
+  "tainan": {
+    "state": "done",
+    "date": "2026-12-23",
+    "due": "2026-12-31",
+    "note": "",
+    "sources": [
+      "https://www.hotelroyal.com.tw/zh-tw/tainan/Promotions/5359"
+    ],
+    "hash": "32096e79402dcad13a0b9f33618c703a8d3ef69d098abe9223f79bcd4e9c4849"
+  },
+  "fullon": {
+    "state": "done",
+    "date": "2026-12-23",
+    "due": "2027-01-01",
+    "note": "",
+    "sources": [
+      "https://www.fullon-hotels.com.tw/tw/news-detail/3517/",
+      "https://www.fullon-hotels.com.tw/hl/tw/news-detail/membership/"
+    ],
+    "hash": "d6978209a9f35c00dba68041fa51aba0a93830cc781b83c068df57999e87c736"
+  },
+  "caesar-tw": {
+    "state": "done",
+    "date": "2026-12-23",
+    "due": "2027-01-01",
+    "note": "",
+    "sources": [
+      "https://www.caesarpark.com.tw/download/42/",
+      "https://www.caesarpark.com.tw/member/VIP/"
+    ],
+    "hash": "ab0fb532b306ef7fefd3fe1d8af0b42cc670cef4b2eb7b8f933956c24370e442"
+  },
+  "hilai-hs": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://www.hsvibe.com/about",
+      "https://www.hsvibe.com/FAQ"
+    ],
+    "hash": "bd36e7751cd8a1de979e4330188b032db398e9be342b1952fe9bc946b031ed3c"
+  },
+  "rocco-forte-friends": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://www.roccofortehotels.com/rocco-forte-friends/",
+      "https://www.roccofortehotels.com/the-finer-details/rocco-forte-friends-benefits-how-it-works/"
+    ],
+    "hash": "7a160ca9abe050daae7aaf08c48c29efaaf0f79b29745695cb48a7b1c1d96514"
+  },
+  "lux-private": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://www.luxresorts.com/en/membership-program",
+      "https://www.luxresorts.com/en/membership-terms-conditions"
+    ],
+    "hash": "fba1adb68ca8ca19338d864659216c6921f5f87f9734c2b9819b03de676f2113"
+  },
+  "jr-hotel": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://www.jrhotel-m.jp/special/lang/en/status.html",
+      "https://www.jrhotel-m.jp/special/lang/en/point.html"
+    ],
+    "hash": "da2c6571c37a13307a2b1a4ab27d52cbc6dd4d79e4283bc7236e12eef5b7f1b1"
+  },
+  "new-otani": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://www.newotani.co.jp/en/group/noc/guide/",
+      "https://www.newotani.co.jp/en/group/noc/privilege/stay/"
+    ],
+    "hash": "eaf32d0635c657a52d172940b869de2ce5cb43ef3650d23d0570423c9586f3c8"
+  },
+  "fujita": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://the-fujita-members.fujita-kanko.co.jp/ja/terms",
+      "https://the-fujita-members.fujita-kanko.co.jp/en/about/members-stage"
+    ],
+    "hash": "6fbf1730081902a24afcff3cf3c2deba735ba3a4ec74e3a7345f60f99366fc39"
+  },
+  "como-club": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://www.comohotels.com/comoclub",
+      "https://www.comoclub.com/about/how-it-works/sg"
+    ],
+    "hash": "c559400673c8d9671e570ae0ca60336d8cd6aa136c72efbff0e55a8e70596969"
+  },
+  "sani-rewards": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://sani-resort.com/sani-rewards",
+      "https://cms.sani-resort.com/media/2leln10z/sani-loyalty-terms-conditions-2026.pdf"
+    ],
+    "hash": "2fbc731d763a0cdda7d812b2a35b78e18fe2e2dd117741cd8e8feabbc6b07907"
+  },
+  "aethos-members": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://www.aethos.com/club",
+      "https://www.aethos.com/club?c=property-select&lg=en-US&p=base"
+    ],
+    "hash": "7336c9c3e9028116cba1563408957348c259d78fea0ade05c13bf4a38abdb097"
+  },
+  "dusit-gold": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://www.dusit.com/loyalty/member-benefits/",
+      "https://www.dusit.com/loyalty/conditions/"
+    ],
+    "hash": "4d973ecdce5a451beef03662ee646285e48ffffc02e5c0918167eaa0923ec3ad"
+  },
+  "ascott-star": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://www.discoverasr.com/en/member/benefits",
+      "https://www.discoverasr.com/en/member/benefits/terms"
+    ],
+    "hash": "3c0d3565545c6e5d567744244d005c45e0c9463a56334b89f7bdb8015eede8f7"
+  },
+  "humble-life": {
+    "state": "issue",
+    "date": "2026-12-23",
+    "due": "2027-01-01",
+    "note": "2026 公開禮遇可確認；App 會籍升等金額及部分邀請制等級未公開，需續查。",
+    "sources": [
+      "https://www.muhotels.com/zh-tw/pages/364",
+      "https://www.muhotels.com/zh-tw/news/899",
+      "https://www.muhotels.com/zh-tw/news/901"
+    ],
+    "hash": "c7680adc12930ec78e59ddccc38d85b60bb686fe72dc02a4851ac3efff4dd578"
+  },
+  "melia-rewards": {
+    "state": "done",
+    "date": "2026-12-23",
+    "due": "2027-01-01",
+    "note": "",
+    "sources": [
+      "https://www.melia.com/en/meliarewards/levels",
+      "https://www.melia.com/en/meliarewards/terms-conditions",
+      "https://sites.melia.com/en/concepts/newmeliarewards",
+      "https://dam.melia.com/melia/file/FJUPSHLVZFoXxjFrt2YQ.pdf"
+    ],
+    "hash": "4dd51907e816e13d78c8099e6bfbf4ea23ea1a59e1ed5fbcc037fabc3d268184"
+  },
+  "onyx-rewards": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://e.onyx-rewards.com/home/member",
+      "https://e.onyx-rewards.com/home/terms-conditions"
+    ],
+    "hash": "708f445541a7ac4f49079d756230813b349920eaec193886184ef9010ba264ba"
+  },
+  "select-guest": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://www.omnihotels.com/en/loyalty/member-benefits",
+      "https://www.omnihotels.com/en/loyalty/faq"
+    ],
+    "hash": "4c79f71b68466e38328da0963139554dbe8aa00a82b314e112a9f06054f8c8da"
+  },
+  "club-itc": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://www.itchotels.com/in/en/clubitc/membership-benefits",
+      "https://www.itchotels.com/in/en/clubitc/terms"
+    ],
+    "hash": "8523d4535e9c9bb9ac3d4f6c2ef27774502dfeab320441e0fbc9512ead2e0ed7"
+  },
+  "amazzing-club": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://amazzingclub.cathayhotel.com.tw/member-benefits?lang=tcn",
+      "https://amazzingclub.cathayhotel.com.tw/faq"
+    ],
+    "hash": "b4b4ca410ca2dc430fb720c2e84792ff8bba2c8f68e12e1aa60f8288c2dbc181"
+  },
+  "wyndham-rewards": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://www.wyndhamhotels.com/wyndham-rewards/member-levels",
+      "https://www.wyndhamhotels.com/wyndham-rewards/terms"
+    ],
+    "hash": "fb9fbdd13fcb4110215136756bb5c394850e8bb6d7c9de10f27c99db4008bcd7"
+  },
+  "choice-privileges": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://www.choicehotels.com/choice-privileges/benefits",
+      "https://www.choicehotels.com/choice-privileges/rules-regulations",
+      "https://www.choicehotels.com/choice-privileges/new-rewards"
+    ],
+    "hash": "2545446681a52e9dcce9c1b2606580946f65c996eeec6d89c05b37775a355a59"
+  },
+  "worldhotels-rewards": {
+    "state": "done",
+    "date": "2026-12-23",
+    "due": "2027-01-01",
+    "note": "",
+    "sources": [
+      "https://www.bestwestern.com/en-us/policy/rewards-terms-conditions",
+      "https://www.worldhotels.com/en-us/new/welcome-worldhotels-rewards",
+      "https://www.worldhotels.com/en-us/rewards/benefits",
+      "https://www.worldhotels.com/en-us/about/press/releases/2026/worldhotels-announcement"
+    ],
+    "hash": "dbc0cb5e847226bc5ba199a97bceb4c7e202ec9403075c826ce7c1664c1559f5"
+  },
+  "sonesta-travel-pass": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://www.sonesta.com/travel-pass",
+      "https://travelpass.sonesta.com/wp-content/uploads/2025/07/STP-Member-Benefits.pdf"
+    ],
+    "hash": "06b97ceca533e63d741d12d0087fd720c1a681a2c58fc09e419ae83794ece244"
+  },
+  "centara-the1": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://centarathe1.centarahotelsresorts.com/about/?lang=en",
+      "https://prod.centarahotelsresorts.com/centarathe1/terms-conditions"
+    ],
+    "hash": "402b8d09cebdf76ee66dcd88a14e216f9ca366602a6691a39f08aa944332b751"
+  },
+  "my-millennium": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://www.millenniumhotels.com/en/mymillennium",
+      "https://www.millenniumhotels.com/en/my-millennium/terms-and-conditions/"
+    ],
+    "hash": "1e598cdb5c37132a06af586ea73b6ce9e77aff10cc5ea281b05e9ebcb12769d2"
+  },
+  "kaya-club": {
+    "state": "done",
+    "date": "2026-12-23",
+    "note": "",
+    "sources": [
+      "https://www.kayahotels.com/en/kaya-club",
+      "https://www.kayahotels.com/en"
+    ],
+    "hash": "ac3e348302925fb1f29b51af0ddc798eec69ce4d40fb24622f8f59b33fb8df40"
+  }
+}

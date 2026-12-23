@@ -61,6 +61,32 @@
   }
   // Original linework for the guide. There are no account or authentication fields.
   const editions={
+    'kaya-club':['Kaya Club','R E W A R D S','4b7355','243e32','side-mountain-lake',2],
+    'sonesta-travel-pass':['Sonesta','TRAVEL PASS','a16a42','512e22','french-quarter-ironwork',2],
+    'centara-the1':['CentaraThe1','R E W A R D S','477d72','183d35','hua-hin-colonnade',2],
+    'my-millennium':['Millennium','M Y  M I L L E N N I U M','3b537d','172748','singapore-shophouse',2],
+    'wyndham-rewards':['WYNDHAM','R E W A R D S','365d8f','172f54','tbilisi-guest-ledger',1],
+    'choice-privileges':['CHOICE','PRIVILEGES','99563b','472a28','quality-courts-road',1],
+    'worldhotels-rewards':['WorldHotels','BWH  •  REWARDS','3e7585','15384a','global-window-arcade',2],
+    'amazzing-club':['AMAZZING','CLUB  •  滿意客','284d83','112747','cozzi-blu-porthole',1],
+    'melia-rewards':['Meliá','R E W A R D S','a6a5a6','575966','mallorca-window',2],
+    'onyx-rewards':['ONYX','R E W A R D S','719299','294950','pattaya-bay',1],
+    'select-guest':['OMNI','SELECT GUEST','536f47','203525','one-stay-one-meal',2],
+    'club-itc':['Club ITC','RESPONSIBLE LUXURY','874937','432421','gardenia-lotus-pavilion',2],
+    'humble-life':['寒舍生活','HUMBLE HOUSE','7b4e72','32213b','onsen-gallery',2],
+    'dusit-gold':['DUSIT','G O L D','909796','3b5155','dusit-spire',2],
+    'ascott-star':['The Ascott','STAR REWARDS','635b78','27233c','raffles-brass-window',2],
+    'jr-hotel':['JR HOTEL','M E M B E R S','3c7850','123a26','rail-journey-ticket',1],
+    'new-otani':['New Otani','CLUB INTERNATIONAL','944d43','402022','edo-koi-pond',2],
+    fujita:['THE FUJITA','M E M B E R S','346795','153652','chinzanso-pagoda',1],
+    'como-club':['COMO','C L U B','697378','29373d','shambhala-ginger',2],
+    'sani-rewards':['SANI','R E W A R D S','5892a8','274d71','sani-marina',2],
+    'aethos-members':['Aethos','M E M B E R S H I P','a16b4b','462b25','villa-helena-garden',2],
+    fullon:['福容家','FULLON HOTELS','91443c','3d161e','tamsui-lovers-tower',2],
+    'caesar-tw':['CAESAR','凱撒飯店  •  VIP','748b99','304750','kenting-shore',1],
+    'hilai-hs':['HS 超集點','齊來卡','654e83','211a3e','sky-forest',2],
+    'rocco-forte-friends':['Rocco Forte','F R I E N D S','607049','263a29','sicily-olive',2],
+    'lux-private':['LUX*','PRIVATE CLUB','207a84','103b46','two-cocos-isl',2],
     imperial:['Imperial Club','INTERNATIONAL','343953','151526','wright-relief',2],
     palace:['The Palace','C L U B','346554','102f2c','swan',2],
     omo:['OMO','POINTS','4b667c','14293f','map',1],
@@ -420,6 +446,298 @@
             times(4,i=>fine('M55 '+(-19+i*5)+'q18 -5 36 0'));times(4,i=>fine('M8 '+(5+i*11)+'H77'));});
         });break;
       }
+      case 'side-mountain-lake': { // Kaya Side: mountain, pine forest and lake sea reflections.
+        path('M12 125L67 43L92 84L130 18L207 126Z',2.3,1,dark);
+        P('M51 67L67 43L82 68L67 62L61 73Z','M107 57L130 18L159 60L130 49L121 65Z');
+        path('M16 125H207L195 138H27Z',1.7);
+        // The quiet lake has mirrored triangular ridges rather than mist bands.
+        fine('M41 153L66 177L91 153','M103 149L130 196L166 149','M29 164H55M153 166H191','M58 185H93M137 188H179','M73 207H150');
+        for(const [x,y,h] of [[29,144,48],[56,147,36],[178,143,49],[196,147,32]]){
+          path('M'+x+' '+(y-h)+'L'+(x-12)+' '+(y-19)+'H'+(x-7)+'L'+(x-16)+' '+(y-3)+'H'+(x+16)+'L'+(x+7)+' '+(y-19)+'H'+(x+12)+'Z',1.5,1,dark);
+          fine('M'+x+' '+(y-3)+'v8');
+        }
+        fine('M14 221Q63 214 110 221T207 221');star(191,33,5);break;
+      }
+      case 'french-quarter-ironwork': { // Royal Sonesta New Orleans: wrought-iron balcony and gas street lantern.
+        path('M8 38H205V48H8Z M8 94H205V105H8Z',2.1,1,dark);
+        for(let i=0;i<6;i++){
+          const x=24+i*30;P('M'+x+' 48V94','M'+(x+15)+' 48V94');
+          path('M'+x+' 57Q'+(x+20)+' 62 '+(x+7)+' 74Q'+(x-2)+' 88 '+(x+15)+' 85M'+(x+15)+' 57Q'+(x-6)+' 62 '+(x+8)+' 74Q'+(x+16)+' 88 '+x+' 85',1.4);
+        }
+        // Decorative brackets below balcony, not a window grid.
+        for(const x of [18,74,130,186])path('M'+x+' 105Q'+x+' 134 '+(x+15)+' 134Q'+(x+24)+' 134 '+(x+24)+' 122',1.6);
+        path('M151 224V164',2,.96);
+        path('M151 164L134 131H167L151 164Z M134 131L129 106H173L167 131Z M129 106L151 91L173 106Z',2.1,1,dark);
+        P('M151 106V131','M140 108V130','M162 108V130','M141 164H161','M130 224H172');
+        star(151,118,5);fine('M18 220H104');break;
+      }
+      case 'hua-hin-colonnade': { // Centara Hua Hin: the original railway hotel's receding verandah and garden topiary.
+        path('M10 44L120 69L207 44V62L120 85L10 62Z',2.1,1,dark);
+        for(const [x,top,bottom,w] of [[18,62,204,20],[57,71,182,16],[89,78,160,12],[125,86,145,8],[169,70,183,15],[196,62,204,14]]){
+          rect(x,top,w,bottom-top,1);fine('M'+(x+4)+' '+(top+8)+'V'+(bottom-8),'M'+(x-3)+' '+(bottom-4)+'H'+(x+w+3));
+        }
+        P('M10 204L120 145L210 204','M10 218L120 154L210 218');
+        for(let i=0;i<4;i++)fine('M'+(40-i*9)+' '+(185+i*9)+'H'+(189+i*5));
+        // Clipped garden topiary silhouettes beside the perspective path.
+        circle(39,176,17);ellipse(39,155,10,13,1,dark);P('M39 193V208','M28 208H50L46 220H32Z');
+        circle(181,174,15);ellipse(181,157,9,10,1,dark);P('M181 189V207','M171 207H191L187 219H175Z');break;
+      }
+      case 'singapore-shophouse': { // MyMillennium: historic Singapore shophouses against a modern skyline.
+        fine('M107 76V34H126V76M132 73V14H154V73M160 78V40H183V90M188 99V54H207V112');
+        for(let i=0;i<4;i++)fine('M137 '+(22+i*11)+'h12','M165 '+(46+i*11)+'h12');
+        // Two adjacent shophouses with traditional five-foot-way arches and symmetric shutters.
+        path('M13 203V78L22 63H104L114 78V203Z M110 203V94L120 79H198L208 94V203Z',2.1,1,dark);
+        P('M13 78H114','M110 94H208','M13 133H114','M110 145H208');
+        for(const [x,y] of [[39,100],[80,100],[134,114],[178,114]]){
+          rect(x-11,y-13,22,27,2);fine('M'+x+' '+(y-13)+'v27','M'+(x-11)+' '+(y-2)+'h22','M'+(x-8)+' '+(y+6)+'h16');
+        }
+        for(const [x,y] of [[43,169],[82,169],[137,178],[178,178]]){
+          path('M'+(x-15)+' 203V'+y+'Q'+x+' '+(y-24)+' '+(x+15)+' '+y+'V203',1.9);
+        }
+        P('M8 203H212','M16 215H205');fine('M26 224H190');break;
+      }
+      case 'tbilisi-guest-ledger': { // Wyndham Registry Collection: an open guest ledger, rooftops etched on the pages.
+        path('M12 54Q63 39 108 67Q153 39 204 54V195Q157 186 108 218Q59 186 12 195Z',2.3,1,dark);
+        P('M108 67V218','M18 61Q64 49 101 72V207Q57 183 18 190Z','M115 72Q153 49 198 61V190Q159 183 115 207Z');
+        // Georgian city rooftops on the left page, ruled entries and a ribbon on the right.
+        path('M28 142V114L45 94L61 114V142M62 142V106L78 83L94 106V142',1.8);
+        fine('M34 121H54M34 130H54M68 113H88M68 124H88','M27 154Q63 148 93 157','M28 165Q62 160 92 169');
+        for(let i=0;i<6;i++)fine('M125 '+(87+i*15)+'Q156 '+(74+i*15)+' 188 '+(85+i*15));
+        path('M161 60V119L168 112L176 119V57Z',1.5,1,dark);break;
+      }
+      case 'quality-courts-road': { // Choice's Quality Courts origins: seven lanes meeting at a roadside inn sign.
+        path('M19 224L93 126H121L201 224M47 224L100 126M76 224L105 126M105 224L110 126M134 224L115 126M163 224L120 126',1.7);
+        // An original route shield on twin posts with a modest motel roof behind it.
+        path('M66 48L79 35H136L149 48V91Q107 117 66 91Z',2.3,1,dark);
+        path('M74 51L83 43H132L141 51V87Q107 108 74 87Z',1.2);
+        P('M94 103V126M121 103V126','M19 108L43 91L61 108V127H19Z','M154 108L176 91L199 108V127H154Z');
+        star(107,68,14);for(let i=0;i<7;i++)ray(107,68,26,33,210+i*30,1.3);
+        fine('M13 134H54M162 134H205');break;
+      }
+      case 'global-window-arcade': { // WorldHotels: individual hotel windows share a global horizon.
+        // Three differently shaped windows in one arcade; globe behind, not a generic isolated atlas.
+        ellipse(110,89,73,73,.8);ellipse(110,89,35,73,.72);ellipse(110,89,73,25,.72);fine('M37 89H183','M110 16V162','M61 41Q110 61 160 41','M61 137Q110 117 160 137');
+        path('M12 218V128Q43 94 74 128V218Z',2.1,1,dark);
+        path('M78 218V108Q109 70 140 108V218Z',2.1,1,dark);
+        path('M144 218V126L175 104L206 126V218Z',2.1,1,dark);
+        for(const [x,y] of [[43,128],[109,109],[175,128]]){
+          P('M'+x+' '+(y+8)+'V207','M'+(x-23)+' '+(y+36)+'H'+(x+23));
+          rect(x-22,y+8,44,78,2);
+        }
+        P('M9 218H210','M19 227H200');break;
+      }
+      case 'cozzi-blu-porthole': { // COZZI Blu: circular submarine porthole looking out onto a school of sea fish.
+        circle(109,113,101);circle(109,113,92);circle(109,113,82);
+        for(let i=0;i<12;i++){const a=i*Math.PI/6;circle(109+Math.cos(a)*87,113+Math.sin(a)*87,3)}
+        const seaFish=(x,y,a,s)=>group('translate('+x+' '+y+') rotate('+a+') scale('+s+')',()=>{
+          path('M-26 0Q-9 -20 14 0Q-9 20 -26 0L-42 -15L-39 0L-42 15Z',1.8,1,dark);
+          path('M-12 -12L-4 -22L6 -11M-11 12L-2 21L7 10',1.35);
+          fine('M-19 -9Q-10 0 -19 9','M-8 -10Q0 0 -8 10');circle(7,-2,1.7);
+        });
+        seaFish(108,83,0,1.1);seaFish(150,125,-12,.73);seaFish(85,140,18,.72);
+        for(const [x,y,r] of [[62,67,5],[54,56,3],[157,74,4],[165,61,2.7],[136,43,4],[69,112,2.5]])circle(x,y,r);
+        // Sea grasses and tidal marks within the glass, distinct from New Otani's garden koi.
+        P('M56 172Q47 152 54 142M56 172Q63 152 62 145M63 177Q78 151 74 139M150 178Q135 158 140 145M150 178Q165 158 162 146');
+        fine('M42 187Q76 180 110 187T176 187');break;
+      }
+      case 'mallorca-window': { // Meliá's Palma origin: a sunlit seascape seen through a Mallorca arched window.
+        path('M22 212V102A88 88 0 0 1 198 102V212Z',2.5,1,dark);
+        path('M33 203V102A77 77 0 0 1 187 102V203Z',1.6);
+        // Sunset and little whitewashed roofline, not a duplicate of the garden door.
+        circle(135,82,29);fine('M109 82H161','M119 71H151','M116 94H154');
+        path('M33 131Q72 110 106 132Q148 152 187 129',2.1);
+        path('M33 148Q72 140 110 148T187 148',1.6);fine('M33 165Q72 157 110 165T187 165','M48 181Q80 174 112 181T176 181');
+        path('M48 133V112L62 98L76 112V132M75 132V118L88 107L101 118V133',1.7,1,dark);
+        P('M17 212H203','M27 220H193');break;
+      }
+      case 'pattaya-bay': { // ONYX: a curved aerial Pattaya shoreline and a single windblown coastal palm.
+        path('M18 24Q86 55 57 111Q38 145 71 179Q107 216 208 203',2.6);
+        path('M24 35Q76 65 48 114Q31 151 63 187Q102 226 208 214',1.5);
+        fine('M38 24Q95 63 70 111Q51 146 84 172Q124 204 202 192','M56 28Q110 70 83 118Q68 148 101 174Q143 199 192 181');
+        // View from above the coast, unlike the framed beach scene or isolated two-palm island.
+        path('M126 170Q147 129 150 85Q151 56 136 35',3.4);
+        group('translate(136 35) rotate(-14)',()=>{
+          path('M0 0Q-29 -21 -55 0Q-27 -8 -4 6M0 0Q-16 -31 -36 -38Q-28 -15 -4 4M0 0Q4 -42 24 -39Q13 -18 2 4M0 0Q27 -24 56 -14Q31 -7 3 4M0 0Q36 0 51 21Q22 5 2 7',1.85);
+          circle(-3,6,3);circle(4,7,3);
+        });
+        fine('M110 121q16 -6 31 0M104 136q13 -5 25 0M160 169q17 -5 36 0');star(191,31,5);break;
+      }
+      case 'one-stay-one-meal': { // Omni: the charity's one stay / one meal, wheat on an engraved place setting.
+        ellipse(108,122,78,91,.98,dark);ellipse(108,122,68,80,.95);
+        // Wheat branches in the center represent community food rather than a luxury dessert.
+        P('M86 173Q100 127 88 70','M116 175Q114 129 136 68');
+        const grain=(x,y,a)=>group('translate('+x+' '+y+') rotate('+a+')',()=>{path('M0 0Q-8 -10 0 -20Q8 -10 0 0Z',1.5,.95,foil)});
+        for(let i=0;i<5;i++){grain(92+i*.5,88+i*15,-40);grain(91+i*.5,92+i*15,40);grain(132-i*4,86+i*14,-40);grain(131-i*4,92+i*14,40)}
+        grain(88,72,0);grain(136,70,0);
+        path('M12 61V104Q12 116 20 119V182Q23 188 27 182V119Q34 116 34 104V61M20 61V100M27 61V100',2);
+        path('M187 63Q200 63 200 85Q200 104 191 111V182Q187 188 183 182V111Q174 104 174 85Q174 63 187 63Z',2);
+        fine('M75 222H141');break;
+      }
+      case 'gardenia-lotus-pavilion': { // ITC Gardenia: a modern green-roof pavilion with a central lotus.
+        path('M9 114L58 59L107 86L159 59L209 114L107 147Z',2.5,1,dark);
+        path('M9 114L28 126L107 156L190 126L209 114',2.2);
+        P('M28 126V195L107 223L190 195V126','M107 156V223','M21 196L107 233L198 196');
+        for(const [x,y] of [[44,134],[66,143],[88,151],[127,151],[149,143],[171,134]]){path('M'+x+' '+y+'v61',1.8);fine('M'+(x+4)+' '+(y+4)+'v55')}
+        // Sloped roof is patterned with a grass hatch and a lotus-shaped central detail.
+        for(let i=0;i<7;i++){const x=32+i*8,y=98-i*5;fine('M'+x+' '+y+'l22 15','M'+(210-x)+' '+y+'l-22 15')}
+        path('M108 130Q92 117 94 104Q104 113 108 125Q110 107 122 104Q125 117 108 130M108 130Q84 133 76 121Q97 119 108 130M108 130Q130 133 141 121Q120 119 108 130',1.9,.95,foil);
+        break;
+      }
+      case 'onsen-gallery': { // MU Jiaoxi: a framed work of art, with a thermal-spring ripple.
+        rect(19,14,178,165,4);rect(26,21,164,151,3);rect(35,30,146,133,1);
+        for(const [x,y] of [[19,14],[197,14],[19,179],[197,179]])group('translate('+x+' '+y+')',()=>{circle(0,0,4);circle(0,0,2)});
+        path('M42 136Q65 121 89 136T135 136T173 136',2.2);
+        path('M48 148Q79 137 104 148T166 148',1.5);fine('M58 157Q107 149 158 157');
+        // Three independent rising plumes, like hand-cut metal art.
+        path('M78 121Q44 93 81 74Q110 53 83 39 M116 126Q145 96 111 77Q87 57 114 42 M145 124Q171 102 146 85Q131 66 151 52',2.4);
+        ellipse(108,194,84,14,.96);ellipse(108,195,61,8,.72);
+        fine('M28 214Q66 208 98 214T184 214','M52 226Q108 219 163 226');break;
+      }
+      case 'dusit-spire': { // Dusit Thani Bangkok: the iconic tall gold spire and vertical tower profile.
+        path('M108 7L109 41M105 21H111M103 35H113M98 45H118L111 63H105Z',2.1,1,dark);
+        path('M98 45L95 72L83 82H133L121 72L118 45',2.2,1,dark);
+        path('M75 82H141V110H153V218H63V110H75Z',2.35,1,dark);
+        path('M14 168H63V218H14Z M153 145H203V218H153Z',1.8,1,dark);
+        for(let j=0;j<8;j++){
+          const y=113+j*13;fine('M69 '+y+'H147');for(const x of [78,93,108,123,138])fine('M'+x+' '+y+'v9');
+        }
+        for(let j=0;j<4;j++){fine('M22 '+(175+j*10)+'H55','M161 '+(152+j*12)+'H197')}
+        P('M16 224H202','M30 229H187');star(171,41,6);break;
+      }
+      case 'raffles-brass-window': { // Ascott Raffles Place: preserved brass window geometry, distinctly linear.
+        path('M27 16H189V217H27Z',2.7,1,dark);rect(35,24,146,185,2);rect(43,32,130,169,2);
+        P('M108 32V201','M43 88H173','M43 145H173','M76 32V201','M141 32V201');
+        // Original stepped brass corners and etched diagonal transoms recall 1950s residential glazing.
+        for(const x of [59,92,124,157]){
+          path('M'+(x-10)+' 62L'+x+' 49L'+(x+10)+' 62L'+x+' 75Z',1.6);
+          fine('M'+x+' 95V137','M'+x+' 152V188');
+        }
+        P('M43 40L56 40L56 49','M173 40H160V49','M43 193H56V184','M173 193H160V184');
+        circle(101,118,2.8);circle(115,118,2.8);fine('M19 226H197');break;
+      }
+      case 'rail-journey-ticket': { // JR hotel members: rail ticket, perforations and railway junction.
+        group('translate(110 112) rotate(-12)',()=>{
+          // Not a real ticket, only an original voucher silhouette with repeated notches.
+          path('M-92 -75H92V-19Q70 -18 70 0Q70 18 92 19V75H-92V19Q-70 18 -70 0Q-70 -18 -92 -19Z',2.5,1,dark);
+          for(let x=-80;x<=80;x+=10){circle(x,-67,1.9);circle(x,67,1.9)}
+          P('M-49 -44H49','M-49 44H49');fine('M-53 -53H53','M-53 53H53');
+          path('M-31 42V0Q-31 -17 -43 -38M-13 42V0Q-13 -11 -27 -38M-31 10Q-27 -8 13 -38M-13 20Q-5 8 34 -38',2.2);
+          for(let y=-26;y<=38;y+=10)fine('M-35 '+y+'h26');
+          circle(42,17,17);circle(42,17,11);fine('M42 11V23M36 17H48');
+          path('M-57 -15L-43 -10M-57 15L-43 10',1.1);
+        });break;
+      }
+      case 'edo-koi-pond': { // New Otani garden: koi in ripples beside a carved stone lantern.
+        const fish=(x,y,a,s=1)=>group('translate('+x+' '+y+') rotate('+a+') scale('+s+')',()=>{
+          path('M0 -40C22 -28 22 4 4 33L19 51L0 42L-19 51L-4 33C-22 4 -22 -28 0 -40Z',1.85,1,dark);
+          path('M-14 -9L-28 6L-13 16M14 -9L28 6L13 16',1.35);fine('M0 -29Q-7 -12 0 2T0 27','M-13 -17Q0 -5 13 -17','M-11 12Q0 24 11 12');
+          circle(-6,-22,1.9);circle(6,-22,1.9);
+        });
+        fish(69,124,-31,1.03);fish(147,160,139,.88);
+        ellipse(58,91,35,11,.7);ellipse(153,201,41,11,.72);fine('M11 174Q31 167 49 174M112 220Q157 211 202 220');
+        // Lantern roof, stone chamber and stepped foot.
+        P('M151 48L176 29L201 48H151Z','M158 49V73H194V49','M165 55H187V67H165Z','M169 73V94H183V73','M161 94H191L198 102H154Z');
+        fine('M176 32V43M159 46H193');break;
+      }
+      case 'chinzanso-pagoda': { // Fujita: three-story Entsukaku with camellia sprigs.
+        path('M104 13V29M97 29H111M104 27V41',1.9);
+        for(const [y,w,h] of [[48,48,37],[101,67,44],[165,86,48]]){
+          const l=104-w,r=104+w;
+          path('M'+l+' '+y+'Q'+(104-w*.48)+' '+(y+2)+' 104 '+(y-26)+'Q'+(104+w*.48)+' '+(y+2)+' '+r+' '+y+'L'+(r-10)+' '+(y+9)+'H'+(l+10)+'Z',2,1,dark);
+          P('M'+(l+17)+' '+(y+10)+'V'+(y+h)+'H'+(r-17)+'V'+(y+10),'M'+(l+23)+' '+(y+h-5)+'H'+(r-23));
+          for(let j=-2;j<=2;j++)fine('M'+(104+j*(w-20)/3)+' '+(y+12)+'v'+(h-17));
+        }
+        P('M26 217H182L194 227H14Z');
+        const blossom=(x,y,r)=>{for(let j=0;j<5;j++){const a=j*72*Math.PI/180;ellipse(x+Math.cos(a)*r*.58,y+Math.sin(a)*r*.58,r*.57,r*.57,.88,dark)}circle(x,y,r*.3)};
+        blossom(29,86,13);blossom(181,130,10);leaf(32,113,70,.5);leaf(179,155,-45,.5);break;
+      }
+      case 'shambhala-ginger': { // COMO: a ginger rhizome and tea leaves, tranquil water rings.
+        path('M31 147Q14 130 27 113Q39 101 60 111L72 87Q65 70 83 62Q97 56 111 74L123 66Q119 47 137 42Q160 37 168 53L161 74Q185 64 194 82Q205 103 185 114L165 117L170 141Q189 145 185 164Q182 181 161 178L142 164L132 178Q116 194 100 183L84 167L67 169Q45 181 31 164Z',2.3,1,dark);
+        fine('M60 113Q74 124 73 147M83 72Q96 84 84 102M111 74Q128 84 127 105M162 76Q148 92 151 109M166 118Q148 122 142 140M100 181Q112 156 96 145M63 169Q60 153 48 145');
+        P('M90 66Q74 38 55 22M134 43Q148 20 178 13');leaf(68,38,-50,.76);leaf(149,25,55,.75);leaf(112,68,-24,.56);
+        ellipse(111,192,79,17,.82);ellipse(112,204,95,20,.7);fine('M16 220Q63 212 108 220T205 220');break;
+      }
+      case 'sani-marina': { // Five resorts around the contour of Sani Marina: harbor plan and boats.
+        path('M14 70Q106 5 207 66L207 170Q107 233 14 170Z',2,1,dark);
+        path('M27 79Q107 24 194 76L194 159Q109 213 27 159Z',1.8);
+        // Five pier markers along a horseshoe harbor, with miniature berthed yachts.
+        for(const [x,y,a] of [[49,79,-35],[79,62,-16],[112,56,0],[144,63,16],[174,82,35]]){
+          group('translate('+x+' '+y+') rotate('+a+')',()=>{
+            rect(-4,-10,8,37,1);path('M-15 13L-8 5L-2 13L-3 23H-14Z M3 7L10 0L17 7V20H3Z',1.2);
+          });
+        }
+        path('M41 148Q106 168 185 147',1.4,.96); // waterline, separate from coastline
+        path('M78 137L116 137L107 149H88Z M97 135V99L119 132H97Z M94 132V108L76 132Z',1.8,1,dark);
+        fine('M40 164Q66 158 91 164T142 164T190 164','M56 178Q112 171 169 178','M28 215Q107 229 193 215');break;
+      }
+      case 'villa-helena-garden': { // Aethos Lisbon: a garden door, arches and climbing vines.
+        path('M31 215V56Q108 -13 187 56V215Z',2.5,1,dark);
+        path('M42 214V60Q109 3 176 60V214Z',1.45);
+        P('M108 19V214','M43 95H176','M43 130H176','M43 177H176','M61 95V214','M155 95V214','M30 215H188','M18 224H200');
+        for(const [x,y] of [[57,67],[159,67]])path('M'+(x-10)+' '+(y+15)+'V'+y+'Q'+x+' '+(y-13)+' '+(x+10)+' '+y+'V'+(y+15)+'Z',1.4);
+        path('M35 208Q9 182 24 139T18 81T43 37M185 208Q209 191 195 150T209 99T184 38',1.9);
+        for(const [x,y,a] of [[24,176,-65],[27,141,56],[21,103,-42],[31,66,52],[196,180,62],[194,145,-51],[205,103,38],[191,64,-55]])leaf(x,y,a,.4);
+        circle(99,151,2.5);circle(117,151,2.5);break;
+      }
+      case 'tamsui-lovers-tower': { // Fullon Tamsui Lover's Tower: the observation ring rises over the harbor.
+        path('M104 12L104 31M97 34H111M92 39H116L110 175H98Z',2.1,1,dark);
+        path('M104 39V172M98 66H110M98 95H110M98 124H110M98 153H110',1.05,.85);
+        // Floating donut observation cabin and panoramic glazing, not a generic skyscraper.
+        ellipse(104,63,66,16,1,dark);path('M38 63V88Q39 103 104 106Q170 103 170 88V63',2.1,1,dark);
+        ellipse(104,88,66,16);ellipse(104,63,58,11);
+        for(let j=0;j<11;j++){const x=43+j*12.2,y=72+Math.sin(j/10*Math.PI)*8;fine('M'+x+' '+y+'V'+(y+15))}
+        P('M86 175H122L136 187H72Z','M91 187V196H117V187','M61 196H147');
+        fine('M16 194Q39 188 62 194M149 194Q177 189 201 194','M14 205Q38 199 63 205T111 205T159 205T207 205','M27 217Q55 211 82 217T137 217T192 217');
+        path('M14 176L29 157L48 176M151 178L166 164L181 178',1.2,.7);star(181,31,6);break;
+      }
+      case 'kenting-shore': { // Caesar Kenting: wind-bent frond silhouettes above a Pacific surf line.
+        // The coast is a diagonal drawn in three tide lines, with rock contours.
+        path('M8 174Q48 127 88 151Q117 164 142 205T211 218',2.3);
+        path('M9 192Q53 147 90 169Q122 183 138 215L158 229',1.5,.95);
+        fine('M10 209Q51 164 81 185T119 223','M10 223Q41 197 64 205','M153 188Q169 181 192 193L213 188');
+        // Engraved curved palm leaf detail; the composition is a coastal view, not a second island card.
+        path('M12 18Q60 17 98 61Q118 78 124 116',2.8);
+        const fronds=['M37 27Q15 47 11 81Q38 58 48 35','M52 35Q28 66 28 99Q58 73 63 46','M69 48Q55 84 69 108Q88 76 83 60','M89 66Q105 87 112 115Q123 86 105 76','M25 24Q14 5 2 7M43 28Q62 0 91 0Q72 22 53 35','M63 40Q99 13 131 27Q101 50 77 51','M80 55Q125 46 153 71Q119 72 96 66'];
+        fronds.forEach(d=>path(d,1.6,.94));fine('M25 26Q65 43 100 76','M152 125q20 -8 44 0M179 139q17 -5 28 0');
+        break;
+      }
+      case 'sky-forest': { // Grand Hilai Taipei: layered city silhouette and elevated garden.
+        P('M14 143V66H53V143','M61 143V39H89V143','M96 143V54H127V143','M134 143V19H174V143','M180 143V81H208V143');
+        for(const [x,y,w,h] of [[17,73,31,65],[65,45,20,93],[100,60,23,78],[138,26,32,112],[183,88,22,50]]){
+          for(let j=0;j<Math.floor(h/13);j++)fine('M'+x+' '+(y+j*13)+'h'+w);
+          fine('M'+(x+w/2)+' '+y+'v'+h);
+        }
+        // Garden canopy interrupts the mechanical skyline; a terrace and pool converge in perspective.
+        path('M10 143H208L196 157H20Z M20 157L7 210H214L196 157',2.2,1,dark);
+        for(const [x,y,r] of [[35,150,21],[76,143,26],[123,152,18],[163,145,23],[194,156,15]]){
+          path('M'+(x-r)+' '+y+'Q'+(x-r)+' '+(y-r)+' '+x+' '+(y-r)+'Q'+(x+r)+' '+(y-r)+' '+(x+r)+' '+y,1.8,.95,dark);
+          fine('M'+x+' '+(y-r+7)+'v'+(r+12),'M'+x+' '+(y-3)+'l-10 -9M'+x+' '+(y-5)+'l10 -8');
+        }
+        path('M53 178H165L180 203H30Z',1.6);fine('M45 189H173','M39 196H176','M17 217H206');break;
+      }
+      case 'sicily-olive': { // Verdura: a slender diagonal olive branch, fruit and a quiet sea horizon.
+        path('M35 204Q60 170 92 134Q123 97 170 37',2.7);
+        const oliveLeaf=(x,y,rotation)=>group('translate('+x+' '+y+') rotate('+rotation+')',()=>{
+          path('M0 0Q-9 -24 0 -61Q15 -28 0 0Z',1.6,1,dark);fine('M0 -4Q3 -24 0 -53');
+        });
+        for(const [x,y,a] of [[58,175,-58],[77,155,43],[93,136,-48],[113,112,48],[132,88,-51],[148,68,43],[167,44,19]])oliveLeaf(x,y,a);
+        for(const [x,y] of [[72,163],[99,126],[126,95],[154,64]]){
+          path('M'+x+' '+y+'q-11 9 -9 17',1.4);ellipse(x-9,y+21,6.5,10,.96,dark);fine('M'+(x-11)+' '+(y+17)+'q-2 4 0 7');
+        }
+        fine('M9 220Q56 214 100 220T207 220','M26 230H197');break;
+      }
+      case 'two-cocos-isl': { // LUX*: Île des Deux Cocos, drawn as a twin-palm lagoon island.
+        // Tide rings contour the private island; twin horizontal palm crowns flank its center.
+        path('M19 181Q41 157 75 157Q111 149 155 158Q184 163 204 181Q187 210 111 212Q39 207 19 181Z',2.1,1,dark);
+        ellipse(112,187,104,36,.92);ellipse(112,187,93,25,.75);fine('M22 224Q70 216 111 224T202 224');
+        path('M80 166Q73 133 61 83Q57 62 65 48M144 165Q146 128 158 100Q167 72 160 59',3.6);
+        for(let y=72;y<163;y+=14)fine('M'+(61+(y-72)*.18)+' '+y+'l10 -2','M'+(160-(y-72)*.15)+' '+y+'l10 2');
+        const palms=(x,y)=>group('translate('+x+' '+y+')',()=>{
+          path('M0 0Q-34 -27 -62 -5Q-34 -8 -5 4M0 0Q-23 -43 -41 -40Q-27 -21 -3 2M0 0Q-1 -41 13 -46Q15 -18 3 3M0 0Q26 -33 54 -19Q24 -16 4 2M0 0Q39 -9 59 13Q32 1 5 6M0 0Q20 17 28 38Q14 23 1 5',1.8);
+          circle(-3,7,3.5);circle(5,8,3.5);
+        });palms(65,51);palms(160,59);
+        fine('M48 180Q76 171 104 179M122 181Q153 172 177 180');star(111,16,5);break;
+      }
       case 'ribbon': { // An oblique gift box and structured silk bow.
         path('M27 93L108 57L188 91L108 133Z',2.2,1,dark);
         path('M27 93V180L108 222L188 180V91',2.2,1,dark);P('M108 133V222','M26 113L108 155L189 113','M71 113V201M145 114V201','M68 75L149 107M67 114L147 76');
@@ -457,6 +775,28 @@
     jadeite:['71a28a','315c49'],
   };
   const tierEditions={
+    "kaya-club":{"Silver":"steel","Gold":"champagne","Platinum":"platinum"},
+    "sonesta-travel-pass":{"Silver":"steel","Gold":"champagne","Platinum":"platinum"},
+    "centara-the1":{"Silver":"steel","Gold":"champagne","Platinum Elite":"platinum"},
+    "my-millennium":{"Silver":"steel","Prestige":"royal"},
+    "wyndham-rewards":{"Gold":"champagne","Platinum":"platinum","Diamond":"diamond"},
+    "choice-privileges":{"Gold":"champagne","Platinum":"platinum","Diamond":"diamond","Titanium":"titanium"},
+    "worldhotels-rewards":{"Gold（2026）":"champagne","Platinum（2026）":"platinum","Diamond（2026）":"diamond","Diamond Select（2026）":"royal","Gold":"champagne","Platinum":"platinum","Diamond":"diamond","Diamond Select":"royal","Bronze":"bronze","Silver":"steel"},
+    "amazzing-club":{"Honor 榮耀會員":"teal","Gold 高登會員":"champagne","Master 至尊會員":"royal","Stars 星辰會員":"blackgold"},
+    "melia-rewards":{"Silver":"steel","Gold":"champagne","Platinum":"platinum","Platinum for Life":"blackgold"},
+    "onyx-rewards":{"Sapphire":"sapphire","Gold":"champagne","Platinum":"platinum"},
+    "select-guest":{"Insider":"sapphire","Champion":"bronze","ICON":"obsidian"},
+    "club-itc":{"Silver":"steel","Gold":"champagne","Platinum":"platinum","Platinum Select":"royal"},
+    "humble-life":{"銀曜級":"steel","金曜級":"champagne","鈦曜級":"titanium"},
+    "dusit-gold":{"Gold":"champagne","Platinum":"platinum"},
+    "ascott-star":{"Silver":"steel","Gold":"champagne","Platinum":"platinum"},
+    "jr-hotel":{"Gold（金卡）":"champagne"},
+    "fujita":{"Gold":"champagne","Platinum":"platinum","Diamond":"diamond"},
+    "como-club":{"C2":"jade","C3":"cerulean","C4":"bronze","C5":"royal","C6":"obsidian"},
+    "sani-rewards":{"Silver":"steel","Gold":"champagne","Black":"obsidian"},
+    "aethos-members":{"Member":"jade"},
+    "fullon":{"銀福級":"steel","金福級":"champagne"},
+    "caesar-tw":{"金級":"champagne"},
     "bonvoy":{"Silver Elite":"steel","Gold Elite":"champagne","Platinum Elite":"platinum","Titanium Elite":"titanium","Ambassador Elite":"claret"},
     "honors":{"Silver":"steel","Gold":"champagne","Diamond":"royal","Diamond Reserve":"obsidian"},
     "hyatt":{"Discoverist":"cerulean","Explorist":"bronze","Globalist":"royal"},
@@ -540,7 +880,7 @@
       const el=svgNode('text',{x:34,y,fill:color,'font-family':hasEastAsian(txt)?cardSans:serif?'Georgia, Times New Roman, serif':'Arial, Helvetica Neue, sans-serif','font-size':size,'letter-spacing':spacing,'font-weight':weight},svg);
       el.textContent=txt;
       // Prevent long English and Chinese labels from entering the engraved motif.
-      const approx=[...txt].reduce((n,c)=>n+(/[\u3000-\u9fff]/u.test(c)?size:(/[MW]/.test(c)?size*.83:/[ilI .]/.test(c)?size*.3:size*.56))+spacing,0);
+      const approx=[...txt].reduce((n,c)=>n+((hasEastAsian(c)||/[\u3000-\u303f\uff00-\uffef]/u.test(c))?size:(/[MW]/.test(c)?size*.83:/[ilI .]/.test(c)?size*.3:size*.56))+spacing,0);
       if(max&&approx>max){el.setAttribute('textLength',max);el.setAttribute('lengthAdjust','spacingAndGlyphs')}
       return el;
     }

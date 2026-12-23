@@ -6,6 +6,17 @@ assert.equal(park.id,'LHI-BRD-00058');
 assert.equal(links.brandURL(park),'brands.html?group=LHI-GRP-00011&brand=LHI-BRD-00058');
 assert.equal(links.openingURL(park),'index.html?brandId=LHI-BRD-00058');
 assert(index.plansFor(park,plans).some(p=>p.id==='hyatt'));
+const nuo=index.byId.get('LHI-BRD-00245');
+assert.equal(nuo.name,'NUO');
+assert(index.plansFor(nuo,plans).some(p=>p.id==='discovery'));
+for(const b of index.byId.values())if(b.groupId===nuo.groupId&&b.id!==nuo.id)
+ assert(!index.plansFor(b,plans).some(p=>p.id==='discovery'),'NUO affiliation must not be inherited by sibling brands');
+const sani=index.byId.get('LHI-BRD-00403'),ikos=index.exact('Ikos Resorts');
+assert(index.plansFor(sani,plans).some(p=>p.id==='sani-rewards'));
+assert(!index.plansFor(ikos,plans).some(p=>p.id==='sani-rewards'));
+for(const [name,plan] of [['礁溪寒沐酒店 MU JIAO XI HOTEL','humble-life'],['寒居酒店 Humble Boutique Hotel','humble-life'],['漢來大飯店 Grand Hilai','hilai-hs'],['Rocco Forte Hotels','rocco-forte-friends'],['COMO Metropolitan','como-club']])
+ assert(index.plansFor(index.exact(name),plans).some(p=>p.id===plan),name+' '+plan);
+
 assert.equal(index.exact('The Ritz-Carlton').id,'LHI-BRD-00066');
 assert.equal(index.exact('Emblems').id,'LHI-BRD-00027');
 assert.equal(index.exact('品牌待公布'),null);

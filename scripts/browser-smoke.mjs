@@ -798,18 +798,37 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    const closePlan=async()=>{await loyalty.locator('#loyaltyDialogClose').click();await loyalty.waitFor({state:'hidden'});};
    assert(!await loyalty.isVisible());
    assert.equal(await page.locator('#list.gallery .pass svg').count(),plans.length);
+   const fontInspector=engine===chromium?await ctx.newCDPSession(page):null;
+   if(fontInspector){await fontInspector.send('DOM.enable');await fontInspector.send('CSS.enable')}
+   let fontProbe=0;
    const checkChineseFace=async node=>{
      const font=await node.evaluate(async e=>{
        const family=getComputedStyle(e).fontFamily;
-       const han=[...e.textContent].filter(c=>/\p{Script=Han}/u.test(c)).join('');
-       if(han){await document.fonts.load(getComputedStyle(e).fontWeight+' 20px "Hotel TC"',han);await document.fonts.ready}
-       return {family,han,ready:!han||document.fonts.check(getComputedStyle(e).fontWeight+' 20px "Hotel TC"',han)};
+       const han=[...e.textContent].filter(c=>/[\p{Script=Han}\u3000-\u30ff\uff00-\uffef]/u.test(c)).join('');
+       const query=getComputedStyle(e).fontWeight+' 20px "Hotel TC"';
+       const faces=han?await document.fonts.load(query,han):[];
+       await document.fonts.ready;
+       return {family,han,ready:!han||(faces.length>0&&faces.every(f=>f.status==='loaded')&&document.fonts.check(query,han))};
      });
      assert.match(font.family,/^"?Hotel TC"?[, ]/,'Chinese must use bundled sans first');
      assert(font.ready,'Chinese font must finish loading');
+     if(fontInspector&&font.han&&await node.isVisible()){
+       const marker='loyalty-font-'+(++fontProbe);
+       await node.evaluate((e,id)=>e.setAttribute('data-font-probe',id),marker);
+       try{
+         const {root}=await fontInspector.send('DOM.getDocument');
+         const {nodeId}=await fontInspector.send('DOM.querySelector',{nodeId:root.nodeId,selector:'[data-font-probe="'+marker+'"]'});
+         const {fonts}=await fontInspector.send('CSS.getPlatformFontsForNode',{nodeId});
+         const custom=fonts.filter(f=>f.isCustomFont&&/Hotel TC|Noto Sans CJK/i.test(f.familyName));
+         assert(custom.reduce((n,f)=>n+f.glyphCount,0)>=[...font.han].length,'Chinese and fullwidth glyphs must be rendered by bundled font: '+font.han+' '+JSON.stringify(fonts));
+         assert(fonts.every(f=>!/MingLiU/i.test(f.familyName)),'Serif Chinese fallback must not render');
+       }finally{await node.evaluate(e=>e.removeAttribute('data-font-probe'))}
+     }
    };
    await checkChineseFace(page.locator('#silks .name'));
    await checkChineseFace(page.locator('#tainan .name'));
+   if(plans.some(p=>p.id==='hilai-hs'))await checkChineseFace(page.locator('#hilai-hs .name'));
+   if(plans.some(p=>p.id==='amazzing-club'))await checkChineseFace(page.locator('#amazzing-club .name'));
    assert.match(await page.locator('#bonvoy .name').evaluate(e=>getComputedStyle(e).fontFamily),/^Georgia/,'Latin brand title preserves original typography');
    const shown=await page.locator('#list .program').evaluateAll(nodes=>nodes.map(el=>[
      el.id,el.querySelector('.plan-head').dataset.tier,Array.from(el.querySelectorAll('.pass text')).at(-1).textContent
@@ -817,6 +836,10 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    assert.deepEqual(shown,plans.map(p=>[p.id,'0',p.tiers[0].name]));
    const designs=await page.locator('#list .pass [data-art]').evaluateAll(nodes=>nodes.map(n=>n.childElementCount?n.dataset.art:''));
    assert(designs.every(Boolean) && new Set(designs).size===plans.length,'Every program needs a distinct illustration');
+   const addedArt={fullon:'tamsui-lovers-tower','caesar-tw':'kenting-shore','hilai-hs':'sky-forest','rocco-forte-friends':'sicily-olive','lux-private':'two-cocos-isl','jr-hotel':'rail-journey-ticket','new-otani':'edo-koi-pond',fujita:'chinzanso-pagoda','como-club':'shambhala-ginger','sani-rewards':'sani-marina','aethos-members':'villa-helena-garden','humble-life':'onsen-gallery','dusit-gold':'dusit-spire','ascott-star':'raffles-brass-window','melia-rewards':'mallorca-window','onyx-rewards':'pattaya-bay','select-guest':'one-stay-one-meal','club-itc':'gardenia-lotus-pavilion','amazzing-club':'cozzi-blu-porthole','wyndham-rewards':'tbilisi-guest-ledger','choice-privileges':'quality-courts-road','worldhotels-rewards':'global-window-arcade','sonesta-travel-pass':'french-quarter-ironwork','centara-the1':'hua-hin-colonnade','my-millennium':'singapore-shophouse','kaya-club':'side-mountain-lake'};
+   for(const [id,art] of Object.entries(addedArt)){
+     if(plans.some(p=>p.id===id))assert.equal(await page.locator('#'+id+' .pass [data-art]').getAttribute('data-art'),art,id+' source-linked original artwork');
+   }
    for(const [id,art] of Object.entries({seibu:'kihinkan',brilliant:'victorian-lift',ambassador:'belem-stamp','i-prefer':'twelve-windows',ihg:'great-sign'})){
      assert.equal(await page.locator('#'+id+' .pass [data-art]').getAttribute('data-art'),art);
    }
@@ -892,6 +915,16 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
        }
        const svg=loyalty.locator('.pass svg');
        assert.notEqual(await svg.getAttribute('data-tier-color'),'fallback',id+' needs a named tier color');
+       if(Object.hasOwn(addedArt,id)){
+         const bounds=await svg.evaluate(async el=>{
+           await document.fonts.ready;
+           const a=el.querySelector('[data-art]').getBBox(),t=Array.from(el.querySelectorAll('text')).at(-1).getBBox();
+           return {art:[a.x,a.y,a.width,a.height],tierRight:t.x+t.width};
+         });
+         const [x,y,w,h]=bounds.art;
+         assert(x>=0&&y>=0&&x+w<=480&&y+h<=300,id+' card art overflow');
+         assert(bounds.tierRight<=249,id+' tier text must fit the brand label area');
+       }
        const palette=await svg.getAttribute('data-palette');
        assert.equal(await loyalty.locator('.tier-choice[data-index="'+i+'"] svg rect').getAttribute('fill'),'#'+palette.split('-')[0]);
        palettes.push(palette);
