@@ -31,3 +31,76 @@ small.alliance-count{letter-spacing:0;color:#667970}
 .group-expand[open] .group-preview{display:none}
 @media(min-width:761px){.group-expand:not([open])>.group-summary{min-height:204px}}
 @media(max-width:760px){.group-expand:not([open])>.group-summary{min-height:0}.group-preview{margin-top:0}}
+
+/* Group directory stays compact; one modal navigates between group and brand. */
+.group-expand>.group-select{width:100%;border:0;border-radius:0;background:#fff;text-align:left;color:inherit;min-height:204px}
+.group-select:hover{background:#f8faf5}
+.group-select:focus-visible{outline-offset:-4px}
+.group-select .group-name{font-family:var(--serif)}
+.group-select .group-zh{font-family:var(--sans)}
+.group-select .group-action>span:last-child{font-weight:600}
+body:has(.guide-dialog[open]){overflow:hidden}
+.guide-dialog {border:0;border-radius:16px;padding:0;margin:auto;width:min(820px,calc(100vw - 32px));max-width:100%;max-height:calc(100dvh - 32px);background:#fffdf9;color:var(--ink);box-shadow:0 14px 56px #142f3660;overflow:hidden}
+.guide-dialog::backdrop{background:rgba(14,34,29,.62)}
+.guide-dialog[open] .guide-dialog-shell{display:flex;flex-direction:column;max-height:calc(100dvh - 32px)}
+.guide-dialog-header{display:flex;align-items:center;gap:12px;padding:10px 20px;background:#eef2eb;border-bottom:1px solid var(--rule);font-size:15px;font-weight:700;flex:none}
+#guideDialogTitle{flex:1;min-width:0;overflow-wrap:anywhere;line-height:1.45}
+.guide-dialog-header button{min-height:44px;min-width:44px;border:1px solid var(--rule);background:white;color:var(--ink);flex:none}
+#guideDialogClose{font-size:28px;line-height:1;display:grid;place-items:center;width:44px;height:44px;padding:0}
+#guideDialogBack{font-size:13px;font-weight:650;padding:7px 10px;white-space:nowrap}
+#guideDialogBack[hidden]{display:none}
+.guide-dialog-content{min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable;padding:20px 24px 24px}
+.guide-group-intro,.guide-brand-section{display:block;min-width:0}
+.guide-group-intro h2,.brand-intro-title h2{border:none;padding:0;margin:6px 0 3px;font:600 27px/1.35 var(--serif);color:var(--ink)}
+.guide-group-intro .group-zh{margin:0;color:var(--sub);font-size:14px}
+.guide-group-description{font-size:15px;line-height:1.75;color:#415c52}
+.guide-group-intro .corporate-panel{margin:12px 0}
+.guide-group-intro .corporate-timeline li{grid-template-columns:100px minmax(0,1fr)}
+.guide-section-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;border-top:1px solid var(--rule);margin-top:16px;padding-top:14px}
+.guide-section-heading h3{margin:0;color:var(--ink);font:700 17px/1.4 var(--sans)}
+.guide-section-heading span{font-size:13px;color:var(--sub)}
+.guide-brand-section .brand-list{margin-top:8px}
+.group-show-all{margin:10px 0 0;padding:8px 12px;background:#f1f5ee;border-color:#d7e0d4;color:var(--green)}
+.brand-choice-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:#e4ebe1}
+.brand-choice-grid>.brand-select{width:100%;min-width:0;margin:0;border:0;border-radius:0;background:white;padding:11px 12px;display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;min-height:58px}
+.brand-choice-grid>.brand-select:hover{background:#f5f8f1}
+.brand-choice-grid>.brand-select .brand-name{font:600 14px/1.45 var(--serif);overflow-wrap:anywhere}
+.brand-choice-grid>.brand-select .brand-country{display:flex;align-items:center;gap:4px;font-size:12px;color:var(--sub)}
+.guide-dialog-content .brand-category-title{min-height:44px}
+.brand-owner-label{margin:0 0 6px;color:var(--sub);font-size:13px;font-weight:600}
+.brand-intro{background:transparent;border:0;padding:0;min-width:0}
+.brand-intro-title{padding-bottom:14px;border-bottom:1px solid var(--rule)}
+.brand-intro-title .brand-country{display:flex;align-items:center;gap:6px;color:var(--sub);font-size:14px}
+.brand-intro .brand-facts{margin:16px 0 12px;gap:9px}
+.brand-intro .brand-fact{grid-template-columns:minmax(105px,130px) minmax(0,1fr);font-size:14px}
+.brand-intro>p{font-size:15px;line-height:1.8;color:#344f45;margin:16px 0}
+.brand-intro .brand-evidence{margin-top:16px;font-size:13px}
+.brand-intro .brand-type-tag{font-size:12px}
+@media(max-width:600px){
+ .group-expand>.group-select{min-height:0}
+ .guide-dialog{width:calc(100vw - 20px);max-height:calc(100dvh - 24px);border-radius:14px}
+ .guide-dialog[open] .guide-dialog-shell{max-height:calc(100dvh - 24px)}
+ .guide-dialog-header{padding:8px 10px;gap:7px}
+ #guideDialogTitle{font-size:13px}
+ #guideDialogBack{padding-inline:7px}
+ .guide-dialog-content{padding:14px 14px 20px}
+ .brand-choice-grid{grid-template-columns:minmax(0,1fr)}
+ .brand-choice-grid>.brand-select{flex-direction:row;align-items:center;justify-content:space-between;min-height:52px;gap:8px}
+ .brand-choice-grid>.brand-select .brand-country{max-width:42%;white-space:normal;text-align:right}
+ .guide-group-intro h2,.brand-intro-title h2{font-size:24px}
+ .guide-group-intro .corporate-timeline li{grid-template-columns:1fr;gap:4px}
+ .brand-intro .brand-fact{grid-template-columns:minmax(84px,106px) minmax(0,1fr);font-size:13px}
+}
+
+.guide-group-intro h2{margin-top:5px}
+.guide-group-plans{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.guide-group-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;margin:16px 0 10px;padding:3px;background:#e8eee6;border-radius:9px}
+.guide-group-tabs button{min-height:44px;min-width:0;border:0;padding:8px 5px;background:transparent;color:var(--sub);font-size:14px;white-space:normal;line-height:1.3}
+.guide-group-tabs [aria-pressed=true]{background:white;color:var(--ink);box-shadow:0 1px 4px #192b241a;font-weight:700}
+.guide-group-tabs small{letter-spacing:0;color:var(--sub);font-size:11px}
+.guide-dialog-content [data-guide-panel]{display:block;min-width:0}
+.guide-dialog-content [data-guide-panel][hidden]{display:none}
+.guide-dialog-content [data-guide-panel] .guide-section-heading{margin-top:0;border-top:0;padding-top:5px}
+.guide-dialog-content [data-guide-panel] .corporate-panel{margin:10px 0}
+.guide-dialog-content #guidePanel-history .corporate-timeline li{grid-template-columns:100px minmax(0,1fr)}
+@media(max-width:600px){.guide-group-tabs button{font-size:13px}.guide-group-tabs small{display:block;margin-top:2px}.guide-dialog-content #guidePanel-history .corporate-timeline li{grid-template-columns:minmax(0,1fr)}}
