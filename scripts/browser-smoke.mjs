@@ -531,9 +531,9 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    const card=brandDialog.locator('[data-brand-intro-id="'+brandId+'"]');
    assert(await card.isVisible());
    const labels=await card.locator('.brand-fact strong').allTextContents();
-   const requiredLabels=['品牌發源地','集團品牌分類','品牌星等','市場級距參考','STR 房價級距'];
+   const requiredLabels=['集團／收錄關係','品牌發源地','官方品牌定位','集團品牌分類','品牌星等','市場級距參考','STR 房價級距'];
    assert(requiredLabels.every(label=>labels.includes(label)),'Public card must separate portfolio, stars, market and STR');
-   assert(labels.every(label=>[...requiredLabels,'STR 適用範圍','首店所在地','首批據點','官方品牌定位'].includes(label)),'Internal research fields must not appear on public cards');
+   assert(labels.every(label=>[...requiredLabels,'STR 適用範圍','首店所在地','首批據點'].includes(label)),'Internal research fields must not appear on public cards');
    await page.screenshot({path:'browser-results/'+name+'-brand-card.png',scale:'css'});
    await brandDialog.locator('#guideDialogBack').click();
    assert(await row.evaluate(el=>el===document.activeElement));
@@ -746,6 +746,45 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await groupMode.click();assert.equal(await page.locator('.group-expand').count(),groups.length);
    assert(await page.locator('#allianceResults').isVisible());
    await overflow();assert.deepEqual(errors,[]);
+ });
+ await check('brand key facts, supporting details, and sources',async()=>{
+   const search=page.locator('#brandSearch');
+   await page.locator('#brandView').click();
+   const groups=brandData.groups;
+   for(const name of ['Ritz-Carlton','Aman','Ruby','Adagio','Murwab Hotel Group']){
+     const g=groups.find(g=>g.brands.some(b=>b.name===name));
+     const b=g.brands.find(b=>b.name===name);
+     await search.fill(name);
+     const entry=page.locator('.direct-brand-select[data-brand-id="'+b.id+'"]');
+     await entry.click();
+     const intro=brandDialog.locator('[data-brand-intro-id="'+b.id+'"]');
+     await intro.waitFor();
+     const labels=await intro.locator('.brand-key-grid .brand-fact strong').allTextContents();
+     assert.deepEqual(labels,['集團／收錄關係','品牌發源地','官方品牌定位','STR 房價級距']);
+     const facts=await intro.locator('.brand-fact').evaluateAll(facts=>Object.fromEntries(facts.map(el=>[el.querySelector('strong').textContent,el.querySelector('span').textContent])));
+     assert(facts['集團／收錄關係'].includes(g.name));
+     assert.equal(facts['品牌發源地'],b.countryCode?b.country:'待確認');
+     assert.equal(facts['品牌星等'],b.officialStarPositioning||'未確認統一星等');
+     assert.equal(facts['STR 房價級距'],b.chainScale?b.chainScale+(b.chainScaleAsOf?'（'+b.chainScaleAsOf+'）':''):b.recordKind==='operatingPlatform'?'不適用（營運平台）':'未獨立確認');
+     if(b.chainScaleScope&&b.chainScaleScope!=='品牌整體')assert.equal(facts['STR 適用範圍'],b.chainScaleScope);
+     if(!b.officialDevelopmentSegment&&!b.officialMarketSegment)assert.equal(facts['官方品牌定位'],b.recordKind==='operatingPlatform'?'不適用（營運平台）':'未確認官方定位');
+     if(name==='Aman'){
+       assert(facts['官方品牌定位'].includes('私密度假旅宿'));
+       assert(facts['市場級距參考'].includes('本站編輯分類'));
+     }
+     if(name==='Ruby')assert.equal(facts['首店所在地'],'奧地利');
+     assert.equal(await intro.locator('.brand-story p').textContent(),b.description);
+     assert.deepEqual(await intro.locator('.brand-section-title').allTextContents(),['品牌概覽','品牌故事','相關資訊','資料來源']);
+     assert(await intro.locator('.brand-source-section .brand-evidence a').count()>0);
+     assert(await brandDialog.locator('#guideDialogContent').evaluate(e=>e.scrollWidth<=e.clientWidth+2));
+     await overflow();
+     if(name==='Aman'||name==='Ritz-Carlton')await page.screenshot({path:'browser-results/'+(opts.isMobile?'mobile':'desktop')+'-facts-'+b.id+'.png',scale:'css'});
+     await closeGroup();
+     assert(await entry.evaluate(e=>e===document.activeElement));
+   }
+   await search.fill('');await page.locator('#groupView').click();
+   assert.equal(await page.locator('#brandResults .group-expand').count(),groups.length);
+   assert.deepEqual(errors,[]);
  });
  await check('loyalty navigation, tier details, search and comparison',async()=>{
    const today=new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Taipei'});

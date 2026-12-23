@@ -48,7 +48,40 @@ function brandLocation(b){
   if(first)return flag(b.debutCode)+esc((b.debutMultiple?'首批 · ':'首店 · ')+b.debutCountry);
   return flag(b.countryCode)+esc(b.countryCode?b.country:'發源地待確認');
 }
-function brandDetails(b,groupId){const m=brandMarket(b),tags=typeLabels(b);const line=(label,value)=>value?'<div class="brand-fact"><strong>'+esc(label)+'</strong><span>'+esc(value)+'</span></div>':'';return '<article class="brand-intro" data-brand-intro-id="'+esc(b.id)+'"><div class="brand-intro-title"><h2 class="brand-name">'+esc(b.name)+'</h2><span class="brand-country">'+brandLocation(b)+'</span></div><div class="brand-facts">'+line('品牌發源地',b.countryCode?b.country:'待確認')+line(b.debutMultiple?'首批據點':'首店所在地',b.debutCountry)+line('集團品牌分類',portfolioLabel(portfolioSegment(b,groupId),groupId)||'待確認')+line('官方品牌定位',officialPositionLabel(b.officialDevelopmentSegment))+line('品牌星等',b.officialStarPositioning||'未確認統一星等')+line('市場級距參考',b.recordKind==='operatingPlatform'?'不適用（營運平台）':marketLabel(b)+(b.officialMarketSegment?'（官方定位）':(m.key==='ultra'||b.editorialMarketTier)?'（本站編輯分類）':m.key==='other'&&m.basis.includes('跨級距')?'（跨級距）':m.basis==='STR品牌房價級距'?'（STR參考）':m.key!=='other'&&!b.chainScale?'（品牌定位）':''))+line('STR 房價級距',b.chainScale?b.chainScale+(b.chainScaleAsOf?'（'+b.chainScaleAsOf+'）':''):'未獨立確認')+line('STR 適用範圍',b.chainScaleScope==='品牌整體'?'':b.chainScaleScope)+(tags.length?'<div class="brand-type-tags">'+tags.map(t=>'<span class="brand-type-tag">'+esc(t)+'</span>').join('')+'</div>':'')+'</div><p>'+esc(b.description)+'</p>'+brandRelated(b.id)+'<div class="brand-evidence">'+sourceLink(b.officialSegmentSource||b.source||b.positioningSource,'品牌資料來源')+(b.officialDevelopmentSegmentSource&&b.officialDevelopmentSegmentSource!==(b.officialSegmentSource||b.source||b.positioningSource)?' '+sourceLink(b.officialDevelopmentSegmentSource,'官方定位來源'):'')+' '+sourceLink(b.heritageSource,'品牌沿革與背景')+(b.chainScaleSource?sourceLink(b.chainScaleSource,'STR 級距來源'):'')+'</div></article>'}
+function brandDetails(b,groupId){
+  const m=brandMarket(b),tags=typeLabels(b);
+  const owner=groups.find(g=>g.id===groupId);
+  const ownerLabel=owner?(owner.zh&&owner.zh!==owner.name?owner.zh+' · '+owner.name:owner.name):'待確認';
+  const platform=b.recordKind==='operatingPlatform';
+  const official=b.officialDevelopmentSegment?officialPositionLabel(b.officialDevelopmentSegment):
+    b.officialMarketSegment?officialPositionLabel(b.officialMarketSegment)+'（官方市場分類）':
+    platform?'不適用（營運平台）':'未確認官方定位';
+  const str=b.chainScale?b.chainScale+(b.chainScaleAsOf?'（'+b.chainScaleAsOf+'）':''):
+    platform?'不適用（營運平台）':'未獨立確認';
+  const market=platform?'不適用（營運平台）':marketLabel(b)+(b.officialMarketSegment?'（官方定位）':(m.key==='ultra'||b.editorialMarketTier)?'（本站編輯分類）':m.key==='other'&&m.basis.includes('跨級距')?'（跨級距）':m.basis==='STR品牌房價級距'?'（STR參考）':m.key!=='other'&&!b.chainScale?'（品牌定位）':'');
+  const line=(label,value,cls='',icon='')=>value?'<div class="brand-fact'+(cls?' '+cls:'')+'"><strong>'+esc(label)+'</strong><span>'+icon+esc(value)+'</span></div>':'';
+  const primary='<div class="brand-key-grid">'+
+    line('集團／收錄關係',ownerLabel,'brand-key-owner')+
+    line('品牌發源地',b.countryCode?b.country:'待確認','brand-key-origin',flag(b.countryCode))+
+    line('官方品牌定位',official,'brand-key-position')+
+    line('STR 房價級距',str,'brand-key-str')+'</div>';
+  const secondary='<div class="brand-secondary-facts">'+
+    line(b.debutMultiple?'首批據點':'首店所在地',b.debutCountry)+
+    line('集團品牌分類',portfolioLabel(portfolioSegment(b,groupId),groupId)||'待確認')+
+    line('品牌星等',b.officialStarPositioning||'未確認統一星等')+
+    line('市場級距參考',market)+
+    line('STR 適用範圍',b.chainScaleScope==='品牌整體'?'':b.chainScaleScope)+
+    (tags.length?'<div class="brand-type-tags">'+tags.map(t=>'<span class="brand-type-tag">'+esc(t)+'</span>').join('')+'</div>':'')+'</div>';
+  const sources=sourceLink(b.officialSegmentSource||b.source||b.positioningSource,'品牌資料來源')+
+    (b.officialDevelopmentSegmentSource&&b.officialDevelopmentSegmentSource!==(b.officialSegmentSource||b.source||b.positioningSource)?' '+sourceLink(b.officialDevelopmentSegmentSource,'官方定位來源'):'')+' '+
+    sourceLink(b.heritageSource,'品牌沿革與背景')+(b.chainScaleSource?sourceLink(b.chainScaleSource,'STR 級距來源'):'');
+  return '<article class="brand-intro" data-brand-intro-id="'+esc(b.id)+'"><div class="brand-intro-title"><h2 class="brand-name">'+esc(b.name)+'</h2></div>'+
+    '<div class="brand-facts"><h3 class="brand-section-title">品牌概覽</h3>'+primary+secondary+'</div>'+
+    '<div class="brand-story"><h3 class="brand-section-title">品牌故事</h3><p>'+esc(b.description)+'</p></div>'+
+    '<div class="brand-related-section"><h3 class="brand-section-title">相關資訊</h3>'+brandRelated(b.id)+'</div>'+
+    '<div class="brand-source-section"><h3 class="brand-section-title">資料來源</h3><div class="brand-evidence">'+sources+'</div></div></article>';
+}
+
 const portfolioLabels={"Cultural luxury":"文化奢華","Boutique hot spring resorts":"精品溫泉度假","Urban resort":"城市度假","Luxury villas":"奢華別墅","Hostel":"青年旅館","City hotels":"城市旅宿","Heritage resorts":"歷史建築度假旅宿","Serviced apartments":"酒店式公寓","City boutique hotels":"都會精品酒店","Hot spring resorts":"溫泉度假酒店","Design boutique hotels":"精品設計酒店","Smart social hotels":"智慧社交旅店","Luxury":"奢華品牌","Premium":"高級品牌","Select":"精選服務型品牌","Midscale":"中階品牌","Economy":"經濟型品牌","Longer Stays":"長住型品牌","Luxury & Lifestyle":"奢華與生活風格","Lifestyle":"生活風格品牌","Inclusive Collection":"全包式度假系列","Classics":"經典品牌","Essentials":"精選服務型品牌群","Suites":"套房及長住品牌群","Exclusive Partners":"獨家合作品牌","Okura Hotels & Resorts":"大倉飯店及度假村","Nikko Hotels International":"日航國際飯店","Hotel JAL City":"日航都市飯店","Classic Upper Upscale":"經典高階高端","Classic luxury":"經典奢華","Urban lifestyle":"都市生活風格","Business":"商務飯店","Resort":"度假飯店","Homestay":"民宿及別墅","Wellness":"健康養生","Experiential leisure":"體驗式度假","Boutique luxury":"精品奢華","Heritage retreats (distribution partner)":"歷史文化旅宿（分銷合作）","Full service":"完整服務型","Select service":"精選服務型","Named collection":"特色飯店精選系列","Upscale":"高端品牌","Contemporary resort":"當代度假飯店","Hotel residences":"酒店式公寓","Design-led lifestyle":"設計生活風格","Compact functional hotels":"精簡機能型飯店","Minimalist wellbeing":"簡約健康養生旅宿","Comfort and familiarity":"居家舒適型飯店","Banyan Tree brand extension":"悅榕庄延伸系列","Angsana brand extension":"悅椿延伸系列","Collection brand — hotels, lodges and reserves":"飯店、山林旅宿及保護區精選系列","Collections":"精選系列","Outdoor hospitality":"戶外旅宿","Outdoor Collection / sub-brand":"戶外旅宿子品牌","Luxurious getaways":"奢華旅宿","Locally inspired":"在地生活風格","Premium experiences":"高級住宿體驗","Curated collections":"精選住宿系列","Spacious suites":"寬敞套房","Elevated essentials":"優質基本住宿","Vacation membership":"度假會籍","Ultra Luxury":"頂級奢華","Luxury collection":"奢華精選系列","Transformative luxury":"奢華身心體驗","Luxury boutique hotels":"奢華精品飯店","Upper Upscale":"高階高端","Luxury resorts":"奢華度假村","Luxury resort":"奢華度假村","Luxury lifestyle":"奢華生活風格","Midscale / Upper Midscale":"中階至中高階","Upscale / Upper Upscale":"高端至高階高端","Lifestyle Midscale":"中階生活風格","Eco-conscious lifestyle":"永續生活風格","Premium lifestyle":"高級生活風格","Lifestyle hotel":"生活風格飯店","Boutique hotels":"精品飯店","Masterpiece hotels":"傑作飯店系列","Five-star":"五星級品牌定位","Premium business":"高級商務飯店","Luxury all-inclusive":"奢華全包式度假村","Family all-inclusive":"家庭全包式度假村","Adults-only all-inclusive":"成人限定全包式度假村","Nature-inspired lifestyle":"自然導向生活風格","Collection of distinctive properties":"特色旅宿精選系列","Playful lifestyle":"趣味生活風格","Luxury hotels":"奢華飯店","Luxury (Tokyo flagship)":"奢華（東京旗艦）","Upscale lifestyle / select-service":"高端生活風格／精選服務型","Understated luxury":"低調奢華","Curated hotel collection":"特色飯店精選系列","Cultural hospitality":"文化特色旅宿","Upscale lifestyle":"高端生活風格","Luxury ecotourism and conservation":"奢華生態旅遊及保育","Luxury lodges and camps":"奢華山林旅宿及營地","Luxury safari camps":"奢華自然探索營地","Grand boutique luxury":"精品奢華","Community-focused lifestyle":"社群導向生活風格","Private all-inclusive resorts":"私人全包式度假村","Heritage retreats":"歷史文化特色旅宿","Vineyard hotel collection":"葡萄園飯店精選系列","Upper-middle-class lodging-focused hotel / standard series":"中高階住宿主體型飯店／一般系列","PREMIER Series / premium class":"PREMIER 高級系列","High-class lodging-focused hotel":"高級住宿主體型飯店","Next-generation lifestyle hotel":"新世代生活風格飯店","Premium arts and lifestyle":"高級藝術生活風格","Hotels and self-catering apartments":"飯店及自助式公寓","Camping and glamping":"露營及豪華露營","Flagship brand":"旗艦品牌","Full-service hotel":"完整服務型飯店","Refined casual hotel":"精緻休閒型飯店","Smart functional hotel":"智慧機能型飯店","Modern functional hotel":"現代機能型飯店","Distinctive Brand / Boutique lifestyle":"特色精品生活風格","Members-only resort hotel program":"會員制度假飯店","TOKYU BRAND HOTELS":"東急品牌飯店","DISTINCTIVE SELECTION":"特色品牌系列","Hotel Condominium":"酒店式公寓","MEMBERSHIP-TYPE RESORT":"會員制度假村","Own-brand hotels and resorts":"自有飯店及度假村"};
 function portfolioLabel(key,groupId){if(groupId==="LHI-GRP-00012"&&key==="Essentials")return "基本住宿品牌群";return portfolioLabels[key]||key;}
 function portfolioSegment(b,groupId){
@@ -224,7 +257,7 @@ function showBrand(b){
   rememberDisclosures();
   groupScroll=guideContent.scrollTop;lastBrand=b.id;
   setGuideHeader('品牌介紹 · '+b.name,true);
-  guideContent.innerHTML='<p class="brand-owner-label">'+esc(activeGroup.zh||activeGroup.name)+'</p>'+brandDetails(b,activeGroup.id);
+  guideContent.innerHTML=brandDetails(b,activeGroup.id);
   if(!guideDialog.open)guideDialog.showModal();
   guideContent.scrollTop=0;
   guideBack.focus({preventScroll:true});

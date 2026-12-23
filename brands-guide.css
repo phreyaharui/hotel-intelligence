@@ -130,3 +130,28 @@ body:has(.guide-dialog[open]){overflow:hidden}
  .direct-brand-name{font-size:20px}
  .direct-brand-market{margin-top:4px}
 }
+
+/* Key facts, supporting classifications and editorial story have distinct visual levels. */
+.brand-intro-title{padding-bottom:6px;border-bottom:0}
+.brand-intro .brand-facts{display:block;margin:8px 0 0}
+.brand-section-title{font:650 14px/1.45 var(--sans);letter-spacing:.04em;color:var(--pine,#163c35);margin:0 0 9px}
+.brand-key-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:#d9e4d9;border:1px solid #d9e4d9;border-radius:10px;overflow:hidden}
+.brand-key-grid .brand-fact{display:flex;flex-direction:column;gap:5px;background:#edf3eb;padding:13px 15px;min-width:0;overflow-wrap:anywhere}
+.brand-key-grid .brand-fact strong{font-size:12px;font-weight:550;color:#4f6c60}
+.brand-key-grid .brand-fact>span{font-size:16px;font-weight:650;color:#163c35;line-height:1.45;min-width:0;overflow-wrap:anywhere}
+.brand-key-origin>span{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.brand-key-origin img{width:21px;height:auto;flex:none}
+.brand-secondary-facts{display:grid;gap:0;margin-top:12px}
+.brand-secondary-facts .brand-fact{padding:8px 0;border-bottom:1px solid #e4e8df;line-height:1.6}
+.brand-secondary-facts .brand-type-tags{margin:10px 0 0}
+.brand-story,.brand-related-section,.brand-source-section{margin-top:20px;padding-top:14px;border-top:1px solid var(--rule)}
+.brand-story p{font-size:15px;line-height:1.8;color:#344f45;margin:0}
+.brand-related-section .related-links{margin:0}
+.brand-source-section .brand-evidence{margin:0;padding-bottom:0;gap:7px 14px}
+@media(max-width:600px){
+ .brand-key-grid .brand-fact{padding:11px 10px;gap:5px}
+ .brand-key-grid .brand-fact>span{font-size:14px}
+ .brand-key-grid .brand-fact strong{font-size:12px}
+ .brand-secondary-facts .brand-fact{font-size:13px;padding:7px 0}
+ .brand-story,.brand-related-section,.brand-source-section{margin-top:16px;padding-top:12px}
+}

@@ -2,7 +2,7 @@ name: Browser acceptance
 on:
   workflow_dispatch:
   push:
-    branches: [main, review/site-security-20261220, review/owner-continuity-20261217, review/luxury-openings-20261217, review/hotel-memberships-20261221, review/dot-crosslinks-20261222, review/dot-card-collection-20261222, review/dot-home-updates-20261222, review/dot-ui-20261222, review/dot-split-20261222, review/dot-modal-20261223, review/dot-history-20261223, review/dot-brandmodal-20261223, review/dot-loyaltymodal-20261223, review/dot-branddual-20261223]
+    branches: [main, review/site-security-20261220, review/owner-continuity-20261217, review/luxury-openings-20261217, review/hotel-memberships-20261221, review/dot-crosslinks-20261222, review/dot-card-collection-20261222, review/dot-home-updates-20261222, review/dot-ui-20261222, review/dot-split-20261222, review/dot-modal-20261223, review/dot-history-20261223, review/dot-brandmodal-20261223, review/dot-loyaltymodal-20261223, review/dot-branddual-20261223, review/dot-brandfacts-20261223]
     paths:
       - '.github/workflows/browser-acceptance.yml'
       - 'scripts/browser-smoke.mjs'
