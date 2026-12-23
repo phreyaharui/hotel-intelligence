@@ -13,6 +13,7 @@ node --check memberships.js
 node scripts/validate-memberships.mjs
 node --check legacy-guide.js
 node scripts/validate-data.mjs
+node scripts/validate-hotel-history.mjs
 node scripts/test-review.cjs
 node scripts/test-review-items.cjs
 node scripts/review.cjs check

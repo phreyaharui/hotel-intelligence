@@ -557,3 +557,26 @@ body:has(.hotel-dialog[open]){overflow:hidden}
  .hotel-dialog-content .hotel-card .name h3,.hotel-dialog-content .hotel-card .name .local{font-size:22px}
  .hotel-dialog-content .hotel-card .name .local+h3{font-size:15px}
 }
+
+/* Source-backed property milestones, separate from tracker metadata. */
+.hotel-history { margin: 1rem 0; padding: .8rem 0; border-top: 1px solid #d7ded6; border-bottom: 1px solid #d7ded6; }
+.hotel-history > summary { cursor: pointer; display: flex; align-items: center; gap: .45rem; color: #153f37; font-weight: 650; list-style: none; }
+.hotel-history > summary::-webkit-details-marker { display: none; }
+.hotel-history > summary::before { content: '+'; color: #316c57; font-size: 1.1em; font-weight: 500; }
+.hotel-history[open] > summary::before { content: '−'; }
+.hotel-history > summary > span { margin-left: auto; font-size: .82em; font-weight: 400; color: #527065; }
+.hotel-history-hint { color: #52655a; font-size: .85em; line-height: 1.55; margin: .75rem 0; }
+.hotel-history ol { list-style: none; margin: .35rem 0 0 .3rem; padding: 0 0 0 1.05rem; border-left: 1px solid #c9d9cc; }
+.hotel-history li { position: relative; padding: .2rem 0 .95rem; overflow-wrap: anywhere; }
+.hotel-history li:last-child { padding-bottom: .1rem; }
+.hotel-history li::before { position: absolute; content: ''; left: -1.34rem; top: .48rem; width: .5rem; height: .5rem; border-radius: 50%; background: #3c7660; box-shadow: 0 0 0 3px #fff; }
+.hotel-history .hotel-event-meta { display: flex; flex-wrap: wrap; gap: .3rem .6rem; align-items: baseline; color: #315b4d; font-size: .84em; font-weight: 600; }
+.hotel-event-type { color: #52665a; font-weight: 500; }
+.hotel-history li p { margin: .25rem 0; line-height: 1.55; font-size: .94em; color: #263e34; }
+.hotel-history .hotel-event-source { display: inline-block; font-size: .79em; color: #316c57; text-decoration: underline; text-underline-offset: .15em; }
+.card-actions .hotel-detail .hotel-history > summary { width: 100%; min-height: 44px; padding: .15rem 0; font-size: 14px; color: #153f37; }
+.card-actions .hotel-detail .hotel-history > summary::before { content: '+'; font-size: 1.1em; }
+.card-actions .hotel-detail .hotel-history[open] > summary::before { content: '−'; }
+
+.hotel-dialog-content .hotel-history,.split-expanded .hotel-history{margin:.9rem 0}
+.hotel-history summary:focus-visible{outline:2px solid var(--green);outline-offset:3px}

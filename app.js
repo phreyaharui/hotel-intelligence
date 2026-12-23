@@ -1,7 +1,7 @@
 const $=id=>document.getElementById(id), groups=[{"key":"taiwan","label":"台灣","count":17,"official":16},{"key":"japan","label":"日本","count":41,"official":41},{"key":"korea","label":"韓國","count":9,"official":8},{"key":"asia","label":"其他亞洲","count":124,"official":124},{"key":"europe","label":"歐洲","count":123,"official":123},{"key":"mea","label":"中東與非洲","count":106,"official":105},{"key":"americas","label":"美洲","count":107,"official":105},{"key":"oceania","label":"大洋洲","count":29,"official":29}], cache=new Map();
 let records=[],shown=[],fav=[],page=1,bookState='',ready=false;
 let visibleRows=[],splitHotel='';
-let linkedBrand=null,linkIndex=null;
+let linkedBrand=null,linkIndex=null,hotelTimeline=Object.create(null);
 const version=document.querySelector('script[src^="app.js"]')?.getAttribute('src')?.split('v=')[1]||'1';
 const pageSize=24;
 const states={all:'全部',open:'已開放',closed:'尚未開放',pending:'待確認',none:'開幕追蹤中'};
@@ -79,6 +79,22 @@ function stayFacts(b){
   const limit=b.noRoomsBefore?'<p class="book-limit">IHG 顯示 '+esc(bookDate(b.noRoomsBefore))+' 前無房</p>':'';
   return (facts.length?'<dl class="book-facts">'+facts.join('')+'</dl>':'')+limit;
 }
+// Curated hotel milestones are distinct from this website's own update dates.
+function actualHotelHistory(o){
+  const record=Object.hasOwn(hotelTimeline,o.row[0])?hotelTimeline[o.row[0]]:null;
+  if(!record||!Array.isArray(record.events)||!record.events.length)return '';
+  const entries=record.events.map(e=>{
+    const date=e.date?String(e.date).replace(/-(Q[1-4])$/,(_,q)=>' 年第 '+q.slice(1)+' 季').replaceAll('-','.'):
+      '目前資訊'+(e.observed?' · '+bookDate(e.observed):'');
+    const dateMarkup=e.date&&/^\d{4}(?:-\d{2}(?:-\d{2})?)?$/.test(e.date)?
+      '<time datetime="'+esc(e.date)+'">'+esc(date)+'</time>':'<span>'+esc(date)+'</span>';
+    return '<li><div class="hotel-event-meta">'+dateMarkup+'<span class="hotel-event-type">'+esc(e.type)+'</span></div>'+
+      '<p>'+esc(e.summary)+'</p>'+sourceLink(e.source,'資料來源','hotel-event-source')+'</li>';
+  }).join('');
+  return '<details class="hotel-history"><summary>飯店實際沿革 <span>'+record.events.length+' 筆</span></summary>'+
+    '<div class="hotel-history-content"><p class="hotel-history-hint">公告及事件日期依來源記錄；預計開幕日期不代表已開幕。未註公告日期的資訊另標為目前資訊。</p>'+
+    '<ol>'+entries+'</ol></div></details>';
+}
 function hotelDetails(o,full=false){
   const r=o.row,b=o.booking;
   const info=(key,value)=>value?'<div class="fact"><b>'+key+'</b><p>'+esc(value)+'</p></div>':'';
@@ -91,6 +107,7 @@ function hotelDetails(o,full=false){
     (!b?info('訂房資訊',o.bookingStatus):'')+
     info(b?.status==='open'?'預訂條件':'訂房洽詢',terms)+info('Formerly',o.formerName)+info('原開發案',o.originalDevelopment)+
     info('飯店聯盟',[o.alliance,o.allianceCollection].filter(Boolean).join(' · '))+info('品牌背景',o.profile)+
+    actualHotelHistory(o)+
     '<div class="fact related-guides" data-hotel-brand="'+esc(r[3])+'" hidden></div>'+
     '<div class="fact"><b>資料來源</b><div class="sources">'+sources+'</div></div>'+
     '<div class="dates">'+dates+'</div></div>'+'</div>';
@@ -513,7 +530,8 @@ async function refresh(){
   $('count').textContent='載入中…';
   $('results').replaceChildren();
   try{
-    const lists=await Promise.all(groups.map(g=>load(g.key)));
+    const [lists,timeline]=await Promise.all([Promise.all(groups.map(g=>load(g.key))),load('hotel-history').catch(()=>null)]);
+    hotelTimeline=timeline&&typeof timeline==='object'&&!Array.isArray(timeline)?timeline:Object.create(null);
     records=lists.flatMap((rows,i)=>rows.filter(o=>!o.outOfScope).map(o=>({...o,market:groups[i].key})));
     restoreRenamedFavorites(records);
     if(new URLSearchParams(location.search).has('brandId')){try{linkIndex=(await HotelLinks.load()).index}catch{}}

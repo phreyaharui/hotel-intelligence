@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {mkdirSync,readFileSync} from 'node:fs';
 const base=process.argv.includes('--local')?'http://127.0.0.1:8765/':'https://phreyaharui.github.io/hotel-intelligence/';
 const regions=['taiwan','japan','korea','asia','europe','mea','americas','oceania'];
+const histories=JSON.parse(readFileSync('data/hotel-history.json','utf8'));
 const data=regions.flatMap(k=>JSON.parse(readFileSync('data/'+k+'.json','utf8'))).filter(h=>!h.outOfScope);
 const brandData=JSON.parse(readFileSync('data/brands.json','utf8'));
 mkdirSync('browser-results',{recursive:true});
@@ -93,6 +94,36 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    if(name==='desktop'){await page.keyboard.press('Escape');await dialog.waitFor({state:'hidden'});}else await closeHotel();
    assert(await card.locator('.detail-trigger').evaluate(el=>el===document.activeElement));
    await card.locator('.star').click();assert(!await dialog.isVisible());await card.locator('.star').click();
+   await page.locator('#resetFilters').click();await expectIdle();
+ });
+ await check('source-backed hotel milestones in modal and desktop split',async()=>{
+   await page.locator('#resetFilters').click();await expectIdle();
+   const q=page.locator('#q');
+   for(const [query,key] of [['Farglory Hotel Hualien','Farglory Hotel Hualien, Vignette Collection'],['Elounda Hills','1 Hotel & Homes Elounda Hills']]){
+     await q.fill(query);await expectCount(1);
+     await openHotel();
+     const timeline=dialog.locator('.hotel-history');
+     assert(await timeline.isVisible());
+     assert(!(await timeline.evaluate(el=>el.open)));
+     await timeline.locator('summary').click();
+     assert(await timeline.evaluate(el=>el.open));
+     assert.equal(await timeline.locator('li').count(),histories[key].events.length);
+     const links=await timeline.locator('.hotel-event-source').evaluateAll(els=>els.map(el=>el.href));
+     assert.deepEqual(links,histories[key].events.map(e=>new URL(e.source).href));
+     assert((await timeline.innerText()).includes(key.startsWith('Farglory')?'2002':'2030'));
+     assert(await timeline.locator('.hotel-history-hint').isVisible());
+     await overflow();
+     await timeline.locator('summary').scrollIntoViewIfNeeded();
+     await page.screenshot({path:'browser-results/'+name+(key.startsWith('Farglory')?'-farglory':'-elounda')+'-history.png',scale:'css'});
+     await closeHotel();
+   }
+   if(name==='desktop'){
+     await page.locator('#resultLine [data-layout=split]').click();
+     const panel=page.locator('#splitDetail');const h=panel.locator('.hotel-history');
+     assert(await h.isVisible());await h.locator('summary').click();
+     assert.equal(await h.locator('li').count(),histories['1 Hotel & Homes Elounda Hills'].events.length);
+     await overflow();await page.locator('#resultLine [data-layout=cards]').click();
+   }
    await page.locator('#resetFilters').click();await expectIdle();
  });
  await check('compact rows, quick controls and individual filters',async()=>{
