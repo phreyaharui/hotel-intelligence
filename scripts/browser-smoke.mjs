@@ -569,9 +569,29 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    }
    const accor=page.locator('.group-expand').filter({has:page.locator('.group-name',{hasText:/^Accor$/})});
    await openGroup(accor);
+   const odd=await brandDialog.locator('.brand-choice-grid').evaluateAll(grids=>grids.filter(g=>g.children.length%2===1).map(g=>{
+     const last=g.lastElementChild,rect=last.getBoundingClientRect(),grid=g.getBoundingClientRect(),pseudo=getComputedStyle(g,'::after');
+     return {content:pseudo.content,background:pseudo.backgroundColor,ratio:rect.width/grid.width};
+   }));
+   assert(odd.length>0,'Accor includes odd portfolios');
+   for(const slot of odd){
+     if(name==='desktop'){
+       assert.equal(slot.content,'""');assert.equal(slot.background,'rgb(255, 255, 255)');assert(slot.ratio>.45&&slot.ratio<.55,'Odd brand stays in the left column');
+     }else{
+       assert(['none','normal'].includes(slot.content),'No mobile placeholder');assert(slot.ratio>.95,'Mobile remains single-column without a placeholder');
+     }
+   }
    await brandDialog.locator('[data-guide-tab=about]').click();
    const group=brandData.groups.find(g=>g.name==='Accor');
    assert.equal(await brandDialog.locator('.group-story .guide-group-description').textContent(),group.description);
+   const layout=await brandDialog.locator('.group-story').evaluate(story=>{
+     const heading=story.querySelector('h3').getBoundingClientRect(),body=story.querySelector('.guide-group-description').getBoundingClientRect(),kicker=story.querySelector('.group-section-kicker').getBoundingClientRect();
+     return {display:getComputedStyle(story).display,bodyWidth:body.width,cardWidth:story.clientWidth,headingLeft:heading.left,bodyLeft:body.left,headingTop:heading.top,kickerBottom:kicker.bottom,bodyTop:body.top,headingBottom:heading.bottom};
+   });
+   assert.equal(layout.display,'block','Group story must not inherit global section grid');
+   assert(layout.bodyWidth>=layout.cardWidth-52,'Story uses the full readable card width');
+   assert(Math.abs(layout.headingLeft-layout.bodyLeft)<=2&&layout.headingTop>=layout.kickerBottom-1&&layout.bodyTop>=layout.headingBottom-1,'Story kicker, heading and narrative stack in one column');
+   assert.equal(await brandDialog.locator('.group-source').evaluate(el=>getComputedStyle(el).display),'block','Official sources stack below heading');
    assert(await brandDialog.locator('.group-source a[href^="https://"]').first().isVisible());
    assert.deepEqual(await brandDialog.locator('.guide-group-stats strong').allTextContents(),[String(group.brands.length),String(group.history.length)]);
    await page.screenshot({path:'browser-results/'+name+'-group-about.png',scale:'css'});
