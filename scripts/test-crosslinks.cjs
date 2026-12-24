@@ -14,9 +14,14 @@ for(const b of index.byId.values())if(b.groupId===nuo.groupId&&b.id!==nuo.id)
 const sani=index.byId.get('LHI-BRD-00403'),ikos=index.exact('Ikos Resorts');
 assert(index.plansFor(sani,plans).some(p=>p.id==='sani-rewards'));
 assert(!index.plansFor(ikos,plans).some(p=>p.id==='sani-rewards'));
-for(const [name,plan] of [['礁溪寒沐酒店 MU JIAO XI HOTEL','humble-life'],['寒居酒店 Humble Boutique Hotel','humble-life'],['漢來大飯店 Grand Hilai','hilai-hs'],['Rocco Forte Hotels','rocco-forte-friends'],['COMO Metropolitan','como-club']])
+for(const [name,plan] of [['礁溪寒沐酒店 MU JIAO XI HOTEL','humble-life'],['寒居酒店 Humble Boutique Hotel','humble-life'],['Rocco Forte Hotels','rocco-forte-friends'],['COMO Metropolitan','como-club']])
  assert(index.plansFor(index.exact(name),plans).some(p=>p.id===plan),name+' '+plan);
 
+// Removed comparables do not delete a hotel brand or marketing alliance.
+assert(index.exact('漢來大飯店 Grand Hilai'),'Grand Hilai brand remains');
+assert(!index.plansFor(index.exact('漢來大飯店 Grand Hilai'),plans).some(p=>p.id==='hilai-hs'));
+assert(data.alliances.some(a=>a.name==='Relais & Châteaux'),'Relais & Châteaux alliance remains');
+assert(!plans.some(p=>['hilai-hs','hotelday','relais'].includes(p.id)));
 assert.equal(index.exact('The Ritz-Carlton').id,'LHI-BRD-00066');
 assert.equal(index.exact('Emblems').id,'LHI-BRD-00027');
 assert.equal(index.exact('品牌待公布'),null);

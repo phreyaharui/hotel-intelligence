@@ -326,3 +326,31 @@ footer{line-height:1.7}
  .history-content{padding:12px;font-size:14px}
  .history-sources{gap:6px 10px}
 }
+
+
+/* Legible native-width card lettering. Small list/comparison thumbnails are
+   artwork only: their full programme and selected tier are real UI text. */
+.current-tier{display:none}
+#list:not(.gallery) .current-tier{display:block;font:600 15px/1.5 var(--sans);color:var(--pine);margin-top:5px;overflow-wrap:anywhere}
+#list:not(.gallery) .pass [data-card-label],#picks .pass [data-card-label]{display:none}
+#list.gallery .name,.loyalty-dialog-heading span,.owner,.matched{overflow-wrap:anywhere}
+.loyalty-dialog-heading{flex:1;min-width:0}
+#loyaltyDialogTitle{line-height:1.35}
+.tier-choice{font-size:15px;align-items:center;min-width:0}
+.tier-choice-label{min-width:0;overflow-wrap:anywhere;line-height:1.45}
+#picks .select-wrap{position:relative;display:flex;min-width:0}
+#picks .select-wrap select{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;padding:0;max-width:none}
+#picks .selected-text{display:flex;align-items:flex-start;text-align:start;width:100%;justify-content:space-between;pointer-events:none;gap:6px;min-height:44px;padding:10px 9px;border:1px solid #c9d4cb;border-radius:6px;line-height:1.4;overflow-wrap:anywhere;background:white;font-size:15px;letter-spacing:normal}
+#picks .selected-text::after{align-self:center;content:"";width:6px;height:6px;flex:none;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg)}
+#picks .select-wrap select:focus-visible+.selected-text{outline:3px solid #98783c;outline-offset:1px}
+#picks .picked{min-width:0;overflow-wrap:anywhere}
+@media(max-width:680px){
+ .loyalty-dialog .tier-choice{font-size:15px;padding:9px;min-height:46px;align-items:center}
+ .loyalty-dialog .loyalty-art{width:min(100%,340px)}
+ #picks .picked{font-size:14px}
+}
+@media(max-width:355px){
+ .loyalty-dialog .tier-switches{grid-template-columns:minmax(0,1fr)}
+ #picks .selected-text{font-size:15px;padding-inline:6px}
+ .membership .presentation p{overflow-wrap:anywhere}
+}

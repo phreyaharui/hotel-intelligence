@@ -3,7 +3,7 @@
   const $ = id => document.getElementById(id);
   // East Asian titles and card engravings must use the same bundled sans font
   // as the rest of the Chinese UI, rather than a platform serif fallback.
-  const hasEastAsian = value => /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}]/u.test(value);
+  const hasEastAsian = value => /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}\u3000-\u303f\uff00-\uffef]/u.test(value);
   const cardSans = '"Hotel TC", "Noto Sans TC", "Noto Sans CJK TC", "Microsoft JhengHei", "PingFang TC", system-ui, sans-serif';
   const columns = {requirement:'會籍門檻',earn:'點數與回饋',breakfast:'早餐',lounge:'行政酒廊',upgrade:'客房升等',checkout:'延遲退房'};
   const normalize = value => value.normalize('NFKD').replace(/[\p{M}\p{P}\p{Z}\s]/gu,'').toLowerCase().replaceAll('臺','台');
@@ -840,6 +840,78 @@
     const base=tone?mix(tone[1],shadow,.08):mix(shadow,'52695f',.11*(1-rank));
     return {pigment,base,assignment};
   }
+  // Use the fonts' native glyph metrics. Wrap whole words and East Asian
+  // text at sensible boundaries before reducing point size; never apply SVG
+  // textLength/lengthAdjust, horizontal transforms, or condensed glyphs.
+  const measureCard=document.createElement('canvas').getContext('2d');
+  function fitCardType(txt,options) {
+    const family=hasEastAsian(txt)?cardSans:options.serif?'Georgia, Times New Roman, serif':'Arial, Helvetica Neue, sans-serif';
+    const chars=[...txt],cuts=[];
+    for(let i=1;i<chars.length;i++){
+      const before=chars[i-1],after=chars[i];
+      if(/\s/u.test(before)&&!/\s/u.test(after)||
+        /[a-z]/.test(before)&&/[A-Z]/.test(after)||
+        /^[（(／\/–—]$/u.test(after)&&!/^[（(]$/u.test(before)||
+        (hasEastAsian(before)||hasEastAsian(after))&&!/^[，。、；：）】！？]$/u.test(after)&&!/^[（【]$/u.test(before))cuts.push(i);
+    }
+    const measure=(part,size)=>{
+      const line=part.trim();
+      if(measureCard){
+        measureCard.font=options.weight+' '+size+'px '+family;
+        // Leave a small margin for real outline overhang and SVG tracking.
+        return measureCard.measureText(line).width+[...line].length*options.spacing+4;
+      }
+      return [...line].reduce((n,c)=>n+(hasEastAsian(c)||/[\u3000-\u303f\uff00-\uffef]/u.test(c)?size:/[MW]/.test(c)?size*.96:/[ilI .]/.test(c)?size*.38:size*.70)+options.spacing,4);
+    };
+    const split=(i)=>[chars.slice(0,i).join(''),chars.slice(i).join('')];
+    const two=(size,positions)=>{
+      const fit=positions.map(split).filter(lines=>lines.every(line=>line.trim()&&measure(line,size)<=options.max));
+      fit.sort((a,b)=>Math.abs(measure(a[0],size)-measure(a[1],size))-Math.abs(measure(b[0],size)-measure(b[1],size)));
+      return fit[0];
+    };
+    for(let size=options.size;size>=options.min;size--){
+      if(measure(txt,size)<=options.max)return {...options,size,lines:[txt],family};
+      const lines=two(size,cuts);
+      if(lines)return {...options,size,lines,family};
+    }
+    // A very long tier can use three intact words at the readability floor,
+    // with its redundant caption omitted. Prefer that to breaking an English
+    // word in two just to fit the usual two-line card space.
+    const three=(positions)=>{
+      const fits=[];
+      for(const a of positions)for(const b of positions){
+        if(b<=a)continue;
+        const lines=[chars.slice(0,a).join(''),chars.slice(a,b).join(''),chars.slice(b).join('')];
+        if(lines.every(line=>line.trim()&&measure(line,options.min)<=options.max))fits.push(lines);
+      }
+      fits.sort((a,b)=>{
+        const spread=lines=>Math.max(...lines.map(x=>measure(x,options.min)))-Math.min(...lines.map(x=>measure(x,options.min)));
+        return spread(a)-spread(b);
+      });
+      return fits[0];
+    };
+    if(options.role==='tier'){
+      const wholeWords=three(cuts);
+      if(wholeWords)return {...options,size:options.min,lines:wholeWords,family};
+    }
+    // Single tokens with no useful break, e.g. a future programme name,
+    // still keep native glyph proportions rather than condensed lettering.
+    const every=chars.slice(1).map((_,i)=>i+1);
+    const lines=two(options.min,every);
+    if(lines)return {...options,size:options.min,lines,family};
+    if(options.role==='tier'){
+      const wrapped=three(every);
+      if(wrapped)return {...options,size:options.min,lines:wrapped,family};
+    }
+    // Long future brand names are carried in full immediately below the artwork;
+    // use the shortest natural-width size needed for this exceptional label.
+    for(let size=options.min-1;size>10;size--){
+      if(measure(txt,size)<=options.max)return {...options,size,lines:[txt],family};
+      const lines=two(size,cuts);
+      if(lines)return {...options,size,lines,family};
+    }
+    return {...options,size:12,lines:[txt],family};
+  }
   function pass(p,index=p.featured) {
     const icon=box('span','pass pass-'+p.id);
     icon.setAttribute('aria-hidden','true');
@@ -877,27 +949,44 @@
     svgNode('rect',{x:13.2,y:13.2,width:453.6,height:273.6,rx:9,fill:'none',stroke:'#'+foil,'stroke-opacity':.43,'stroke-width':.85},svg);
     svgNode('path',{d:'M19 42V26Q19 19 26 19H42 M438 19H454Q461 19 461 26V42 M19 258V274Q19 281 26 281H42 M438 281H454Q461 281 461 274V258',
       fill:'none',stroke:metal,'stroke-width':1.2,'stroke-linecap':'round',opacity:.95},svg);
-    function textLine(txt,y,size,spacing,serif,weight,color,max){
-      const el=svgNode('text',{x:34,y,fill:color,'font-family':hasEastAsian(txt)?cardSans:serif?'Georgia, Times New Roman, serif':'Arial, Helvetica Neue, sans-serif','font-size':size,'letter-spacing':spacing,'font-weight':weight},svg);
-      el.textContent=txt;
-      // Prevent long English and Chinese labels from entering the engraved motif.
-      const approx=[...txt].reduce((n,c)=>n+((hasEastAsian(c)||/[\u3000-\u303f\uff00-\uffef]/u.test(c))?size:(/[MW]/.test(c)?size*.83:/[ilI .]/.test(c)?size*.3:size*.56))+spacing,0);
-      if(max&&approx>max){el.setAttribute('textLength',max);el.setAttribute('lengthAdjust','spacingAndGlyphs')}
+    function cardText(txt,style,baseline) {
+      const {size,lines,family,spacing,weight,color,role}=style;
+      const el=svgNode('text',{x:34,y:baseline,fill:color,'font-family':family,'font-size':size,'letter-spacing':spacing,
+        'font-weight':weight,'data-card-label':role,'data-line-count':lines.length},svg);
+      if(lines.length===1)el.textContent=txt;
+      else {
+        // Preserve the complete original string for textContent and assistive checks.
+        lines.forEach((line,i)=>{
+          const span=svgNode('tspan',{x:34,y:baseline-(lines.length-1-i)*Math.round(size*1.13)},el);
+          span.textContent=line;
+        });
+      }
       return el;
     }
-    const markSize=mark.length>16?24:mark.length>11?28:type===2?36:30;
-    const isChinese=/[\u3000-\u9fff]/u.test(mark);
-    textLine(mark,71,markSize,type===2?.05:1.2,type===2||isChinese,600,'#fffaf1',204);
-    textLine(sub,96,sub.length>18?11:13,sub.length>18?.8:2.15,false,500,'#'+foil,199);
-    svgNode('line',{x1:34,y1:125,x2:182,y2:125,stroke:metal,'stroke-width':.8,opacity:.8},svg);
-    svgNode('path',{d:'M34 125l3 -3 3 3 -3 3Z',fill:'#'+foil,stroke:'none',opacity:.82},svg);
-    textLine('MEMBERSHIP',205,10,2.5,false,500,'#'+foil);
+    const markFace=type===2?36:32;
+    let title=fitCardType(mark,{max:204,size:markFace,min:28,weight:600,serif:type===2,spacing:type===2?.05:.8,color:'#fffaf1',role:'brand'});
+    // Letter-spaced brand subtitles are set using actual tracking, not inserted
+    // spaces that force narrow or distorted letters when the card is reduced.
+    const cleanSub=sub.split(/ {2,}/).map(word=>/^(?:[A-Z] ){2,}[A-Z]$/.test(word)?word.replaceAll(' ',''):word).join(' ');
+    const subTitle=fitCardType(cleanSub,{max:204,size:16,min:13,weight:500,serif:false,spacing:.85,color:'#'+foil,role:'subtitle'});
+    // Stack title/subtitle naturally. The divider follows the two-line header
+    // rather than forcing the lettering into an immovable single-line slot.
+    if(title.lines.length>1&&subTitle.lines.length>1&&title.size>32)title=fitCardType(mark,{...title,size:32,min:28});
+    const titleBase=Math.round(26+title.size*.9)+(title.lines.length-1)*Math.round(title.size*1.13);
+    const subBase=titleBase+subTitle.size+7+(subTitle.lines.length-1)*Math.round(subTitle.size*1.13);
+    const divider=Math.max(125,subBase+10);
+    cardText(mark,title,titleBase);
+    cardText(cleanSub,subTitle,subBase);
+    svgNode('line',{x1:34,y1:divider,x2:182,y2:divider,stroke:metal,'stroke-width':.8,opacity:.8},svg);
+    svgNode('path',{d:'M34 '+divider+'l3 -3 3 3 -3 3Z',fill:'#'+foil,stroke:'none',opacity:.82},svg);
+    const tier=fitCardType(level,{max:207,size:38,min:30,weight:400,serif:true,spacing:.05,color:'#fffdf5',role:'tier'});
+    const tierBase=246, tierTop=tierBase-(tier.lines.length-1)*Math.round(tier.size*1.13)-tier.size;
+    if(tier.lines.length<3)cardText('MEMBERSHIP',fitCardType('MEMBERSHIP',{max:207,size:13,min:13,weight:500,serif:false,spacing:1.15,color:'#'+foil,role:'caption'}),Math.min(196,tierTop-7));
     const n=p.tiers.length;
     for(let j=0;j<n;j++){
       svgNode('rect',{x:34+j*13,y:264,width:8,height:2.3,rx:1.1,fill:j<=index?'#'+foil:'none',stroke:'#'+foil,'stroke-opacity':j<=index?.9:.4,'stroke-width':.55},svg);
     }
-    const levelSize=level.length>18?24:level.length>12?29:38;
-    textLine(level,246,levelSize,.05,true,400,'#fffdf5',202);
+    cardText(level,tier,tierBase);
     return icon;
   }
   function selector(label, options, value, change) {
@@ -1007,6 +1096,7 @@
         cards.get(p.id).manual=i;
         choose(i);
       });
+      button.replaceChildren(box('span','tier-choice-label',tier.name));
       button.dataset.index=i;
       button.setAttribute('aria-pressed','false');
       const swatch=svgNode('svg',{viewBox:'0 0 16 16',width:16,height:16,'aria-hidden':'true',focusable:'false'},null);
@@ -1074,6 +1164,7 @@
     if(card.head.dataset.tier===String(i))return;
     card.head.firstElementChild.replaceWith(pass(p,i));
     card.head.dataset.tier=i;
+    card.head.querySelector('.current-tier').textContent=p.tiers[i].name;
     card.head.setAttribute('aria-label',p.name+' · '+p.owner+' · '+p.tiers[i].name+' · 會籍權益');
   }
   function makeCard(p) {
@@ -1084,7 +1175,7 @@
     head.setAttribute('aria-haspopup','dialog');
     head.setAttribute('aria-controls','loyaltyDialog');
     const label=box('span','plan-label');
-    label.append(box('span',hasEastAsian(p.name)?'name':'name loyalty-latin',p.name),box('span','owner',p.owner));
+    label.append(box('span',hasEastAsian(p.name)?'name':'name loyalty-latin',p.name),box('span','owner',p.owner),box('span','current-tier'));
     const brief=box('span','brief',p.summary);
     const kind=box('span','plan-meta');
     kind.append(box('span','type',p.kind),box('span','tier-count',p.tiers.length>1?p.tiers.length+' 個等級':'單一會籍'));
@@ -1265,6 +1356,10 @@
       if(!r.ok)throw Error('membership data');
       plans=currentPlans(await r.json());
       if(!Array.isArray(plans)||!plans.length)throw Error('membership format');
+      // Measure mixed-script labels only after the bundled Chinese card font
+      // has loaded, so fallback metrics cannot give a too-narrow first layout.
+      const cardGlyphs=plans.flatMap(p=>[p.name,...(editions[p.id]||[]).slice(0,2),...p.tiers.map(t=>t.name)]).join(' ');
+      if(document.fonts)await Promise.all([400,600].map(w=>document.fonts.load(w+' 36px "Hotel TC"',cardGlyphs).catch(()=>[])));
       const date=plans.map(p=>p.checked).sort().at(-1);
       $('lastUpdated').textContent='Last updated · '+date.replaceAll('-','.');
       $('list').replaceChildren(...plans.map(makeCard));

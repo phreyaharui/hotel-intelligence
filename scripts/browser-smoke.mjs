@@ -794,6 +794,11 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await page.locator('#list .program').first().waitFor();
    assert.equal(await page.locator('#list .program').count(),plans.length);
    const heritage=new Map(JSON.parse(readFileSync('data/loyalty-stories.json','utf8')).map(s=>[s.id,s]));
+   for(const id of ['hilai-hs','hotelday','relais']){
+     assert(!plans.some(p=>p.id===id),id+' not in current comparable plans');
+     assert(!heritage.has(id),id+' archived story not surfaced');
+     assert.equal(await page.locator('#list #'+id).count(),0,id+' archived card absent');
+   }
    const loyalty=page.locator('#loyaltyDialog');
    const openPlan=async(card)=>{await card.locator('.plan-head').click();await loyalty.waitFor({state:'visible'});assert(await loyalty.evaluate(e=>e.open));};
    const closePlan=async()=>{await loyalty.locator('#loyaltyDialogClose').click();await loyalty.waitFor({state:'hidden'});};
@@ -826,18 +831,53 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
        }finally{await node.evaluate(e=>e.removeAttribute('data-font-probe'))}
      }
    };
+   // Inspect the actual native glyph extents in SVG units and screen pixels,
+   // not only CSS classes. All gallery and selected-tier faces must remain
+   // readable without horizontal scaling or clipped card lettering.
+   const checkCardType=async(svg,label)=>{
+     const result=await svg.evaluate(async el=>{
+       await document.fonts.ready;
+       const rect=el.getBoundingClientRect(),scale=rect.width/el.viewBox.baseVal.width;
+       const labels=[...el.querySelectorAll('[data-card-label]')].filter(n=>n.textContent.trim()).map(n=>{
+         const b=n.getBBox(),cs=getComputedStyle(n),lines=n.querySelectorAll('tspan');
+         return {role:n.dataset.cardLabel,text:n.textContent,size:parseFloat(cs.fontSize),px:parseFloat(cs.fontSize)*scale,
+           left:b.x,right:b.x+b.width,top:b.y,bottom:b.y+b.height,
+           spans:[...lines].map(line=>{const b=line.getBBox();return {left:b.x,right:b.x+b.width,top:b.y,bottom:b.y+b.height,text:line.textContent}}),
+           distorted:n.hasAttribute('textLength')||n.hasAttribute('lengthAdjust')||[...lines].some(x=>x.hasAttribute('textLength')||x.hasAttribute('lengthAdjust'))};
+       });
+       return {width:rect.width,labels};
+     });
+     assert(result.width>=245,label+' readable card width');
+     for(const a of result.labels){
+       assert(!a.distorted,label+' '+a.text+' must use natural glyph widths');
+       assert(a.left>=30&&a.right<=249&&a.top>=15&&a.bottom<=263,label+' '+a.text+' overflow '+JSON.stringify(a));
+       if(a.role==='tier')assert(a.size>=30&&a.px>=15,label+' tier too small: '+JSON.stringify(a));
+       if(a.role==='brand')assert(a.size>=28&&a.px>=14,label+' brand too small: '+JSON.stringify(a));
+       assert(a.spans.every(b=>b.right<=249&&b.left>=30),label+' multiline width overflow');
+       if(a.text==='InterContinental'||a.text==='Diamond Select（2026）'){
+         for(let i=1;i<a.spans.length;i++){
+           const left=a.spans[i-1].text,right=a.spans[i].text;
+           assert(!/[A-Za-z]$/.test(left)||!/^[a-z]/.test(right),label+' keep intact Latin words: '+JSON.stringify(a.spans));
+         }
+       }
+     }
+     const brand=result.labels.find(a=>a.role==='brand'),sub=result.labels.find(a=>a.role==='subtitle'),caption=result.labels.find(a=>a.role==='caption'),tier=result.labels.find(a=>a.role==='tier');
+     assert(brand&&tier,label+' full card labels required');
+     if(sub)assert(brand.bottom<=sub.top+4,label+' brand and subtitle overlap '+JSON.stringify({brand,sub}));
+     if(caption)assert(caption.bottom<=tier.top+4,label+' caption and tier overlap '+JSON.stringify({caption,tier}));
+   };
    await checkChineseFace(page.locator('#silks .name'));
-   await checkChineseFace(page.locator('#tainan .name'));
-   if(plans.some(p=>p.id==='hilai-hs'))await checkChineseFace(page.locator('#hilai-hs .name'));
+   if(plans.some(p=>p.id==='tainan'))await checkChineseFace(page.locator('#tainan .name'));
    if(plans.some(p=>p.id==='amazzing-club'))await checkChineseFace(page.locator('#amazzing-club .name'));
    assert.match(await page.locator('#bonvoy .name').evaluate(e=>getComputedStyle(e).fontFamily),/^Georgia/,'Latin brand title preserves original typography');
    const shown=await page.locator('#list .program').evaluateAll(nodes=>nodes.map(el=>[
      el.id,el.querySelector('.plan-head').dataset.tier,Array.from(el.querySelectorAll('.pass text')).at(-1).textContent
    ]));
    assert.deepEqual(shown,plans.map(p=>[p.id,'0',p.tiers[0].name]));
+   for(const p of plans)await checkCardType(page.locator('#'+p.id+' .pass svg'),p.id+' gallery');
    const designs=await page.locator('#list .pass [data-art]').evaluateAll(nodes=>nodes.map(n=>n.childElementCount?n.dataset.art:''));
    assert(designs.every(Boolean) && new Set(designs).size===plans.length,'Every program needs a distinct illustration');
-   const addedArt={fullon:'tamsui-lovers-tower','caesar-tw':'kenting-shore','hilai-hs':'sky-forest','rocco-forte-friends':'sicily-olive','lux-private':'two-cocos-isl','jr-hotel':'rail-journey-ticket','new-otani':'edo-koi-pond',fujita:'chinzanso-pagoda','como-club':'shambhala-ginger','sani-rewards':'sani-marina','aethos-members':'villa-helena-garden','humble-life':'onsen-gallery','dusit-gold':'dusit-spire','ascott-star':'raffles-brass-window','melia-rewards':'mallorca-window','onyx-rewards':'pattaya-bay','select-guest':'one-stay-one-meal','club-itc':'gardenia-lotus-pavilion','amazzing-club':'cozzi-blu-porthole','wyndham-rewards':'tbilisi-guest-ledger','choice-privileges':'quality-courts-road','worldhotels-rewards':'global-window-arcade','sonesta-travel-pass':'french-quarter-ironwork','centara-the1':'hua-hin-colonnade','my-millennium':'singapore-shophouse','kaya-club':'side-mountain-lake'};
+   const addedArt={fullon:'tamsui-lovers-tower','caesar-tw':'kenting-shore','rocco-forte-friends':'sicily-olive','lux-private':'two-cocos-isl','jr-hotel':'rail-journey-ticket','new-otani':'edo-koi-pond',fujita:'chinzanso-pagoda','como-club':'shambhala-ginger','sani-rewards':'sani-marina','aethos-members':'villa-helena-garden','humble-life':'onsen-gallery','dusit-gold':'dusit-spire','ascott-star':'raffles-brass-window','melia-rewards':'mallorca-window','onyx-rewards':'pattaya-bay','select-guest':'one-stay-one-meal','club-itc':'gardenia-lotus-pavilion','amazzing-club':'cozzi-blu-porthole','wyndham-rewards':'tbilisi-guest-ledger','choice-privileges':'quality-courts-road','worldhotels-rewards':'global-window-arcade','sonesta-travel-pass':'french-quarter-ironwork','centara-the1':'hua-hin-colonnade','my-millennium':'singapore-shophouse','kaya-club':'side-mountain-lake'};
    for(const [id,art] of Object.entries(addedArt)){
      if(plans.some(p=>p.id===id))assert.equal(await page.locator('#'+id+' .pass [data-art]').getAttribute('data-art'),art,id+' source-linked original artwork');
    }
@@ -850,6 +890,9 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await page.screenshot({path:'browser-results/'+name+'-membership-gallery.png',fullPage:true,scale:'css'});
    await page.locator('#rowMode').click();
    assert.equal(await page.locator('#rowMode').getAttribute('aria-pressed'),'true');
+   assert.deepEqual(await page.locator('#list .current-tier').allTextContents(),plans.map(p=>p.tiers[0].name));
+   assert(await page.locator('#list .current-tier').first().isVisible());
+   assert.equal(await page.locator('#list .pass [data-card-label]:visible').count(),0);
    if(opts.isMobile){
      const aligned=await page.locator('#list .plan-head').evaluateAll(rows=>rows.every(row=>{
        const left=row.getBoundingClientRect().left+parseFloat(getComputedStyle(row).paddingLeft);
@@ -864,6 +907,11 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await page.locator('#navSearch').click();
    assert(await page.locator('#query').evaluate(e=>e===document.activeElement));
    const q=page.locator('#query');
+   for(const name of ['齊來卡','承億文旅會員','Relais & Châteaux Guest Recognition']){
+     await q.fill(name);
+     assert.equal(await page.locator('#list .program:visible').count(),0,name+' excluded from current search');
+   }
+   await q.fill('');
    await page.locator('#compare').click();
    assert.deepEqual(await page.locator('#picks .pick-tier select').evaluateAll(els=>els.map(el=>el.value)),['0','0']);
    await page.locator('#back').click();
@@ -937,6 +985,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
          await checkChineseFace(loyalty.locator('.matrix .chosen th'));
        }
        const svg=loyalty.locator('.pass svg');
+       await checkCardType(svg,id+' '+tier.name);
        assert.notEqual(await svg.getAttribute('data-tier-color'),'fallback',id+' needs a named tier color');
        if(Object.hasOwn(addedArt,id)){
          const bounds=await svg.evaluate(async el=>{
@@ -997,6 +1046,33 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await q.fill('no-results-check');
    await page.locator('#reset').click();
    assert.equal(await page.locator('#list .program:visible').count(),plans.length);
+   // Extra narrow iPhone-size and common 1366px laptop viewport, without
+   // repeating the entire site suite. Exercise long Latin, Chinese and mixed
+   // labels plus the comparison's native selectors and modal boundaries.
+   const original=page.viewportSize(),probeWidth=opts.isMobile?320:1366;
+   await page.setViewportSize({width:probeWidth,height:opts.isMobile?740:900});
+   const probes=plans.flatMap(p=>p.tiers.map((tier,i)=>({p,tier,i})))
+      .sort((a,b)=>b.tier.name.length-a.tier.name.length).filter((x,i,all)=>all.findIndex(v=>v.p.id===x.p.id)===i).slice(0,10);
+   for(const {p,tier,i} of probes){
+     await q.fill(p.name);
+     await checkCardType(page.locator('#'+p.id+' .pass svg'),probeWidth+' '+p.id+' gallery');
+     await openPlan(page.locator('#'+p.id));
+     await loyalty.locator('.tier-choice[data-index="'+i+'"]').click();
+     assert.equal(await loyalty.locator('.pass text').last().textContent(),tier.name);
+     await checkCardType(loyalty.locator('.pass svg'),probeWidth+' '+p.id+' '+tier.name);
+     const fits=await loyalty.locator('.tier-choice').evaluateAll(nodes=>nodes.every(el=>el.scrollWidth<=el.clientWidth+2&&parseFloat(getComputedStyle(el).fontSize)>=15));
+     assert(fits,p.id+' tier-picker typography and width at '+probeWidth);
+     assert(await loyalty.locator('#loyaltyDialogContent').evaluate(e=>e.scrollWidth<=e.clientWidth+2));
+     if(p.id==='worldhotels-rewards'||p.id==='honors')await page.screenshot({path:'browser-results/'+name+'-membership-type-'+probeWidth+'-'+p.id+'.png',scale:'css'});
+     await closePlan();
+   }
+   await q.fill('');
+   await page.locator('#compare').click();
+   assert(await page.locator('#picks .selected-text').first().isVisible());
+   assert.equal(await page.locator('#picks .pass [data-card-label]:visible').count(),0);
+   assert(await page.locator('#picks .selected-text').evaluateAll(nodes=>nodes.every(e=>e.scrollWidth<=e.clientWidth+2&&parseFloat(getComputedStyle(e).fontSize)>=15)));
+   await overflow();await page.locator('#back').click();
+   await page.setViewportSize(original);
    await page.locator('nav a[href^="brands.html"]').click();
    await page.selectOption('#groupFilter','LHI-GRP-00012');
    await openGroup(page.locator('#brandResults .group-expand').first());
