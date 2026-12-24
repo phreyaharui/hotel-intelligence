@@ -715,5 +715,37 @@
       }
     ],
     "checked": "2026-12-24"
+  },
+  {
+    "id": "constance-echo",
+    "caption": "印度洋 · 與自然共存",
+    "history": "Echo Privilege Club 將住宿與自然保育連結，依級別每晚捐款支持在地生態。四級以海洋、大地、微風及天空命名。",
+    "sources": [
+      {
+        "label": "官方會員計畫",
+        "url": "https://www.constancehotels.com/en/loyalty-program/"
+      }
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "id": "h-rewards",
+    "caption": "2020 · Award World 轉型",
+    "history": "德意志酒店集團於 2020 年將原 Award World 轉為 H Rewards，2023 年重新推出計畫整合旗下品牌。2026 年 7 月起白金早餐更新。",
+    "sources": [
+      {
+        "label": "2020 年官方公告",
+        "url": "https://int.hworld.com/press/2020/h-rewards"
+      },
+      {
+        "label": "2023 年官方公告",
+        "url": "https://int.hworld.com/press/2023/deutsche-hospitality-relaunches-loyalty-program"
+      },
+      {
+        "label": "2026 年更新",
+        "url": "https://hrewards.com/en/loyalty/program-update2026"
+      }
+    ],
+    "checked": "2026-12-24"
   }
 ]

@@ -404,14 +404,16 @@
   "omo": {
     "state": "issue",
     "date": "2026-12-24",
-    "note": "點數效期正式條款與 FAQ 以退房當日或次日所屬月份計算不一致；多房細節待核對。",
+    "note": "點數效期正式條款與 FAQ 以退房當日或次日所屬月份計算不一致；多房細節待核對。；WBF 排除及英文附表已確認。",
     "sources": [
       "https://hoshinoresorts.com/zh_tw/sp/faq/account/about/",
       "https://hoshinoresorts.com/ja/sp/faq/omopoints/about/",
       "https://hoshinoresorts.com/ja/sp/omopointstermsandconditions/",
+      "https://hoshinoresorts.com/ja/sp/faq/omopoints/earn/",
+      "https://hoshinoresorts.com/en/sp/omopointstermsandconditions/",
       "https://hoshinoresorts.com/en/presscenter/08/2024/146326/"
     ],
-    "hash": "97949a490dfb472794eb97f8f03b75a42b28d2e05c7be292547785b071f04604",
+    "hash": "b181389952be6cd5db64ec565b643c66b1736a7ce514e4bc5a2a6c81e7133f3b",
     "lastDone": "2026-12-23"
   },
   "oberoi": {
@@ -919,5 +921,41 @@
       "https://kohphangan.santhiya.com/membership"
     ],
     "hash": "f6c8501e1c773da1f91a13ff1835b8b52f3c1c0a232b54aa737fa3accf486912"
+  },
+  "constance-echo": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "已確認公開住宿權益；多房、保級或有效期仍未完整公開。",
+    "sources": [
+      "https://www.constancehotels.com/en/loyalty-program/",
+      "https://www.constancehospitality.com/en/brands/constance-hotels-resorts/"
+    ],
+    "hash": "c240ef1149236f31e0c6a77ad40ee4d8b616a30b06c4824608f5cd5f2a8b0252"
+  },
+  "h-rewards": {
+    "state": "done",
+    "date": "2026-12-24",
+    "note": "正式條款、核心住宿禮遇及地區限制。",
+    "sources": [
+      "https://hrewards.com/de/legal/teilnahmebedingungen",
+      "https://hrewards.com/en/legal/terms-of-participation",
+      "https://hrewards.com/en/loyalty",
+      "https://hrewards.com/en/loyalty/program-update2026",
+      "https://hrewards.com/en",
+      "https://int.hworld.com/about-us/heritage"
+    ],
+    "hash": "fb13115c3b0f237fae7fc1e6ce38d41d718a869568a4d7470a28ece0802b2086"
+  },
+  "crystalbrook-crowd": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "已確認公開住宿權益；多房、保級或有效期仍未完整公開。",
+    "sources": [
+      "https://www.crystalbrookcollection.com/crowd",
+      "https://www.crystalbrookcollection.com/crowd-tcs",
+      "https://www.crystalbrookcollection.com/hotels-resorts",
+      "https://www.crystalbrookcollection.com/vincent"
+    ],
+    "hash": "29e85ccb3e90a84e02b16f2a8295be65bd275bcc488656856a2b91ac71826c63"
   }
 }

@@ -112,6 +112,8 @@ assert(santhiya.tiers.every(t=>!t.breakfast&&!t.lounge&&!t.upgrade));
 const melia=plans.find(p=>p.id==='melia-rewards');
 assert.deepEqual(melia.groups,['LHI-GRP-00098']);
 assert.equal(melia.brands.length,9);
+for(const [id,n] of [['constance-echo',4],['h-rewards',4],['crystalbrook-crowd',1]])assert.equal(plans.find(p=>p.id===id).tiers.length,n);
+assert(plans.find(p=>p.id==='omo').notes.some(n=>n.includes('WBF')&&n.includes('2026/2/1')));
 console.log({verifiedStories:storyIds.size,verifiedNaming:namingCount});
 for (const name of ['index.html','brands.html','memberships.html']) {
   const nav=read(name).match(/<nav[^>]*aria-label="主要導覽"[^>]*>(.*?)<\/nav>/s)?.[1]||'';

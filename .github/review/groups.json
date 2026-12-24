@@ -39,5 +39,38 @@
       "https://www.santhiya.com/"
     ],
     "hash": "3ce00b488c6ab615f868ddf785ee188924e51611044d5bda731f8e339684d9a1"
+  },
+  "LHI-GRP-00101": {
+    "state": "done",
+    "date": "2026-12-24",
+    "note": "核對官方集團及品牌沿革。",
+    "sources": [
+      "https://www.constancehospitality.com/en/about/our-story/"
+    ],
+    "hash": "876a88fa3a6191c5015e598a94f064058bde951b60f9dc1e7cb34a9a97be2837"
+  },
+  "LHI-GRP-00102": {
+    "state": "done",
+    "date": "2026-12-24",
+    "note": "核對官方集團及品牌沿革。",
+    "sources": [
+      "https://int.hworld.com/about-us/heritage",
+      "https://ir.hworld.com/system/files-encrypted/nasdaq_kms/assets/2025/05/29/22-17-22/H%20World%202024%20Sustainability%20Report.pdf#page=5",
+      "https://int.hworld.com/press/2020/h-rewards",
+      "https://int.hworld.com/press/2021/house-of-beats-announcement",
+      "https://int.hworld.com/press/2024/rebranding-h-world-international"
+    ],
+    "hash": "b4cf45ea534b7f4c381d59d628e43874721f2c70e827f399d19a64df9422dc01"
+  },
+  "LHI-GRP-00103": {
+    "state": "done",
+    "date": "2026-12-24",
+    "note": "核對官方集團及品牌沿革。",
+    "sources": [
+      "https://www.crystalbrookcollection.com/more/about-us",
+      "https://www.crystalbrookcollection.com/media-2018",
+      "https://www.crystalbrookcollection.com/media-2019"
+    ],
+    "hash": "6837d8e765af5308c924f1489998d4fea03fdd06cbbfa512626a985a89bfe3fb"
   }
 }
