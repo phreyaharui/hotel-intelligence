@@ -62,6 +62,7 @@
   }
   // Original linework for the guide. There are no account or authentication fields.
   const editions={
+    'check-hotels':['CHECK','HOTELS  •  會員','637f76','203e35','ood-four-frames',2],
     'kaya-club':['Kaya Club','R E W A R D S','4b7355','243e32','side-mountain-lake',2],
     'sonesta-travel-pass':['Sonesta','TRAVEL PASS','a16a42','512e22','french-quarter-ironwork',2],
     'centara-the1':['CentaraThe1','R E W A R D S','477d72','183d35','hua-hin-colonnade',2],
@@ -173,6 +174,13 @@
     });
     const star=(x,y,r)=>path('M'+x+' '+(y-r)+'L'+(x+r*.19)+' '+(y-r*.19)+'L'+(x+r)+' '+y+'L'+(x+r*.19)+' '+(y+r*.19)+'L'+x+' '+(y+r)+'L'+(x-r*.19)+' '+(y+r*.19)+'L'+(x-r)+' '+y+'L'+(x-r*.19)+' '+(y-r*.19)+'Z',1.1,.95,foil);
     switch(kind){
+      case 'ood-four-frames': {
+        for(const [x,y] of [[12,24],[116,24],[12,128],[116,128]]){rect(x,y,89,88,4);rect(x+5,y+5,79,78,2);}
+        ellipse(56,65,27,23);ellipse(56,65,19,16);P('M27 43V81M83 43V81M82 43l6 11v27');
+        P('M160 100V44M160 67Q138 42 130 55Q132 78 160 83M160 75Q178 48 195 54Q191 82 160 90');
+        P('M24 205V164H42V205M42 205V145H69V205M69 205V171H91V205');fine('M49 152V196M61 152V196M26 178H89M26 190H89');
+        P('M139 203L164 142L193 203M150 178H178M164 142V133');circle(183,153,9);fine('M135 210H197');break;
+      }
       case 'clock': { // Waldorf clock: an octagonal architectural monument.
         P('M58 205H163L176 213H45Z','M63 195H159V205H63Z','M76 186H146V195H76Z','M83 92H139L148 104V181H74V104Z','M89 106H133V174H89Z');
         path('M111 15L145 30L160 64L145 98L111 113L77 98L62 64L77 30Z',2.6,1,dark);
@@ -776,6 +784,7 @@
     jadeite:['71a28a','315c49'],
   };
   const tierEditions={
+    "check-hotels":{"銀卡":"steel","金卡":"champagne","白金卡":"platinum","鑽石卡":"diamond"},
     "kaya-club":{"Silver":"steel","Gold":"champagne","Platinum":"platinum"},
     "sonesta-travel-pass":{"Silver":"steel","Gold":"champagne","Platinum":"platinum"},
     "centara-the1":{"Silver":"steel","Gold":"champagne","Platinum Elite":"platinum"},

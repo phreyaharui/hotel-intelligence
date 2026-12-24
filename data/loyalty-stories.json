@@ -666,5 +666,17 @@
       }
     ],
     "checked": "2026-12-23"
+  },
+  {
+    "id": "check-hotels",
+    "caption": "2026 · 從消費轉向住宿晚數",
+    "history": "雀客國際酒店於 2026 年 3 月 9 日改用年度合格住宿晚數計算升等，取代原本消費金額制度，並為銀卡以上加入延遲退房券。既有會籍與原有有效點數有各自的轉換期限。",
+    "sources": [
+      {
+        "label": "雀客官方制度改版公告",
+        "url": "https://www.checkhotels.com/zh_tw/media/branding/membership-update-2026/"
+      }
+    ],
+    "checked": "2026-12-24"
   }
 ]

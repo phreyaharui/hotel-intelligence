@@ -169,15 +169,16 @@
   },
   "brilliant": {
     "state": "done",
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "due": "2027-01-12",
-    "note": "",
+    "note": "已公告轉換條款與既有資料補充；全項複查另依 12/24 清單",
     "sources": [
       "https://www.brilliantbylangham.com/tc/member-benefits",
+      "https://www.brilliantbylangham.com/en/member-benefits.html",
       "https://www.brilliantbylangham.com/en/programme-terms-conditions",
       "https://www.brilliantbylangham.com/tc/programme-updates"
     ],
-    "hash": "00d7b10563abae7d737737f8dd04dd7e010571ed4bc9ec1929f6d1f2ddcdcec8"
+    "hash": "25b56af4ca6a77addb916b8852ccf3833fd4b5df071ac127d803e30e3f942118"
   },
   "radisson": {
     "state": "done",
@@ -250,12 +251,15 @@
   },
   "leaders": {
     "state": "done",
-    "date": "2026-12-23",
-    "note": "",
+    "date": "2026-12-24",
+    "note": "正式條款核對：合格房價、管道、升等、補登及效期",
     "sources": [
-      "https://www.lhw.com/leaders-club/compare-benefits"
+      "https://www.lhw.com/leaders-club/compare-benefits",
+      "https://www.lhw.com/terms-and-conditions",
+      "https://www.lhw.com/leaders-club/faqs",
+      "https://www.lhw.com/leaders-club/hotel-direct"
     ],
-    "hash": "51e953f000e17d12f5c5f509bfa629369d59e9e5f7761691f2571d12b3136503"
+    "hash": "dfd4b0382b7a1b82e1ae069664beae982969b239cde95e13cc307611ea116053"
   },
   "slh": {
     "state": "issue",
@@ -594,16 +598,16 @@
   },
   "worldhotels-rewards": {
     "state": "done",
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "due": "2027-01-01",
-    "note": "",
+    "note": "已公告轉換條款與既有資料補充；全項複查另依 12/24 清單",
     "sources": [
       "https://www.bestwestern.com/en-us/policy/rewards-terms-conditions",
       "https://www.worldhotels.com/en-us/new/welcome-worldhotels-rewards",
       "https://www.worldhotels.com/en-us/rewards/benefits",
       "https://www.worldhotels.com/en-us/about/press/releases/2026/worldhotels-announcement"
     ],
-    "hash": "dbc0cb5e847226bc5ba199a97bceb4c7e202ec9403075c826ce7c1664c1559f5"
+    "hash": "d4392f51a42b0e22867045c4b6233028427d4953e69e8ae9da412ff44f5aebc4"
   },
   "sonesta-travel-pass": {
     "state": "done",
@@ -644,5 +648,17 @@
       "https://www.kayahotels.com/en"
     ],
     "hash": "ac3e348302925fb1f29b51af0ddc798eec69ce4d40fb24622f8f59b33fb8df40"
+  },
+  "check-hotels": {
+    "state": "done",
+    "date": "2026-12-24",
+    "note": "2026 新制房晚、回饋、會員適用館與效期",
+    "sources": [
+      "https://www.checkhotels.com/zh_tw/menber-benefits/",
+      "https://www.checkhotels.com/zh_tw/terms-of-service/",
+      "https://www.checkhotels.com/zh_tw/media/branding/membership-update-2026/",
+      "https://www.checkhotels.com/zh_tw/business/"
+    ],
+    "hash": "77d7be747621ad122ac0643fdb7de1f68d798d6803c990f71abd301284091b8b"
   }
 }
