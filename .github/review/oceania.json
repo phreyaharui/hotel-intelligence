@@ -11,27 +11,25 @@
     "hash": "58937eb356e5323714753f91c3a438fed7c0cd1188b74c0dfd3cf31f1f757c01"
   },
   "90e42c096ceff42b": {
-    "state": "done",
-    "date": "2026-12-22",
-    "note": "集團最新名單改列第3季，現有訂房頁仍使用原館名，換牌房晚待確認。",
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "lastDone": "2026-12-22",
+    "note": "希爾頓最新開幕系列公告列第 3 季、200 間，將既有 Imperial Hotel Gold Coast 轉為澳洲首座 LXR；目前仍為原名稱，非新品牌已開放。",
     "sources": [
-      "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027",
-      "https://www.hilton.com/en/hotels/oololol-imperial-hotel-gold-coast/",
-      "https://stories.hilton.com/releases/lxr-hotels-resorts-debuts-in-australia-new-signing-in-south-east-queensland"
+      "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027"
     ],
-    "hash": "2fb799935543da4319ba1d90a0b05a626c0948b4fabdc2457a80fe81917a6e2a"
+    "hash": "30667d9c17d0119a6f59f281f1868c04c8b63d882637412a5b5f3cb3e4bcb2d1"
   },
   "384277db2e1e4859": {
     "state": "issue",
-    "date": "2026-12-22",
-    "due": "2027-01-04",
-    "note": "萬豪公告列第3季、會議名錄列第4季，開發商估年中，待核實實際迎賓及開賣日。",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "萬豪亞太新開幕名錄與澳紐團體會議名錄均列 2027 年第 4 季、240 間；較早萬豪新聞稿第 3 季，保留時程差異。",
     "sources": [
-      "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
-      "https://mainlandcapital.co.nz/sheraton-christchurch/",
-      "https://www.marriott.com/meeting-event-hotels/group-reservations/anzp-meetings"
+      "https://www.marriott.com/en-us/marriott-brands/portfolio/openings.mi"
     ],
-    "hash": "9a9bafbe76f75f219d0ac747a723e776d0d4ae90e9142870ee2b09a1da6ece4f"
+    "hash": "6a3c6fdc371c069a5835b9b38e310a4556b336786a459463dd787a9f1e456457"
   },
   "ea4d0a768084bf29": {
     "state": "done",
@@ -87,12 +85,13 @@
     "hash": "c55e76110ec3c43de6f1319bc14b64e32fc0000725ef809ba3b5423cbad9f933"
   },
   "1c4d99915a14e3a6": {
-    "state": "done",
-    "date": "2026-12-22",
-    "note": "官網頁首列5月開幕及訂房連結，官網優惠另列4月起，實際首日仍須確認。",
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "lastDone": "2026-12-22",
+    "note": "本次查到具日期、房型及價格的第三方房價，非開幕實際首晚。",
     "sources": [
-      "https://www.grandrarotonga.com/resort",
-      "https://www.grandrarotonga.com/copy-of-specials"
+      "https://www.booking.com/hotel/ck/the-grand-resort-rarotonga.html"
     ],
     "hash": "e5cf3e2f4b37cbec10df7bf785fb38fd434e579475842e0ec26eea957b11731f"
   },
@@ -107,12 +106,13 @@
     "hash": "37da7d3ab54cd3ecfe0952fe6fa35a64551edb6e5ceb07d7084034d9d5a2ded8"
   },
   "530c7d01fff1aaf0": {
-    "state": "done",
-    "date": "2026-12-22",
-    "note": "IHG 官方預告2027年第1季，1月27日為既有當地媒體報導日期；官網可查當日房況但不等於正式重開公告。",
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "lastDone": "2026-12-22",
+    "note": "本次查到具日期、房型及價格的第三方房價，非開幕實際首晚。",
     "sources": [
-      "https://www.ihg.com/kimptonhotels/hotels/us/en/adelaide/adlmf/hoteldetail",
-      "https://www.adelaidenow.com.au/news/south-australia/adelaides-mayfair-hotel-to-reopen-in-january-after-multimilliondollar-revamp-and-kimpton-rebrand/news-story/d48a70ef38ae9e4567b7d2c19a14a50f"
+      "https://www.booking.com/hotel/au/kimpton-mayfair-hotel-adelaide-by-ihg.html"
     ],
     "hash": "4ae355ac488f765bfa6f7e4a1dffe2feeabe15cfd34c8856a88f9561e3005ab8"
   },
@@ -298,5 +298,65 @@
       "https://laviehotels.com/premium-accommodation-arrives-in-moreton-bay-work-begins-on-mango-hill-hotel/"
     ],
     "hash": "572b98260725ec41357c389d0139040307a12233ed8b27f3843cdfc3c0250eba"
+  },
+  "e6cdbed24ad26b48": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "Crystalbrook 公告前 Sydney Harbour Hotel 將以五星級新名稱在 2027 年底亮相。集團曾公告 2022 年購入該館，但本輪未另核實持續業主，暫不標記品牌轉換。",
+    "sources": [
+      "https://www.crystalbrookcollection.com/sydney-harbour"
+    ],
+    "hash": "181beeb46150f6956d7e8bd6518f35e68009b4490a4faca9efd4170cd41bfbb5"
+  },
+  "0469d979d2d93eb3": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "IHG 與長期合作業主 Salter Brothers 宣布既有 InterContinental Melbourne The Rialto 預定 2030 年換牌 Regent；新品牌房量未確認。",
+    "sources": [
+      "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-and-long-term-partner-salter-brothers-to-deliver-a-number-of-major-luxury"
+    ],
+    "hash": "54dbe6c3e8281065b5792f62847acd4131ed311cdb7d3369564b4cf30dcc53ce"
+  },
+  "2d943ade29585a4b": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "IHG 與 Salter Brothers 宣布既有 Crowne Plaza Melbourne 於 2027 年中換牌 InterContinental；既有 Crowne Plaza 房晚不能當作新品牌房晚。",
+    "sources": [
+      "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-and-long-term-partner-salter-brothers-to-deliver-a-number-of-major-luxury"
+    ],
+    "hash": "d6949ba533369e6f014725772e27c973726b79db9579deb2945d9bd3f7a58b43"
+  },
+  "7e374dce69f28091": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "IHG 與 Salter Brothers 公告坎培拉既有 Crowne Plaza 用地重建為新 InterContinental，旁有另一 Hotel Indigo；未確定同一酒店資產直接換牌，暫不標記品牌轉換。",
+    "sources": [
+      "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-and-long-term-partner-salter-brothers-to-deliver-a-number-of-major-luxury"
+    ],
+    "hash": "ff8aa7a87f4a45695015caa79b7e2f405fb0a1261be76121e3ef92e4e6de5d74"
+  },
+  "8412bcc5b8a3dde0": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "Lancemore 官方介紹五星級奢華酒莊酒店，124 間；南澳旅遊局列 2027 年底開幕，未核得房價。",
+    "sources": [
+      "https://lancemore.com.au/about-us/"
+    ],
+    "hash": "5345907afff820c9c5301c7a92f1b05193f85f3872e81d6c6753e69b770d7884"
+  },
+  "105e54df248d92f7": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "南澳旅遊局奢華體驗開幕清單列 2028 年酒店式住宿；營運方曾公告 133 間、2027 年 5 月，保留早期與現行觀光局時程差異，未核得實際開幕。",
+    "sources": [
+      "https://trade.southaustralia.com/special-interest/luxury-experiences/coming-soon"
+    ],
+    "hash": "1a3688866be5311fbd6278176719abfa9aa4c787fec79911a3565f3008ccbc01"
   }
 }

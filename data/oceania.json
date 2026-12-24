@@ -56,7 +56,7 @@
       "黃金海岸",
       "LXR",
       "2027",
-      "第 3 季 · 換牌目標",
+      "第 3 季 · 200 間 · 換牌目標",
       "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027",
       "品牌轉換"
     ],
@@ -72,9 +72,9 @@
         "https://www.hilton.com/en/hotels/oololol-imperial-hotel-gold-coast/"
       ]
     ],
-    "progress": "原 Palazzo Versace 後來更名為 The Imperial Hotel。希爾頓已將原館列入訂房網，另以 2027 年第 3 季為 LXR 改裝亮相目標。",
+    "progress": "希爾頓最新開幕系列公告列第 3 季、200 間，將既有 Imperial Hotel Gold Coast 轉為澳洲首座 LXR；目前仍為原名稱，非新品牌已開放。",
     "risk": "",
-    "checked": "2026-12-22",
+    "checked": "2026-12-24",
     "adminDivision1": "昆士蘭州",
     "formerName": "The Imperial Hotel",
     "previousNames": [
@@ -116,7 +116,7 @@
       "基督城",
       "Sheraton",
       "2027",
-      "240 間 · 季度待確認",
+      "第 4 季 · 240 間",
       "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
       "改裝重開"
     ],
@@ -138,11 +138,19 @@
       [
         "投資方沿革",
         "https://travelweekly.com.au/old-noahs-hotel-in-christchurch-to-become-sheraton-under-new-management-agreement/"
+      ],
+      [
+        "本次官方來源",
+        "https://www.marriott.com/en-us/marriott-brands/portfolio/openings.mi"
+      ],
+      [
+        "萬豪澳紐會議名錄",
+        "https://www.marriott.com/en-us/meeting-event-hotels/group-reservations/anzp-meetings"
       ]
     ],
-    "progress": "原 Rydges 震後停業，現由紐西蘭投資團隊持有，整修後將以喜來登品牌迎賓。萬豪 12 月公告預計 2027 年第 3 季開幕，會議名錄仍列第 4 季。",
+    "progress": "萬豪亞太新開幕名錄與澳紐團體會議名錄均列 2027 年第 4 季、240 間；較早萬豪新聞稿第 3 季，保留時程差異。",
     "risk": "",
-    "checked": "2026-12-17",
+    "checked": "2026-12-24",
     "adminDivision1": "坎特伯里大區",
     "formerName": "Rydges Christchurch",
     "previousNames": [
@@ -172,7 +180,7 @@
       "checked": "2026-12-22",
       "localName": "基督城喜來登酒店",
       "openingLabel": "預計重開",
-      "note": "萬豪新館公告列第 3 季，會議名錄仍列第 4 季。一般客房尚未確認可訂日期。",
+      "note": "現行萬豪亞太開幕名錄及澳紐會議名錄均列第 4 季，較早新聞稿曾列第 3 季；未核得一般房晚。",
       "url": "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
       "action": "查看萬豪開幕計畫",
       "terms": "會議與團體需求可洽萬豪業務團隊 sales.australia@marriott.com，請註明 Sheraton Christchurch。"
@@ -697,10 +705,10 @@
     "bookingStatus": "已開放訂房",
     "booking": {
       "status": "open",
-      "checked": "2026-12-22",
+      "checked": "2026-12-24",
       "localName": "拉羅湯加島 The Grand 度假村",
       "openingLabel": "預計開幕",
-      "note": "成人限定。官網頁首預告 5 月開幕，透過第三方可查到 5 月 1 日起連住兩晚的雙臥套房。官網優惠頁仍有 4 月舊日期。",
+      "note": "成人限定。官網頁首預告 5 月開幕，透過第三方可查到 5 月 1 日起連住兩晚的雙臥套房。官網優惠頁仍有 4 月舊日期。12 月 24 日第三方查得 2027 年 5 月 15–16 日、2 人 1 房，雙臥泳池套房 NZD 1,900；既有 5 月 1 日先前樣本不代表開幕日。",
       "url": "https://www.booking.com/hotel/ck/the-grand-resort-rarotonga.html",
       "action": "查詢第三方房價",
       "channel": "第三方",
@@ -849,10 +857,10 @@
     },
     "booking": {
       "status": "open",
-      "checked": "2026-12-22",
+      "checked": "2026-12-24",
       "localName": "阿得雷德金普頓梅菲爾酒店",
       "openingLabel": "預計重開",
-      "note": "IHG 預告第 1 季重開；當地媒體報導為 1 月 27 日。飯店直訂已查得 1 月 27 至 29 日、1 位成人的基本客房及其他房型房價；第三方先前亦曾顯示雙人房價。",
+      "note": "IHG 預告第 1 季重開；當地媒體報導為 1 月 27 日。飯店直訂已查得 1 月 27 至 29 日、1 位成人的基本客房及其他房型房價；第三方先前亦曾顯示雙人房價。12 月 24 日第三方另查得 2027 年 1 月 27–28 日、2 人 1 房，基本特大雙人床房 AUD 354（含稅）；仍保留較早直訂證據與官網入口。",
       "url": "https://www.ihg.com/kimptonhotels/hotels/us/en/adelaide/adlmf/hoteldetail",
       "action": "查詢飯店直訂房價",
       "channel": "飯店直訂",
@@ -1552,5 +1560,234 @@
       "action": "查看官方公告"
     },
     "bookingStatus": "訂房狀態待確認"
+  },
+  {
+    "row": [
+      "Crystalbrook Sydney Harbour",
+      "澳洲",
+      "雪梨",
+      "Crystalbrook",
+      "2027",
+      "年底 · 五星級重新亮相",
+      "https://www.crystalbrookcollection.com/sydney-harbour",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "新南威爾斯州",
+    "profile": "Crystalbrook 公告前 Sydney Harbour Hotel 將以五星級新名稱在 2027 年底亮相。集團曾公告 2022 年購入該館，但本輪未另核實持續業主，暫不標記品牌轉換。",
+    "progress": "Crystalbrook 公告前 Sydney Harbour Hotel 將以五星級新名稱在 2027 年底亮相。集團曾公告 2022 年購入該館，但本輪未另核實持續業主，暫不標記品牌轉換。",
+    "links": [
+      [
+        "2022 年收購公告",
+        "https://gaholding.com/ghassan-aboud-groups-crystalbrook-collection-acquires-sydney-harbour-hotel/"
+      ]
+    ],
+    "checked": "2026-12-24",
+    "risk": "",
+    "scopeReview": {
+      "basis": "five-star",
+      "source": "https://www.crystalbrookcollection.com/sydney-harbour",
+      "checked": "2026-12-24"
+    },
+    "previousNames": [
+      "Sydney Harbour Hotel"
+    ],
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-24",
+      "localName": "Crystalbrook Sydney Harbour",
+      "openingLabel": "預計開幕",
+      "note": "已核對官方飯店／工程計畫，尚無本輪實際可訂日期及房價證據。",
+      "url": "https://www.crystalbrookcollection.com/sydney-harbour",
+      "action": "查看官方公告"
+    },
+    "bookingStatus": "訂房狀態待確認"
+  },
+  {
+    "row": [
+      "Regent Melbourne",
+      "澳洲",
+      "墨爾本",
+      "Regent",
+      "2030",
+      "原 InterContinental · 換牌目標",
+      "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-and-long-term-partner-salter-brothers-to-deliver-a-number-of-major-luxury",
+      "品牌轉換"
+    ],
+    "official": true,
+    "adminDivision1": "維多利亞州",
+    "profile": "IHG 與長期合作業主 Salter Brothers 宣布既有 InterContinental Melbourne The Rialto 預定 2030 年換牌 Regent；新品牌房量未確認。",
+    "progress": "IHG 與長期合作業主 Salter Brothers 宣布既有 InterContinental Melbourne The Rialto 預定 2030 年換牌 Regent；新品牌房量未確認。",
+    "links": [
+      [
+        "集團收購公告",
+        "https://salterbrothers.com.au/salter-brothers-hotel-group-complete-hotel-acquisition/"
+      ],
+      [
+        "原飯店資訊",
+        "https://www.melbourne.intercontinental.com/hotel/"
+      ]
+    ],
+    "checked": "2026-12-24",
+    "risk": "",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-and-long-term-partner-salter-brothers-to-deliver-a-number-of-major-luxury",
+      "checked": "2026-12-24"
+    },
+    "previousNames": [
+      "InterContinental Melbourne The Rialto"
+    ],
+    "ownerReview": {
+      "continuity": "same",
+      "checked": "2026-12-24",
+      "sources": [
+        "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-and-long-term-partner-salter-brothers-to-deliver-a-number-of-major-luxury",
+        "https://salterbrothers.com.au/salter-brothers-hotel-group-complete-hotel-acquisition/",
+        "https://www.melbourne.intercontinental.com/hotel/"
+      ]
+    }
+  },
+  {
+    "row": [
+      "InterContinental Melbourne Riverfront",
+      "澳洲",
+      "墨爾本",
+      "InterContinental",
+      "2027",
+      "年中 · 換牌目標",
+      "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-and-long-term-partner-salter-brothers-to-deliver-a-number-of-major-luxury",
+      "品牌轉換"
+    ],
+    "official": true,
+    "adminDivision1": "維多利亞州",
+    "profile": "IHG 與 Salter Brothers 宣布既有 Crowne Plaza Melbourne 於 2027 年中換牌 InterContinental；既有 Crowne Plaza 房晚不能當作新品牌房晚。",
+    "progress": "IHG 與 Salter Brothers 宣布既有 Crowne Plaza Melbourne 於 2027 年中換牌 InterContinental；既有 Crowne Plaza 房晚不能當作新品牌房晚。",
+    "links": [
+      [
+        "業主現行飯店",
+        "https://salterbrothers.com.au/portfolio/crowne-plaza-melbourne/"
+      ]
+    ],
+    "checked": "2026-12-24",
+    "risk": "",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-and-long-term-partner-salter-brothers-to-deliver-a-number-of-major-luxury",
+      "checked": "2026-12-24"
+    },
+    "previousNames": [
+      "Crowne Plaza Melbourne"
+    ],
+    "ownerReview": {
+      "continuity": "same",
+      "checked": "2026-12-24",
+      "sources": [
+        "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-and-long-term-partner-salter-brothers-to-deliver-a-number-of-major-luxury",
+        "https://salterbrothers.com.au/portfolio/crowne-plaza-melbourne/"
+      ]
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-24",
+      "localName": "InterContinental Melbourne Riverfront",
+      "openingLabel": "預計換牌",
+      "note": "已核對官方飯店／工程計畫，尚無本輪實際可訂日期及房價證據。",
+      "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-and-long-term-partner-salter-brothers-to-deliver-a-number-of-major-luxury",
+      "action": "查看官方公告"
+    },
+    "bookingStatus": "訂房狀態待確認"
+  },
+  {
+    "row": [
+      "InterContinental Canberra",
+      "澳洲",
+      "坎培拉",
+      "InterContinental",
+      "TBA",
+      "原 Crowne Plaza 用地重建",
+      "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-and-long-term-partner-salter-brothers-to-deliver-a-number-of-major-luxury",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "澳洲首都領地",
+    "profile": "IHG 與 Salter Brothers 公告坎培拉既有 Crowne Plaza 用地重建為新 InterContinental，旁有另一 Hotel Indigo；未確定同一酒店資產直接換牌，暫不標記品牌轉換。",
+    "progress": "IHG 與 Salter Brothers 公告坎培拉既有 Crowne Plaza 用地重建為新 InterContinental，旁有另一 Hotel Indigo；未確定同一酒店資產直接換牌，暫不標記品牌轉換。",
+    "links": [],
+    "checked": "2026-12-24",
+    "risk": "",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-and-long-term-partner-salter-brothers-to-deliver-a-number-of-major-luxury",
+      "checked": "2026-12-24"
+    }
+  },
+  {
+    "row": [
+      "Lancemore McLaren Vale",
+      "澳洲",
+      "McLaren Vale",
+      "Lancemore",
+      "2027",
+      "年底 · 124 間",
+      "https://lancemore.com.au/about-us/",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "南澳州",
+    "profile": "Lancemore 官方介紹五星級奢華酒莊酒店，124 間；南澳旅遊局列 2027 年底開幕，未核得房價。",
+    "progress": "Lancemore 官方介紹五星級奢華酒莊酒店，124 間；南澳旅遊局列 2027 年底開幕，未核得房價。",
+    "links": [
+      [
+        "南澳旅遊局",
+        "https://trade.southaustralia.com/special-interest/luxury-experiences/coming-soon"
+      ]
+    ],
+    "checked": "2026-12-24",
+    "risk": "",
+    "scopeReview": {
+      "basis": "both",
+      "source": "https://lancemore.com.au/about-us/",
+      "checked": "2026-12-24"
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-24",
+      "localName": "Lancemore McLaren Vale",
+      "openingLabel": "預計開幕",
+      "note": "已核對官方飯店／工程計畫，尚無本輪實際可訂日期及房價證據。",
+      "url": "https://lancemore.com.au/about-us/",
+      "action": "查看官方公告"
+    },
+    "bookingStatus": "訂房狀態待確認"
+  },
+  {
+    "row": [
+      "Oakwood Premier Adelaide",
+      "澳洲",
+      "阿得雷德",
+      "Oakwood Premier",
+      "2028",
+      "旅遊局目標 · 133 間",
+      "https://trade.southaustralia.com/special-interest/luxury-experiences/coming-soon",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "南澳州",
+    "profile": "南澳旅遊局奢華體驗開幕清單列 2028 年酒店式住宿；營運方曾公告 133 間、2027 年 5 月，保留早期與現行觀光局時程差異，未核得實際開幕。",
+    "progress": "南澳旅遊局奢華體驗開幕清單列 2028 年酒店式住宿；營運方曾公告 133 間、2027 年 5 月，保留早期與現行觀光局時程差異，未核得實際開幕。",
+    "links": [
+      [
+        "營運方先前公告",
+        "https://www.linkedin.com/posts/ascott-australia_theascottlimited-oakwoodpremieradelaide-activity-7326102354611613697-38CE"
+      ]
+    ],
+    "checked": "2026-12-24",
+    "risk": "",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://trade.southaustralia.com/special-interest/luxury-experiences/coming-soon",
+      "checked": "2026-12-24"
+    }
   }
 ]

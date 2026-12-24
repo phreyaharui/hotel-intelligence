@@ -466,7 +466,7 @@
       "Diriyah",
       "Corinthia",
       "2027",
-      "品牌目標",
+      "品牌目標 · 86 間",
       "https://www.corinthia.com/en-gb/development/our-portfolio/",
       ""
     ],
@@ -476,11 +476,15 @@
       [
         "德拉伊耶開發公司",
         "https://www.diriyahcompany.sa/en/hospitality"
+      ],
+      [
+        "本次官方來源",
+        "https://www.corinthia.com/en-gb/riyadh/"
       ]
     ],
-    "progress": "Corinthia 開發名錄將利雅德案列在 2027 年，開發商確認位在德拉伊耶。",
+    "progress": "品牌單館頁列德拉伊耶酒店 86 間住宿單位及另 10 戶私人住宅；同頁另列利雅德市區酒店，兩案不可混同。未公布客房開賣日。",
     "risk": "",
-    "checked": "2026-12-22",
+    "checked": "2026-12-24",
     "adminDivision1": "利雅德省",
     "previousNames": [
       "Corinthia Diriyah Gate"
@@ -1078,7 +1082,7 @@
       "Diriyah",
       "Raffles",
       "2027",
-      "品牌目標",
+      "品牌目標 · 工程方第 1 季 2028",
       "https://www.raffles.com/opening-soon/",
       ""
     ],
@@ -1088,11 +1092,15 @@
       [
         "德拉伊耶開發公司",
         "https://www.diriyahcompany.sa/en/hospitality"
+      ],
+      [
+        "本次官方來源",
+        "https://www.hcoconsult.com/projects/hospitality-leisure-projects/raffles-hotel-diriyah/"
       ]
     ],
-    "progress": "萊佛士開幕名錄列 2027 年，開發商亦將此館列入下一批開幕名單。",
+    "progress": "萊佛士品牌列 2027 年開幕；工程設計顧問 HCO 列 2028 年第 1 季、202 間客房與另 90 戶住宅。兩方時程不一致，未確認開幕及首晚。",
     "risk": "",
-    "checked": "2026-12-22",
+    "checked": "2026-12-24",
     "adminDivision1": "利雅德省",
     "booking": {
       "status": "pending",
@@ -1118,16 +1126,21 @@
       "卡薩布蘭卡",
       "LXR",
       "2027",
-      "品牌目標",
+      "夏季 · 148 間",
       "https://stories.hilton.com/emea/releases/hilton-luxury-sets-the-stage-for-2027",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "希爾頓將在卡薩布蘭卡 Triangle d’Or 街區引進 LXR。原址為 Les Arènes de Casablanca，並非舊飯店換牌。",
+    "links": [
+      [
+        "本次官方來源",
+        "https://stories.hilton.com/releases/new-hilton-openings-in-2027"
+      ]
+    ],
+    "progress": "希爾頓 2027 年開幕公告列夏季於卡薩布蘭卡 Triangle d’Or 街區推出 148 間客房的新館。尚未確認首個可訂房晚。",
     "risk": "",
-    "checked": "2026-12-22",
+    "checked": "2026-12-24",
     "adminDivision1": "卡薩布蘭卡-塞塔特大區",
     "booking": {
       "status": "pending",
@@ -1531,13 +1544,13 @@
       "Al Marjan Island",
       "Wynn",
       "2027",
-      "9 月 · 1,530 間客房與套房",
+      "9 月 · 最新公告 1,540 間",
       "https://investors.wynnresorts.com/node/21671/html",
       ""
     ],
     "adminDivision1": "哈伊馬角酋長國",
     "official": true,
-    "progress": "永利預計 2027 年 9 月開幕，主塔設 1,217 間客房與套房，另有 313 間 Enclave 套房，合計 1,530 間。",
+    "progress": "永利最新官方合作新聞稿列 2027 年 9 月及 1,540 間客房與套房；早期投資人資料為 1,530 間，保留兩者差異。開賣時間另待官方公告。",
     "risk": "",
     "profile": "",
     "links": [
@@ -1548,9 +1561,13 @@
       [
         "查看永利訂房說明",
         "https://wynnalmarjanisland.com/rooms-and-suites"
+      ],
+      [
+        "本次官方來源",
+        "https://www.newsroom.wynnresorts.com/en/wynnalmarjan/wynn-al-marjan-island-partners-with-fundamental-hospitality-to-create-an-all-new-concept/s/aa04ef02-0e6b-4b7a-9e47-7bc357f5d866"
       ]
     ],
-    "checked": "2026-12-22",
+    "checked": "2026-12-24",
     "booking": {
       "status": "closed",
       "checked": "2026-12-22",
@@ -3861,10 +3878,10 @@
     },
     "booking": {
       "status": "open",
-      "checked": "2026-12-22",
+      "checked": "2026-12-24",
       "localName": "開普敦 O’Two Mar 酒店",
       "openingLabel": "預計開幕",
-      "note": "第三方曾列出 5 月 10 至 12 日雙人入住的豪華海景房。飯店直訂系統明列 5 月 10 日開幕，但同一期間本次未顯示 Mar 房價。",
+      "note": "第三方曾列出 5 月 10 至 12 日雙人入住的豪華海景房。飯店直訂系統明列 5 月 10 日開幕，但同一期間本次未顯示 Mar 房價。12 月 24 日本輪第三方查到 2027 年 5 月 10–11 日、2 人 1 房，豪華海景房 ZAR 16,468.20；僅為當時查價，非正式開幕證據。",
       "url": "https://www.booking.com/hotel/za/mar-by-o-two-hotels.en-gb.html",
       "action": "查詢第三方房價",
       "channel": "第三方",
@@ -4622,5 +4639,215 @@
       "action": "查看飯店公告"
     },
     "bookingStatus": "訂房狀態待確認"
+  },
+  {
+    "row": [
+      "Fairmont Ajdan Al Khobar",
+      "沙烏地阿拉伯",
+      "Al Khobar",
+      "Fairmont",
+      "2027",
+      "160 間客房 · 原公告目標",
+      "https://press.accor.com/fairmont-hotels-amp-resorts-strengthens-saudi-arabian-presence/?lang=eng",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "東部省",
+    "profile": "雅高／Fairmont 公告新奢華酒店，規劃 160 間客房及服務式公寓，確切公寓數目及開幕房晚未確認。",
+    "progress": "雅高／Fairmont 公告新奢華酒店，規劃 160 間客房及服務式公寓，確切公寓數目及開幕房晚未確認。",
+    "links": [],
+    "checked": "2026-12-24",
+    "risk": "",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://press.accor.com/fairmont-hotels-amp-resorts-strengthens-saudi-arabian-presence/?lang=eng",
+      "checked": "2026-12-24"
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-24",
+      "localName": "Fairmont Ajdan Al Khobar",
+      "openingLabel": "預計開幕",
+      "note": "已核對官方飯店／工程計畫，尚無本輪實際可訂日期及房價證據。",
+      "url": "https://press.accor.com/fairmont-hotels-amp-resorts-strengthens-saudi-arabian-presence/?lang=eng",
+      "action": "查看官方公告"
+    },
+    "bookingStatus": "訂房狀態待確認"
+  },
+  {
+    "row": [
+      "Fairmont Rua Al Madinah",
+      "沙烏地阿拉伯",
+      "麥地那",
+      "Fairmont",
+      "2028",
+      "143 間 · 另有 120 戶住宅",
+      "https://press.accor.com/fairmont-hotels-amp-resorts-strengthens-saudi-arabian-presence/?lang=eng",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "麥地那省",
+    "profile": "雅高／Fairmont 公告麥地那新奢華酒店 143 間住宿單位及 120 戶私人住宅；開幕為原 2028 年目標。",
+    "progress": "雅高／Fairmont 公告麥地那新奢華酒店 143 間住宿單位及 120 戶私人住宅；開幕為原 2028 年目標。",
+    "links": [],
+    "checked": "2026-12-24",
+    "risk": "",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://press.accor.com/fairmont-hotels-amp-resorts-strengthens-saudi-arabian-presence/?lang=eng",
+      "checked": "2026-12-24"
+    }
+  },
+  {
+    "row": [
+      "Waldorf Astoria Tanger",
+      "摩洛哥",
+      "丹吉爾",
+      "Waldorf Astoria",
+      "2028",
+      "115 間 · 包含 21 棟別墅",
+      "https://stories.hilton.com/emea/releases/moroccos-first-waldorf-astoria-debuts-with-milestone-signing-in-tanger",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "丹吉爾-得土安-胡塞馬大區",
+    "profile": "希爾頓公告摩洛哥首座華爾道夫，預計 2028 年，115 間包括 21 棟別墅。",
+    "progress": "希爾頓公告摩洛哥首座華爾道夫，預計 2028 年，115 間包括 21 棟別墅。",
+    "links": [],
+    "checked": "2026-12-24",
+    "risk": "",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://stories.hilton.com/emea/releases/moroccos-first-waldorf-astoria-debuts-with-milestone-signing-in-tanger",
+      "checked": "2026-12-24"
+    }
+  },
+  {
+    "row": [
+      "Raffles Riyadh THEE ERTH",
+      "沙烏地阿拉伯",
+      "利雅德",
+      "Raffles",
+      "TBA",
+      "230 間酒店住宿 · 年份待確認",
+      "https://erth.sa/ar/accor-and-erth-real-estate-announce-three-new-luxury-hotels-as-centrepiece/",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "利雅德省",
+    "profile": "開發商與雅高簽約的 THEE ERTH 奢華混合用途項目，規劃 230 間酒店住宿。早期 2027 年目標已不能當作最新；2026 年 12 月工程授標報導顯示仍在開發，最新酒店開幕年待確認。",
+    "progress": "開發商與雅高簽約的 THEE ERTH 奢華混合用途項目，規劃 230 間酒店住宿。早期 2027 年目標已不能當作最新；2026 年 12 月工程授標報導顯示仍在開發，最新酒店開幕年待確認。",
+    "links": [
+      [
+        "開發商現行項目",
+        "https://erth.sa/properties/thee-erth/"
+      ],
+      [
+        "工程授標報導",
+        "https://guest.meed.com/consortium-wins-984m-riyadh-mixed-use-scheme-deal/"
+      ]
+    ],
+    "checked": "2026-12-24",
+    "risk": "",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://erth.sa/ar/accor-and-erth-real-estate-announce-three-new-luxury-hotels-as-centrepiece/",
+      "checked": "2026-12-24"
+    }
+  },
+  {
+    "row": [
+      "MGallery Riyadh Resort Al Yasmin",
+      "沙烏地阿拉伯",
+      "利雅德",
+      "MGallery",
+      "TBA",
+      "60 棟度假別墅 · 年份待確認",
+      "https://erth.sa/ar/accor-and-erth-real-estate-announce-three-new-luxury-hotels-as-centrepiece/",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "利雅德省",
+    "profile": "開發商與雅高簽約的 THEE ERTH 奢華混合用途項目，規劃 60 棟度假別墅。早期 2027 年目標已不能當作最新；2026 年 12 月工程授標報導顯示仍在開發，最新酒店開幕年待確認。",
+    "progress": "開發商與雅高簽約的 THEE ERTH 奢華混合用途項目，規劃 60 棟度假別墅。早期 2027 年目標已不能當作最新；2026 年 12 月工程授標報導顯示仍在開發，最新酒店開幕年待確認。",
+    "links": [
+      [
+        "開發商現行項目",
+        "https://erth.sa/properties/thee-erth/"
+      ],
+      [
+        "工程授標報導",
+        "https://guest.meed.com/consortium-wins-984m-riyadh-mixed-use-scheme-deal/"
+      ]
+    ],
+    "checked": "2026-12-24",
+    "risk": "",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://erth.sa/ar/accor-and-erth-real-estate-announce-three-new-luxury-hotels-as-centrepiece/",
+      "checked": "2026-12-24"
+    }
+  },
+  {
+    "row": [
+      "Sofitel Extended Stay Riyadh Al Yasmin",
+      "沙烏地阿拉伯",
+      "利雅德",
+      "Sofitel",
+      "TBA",
+      "250 間長住住宿單位 · 年份待確認",
+      "https://erth.sa/ar/accor-and-erth-real-estate-announce-three-new-luxury-hotels-as-centrepiece/",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "利雅德省",
+    "profile": "開發商與雅高簽約的 THEE ERTH 奢華混合用途項目，規劃 250 間長住住宿單位。早期 2027 年目標已不能當作最新；2026 年 12 月工程授標報導顯示仍在開發，最新酒店開幕年待確認。",
+    "progress": "開發商與雅高簽約的 THEE ERTH 奢華混合用途項目，規劃 250 間長住住宿單位。早期 2027 年目標已不能當作最新；2026 年 12 月工程授標報導顯示仍在開發，最新酒店開幕年待確認。",
+    "links": [
+      [
+        "開發商現行項目",
+        "https://erth.sa/properties/thee-erth/"
+      ],
+      [
+        "工程授標報導",
+        "https://guest.meed.com/consortium-wins-984m-riyadh-mixed-use-scheme-deal/"
+      ]
+    ],
+    "checked": "2026-12-24",
+    "risk": "",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://erth.sa/ar/accor-and-erth-real-estate-announce-three-new-luxury-hotels-as-centrepiece/",
+      "checked": "2026-12-24"
+    }
+  },
+  {
+    "row": [
+      "Montage Ras El Hekma",
+      "埃及",
+      "Ras El Hekma",
+      "Montage",
+      "TBA",
+      "200 間 · 另有 96 戶住宅",
+      "https://www.montage.com/destinations/raselhekma/",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "馬特魯省",
+    "profile": "Montage 與 Modon 公告埃及超奢華海岸酒店，規劃 200 間客房及另 96 戶私人住宅；開幕年尚未公布。",
+    "progress": "Montage 與 Modon 公告埃及超奢華海岸酒店，規劃 200 間客房及另 96 戶私人住宅；開幕年尚未公布。",
+    "links": [
+      [
+        "品牌合作公告",
+        "https://www.montage.com/modon-partners-with-montage-hotels-resorts-to-bring-ultra-luxury-hospitality-brand-to-egypts-ras-el-hekma/"
+      ]
+    ],
+    "checked": "2026-12-24",
+    "risk": "",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.montage.com/destinations/raselhekma/",
+      "checked": "2026-12-24"
+    }
   }
 ]

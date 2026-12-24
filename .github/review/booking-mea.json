@@ -55,14 +55,13 @@
   },
   "003a4f7543b26448": {
     "state": "issue",
-    "date": "2026-12-22",
-    "due": "2027-01-04",
-    "note": "品牌開發名錄列利雅德 2027 年，開發商標示德拉伊耶，尚待訂房日。",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "本輪更新開幕或單館資料，保留原訂房證據，實際可訂日與房價仍需查證。",
     "sources": [
-      "https://www.corinthia.com/en-gb/development/our-portfolio/",
-      "https://www.diriyahcompany.sa/en/hospitality"
+      "https://www.corinthia.com/en-gb/riyadh/"
     ],
-    "hash": "f31bac10f14553b05a9c2e69cb4336094d00609d9acd446f7bbf2f66a3b7cb3b"
+    "hash": "9fb3f55ec04394d3979d21190a2b114b0169a48413dacf42ff1ddb7e0a759ce4"
   },
   "6b0d8baa181c55b1": {
     "state": "issue",
@@ -181,24 +180,23 @@
   },
   "54cdfadaf6b007c7": {
     "state": "issue",
-    "date": "2026-12-22",
-    "due": "2027-01-04",
-    "note": "萊佛士開幕名錄列 2027 年，開發商也列即將開業，尚待開賣日。",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "本輪更新開幕或單館資料，保留原訂房證據，實際可訂日與房價仍需查證。",
     "sources": [
-      "https://www.raffles.com/opening-soon/",
-      "https://www.diriyahcompany.sa/en/hospitality"
+      "https://www.hcoconsult.com/projects/hospitality-leisure-projects/raffles-hotel-diriyah/"
     ],
-    "hash": "1c40191bd8ad2802207bb12f8c5502a22966f509bfb5905fedf640c3d7c8bc7a"
+    "hash": "ae276657f9f2643de8c94690cbe905f197c5ae1680529ea47d9fb5dd4ccf1c98"
   },
   "de0dfb0773d9eba1": {
     "state": "issue",
-    "date": "2026-12-22",
-    "due": "2027-01-04",
-    "note": "希爾頓年度公告列卡薩布蘭卡新館，首個可訂房晚待確認。",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "本輪更新開幕或單館資料，保留原訂房證據，實際可訂日與房價仍需查證。",
     "sources": [
-      "https://stories.hilton.com/emea/releases/hilton-luxury-sets-the-stage-for-2027"
+      "https://stories.hilton.com/releases/new-hilton-openings-in-2027"
     ],
-    "hash": "fab84a53e0c58976a588826f39614285c489dae2418db3e59a07b16d9f36a9d0"
+    "hash": "4ca9dd280047e2cedfa6b86e01d6c7dfcdb155279b3609736e09a6cf485909b6"
   },
   "c1853748f0e5f877": {
     "state": "done",
@@ -243,14 +241,15 @@
     "hash": "b943200b434c182fdafbab9982f3c7e1031b6fcb53b53d5ac34ba9ebf0131c5c"
   },
   "cc4d91500b6a9aec": {
-    "state": "done",
-    "date": "2026-12-22",
-    "note": "投資人簡報列 9 月開業，官網明言接近開幕才開放訂房，現僅能登記通知。",
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "lastDone": "2026-12-22",
+    "note": "本輪更新開幕或單館資料，保留原訂房證據，實際可訂日與房價仍需查證。",
     "sources": [
-      "https://investors.wynnresorts.com/static-files/1f5a74d9-073a-4eda-9959-a4ac8a41cf45#page=16",
-      "https://wynnalmarjanisland.com/rooms-and-suites"
+      "https://www.newsroom.wynnresorts.com/en/wynnalmarjan/wynn-al-marjan-island-partners-with-fundamental-hospitality-to-create-an-all-new-concept/s/aa04ef02-0e6b-4b7a-9e47-7bc357f5d866"
     ],
-    "hash": "f5e75d74142caf0455f5de69b88b812b390cb41779fd9017137d0dcfaa77df88"
+    "hash": "5c8465094ad77c3d151cb89906de95c6eab43f9b2f83d72bcc7d2a0557019e99"
   },
   "774ccc9f4d3a8c1d": {
     "state": "issue",
@@ -498,16 +497,13 @@
     "hash": "26a42a2256b851031906e4ef7904b9ac03174cb309a2e9bc2ac07080a79e59df"
   },
   "5ac4d4f0b392b3b6": {
-    "state": "issue",
-    "date": "2026-12-22",
-    "due": "2026-12-29",
-    "note": "飯店訂房系統明列5月10日開幕，查5月10至12日雙人僅顯示替代館Terra；既有第三方房價尚待重新驗證。",
+    "state": "done",
+    "date": "2026-12-24",
+    "note": "本次查到具日期、房型及價格的第三方房價，非開幕實際首晚。",
     "sources": [
-      "https://www.booking.com/hotel/za/mar-by-o-two-hotels.en-gb.html",
-      "https://www.otwohotels.com/mar/",
-      "https://mar.res.otwohotels.com/ibe/index.aspx?checkin=22/03/2027&lang=en-gb&nights=1&nono=1&propertyID=18527"
+      "https://www.booking.com/hotel/za/mar-by-o-two-hotels.en-gb.html"
     ],
-    "hash": "a747e0a2975ed050f4959226f52243b9e2f0c4f3d578b54db751a3fb7ee2753d"
+    "hash": "4916543976016228adba79d02c7e965c114d5d56272a991fee966eeccd07cf35"
   },
   "4f6d03b1c83e567a": {
     "state": "issue",
@@ -561,5 +557,15 @@
       "https://www.travelweekly.com/Travel-News/Tour-Operators/ak-sanctuary-to-open-its-first-luxury-safari-camp-in-rwanda?ct=hotels"
     ],
     "hash": "b839551c874221bc9c441e39c949fb5fc75219dbad571603c92cad72315a2b3b"
+  },
+  "a939423eb513ad26": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "本輪更新開幕或單館資料，保留原訂房證據，實際可訂日與房價仍需查證。",
+    "sources": [
+      "https://press.accor.com/fairmont-hotels-amp-resorts-strengthens-saudi-arabian-presence/?lang=eng"
+    ],
+    "hash": "496afd8d17dd96803f575483196485f94845b17852c1de2b3682f88b1cb0855f"
   }
 }

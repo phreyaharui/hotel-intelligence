@@ -1,10 +1,10 @@
 {
   "date": "2026-12-24",
   "baselineActive": 582,
-  "activeAfter": 615,
+  "activeAfter": 628,
   "fullPropertyReviews": 0,
   "scope": "至少一項官方／具名二手來源的實際飯店欄位或計畫核對，非全館逐欄完成；實際房價必須具明確日期與房型，分原廠直訂／第三方。",
-  "uniqueActive": 474,
+  "uniqueActive": 628,
   "rows": [
     {
       "region": "taiwan",
@@ -588,72 +588,82 @@
     {
       "region": "mea",
       "name": "Four Seasons Hotel Madinah",
-      "scope": "official-pipeline-only",
-      "livePrice": false,
-      "id": "334a5ba2ff217e83"
+      "id": "334a5ba2ff217e83",
+      "scope": "official-specific",
+      "source": "https://www.fourseasons.com/newopenings/",
+      "livePrice": false
     },
     {
       "region": "mea",
       "name": "Four Seasons Hotel and Private Residences Jeddah at the Corniche",
+      "id": "b6287e7dd2892486",
       "scope": "official-pipeline-only",
-      "livePrice": false,
-      "id": "b6287e7dd2892486"
+      "source": "https://www.fourseasons.com/newopenings/",
+      "livePrice": false
     },
     {
       "region": "mea",
       "name": "Four Seasons Hotel Diriyah",
+      "id": "3c471e873601c9b0",
       "scope": "official-pipeline-only",
-      "livePrice": false,
-      "id": "3c471e873601c9b0"
+      "source": "https://www.fourseasons.com/newopenings/",
+      "livePrice": false
     },
     {
       "region": "mea",
       "name": "Four Seasons Resort NEOM at Sindalah",
+      "id": "80cf665ad25e116c",
       "scope": "official-pipeline-only",
-      "livePrice": false,
-      "id": "80cf665ad25e116c"
+      "source": "https://www.fourseasons.com/newopenings/",
+      "livePrice": false
     },
     {
       "region": "mea",
       "name": "Four Seasons Resort Ajman at Al Zorah",
+      "id": "1e03f239489d632e",
       "scope": "official-pipeline-only",
-      "livePrice": false,
-      "id": "1e03f239489d632e"
+      "source": "https://www.fourseasons.com/newopenings/",
+      "livePrice": false
     },
     {
       "region": "mea",
       "name": "Four Seasons Resort and Residences Ras Al Khaimah at Mina",
+      "id": "f6bb19f683df3a37",
       "scope": "official-pipeline-only",
-      "livePrice": false,
-      "id": "f6bb19f683df3a37"
+      "source": "https://www.fourseasons.com/newopenings/",
+      "livePrice": false
     },
     {
       "region": "mea",
       "name": "Four Seasons Hotel and Private Residences New Cairo Capital at Madinaty",
+      "id": "60cabe54b615e293",
       "scope": "official-pipeline-only",
-      "livePrice": false,
-      "id": "60cabe54b615e293"
+      "source": "https://www.fourseasons.com/newopenings/",
+      "livePrice": false
     },
     {
       "region": "mea",
       "name": "Four Seasons Hotel Luxor",
+      "id": "7c1f5b81b4b98f94",
       "scope": "official-pipeline-only",
-      "livePrice": false,
-      "id": "7c1f5b81b4b98f94"
+      "source": "https://www.fourseasons.com/newopenings/",
+      "livePrice": false
     },
     {
       "region": "mea",
       "name": "Four Seasons Resort Zanzibar",
+      "id": "7850a4200e374004",
       "scope": "official-pipeline-only",
-      "livePrice": false,
-      "id": "7850a4200e374004"
+      "source": "https://www.fourseasons.com/newopenings/",
+      "livePrice": false
     },
     {
       "region": "mea",
       "name": "Four Seasons Hotel Beirut",
+      "id": "99ea2b25a275b675",
       "scope": "official-pipeline-only",
-      "livePrice": false,
-      "id": "99ea2b25a275b675"
+      "source": "https://www.fourseasons.com/newopenings/",
+      "livePrice": false
     },
     {
       "region": "americas",
@@ -3598,6 +3608,1242 @@
       "scope": "official-specific",
       "source": "https://maraey.com/hoteis/",
       "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Regent Jeddah Corniche",
+      "id": "47d9d3083c7c78e2",
+      "scope": "official-specific",
+      "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-prepares-for-a-landmark-year-of-regent-and-six-senses-openings",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "1 Hotel Diriyah",
+      "id": "a12abb6b49b47151",
+      "scope": "official-pipeline-only",
+      "source": "https://www.1hotels.com/sprouting-soon",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Address Diriyah",
+      "id": "51161a91a6161dee",
+      "scope": "official-pipeline-only",
+      "source": "https://www.diriyahcompany.sa/en/hospitality",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Baccarat Hotel & Residences Dubai",
+      "id": "d802efe0eb67e1a8",
+      "scope": "official-specific",
+      "source": "https://www.h-h.ae/development/baccarat-hotel-residences",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Rosewood Diriyah",
+      "id": "e08cf5d043ca0e83",
+      "scope": "official-specific",
+      "source": "https://www.diriyahcompany.sa/en/news/diriyah-luxury-hotels",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Six Senses Wadi Safar",
+      "id": "ff68f8e5bd865913",
+      "scope": "official-specific",
+      "source": "https://www.sixsenses.com/en/new-openings/wadi-safar/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Amansamar",
+      "id": "0737e3ffbabb9294",
+      "scope": "official-specific",
+      "source": "https://www.aman.com/resorts/amansamar",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Baccarat Hotel Diriyah",
+      "id": "e14bd16a36574c11",
+      "scope": "official-pipeline-only",
+      "source": "https://www.baccarathotels.com/hotels-residences",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Capella Diriyah",
+      "id": "0d205124489d8694",
+      "scope": "official-specific",
+      "source": "https://capellahotels.com/en/capella-diriyah",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Corinthia Diriyah",
+      "id": "003a4f7543b26448",
+      "scope": "official-specific",
+      "source": "https://www.corinthia.com/en-gb/development/our-portfolio/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "The Chedi Trojena",
+      "id": "7490b404776b382c",
+      "scope": "official-pipeline-only",
+      "source": "https://www.chedihotels.com/destinations/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Chedi Soudah Peaks",
+      "id": "97ee8b259c2ded95",
+      "scope": "official-pipeline-only",
+      "source": "https://www.chedihotels.com/destinations/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "The Oberoi Sukoonvilas, Wadi Safar",
+      "id": "6b0d8baa181c55b1",
+      "scope": "official-specific",
+      "source": "https://www.oberoihotels.com/travel/the-oberoi-sukoonvilas-wadi-safar-saudi-arabia/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Andaz Jaumur Marina",
+      "id": "3960584c18754813",
+      "scope": "official-pipeline-only",
+      "source": "https://efile.fara.gov/docs/6162-Informational-Materials-20241003-35.pdf#page=1",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Clinique La Prairie AMAALA",
+      "id": "4e66b6c45b847b9a",
+      "scope": "official-specific",
+      "source": "https://www.redseaglobal.com/en/portfolio/amaala/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Mandarin Oriental Winter Palace, Luxor",
+      "id": "452df033db0f7204",
+      "scope": "official-specific",
+      "source": "https://press.mandarinoriental.com/mo-luxor-aswan-nile-cruise/?lang=eng",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Mandarin Oriental Old Cataract, Aswan",
+      "id": "39bace18b68aae8d",
+      "scope": "official-specific",
+      "source": "https://press.mandarinoriental.com/mo-luxor-aswan-nile-cruise/?lang=eng",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Park Hyatt Jaumur",
+      "id": "b8ee5162d41bcc46",
+      "scope": "official-pipeline-only",
+      "source": "https://efile.fara.gov/docs/6162-Informational-Materials-20241003-35.pdf#page=1",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "The Okura Resort Muscat",
+      "id": "b03374eefe981c39",
+      "scope": "official-pipeline-only",
+      "source": "https://okura.com/press/20221205-the-okura-resort-muscat-to-open-in-2027/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Vestige Xaudum",
+      "id": "fc303ce53f5c104d",
+      "scope": "official-specific",
+      "source": "https://vestigecollection.com/xaudum/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Raffles Diriyah",
+      "id": "54cdfadaf6b007c7",
+      "scope": "official-specific",
+      "source": "https://www.raffles.com/opening-soon/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Casa Alba Casablanca",
+      "id": "de0dfb0773d9eba1",
+      "scope": "official-specific",
+      "source": "https://stories.hilton.com/emea/releases/hilton-luxury-sets-the-stage-for-2027",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Shompole",
+      "id": "1559ec41e377f85e",
+      "scope": "official-specific",
+      "source": "https://greatplainsconservation.com/shompole/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Ngorongoro Explorer by Elewana",
+      "id": "97d09540ddf4b159",
+      "scope": "official-specific",
+      "source": "https://www.elewanacollection.com/ngorongoro-explorer/at-a-glance/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Chedi Wadi Safar",
+      "id": "57a6ff7d4313f0cc",
+      "scope": "official-specific",
+      "source": "https://www.chedihotels.com/wadi-safar/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "The Alba, Dubai, Dorchester Collection",
+      "id": "6c3be2b723654944",
+      "scope": "official-specific",
+      "source": "https://media.dorchestercollection.com/the-alba/?lang=eng",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Rosewood Dubai",
+      "id": "78e2895690db9d9d",
+      "scope": "official-specific",
+      "source": "https://www.rosewoodhotels.com/en/dubai",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Wynn Al Marjan Island",
+      "id": "cc4d91500b6a9aec",
+      "scope": "official-specific",
+      "source": "https://investors.wynnresorts.com/node/21671/html",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Janu Al Marjan Island",
+      "id": "61a8c515a266ca81",
+      "scope": "official-specific",
+      "source": "https://investors.wynnresorts.com/node/21671/html",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Corinthia Gewan Island",
+      "id": "774ccc9f4d3a8c1d",
+      "scope": "official-specific",
+      "source": "https://www.corinthia.com/en-gb/latest-news/mohammed-wazir-to-lead-corinthia-gewan-island-qatar/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Anantara Sharjah Resort",
+      "id": "51e895b7df9bd3d2",
+      "scope": "official-specific",
+      "source": "https://www.anantara.com/en/sharjah",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Anantara Bandar Al Khairan Resort",
+      "id": "bcd0317c9a473d18",
+      "scope": "official-specific",
+      "source": "https://www.anantara.com/en/bandar-al-khairan",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Anantara Zanzibar Resort & Residences",
+      "id": "e0f869ff75180fcc",
+      "scope": "official-specific",
+      "source": "https://www.anantara.com/en/zanzibar",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Anantara Trojena Resort",
+      "id": "ce7cd7f212c38a35",
+      "scope": "official-pipeline-only",
+      "source": "https://www.minorhotels.com/en/upcoming-openings",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Aman Dubai",
+      "id": "9b67279a4b6268a5",
+      "scope": "official-specific",
+      "source": "https://www.aman.com/resorts/aman-dubai",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Aman AlUla",
+      "id": "a3b4ae3d6c145007",
+      "scope": "official-pipeline-only",
+      "source": "https://www.aman.com/new-developments",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Aman Karingani",
+      "id": "4bac5888ec5d4e14",
+      "scope": "official-specific",
+      "source": "https://www.aman.com/resorts/aman-karingani",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Janu Dubai",
+      "id": "8099de820398fa4f",
+      "scope": "official-pipeline-only",
+      "source": "https://www.janu.com/destinations/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Janu AlUla",
+      "id": "12a4161a7629fbf3",
+      "scope": "official-pipeline-only",
+      "source": "https://www.janu.com/destinations/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Janu Diriyah",
+      "id": "91fb68faebdc7479",
+      "scope": "official-pipeline-only",
+      "source": "https://www.janu.com/destinations/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Four Seasons Resort and Private Residences Muscat",
+      "id": "84e07a2c28a7de25",
+      "scope": "official-specific",
+      "source": "https://omran.om/en/projects/four-seasons-resort-and-private-residences-muscat",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Wilderness Etosha",
+      "id": "e40d508f5c7e00d5",
+      "scope": "official-specific",
+      "source": "https://www.wildernessdestinations.com/journal/your-guide-to-africa/2026-with-wilderness",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Armani Hotel Diriyah",
+      "id": "1827c0ff99210c9f",
+      "scope": "official-pipeline-only",
+      "source": "https://www.diriyahcompany.sa/en/news/diriyah-luxury-hotels",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "The Ritz-Carlton Diriyah",
+      "id": "e927bfca1fee9c05",
+      "scope": "official-pipeline-only",
+      "source": "https://www.diriyahcompany.sa/en/hospitality",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Orient Express Diriyah",
+      "id": "80b5850b6359c8fc",
+      "scope": "official-pipeline-only",
+      "source": "https://www.diriyahcompany.sa/en/hospitality",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Park Hyatt Diriyah",
+      "id": "34d7d5b4dbf8a97d",
+      "scope": "official-pipeline-only",
+      "source": "https://www.diriyahcompany.sa/en/hospitality",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Fauchon L’Hotel Diriyah",
+      "id": "1373f0ccafc314cd",
+      "scope": "official-specific",
+      "source": "https://www.fauchonhospitality.com/wp-content/uploads/2026/05/Fauchon-L-Hotel-Diriyah-Property.pdf#page=1",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Wadi Hanifah, LXR Hotels & Resorts",
+      "id": "30d30d16380e08c3",
+      "scope": "official-pipeline-only",
+      "source": "https://stories.hilton.com/releases/hilton-plans-to-more-than-quadruple-its-presence-in-saudi-arabia",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Mapula Lodge",
+      "id": "db9b66cf83ec929c",
+      "scope": "official-specific",
+      "source": "https://desertdelta.com/camps/mapula/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Mokolwane Plains",
+      "id": "91204a4e0a95a19a",
+      "scope": "official-specific",
+      "source": "https://naturalselection.travel/camps/mokolwane-plains/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Achikunda Luxury Camp",
+      "id": "4a88c1e60c83273e",
+      "scope": "official-specific",
+      "source": "https://shearzonesafaris.com/property/achikunda-luxury-camp/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "LUX* Xinii Mababe",
+      "id": "95cc42e7d3acf3e7",
+      "scope": "official-specific",
+      "source": "https://press.theluxcollective.com/en/press-releases/theluxcollective-next-chapter-of-global-growth",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Regent Riyadh KAFD",
+      "id": "01726c91da851b04",
+      "scope": "official-pipeline-only",
+      "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2024/regent-and-intercontinental-hotels-to-open-in-the-king-abdullah-financial-district-kafd",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "InterContinental Riyadh KAFD",
+      "id": "59067d844b4b26f4",
+      "scope": "official-pipeline-only",
+      "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2024/regent-and-intercontinental-hotels-to-open-in-the-king-abdullah-financial-district-kafd",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Sofitel Legend Pyramids Giza",
+      "id": "713c24a0bf69d415",
+      "scope": "official-specific",
+      "source": "https://press.accor.com/accor-and-adtic-announce-the-signing-of-sofitel-legend-pyramids-giza-in-egypt-just-steps-away-from-the-grand-egyptian-museum/?lang=eng",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "The Admiral",
+      "id": "e69278daa6bc0f9b",
+      "scope": "official-specific",
+      "source": "https://gondwana-collection.com/news/groundbreaking-of-the-admiral-hotel-walvis-bay",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Elewana Lake Kivumba Akagera",
+      "id": "8bde9ad8ec644e17",
+      "scope": "official-specific",
+      "source": "https://media.minorhotels.com/en-GLO/275554-elewana-to-open-first-rwanda-property-in-2027/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Pendry Diriyah",
+      "id": "245ec0e52900bcb8",
+      "scope": "official-pipeline-only",
+      "source": "https://www.diriyahcompany.sa/en/news/diriyah-gate-development-authority-signs-16-new-global-hotel-brands-to-its-hospitality-portfolio",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Waldorf Astoria Riyadh Diriyah",
+      "id": "c1bdf0a28bd785fe",
+      "scope": "official-pipeline-only",
+      "source": "https://www.diriyahcompany.sa/en/news/diriyah-gate-development-authority-signs-16-new-global-hotel-brands-to-its-hospitality-portfolio",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Anantara Diriyah Hotel",
+      "id": "d8330ddb20755d9b",
+      "scope": "official-pipeline-only",
+      "source": "https://www.diriyahcompany.sa/en/hospitality",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "The Diriyah EDITION",
+      "id": "b49ab0cc94240b1f",
+      "scope": "official-pipeline-only",
+      "source": "https://www.diriyahcompany.sa/en/hospitality",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Taj Diriyah",
+      "id": "4895efb4e4c7d1bd",
+      "scope": "official-pipeline-only",
+      "source": "https://www.diriyahcompany.sa/en/hospitality",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Faena Wadi Safar",
+      "id": "43e9c6a6f0078121",
+      "scope": "official-pipeline-only",
+      "source": "https://www.diriyahcompany.sa/en/hospitality",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Montage Wadi Safar",
+      "id": "2a3dc9cd5d8a3c46",
+      "scope": "official-pipeline-only",
+      "source": "https://www.diriyahcompany.sa/en/hospitality",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Corinthia Dubai",
+      "id": "89f22455bcd051ea",
+      "scope": "official-specific",
+      "source": "https://www.corinthia.com/en-gb/dubai/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Chedi Ras Al Hadd",
+      "id": "c68d0afa10365613",
+      "scope": "official-pipeline-only",
+      "source": "https://www.chedihotels.com/destinations/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Tivoli Bilaj Al Jazayer Bahrain Resort",
+      "id": "6c5315a097f9455a",
+      "scope": "official-specific",
+      "source": "https://www.tivolihotels.com/en/tivoli-bilaj-al-jazayer-bahrain",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Six Senses Tel Aviv",
+      "id": "ed84d66e3f3770a5",
+      "scope": "official-specific",
+      "source": "https://www.sixsenses.com/en/new-openings/tel-aviv",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "LUX* Al Bridi",
+      "id": "2c12bfa4bb0d522a",
+      "scope": "official-pipeline-only",
+      "source": "https://press.theluxcollective.com/en/press-releases/theluxcollective-next-chapter-of-global-growth",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "LUX* Khorfakkan",
+      "id": "8e0bf8b8f98ac14b",
+      "scope": "official-pipeline-only",
+      "source": "https://press.theluxcollective.com/en/press-releases/theluxcollective-next-chapter-of-global-growth",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Ulusaba Rock Lodge",
+      "id": "706135cb8b23c2f6",
+      "scope": "official-specific",
+      "source": "https://www.virginlimitededition.com/ulusaba",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "andBeyond Xaranna Okavango Delta Lodge",
+      "id": "df29aea6e9aacd0d",
+      "scope": "official-specific",
+      "source": "https://www.andbeyond.com/lodge-editorial/xaranna-okavango-delta-lodge/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "LUX* Xinii Victoria Falls",
+      "id": "f6e17cfd3c1eda41",
+      "scope": "official-pipeline-only",
+      "source": "https://press.theluxcollective.com/press-releases/theluxcollective-next-chapter-of-global-growth",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "LUX* Serengeti Ormarrei",
+      "id": "d8a628e29c1e603e",
+      "scope": "official-pipeline-only",
+      "source": "https://press.theluxcollective.com/press-releases/theluxcollective-next-chapter-of-global-growth",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "LUX* Akagera",
+      "id": "a34f33fe576d0525",
+      "scope": "official-pipeline-only",
+      "source": "https://press.theluxcollective.com/press-releases/theluxcollective-next-chapter-of-global-growth",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "LUX* Volcanoes",
+      "id": "c4f0717f49e045dc",
+      "scope": "official-pipeline-only",
+      "source": "https://press.theluxcollective.com/press-releases/theluxcollective-next-chapter-of-global-growth",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "LUX* Nyungwe",
+      "id": "602bf5ad7649a572",
+      "scope": "official-pipeline-only",
+      "source": "https://press.theluxcollective.com/press-releases/theluxcollective-next-chapter-of-global-growth",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "W Herzliya",
+      "id": "1e1cd229751be923",
+      "scope": "official-pipeline-only",
+      "source": "https://www.prnewswire.com/news-releases/beyond-the-stay-marriott-internationals-luxury-group-envisions-a-new-era-of-luxury-defined-by-belonging-302954875.html",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Radisson Collection Hotel, Marsa Alam Port Phoenice",
+      "id": "cc642124ad0838bb",
+      "scope": "official-pipeline-only",
+      "source": "https://www.radissonhotels.com/en-us/corporate/media/press-releases/looking-ahead-radisson-collection-expands-in-key-destinations-in-2026-and-2027",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Anantara Siniya Island Resort",
+      "id": "192c7085193755be",
+      "scope": "official-specific",
+      "source": "https://sobharealty.com/media-center/press-releases/umm-al-quwain-anantara-sobha-siniya-groundbreaking",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Anantara Somabay Resort & Residences",
+      "id": "72069ef6a8712823",
+      "scope": "official-specific",
+      "source": "https://media.minorhotels.com/en-GLO/265118-minor-hotels-signs-anantara-somabay-resort-residences-on-egypt-s-red-sea/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "andBeyond Ngorongoro Crater Lodge",
+      "id": "7a61ab4d5c8d6ddf",
+      "scope": "official-specific",
+      "source": "https://www.andbeyond.com/lodge-editorial/ngorongoro-crater-lodge/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Discover Collection Lemomo",
+      "id": "ae29d2d201a957be",
+      "scope": "official-specific",
+      "source": "https://www.discovercollection.com/lemomo",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Virgin Limited Edition – Serengeti",
+      "id": "a65c8a9bad83b293",
+      "scope": "attributed-secondary-specific",
+      "source": "https://www.travelweekly.com/travel-news/hotel-news/virgin-limited-edition-to-debut-a-safari-camp-in-tanzania",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Virgin Limited Edition – Marrakech",
+      "id": "42498c9dc45ce842",
+      "scope": "official-specific",
+      "source": "https://www.virginlimitededition.com/trade-and-press/press-releases/virgin-limited-edition-announces-a-new-hotel-near-marrakech/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Old Njati Luxury Camp",
+      "id": "c0731a5d2bc250e6",
+      "scope": "official-specific",
+      "source": "https://shearzonesafaris.com/property/old-njati-luxury-camp/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Rugari Lodge, an A&K Sanctuary",
+      "id": "b026e91dc6b9523a",
+      "scope": "official-specific",
+      "source": "https://www.abercrombiekent.com/press-releases/aandk-sanctuary-reveals-rugari-lodge-a-volcano-facing-hideaway-for-rwandas-mountain-gorillas",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Aman – Pomene",
+      "id": "bdd8dc544304eade",
+      "scope": "official-specific",
+      "source": "https://karingani.com/wp-content/uploads/2025/11/2025.03.17-Press-Release-KGR-Aman-FINAL9351.pdf#page=1",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Singita – Santa Carolina Island",
+      "id": "c27308d9334dbcd1",
+      "scope": "official-specific",
+      "source": "https://www.anac.gov.mz/o-director-geral-da-administracao-nacional-das-areas-de-conservacao-anac-pejul-calenga-recebeu-em-audiencia-o-executivo-da-singita-management/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "O’Two Mar",
+      "id": "5ac4d4f0b392b3b6",
+      "scope": "official-specific",
+      "source": "https://www.otwohotels.com/mar/",
+      "livePrice": true,
+      "liveChannel": "third-party"
+    },
+    {
+      "region": "mea",
+      "name": "ananea Baron Zanzibar",
+      "id": "4f6d03b1c83e567a",
+      "scope": "official-specific",
+      "source": "https://www.dertour-hotels.com/en/ananea-baron-zanzibar/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Chedi Essaouira",
+      "id": "d3693b9f5d60a41f",
+      "scope": "official-specific",
+      "source": "https://chedihospitality.com/chedi-hospitality-debuts-in-morocco-with-signing-of-two-hotels-in-essaouira-on-the-atlantic-coast/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Chedi Origins Essaouira",
+      "id": "a18d03c6c086c972",
+      "scope": "official-specific",
+      "source": "https://chedihospitality.com/chedi-hospitality-debuts-in-morocco-with-signing-of-two-hotels-in-essaouira-on-the-atlantic-coast/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "SO/ Jeddah – Hotel & Residences",
+      "id": "b23f620d56f43ce3",
+      "scope": "official-pipeline-only",
+      "source": "https://press.accor.com/the-world-awaits-accor-unveils-some-of-its-most-notable-2027-hotel-openings/?lang=eng",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Vestige Sorris Sorris",
+      "id": "39a7b8894e524127",
+      "scope": "official-specific",
+      "source": "https://vestigecollection.com/namibia/sorris-sorris/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Vestige Omatendeka",
+      "id": "fed638965541746c",
+      "scope": "official-specific",
+      "source": "https://vestigecollection.com/namibia/omatendeka/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Vestige Sheya Shuushona",
+      "id": "26b8dede6c876eb1",
+      "scope": "official-specific",
+      "source": "https://vestigecollection.com/namibia/sheya-shuushona/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Four Seasons Aswan（暫名）",
+      "id": "f9224059f6f407a4",
+      "scope": "official-specific",
+      "source": "https://talaatmoustafa.com/Upload/TMG_Strategy_Newsletter_v14.pdf#page=4",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Four Seasons at the Grand Egyptian Museum（暫名）",
+      "id": "b01c75536580a6de",
+      "scope": "official-specific",
+      "source": "https://talaatmoustafa.com/Upload/TMG_Strategy_Newsletter_v14.pdf#page=4",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Sofitel El Gouna Resort",
+      "id": "5552027cc63df1f4",
+      "scope": "official-specific",
+      "source": "https://press.accor.com/sofitel-and-orascom-development-egypt-announce-the-signing-of-sofitel-el-gouna-a-flagship-luxury-resort-on-egypts-red-sea-coast/?lang=eng",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Singita Bonolo",
+      "id": "6156b792e04e1364",
+      "scope": "attributed-secondary-specific",
+      "source": "https://latteluxurynews.com/2026/12/14/singita-debuts-in-botswanas-okavango-delta/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Baron Cascades Sharm El Sheikh",
+      "id": "c95002950baee8ad",
+      "scope": "official-specific",
+      "source": "https://baronhotels.com/the-luxury-of-time-at-baron-cascades/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Baron Island Sahl Hasheesh",
+      "id": "fb6505ec1c1ea9d4",
+      "scope": "official-specific",
+      "source": "https://baronhotels.com/baron-island-sahl-hasheesh/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Baron Eclipse Sahl Hasheesh",
+      "id": "f5fe30fc5f8eddbb",
+      "scope": "official-specific",
+      "source": "https://baronhotels.com/baron-eclipse-sahl-hasheesh/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Anantara Retreat Rabat",
+      "id": "63c5286ef574d4ea",
+      "scope": "official-specific",
+      "source": "https://media.minorhotels.com/en-GLO/272736-minor-hotels-announces-morocco-debut-with-signing-of-anantara-retreat-rabat/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Fairmont Ajdan Al Khobar",
+      "id": "a939423eb513ad26",
+      "scope": "official-specific",
+      "source": "https://press.accor.com/fairmont-hotels-amp-resorts-strengthens-saudi-arabian-presence/?lang=eng",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Fairmont Rua Al Madinah",
+      "id": "5d9c0432749bb1a3",
+      "scope": "official-specific",
+      "source": "https://press.accor.com/fairmont-hotels-amp-resorts-strengthens-saudi-arabian-presence/?lang=eng",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Waldorf Astoria Tanger",
+      "id": "4659d74e56af24e2",
+      "scope": "official-specific",
+      "source": "https://stories.hilton.com/emea/releases/moroccos-first-waldorf-astoria-debuts-with-milestone-signing-in-tanger",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Raffles Riyadh THEE ERTH",
+      "id": "4135ee86efc2e298",
+      "scope": "official-specific",
+      "source": "https://erth.sa/ar/accor-and-erth-real-estate-announce-three-new-luxury-hotels-as-centrepiece/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "MGallery Riyadh Resort Al Yasmin",
+      "id": "13b479d3a0561c5c",
+      "scope": "official-specific",
+      "source": "https://erth.sa/ar/accor-and-erth-real-estate-announce-three-new-luxury-hotels-as-centrepiece/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Sofitel Extended Stay Riyadh Al Yasmin",
+      "id": "a967b9162f0085df",
+      "scope": "official-specific",
+      "source": "https://erth.sa/ar/accor-and-erth-real-estate-announce-three-new-luxury-hotels-as-centrepiece/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Montage Ras El Hekma",
+      "id": "e55fdc9b006f8094",
+      "scope": "official-specific",
+      "source": "https://www.montage.com/destinations/raselhekma/",
+      "livePrice": false
+    },
+    {
+      "region": "oceania",
+      "name": "Waldorf Astoria Sydney",
+      "id": "07f888976ff75b95",
+      "scope": "official-pipeline-only",
+      "source": "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027",
+      "livePrice": false
+    },
+    {
+      "region": "oceania",
+      "name": "LXR Hotels & Resorts Gold Coast",
+      "id": "90e42c096ceff42b",
+      "scope": "official-pipeline-only",
+      "source": "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027",
+      "livePrice": false
+    },
+    {
+      "region": "oceania",
+      "name": "Sheraton Christchurch",
+      "id": "384277db2e1e4859",
+      "scope": "official-specific",
+      "source": "https://www.marriott.com/en-us/marriott-brands/portfolio/openings.mi",
+      "livePrice": false
+    },
+    {
+      "region": "oceania",
+      "name": "Emirates Wolgan Valley, a Ritz-Carlton Lodge",
+      "id": "ea4d0a768084bf29",
+      "scope": "official-specific",
+      "source": "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
+      "livePrice": false
+    },
+    {
+      "region": "oceania",
+      "name": "Le Méridien Lindeman Island Resort & Spa",
+      "id": "c11f5c4d7cff8fa8",
+      "scope": "official-pipeline-only",
+      "source": "https://www.marriott.com/meeting-event-hotels/group-reservations/anzp-meetings",
+      "livePrice": false
+    },
+    {
+      "region": "oceania",
+      "name": "The St. Regis Queenstown",
+      "id": "29f9b5598726247d",
+      "scope": "attributed-secondary-specific",
+      "source": "https://marketing.queenstownnz.nz/acton/media/44251/qcb-newsletter-mar-2026",
+      "livePrice": false
+    },
+    {
+      "region": "oceania",
+      "name": "Regent Bora Bora",
+      "id": "89a1b48beb4123c2",
+      "scope": "official-specific",
+      "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/regent-hotels-and-resorts-to-debut-in-french-polynesia-with-signing-of-regent-bora-bora?cm_mmc=social_own-_-re-_-glo-_-qe-_-ev-_-fb",
+      "livePrice": false
+    },
+    {
+      "region": "oceania",
+      "name": "NOCTIS by Kamana",
+      "id": "99e92fbe4e4b4a8d",
+      "scope": "official-pipeline-only",
+      "source": "https://www.toda.co.jp/english/investor_relations/pdf/results-briefing-202509.pdf#page=51",
+      "livePrice": false
+    },
+    {
+      "region": "oceania",
+      "name": "JW Marriott Fiji Resort & Spa",
+      "id": "981253567fe69fcf",
+      "scope": "official-pipeline-only",
+      "source": "https://www.marriott.com/en-us/destinations/fiji.mi",
+      "livePrice": false
+    },
+    {
+      "region": "oceania",
+      "name": "COMO The Carter",
+      "id": "7d33c8bf6808615b",
+      "scope": "official-specific",
+      "source": "https://de87ve0y4m3tc.cloudfront.net/comohotels.com-2459770069/cms/pressroom/press_release_como_hotels_and_resorts_announced_as_the_hotel_operator_for_landmark_melbourne_development.pdf",
+      "livePrice": false
+    },
+    {
+      "region": "oceania",
+      "name": "InterContinental Barossa Resort & Spa",
+      "id": "260c722c084d49d9",
+      "scope": "official-pipeline-only",
+      "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-fills-the-luxury-gap-in-the-barossa",
+      "livePrice": false
+    },
+    {
+      "region": "oceania",
+      "name": "InterContinental Parramatta",
+      "id": "bb21aaee170a75c6",
+      "scope": "official-pipeline-only",
+      "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2021/intercontinental-parramatta-to-become-greater-western-sydneys-home-of-luxury-travel",
+      "livePrice": false
+    },
+    {
+      "region": "oceania",
+      "name": "Four Seasons Hotel Melbourne",
+      "id": "f12d101e42bc558d",
+      "scope": "official-pipeline-only",
+      "source": "https://press.fourseasons.com/news-releases/2022/new-four-seasons-in-melbourne/",
+      "livePrice": false
+    },
+    {
+      "region": "oceania",
+      "name": "The Grand Resort Rarotonga",
+      "id": "1c4d99915a14e3a6",
+      "scope": "official-specific",
+      "source": "https://www.grandrarotonga.com/resort",
+      "livePrice": true,
+      "liveChannel": "third-party"
+    },
+    {
+      "region": "oceania",
+      "name": "Sydney Marriott Hotel Parramatta",
+      "id": "3f98e0341e8d748d",
+      "scope": "official-pipeline-only",
+      "source": "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
+      "livePrice": false
+    },
+    {
+      "region": "oceania",
+      "name": "Kimpton Mayfair Adelaide",
+      "id": "530c7d01fff1aaf0",
+      "scope": "official-specific",
+      "source": "https://www.ihg.com/kimptonhotels/hotels/us/en/adelaide/adlmf/hoteldetail",
+      "livePrice": true,
+      "liveChannel": "third-party"
+    },
+    {
+      "region": "oceania",
+      "name": "Crystalbrook Aurora",
+      "id": "7d34a6711f018530",
+      "scope": "official-specific",
+      "source": "https://www.crystalbrookcollection.com/aurora",
+      "livePrice": false
+    },
+    {
+      "region": "oceania",
+      "name": "Eco Suites Canberra",
+      "id": "eb0b7f8f2c03b256",
+      "scope": "official-specific",
+      "source": "https://www.ecosuitescanberra.com.au/",
+      "livePrice": false
+    },
+    {
+      "region": "oceania",
+      "name": "Bullo River Station",
+      "id": "f7066b6b503a4071",
+      "scope": "official-specific",
+      "source": "https://www.bulloriver.com.au/faq",
+      "livePrice": false
+    },
+    {
+      "region": "oceania",
+      "name": "Sal Salis Ningaloo Reef",
+      "id": "e6792489373825ea",
+      "scope": "official-specific",
+      "source": "https://www.salsalis.com.au/guest-information/faqs/",
+      "livePrice": false
+    },
+    {
+      "region": "oceania",
+      "name": "One&Only Fiji",
+      "id": "290895a22dcab113",
+      "scope": "official-pipeline-only",
+      "source": "https://www.kerznercommunications.com/kerzner-international-announces-new-oneonly-resort-and-private-homes-to-open-in-fiji/?lang=eng",
+      "livePrice": false
+    },
+    {
+      "region": "oceania",
+      "name": "Marina Mirage Gold Coast, a Luxury Collection Resort",
+      "id": "5f8dff9ad1f2e4e0",
+      "scope": "official-specific",
+      "source": "https://marinamirage.com.au/hotel/",
+      "livePrice": false
+    },
+    {
+      "region": "oceania",
+      "name": "Kirra Point Hotel",
+      "id": "204ccbfe608975aa",
+      "scope": "official-specific",
+      "source": "https://ktqgroup.com.au/project/kirra-point-precinct/",
+      "livePrice": false
+    },
+    {
+      "region": "oceania",
+      "name": "The St. Regis Gold Coast",
+      "id": "87f5c7165b6728ec",
+      "scope": "attributed-secondary-specific",
+      "source": "https://www.businessevents.australia.com/en/news/infrastructure-developments-2026-and-beyond",
+      "livePrice": false
+    },
+    {
+      "region": "oceania",
+      "name": "The Ritz-Carlton, Gold Coast",
+      "id": "d98354d234d6e4ea",
+      "scope": "attributed-secondary-specific",
+      "source": "https://imperium-pm.com/projects/hotels-resorts-ritz-carlton-gold-coast/",
+      "livePrice": false
+    },
+    {
+      "region": "oceania",
+      "name": "Sofitel Fiji Vatu Talei Resort",
+      "id": "59e5d75e22fe6b6c",
+      "scope": "official-specific",
+      "source": "https://all.accor.com/hotel/C7C5/index.en.shtml",
+      "livePrice": false
+    },
+    {
+      "region": "oceania",
+      "name": "Laval Hunter Valley",
+      "id": "847a727c42da5ae1",
+      "scope": "official-specific",
+      "source": "https://belmogroup.com/belmo-group-expands-with-luxury-hunter-valley-hotel/",
+      "livePrice": false
+    },
+    {
+      "region": "oceania",
+      "name": "Mango Hill Hotel（暫名）",
+      "id": "347d15ce3be69900",
+      "scope": "official-pipeline-only",
+      "source": "https://laviehotels.com/premium-accommodation-arrives-in-moreton-bay-work-begins-on-mango-hill-hotel/",
+      "livePrice": false
+    },
+    {
+      "region": "oceania",
+      "name": "QT Parramatta",
+      "id": "05fe2d857c44b4d2",
+      "scope": "official-pipeline-only",
+      "source": "https://announcements.asx.com.au/asxpdf/20261023/pdf/075p770yg53mgk.pdf#page=6",
+      "livePrice": false
+    },
+    {
+      "region": "oceania",
+      "name": "Noosa Springs Boutique Hotel",
+      "id": "2ef6a62ce8e8149a",
+      "scope": "official-specific",
+      "source": "https://ghproperties.com.au/collection/noosa-springs-hotel-development/",
+      "livePrice": false
+    },
+    {
+      "region": "oceania",
+      "name": "The Calile Noosa",
+      "id": "9b9d16af1687a01b",
+      "scope": "official-pipeline-only",
+      "source": "https://www.visitnoosa.com.au/blog/the-calile-goes-coastal",
+      "livePrice": false
+    },
+    {
+      "region": "oceania",
+      "name": "Radisson Blu Mirage Resort, Fiji Naisoso Island",
+      "id": "1477327e5b877024",
+      "scope": "official-pipeline-only",
+      "source": "https://www.prnewswire.com/apac/news-releases/radisson-hotel-group-highlights-strategic-growth-across-southeast-asia-pacific-302825404.html",
+      "livePrice": false
+    },
+    {
+      "region": "oceania",
+      "name": "Crystalbrook Sydney Harbour",
+      "id": "e6cdbed24ad26b48",
+      "scope": "official-specific",
+      "source": "https://www.crystalbrookcollection.com/sydney-harbour",
+      "livePrice": false
+    },
+    {
+      "region": "oceania",
+      "name": "Regent Melbourne",
+      "id": "0469d979d2d93eb3",
+      "scope": "official-specific",
+      "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-and-long-term-partner-salter-brothers-to-deliver-a-number-of-major-luxury",
+      "livePrice": false
+    },
+    {
+      "region": "oceania",
+      "name": "InterContinental Melbourne Riverfront",
+      "id": "2d943ade29585a4b",
+      "scope": "official-specific",
+      "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-and-long-term-partner-salter-brothers-to-deliver-a-number-of-major-luxury",
+      "livePrice": false
+    },
+    {
+      "region": "oceania",
+      "name": "InterContinental Canberra",
+      "id": "7e374dce69f28091",
+      "scope": "official-specific",
+      "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-and-long-term-partner-salter-brothers-to-deliver-a-number-of-major-luxury",
+      "livePrice": false
+    },
+    {
+      "region": "oceania",
+      "name": "Lancemore McLaren Vale",
+      "id": "8412bcc5b8a3dde0",
+      "scope": "official-specific",
+      "source": "https://lancemore.com.au/about-us/",
+      "livePrice": false
+    },
+    {
+      "region": "oceania",
+      "name": "Oakwood Premier Adelaide",
+      "id": "105e54df248d92f7",
+      "scope": "official-specific",
+      "source": "https://trade.southaustralia.com/special-interest/luxury-experiences/coming-soon",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Musesenji River Camp",
+      "id": "c1853748f0e5f877",
+      "scope": "official-specific",
+      "source": "https://kerdowneyzambia.com/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "The Langham Diriyah",
+      "id": "2579ce8df378f2d6",
+      "scope": "official-pipeline-only",
+      "source": "https://www.langhamhotels.com/en/hotels/destination-listing",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "Nkelenga Tented Bush Villa",
+      "id": "daee75c39751b9e4",
+      "scope": "official-specific",
+      "source": "https://thornybush.com/lodge/nkelenga-private-villa/",
+      "livePrice": false
+    },
+    {
+      "region": "mea",
+      "name": "andBeyond Suyian Homestead",
+      "id": "c4e3bf46e354737d",
+      "scope": "attributed-secondary-specific",
+      "source": "https://atta.travel/resource/now-open--suyian-homestead--where-rare-views-meet-the-warmth-of-andbeyond-hospitality--a-new-private-safari-home-in-kenya.html",
+      "livePrice": false
     }
-  ]
+  ],
+  "unresolvedSourceGaps": []
 }

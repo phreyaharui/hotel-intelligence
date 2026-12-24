@@ -13,27 +13,23 @@
   },
   "90e42c096ceff42b": {
     "state": "issue",
-    "date": "2026-12-22",
-    "due": "2027-01-04",
-    "note": "集團最新名單改列第3季，現有訂房頁仍使用原館名，換牌房晚待確認。",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "本輪更新開幕或單館資料，保留原訂房證據，實際可訂日與房價仍需查證。",
     "sources": [
-      "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027",
-      "https://www.hilton.com/en/hotels/oololol-imperial-hotel-gold-coast/",
-      "https://stories.hilton.com/releases/lxr-hotels-resorts-debuts-in-australia-new-signing-in-south-east-queensland"
+      "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027"
     ],
-    "hash": "1cc9f1342bb135fc160cde5a4cb5ffe2743f8bbad7f497361584ed88cb9c5e04"
+    "hash": "e153e3803011e6b5c05eca87234071dcfac6919130528a6826de4cd0d1b97756"
   },
   "384277db2e1e4859": {
     "state": "issue",
-    "date": "2026-12-22",
-    "due": "2027-01-04",
-    "note": "萬豪公告列第3季、會議名錄列第4季，開發商估年中，待核實實際迎賓及開賣日。",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "本輪更新開幕或單館資料，保留原訂房證據，實際可訂日與房價仍需查證。",
     "sources": [
-      "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html",
-      "https://mainlandcapital.co.nz/sheraton-christchurch/",
-      "https://www.marriott.com/meeting-event-hotels/group-reservations/anzp-meetings"
+      "https://www.marriott.com/en-us/marriott-brands/portfolio/openings.mi"
     ],
-    "hash": "c3eb0e5701aa04509d50f2bea6c56fa34e7ee26f27f17b566d7ad3e9c1ffe0f2"
+    "hash": "17c16d433cc9b8869a647f0651ad09b04f3c744f4a73f44c518650aa72082e35"
   },
   "ea4d0a768084bf29": {
     "state": "issue",
@@ -95,13 +91,12 @@
   },
   "1c4d99915a14e3a6": {
     "state": "done",
-    "date": "2026-12-22",
-    "note": "官網頁首列5月開幕及訂房連結，官網優惠另列4月起，實際首日仍須確認。",
+    "date": "2026-12-24",
+    "note": "本次查到具日期、房型及價格的第三方房價，非開幕實際首晚。",
     "sources": [
-      "https://www.grandrarotonga.com/resort",
-      "https://www.grandrarotonga.com/copy-of-specials"
+      "https://www.booking.com/hotel/ck/the-grand-resort-rarotonga.html"
     ],
-    "hash": "cf30d5edfcf6cfffec68e7bc26fdf3f6b7843eb94c788309334e2399d145933b"
+    "hash": "9fd15b83ef84d1dfd83dc0a4501d730bbf64ee505e95759dbb34339b232e05f2"
   },
   "3f98e0341e8d748d": {
     "state": "issue",
@@ -116,12 +111,12 @@
   },
   "530c7d01fff1aaf0": {
     "state": "done",
-    "date": "2026-12-22",
-    "note": "IHG 直訂查2027年1月27至29日、1房1成人，9種房型含1 King Essential現金會員房價。原第三方查價仍為歷史紀錄。",
+    "date": "2026-12-24",
+    "note": "本次查到具日期、房型及價格的第三方房價，非開幕實際首晚。",
     "sources": [
-      "https://www.ihg.com/kimptonhotels/hotels/us/en/adelaide/adlmf/hoteldetail"
+      "https://www.booking.com/hotel/au/kimpton-mayfair-hotel-adelaide-by-ihg.html"
     ],
-    "hash": "b5b1ae4b18b28b1b6543a8228d82a4812d07ea43c5793b9d5d52ea38479f4231"
+    "hash": "c53a0090c0522e49a24a2cec4e309ae42d658f42f93878e32f12893534da5002"
   },
   "7d34a6711f018530": {
     "state": "issue",
@@ -188,5 +183,35 @@
       "https://www.destinationnsw.com.au/newsroom/new-luxury-resort-for-the-hunter-valley"
     ],
     "hash": "86db3b0fdef9bac1a68e89353f90247ab8112925ce98d16e5ad3bb988a188cee"
+  },
+  "e6cdbed24ad26b48": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "本輪更新開幕或單館資料，保留原訂房證據，實際可訂日與房價仍需查證。",
+    "sources": [
+      "https://www.crystalbrookcollection.com/sydney-harbour"
+    ],
+    "hash": "3053753272af6fb45fb33829beded53d65bbfeb582f2c8b50112eebac84d2fe1"
+  },
+  "2d943ade29585a4b": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "本輪更新開幕或單館資料，保留原訂房證據，實際可訂日與房價仍需查證。",
+    "sources": [
+      "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-and-long-term-partner-salter-brothers-to-deliver-a-number-of-major-luxury"
+    ],
+    "hash": "db7b07a4efe2db996b9fc8e87a608f5d457fcee43efc829638726717121dcc41"
+  },
+  "8412bcc5b8a3dde0": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "本輪更新開幕或單館資料，保留原訂房證據，實際可訂日與房價仍需查證。",
+    "sources": [
+      "https://lancemore.com.au/about-us/"
+    ],
+    "hash": "12c7f25c852b8825893b893e279a57c3713773fe9638e6c1d350e445327c2069"
   }
 }
