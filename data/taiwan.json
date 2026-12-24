@@ -448,7 +448,7 @@
       "台北大同區",
       "HUALUXE",
       "2027",
-      "第 1 季 · 199 間",
+      "原第 1 季目標 · 199 間",
       "https://www.ihg.com/hualuxe/hotels/tw/zh/taipei/tpetc/hoteldetail",
       ""
     ],
@@ -466,11 +466,15 @@
       [
         "福容旅展票券適用條件",
         "https://www.fullon-hotels.com.tw/tw/news-detail/5402/"
+      ],
+      [
+        "IHG 英文單館頁",
+        "https://www.ihg.com/hualuxe/hotels/gb/en/taipei/tpetc/hoteldetail"
       ]
     ],
-    "progress": "IHG 預告 2027 年第 1 季開幕。福容旅展住宿券須等飯店實際營運後才能使用。",
+    "progress": "此前品牌列 2027 年第 1 季；福容目前確認 2027 年試營運，單館官網已列台北福容華邑酒店及大同區承德路三段 255 號，未再明載開幕日。實際開業及客房預訂待確認。",
     "risk": "",
-    "checked": "2026-12-22",
+    "checked": "2026-12-24",
     "adminDivision1": "臺北市",
     "searchAliases": [
       "台北福容華邑酒店",
@@ -486,7 +490,7 @@
       "checked": "2026-12-22",
       "localName": "台北福容華邑酒店",
       "openingLabel": "預計開幕",
-      "note": "8 月 30 日當天也未查到可售房價。福容旅展住宿券須等飯店實際營運後才能使用。",
+      "note": "12 月 22 日曾查 2027 年 8 月 30 日未見可售房價；目前單館官網設訂房入口，不等於已有可售房。旅展券須待實際營運後方能使用。",
       "url": "https://www.ihg.com/hualuxe/hotels/tw/zh/taipei/tpetc/hoteldetail",
       "action": "IHG 飯店頁",
       "noRoomsBefore": "2027-08-30",

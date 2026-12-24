@@ -30,15 +30,17 @@
     "hash": "ee442f8bd0162c6b051a1f0c62c678e5cf085ab2e1374472ab54129a16af9c23"
   },
   "c3564aaf79591833": {
-    "state": "done",
-    "date": "2026-12-22",
-    "note": "IHG 單館公告及福容營運計畫均列第 1 季。住宿券可售，仍無法從公告確認可訂房晚。",
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-04",
+    "note": "目前 IHG 中英文館頁均未顯示第 1 季日期，福容旅展仍指 2027 年試營運；保留原目標，重新確認迎賓日。",
     "sources": [
       "https://www.ihg.com/hualuxe/hotels/tw/zh/taipei/tpetc/hoteldetail",
-      "https://money.udn.com/money/story/5612/9664790",
+      "https://www.ihg.com/hualuxe/hotels/gb/en/taipei/tpetc/hoteldetail",
       "https://www.fullon-hotels.com.tw/tw/news-detail/5402/"
     ],
-    "hash": "69178bd91fd6faffe1e6209f415a497e6a008b751fa1adc673b4cb8e731eebf4"
+    "lastDone": "2026-12-22",
+    "hash": "c96640774c460213e6d7d1f5c7df4e4d6fa514b9e33d83d759c3af56a44e6688"
   },
   "38751f633a2f97c5": {
     "state": "done",
