@@ -313,21 +313,24 @@
     "state": "issue",
     "date": "2026-12-24",
     "due": "2027-01-05",
-    "note": "IHG 與長期合作業主 Salter Brothers 宣布既有 InterContinental Melbourne The Rialto 預定 2030 年換牌 Regent；新品牌房量未確認。",
+    "note": "集團與業主公告原 InterContinental Melbourne The Rialto 預計 2030 年更換 Regent 品牌；新房數與精確日期未公開。",
     "sources": [
-      "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-and-long-term-partner-salter-brothers-to-deliver-a-number-of-major-luxury"
+      "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-and-long-term-partner-salter-brothers-to-deliver-a-number-of-major-luxury",
+      "https://salterbrothers.com.au/salter-brothers-hotel-group-complete-hotel-acquisition/",
+      "https://www.melbourne.intercontinental.com/hotel/"
     ],
-    "hash": "54dbe6c3e8281065b5792f62847acd4131ed311cdb7d3369564b4cf30dcc53ce"
+    "hash": "9815a54785918741d3cffb06d402a18bac9cd6c1055d1adbf2781851977ca70d"
   },
   "2d943ade29585a4b": {
     "state": "issue",
     "date": "2026-12-24",
     "due": "2027-01-05",
-    "note": "IHG 與 Salter Brothers 宣布既有 Crowne Plaza Melbourne 於 2027 年中換牌 InterContinental；既有 Crowne Plaza 房晚不能當作新品牌房晚。",
+    "note": "IHG 與同一業主 Salter Brothers 公告 Crowne Plaza Melbourne 年中換牌，實際新品牌入住及房價待公布。",
     "sources": [
-      "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-and-long-term-partner-salter-brothers-to-deliver-a-number-of-major-luxury"
+      "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-and-long-term-partner-salter-brothers-to-deliver-a-number-of-major-luxury",
+      "https://salterbrothers.com.au/portfolio/crowne-plaza-melbourne/"
     ],
-    "hash": "d6949ba533369e6f014725772e27c973726b79db9579deb2945d9bd3f7a58b43"
+    "hash": "b5a34d0d859cd873613c7128041b6bf0339b42607003516b606b59eb0bb1048c"
   },
   "7e374dce69f28091": {
     "state": "issue",
