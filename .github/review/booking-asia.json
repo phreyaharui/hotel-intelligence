@@ -204,14 +204,13 @@
   },
   "aae05f1830804c30": {
     "state": "issue",
-    "date": "2026-12-22",
-    "due": "2027-01-04",
-    "note": "開發商確認改建，2027 年為初步規劃。缺近期重開或預訂日期。",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "開發商維持 2027 年目標，未實際查價；保留舊訂房查核日。",
     "sources": [
-      "https://www.assetworldcorp-th.com/en/newsroom/news-activities/590/awc-signs-agreement-with-marriott-international-to-launch-the-ritz-carlton-phuket-creating-a-new-benchmark-in-luxury-hospitality-on-the-island",
-      "https://hub.optiwise.io/storage/8/presentation/2026/20260514-awc-oppday-1q2026.pdf#page=26"
+      "https://www.assetworldcorp-th.com/en/newsroom/news-activities/590/awc-signs-agreement-with-marriott-international-to-launch-the-ritz-carlton-phuket-creating-a-new-benchmark-in-luxury-hospitality-on-the-island"
     ],
-    "hash": "1a987a0e05e732f15abc728102dd08b3f31355baef3ed418b2e08971d6d1e334"
+    "hash": "0399affab75978c064f343855700ad124e4c4bbea5b7497d5dc10959136bf951"
   },
   "130d6474d2857ade": {
     "state": "issue",
@@ -363,12 +362,13 @@
   },
   "4861ee3ce8c7e137": {
     "state": "done",
-    "date": "2026-12-22",
-    "note": "希爾頓明列接受元旦起住宿，暫以深坑酒店館名接單。康萊德掛牌日期待定。",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "官方即時查價：1/1–2、2 人 1 室，2 Single Classic CNY 1,965 起，含 10% 服務費、不含稅及政府費用。獨立酒店加入 Hilton Honors；非康萊德掛牌。",
     "sources": [
       "https://www.hilton.com/en/hotels/shacaci-shanghai-sheshan-quarry-hotel/"
     ],
-    "hash": "e919a8267b60436766f0418de2948150556a452501c60e25cc553517e288c153"
+    "hash": "c403f96a45272c942aad8f874b62bb077c82b754c8c9a9c55517ecc42db72b8e"
   },
   "9ed2b41c55fedda3": {
     "state": "issue",

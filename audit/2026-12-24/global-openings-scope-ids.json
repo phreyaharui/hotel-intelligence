@@ -1,10 +1,10 @@
 {
   "date": "2026-12-24",
   "baselineActive": 582,
-  "activeAfter": 583,
+  "activeAfter": 584,
   "fullPropertyReviews": 0,
-  "scope": "分項來源與實際房價樣本。不是所有欄位完成。",
-  "uniqueActive": 100,
+  "scope": "Verified at least one relevant official/attributed secondary property-specific source or named pipeline entry, not all-field property audit; live price requires displayed date and rate.",
+  "uniqueActive": 153,
   "rows": [
     {
       "region": "taiwan",
@@ -485,7 +485,7 @@
     {
       "region": "asia",
       "name": "Four Seasons Hotel Shanghai",
-      "scope": "official-pipeline-only",
+      "scope": "official-specific",
       "livePrice": false,
       "id": "8e5c4997199a92c5"
     },
@@ -535,7 +535,7 @@
       "region": "asia",
       "name": "Shanghai Sheshan Quarry Hotel",
       "scope": "official-specific",
-      "livePrice": false,
+      "livePrice": true,
       "id": "4861ee3ce8c7e137"
     },
     {
@@ -705,6 +705,377 @@
       "scope": "official-pipeline-only",
       "livePrice": false,
       "id": "55b8ccf823245a7a"
+    },
+    {
+      "region": "asia",
+      "name": "Mandarin Oriental Suzhou",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "0d255d3082c5cba8"
+    },
+    {
+      "region": "asia",
+      "name": "Nobu Hotel Bangkok",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "d2b701cc371fa936"
+    },
+    {
+      "region": "asia",
+      "name": "Four Seasons Hotel Xi’an",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "f18f4aadc76a2eb5"
+    },
+    {
+      "region": "asia",
+      "name": "Mandarin Oriental Tianfu Chengdu",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "0f66adcc3ee79881"
+    },
+    {
+      "region": "asia",
+      "name": "Patina Sanya",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "de1eb7d43131df50"
+    },
+    {
+      "region": "asia",
+      "name": "Rosewood Shanghai",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "7e5ed9fd36bded18"
+    },
+    {
+      "region": "asia",
+      "name": "Capella Shenzhen",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "9bd090e2cdf27ea4"
+    },
+    {
+      "region": "asia",
+      "name": "Regent Sanya Haitang Bay",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "f11efd9148c4a539"
+    },
+    {
+      "region": "asia",
+      "name": "The Shanghai EDITION, Changfeng Park",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "ec3451a9c0dc4510"
+    },
+    {
+      "region": "asia",
+      "name": "The Langham Xiamen Seaworld",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "46fc3eed297b0b87"
+    },
+    {
+      "region": "asia",
+      "name": "The Langham Nanjing",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "738c703bd84ba655"
+    },
+    {
+      "region": "asia",
+      "name": "The Langham Foshan",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "15a6a79241980ec3"
+    },
+    {
+      "region": "asia",
+      "name": "Anantara Thousand Island Lake Resort",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "2d5258aa96a1833c"
+    },
+    {
+      "region": "asia",
+      "name": "Anantara Clear Water Bay Sanya Resort",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "1fd73b3b99bf1c86"
+    },
+    {
+      "region": "asia",
+      "name": "Upper House Shenzhen",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "d566d658cdebee05"
+    },
+    {
+      "region": "asia",
+      "name": "JW Marriott Phuket Chalong Bay Resort & Spa",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "2896e7829f269c2e"
+    },
+    {
+      "region": "asia",
+      "name": "Rosewood Ningbo",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "5db1173196429fec"
+    },
+    {
+      "region": "asia",
+      "name": "The Ritz-Carlton Bangkok, The Riverside",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "526169f794f8e02b"
+    },
+    {
+      "region": "asia",
+      "name": "The Ritz-Carlton Phuket Resort and Spa",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "aae05f1830804c30"
+    },
+    {
+      "region": "asia",
+      "name": "Plaza Athénée Nobu Hotel and Spa Bangkok",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "b277c7a5d952abdd"
+    },
+    {
+      "region": "asia",
+      "name": "The Okura Prestige Sukhumvit Bangkok Hotel and Spa",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "bd8be2d3c91aa4d5"
+    },
+    {
+      "region": "asia",
+      "name": "Okura Resort Chiang Mai",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "8d49507afeff0c94"
+    },
+    {
+      "region": "asia",
+      "name": "Banyan Tree Jomtien Pattaya",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "8ac86d4f63539fc4"
+    },
+    {
+      "region": "asia",
+      "name": "InterContinental Bangkok Chinatown",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "6da454ca8efcc1f7"
+    },
+    {
+      "region": "asia",
+      "name": "PATHOM HOUSE, Bangkok",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "130d6474d2857ade"
+    },
+    {
+      "region": "asia",
+      "name": "Upper House Xi’an",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "8b713668120d40ee"
+    },
+    {
+      "region": "asia",
+      "name": "Regent Chengdu",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "65b961d56ea9fbd3"
+    },
+    {
+      "region": "asia",
+      "name": "Regent Shenzhen Bay",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "8b988a3c8bcb89ce"
+    },
+    {
+      "region": "asia",
+      "name": "Rosewood Hangzhou",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "cd84d52b7a2310e5"
+    },
+    {
+      "region": "asia",
+      "name": "The Langham Jinan",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "14f9b1f0bde24a5f"
+    },
+    {
+      "region": "asia",
+      "name": "The Langham Ningbo",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "3998e7042a6f97df"
+    },
+    {
+      "region": "asia",
+      "name": "The Rawai Phuket, LXR Hotels & Resorts",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "d25aee1f4bb350e5"
+    },
+    {
+      "region": "asia",
+      "name": "JW Marriott Hotel Bangkok Ratchadapisek",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "5cc23d0282aa4073"
+    },
+    {
+      "region": "asia",
+      "name": "Kimpton Hua Hin Resort and Beach Club",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "5b71ab8c34e3daa4"
+    },
+    {
+      "region": "asia",
+      "name": "Kimpton Bangkok Chinatown",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "2a217ff44ecf8007"
+    },
+    {
+      "region": "asia",
+      "name": "Kimpton Phang Nga Natai Beach",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "d58afbd036668e25"
+    },
+    {
+      "region": "asia",
+      "name": "Kimpton Pattaya",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "4fa9519cf61c632b"
+    },
+    {
+      "region": "asia",
+      "name": "InterContinental Chiang Rai Golden Triangle Resort",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "256269fe7711a36e"
+    },
+    {
+      "region": "asia",
+      "name": "Kimpton Chiang Rai Golden Triangle",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "0e8fc7c6485bc986"
+    },
+    {
+      "region": "asia",
+      "name": "River Garden, Bangkok (proposed Plaza Athénée)",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "c603bb412bd48aab"
+    },
+    {
+      "region": "asia",
+      "name": "LUX* On The Bund, Shanghai",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "5a2fe902fa94440b"
+    },
+    {
+      "region": "asia",
+      "name": "LUX* Shaoguan, Guangdong",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "62c4cd080da50ba2"
+    },
+    {
+      "region": "asia",
+      "name": "LUX* Guangzhou",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "14db4b9d62c8604c"
+    },
+    {
+      "region": "asia",
+      "name": "LUX* Mount Tiantai",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "0f88b2dda09b7cfb"
+    },
+    {
+      "region": "asia",
+      "name": "Sofitel Legend Wuxi",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "ce775b7400185bbc"
+    },
+    {
+      "region": "asia",
+      "name": "Ritz-Carlton Reserve, Shanghai",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "1ff89e73b4e3b71a"
+    },
+    {
+      "region": "asia",
+      "name": "ME by Meliá Bangkok Sukhumvit 24",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "b5ad799d71bf9213"
+    },
+    {
+      "region": "asia",
+      "name": "Meliá Bangkok Sukhumvit 26",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "796531960c310d9d"
+    },
+    {
+      "region": "asia",
+      "name": "Koh Samui Marriott Resort & Spa",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "eff1e20d281c816f"
+    },
+    {
+      "region": "asia",
+      "name": "Fairmont Hangzhou Westlake",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "f137b1ab0f4d7538"
+    },
+    {
+      "region": "asia",
+      "name": "The Mora Lhasa",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "62f686186df0ef5e"
+    },
+    {
+      "region": "asia",
+      "name": "Siam Pan Pacific Bangkok",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "9e7e479901d5f91c"
+    },
+    {
+      "region": "asia",
+      "name": "Paradisus Jomtien Resort",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "04b59e9824e1416d"
     }
   ]
 }

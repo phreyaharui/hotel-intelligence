@@ -1304,20 +1304,20 @@
     ]
   },
   "Four Seasons Hotel Shanghai": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "events": [
       {
         "date": "2023-12-21",
         "type": "開發公告",
         "summary": "四季與 Fungseng 宣布淮海中路新建飯店，160 房、原訂 2027 年。",
-        "source": "https://www.prnewswire.com/news-releases/four-seasons-marks-highly-anticipated-return-to-shanghai-with-new-luxury-hotel-in-city-centre-302020545.html"
+        "source": "https://press.fourseasons.com/content/fourseasons_pressroom/printView.html?pageToPrint=%2Fcontent%2Ffourseasons_pressroom%2Fen%2Fnews%2Fcorporate%2F2023%2Fnew_four_seasons_in__221060065"
       },
       {
         "date": null,
         "type": "現行開幕目標",
         "summary": "四季開幕清單改列 2028 年，修訂日未明。",
         "source": "https://www.fourseasons.com/newopenings/",
-        "observed": "2026-12-23"
+        "observed": "2026-12-24"
       }
     ]
   },
@@ -1893,7 +1893,7 @@
     ]
   },
   "Rosewood Ningbo": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "events": [
       {
         "date": "2019-04-26",
@@ -1916,9 +1916,9 @@
       {
         "date": null,
         "type": "目前資訊",
-        "summary": "品牌現行飯店頁未列年份。",
-        "source": "https://www.rosewoodhotels.com/en/ningbo",
-        "observed": "2026-12-23"
+        "summary": "品牌手機版頁仍列未來開幕，保留已過時的 2024 舊年；規劃 200 間住宿，未確認新開幕日。",
+        "source": "https://m.rosewoodhotels.com/en/ningbo",
+        "observed": "2026-12-24"
       }
     ]
   },
@@ -1951,12 +1951,12 @@
     ]
   },
   "Regent Chengdu": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "events": [
       {
         "date": "2026-07-15",
         "type": "簽約公告",
-        "summary": "IHG 與新希望地產宣布成都麗晶，預計 2029 年第三季。",
+        "summary": "IHG 與新希望地產宣布成都麗晶，預計 2029 年第三季，180 間客房與套房。",
         "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-expands-its-upper-luxury-presence-in-greater-china-with-the-signing-of-regent-chengdu"
       }
     ]
@@ -2178,7 +2178,7 @@
     ]
   },
   "Shanghai Sheshan Quarry Hotel": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "events": [
       {
         "date": "2018-11-15",
@@ -2197,7 +2197,14 @@
         "type": "訂房觀察",
         "summary": "希爾頓英語官網顯示 2027 年 1 月 1 日起可入住；非首次開賣日期。",
         "source": "https://www.hilton.com/en/hotels/shacaci-shanghai-sheshan-quarry-hotel/",
-        "observed": "2026-12-23"
+        "observed": "2026-12-24"
+      },
+      {
+        "date": null,
+        "type": "現行品牌與訂房觀察",
+        "summary": "希爾頓官網獨立飯店公告說明已加入 Hilton Honors。2027 年 1 月 1 日至 2 日雙人一室查到實際房價；不等同康萊德掛牌。",
+        "source": "https://www.hilton.com/en/hotels/shacaci-shanghai-sheshan-quarry-hotel/",
+        "observed": "2026-12-24"
       }
     ]
   },
@@ -2543,7 +2550,7 @@
     ]
   },
   "The Ritz-Carlton Phuket Resort and Spa": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "events": [
       {
         "date": "2023-02-24",
@@ -2562,7 +2569,13 @@
         "type": "目前資訊",
         "summary": "業主頁顯示原 Westin 停業整修，確切停業日未確認。",
         "source": "https://www.assetworldcorp-th.com/en/portfolio/hospitalities/890/the-westin-siray-bay-resort-and-spa-phuket",
-        "observed": "2026-12-23"
+        "observed": "2026-12-24"
+      },
+      {
+        "date": "2026-11-25",
+        "type": "開發目標更新",
+        "summary": "AWC 收購原威斯汀後與萬豪簽約改建；原業主已更換。2026 年 11 月 25 日 AWC 投資人簡報仍列 2027 年，正式開幕日待確認。",
+        "source": "https://hub.optiwise.io/storage/8/presentation/2026/20261125-awc-oppday-3q2026.pdf#page=28"
       }
     ]
   },
@@ -2625,7 +2638,7 @@
     ]
   },
   "Banyan Tree Jomtien Pattaya": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "events": [
       {
         "date": "2023",
@@ -2638,11 +2651,17 @@
         "type": "開幕目標更新",
         "summary": "AWC 年報改列約 80 房、2029 年目標，尚待核准。",
         "source": "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=101"
+      },
+      {
+        "date": "2026-11-25",
+        "type": "開發目標更新",
+        "summary": "AWC 年報原預估 2029 年；2026 年 11 月 25 日投資人簡報改列 2030 年，約 80 間。仍屬開發商目標，未公告正式開幕日。",
+        "source": "https://hub.optiwise.io/storage/8/presentation/2026/20261125-awc-oppday-3q2026.pdf#page=28"
       }
     ]
   },
   "InterContinental Bangkok Chinatown": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "events": [
       {
         "date": "2021-06-18",
@@ -2655,6 +2674,12 @@
         "type": "開發目標更新",
         "summary": "AWC 年報列 300 房及整體開發案 2030 年盛大開幕，非單館已確認的日期。",
         "source": "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=100"
+      },
+      {
+        "date": "2026-11-25",
+        "type": "開發目標更新",
+        "summary": "2026 年 11 月 25 日 AWC 投資人簡報將本館單獨列入 2030 年開發排程，不再僅是街區整體目標。單館正式開幕日待定。",
+        "source": "https://hub.optiwise.io/storage/8/presentation/2026/20261125-awc-oppday-3q2026.pdf#page=28"
       }
     ]
   },
@@ -2774,7 +2799,7 @@
     ]
   },
   "JW Marriott Hotel Bangkok Ratchadapisek": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "events": [
       {
         "date": "2025",
@@ -2793,6 +2818,12 @@
         "type": "管理協議",
         "summary": "AWC 與萬豪宣布 Jubilee Prestige Tower 的 JW Marriott 計畫。",
         "source": "https://www.assetworldcorp-th.com/en/newsroom/news-activities/918/awc-and-marriott-international-to-launch-bangkok-s-first-and-largest-recreation-led-leisure-mice-destination-with-jw-marriott-at-jubilee-prestige-tower"
+      },
+      {
+        "date": "2026-11-25",
+        "type": "開發目標更新",
+        "summary": "AWC 收購 Le Concorde 後暫以 Jubilee Prestige 營運。管理協議公布 368 間客房，2026 年 11 月投資人簡報維持 2028 年換牌目標。",
+        "source": "https://hub.optiwise.io/storage/8/presentation/2026/20261125-awc-oppday-3q2026.pdf#page=28"
       }
     ]
   },
@@ -2826,13 +2857,19 @@
     ]
   },
   "Kimpton Bangkok Chinatown": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "events": [
       {
         "date": "2025-06-06",
         "type": "合作公告",
         "summary": "AWC 與 IHG 宣布金普頓加入曼谷 Chinatown 開發案；單館開幕日尚未確定。",
         "source": "https://www.assetworldcorp-th.com/en/newsroom/news-activities/930/awc-partners-with-ihg-to-bring-the-kimpton-brand-the-luxury-lifestyle-experience-enhancing-woeng-nakornkasem-yaowaraj-together-with-the-inspiring-luxury-brand-of-intercontinental-hotels-and-resorts"
+      },
+      {
+        "date": "2026-11-25",
+        "type": "開發目標更新",
+        "summary": "2026 年 11 月 25 日 AWC 投資人簡報將本館單獨列入 2030 年開發排程，不再僅是街區整體目標。單館正式開幕日待定。",
+        "source": "https://hub.optiwise.io/storage/8/presentation/2026/20261125-awc-oppday-3q2026.pdf#page=28"
       }
     ]
   },
@@ -12860,6 +12897,29 @@
         "summary": "官方雙人一房單晚訂房日曆已列 2027 年 1 月 30 日開幕首晚可售價格，實際開幕仍待當日確認。",
         "source": "https://maritimehotel.jp/en/reservation/",
         "observed": "2026-12-24"
+      }
+    ]
+  },
+  "Paradisus Jomtien Resort": {
+    "checked": "2026-12-24",
+    "events": [
+      {
+        "date": "2024-04-08",
+        "type": "管理協議公告",
+        "summary": "AWC 與 Meliá 簽署合作，原預計 2028 年開幕。",
+        "source": "https://www.assetworldcorp-th.com/en/newsroom/news-activities/771/awc-and-meli%C3%A1-hotels-international-introduce-meli%C3%A1-and-paradisus-brands-in-pattaya-offering-a-world-class-luxury-experience-to-strengthen-sustainable-beachfront-tourism-for-thailand"
+      },
+      {
+        "date": "2026-09-15",
+        "type": "開發目標更新",
+        "summary": "AWC 合作擴展公告改列 2031 年。",
+        "source": "https://www.assetworldcorp-th.com/en/newsroom/news-activities/1133/awc-and-meli%C3%A1-hotels-international-scale-strategic-partnership-to-expand-luxury-and-lifestyle-portfolio-with-over-3000-keys-across-destinations"
+      },
+      {
+        "date": "2026-11-25",
+        "type": "開發目標更新",
+        "summary": "AWC 第三季投資人簡報列 2030 年；正式開幕年尚待確認。",
+        "source": "https://hub.optiwise.io/storage/8/presentation/2026/20261125-awc-oppday-3q2026.pdf#page=28"
       }
     ]
   }
