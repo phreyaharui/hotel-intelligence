@@ -1086,6 +1086,9 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    assert(await loyalty.locator('.group-link').isVisible());
    await loyalty.locator('.group-link').click();
    await page.waitForFunction(()=>document.getElementById('groupFilter')?.value==='LHI-GRP-00097');
+   await brandDialog.waitFor({state:'visible'});
+   assert.match(await brandDialog.getAttribute('aria-label'),/CHECK Hospitality Management/);
+   await closeGroup();
    await page.selectOption('#groupFilter','LHI-GRP-00012');
    await openGroup(page.locator('#brandResults .group-expand').first());
    const links=brandDialog.locator('.guide-plan');
