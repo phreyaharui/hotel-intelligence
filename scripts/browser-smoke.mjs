@@ -554,6 +554,33 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await closeGroup();await page.locator('#marketFilter').selectOption('');await page.locator('#brandSearch').fill('');await overflow();
    await page.getByRole('link',{name:'開幕與訂房',exact:true}).click();await expectIdle();
  });
+ await check('editorial group cards, overview and chronology',async()=>{
+   await page.goto(base+'brands.html',{waitUntil:'domcontentloaded'});
+   await page.locator('.group-expand').first().waitFor();
+   const cards=await page.locator('.group-expand').evaluateAll(nodes=>nodes.map(card=>({
+     id:card.dataset.groupId, counts:[...card.querySelectorAll('.group-card-stat strong')].map(el=>Number(el.textContent)),
+     fits:[...card.querySelectorAll('.group-card-cover,.group-name,.group-card-body,.group-action')].every(el=>el.scrollWidth<=el.clientWidth+2)
+   })));
+   assert.equal(cards.length,brandData.groups.length);
+   for(const card of cards){
+     const group=brandData.groups.find(g=>g.id===card.id);
+     assert.deepEqual(card.counts,[group.brands.length,(group.history||[]).length]);
+     assert(card.fits,'Group card text wraps: '+card.id);
+   }
+   const accor=page.locator('.group-expand').filter({has:page.locator('.group-name',{hasText:/^Accor$/})});
+   await openGroup(accor);
+   await brandDialog.locator('[data-guide-tab=about]').click();
+   const group=brandData.groups.find(g=>g.name==='Accor');
+   assert.equal(await brandDialog.locator('.group-story .guide-group-description').textContent(),group.description);
+   assert(await brandDialog.locator('.group-source a[href^="https://"]').first().isVisible());
+   assert.deepEqual(await brandDialog.locator('.guide-group-stats strong').allTextContents(),[String(group.brands.length),String(group.history.length)]);
+   await page.screenshot({path:'browser-results/'+name+'-group-about.png',scale:'css'});
+   await brandDialog.locator('[data-guide-tab=history]').click();
+   assert.equal(await brandDialog.locator('.corporate-timeline li').count(),group.history.length);
+   await page.screenshot({path:'browser-results/'+name+'-group-timeline.png',scale:'css'});
+   assert(await brandDialog.locator('.guide-dialog-content').evaluate(el=>el.scrollWidth<=el.clientWidth+2),'Group dialog must not scroll horizontally');
+   await closeGroup();await overflow();
+ });
  await check('collapsed brand summaries and sticky search',async()=>{
    await page.goto(base+'brands.html',{waitUntil:'domcontentloaded'});
    await page.locator('.group-expand').first().waitFor();

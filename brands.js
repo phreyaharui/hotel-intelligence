@@ -198,7 +198,7 @@ $('navSearch')?.addEventListener('click',()=>{
 const guideDialog=$('guideDialog'),guideContent=$('guideDialogContent'),guideBack=$('guideDialogBack'),guideClose=$('guideDialogClose');
 let activeGroup=null,returnToCard=null,groupScroll=0,lastBrand='',showAllBrands=false,guideTab='brands',backdropDown=false;
 function groupButton(g){
-  return '<article class="group-card group-expand" data-group-id="'+esc(g.id)+'" data-brand-ids="'+esc(g.brands.map(b=>b.id).join(' '))+'"><button type="button" class="group-summary group-select" aria-haspopup="dialog" aria-controls="guideDialog"><span class="group-country">'+flag(g.countryCode)+esc(g.country)+'</span><span class="group-name">'+esc(g.name)+'</span>'+(g.zh?'<span class="group-zh">'+esc(g.zh)+'</span>':'')+brandPreview(g)+'<span class="group-action"><span>'+g.brands.length+' 筆紀錄 · '+(g.history||[]).length+' 筆沿革</span><span>查看集團</span></span></button></article>';
+  return '<article class="group-card group-expand" data-group-id="'+esc(g.id)+'" data-brand-ids="'+esc(g.brands.map(b=>b.id).join(' '))+'"><button type="button" class="group-summary group-select" aria-haspopup="dialog" aria-controls="guideDialog"><span class="group-card-cover"><span class="group-country">'+flag(g.countryCode)+esc(g.country)+'</span><span class="group-name">'+esc(g.name)+'</span>'+(g.zh&&g.zh!==g.name?'<span class="group-zh">'+esc(g.zh)+'</span>':'')+'</span><span class="group-card-body">'+brandPreview(g)+'<span class="group-action"><span class="group-card-stat"><strong>'+g.brands.length+'</strong> 筆紀錄</span><span class="group-card-stat"><strong>'+(g.history||[]).length+'</strong> 筆沿革</span><span class="group-card-cta">查看集團</span></span></span></button></article>';
 }
 function directBrandCard(g,b){
   const platform=b.recordKind==='operatingPlatform';
@@ -224,10 +224,10 @@ function groupContent(g){
   const tabs=[['brands','旗下品牌',brands.length],['about','集團介紹',''],['history','企業沿革',(full.history||[]).length]];
   const buttons=tabs.map(([key,label,count])=>'<button type="button" data-guide-tab="'+key+'" aria-pressed="'+(guideTab===key)+'" aria-controls="guidePanel-'+key+'">'+label+(count!==''?' <small>'+count+'</small>':'')+'</button>').join('');
   const panel=(key,content)=>'<section id="guidePanel-'+key+'" data-guide-panel="'+key+'"'+(guideTab===key?'':' hidden')+'>'+content+'</section>';
-  return '<div class="guide-group-intro"><div class="group-country">'+flag(g.countryCode)+esc(g.country)+'</div><h2>'+esc(g.name)+'</h2>'+(g.zh?'<p class="group-zh">'+esc(g.zh)+'</p>':'')+'<div class="guide-group-plans" data-plan-key="'+esc(g.id)+'">'+membershipLinks(g.id)+'</div></div>'+
+  return '<div class="guide-group-intro"><div class="guide-group-cover"><div class="group-country">'+flag(g.countryCode)+esc(g.country)+'</div><h2>'+esc(g.name)+'</h2>'+(g.zh&&g.zh!==g.name?'<p class="group-zh">'+esc(g.zh)+'</p>':'')+'<div class="guide-group-stats"><span><strong>'+full.brands.length+'</strong> 筆紀錄</span><span><strong>'+(full.history||[]).length+'</strong> 筆沿革</span></div></div><div class="guide-group-plans" data-plan-key="'+esc(g.id)+'">'+membershipLinks(g.id)+'</div></div>'+
     '<div class="guide-group-tabs" role="group" aria-label="集團介紹分頁">'+buttons+'</div>'+
     panel('brands','<div class="guide-section-heading"><h3>旗下品牌分類</h3><span>'+brands.length+' 筆紀錄</span></div>'+more+'<div class="brand-list">'+brandSections(brands,true,g.id)+'</div>')+
-    panel('about','<p class="guide-group-description">'+esc(g.description)+'</p><div class="brand-evidence">'+sourceLink(g.source,g.countryCode==='TW'?'集團官方資料':'集團官方品牌目錄')+' '+sourceLink(g.heritageSource,'集團沿革來源')+'</div>'+subgroupSection(full))+
+    panel('about','<section class="group-story"><div class="group-section-kicker" aria-hidden="true">THE GROUP</div><h3>集團故事</h3><p class="guide-group-description">'+esc(g.description)+'</p></section><section class="group-source"><h3>官方資料</h3><div class="brand-evidence">'+sourceLink(g.source,g.countryCode==='TW'?'集團官方資料':'集團官方品牌目錄')+' '+sourceLink(g.heritageSource,'集團沿革來源')+'</div></section>'+subgroupSection(full))+
     panel('history',historySection(full)||'<p class="guide-group-description">目前沒有已查證的集團沿革紀錄。</p>');
 }
 function setGroupTab(tab){

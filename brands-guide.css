@@ -155,3 +155,93 @@ body:has(.guide-dialog[open]){overflow:hidden}
  .brand-secondary-facts .brand-fact{font-size:13px;padding:7px 0}
  .brand-story,.brand-related-section,.brand-source-section{margin-top:16px;padding-top:12px}
 }
+
+/* Editorial group folios — restrained pine and brass, without imitating any group logo. */
+#brandResults:not(.brand-directory){align-items:stretch;gap:18px}
+#brandResults .group-expand{display:flex;border:1px solid #cbd6cc;border-radius:12px;box-shadow:0 3px 10px #1a3b2a0b;transition:border-color .18s,box-shadow .18s}
+#brandResults .group-expand>.group-select{padding:0;gap:0;min-height:0;display:flex;align-items:stretch;background:#fff;overflow:hidden}
+#brandResults .group-expand:hover{border-color:#8da797;box-shadow:0 5px 16px #1a3b2a15}
+#brandResults .group-select:focus-visible{outline:3px solid #b49b59;outline-offset:-3px}
+.group-card-cover,.guide-group-cover{position:relative;isolation:isolate;overflow:hidden;background:#173f36;color:#fbf7ed}
+.group-card-cover{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:5px;padding:17px 20px 18px;min-height:111px;border-bottom:2px solid #b39a64}
+.group-card-cover::before,.guide-group-cover::before{
+ content:"";position:absolute;z-index:-1;width:112px;height:164px;right:0;bottom:-94px;border:1px solid #bfa77055;border-radius:72px 72px 0 0;
+ box-shadow:0 0 0 12px #bfa77022,0 0 0 24px #173f36,0 0 0 25px #bfa77040;pointer-events:none
+}
+.group-card-cover .group-country,.guide-group-cover .group-country{font-size:12px;font-weight:500;color:#e1d4b8;letter-spacing:.025em;min-width:0;flex-wrap:wrap}
+.group-card-cover .group-name{font:500 25px/1.22 var(--serif);color:#fffaf0;overflow-wrap:anywhere;margin-top:4px;max-width:100%}
+.group-card-cover .group-zh{font:500 14px/1.5 var(--sans);color:#e8e6d9;overflow-wrap:anywhere}
+.group-card-cover .flat-country-flag,.guide-group-cover .flat-country-flag{width:22px;height:15px}
+.group-card-body{flex:1;display:flex;flex-direction:column;padding:14px 18px 15px;gap:12px;min-width:0;background:#fffefa}
+.group-card-body .group-preview{margin:0;gap:8px}
+.group-card-body .group-preview-label{color:#63756a;font-size:12px;letter-spacing:.04em}
+.group-card-body .group-preview-names{gap:5px;align-items:center;font-size:13px}
+.group-card-body .group-preview-name{background:#f0f3eb;color:#264b3d;padding:3px 7px;border-radius:4px;line-height:1.55}
+.group-card-body .group-preview-name+.group-preview-name::before{content:none}
+.group-card-body .group-preview-more{color:#52685d;padding-inline:2px}
+.group-card-body .group-action{width:100%;margin-top:auto;display:flex;gap:9px;align-items:center;padding-top:11px;border-top:1px solid #e4e7dc;justify-content:flex-start;flex-wrap:wrap;color:#496154;font-size:12px}
+.group-card-stat{display:inline-flex;align-items:baseline;gap:3px;white-space:nowrap}
+.group-card-stat strong{font:600 18px/1.2 var(--sans);font-variant-numeric:tabular-nums;color:#173f36}
+.group-card-cta{margin-left:auto;padding:6px 9px;color:#173f36;border:1px solid #d2dbcc;background:#f5f6ee;border-radius:5px;white-space:nowrap;font-size:12px;font-weight:700}
+.group-select:hover .group-card-cta{background:#e8efe3;border-color:#91a89a}
+/* Group dossier: cover, concise tabs, editorial narrative and a real timeline. */
+.guide-dialog-header{background:#f4f2e9;border-bottom-color:#d9dfd4}
+.guide-dialog:has(.guide-group-intro) .guide-dialog-content{background:#fffefa;padding:18px 24px 24px}
+.guide-group-cover{border-radius:10px;border-bottom:3px solid #b39a64;padding:22px 25px 20px}
+.guide-group-cover::before{width:174px;height:240px;right:22px;bottom:-134px;border-radius:100px 100px 0 0;box-shadow:0 0 0 15px #bfa77022,0 0 0 30px #173f36,0 0 0 31px #bfa77040}
+.guide-group-cover h2{font:500 36px/1.18 var(--serif);color:#fffaf0;margin:10px 0 4px;overflow-wrap:anywhere}
+.guide-group-cover .group-zh{color:#e8e6d9;font:500 15px/1.6 var(--sans)}
+.guide-group-stats{display:flex;gap:17px;flex-wrap:wrap;margin-top:15px;color:#e1d4b8;font-size:13px}
+.guide-group-stats>span{display:flex;align-items:baseline;gap:6px}
+.guide-group-stats>span+span{border-left:1px solid #9da995;padding-left:17px}
+.guide-group-stats strong{font:500 23px/1.15 var(--serif);font-variant-numeric:tabular-nums;color:#fffaf0}
+.guide-group-plans{gap:6px;margin-top:8px}
+.guide-group-plans:empty{display:none}
+.guide-group-plans .guide-plan{margin:0;background:#eef3eb;border:1px solid #d4e0d1;border-radius:6px;padding:7px 10px;font-size:13px;overflow-wrap:anywhere}
+.guide-group-tabs{background:#f4f4ed;border:1px solid #dee3d9;border-radius:8px;gap:5px;margin:14px 0}
+.guide-group-tabs button{border-radius:5px}
+.guide-group-tabs [aria-pressed=true]{background:#173f36;color:#fff;box-shadow:none}
+.guide-group-tabs [aria-pressed=true] small{color:#e0e9df}
+.guide-dialog-content .brand-category{border-radius:9px;border-color:#d9e1d7;margin-top:10px}
+.guide-dialog-content .brand-category-title{background:#eef1e8;color:#22483c;border-left:3px solid #aa925f;padding-left:12px}
+.guide-dialog-content .brand-choice-grid{gap:1px;background:#e1e6dc}
+.guide-dialog-content .brand-choice-grid>.brand-select{min-height:62px;padding:12px 14px;background:#fffefa}
+.guide-dialog-content .brand-choice-grid>.brand-select:hover{background:#edf3e9}
+.group-story{border:1px solid #e0e2d5;border-top:3px solid #b39a64;background:#f9f7ee;border-radius:8px;padding:22px 24px;margin-bottom:15px}
+.group-section-kicker{font:500 10px/1.5 var(--sans);letter-spacing:.18em;color:#806b42;margin-bottom:5px}
+.group-story h3,.group-source h3{font:650 18px/1.5 var(--sans);color:#173f36;margin:0 0 10px}
+.group-story .guide-group-description{font:400 16px/1.95 var(--sans);margin:0;color:#304c40;max-width:70ch;overflow-wrap:anywhere;white-space:pre-line}
+.group-source{border-top:1px solid #dbe2d7;padding:15px 0 2px}
+.group-source h3{font-size:14px;margin-bottom:6px}
+.group-source .brand-evidence{gap:8px;padding:0;margin:0}
+.group-source .corporate-source{display:inline-flex;align-items:center;min-height:44px;border:1px solid #d9e1d7;padding:7px 11px;border-radius:6px;background:#fff;color:#245543;line-height:1.4;text-decoration:none;font-weight:600}
+.group-source .corporate-source:hover{text-decoration:underline;background:#edf3eb}
+#guidePanel-history .corporate-panel{border:0;border-radius:0;margin:0;background:transparent}
+#guidePanel-history .corporate-panel>summary{border:1px solid #dce3d8;border-radius:8px;background:#f1f3eb}
+#guidePanel-history .corporate-timeline{padding:15px 0 0 5px}
+#guidePanel-history .corporate-timeline li{position:relative;grid-template-columns:105px minmax(0,1fr);gap:10px;border-left:1px solid #bdcdbc;margin-left:6px;padding:0 0 12px 20px}
+#guidePanel-history .corporate-timeline li::before{content:"";position:absolute;background:#ae965e;border:3px solid #fffefa;box-shadow:0 0 0 1px #b39a64;width:9px;height:9px;border-radius:50%;left:-5px;top:10px}
+#guidePanel-history .corporate-timeline time{padding-top:8px;font:650 15px/1.5 var(--sans);font-variant-numeric:tabular-nums;color:#173f36}
+#guidePanel-history .corporate-timeline li>div{background:#fff;border:1px solid #e0e5d9;border-radius:7px;padding:12px 13px;min-width:0}
+#guidePanel-history .corporate-timeline p{font-size:14px;line-height:1.75;color:#304c40;margin:7px 0}
+#guidePanel-history .corporate-type{background:#eef1e8;color:#295345;font-size:12px}
+@media (max-width:600px){
+ #brandResults:not(.brand-directory){gap:12px}
+ .group-card-cover{min-height:0;padding:14px 17px 15px}
+ .group-card-cover .group-name{font-size:23px}
+ .group-card-body{padding:12px 15px 13px;gap:10px}
+ .group-card-body .group-action{gap:7px}
+ .group-card-stat strong{font-size:17px}
+ .guide-dialog:has(.guide-group-intro) .guide-dialog-content{padding:12px 13px 18px}
+ .guide-group-cover{padding:17px 16px 16px}
+ .guide-group-cover h2{font-size:28px}
+ .guide-group-stats{margin-top:13px}
+ .guide-group-stats strong{font-size:21px}
+ .guide-group-tabs{margin:12px 0}
+ .guide-dialog-content .brand-choice-grid>.brand-select{min-height:52px;padding:10px 12px}
+ .group-story{padding:16px 15px}
+ .group-story .guide-group-description{font-size:15px;line-height:1.9}
+ #guidePanel-history .corporate-timeline li{grid-template-columns:minmax(0,1fr);gap:5px;padding-left:17px}
+ #guidePanel-history .corporate-timeline time{padding:3px 0}
+}
+@media(prefers-reduced-motion:reduce){#brandResults .group-expand{transition:none}}
