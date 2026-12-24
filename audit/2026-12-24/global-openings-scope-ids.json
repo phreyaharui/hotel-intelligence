@@ -1,10 +1,10 @@
 {
   "date": "2026-12-24",
   "baselineActive": 582,
-  "activeAfter": 584,
+  "activeAfter": 593,
   "fullPropertyReviews": 0,
   "scope": "Verified at least one relevant official/attributed secondary property-specific source or named pipeline entry, not all-field property audit; live price requires displayed date and rate.",
-  "uniqueActive": 153,
+  "uniqueActive": 225,
   "rows": [
     {
       "region": "taiwan",
@@ -1076,6 +1076,510 @@
       "scope": "official-specific",
       "livePrice": false,
       "id": "04b59e9824e1416d"
+    },
+    {
+      "region": "asia",
+      "name": "Conrad Phu Quoc",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "8d71a5bf328935a4"
+    },
+    {
+      "region": "asia",
+      "name": "Signia Hilton Jaipur",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "153bf47ece321f8a"
+    },
+    {
+      "region": "asia",
+      "name": "Andaz Hong Kong Central",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "355c07fafa9c7a13"
+    },
+    {
+      "region": "asia",
+      "name": "The Langham Kuala Lumpur",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "98dfb0a7ed91910a"
+    },
+    {
+      "region": "asia",
+      "name": "The Apurva Kempinski Ubud",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "880937029cff0d09"
+    },
+    {
+      "region": "asia",
+      "name": "Aman Singapore",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "5c50a1634173c9e0"
+    },
+    {
+      "region": "asia",
+      "name": "W Singapore Marina View",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "b911d6f1a09da2df"
+    },
+    {
+      "region": "asia",
+      "name": "LUXNAM* Phu Quoc",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "e1c2784c74ba2a8a"
+    },
+    {
+      "region": "asia",
+      "name": "Regent Kuala Lumpur",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "6e25d1d4f4918752"
+    },
+    {
+      "region": "asia",
+      "name": "Mandarin Oriental Langkawi",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "d6b4d84c028bd7b0"
+    },
+    {
+      "region": "asia",
+      "name": "Bvlgari Resort Ranfushi",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "0678c6ad788f4f77"
+    },
+    {
+      "region": "asia",
+      "name": "Amanolu",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "eadfeb6c5f2164dc"
+    },
+    {
+      "region": "asia",
+      "name": "Atlantis The Royal Maldives",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "c912db1ba3eff615"
+    },
+    {
+      "region": "asia",
+      "name": "Kempinski Saigon River",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "d1b5704cea09779e"
+    },
+    {
+      "region": "asia",
+      "name": "Anantara Dragon Seseh Bali Resort & Residences",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "44c21b691d95d2db"
+    },
+    {
+      "region": "asia",
+      "name": "Nobu Hotel Danang",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "6c76c5f1018cb4d3"
+    },
+    {
+      "region": "asia",
+      "name": "Baccarat Hotel & Residences Maldives",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "d48a96d9f96932a8"
+    },
+    {
+      "region": "asia",
+      "name": "Rosewood Ranfaru",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "d59ca2d4e765893d"
+    },
+    {
+      "region": "asia",
+      "name": "Janu Maldives",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "b31a3a8e90e4da59"
+    },
+    {
+      "region": "asia",
+      "name": "Nobu Hotel Maldives",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "9cd27bb610c8cf9f"
+    },
+    {
+      "region": "asia",
+      "name": "Maxx Royal Maldives",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "421ee9cf9b29df48"
+    },
+    {
+      "region": "asia",
+      "name": "Mandarin Oriental Da Nang",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "17a3876d7546504b"
+    },
+    {
+      "region": "asia",
+      "name": "Mandarin Oriental Bali",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "d8a3cbd6df2a16ed"
+    },
+    {
+      "region": "asia",
+      "name": "Waldorf Astoria Bali",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "20abc6482980a91a"
+    },
+    {
+      "region": "asia",
+      "name": "Raffles Ranthambore",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "6cec86638a4e019a"
+    },
+    {
+      "region": "asia",
+      "name": "Waldorf Astoria Hanoi",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "e199ed9310952784"
+    },
+    {
+      "region": "asia",
+      "name": "W Phu Quoc",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "3f3c5b59947b7cda"
+    },
+    {
+      "region": "asia",
+      "name": "Corinthia Maldives",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "d400fce44d3f1416"
+    },
+    {
+      "region": "asia",
+      "name": "The Oberoi Grand Kolkata",
+      "scope": "attributed-secondary-specific",
+      "livePrice": false,
+      "id": "43f7531228c75d59"
+    },
+    {
+      "region": "asia",
+      "name": "KARV, a Luxury Collection Resort & Spa Jimbaran, Bali",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "7ff08e8609681878"
+    },
+    {
+      "region": "asia",
+      "name": "JW Marriott Bali Ubud Resort & Spa",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "fab644d05d479d02"
+    },
+    {
+      "region": "asia",
+      "name": "Casa Tuya",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "602ca66814ca8d1b"
+    },
+    {
+      "region": "asia",
+      "name": "Rignas",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "db4f49b8a526d8a5"
+    },
+    {
+      "region": "asia",
+      "name": "InterContinental Yogyakarta",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "306bcf6c7183460a"
+    },
+    {
+      "region": "asia",
+      "name": "LXR Hotels & Resorts, Da Nang",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "deae37a2297838ee"
+    },
+    {
+      "region": "asia",
+      "name": "Conrad Hoi An",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "6f82d2f2c85c80ba"
+    },
+    {
+      "region": "asia",
+      "name": "Sofitel Legend Sukh Bagh Jaipur",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "95d6bd0e54da0d47"
+    },
+    {
+      "region": "asia",
+      "name": "Bvlgari Resort Bodrum",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "167cd8697802f6c0"
+    },
+    {
+      "region": "asia",
+      "name": "The Ritz-Carlton, Kemer, All-Inclusive",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "03a0706a36714da6"
+    },
+    {
+      "region": "asia",
+      "name": "Nobu Hotel Baku",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "a9b4086799500732"
+    },
+    {
+      "region": "asia",
+      "name": "JW Marriott Hotel Bhutan, Thimphu",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "9a399f9d15f32922"
+    },
+    {
+      "region": "asia",
+      "name": "Atiara Ubud Bali, A Radisson Collection Resort",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "6d6b67fa481e9a78"
+    },
+    {
+      "region": "asia",
+      "name": "Anantara Zanti Coorg Resort",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "d29700a5fb266138"
+    },
+    {
+      "region": "asia",
+      "name": "Anantara Jadcherla Hyderabad Resort",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "7f063202b8a5986e"
+    },
+    {
+      "region": "asia",
+      "name": "Anantara Retreat Çeşme",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "ba10ece6d47e6765"
+    },
+    {
+      "region": "asia",
+      "name": "Anantara Rebak Island Langkawi Resort & Villas",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "caa5e99e6ff3182a"
+    },
+    {
+      "region": "asia",
+      "name": "Sofitel Jaipur Jawahar Circle",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "1687efbe252e7176"
+    },
+    {
+      "region": "asia",
+      "name": "DON MAAGA MALDIVES",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "9ed2b41c55fedda3"
+    },
+    {
+      "region": "asia",
+      "name": "Amaraa Faru Maldives, an Atmosphere Hotel",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "cdb952eb94221d55"
+    },
+    {
+      "region": "asia",
+      "name": "OZEN MANSION KOLKATA",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "29454118e066c105"
+    },
+    {
+      "region": "asia",
+      "name": "The Royal Beach Seminyak Resort Bali, Autograph Collection",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "59729b111b1c57ab"
+    },
+    {
+      "region": "asia",
+      "name": "The St. Regis New Delhi",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "7a87e6dbd2d8918a"
+    },
+    {
+      "region": "asia",
+      "name": "Lajuli, a Luxury Collection Hotel, Kathmandu",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "7be878e51421cda0"
+    },
+    {
+      "region": "asia",
+      "name": "New Delhi Marriott Marquis",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "03062a5759fd2034"
+    },
+    {
+      "region": "asia",
+      "name": "Balak, a Banyan Tree Escape",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "9e5ef4e046a45867"
+    },
+    {
+      "region": "asia",
+      "name": "Taru Villas Mirissa",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "19b31c5aeb7e6b2e"
+    },
+    {
+      "region": "asia",
+      "name": "Taru Villas Trincomalee",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "34a9e5e78831d5fb"
+    },
+    {
+      "region": "asia",
+      "name": "Waldorf Astoria Bengaluru",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "9d3298efc820eed0"
+    },
+    {
+      "region": "asia",
+      "name": "Pan Pacific Phnom Penh",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "e3447868954ace5c"
+    },
+    {
+      "region": "asia",
+      "name": "Stillwood Retreat, a Signature Atmosphere Coorg",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "c41902e734568a46"
+    },
+    {
+      "region": "asia",
+      "name": "Atmosphere Kufri",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "8f3012d54a27be41"
+    },
+    {
+      "region": "asia",
+      "name": "AMAGI SECRET by Atmosphere Tangalle",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "f56a8ae06793193e"
+    },
+    {
+      "region": "asia",
+      "name": "Aarunya Nature Resort by Atmosphere",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "0a682a0ce9ccac57"
+    },
+    {
+      "region": "asia",
+      "name": "The Apurva Kempinski Lombok",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "03cfc936ef305c95"
+    },
+    {
+      "region": "asia",
+      "name": "InterContinental Penang Resort",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "7a737f390c7d5e58"
+    },
+    {
+      "region": "asia",
+      "name": "Raffles Goa Shiroda",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "e1581b0c000426ba"
+    },
+    {
+      "region": "asia",
+      "name": "Fairmont Goa Shiroda",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "a968a828829a46cd"
+    },
+    {
+      "region": "asia",
+      "name": "Anantara Chongqing Beibei Resort",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "b04a67d71715e801"
+    },
+    {
+      "region": "asia",
+      "name": "Anantara Xiling Snow Mountain Chengdu Resort",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "97186a1b4afaf6ab"
+    },
+    {
+      "region": "asia",
+      "name": "The Ritz-Carlton Udaipur",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "8c0389b6449f4ba0"
+    },
+    {
+      "region": "asia",
+      "name": "W Hyderabad Hitec City",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "a4dd79735fd664e0"
+    },
+    {
+      "region": "asia",
+      "name": "The Ritz-Carlton, Mumbai",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "404d116994c04eef"
     }
   ]
 }

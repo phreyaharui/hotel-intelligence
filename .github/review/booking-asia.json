@@ -427,36 +427,33 @@
   },
   "7a87e6dbd2d8918a": {
     "state": "issue",
-    "date": "2026-12-22",
-    "due": "2027-01-04",
-    "note": "萬豪公告與開幕名錄分列第 1、2 季，待確認季度、規模與開賣日。",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "本輪核對開幕官方資料；沒有重新實測日期與房價。保留原訂房查核日期或維持待查。",
     "sources": [
-      "https://en.prnasia.com/releases/apac/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-559619.shtml",
       "https://www.marriott.com/en-us/marriott-brands/portfolio/openings"
     ],
-    "hash": "df41c38d82b2afcda641a69b63c398ef86b805daa8b0745a6e579cfdd4e6cb69"
+    "hash": "a70a9841b9f0c156649ef3533e063ab5e8cf7368d12bc1747d128da4666f9edf"
   },
   "7be878e51421cda0": {
     "state": "issue",
-    "date": "2026-12-22",
-    "due": "2027-01-04",
-    "note": "萬豪公告及名錄分列第 3、4 季。開幕時間仍採下半年，未確認可賣房晚。",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "本輪核對開幕官方資料；沒有重新實測日期與房價。保留原訂房查核日期或維持待查。",
     "sources": [
-      "https://en.prnasia.com/releases/apac/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-559619.shtml",
       "https://www.marriott.com/en-us/marriott-brands/portfolio/openings"
     ],
-    "hash": "d203d3649169109be785d126a8c9dd074b681973da3c8da35f746d325c1678a8"
+    "hash": "ee08a6c79ab1b6bcf67e215c6425a846c9f4a4f43ee89530dad389d0252fa11f"
   },
   "03062a5759fd2034": {
     "state": "issue",
-    "date": "2026-12-22",
-    "due": "2026-12-29",
-    "note": "亞太公告預計第 1 季，城市名錄另列較早日期。待確認飯店開始接待日期。",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "本輪核對開幕官方資料；沒有重新實測日期與房價。保留原訂房查核日期或維持待查。",
     "sources": [
-      "https://en.prnasia.com/releases/apac/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-559619.shtml",
       "https://www.marriott.com/en-us/hotels/delmq-new-delhi-marriott-marquis/overview/"
     ],
-    "hash": "716d05168c24a1436e9cc896fd2a45c01fb9f696031c30b99177b5d19b233469"
+    "hash": "c36e608ada8a9c48fe9bc8befdb0f1f1fb584475f6b7694191b98c8088d07d2f"
   },
   "9e5ef4e046a45867": {
     "state": "issue",
@@ -573,5 +570,35 @@
       "https://stories.hilton.com/releases/where-hilton-is-opening-and-renovating-this-season-2026-q4"
     ],
     "hash": "cf1970834a017a456ec39d5cb0fd15bbe81ff48fa6e0b75aa4d442fcec0c557d"
+  },
+  "03cfc936ef305c95": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "本輪核對開幕官方資料；沒有重新實測日期與房價。保留原訂房查核日期或維持待查。",
+    "sources": [
+      "https://www.kempinski.com/en/development/upcoming-openings/the-apurva-kempinski-lombok"
+    ],
+    "hash": "70dc963c45dae98b4ede2e78d49f337f567db20b8b9fe9d5a88fdeb55919ec11"
+  },
+  "7a737f390c7d5e58": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "本輪核對開幕官方資料；沒有重新實測日期與房價。保留原訂房查核日期或維持待查。",
+    "sources": [
+      "https://www.ihg.com/intercontinental/hotels/us/en/pulau-pinang/penpa/hoteldetail"
+    ],
+    "hash": "4bae1a33e06890468eda4386a8a5704a3b6241ef6845132d8dbec6fb1a844d51"
+  },
+  "97186a1b4afaf6ab": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "本輪核對開幕官方資料；沒有重新實測日期與房價。保留原訂房查核日期或維持待查。",
+    "sources": [
+      "https://www.anantara.com/en/xiling-snow-mountain-chengdu"
+    ],
+    "hash": "4f84ae757e069367cef69d12186e588f057cdd8a55ba1dc5b4fc0a925509b4f1"
   }
 }
