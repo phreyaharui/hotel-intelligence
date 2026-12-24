@@ -21,24 +21,26 @@
     "hash": "00c84204463634b43ce370be170dfc9ab9d6e9eb00a501c86afafe37aa888fac"
   },
   "af54999d379201dc": {
-    "state": "done",
-    "date": "2026-12-22",
-    "note": "希爾頓確認倫敦海軍拱門館年初開幕且已受理住宿預訂，官網顯示2月1日至2日。",
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "希爾頓公告114個住宿單位（客房、套房及住宅合計）。保留既有查價日期。",
     "sources": [
-      "https://stories.hilton.com/releases/waldorf-astoria-london-admiralty-arch-opens-for-reservations",
-      "https://www.hilton.com/zh-hant/hotels/lonenwa-waldorf-astoria-london-admiralty-arch/"
+      "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027"
     ],
-    "hash": "897ad155271fd55b0ba472c26c683b1730905956eff0db583758e74538431645"
+    "hash": "9d4defd4d48bfa84d1723a5ed879a9797deba9b65fffc59f280fef1c2d54d225",
+    "lastDone": "2026-12-22"
   },
   "2cb56eb0a6919145": {
-    "state": "done",
-    "date": "2026-12-22",
-    "note": "希爾頓科孚島館明列2027年5月15日起接受客房預訂。",
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "本輪第三方實測房價，開幕與其他資料僅限定來源核對。",
     "sources": [
-      "https://www.hilton.com/en/locations/greece/central-corfu-and-diapontia-islands/conrad-hotels/",
-      "https://www.hilton.com/en/hotels/cfumoci-conrad-corfu/"
+      "https://www.booking.com/hotel/gr/conrad-corfu.html?aid=2438770&checkin=2027-06-01&checkout=2027-06-02&no_rooms=1&group_adults=2&label=mcp_rid-33d0efb9afa84824"
     ],
-    "hash": "8b9d8422ad71bb045c37425fde2f02743ac0ce5dc35b95fd4db8faaa83ce92d1"
+    "hash": "0650992b4dcf74c9ce0a07d7e2f3c76e28233667c59b11652ec6c2f5cf22c7b2",
+    "lastDone": "2026-12-22"
   },
   "9b2c25e4db8cd0f6": {
     "state": "done",
@@ -215,27 +217,26 @@
     "hash": "a32033d804328d28264b20b424cc11fa940a98936321b7e0dd7db7163d80b73f"
   },
   "aee2659da8b2b3af": {
-    "state": "done",
-    "date": "2026-12-22",
-    "note": "集團最新計畫列第2季，斯洛維尼亞旅遊局指春季重開。新館官網已有預付方案，首個房晚仍待確認。",
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "本輪第三方實測房價，開幕與其他資料僅限定來源核對。",
     "sources": [
-      "https://www.slovenia.info/en/press-centre/news-of-the-tourism-press-agency/41313-hotel-palace-portoroz-to-become-the-world-s-first-minor-reserve-collection-property",
-      "https://media.minorhotels.com/en-GLO/274283-new-minor-hotels-openings-in-2027/",
-      "https://www.minorhotels.com/en/destinations/slovenia/portoroz/hotel-palace-portoroz-minor-reserve-collection",
-      "https://www.anantara.com/en/hotel-palace-portoroz-minor-reserve-collection/offers/advance-purchase"
+      "https://www.booking.com/hotel/si/minor-palace-portoroz.html?aid=2438770&checkin=2027-06-01&checkout=2027-06-02&no_rooms=1&group_adults=2&label=mcp_rid-898f7327c0bd07b9"
     ],
-    "hash": "cccf19847766f2b6496b61ab0332d5dd57fc0566de4e5dd31cb2d4016febb06b"
+    "hash": "e69cce3bd342b3d66b372ebbb8a944260410dbab7e29cc6420d3faeed6a46d8c",
+    "lastDone": "2026-12-22"
   },
   "7e4cf5f1c2f49258": {
-    "state": "done",
-    "date": "2026-12-22",
-    "note": "集團最新計畫列第2季及186間，單館提供預付方案入口，第三方與聯盟顯示的入住日期仍待核實。",
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "本輪第三方實測房價，開幕與其他資料僅限定來源核對。",
     "sources": [
-      "https://media.minorhotels.com/en-GLO/274283-new-minor-hotels-openings-in-2027/",
-      "https://www.minorhotels.com/en/destinations/croatia/umag/anantara-adriatic-istria-resort",
-      "https://www.anantara.com/en/adriatic-istria-resort/offers/advance-purchase"
+      "https://www.booking.com/hotel/hr/minor-adriatic-istria-croatia.html?aid=2438770&checkin=2027-06-01&checkout=2027-06-02&no_rooms=1&group_adults=2&label=mcp_rid-cbe41e06fd9ba49d"
     ],
-    "hash": "23c72de4e74a93a2caad57313d937f08e7d5fc23f8f7e97d9fc7a0442cd98c0c"
+    "hash": "0336d76bf955f07ed67afaf4e287e419f0c321f43f652b6fe4f45066dd60dcc8",
+    "lastDone": "2026-12-22"
   },
   "67763d0dafb61618": {
     "state": "done",
@@ -248,27 +249,26 @@
     "hash": "93824f3ba04f4e52d554b066ba594274d344ff68afd8cc03e3418a4f6fc1fa23"
   },
   "de91c90b5a912eb8": {
-    "state": "done",
-    "date": "2026-12-22",
-    "note": "飯店預告5月，旅遊報導及餐廳開放日均指向5月1日。第三方房價頁未能重現，暫保留既有訂房狀態。",
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "本輪第三方實測房價，開幕與其他資料僅限定來源核對。",
     "sources": [
-      "https://theromeocollection.com/en/romeo-massa-lubrense/info",
-      "https://theromeocollection.com/massa-lubrense/en/exclusive-offers/",
-      "https://www.euronews.com/2026/11/20/new-hotels-in-europe-in-2027-the-most-anticipated-openings-and-reopenings",
-      "https://theromeocollection.com/en/romeo-massa-lubrense/restaurants-bar/quattro-passi-restaurant/",
-      "https://theromeocollection.com/en/romeo-massa-lubrense/wellness/la-spa-sisley-paris"
+      "https://www.booking.com/hotel/it/romeo-massa-lubrense.html?aid=2438770&checkin=2027-05-01&checkout=2027-05-02&no_rooms=1&group_adults=2&label=mcp_rid-bef41753f8981db4"
     ],
-    "hash": "9d0c64d75004d8f42882d998e0292609a967bcb3e3e207cce18924bf0f5c0a93"
+    "hash": "4bd557cbe7e6f6e45da0290b779062db64a2808ab1500dde134200091a5c520b",
+    "lastDone": "2026-12-22"
   },
   "b1d0112a339e305e": {
-    "state": "done",
-    "date": "2026-12-22",
-    "note": "飯店葡萄牙文及英文頁均預告6月開幕，單館有預訂入口，尚未重現6月15日起的房價。",
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "本輪第三方實測房價，開幕與其他資料僅限定來源核對。",
     "sources": [
-      "https://www.aethos.com/pt/destinations/lisbon",
-      "https://www.aethos.com/destinations/lisbon"
+      "https://www.booking.com/hotel/pt/aethos-lisbon.html?aid=2438770&checkin=2027-07-01&checkout=2027-07-02&no_rooms=1&group_adults=2&label=mcp_rid-70a5b42603356ef1"
     ],
-    "hash": "7ee4c6410436f62ef52b77c2b0f711cf23e2520b53a8c30808c3be272c7aa557"
+    "hash": "5b3457dd34698af66442d7478b4e0ce3854eee1b41e5023fafb5daeaef986790",
+    "lastDone": "2026-12-22"
   },
   "2cc52f9517a1ed34": {
     "state": "done",
@@ -321,14 +321,15 @@
     "hash": "77e9f0f8082f55ef6e4f44fdb6a2f4a4a0f0a866b237c2f35ebf1a0c1c46ffd1"
   },
   "0da4bde19682c986": {
-    "state": "done",
-    "date": "2026-12-22",
-    "note": "雅高列年初開幕共67間。旅遊媒體12月16日在官網查得1月5日起有住宿選項，未推定實際開幕日。",
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "本輪第三方實測房價，開幕與其他資料僅限定來源核對。",
     "sources": [
-      "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/delano-hotels",
-      "https://delanohotels.com/london/"
+      "https://www.booking.com/hotel/gb/delano-london.html?aid=2438770&checkin=2027-04-01&checkout=2027-04-02&no_rooms=1&group_adults=2&label=mcp_rid-b592a139312afd4d"
     ],
-    "hash": "252286146cafd659ecdd03f406035c8bcb49db5ce2ca2f3283b6499ac00e59bc"
+    "hash": "0adbfe6c6af08bb875e6142e9b4eaf36180937206b981eb67081507c3ed3f869",
+    "lastDone": "2026-12-22"
   },
   "35604f298dd4f27e": {
     "state": "done",
@@ -372,13 +373,15 @@
     "hash": "3ffffe4909f666722a7128fabfd6221d3b99f3cd78d0bb669f3d4e25e4cc288e"
   },
   "5408a89c67faf976": {
-    "state": "done",
-    "date": "2026-12-22",
-    "note": "希爾頓單館頁明列2027年5月開幕，目前尚未開始接受預訂。",
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "希爾頓年度公告143間；仍預計2027年5月，官網表示未接受訂房。",
     "sources": [
-      "https://www.hilton.com/en/hotels/zrhwfqq-waldhaus-flims-grand-resort-and-spa/hotel-location/"
+      "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027"
     ],
-    "hash": "b03854f8105276870c73965ce55dedb1339bce15b4772f384e75b5c092842892"
+    "hash": "01f853239154ac0df8811db7729858b0eccbe2589dd0529d840ab18e42eb5ab5",
+    "lastDone": "2026-12-22"
   },
   "125e4e48a6a9cd0b": {
     "state": "done",
@@ -726,24 +729,25 @@
     "hash": "1f0bca03e738acd2b459965d75e3310485bd406ec3c4540c1b58d7142c6e2857"
   },
   "f58f8b52ae4932bb": {
-    "state": "done",
-    "date": "2026-12-22",
-    "note": "萊佛士品牌名錄明列庫爾舍維勒館於2028年冬季雪季開幕。",
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "萊佛士開幕頁明列50間客房與套房。",
     "sources": [
       "https://www.raffles.com/opening-soon/"
     ],
-    "hash": "17b5d1e5dd8b6e522a7444ae0e0a5a2c8ae319560951b817e2aa0a31887ac963"
+    "hash": "af8c0b7ee2fcd5029fbf9a81750ca7438c82cc01032ec894e4d37b49aa6e7fd4",
+    "lastDone": "2026-12-22"
   },
   "709ef7e577a34b7e": {
     "state": "issue",
-    "date": "2026-12-22",
-    "due": "2027-01-04",
-    "note": "六善英文頁及新版法文頁列2029年，開發商仍列2028年中至年底，維持待定。",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "品牌與開發商專頁均2029，開發商首頁仍標2028；88住宿單位、70私人住宅別墅。",
     "sources": [
-      "https://www.sixsenses.com/en/new-openings/loire-valley/",
-      "https://lesbordesestate.com/six-senses"
+      "https://www.sixsenses.com/en/new-openings/loire-valley/"
     ],
-    "hash": "8405c78514f14280e13cca66ceaa07572877c199b305849b4985f9e0098d78ab"
+    "hash": "4e1bf0c8fa3e117a5f73fa255fdd96bb531f8ac16414f0b7bc59e04acfee9520"
   },
   "1105dc635d43bbd6": {
     "state": "done",
@@ -786,14 +790,13 @@
   },
   "28538d2b60a03e77": {
     "state": "issue",
-    "date": "2026-12-22",
-    "due": "2027-01-04",
-    "note": "萬豪舊簽約案原訂2026年，媒體估算2027年，缺少目前有效的品牌開幕年。",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "萬豪原始簽約105間；2027僅近來媒體，非官方更新。",
     "sources": [
-      "https://marriott-international.pressarea.com/en/pressrelease/details/16770",
-      "https://expertoenhoteles.com/en/new-hotels-italy-2027/"
+      "https://marriott.pressarea.com/en/news/28022023/marriott-international-signs-agreement-to-bring-the-ritz-carlton-brand-to-bellagio"
     ],
-    "hash": "7f8db14af7420c5e653d9aea46de096eb8af2658ee2c561599846e9a5d212312"
+    "hash": "df97cf806fba05a3ac1cd1fb7facca9ac2094e048f37a1e3e7651bd84185f8bd"
   },
   "78ebe8000c58c03b": {
     "state": "issue",
@@ -914,13 +917,15 @@
     "hash": "cc6a9146afb5dea9f7eecdf601f8095aebd51d532110a75eb485743c2b5cf05a"
   },
   "f4f0888e692823bc": {
-    "state": "done",
-    "date": "2026-12-22",
-    "note": "集團名錄列馬爾他新館2028年開幕，基地約八公頃。",
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "官方開發名錄2028、162間，許可曾列161套房，保留差異。",
     "sources": [
       "https://www.corinthia.com/en-gb/development/our-portfolio/"
     ],
-    "hash": "d7c430faf73040126b279d2b8f2787e9b6a12cf58bef538763b86ae5ced4f075"
+    "hash": "4d7b8ddd5a204e9dba1fb1fa0a85d1cfaa7ce8c55a7e54039a93a6ef7074b88d",
+    "lastDone": "2026-12-22"
   },
   "782e106cca0144a6": {
     "state": "done",
@@ -952,13 +957,15 @@
     "hash": "685be6b9492312f117bacded683d6ac6936b29b37058566c48ab35da4d2e9d0a"
   },
   "f82e0b2a89bd3ab3": {
-    "state": "done",
-    "date": "2026-12-22",
-    "note": "開發商明列整體項目2029年開幕，尚未細分飯店月份。",
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "開發商新聞稿明列山頂1 Hotel 2030，129間；區分2029住宅與13間Marina Hotel。",
     "sources": [
-      "https://eloundahills.gr/resort/"
+      "https://www.globenewswire.com/news-release/2026/06/26/3318226/0/en/Elounda-Hills-Exceeds-165-Million-in-Sales-as-Phase-One-Gains-Momentum-with-Over-45-Sold.html"
     ],
-    "hash": "b589dd43ad7545d1ac192c9599d92d7a623b073687da859acf3637fc93ae3e16"
+    "hash": "8e9176676a8316078eeebd0bbd0921f679e5217967b961ae6cabb3df22c7ff5b",
+    "lastDone": "2026-12-22"
   },
   "29b697932822c5c6": {
     "state": "done",
@@ -1058,14 +1065,13 @@
   },
   "387457e60414a258": {
     "state": "issue",
-    "date": "2026-12-22",
-    "due": "2027-01-04",
-    "note": "瑰麗確認接手威尼斯鮑爾飯店，最新說明未列重開年份。",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "瑰麗單館頁逾110間、過半特色套房、尚無日期。",
     "sources": [
-      "https://www.rosewoodhotels.com/en/hotel-bauer-venice",
-      "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/rosewood-hotels-and-resorts-to-manage-the-legendary-hotel-bauer-in/"
+      "https://www.rosewoodhotels.com/en/hotel-bauer-venice"
     ],
-    "hash": "2047ac07afce0c97d8804a08852b89aa2a306042375d9ffae84184df12efcf70"
+    "hash": "0668bff8bbceaed2c13adc81e6e8a5a1ec2ab45aeaea26a6072f744aa7d179ff"
   },
   "6887391d912cfa8f": {
     "state": "done",
@@ -1218,13 +1224,13 @@
   },
   "a8cf3b4966325b59": {
     "state": "issue",
-    "date": "2026-12-22",
-    "due": "2027-01-04",
-    "note": "已取得克里特島古爾內斯土地，未確認正式館名及日期，不套用其他度假村時程。",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "原土地賣方正式公告約600間客房、套房、別墅及股權出售，日期未公布。",
     "sources": [
-      "https://en.parapolitika.gr/business/318245/sani-ikos-group-expands-in-crete-with-two-major-new-investments/"
+      "https://dimand.gr/news/%CE%B7-dimand-%CE%BF%CE%BB%CE%BF%CE%BA%CE%BB%CE%AE%CF%81%CF%89%CF%83%CE%B5-%CE%B5%CF%80%CE%B9%CF%84%CF%85%CF%87%CF%8E%CF%82-%CF%84%CE%B7-%CF%83%CF%85%CE%BD%CE%B1%CE%BB%CE%BB%CE%B1%CE%B3%CE%AE-%CE%B3/"
     ],
-    "hash": "db81df5c464381a46b8edffa6732baca3ee0f34a952def2235355fb3eddebc9b"
+    "hash": "cdc4cbc2b450d1aa047a4662f5a17cb12f40081d00148c10a106a8a5b2d89e5f"
   },
   "6a9a9502d0d1a4d1": {
     "state": "issue",
@@ -1235,5 +1241,65 @@
       "https://en.parapolitika.gr/business/318245/sani-ikos-group-expands-in-crete-with-two-major-new-investments/"
     ],
     "hash": "02b05fda825d14f345cb262f6fd6424b06c0fdb108113588ade1438834c9219b"
+  },
+  "eeb0646c588accdc": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "2026 年 11 月 23 日官方公布 2027 春季迎賓，原館及新管理品牌已確認，業主連續性未確認。",
+    "sources": [
+      "https://mediahub.jumeirah.com/jumeirah-expands-its-global-portfolio-with-an-intimate-retreat-on-lake-como/?filter=image-filter&lang=eng"
+    ],
+    "hash": "1a8411b698f51857f2c17a77d10f506fc01827ce2445754713e6dd3fbfe59f92"
+  },
+  "c0d3b32af2cf0688": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "官網預告 2027 年 12 月開幕，31 個住宿單位包含客房、套房及住宅。僅開放住宿詢問表單，尚未實測房價。",
+    "sources": [
+      "https://grandhotelsonnenhof.ch/"
+    ],
+    "hash": "4e78fc58df03cb6e1bb9fd50cdc295c0eb70371d807a6a38aab47ccd86569539"
+  },
+  "34eef8ba2773a6a4": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "集團 2026 年 11 月公告春季開幕目標，官網現公告 2027 年 7 月 1 日起接受住宿預訂；尚未取得本輪實際房價。",
+    "sources": [
+      "https://www.hilton.com/en/hotels/jmksphi-hilton-mykonos-beach-resort-and-spa/"
+    ],
+    "hash": "5274c00e1888b2e7cb23622678a1b6b905a5ce265b0fc4d3e4b65755ed59d909"
+  },
+  "b749037e8b921d8a": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "品牌單館及導覽均明列 2027 年 5 月，尚未取得實際住宿房價。",
+    "sources": [
+      "https://www.andronis.com/hotels/andronis-villa-del-monte"
+    ],
+    "hash": "c25a1f08fd83564b1206e6399d85eba114f79ef4eb56059c79aecab5250ec216"
+  },
+  "170c37d688844e9e": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "2023 年 8 月 8 日品牌正式公布，近來媒體預估 2027 年；品牌未確認修訂日期。",
+    "sources": [
+      "https://press.mandarinoriental.com/mandarin-oriental-announces-new-property-in-sardinia/?lang=eng"
+    ],
+    "hash": "0d91f5d53e2da13ebecb7ce160e44f1dda71db87e44ad488385e2c2044ccf24a"
+  },
+  "d4a3cc44b04aaae8": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "2026 年 11 月 26 日業主公告最新開發規模，2027 年啟動的是住宅銷售；市場報導 2029 年分期項目，不等同酒店實際開幕日。",
+    "sources": [
+      "https://www.immobelgroup.com/en/news/immobel-and-fort-partners-welcome-peruna-as-new-partner-in-four-seasons-marbella"
+    ],
+    "hash": "631c107161f9f80d86e2e839874d30a2cfcb7e8f58fa13fe79f181d01b25a3ef"
   }
 }

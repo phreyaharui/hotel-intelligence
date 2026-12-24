@@ -216,7 +216,7 @@
       "倫敦",
       "Waldorf Astoria",
       "2027",
-      "年初",
+      "年初 · 114 個住宿單位",
       "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027",
       "歷史建築改建"
     ],
@@ -240,9 +240,9 @@
         "https://www.hilton.com/en/locations/united-kingdom/london/piccadilly-circus/spa/"
       ]
     ],
-    "progress": "希爾頓與 Reuben Brothers 修復海軍拱門，預計 2027 年初以華爾道夫品牌開業。",
+    "progress": "希爾頓與 Reuben Brothers 修復海軍拱門，預計 2027 年初以華爾道夫品牌開業。 希爾頓開幕公告列 114 個客房、套房及住宅住宿單位。",
     "risk": "",
-    "checked": "2026-12-22",
+    "checked": "2026-12-24",
     "adminDivision1": "英格蘭",
     "bookingStatus": "已開放訂房",
     "booking": {
@@ -287,6 +287,10 @@
       [
         "查詢科孚島房價",
         "https://www.hilton.com/en/hotels/cfumoci-conrad-corfu/"
+      ],
+      [
+        "第三方房型與房價",
+        "https://www.booking.com/hotel/gr/conrad-corfu.html?aid=2438770&checkin=2027-06-01&checkout=2027-06-02&no_rooms=1&group_adults=2&label=mcp_rid-33d0efb9afa84824"
       ]
     ],
     "progress": "度假村位於科孚島南岸，希爾頓公布 136 間客房、套房與別墅的開幕計畫。",
@@ -296,14 +300,15 @@
     "bookingStatus": "已開放訂房",
     "booking": {
       "status": "open",
-      "checked": "2026-12-22",
+      "checked": "2026-12-24",
       "localName": "科孚島康萊德度假村",
       "openingLabel": "預計開幕",
-      "note": "希爾頓接受 5 月 15 日起的預訂。5 月 15 至 17 日可查到附私人泳池的花園景豪華特大床房。",
+      "note": "希爾頓接受 5 月 15 日起的預訂。5 月 15 至 17 日可查到附私人泳池的花園景豪華特大床房。 本輪第三方於 06 月 01 日一晚雙人查到房型及房價，非正式開幕日。",
       "url": "https://www.hilton.com/en/hotels/cfumoci-conrad-corfu/",
       "action": "查詢科孚島房價",
-      "channel": "飯店直訂",
-      "firstStay": "2027-05-15"
+      "channel": "飯店直訂／第三方",
+      "firstStay": "2027-05-15",
+      "sampleStay": "2027-06-01"
     },
     "searchAliases": [
       "科孚島康萊德度假村",
@@ -900,16 +905,16 @@
       "Courchevel",
       "Raffles",
       "2028",
-      "冬季雪季",
+      "冬季雪季 · 50 間",
       "https://www.raffles.com/opening-soon/",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [],
-    "progress": "萊佛士公布首間高山滑雪度假飯店的開幕季節，地點位於 Courchevel 1850 的 Jardin Alpin。",
+    "progress": "萊佛士公布首間高山滑雪度假飯店的開幕季節，地點位於 Courchevel 1850 的 Jardin Alpin。 官方開幕頁列 50 間客房與套房。",
     "risk": "",
-    "checked": "2026-12-22",
+    "checked": "2026-12-24",
     "adminDivision1": "奧弗涅-隆河-阿爾卑斯大區"
   },
   {
@@ -918,8 +923,8 @@
       "法國",
       "Saint-Laurent-Nouan",
       "Six Senses",
-      "TBA",
-      "開發商與品牌時程不同",
+      "2029",
+      "88 個住宿單位",
       "https://www.sixsenses.com/en/new-openings/loire-valley/",
       ""
     ],
@@ -933,11 +938,15 @@
       [
         "法文單館頁",
         "https://www.sixsenses.com/fr/new-openings/loire-valley/"
+      ],
+      [
+        "開發商首頁時程",
+        "https://lesbordesestate.com/"
       ]
     ],
-    "progress": "六善英、法文單館頁均列 2029 年，開發商 Les Bordes 仍列 2028 年中至年底。規劃 50 間客房，住宅另計。",
+    "progress": "六善單館頁及開發商專頁現均列 2029 年；開發商首頁仍保留 2028 年中至年底的舊時程。六善規劃 88 間住宿套房與別墅，另有 70 棟可私人持有的住宅別墅。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-24",
     "adminDivision1": "中央-羅亞爾河谷大區"
   },
   {
@@ -1537,6 +1546,10 @@
       [
         "官網彈性方案",
         "https://www.anantara.com/en/hotel-palace-portoroz/offers/best-flexible-rate"
+      ],
+      [
+        "第三方房型與房價",
+        "https://www.booking.com/hotel/si/minor-palace-portoroz.html?aid=2438770&checkin=2027-06-01&checkout=2027-06-02&no_rooms=1&group_adults=2&label=mcp_rid-898f7327c0bd07b9"
       ]
     ],
     "progress": "原凱賓斯基宮殿飯店整修後加入 Minor Reserve Collection，斯洛維尼亞旅遊局也公布了春季重開計畫。",
@@ -1554,14 +1567,14 @@
     },
     "booking": {
       "status": "open",
-      "checked": "2026-12-22",
+      "checked": "2026-12-24",
       "localName": "波爾托羅日宮殿飯店",
       "openingLabel": "預計換牌",
-      "note": "官網已列出預付與彈性方案。第三方以新館名提供 5 月 1 至 3 日雙人房價，重開首日仍待確認。",
+      "note": "官網已列出預付與彈性方案。第三方以新館名提供 5 月 1 至 3 日雙人房價，重開首日仍待確認。 本輪第三方於 06 月 01 日一晚雙人查到房型及房價，非正式開幕日。",
       "url": "https://www.minorhotels.com/en/destinations/slovenia/portoroz/hotel-palace-portoroz-minor-reserve-collection",
       "action": "查看官方房價",
       "channel": "飯店直訂／第三方",
-      "sampleStay": "2027-05-01",
+      "sampleStay": "2027-06-01",
       "terms": "官網預付方案標示不可退款，另列訂房後 24 小時內可取消。不同管道的取消期限請依各自的訂房條款確認。"
     },
     "bookingStatus": "已開放訂房",
@@ -1604,6 +1617,10 @@
       [
         "官網預付方案",
         "https://www.anantara.com/en/adriatic-istria-resort/offers/advance-purchase"
+      ],
+      [
+        "第三方房型與房價",
+        "https://www.booking.com/hotel/hr/minor-adriatic-istria-croatia.html?aid=2438770&checkin=2027-06-01&checkout=2027-06-02&no_rooms=1&group_adults=2&label=mcp_rid-cbe41e06fd9ba49d"
       ]
     ],
     "progress": "既有度假村整修後將以安納塔拉品牌重新迎賓，成為品牌在克羅埃西亞的首座度假村。",
@@ -1621,14 +1638,14 @@
     },
     "booking": {
       "status": "open",
-      "checked": "2026-12-22",
+      "checked": "2026-12-24",
       "localName": "伊斯特拉亞得里亞海安納塔拉度假村",
       "openingLabel": "預計換牌",
-      "note": "官網提供含早餐的預付方案。第三方曾列出 4 月 10 至 12 日的雙人房價，GHA DISCOVERY 則提示 4 月 15 日起再查。",
+      "note": "官網提供含早餐的預付方案。第三方曾列出 4 月 10 至 12 日的雙人房價，GHA DISCOVERY 則提示 4 月 15 日起再查。 本輪第三方於 06 月 01 日一晚雙人查到房型及房價，非正式開幕日。",
       "url": "https://www.minorhotels.com/en/destinations/croatia/umag/anantara-adriatic-istria-resort",
       "action": "查詢安納塔拉房價",
       "channel": "飯店直訂／第三方",
-      "sampleStay": "2027-04-10",
+      "sampleStay": "2027-06-01",
       "terms": "官網預付方案含每日早餐及泳池、水療區使用權，另計 5% 服務費及城市稅。方案列為不可退款，條款另列訂房後 24 小時內可取消，付款前請核對退費條件。4 月上旬入住可洽 +385 52 707 000。"
     },
     "bookingStatus": "已開放訂房",
@@ -1742,6 +1759,10 @@
       [
         "第三方房型與房價",
         "https://www.booking.com/hotel/it/romeo-massa-lubrense.html"
+      ],
+      [
+        "第三方房型與房價",
+        "https://www.booking.com/hotel/it/romeo-massa-lubrense.html?aid=2438770&checkin=2027-05-01&checkout=2027-05-02&no_rooms=1&group_adults=2&label=mcp_rid-bef41753f8981db4"
       ]
     ],
     "progress": "規劃 63 間客房與套房。旅遊媒體報導 2027 年 5 月 1 日迎賓，餐廳與水療中心也預告同日開放。",
@@ -1760,10 +1781,10 @@
     ],
     "booking": {
       "status": "open",
-      "checked": "2026-12-22",
+      "checked": "2026-12-24",
       "localName": "索倫托半島 ROMEO Massa Lubrense 酒店",
       "openingLabel": "預告開幕",
-      "note": "第三方曾列出 5 月 1 至 3 日的海景豪華雙人房與海景套房。飯店接待年滿 8 歲的旅客。",
+      "note": "飯店公告 2027 年 5 月開幕，餐廳與水療中心預告 5 月 1 日。第三方本輪可查到 5 月 1 至 2 日海景豪華雙人房附陽台；正式開幕日仍待公布。",
       "url": "https://www.booking.com/hotel/it/romeo-massa-lubrense.html",
       "action": "查詢第三方房價",
       "terms": "查價條件為 2 位成人入住 1 間房，可選含早餐方案。訂房部信箱為 reservations.ml@theromeocollection.com，電話為 +39 081 604 1580。",
@@ -1797,6 +1818,10 @@
       [
         "里斯本館官方聯絡方式",
         "https://www.aethos.com/legal/fraud-prevention"
+      ],
+      [
+        "第三方房型與房價",
+        "https://www.booking.com/hotel/pt/aethos-lisbon.html?aid=2438770&checkin=2027-07-01&checkout=2027-07-02&no_rooms=1&group_adults=2&label=mcp_rid-70a5b42603356ef1"
       ]
     ],
     "progress": "飯店預告 2027 年 6 月開幕，官網已提供 6 月 15 日起的房價。正式開幕日仍待公布。",
@@ -1820,19 +1845,19 @@
     },
     "booking": {
       "status": "open",
-      "checked": "2026-12-22",
+      "checked": "2026-12-24",
       "localName": "里斯本 Aethos 酒店",
       "openingLabel": "預計開幕",
-      "note": "飯店預告 6 月開幕。官網曾列出 6 月 15 至 17 日雙人入住的附庭院豪華房，提供早鳥及彈性房價。",
+      "note": "飯店預告 6 月開幕。官網曾列出 6 月 15 至 17 日雙人入住的附庭院豪華房，提供早鳥及彈性房價。 本輪第三方於 07 月 01 日一晚雙人查到房型及房價，非正式開幕日。",
       "url": "https://www.aethos.com/destinations/lisbon",
       "action": "查詢里斯本館房價",
       "terms": "Aethos Early Bird 須至少提前 14 天預訂，訂房時付清全額，不可更改或取消。彈性方案 Best Flexible Rate 另有取消條款，稅費請以訂房頁為準。可洽 reservations.lisbon@aethos.com。",
-      "channel": "飯店直訂",
+      "channel": "飯店直訂／第三方",
       "firstStay": "2027-06-15",
-      "sampleStay": "2027-06-15",
+      "sampleStay": "2027-07-01",
       "stayLabel": "曾列房價起日"
     },
-    "bookingStatus": "已開放訂房 · 飯店直訂"
+    "bookingStatus": "已開放訂房"
   },
   {
     "row": [
@@ -1939,7 +1964,7 @@
       "Bellagio",
       "Ritz-Carlton",
       "TBA",
-      "開幕年待定",
+      "105 間 · 年份待定",
       "https://marriott-international.pressarea.com/en/pressrelease/details/16770",
       "改裝重開"
     ],
@@ -1949,11 +1974,15 @@
       [
         "媒體預估",
         "https://expertoenhoteles.com/en/new-hotels-italy-2027/"
+      ],
+      [
+        "本輪資料來源",
+        "https://marriott.pressarea.com/en/news/28022023/marriott-international-signs-agreement-to-bring-the-ritz-carlton-brand-to-bellagio"
       ]
     ],
-    "progress": "萬豪原訂 2026 年將 Hotel Grande Bretagne 改建為麗思卡爾頓。媒體估計 2027 年，品牌尚未更新日期。",
+    "progress": "萬豪原訂 2026 年將 Hotel Grande Bretagne 改建為麗思卡爾頓。媒體估計 2027 年，品牌尚未更新日期。 萬豪原始公告規劃 59 間客房及 46 間套房。近期媒體預估 2027 年，品牌未公布新日期。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-24",
     "adminDivision1": "倫巴底大區",
     "formerName": "Hotel Grande Bretagne",
     "ownerReview": {
@@ -2299,6 +2328,10 @@
       [
         "第三方房型",
         "https://www.booking.com/hotel/gb/delano-london.html"
+      ],
+      [
+        "第三方房型與房價",
+        "https://www.booking.com/hotel/gb/delano-london.html?aid=2438770&checkin=2027-04-01&checkout=2027-04-02&no_rooms=1&group_adults=2&label=mcp_rid-b592a139312afd4d"
       ]
     ],
     "progress": "雅高品牌頁改列 2027 年初，倫敦首間 Delano 鄰近肯辛頓花園，規劃 67 間客房與套房。",
@@ -2306,14 +2339,14 @@
     "checked": "2026-12-22",
     "booking": {
       "status": "open",
-      "checked": "2026-12-22",
+      "checked": "2026-12-24",
       "localName": "倫敦 Delano 酒店",
       "openingLabel": "預計開幕",
-      "note": "透過第三方可查到 1 月 5 至 7 日的庭院景豪華特大床房，官網另有 3 月 15 至 17 日的 Interior Room 房價。",
+      "note": "透過第三方可查到 1 月 5 至 7 日的庭院景豪華特大床房，官網另有 3 月 15 至 17 日的 Interior Room 房價。 本輪第三方於 04 月 01 日一晚雙人查到房型及房價，非正式開幕日。",
       "url": "https://delanohotels.com/london/",
       "action": "查詢 Delano 房價",
       "channel": "飯店直訂／第三方",
-      "sampleStay": "2027-01-05",
+      "sampleStay": "2027-04-01",
       "terms": "兩次均以 2 位成人入住 1 間房查詢。1 月 5 日是透過第三方查到的入住日期，實際開幕日仍待公布。"
     },
     "bookingStatus": "已開放訂房",
@@ -2727,7 +2760,7 @@
       "Mellieħa",
       "Corinthia",
       "2028",
-      "月份待定",
+      "162 間（名錄）",
       "https://www.corinthia.com/en-gb/development/our-portfolio/",
       "原址重建"
     ],
@@ -2735,9 +2768,9 @@
     "official": true,
     "profile": "",
     "links": [],
-    "progress": "Corinthia 的開發名錄將馬爾他 Oasis 列為 2028 年開幕。度假村位於約八公頃的海岬。",
+    "progress": "Corinthia 的開發名錄將馬爾他 Oasis 列為 2028 年開幕。度假村位於約八公頃的海岬。 官方開發名錄列 162 間；2026 年工程許可曾報 161 間套房及 25 座別墅，最終數量待確認。",
     "risk": "",
-    "checked": "2026-12-22"
+    "checked": "2026-12-24"
   },
   {
     "row": [
@@ -2843,18 +2876,22 @@
       [
         "品牌未來開幕名單",
         "https://www.1hotels.com/index.php/sprouting-soon"
+      ],
+      [
+        "本輪資料來源",
+        "https://www.globenewswire.com/news-release/2026/06/26/3318226/0/en/Elounda-Hills-Exceeds-165-Million-in-Sales-as-Phase-One-Gains-Momentum-with-Over-45-Sold.html"
       ]
     ],
-    "progress": "開發商把 1 Hotels 旗下五星級飯店列入 2029 年的 Elounda Hills 計畫，飯店尚未公布個別開幕月。",
+    "progress": "開發商 2026 年 6 月 26 日明確列 2028 沿岸區、2029 住宅與設施交付、2030 山頂 1 Hotel 開幕。官方園區頁列山頂酒店 129 個住宿單位；另有獨立 13 間套房 Marina Hotel，不是同一館。",
     "risk": "",
-    "checked": "2026-12-22",
+    "checked": "2026-12-24",
     "row": [
       "1 Hotel & Homes Elounda Hills",
       "希臘",
       "Elounda",
       "1 Hotels",
-      "2029",
-      "開發商目標年",
+      "2030",
+      "129 間",
       "https://eloundahills.gr/resort/",
       ""
     ],
@@ -2871,18 +2908,22 @@
       [
         "瑞士產業媒體",
         "https://www.htr.ch/edition-francaise/article/hotellerie/waldhaus-flims-eroeffnet-unter-dachmarke-hilton-47099"
+      ],
+      [
+        "本輪資料來源",
+        "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027"
       ]
     ],
-    "progress": "希爾頓公布 Waldhaus Flims 整修後於 2027 年 5 月重開，重新評定的正式星級待確認。",
+    "progress": "希爾頓公布 Waldhaus Flims 整修後於 2027 年 5 月重開，重新評定的正式星級待確認。 希爾頓年度開幕公告列 143 間客房。",
     "risk": "",
-    "checked": "2026-12-22",
+    "checked": "2026-12-24",
     "row": [
       "Waldhaus Flims Grand Resort & Spa, Curio Collection by Hilton",
       "瑞士",
       "Flims",
       "Curio Collection",
       "2027",
-      "5 月",
+      "5 月 · 143 間",
       "https://www.hilton.com/en/hotels/zrhwfqq-waldhaus-flims-grand-resort-and-spa/hotel-location/",
       "改裝重開"
     ],
@@ -3677,7 +3718,7 @@
       "威尼斯",
       "Rosewood",
       "TBA",
-      "開幕年待定",
+      "逾 110 間 · 年份待定",
       "https://www.rosewoodhotels.com/en/hotel-bauer-venice",
       "改裝重開"
     ],
@@ -3693,9 +3734,9 @@
         "https://ntplusdiritto.ilsole24ore.com/art/gli-advisor-legali-nell-acquisizione-dell-hotel-bauer-venezia-parte-mohari-hospitality-e-omnam-investment-group-AGsOp9eB"
       ]
     ],
-    "progress": "瑰麗的飯店專頁確認接手聖馬可區 Hotel Bauer，待多年整修完成後以新品牌營運，尚未公布確切日期。",
+    "progress": "瑰麗的飯店專頁確認接手聖馬可區 Hotel Bauer，待多年整修完成後以新品牌營運，尚未公布確切日期。 官網現列逾 110 間住宿，過半為特色套房，另有總統套房。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-24",
     "adminDivision1": "威尼托大區",
     "formerName": "Hotel Bauer",
     "ownerReview": {
@@ -5148,14 +5189,14 @@
       "Gournes",
       "Ikos Resorts",
       "TBA",
-      "開幕年待定",
-      "https://www.saniikos.com/",
+      "約 600 個住宿單位",
+      "https://dimand.gr/news/%CE%B7-dimand-%CE%BF%CE%BB%CE%BF%CE%BA%CE%BB%CE%AE%CF%81%CF%89%CF%83%CE%B5-%CE%B5%CF%80%CE%B9%CF%84%CF%85%CF%87%CF%8E%CF%82-%CF%84%CE%B7-%CF%83%CF%85%CE%BD%CE%B1%CE%BB%CE%BB%CE%B1%CE%B3%CE%AE-%CE%B3/",
       "新建度假村"
     ],
     "official": true,
     "adminDivision1": "克里特大區",
     "profile": "這座全包式奢華度假村選在伊拉克利翁以東、赫索尼索斯市的濱海土地，鄰近興建中的卡斯特利國際機場。此案由集團向 DIMAND 取得土地，與島西側已開幕的 Kissamos 館為兩個不同據點。",
-    "progress": "集團確認克里特島有兩處新增開發案。Gournes 案已取得土地，尚未公布正式館名、房數及開幕時間。",
+    "progress": "DIMAND 2026 年 11 月 6 日公告完成持地公司股權出售給 IKOS LUXCO，規劃約 600 個客房、套房與別墅住宿單位；正式館名及開幕年未公布。",
     "links": [
       [
         "兩處基地與開發計畫",
@@ -5166,7 +5207,7 @@
         "https://www.kathimerini.gr/economy/564574699/dipli-ependysi-apo-sani-ikos-stin-kriti/"
       ]
     ],
-    "checked": "2026-12-17",
+    "checked": "2026-12-24",
     "risk": "",
     "searchAliases": [
       "Ikos Gournes",
@@ -5179,8 +5220,8 @@
     ],
     "scopeReview": {
       "basis": "luxury",
-      "source": "https://en.parapolitika.gr/business/318245/sani-ikos-group-expands-in-crete-with-two-major-new-investments/",
-      "checked": "2026-12-17"
+      "source": "https://dimand.gr/news/%CE%B7-dimand-%CE%BF%CE%BB%CE%BF%CE%BA%CE%BB%CE%AE%CF%81%CF%89%CF%83%CE%B5-%CE%B5%CF%80%CE%B9%CF%84%CF%85%CF%87%CF%8E%CF%82-%CF%84%CE%B7-%CF%83%CF%85%CE%BD%CE%B1%CE%BB%CE%BB%CE%B1%CE%B3%CE%AE-%CE%B3/",
+      "checked": "2026-12-24"
     }
   },
   {
@@ -5233,6 +5274,193 @@
         "https://en.parapolitika.gr/business/318245/sani-ikos-group-expands-in-crete-with-two-major-new-investments/",
         "https://www.kathimerini.gr/economy/564574699/dipli-ependysi-apo-sani-ikos-stin-kriti/"
       ]
+    }
+  },
+  {
+    "row": [
+      "Jumeirah Lake Como",
+      "義大利",
+      "Torno",
+      "Jumeirah",
+      "2027",
+      "春季 · 40 間套房",
+      "https://mediahub.jumeirah.com/jumeirah-expands-its-global-portfolio-with-an-intimate-retreat-on-lake-como/?filter=image-filter&lang=eng",
+      ""
+    ],
+    "adminDivision1": "倫巴底大區",
+    "profile": "位於科莫湖托爾諾村，原 Il Sereno，現由 Jumeirah 公布加入旗下。設計由 Patricia Urquiola 主導，40 間湖景套房備私人露台。",
+    "progress": "2026 年 11 月 23 日官方公布 2027 春季迎賓，原館及新管理品牌已確認，業主連續性未確認。",
+    "formerName": "Il Sereno Lago di Como",
+    "links": [
+      [
+        "飯店官網",
+        "https://www.jumeirah.com/en/stay/italy/jumeirah-lake-como"
+      ]
+    ],
+    "checked": "2026-12-24",
+    "official": true,
+    "risk": "",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://mediahub.jumeirah.com/jumeirah-expands-its-global-portfolio-with-an-intimate-retreat-on-lake-como/?filter=image-filter&lang=eng",
+      "checked": "2026-12-24"
+    },
+    "ownerReview": {
+      "continuity": "unverified",
+      "checked": "2026-12-24",
+      "sources": [
+        "https://mediahub.jumeirah.com/jumeirah-expands-its-global-portfolio-with-an-intimate-retreat-on-lake-como/?filter=image-filter&lang=eng",
+        "https://www.jumeirah.com/en/stay/italy/jumeirah-lake-como"
+      ]
+    }
+  },
+  {
+    "row": [
+      "Grand Hotel Sonnenhof",
+      "瑞士",
+      "Saanen",
+      "Independent",
+      "2027",
+      "12 月 · 31 個住宿單位",
+      "https://grandhotelsonnenhof.ch/",
+      ""
+    ],
+    "adminDivision1": "伯恩州",
+    "profile": "位於格施塔德附近的薩嫩山坡，由 Herzog & de Meuron、Festen 及 Chaletbau Matti 合作設計，定位奢華高山飯店。",
+    "progress": "官網預告 2027 年 12 月開幕，31 個住宿單位包含客房、套房及住宅。僅開放住宿詢問表單，尚未實測房價。",
+    "links": [
+      [
+        "住宿詢問",
+        "https://grandhotelsonnenhof.ch/reservation-enquiry/"
+      ]
+    ],
+    "checked": "2026-12-24",
+    "official": true,
+    "risk": "",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://grandhotelsonnenhof.ch/",
+      "checked": "2026-12-24"
+    }
+  },
+  {
+    "row": [
+      "Hilton Mykonos Beach Resort & Spa",
+      "希臘",
+      "Mykonos",
+      "Hilton",
+      "2027",
+      "春季 · 75 間",
+      "https://www.hilton.com/en/hotels/jmksphi-hilton-mykonos-beach-resort-and-spa/",
+      ""
+    ],
+    "adminDivision1": "南愛琴大區",
+    "profile": "飯店官方定位為奢華生活風格度假飯店，坐落 Super Paradise Beach，設 75 間客房與套房，部分配私人泳池。",
+    "progress": "集團 2026 年 11 月公告春季開幕目標，官網現公告 2027 年 7 月 1 日起接受住宿預訂；尚未取得本輪實際房價。",
+    "links": [
+      [
+        "品牌開幕公告",
+        "https://stories.hilton.com/releases/hiltons-growth-in-greece-continues-with-standout-openings"
+      ]
+    ],
+    "checked": "2026-12-24",
+    "official": true,
+    "risk": "",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.hilton.com/en/hotels/jmksphi-hilton-mykonos-beach-resort-and-spa/",
+      "checked": "2026-12-24"
+    }
+  },
+  {
+    "row": [
+      "Andronis Villa del Monte",
+      "義大利",
+      "San Gimignano",
+      "Andronis",
+      "2027",
+      "5 月 · 56 個住宿單位",
+      "https://www.andronis.com/hotels/andronis-villa-del-monte",
+      ""
+    ],
+    "adminDivision1": "托斯卡尼大區",
+    "profile": "安德羅尼斯集團在義大利的首座奢華莊園，鄰近聖吉米尼亞諾，修復十四世紀的城堡式建築，規劃 56 間套房與別墅。",
+    "progress": "品牌單館及導覽均明列 2027 年 5 月，尚未取得實際住宿房價。",
+    "links": [
+      [
+        "品牌全部飯店",
+        "https://www.andronis.com/hotels"
+      ]
+    ],
+    "checked": "2026-12-24",
+    "official": true,
+    "risk": "",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.andronis.com/hotels/andronis-villa-del-monte",
+      "checked": "2026-12-24"
+    }
+  },
+  {
+    "row": [
+      "Mandarin Oriental Porto Cervo",
+      "義大利",
+      "Porto Cervo",
+      "Mandarin Oriental",
+      "TBA",
+      "83 間 · 年份待定",
+      "https://press.mandarinoriental.com/mandarin-oriental-announces-new-property-in-sardinia/?lang=eng",
+      ""
+    ],
+    "adminDivision1": "薩丁尼亞大區",
+    "profile": "文華東方與 Gruppo Statuto 共同開發翡翠海岸奢華度假飯店，規劃 83 間客房及套房，鄰近 Porto Paglia 海灘。",
+    "progress": "2023 年 8 月 8 日品牌正式公布，近來媒體預估 2027 年；品牌未確認修訂日期。",
+    "links": [
+      [
+        "近期媒體預估",
+        "https://www.travelscout24.de/news/sardinien-2027-cheval-blanc-pitrizza-rocco-forte-mandarin-oriental-costa-smeralda-luxushotels-2026121749875/"
+      ]
+    ],
+    "checked": "2026-12-24",
+    "official": true,
+    "risk": "",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://press.mandarinoriental.com/mandarin-oriental-announces-new-property-in-sardinia/?lang=eng",
+      "checked": "2026-12-24"
+    }
+  },
+  {
+    "row": [
+      "Four Seasons Hotel and Residences Marbella",
+      "西班牙",
+      "Marbella",
+      "Four Seasons",
+      "TBA",
+      "約 120 間 · 年份待定",
+      "https://www.immobelgroup.com/en/news/immobel-and-fort-partners-welcome-peruna-as-new-partner-in-four-seasons-marbella",
+      ""
+    ],
+    "adminDivision1": "安達盧西亞自治區",
+    "profile": "Immobel、Fort Partners 等開發馬貝拉濱海奢華飯店與住宅，規劃約 120 間飯店住宿單位及 158 戶品牌住宅。",
+    "progress": "2026 年 11 月 26 日業主公告最新開發規模，2027 年啟動的是住宅銷售；市場報導 2029 年分期項目，不等同酒店實際開幕日。",
+    "links": [
+      [
+        "開發商完整基地",
+        "https://www.immobelgroup.com/en/projects/four-seasons-marbella-resort"
+      ],
+      [
+        "分期媒體資料",
+        "https://www.andalucia.com/marbella/hotels/four-seasons-marbella"
+      ]
+    ],
+    "checked": "2026-12-24",
+    "official": true,
+    "risk": "",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.immobelgroup.com/en/news/immobel-and-fort-partners-welcome-peruna-as-new-partner-in-four-seasons-marbella",
+      "checked": "2026-12-24"
     }
   }
 ]

@@ -22,24 +22,24 @@
     "hash": "9697fba2cd2212812bf6e9209d17f3f156178e9baa0fc4733938b4d22023bbb8"
   },
   "af54999d379201dc": {
-    "state": "done",
-    "date": "2026-12-22",
-    "note": "希爾頓確認倫敦海軍拱門館年初開幕且已受理住宿預訂，官網顯示2月1日至2日。",
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "本輪核對開幕資料，未重新實測房價。希爾頓公告114個住宿單位（客房、套房及住宅合計）。保留既有查價日期。",
     "sources": [
-      "https://stories.hilton.com/releases/waldorf-astoria-london-admiralty-arch-opens-for-reservations",
-      "https://www.hilton.com/zh-hant/hotels/lonenwa-waldorf-astoria-london-admiralty-arch/"
+      "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027"
     ],
-    "hash": "d411460386433469372cb7821411f65eb5dde34c5d7401efc6cde7642432c748"
+    "hash": "035892bf2dc8734d958e87549c3176b610c9656729c42e8f2232d7093ca7cff7",
+    "lastDone": "2026-12-22"
   },
   "2cb56eb0a6919145": {
     "state": "done",
-    "date": "2026-12-22",
-    "note": "希爾頓科孚島館明列2027年5月15日起接受客房預訂。",
+    "date": "2026-12-24",
+    "note": "第三方實際查價 2027-06-01 一晚，2成人1房，附私人泳池花園景豪華特大床房有房價；非最早可入住日。",
     "sources": [
-      "https://www.hilton.com/en/locations/greece/central-corfu-and-diapontia-islands/conrad-hotels/",
-      "https://www.hilton.com/en/hotels/cfumoci-conrad-corfu/"
+      "https://www.booking.com/hotel/gr/conrad-corfu.html?aid=2438770&checkin=2027-06-01&checkout=2027-06-02&no_rooms=1&group_adults=2&label=mcp_rid-33d0efb9afa84824"
     ],
-    "hash": "44d080086077489a38f4199e2190c2cbe9395870308f8d0d2a0d19b7962aaafd"
+    "hash": "bb7851fc940814ba66c10e7094ad00c63671eca553fffa4299b36308ba28d6fd"
   },
   "9b2c25e4db8cd0f6": {
     "state": "done",
@@ -228,27 +228,21 @@
   },
   "aee2659da8b2b3af": {
     "state": "done",
-    "date": "2026-12-22",
-    "note": "集團最新計畫列第2季，斯洛維尼亞旅遊局指春季重開。新館官網已有預付方案，首個房晚仍待確認。",
+    "date": "2026-12-24",
+    "note": "第三方實際查價 2027-06-01 一晚，2成人1房，小型套房附加床有房價；非最早可入住日。",
     "sources": [
-      "https://www.slovenia.info/en/press-centre/news-of-the-tourism-press-agency/41313-hotel-palace-portoroz-to-become-the-world-s-first-minor-reserve-collection-property",
-      "https://media.minorhotels.com/en-GLO/274283-new-minor-hotels-openings-in-2027/",
-      "https://www.minorhotels.com/en/destinations/slovenia/portoroz/hotel-palace-portoroz-minor-reserve-collection",
-      "https://www.anantara.com/en/hotel-palace-portoroz-minor-reserve-collection/offers/advance-purchase"
+      "https://www.booking.com/hotel/si/minor-palace-portoroz.html?aid=2438770&checkin=2027-06-01&checkout=2027-06-02&no_rooms=1&group_adults=2&label=mcp_rid-898f7327c0bd07b9"
     ],
-    "hash": "a7decc3a19f16146da8b0d9472d3520c00156c0e39ac85ef65292a0e5108eef3"
+    "hash": "f27a7ed751c6c24cf5610365c773aa26e29581fc82772ab1f6e2e0e6888bc950"
   },
   "7e4cf5f1c2f49258": {
-    "state": "issue",
-    "date": "2026-12-22",
-    "due": "2026-12-29",
-    "note": "集團最新計畫列第2季及186間，單館提供預付方案入口，第三方與聯盟顯示的入住日期仍待核實。",
+    "state": "done",
+    "date": "2026-12-24",
+    "note": "第三方實際查價 2027-06-01 一晚，2成人1房，海側尊貴客房附加床有房價；非最早可入住日。",
     "sources": [
-      "https://media.minorhotels.com/en-GLO/274283-new-minor-hotels-openings-in-2027/",
-      "https://www.minorhotels.com/en/destinations/croatia/umag/anantara-adriatic-istria-resort",
-      "https://www.anantara.com/en/adriatic-istria-resort/offers/advance-purchase"
+      "https://www.booking.com/hotel/hr/minor-adriatic-istria-croatia.html?aid=2438770&checkin=2027-06-01&checkout=2027-06-02&no_rooms=1&group_adults=2&label=mcp_rid-cbe41e06fd9ba49d"
     ],
-    "hash": "b9d9e6891063284d3ffb8ea97ad99acf4611600af93025431c0b2544856b59cf"
+    "hash": "b84aa704dc850fc1d62a60e6aaa47d26c9c9be031ce5c50359bb676e0b81549b"
   },
   "67763d0dafb61618": {
     "state": "issue",
@@ -262,29 +256,22 @@
     "hash": "3175470170d50b353f2636b3311e6f4331ac2099f655e26b8d336b1a5333b065"
   },
   "de91c90b5a912eb8": {
-    "state": "issue",
-    "date": "2026-12-22",
-    "due": "2026-12-29",
-    "note": "飯店預告5月，旅遊報導及餐廳開放日均指向5月1日。第三方房價頁未能重現，暫保留既有訂房狀態。",
+    "state": "done",
+    "date": "2026-12-24",
+    "note": "第三方實際查價 2027-05-01 一晚，2成人1房，海景豪華雙人房附陽台有房價；非最早可入住日。",
     "sources": [
-      "https://theromeocollection.com/en/romeo-massa-lubrense/info",
-      "https://theromeocollection.com/massa-lubrense/en/exclusive-offers/",
-      "https://www.euronews.com/2026/11/20/new-hotels-in-europe-in-2027-the-most-anticipated-openings-and-reopenings",
-      "https://theromeocollection.com/en/romeo-massa-lubrense/restaurants-bar/quattro-passi-restaurant/",
-      "https://theromeocollection.com/en/romeo-massa-lubrense/wellness/la-spa-sisley-paris"
+      "https://www.booking.com/hotel/it/romeo-massa-lubrense.html?aid=2438770&checkin=2027-05-01&checkout=2027-05-02&no_rooms=1&group_adults=2&label=mcp_rid-bef41753f8981db4"
     ],
-    "hash": "de3451c4eb19549c9e69d0902bda979311a3d02dfb84c1d03bd891f118c2acf8"
+    "hash": "7a848dba3e978c4b500e988b31888c55268077cdfa17179e9ea21215dcf71eaa"
   },
   "b1d0112a339e305e": {
-    "state": "issue",
-    "date": "2026-12-22",
-    "due": "2026-12-29",
-    "note": "飯店葡萄牙文及英文頁均預告6月開幕，單館有預訂入口，尚未重現6月15日起的房價。",
+    "state": "done",
+    "date": "2026-12-24",
+    "note": "第三方實際查價 2027-07-01 一晚，2成人1房，高級套房有房價；非最早可入住日。",
     "sources": [
-      "https://www.aethos.com/pt/destinations/lisbon",
-      "https://www.aethos.com/destinations/lisbon"
+      "https://www.booking.com/hotel/pt/aethos-lisbon.html?aid=2438770&checkin=2027-07-01&checkout=2027-07-02&no_rooms=1&group_adults=2&label=mcp_rid-70a5b42603356ef1"
     ],
-    "hash": "9a5094f2ada54962906f6d54d11bc0f9721f3a8575383448dca55dd53fbcaf9a"
+    "hash": "6405159ea8a92d6506a1a6e6049e0965e55b4ddc90d3680f1bb1648943b8ba8c"
   },
   "2cc52f9517a1ed34": {
     "state": "issue",
@@ -343,13 +330,12 @@
   },
   "0da4bde19682c986": {
     "state": "done",
-    "date": "2026-12-22",
-    "note": "雅高列年初開幕共67間。旅遊媒體12月16日在官網查得1月5日起有住宿選項，未推定實際開幕日。",
+    "date": "2026-12-24",
+    "note": "第三方實際查價 2027-04-01 一晚，2成人1房，庭院景豪華特大床房有房價；非最早可入住日。",
     "sources": [
-      "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/delano-hotels",
-      "https://delanohotels.com/london/"
+      "https://www.booking.com/hotel/gb/delano-london.html?aid=2438770&checkin=2027-04-01&checkout=2027-04-02&no_rooms=1&group_adults=2&label=mcp_rid-b592a139312afd4d"
     ],
-    "hash": "b1d5c7b54eef8b5d2caa3fdc19c5da862bc736899aafd1de8913e64932d4314f"
+    "hash": "44913f80696581fc46295bc25c11565cecc6c21d0730d311c6aae3f2cec44e52"
   },
   "35604f298dd4f27e": {
     "state": "done",
@@ -395,13 +381,15 @@
     "hash": "dc1e4208165b22bedbb0342ec1cf412fd5ee9cdd4334e5a2b59a29f0bb155824"
   },
   "5408a89c67faf976": {
-    "state": "done",
-    "date": "2026-12-22",
-    "note": "希爾頓單館頁明列2027年5月開幕，目前尚未開始接受預訂。",
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "本輪核對開幕資料，未重新實測房價。希爾頓年度公告143間；仍預計2027年5月，官網表示未接受訂房。",
     "sources": [
-      "https://www.hilton.com/en/hotels/zrhwfqq-waldhaus-flims-grand-resort-and-spa/hotel-location/"
+      "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027"
     ],
-    "hash": "f9c1b4934af27cd875ce7062f9ff144b3e6738a09039c107a5c64c6c1b006cd6"
+    "hash": "39680241e1ce11c67969adf04bb3ee1658d62774fdec108bae965c384ac1d65c",
+    "lastDone": "2026-12-22"
   },
   "125e4e48a6a9cd0b": {
     "state": "issue",
@@ -665,5 +653,45 @@
       "https://www.orvietonews.it/cultura/2025/07/25/nuova-vita-per-la-badia-pellicano-hotel-italy-acquisisce-l-antico-complesso-apertura-nel-2027-116430.html"
     ],
     "hash": "9b0e1a5285db6461f18fcea421fca81ef14b03ca0916b4453399e10967f7267f"
+  },
+  "eeb0646c588accdc": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "尚未取得本輪實際房型及房價；預告或詢問不等於確定可售。",
+    "sources": [
+      "https://mediahub.jumeirah.com/jumeirah-expands-its-global-portfolio-with-an-intimate-retreat-on-lake-como/?filter=image-filter&lang=eng"
+    ],
+    "hash": "7496b4c44f7dde868d329648e8482a63e83778353e9f169b2f70ae505234e22a"
+  },
+  "c0d3b32af2cf0688": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "尚未取得本輪實際房型及房價；預告或詢問不等於確定可售。",
+    "sources": [
+      "https://grandhotelsonnenhof.ch/"
+    ],
+    "hash": "4d9213456ad0d35c62da0db125abf55328afb86b75951196c389fb4a6172ea34"
+  },
+  "34eef8ba2773a6a4": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "尚未取得本輪實際房型及房價；預告或詢問不等於確定可售。",
+    "sources": [
+      "https://www.hilton.com/en/hotels/jmksphi-hilton-mykonos-beach-resort-and-spa/"
+    ],
+    "hash": "6e60a770e55c8f382d9ff88fdae2ea3367d601c746d9c3d1dfce651cd50f7c18"
+  },
+  "b749037e8b921d8a": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "尚未取得本輪實際房型及房價；預告或詢問不等於確定可售。",
+    "sources": [
+      "https://www.andronis.com/hotels/andronis-villa-del-monte"
+    ],
+    "hash": "b09fd118cec4baf9179588a08d63e9407b4d41ee68f5f66d3588da9b8ee254be"
   }
 }
