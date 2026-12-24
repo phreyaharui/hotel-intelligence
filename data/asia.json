@@ -414,7 +414,7 @@
       "新加坡",
       "W Hotels",
       "2028",
-      "季度及房數待確認",
+      "350 間 · 第 2 季或年底",
       "https://www.ioiproperties.com.sg/portfolio/w-singapore-marina-view",
       ""
     ],
@@ -424,11 +424,15 @@
       [
         "萬豪開幕清單",
         "https://www.marriott.com/en-us/marriott-brands/portfolio/openings.mi"
+      ],
+      [
+        "開發商 2024 年報",
+        "https://files.ioiproperties.com.my/dsites/s3fs-public/annual-report/file/IOIPG%20IAR2024_Annual%20Report_Low_Res.pdf#page=59"
       ]
     ],
-    "progress": "萬豪列 2028 年第 2 季、350 間。開發商 IOI 列同年年底、360 間。",
+    "progress": "萬豪新館名錄列 2028 年第 2 季、350 間；IOI 2024 年報同樣列 350 間及 2028 年目標，簽約時曾預估年底開幕。尚待確認實際月份。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-24",
     "adminDivision1": ""
   },
   {
@@ -450,9 +454,9 @@
         "https://press.theluxcollective.com/en/press-releases/theluxcollective-next-chapter-of-global-growth"
       ]
     ],
-    "progress": "The Lux Collective 預計於 2028 年第 1 季在越南富國島開設水上度假村。",
+    "progress": "The Lux Collective 開發公告以 2028 年第 1 季為目標，單館主文也列 2028 年，但品牌導覽仍列 2027 年。以單館及集團計畫為主，留待確認。",
     "risk": "",
-    "checked": "2026-12-22",
+    "checked": "2026-12-24",
     "adminDivision1": "安江省"
   },
   {
@@ -503,16 +507,16 @@
       "蘭卡威",
       "Mandarin Oriental",
       "2030",
-      "月份待定",
+      "110 間套房及別墅",
       "https://press.mandarinoriental.com/langkawi/?lang=eng",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [],
-    "progress": "文華東方於 2026 年 12 月公布蘭卡威度假村開發計畫，目標 2030 年開幕。",
+    "progress": "文華東方與 Tradewinds 於 2026 年 12 月公布蘭卡威海濱奢華度假村，規劃 110 間套房與別墅（含 10 棟 Spa Villas），目標 2030 年。",
     "risk": "",
-    "checked": "2026-12-22",
+    "checked": "2026-12-24",
     "adminDivision1": "吉打州"
   },
   {
@@ -2751,7 +2755,7 @@
       "Bodrum",
       "Bulgari",
       "2028",
-      "43 間客房與套房、40 棟別墅",
+      "43 間客房與套房、41 棟別墅",
       "https://www.bulgarihotels.com/en-US/bodrum",
       ""
     ],
@@ -2763,9 +2767,9 @@
         "https://www.bulgarihotels.com/en-US/inside-bvlgari-hotels-resorts/whats-on-in-the-collection/article/corporate/Bvlgari-Resort-Bodrum-to-open-in-2028"
       ]
     ],
-    "progress": "寶格麗單館頁列出 43 間客房與套房及 40 棟獨立別墅，與早期公告的 84 間有差異。另有 100 棟品牌住宅。",
+    "progress": "寶格麗現行單館頁列 43 間客房與套房、41 棟別墅，共 84 個度假住宿單位；另有 100 棟品牌住宅。館別預告 2028 年，住宅展示開放不代表飯店已營運。",
     "risk": "",
-    "checked": "2026-12-22",
+    "checked": "2026-12-24",
     "adminDivision1": "穆拉省"
   },
   {
@@ -3905,7 +3909,7 @@
       "新德里",
       "St. Regis",
       "2027",
-      "上半年",
+      "上半年 · 182–187 間",
       "https://en.prnasia.com/releases/apac/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-559619.shtml",
       ""
     ],
@@ -3915,11 +3919,15 @@
       [
         "萬豪新館名錄",
         "https://www.marriott.com/en-us/marriott-brands/portfolio/openings"
+      ],
+      [
+        "萬豪新德里城市名錄",
+        "https://www.marriott.com/en-us/destinations/india/new-delhi.mi"
       ]
     ],
-    "progress": "萬豪亞太 12 月公告列第 1 季、187 間，其中 62 間為套房。萬豪新館名錄則列第 2 季、182 間。",
+    "progress": "萬豪亞太公告列第 1 季、187 間（含 62 套房），新館名錄列第 2 季、182 間；新德里城市官網另顯示 2027 年 2 月即將開幕。保留時程與房數差異。",
     "risk": "",
-    "checked": "2026-12-22",
+    "checked": "2026-12-24",
     "adminDivision1": "德里國家首都轄區",
     "scopeReview": {
       "basis": "luxury",
@@ -3932,7 +3940,7 @@
       "checked": "2026-12-22",
       "localName": "新德里瑞吉酒店",
       "openingLabel": "暫定開幕",
-      "note": "萬豪亞太公告及新館名錄分列第 1 季與第 2 季。尚未公布個人訂房開賣日。",
+      "note": "萬豪城市名錄列 2 月、亞太公告與開幕名錄分列第 1 季與第 2 季。未實測新房價，尚待確認個人訂房開賣日。",
       "url": "https://www.marriott.com/en-us/marriott-brands/portfolio/openings",
       "action": "查看萬豪新館名錄",
       "terms": "萬豪新館名錄提供印度業務部信箱 sales.india@marriott.com。詢問時請註明 The St. Regis New Delhi，同區還有另一間新館 Marriott Marquis。"
@@ -3953,7 +3961,7 @@
       "加德滿都",
       "Luxury Collection",
       "2027",
-      "下半年",
+      "下半年 · 221–225 間",
       "https://en.prnasia.com/releases/apac/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-559619.shtml",
       ""
     ],
@@ -3963,11 +3971,15 @@
       [
         "萬豪新館名錄",
         "https://www.marriott.com/en-us/marriott-brands/portfolio/openings"
+      ],
+      [
+        "萬豪亞太開幕名錄",
+        "https://www.marriott.com/marriott-brands/portfolio/openings"
       ]
     ],
-    "progress": "萬豪亞太 12 月公告列第 3 季、221 間，萬豪新館名錄則列第 4 季、225 間。",
+    "progress": "萬豪亞太 12 月公告列第 3 季、221 間，最新新館名錄仍列第 4 季、225 間。尚未公告實際迎賓日期。",
     "risk": "",
-    "checked": "2026-12-22",
+    "checked": "2026-12-24",
     "adminDivision1": "巴格馬蒂省",
     "scopeReview": {
       "basis": "luxury",
@@ -3999,7 +4011,7 @@
       "新德里",
       "Marriott Marquis",
       "2027",
-      "第 1 季 · 586 間",
+      "第 1 季 · 586–590 間",
       "https://en.prnasia.com/releases/apac/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-559619.shtml",
       ""
     ],
@@ -4017,11 +4029,15 @@
       [
         "印度觀光部開發計畫",
         "https://nidhi.tourism.gov.in/home/classified?categoryCode=08&pageno=2&stateCode="
+      ],
+      [
+        "萬豪亞太開幕名錄",
+        "https://www.marriott.com/marriott-brands/portfolio/openings"
       ]
     ],
-    "progress": "萬豪 12 月 8 日公告預計 2027 年第 1 季開幕，新德里新館頁仍列 2026 年 12 月。印度觀光部核准的是五星級開發計畫，營運後評級待確認。",
+    "progress": "萬豪 12 月 8 日公告列 2027 年第 1 季、586 間，開幕名錄則為 2026 年第 4 季、590 間，城市名錄仍列 2026 年 12 月。印度觀光部核准五星級開發計畫，實際開幕及評級均待確認。",
     "risk": "",
-    "checked": "2026-12-22",
+    "checked": "2026-12-24",
     "adminDivision1": "德里國家首都轄區",
     "scopeReview": {
       "basis": "five-star",
@@ -4034,7 +4050,7 @@
       "checked": "2026-12-22",
       "localName": "新德里萬豪侯爵酒店",
       "openingLabel": "暫定開幕",
-      "note": "亞太公告列 2027 年第 1 季，城市名錄仍列 2026 年 12 月。以 2 人住 2 晚查詢，2027 年 1 至 6 月未見可選入住日。",
+      "note": "亞太公告列 2027 年第 1 季，城市名錄仍列 2026 年 12 月；先前查詢未見 2027 年 1 至 6 月可選入住日。未於本輪實測房價。",
       "url": "https://www.marriott.com/en-us/hotels/delmq-new-delhi-marriott-marquis/overview/",
       "action": "查詢萬豪房價",
       "terms": "可致電飯店 +91 11 6555 5000 詢問房價。飯店位於機場城 Aerocity，官網註明未提供德里機場接駁車。"
@@ -4605,5 +4621,284 @@
       "Paradisus by Meliá",
       "Jomtien"
     ]
+  },
+  {
+    "row": [
+      "The Apurva Kempinski Lombok",
+      "印尼",
+      "龍目島",
+      "Kempinski",
+      "2027",
+      "原公告目標 · 200 間套房及別墅",
+      "https://www.kempinski.com/en/development/upcoming-openings/the-apurva-kempinski-lombok",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "2022 年管理協議公告",
+        "https://www.kempinski.com/en/press-room/island-escapism-kempinski-to-manage-lombok-resort"
+      ]
+    ],
+    "progress": "Kempinski 與 PT Teluk Agung Alami 簽約開發龍目島西南海岸奢華海濱度假村。原公告預計 2027 年開幕，現行單館頁確認 200 間套房與別墅但未列新開幕日。",
+    "risk": "",
+    "checked": "2026-12-24",
+    "adminDivision1": "西努沙登加拉省",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.kempinski.com/en/press-room/island-escapism-kempinski-to-manage-lombok-resort",
+      "checked": "2026-12-24"
+    }
+  },
+  {
+    "row": [
+      "InterContinental Penang Resort",
+      "馬來西亞",
+      "檳城",
+      "InterContinental",
+      "2027",
+      "2 月 1 日（報導目標）· 348 間",
+      "https://www.ihg.com/intercontinental/hotels/us/en/pulau-pinang/penpa/hoteldetail",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "單館客房與設施",
+        "https://www.ihg.com/intercontinental/hotels/us/en/pulau-pinang/penpa/hoteldetail/amenities"
+      ],
+      [
+        "飯店聲明引述報導",
+        "https://cj.my/162461/intercontinental-penang-adopts-2-hornbills-ahead-of-1-feb-opening/"
+      ]
+    ],
+    "progress": "Teluk Bahang 海濱奢華度假村，IHG 官網列即將開幕及 348 間住宿。當地報導引述飯店聲明預計 2027 年 2 月 1 日迎客，官網部分版本提示當日起仍有收尾工程。2026 年 12 月 24 日於 IHG 官網實查 2027 年 2 月 1 至 2 日雙人入住可售房價。",
+    "risk": "",
+    "checked": "2026-12-24",
+    "adminDivision1": "檳城州",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.ihg.com/intercontinental/hotels/us/en/pulau-pinang/penpa/hoteldetail",
+      "checked": "2026-12-24"
+    },
+    "bookingStatus": "已開放訂房",
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-24",
+      "localName": "檳城洲際度假酒店",
+      "openingLabel": "預計開幕",
+      "note": "IHG 官網已可查到 2027 年 2 月 1 至 2 日雙人入住的經典園景及海景客房。首個實際迎客日期仍以飯店公告為準。",
+      "url": "https://www.ihg.com/intercontinental/hotels/us/en/pulau-pinang/penpa/hoteldetail",
+      "action": "查詢洲際房價",
+      "channel": "飯店直訂",
+      "sampleStay": "2027-02-01",
+      "terms": "官網公告自 2 月 1 日起仍有客房及設施收尾工程；部分餐廳、酒吧及行政酒廊可能暫不開放。"
+    },
+    "searchAliases": [
+      "檳城洲際度假酒店",
+      "檳城洲際",
+      "Teluk Bahang",
+      "Penang",
+      "PENPA"
+    ]
+  },
+  {
+    "row": [
+      "Raffles Goa Shiroda",
+      "印度",
+      "Shiroda, Goa",
+      "Raffles",
+      "2030",
+      "開發商及集團目標 · 120 棟別墅",
+      "https://press.accor.com/accor-expands-its-footprint-in-goa-with-new-luxury-hotel-projects/?lang=eng",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "雅高與 Dangayach Group 宣布打造兩間獨立奢華度假村，萊佛士規劃 120 棟別墅，並與 Fairmont Goa Shiroda 共享海濱俱樂部，預計 2030 年前迎賓。",
+    "risk": "",
+    "checked": "2026-12-24",
+    "adminDivision1": "果阿邦",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://press.accor.com/accor-expands-its-footprint-in-goa-with-new-luxury-hotel-projects/?lang=eng",
+      "checked": "2026-12-24"
+    }
+  },
+  {
+    "row": [
+      "Fairmont Goa Shiroda",
+      "印度",
+      "Shiroda, Goa",
+      "Fairmont",
+      "2030",
+      "開發商及集團目標 · 400 間",
+      "https://press.accor.com/accor-expands-its-footprint-in-goa-with-new-luxury-hotel-projects/?lang=eng",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "雅高與 Dangayach Group 簽約開發 400 房費爾蒙，與獨立的 Raffles Goa Shiroda 共享海濱俱樂部，雙館預計 2030 年前開幕。",
+    "risk": "",
+    "checked": "2026-12-24",
+    "adminDivision1": "果阿邦",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://press.accor.com/accor-expands-its-footprint-in-goa-with-new-luxury-hotel-projects/?lang=eng",
+      "checked": "2026-12-24"
+    }
+  },
+  {
+    "row": [
+      "Anantara Chongqing Beibei Resort",
+      "中國大陸",
+      "重慶北碚",
+      "Anantara",
+      "2028",
+      "第 1 季 · 96 間套房及別墅",
+      "https://media.minorhotels.com/en-GLO/275188-minor-hotels-expands-china-presence-with-the-announcement-of-anantara-chongqing-beibei-resort/",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "Minor Hotels 與 Chongqing Yuanchu Culture Tourism Group 合作翻修 2013 年已開幕的 Chongqing Beibei Resort，預計 2028 年第 1 季重開，96 間套房及別墅。前後業主權利關係尚待獨立確認。",
+    "risk": "",
+    "checked": "2026-12-24",
+    "adminDivision1": "重慶市",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://media.minorhotels.com/en-GLO/275188-minor-hotels-expands-china-presence-with-the-announcement-of-anantara-chongqing-beibei-resort/",
+      "checked": "2026-12-24"
+    },
+    "formerName": "Chongqing Beibei Resort"
+  },
+  {
+    "row": [
+      "Anantara Xiling Snow Mountain Chengdu Resort",
+      "中國大陸",
+      "成都",
+      "Anantara",
+      "2027",
+      "第 2 季 · 111–113 間",
+      "https://www.anantara.com/en/xiling-snow-mountain-chengdu",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "集團 2027 年新開幕資訊",
+        "https://media.minorhotels.com/en-GLO/274283-new-minor-hotels-openings-in-2027/"
+      ]
+    ],
+    "progress": "安納塔拉現行館頁列 2027 年與 111 間客房，Minor Hotels 2026 年 11 月群組開幕公告列第二季及 113 間客房套房；房數差異暫保留。",
+    "risk": "",
+    "checked": "2026-12-24",
+    "adminDivision1": "四川省",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.anantara.com/en/xiling-snow-mountain-chengdu",
+      "checked": "2026-12-24"
+    }
+  },
+  {
+    "row": [
+      "The Ritz-Carlton Udaipur",
+      "印度",
+      "烏代浦",
+      "Ritz-Carlton",
+      "2028",
+      "第 1 季 · 120 間",
+      "https://www.marriott.com/marriott-brands/portfolio/openings",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "本館官方籌備徵才",
+        "https://careers.marriott.com/director-of-rooms-the-ritz-carlton-udaipur/job/P1-7813239-0"
+      ],
+      [
+        "萬豪官方奢華品牌分類",
+        "https://www.marriott.com/brands.mi"
+      ]
+    ],
+    "progress": "萬豪亞太開幕名錄將烏代浦麗思卡爾頓列為 2028 年第 1 季及 120 間，官方徵才確認本館籌備。詳細館址、業主及開賣日期待確認。",
+    "risk": "",
+    "checked": "2026-12-24",
+    "adminDivision1": "拉賈斯坦邦",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.marriott.com/brands.mi",
+      "checked": "2026-12-24"
+    }
+  },
+  {
+    "row": [
+      "W Hyderabad Hitec City",
+      "印度",
+      "海德拉巴",
+      "W Hotels",
+      "2028",
+      "第 2 季 · 165 間",
+      "https://www.marriott.com/marriott-brands/portfolio/openings",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "本館官方籌備徵才",
+        "https://careers.marriott.com/director-of-operations/job/P1-8017701-0"
+      ],
+      [
+        "萬豪官方奢華品牌分類",
+        "https://www.marriott.com/brands.mi"
+      ]
+    ],
+    "progress": "萬豪亞太開幕名錄列 2028 年第 2 季、165 間。官方籌備職缺確認 Hitec City 飯店身份，詳細開賣日尚未公布。",
+    "risk": "",
+    "checked": "2026-12-24",
+    "adminDivision1": "泰倫加納邦",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.marriott.com/brands.mi",
+      "checked": "2026-12-24"
+    }
+  },
+  {
+    "row": [
+      "The Ritz-Carlton, Mumbai",
+      "印度",
+      "孟買",
+      "Ritz-Carlton",
+      "2028",
+      "第 2 季 · 221 間",
+      "https://www.marriott.com/marriott-brands/portfolio/openings",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "萬豪官方奢華品牌分類",
+        "https://www.marriott.com/brands.mi"
+      ]
+    ],
+    "progress": "萬豪亞太開幕名錄列孟買麗思卡爾頓 2028 年第 2 季及 221 間。現有證據僅開幕名錄，詳細專案進度與訂房日期待確認。",
+    "risk": "",
+    "checked": "2026-12-24",
+    "adminDivision1": "馬哈拉施特拉邦",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.marriott.com/brands.mi",
+      "checked": "2026-12-24"
+    }
   }
 ]

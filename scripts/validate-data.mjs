@@ -177,4 +177,8 @@ assert(meliaGroup.brands.every(b=>b.chainScale===null));
 assert(meliaGroup.brands.find(b=>b.name==='Affiliated by Meliá').description.includes('不代表'));
 assert.equal(data.groups.find(g=>g.id==='LHI-GRP-00099').brands.length,2);
 assert.equal(data.groups.find(g=>g.id==='LHI-GRP-00100').brands.length,1);
+for(const [id,count] of [['LHI-GRP-00101',2],['LHI-GRP-00102',8],['LHI-GRP-00103',1]])assert.equal(data.groups.find(g=>g.id===id).brands.length,count);
+const coverage=JSON.parse(read('audit/2026-12-24/membership-group-coverage.json'));
+assert.deepEqual(coverage.rows.map(r=>r.groupId).sort(),data.groups.map(g=>g.id).sort());
+assert(coverage.rows.every(r=>r.detail&&r.evidence.length&&Object.hasOwn(coverage.counts,r.status)));
 console.log('Brand history, introduction length and country consistency passed');

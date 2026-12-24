@@ -1467,7 +1467,7 @@
     ]
   },
   "W Singapore Marina View": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "events": [
       {
         "date": "2023-12-01",
@@ -1486,19 +1486,26 @@
         "type": "時程待確認",
         "summary": "開發商現行資料列 2028 年底、360 房。",
         "source": "https://www.ioiproperties.com.sg/portfolio/w-singapore-marina-view",
-        "observed": "2026-12-23"
+        "observed": "2026-12-24"
       },
       {
         "date": null,
         "type": "時程待確認",
         "summary": "萬豪現行開幕清單另列 2028 年第二季、350 房，與業主資料有差異。",
         "source": "https://www.marriott.com/marriott-brands/portfolio/openings",
-        "observed": "2026-12-23"
+        "observed": "2026-12-24"
+      },
+      {
+        "date": null,
+        "type": "現行官方資訊",
+        "summary": "萬豪新館名錄列 2028 年第 2 季、350 間；IOI 2024 年報同樣列 350 間及 2028 年目標，簽約時曾預估年底開幕。尚待確認實際月份。",
+        "source": "https://files.ioiproperties.com.my/dsites/s3fs-public/annual-report/file/IOIPG%20IAR2024_Annual%20Report_Low_Res.pdf#page=59",
+        "observed": "2026-12-24"
       }
     ]
   },
   "LUXNAM* Phu Quoc": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "events": [
       {
         "date": "2022-10-07",
@@ -1517,6 +1524,13 @@
         "type": "開幕目標更新",
         "summary": "集團公布 2028 年第一季。",
         "source": "https://press.theluxcollective.com/en/press-releases/theluxcollective-next-chapter-of-global-growth"
+      },
+      {
+        "date": null,
+        "type": "現行官方資訊",
+        "summary": "The Lux Collective 開發公告以 2028 年第 1 季為目標，單館主文也列 2028 年，但品牌導覽仍列 2027 年。以單館及集團計畫為主，留待確認。",
+        "source": "https://www.luxresorts.com/en/vietnam/hotel/luxnamphuquoc",
+        "observed": "2026-12-24"
       }
     ]
   },
@@ -1538,13 +1552,20 @@
     ]
   },
   "Mandarin Oriental Langkawi": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "events": [
       {
         "date": "2026-12-02",
         "type": "開發公告",
         "summary": "文華東方公布蘭卡威飯店，預計 2030 年開幕。",
         "source": "https://press.mandarinoriental.com/langkawi/?lang=eng"
+      },
+      {
+        "date": null,
+        "type": "現行官方資訊",
+        "summary": "文華東方與 Tradewinds 於 2026 年 12 月公布蘭卡威海濱奢華度假村，規劃 110 間套房與別墅（含 10 棟 Spa Villas），目標 2030 年。",
+        "source": "https://press.mandarinoriental.com/langkawi/?lang=eng",
+        "observed": "2026-12-24"
       }
     ]
   },
@@ -2958,7 +2979,7 @@
     ]
   },
   "Bvlgari Resort Bodrum": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "events": [
       {
         "date": "2024-06",
@@ -2977,7 +2998,14 @@
         "type": "現行開幕目標",
         "summary": "寶格麗飯店頁列 2028 年。",
         "source": "https://www.bulgarihotels.com/en-US/bodrum",
-        "observed": "2026-12-23"
+        "observed": "2026-12-24"
+      },
+      {
+        "date": null,
+        "type": "現行官方資訊",
+        "summary": "寶格麗現行單館頁列 43 間客房與套房、41 棟別墅，共 84 個度假住宿單位；另有 100 棟品牌住宅。館別預告 2028 年，住宅展示開放不代表飯店已營運。",
+        "source": "https://www.bulgarihotels.com/en-US/bodrum",
+        "observed": "2026-12-24"
       }
     ]
   },
@@ -3282,7 +3310,7 @@
     ]
   },
   "The St. Regis New Delhi": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "events": [
       {
         "date": "2021-11-11",
@@ -3301,7 +3329,14 @@
         "type": "時程待確認",
         "summary": "萬豪現行開幕名單另列 2027 年第二季。",
         "source": "https://www.marriott.com/marriott-brands/portfolio/openings",
-        "observed": "2026-12-23"
+        "observed": "2026-12-24"
+      },
+      {
+        "date": null,
+        "type": "現行官方資訊",
+        "summary": "萬豪亞太公告列第 1 季、187 間（含 62 套房），新館名錄列第 2 季、182 間；新德里城市官網另顯示 2027 年 2 月即將開幕。保留時程與房數差異。",
+        "source": "https://www.marriott.com/en-us/destinations/india/new-delhi.mi",
+        "observed": "2026-12-24"
       }
     ]
   },
@@ -3324,7 +3359,7 @@
     ]
   },
   "New Delhi Marriott Marquis": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "events": [
       {
         "date": "2021-11-11",
@@ -3337,6 +3372,13 @@
         "type": "開幕目標更新",
         "summary": "萬豪公布 586 房、2027 年第一季。",
         "source": "https://www.prnewswire.com/apac/news-releases/marriott-international-unveils-its-most-anticipated-2027-openings-across-asia-pacific-excluding-china-302959794.html"
+      },
+      {
+        "date": null,
+        "type": "現行官方資訊",
+        "summary": "萬豪 12 月 8 日公告列 2027 年第 1 季、586 間，開幕名錄則為 2026 年第 4 季、590 間，城市名錄仍列 2026 年 12 月。印度觀光部核准五星級開發計畫，實際開幕及評級均待確認。",
+        "source": "https://www.marriott.com/marriott-brands/portfolio/openings",
+        "observed": "2026-12-24"
       }
     ]
   },
@@ -12920,6 +12962,118 @@
         "type": "開發目標更新",
         "summary": "AWC 第三季投資人簡報列 2030 年；正式開幕年尚待確認。",
         "source": "https://hub.optiwise.io/storage/8/presentation/2026/20261125-awc-oppday-3q2026.pdf#page=28"
+      }
+    ]
+  },
+  "The Apurva Kempinski Lombok": {
+    "checked": "2026-12-24",
+    "events": [
+      {
+        "date": "2022-03-21",
+        "type": "管理協議公告",
+        "summary": "Kempinski 公布管理合作，規劃 200 間套房及別墅，原訂 2027 年。",
+        "source": "https://www.kempinski.com/en/press-room/island-escapism-kempinski-to-manage-lombok-resort"
+      }
+    ]
+  },
+  "InterContinental Penang Resort": {
+    "checked": "2026-12-24",
+    "events": [
+      {
+        "date": null,
+        "type": "現行開幕資訊",
+        "summary": "IHG 單館頁列即將開幕，設施頁確認 348 間；當地媒體引述飯店聲明預計 2027/2/1 迎賓。",
+        "source": "https://www.ihg.com/intercontinental/hotels/us/en/pulau-pinang/penpa/hoteldetail",
+        "observed": "2026-12-24"
+      }
+    ]
+  },
+  "Raffles Goa Shiroda": {
+    "checked": "2026-12-24",
+    "events": [
+      {
+        "date": null,
+        "type": "簽約公告觀察",
+        "summary": "雅高正式合作公告公布 120 棟別墅及 2030 年目標。",
+        "source": "https://press.accor.com/accor-expands-its-footprint-in-goa-with-new-luxury-hotel-projects/?lang=eng",
+        "observed": "2026-12-24"
+      }
+    ]
+  },
+  "Fairmont Goa Shiroda": {
+    "checked": "2026-12-24",
+    "events": [
+      {
+        "date": null,
+        "type": "簽約公告觀察",
+        "summary": "雅高正式合作公告公布 400 間客房及 2030 年目標。",
+        "source": "https://press.accor.com/accor-expands-its-footprint-in-goa-with-new-luxury-hotel-projects/?lang=eng",
+        "observed": "2026-12-24"
+      }
+    ]
+  },
+  "Anantara Chongqing Beibei Resort": {
+    "checked": "2026-12-24",
+    "events": [
+      {
+        "date": "2013",
+        "type": "原飯店開幕",
+        "summary": "Minor Hotels 公告回顧既有度假村於 2013 年開幕。",
+        "source": "https://media.minorhotels.com/en-GLO/275188-minor-hotels-expands-china-presence-with-the-announcement-of-anantara-chongqing-beibei-resort/"
+      },
+      {
+        "date": "2026-11-23",
+        "type": "翻修重開計畫",
+        "summary": "Minor Hotels 宣布合作翻修，2028 年第 1 季重開目標，96 間套房及別墅；業主連續性待查。",
+        "source": "https://media.minorhotels.com/en-GLO/275188-minor-hotels-expands-china-presence-with-the-announcement-of-anantara-chongqing-beibei-resort/"
+      }
+    ]
+  },
+  "Anantara Xiling Snow Mountain Chengdu Resort": {
+    "checked": "2026-12-24",
+    "events": [
+      {
+        "date": null,
+        "type": "現行開幕資訊",
+        "summary": "單館頁列 2027 年與 111 間；2026 年 11 月集團開幕公告列第二季及 113 間。",
+        "source": "https://media.minorhotels.com/en-GLO/274283-new-minor-hotels-openings-in-2027/",
+        "observed": "2026-12-24"
+      }
+    ]
+  },
+  "The Ritz-Carlton Udaipur": {
+    "checked": "2026-12-24",
+    "events": [
+      {
+        "date": null,
+        "type": "現行開幕清單",
+        "summary": "萬豪新館名錄列 2028 年第 1 季、120 間；本館官方職缺已發布。",
+        "source": "https://www.marriott.com/marriott-brands/portfolio/openings",
+        "observed": "2026-12-24"
+      }
+    ]
+  },
+  "W Hyderabad Hitec City": {
+    "checked": "2026-12-24",
+    "events": [
+      {
+        "date": null,
+        "type": "現行開幕清單",
+        "summary": "萬豪新館名錄列 2028 年第 2 季、165 間。",
+        "source": "https://www.marriott.com/marriott-brands/portfolio/openings",
+        "observed": "2026-12-24"
+      }
+    ]
+  },
+  "The Ritz-Carlton, Mumbai": {
+    "checked": "2026-12-24",
+    "events": [
+      {
+        "date": null,
+        "type": "現行開幕清單",
+        "summary": "萬豪亞太新館名錄列 2028 年第 2 季、221 間。",
+        "source": "https://www.marriott.com/marriott-brands/portfolio/openings",
+        "observed": "2026-12-24"
       }
     ]
   }

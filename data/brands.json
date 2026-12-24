@@ -17804,6 +17804,524 @@
           "source": "https://www.santhiya.com/"
         }
       ]
+    },
+    {
+      "id": "LHI-GRP-00101",
+      "name": "Constance Hospitality",
+      "zh": "康斯坦斯酒店集團",
+      "country": "模里西斯",
+      "countryCode": "MU",
+      "description": "Constance 源自模里西斯的糖業，1975 年以東岸 Belle Mare Plage 最早十座小屋展開旅宿事業。集團後續拓展塞席爾、馬爾地夫、馬達加斯加及羅德里格斯島，現有 Constance Hotels & Resorts 與 C Resorts 兩大品牌，重視在地環境、餐飲及高爾夫體驗。",
+      "source": "https://www.constancehospitality.com/en/about/our-story/",
+      "aliases": [
+        "Constance Hotels and Resorts",
+        "Constance Hotels & Resorts",
+        "Constance"
+      ],
+      "brands": [
+        {
+          "id": "LHI-BRD-00438",
+          "name": "Constance Hotels & Resorts",
+          "tier": "奢華海島飯店及度假村",
+          "category": "luxury",
+          "originalSegment": "Luxury",
+          "description": "康斯坦斯從模里西斯海濱度假村發展為印度洋奢華旅宿系列，跨足馬爾地夫、塞席爾、馬達加斯加與羅德里格斯島。各館以自然環境、精緻餐飲、酒窖、養生與個人化待客體驗展現各目的地特色。",
+          "source": "https://www.constancehospitality.com/en/brands/constance-hotels-resorts/",
+          "aliases": [
+            "Constance",
+            "Constance Hotels Resorts & Golf"
+          ],
+          "countryCode": "MU",
+          "country": "模里西斯",
+          "marketPosition": "Luxury",
+          "accommodationType": "奢華海島飯店及度假村",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.constancehospitality.com/en/brands/constance-hotels-resorts/",
+          "positioningSupportingSources": [
+            "https://www.constancehospitality.com/en/brands/constance-hotels-resorts/",
+            "https://www.constancehospitality.com/en/brands/constance-hotels-resorts/"
+          ],
+          "categorySource": "https://www.constancehospitality.com/en/brands/constance-hotels-resorts/",
+          "categoryCheckedAt": "2026-12-24",
+          "categoryBasis": "官方品牌定位及產品介紹；非 STR 房價級距或通用星級。",
+          "officialSegmentSource": "https://www.constancehospitality.com/en/brands/constance-hotels-resorts/",
+          "officialSegmentCheckedAt": "2026-12-24",
+          "officialDevelopmentSegment": "Luxury",
+          "officialDevelopmentSegmentSource": "https://www.constancehospitality.com/en/brands/constance-hotels-resorts/"
+        },
+        {
+          "id": "LHI-BRD-00439",
+          "name": "C Resorts",
+          "tier": "高端生活風格度假村",
+          "category": "premium",
+          "originalSegment": "Upper upscale lifestyle",
+          "description": "C Resorts 為康斯坦斯集團於 2018 年推出的高端生活風格度假品牌，以海灘、戶外活動、自然空間與輕鬆的社群氛圍吸引旅客。品牌重視無拘束的度假節奏、與在地環境連結，不代表同集團其他會員禮遇一律適用。",
+          "source": "https://www.constancehospitality.com/en/brands/c-resorts",
+          "aliases": [
+            "C Palmar",
+            "C Mauritius",
+            "C Rodrigues"
+          ],
+          "countryCode": "MU",
+          "country": "模里西斯",
+          "marketPosition": "Upper upscale lifestyle",
+          "accommodationType": "高端生活風格度假村",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.constancehospitality.com/en/brands/c-resorts",
+          "positioningSupportingSources": [
+            "https://www.constancehospitality.com/en/brands/c-resorts",
+            "https://www.constancehospitality.com/en/brands/c-resorts"
+          ],
+          "categorySource": "https://www.constancehospitality.com/en/brands/c-resorts",
+          "categoryCheckedAt": "2026-12-24",
+          "categoryBasis": "官方品牌定位及產品介紹；非 STR 房價級距或通用星級。",
+          "officialSegmentSource": "https://www.constancehospitality.com/en/brands/c-resorts",
+          "officialSegmentCheckedAt": "2026-12-24",
+          "officialDevelopmentSegment": "Upper upscale lifestyle",
+          "officialDevelopmentSegmentSource": "https://www.constancehospitality.com/en/brands/c-resorts"
+        }
+      ],
+      "history": [
+        {
+          "year": 1975,
+          "type": "founding",
+          "description": "以 Belle Mare Plage 十棟小屋開啟旅宿事業。",
+          "source": "https://www.constancehospitality.com/en/about/our-story/"
+        },
+        {
+          "year": 1992,
+          "type": "expansion",
+          "description": "Legend 高爾夫球場開幕，Belle Mare Plage 擴建。",
+          "source": "https://www.constancehospitality.com/en/about/our-story/"
+        },
+        {
+          "year": 1998,
+          "type": "expansion",
+          "description": "Constance Prince Maurice 開幕。",
+          "source": "https://www.constancehospitality.com/en/about/our-story/"
+        },
+        {
+          "year": 1999,
+          "type": "expansion",
+          "description": "Constance Lemuria 進駐塞席爾。",
+          "source": "https://www.constancehospitality.com/en/about/our-story/"
+        },
+        {
+          "year": 2006,
+          "type": "expansion",
+          "description": "Constance Tsarabanjina 進駐馬達加斯加。",
+          "source": "https://www.constancehospitality.com/en/about/our-story/"
+        },
+        {
+          "year": 2009,
+          "type": "expansion",
+          "description": "Constance Halaveli 進駐馬爾地夫。",
+          "source": "https://www.constancehospitality.com/en/about/our-story/"
+        },
+        {
+          "year": 2018,
+          "type": "brand_launch",
+          "description": "推出 C Resorts 生活風格品牌。",
+          "source": "https://www.constancehospitality.com/en/about/our-story/"
+        },
+        {
+          "year": 2024,
+          "type": "expansion",
+          "description": "新增羅德里格斯與模里西斯多處住宿據點。",
+          "source": "https://www.constancehospitality.com/en/about/our-story/"
+        }
+      ]
+    },
+    {
+      "id": "LHI-GRP-00102",
+      "name": "H World International",
+      "zh": "華住國際酒店集團",
+      "country": "德國",
+      "countryCode": "DE",
+      "description": "H World International 的國際酒店營運事業源於 Albert Steigenberger 於 1930 年接手德國巴登巴登 Europäischer Hof。2020 年由中國華住集團收購 Deutsche Hospitality，2024 年改稱 H World International。此處為國際營運組合而非中國母集團全部品牌。",
+      "source": "https://int.hworld.com/about-us/heritage",
+      "aliases": [
+        "Deutsche Hospitality",
+        "Steigenberger Hotels GmbH",
+        "H World International"
+      ],
+      "brands": [
+        {
+          "id": "LHI-BRD-00440",
+          "name": "Steigenberger Icons",
+          "tier": "奢華歷史地標飯店",
+          "category": "luxury",
+          "originalSegment": "Luxury Lifestyle",
+          "description": "以歷史地標型飯店為主的奢華系列，保存傳統歐洲大飯店的建築特色及服務文化，並結合當代設計和個人化住宿體驗。巴登巴登的創始飯店 Europäischer Hof 亦列為此系列，非各館星級的統一認定。",
+          "source": "https://www.int.hworld.com/brands",
+          "aliases": [
+            "Steigenberger Icon"
+          ],
+          "countryCode": "DE",
+          "country": "德國",
+          "marketPosition": "Luxury Lifestyle",
+          "accommodationType": "奢華歷史地標飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.int.hworld.com/brands",
+          "positioningSupportingSources": [
+            "https://www.int.hworld.com/brands",
+            "https://int.hworld.com/press/2021/be-deutsche-hospitality"
+          ],
+          "categorySource": "https://int.hworld.com/press/2021/be-deutsche-hospitality",
+          "categoryCheckedAt": "2026-12-24",
+          "categoryBasis": "官方品牌定位及產品介紹；非 STR 房價級距或通用星級。",
+          "officialSegmentSource": "https://int.hworld.com/press/2021/be-deutsche-hospitality",
+          "officialSegmentCheckedAt": "2026-12-24",
+          "officialDevelopmentSegment": "Luxury Lifestyle",
+          "officialDevelopmentSegmentSource": "https://int.hworld.com/press/2021/be-deutsche-hospitality"
+        },
+        {
+          "id": "LHI-BRD-00441",
+          "name": "Steigenberger Hotels & Resorts",
+          "tier": "高端都市與度假飯店",
+          "category": "premium",
+          "originalSegment": "Upscale",
+          "description": "延續創始家族的歐洲待客傳統，品牌分布於都市、歷史景點與度假地區，強調餐飲、休憩空間和接待品質。官方開發定位為 Upscale，飯店實際星等及個別設施則應依所在地正式評等。",
+          "source": "https://www.int.hworld.com/brands",
+          "aliases": [
+            "Steigenberger",
+            "Steigenberger Hotels and Resorts"
+          ],
+          "countryCode": "DE",
+          "country": "德國",
+          "marketPosition": "Upscale",
+          "accommodationType": "高端都市與度假飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.int.hworld.com/brands",
+          "positioningSupportingSources": [
+            "https://www.int.hworld.com/brands",
+            "https://int.hworld.com/press/2021/be-deutsche-hospitality"
+          ],
+          "categorySource": "https://int.hworld.com/press/2021/be-deutsche-hospitality",
+          "categoryCheckedAt": "2026-12-24",
+          "categoryBasis": "官方品牌定位及產品介紹；非 STR 房價級距或通用星級。",
+          "officialSegmentSource": "https://int.hworld.com/press/2021/be-deutsche-hospitality",
+          "officialSegmentCheckedAt": "2026-12-24",
+          "officialDevelopmentSegment": "Upscale",
+          "officialDevelopmentSegmentSource": "https://int.hworld.com/press/2021/be-deutsche-hospitality"
+        },
+        {
+          "id": "LHI-BRD-00442",
+          "name": "House of Beats",
+          "tier": "生活風格飯店",
+          "category": "lifestyle",
+          "originalSegment": "Upscale Lifestyle",
+          "description": "於 2021 年正式發表，以時尚、音樂、藝術與城市創作者為主題，公共空間鼓勵旅客欣賞地方文化及社群交流。官方定位為 Upscale 生活風格品牌，仍依實際開業及訂房名錄確認各館參與會員制度。",
+          "source": "https://int.hworld.com/press/2021/house-of-beats-announcement",
+          "aliases": [
+            "House of Beats Hotels"
+          ],
+          "countryCode": "DE",
+          "country": "德國",
+          "marketPosition": "Upscale Lifestyle",
+          "accommodationType": "生活風格飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://int.hworld.com/press/2021/house-of-beats-announcement",
+          "positioningSupportingSources": [
+            "https://int.hworld.com/press/2021/house-of-beats-announcement",
+            "https://int.hworld.com/press/2021/be-deutsche-hospitality"
+          ],
+          "categorySource": "https://int.hworld.com/press/2021/be-deutsche-hospitality",
+          "categoryCheckedAt": "2026-12-24",
+          "categoryBasis": "官方品牌定位及產品介紹；非 STR 房價級距或通用星級。",
+          "officialSegmentSource": "https://int.hworld.com/press/2021/be-deutsche-hospitality",
+          "officialSegmentCheckedAt": "2026-12-24",
+          "officialDevelopmentSegment": "Upscale Lifestyle",
+          "officialDevelopmentSegmentSource": "https://int.hworld.com/press/2021/be-deutsche-hospitality"
+        },
+        {
+          "id": "LHI-BRD-00443",
+          "name": "Jaz in the City",
+          "tier": "音樂生活風格飯店",
+          "category": "lifestyle",
+          "originalSegment": "Upscale",
+          "description": "Jaz in the City 以音樂節奏和現代都市文化延伸生活風格住宿，將地方藝術、美食與社群體驗融入公共空間，提供與旅遊目的地相互呼應的住宿。集團定位高端生活風格，並非高級奢華階層的統一星等。",
+          "source": "https://www.int.hworld.com/brands",
+          "aliases": [
+            "Jaz"
+          ],
+          "countryCode": "DE",
+          "country": "德國",
+          "marketPosition": "Upscale",
+          "accommodationType": "音樂生活風格飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.int.hworld.com/brands",
+          "positioningSupportingSources": [
+            "https://www.int.hworld.com/brands",
+            "https://int.hworld.com/press/2021/be-deutsche-hospitality"
+          ],
+          "categorySource": "https://int.hworld.com/press/2021/be-deutsche-hospitality",
+          "categoryCheckedAt": "2026-12-24",
+          "categoryBasis": "官方品牌定位及產品介紹；非 STR 房價級距或通用星級。",
+          "officialSegmentSource": "https://int.hworld.com/press/2021/be-deutsche-hospitality",
+          "officialSegmentCheckedAt": "2026-12-24",
+          "officialDevelopmentSegment": "Upscale",
+          "officialDevelopmentSegmentSource": "https://int.hworld.com/press/2021/be-deutsche-hospitality"
+        },
+        {
+          "id": "LHI-BRD-00444",
+          "name": "MAXX Hotels",
+          "tier": "中端城市飯店",
+          "category": "midscale",
+          "originalSegment": "Midscale",
+          "description": "MAXX 是 H World International 旗下的中端飯店品牌，以自然材質、地方元素與簡潔舒適的服務作為設計基礎，適合商務、城市探索及休閒旅客。與土耳其 Maxx Royal Resorts 完全不同，不共享其會籍。",
+          "source": "https://www.int.hworld.com/brands",
+          "aliases": [
+            "MAXX",
+            "MAXX by Deutsche Hospitality",
+            "MAXX by H World International"
+          ],
+          "countryCode": "DE",
+          "country": "德國",
+          "marketPosition": "Midscale",
+          "accommodationType": "中端城市飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.int.hworld.com/brands",
+          "positioningSupportingSources": [
+            "https://www.int.hworld.com/brands",
+            "https://int.hworld.com/press/2021/be-deutsche-hospitality"
+          ],
+          "categorySource": "https://int.hworld.com/press/2021/be-deutsche-hospitality",
+          "categoryCheckedAt": "2026-12-24",
+          "categoryBasis": "官方品牌定位及產品介紹；非 STR 房價級距或通用星級。",
+          "officialSegmentSource": "https://int.hworld.com/press/2021/be-deutsche-hospitality",
+          "officialSegmentCheckedAt": "2026-12-24",
+          "officialDevelopmentSegment": "Midscale",
+          "officialDevelopmentSegmentSource": "https://int.hworld.com/press/2021/be-deutsche-hospitality"
+        },
+        {
+          "id": "LHI-BRD-00445",
+          "name": "IntercityHotel",
+          "tier": "中端商務與城市飯店",
+          "category": "midscale",
+          "originalSegment": "Midscale",
+          "description": "源自德國的 IntercityHotel 以交通便捷的城市中心及車站周邊據點為特色，配合商務出差、鐵路旅遊與都會休閒，著重實用住宿及早餐。部分館為會員提供城市公共交通票，但不代表所有館一致。",
+          "source": "https://www.int.hworld.com/brands",
+          "aliases": [
+            "Intercity Hotel"
+          ],
+          "countryCode": "DE",
+          "country": "德國",
+          "marketPosition": "Midscale",
+          "accommodationType": "中端商務與城市飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.int.hworld.com/brands",
+          "positioningSupportingSources": [
+            "https://www.int.hworld.com/brands",
+            "https://int.hworld.com/press/2021/be-deutsche-hospitality"
+          ],
+          "categorySource": "https://int.hworld.com/press/2021/be-deutsche-hospitality",
+          "categoryCheckedAt": "2026-12-24",
+          "categoryBasis": "官方品牌定位及產品介紹；非 STR 房價級距或通用星級。",
+          "officialSegmentSource": "https://int.hworld.com/press/2021/be-deutsche-hospitality",
+          "officialSegmentCheckedAt": "2026-12-24",
+          "officialDevelopmentSegment": "Midscale",
+          "officialDevelopmentSegmentSource": "https://int.hworld.com/press/2021/be-deutsche-hospitality"
+        },
+        {
+          "id": "LHI-BRD-00446",
+          "name": "Zleep Hotels",
+          "tier": "經濟型旅館",
+          "category": "economy",
+          "originalSegment": "Economy",
+          "description": "Zleep 酒店品牌源自丹麥，以北歐簡約設計、舒適睡眠和實用配置平衡合理住宿預算，提供交通便利或都市觀光的旅客基本住宿。集團官方屬 Economy，不能因部分館新穎設計而外推為高端。",
+          "source": "https://www.int.hworld.com/brands",
+          "aliases": [
+            "Zleep"
+          ],
+          "countryCode": "DK",
+          "country": "丹麥",
+          "marketPosition": "Economy",
+          "accommodationType": "經濟型旅館",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.int.hworld.com/brands",
+          "positioningSupportingSources": [
+            "https://www.int.hworld.com/brands",
+            "https://int.hworld.com/press/2021/be-deutsche-hospitality"
+          ],
+          "categorySource": "https://int.hworld.com/press/2021/be-deutsche-hospitality",
+          "categoryCheckedAt": "2026-12-24",
+          "categoryBasis": "官方品牌定位及產品介紹；非 STR 房價級距或通用星級。",
+          "officialSegmentSource": "https://int.hworld.com/press/2021/be-deutsche-hospitality",
+          "officialSegmentCheckedAt": "2026-12-24",
+          "officialDevelopmentSegment": "Economy",
+          "officialDevelopmentSegmentSource": "https://int.hworld.com/press/2021/be-deutsche-hospitality"
+        },
+        {
+          "id": "LHI-BRD-00447",
+          "name": "Ji Hotel",
+          "tier": "中端生活風格飯店",
+          "category": "midscale",
+          "originalSegment": "Midscale",
+          "description": "全季酒店源自中國華住集團，是重視東方簡約美學、功能設計及數位化服務的中端飯店品牌。2024 年國際事業組合列入 Ji Hotel，透過新加坡等據點向海外拓展，但不能外推全部中國館的國際會員規定。",
+          "source": "https://www.int.hworld.com/brands",
+          "aliases": [
+            "JI Hotel",
+            "全季酒店",
+            "全季"
+          ],
+          "countryCode": "CN",
+          "country": "中國大陸",
+          "marketPosition": "Midscale",
+          "accommodationType": "中端生活風格飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.int.hworld.com/brands",
+          "positioningSupportingSources": [
+            "https://www.int.hworld.com/brands",
+            "https://int.hworld.com/press/2024/rebranding-h-world-international"
+          ],
+          "categorySource": "https://int.hworld.com/press/2024/rebranding-h-world-international",
+          "categoryCheckedAt": "2026-12-24",
+          "categoryBasis": "官方品牌定位及產品介紹；非 STR 房價級距或通用星級。",
+          "officialSegmentSource": "https://int.hworld.com/press/2024/rebranding-h-world-international",
+          "officialSegmentCheckedAt": "2026-12-24",
+          "officialDevelopmentSegment": "Midscale",
+          "officialDevelopmentSegmentSource": "https://int.hworld.com/press/2024/rebranding-h-world-international"
+        }
+      ],
+      "history": [
+        {
+          "year": 1930,
+          "type": "founding",
+          "description": "Albert Steigenberger 接手巴登巴登 Europäischer Hof。",
+          "source": "https://int.hworld.com/about-us/heritage"
+        },
+        {
+          "year": 1987,
+          "type": "brand_launch",
+          "description": "推出 IntercityHotel。",
+          "source": "https://int.hworld.com/about-us/heritage"
+        },
+        {
+          "year": 2020,
+          "type": "acquisition",
+          "description": "中國華住收購 Deutsche Hospitality。",
+          "source": "https://ir.hworld.com/system/files-encrypted/nasdaq_kms/assets/2025/05/29/22-17-22/H%20World%202024%20Sustainability%20Report.pdf#page=5"
+        },
+        {
+          "year": 2020,
+          "type": "integration",
+          "description": "Deutsche Hospitality 以 H Rewards 接替 Award World。",
+          "source": "https://int.hworld.com/press/2020/h-rewards"
+        },
+        {
+          "year": 2021,
+          "type": "brand_launch",
+          "description": "發表 House of Beats 生活風格品牌。",
+          "source": "https://int.hworld.com/press/2021/house-of-beats-announcement"
+        },
+        {
+          "year": 2024,
+          "type": "rebranding",
+          "description": "更名 H World International，國際組合加入 Ji Hotel。",
+          "source": "https://int.hworld.com/press/2024/rebranding-h-world-international"
+        }
+      ]
+    },
+    {
+      "id": "LHI-GRP-00103",
+      "name": "Crystalbrook Collection",
+      "zh": "",
+      "country": "澳洲",
+      "countryCode": "AU",
+      "description": "Crystalbrook Collection 為澳洲現代奢華飯店集團，2018 年 11 月在凱恩斯開出旗下第一間飯店 Riley。同年納入雪梨 Little Albion，後續拓展布里斯本、拜倫灣、紐卡索等地。品牌以現代設計、環境永續、在地藝術及個別飯店的特色為方向。",
+      "source": "https://www.crystalbrookcollection.com/more/about-us",
+      "aliases": [
+        "Crystalbrook",
+        "Crystalbrook Hotels & Resorts"
+      ],
+      "brands": [
+        {
+          "id": "LHI-BRD-00448",
+          "name": "Crystalbrook Collection",
+          "tier": "奢華都市飯店及度假村",
+          "category": "luxury",
+          "originalSegment": "Luxury",
+          "description": "Crystalbrook 以各具個性的都市飯店與度假旅宿形成集合，在澳洲多處地區結合現代設計、地方藝術與環境永續。旗下飯店各有獨特名字及風格，並非獨立子品牌；會員住宿優惠依合格院區及指定直接訂房方案。",
+          "source": "https://www.crystalbrookcollection.com/hotels-resorts",
+          "aliases": [
+            "Crystalbrook",
+            "Crystalbrook Riley",
+            "Crystalbrook Aurora",
+            "Crystalbrook Sam",
+            "Crystalbrook Albion",
+            "Crystalbrook Bailey",
+            "Crystalbrook Flynn",
+            "Crystalbrook Byron",
+            "Crystalbrook Vincent",
+            "Crystalbrook Kingsley"
+          ],
+          "countryCode": "AU",
+          "country": "澳洲",
+          "marketPosition": "Luxury",
+          "accommodationType": "奢華都市飯店及度假村",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.crystalbrookcollection.com/hotels-resorts",
+          "positioningSupportingSources": [
+            "https://www.crystalbrookcollection.com/hotels-resorts",
+            "https://www.crystalbrookcollection.com/more/about-us"
+          ],
+          "categorySource": "https://www.crystalbrookcollection.com/more/about-us",
+          "categoryCheckedAt": "2026-12-24",
+          "categoryBasis": "官方品牌定位及產品介紹；非 STR 房價級距或通用星級。",
+          "officialSegmentSource": "https://www.crystalbrookcollection.com/more/about-us",
+          "officialSegmentCheckedAt": "2026-12-24",
+          "officialDevelopmentSegment": "Luxury",
+          "officialDevelopmentSegmentSource": "https://www.crystalbrookcollection.com/more/about-us"
+        }
+      ],
+      "history": [
+        {
+          "year": 2018,
+          "type": "expansion",
+          "description": "10 月宣布納入雪梨 Little Albion；11 月 6 日凱恩斯 Riley 正式開幕。",
+          "source": "https://www.crystalbrookcollection.com/media-2018"
+        },
+        {
+          "year": 2019,
+          "type": "expansion",
+          "description": "凱恩斯 Bailey 開幕並拓展拜倫灣住宿據點。",
+          "source": "https://www.crystalbrookcollection.com/media-2019"
+        }
+      ]
     }
   ],
   "alliances": [

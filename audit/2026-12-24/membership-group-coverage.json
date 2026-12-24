@@ -1,0 +1,1179 @@
+{
+  "checked": "2026-12-24",
+  "baselineGroups": 97,
+  "addedGroups": 3,
+  "scope": "現有 100 集團住宿會籍公開來源索引；既有會員正式來源及未連結集團官方域名檢索。非旗下每一物業全面查核。",
+  "counts": {
+    "linked_program": 42,
+    "excluded_named_scheme": 9,
+    "no_public_evidence": 32,
+    "linked_alliance": 7,
+    "unresolved": 3,
+    "partner_only": 5,
+    "not_current": 1,
+    "regional": 1
+  },
+  "rows": [
+    {
+      "groupId": "LHI-GRP-00001",
+      "name": "Accor",
+      "status": "linked_program",
+      "planIds": [
+        "accor",
+        "explorer"
+      ],
+      "detail": "ALL Accor： Raffles、Fairmont、Sofitel、Sofitel Legend、Pullman、Swissôtel、MGallery、Mövenpick、Novotel、Mercure、Grand Mercure、ibis、ibis Styles、The Hoxton、Banyan Tree、Angsana、Adagio、Mama Shelter、SO/、25hours、Mondrian、TRIBE、Handwritten Collection、21c Museum Hotels、Art Series、BreakFree、Delano、Emblems Collection、Faena、greet、Hyde、ibis budget、JO&JOE、Mantis、Mantra、Morgans Originals、Orient Express、Peppers、Rixos、SLS、The Sebel、Cassia、Dhawa、Folio、Garrya、Homm；ALL Accor+ Explorer： Accor Plus、ALL Accor、索菲特、鉑爾曼、美憬閣。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://all.accor.com/loyalty-program/cards-status-benefits-details/index.en.shtml",
+        "https://all.accor.com/a/en/loyalty-program/legal/terms-and-conditions.html",
+        "https://checkout.accorplus.com/product/explorer",
+        "https://www.accorplus.com/hotel-benefits/stay-plus-benefit/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00002",
+      "name": "Aman Group",
+      "status": "excluded_named_scheme",
+      "planIds": [],
+      "detail": "私人俱樂部非住宿常客",
+      "evidence": [
+        "https://www.aman.com/sites/default/files/2023-08/Aman_Club_Founder_Information_2023.pdf#page=16"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00003",
+      "name": "Auberge Collection",
+      "status": "no_public_evidence",
+      "planIds": [],
+      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "evidence": [
+        "https://aubergeresorts.com/press/auberge-resorts-collection-names-chris-gabaldon-chief-operating-officer/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00004",
+      "name": "Belmond",
+      "status": "no_public_evidence",
+      "planIds": [],
+      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "evidence": [
+        "https://www.lvmh.com/en/our-maisons/other-activities/belmond"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00005",
+      "name": "Capella Hotel Group",
+      "status": "linked_alliance",
+      "planIds": [
+        "discovery"
+      ],
+      "detail": "GHA DISCOVERY： Capella、Patina、Kempinski、Anantara、Avani、NH Collection、NH、nhow、Tivoli、Pan Pacific、PARKROYAL、Corinthia、The Leela、Elewana Collection、Oaks、Bristoria、Niccolo、Marco Polo、iStay、The Set、Rotana、Divani、Outrigger、PARKROYAL COLLECTION、Nikki Beach、Lungarno Collection、Lanson Place、Sunway、Ultratravel Collection、Viceroy、SAii、Cinnamon、The Doyle Collection、The Sukhothai、Regal、Adeera、Almanac Hotels、Andronis、Araiya Hotels & Resorts、Arjaan Hotel Apartments、ASMALLWORLD、Centro Hotels、Cheval、Edge、iClub、JA Resorts & Hotels、Lore Group、Maqo、The Marmara Hotels、Mysk Hotels、NUO、Paramount Hotels、PURO Hotels、Rayhaan Hotels & Resorts、The Residence by Cenizaro、Shaza Hotels、STORY Hotels & Resorts、Sun International、TemptingPlaces Collection、Unike Hoteller、Colbert Collection、Minor Reserve Collection、The Wolseley Hotels。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://ghadiscoverysupport.ghadiscovery.com/hc/en-gb/articles/50387057049108-What-are-the-membership-tiers-in-GHA-DISCOVERY-and-their-exclusive-benefits",
+        "https://www.ghadiscovery.com/About-GHA"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00007",
+      "name": "Dorchester Collection",
+      "status": "unresolved",
+      "planIds": [],
+      "detail": "隱私政策提及個別館會員，不足以確定集團",
+      "evidence": [
+        "https://www.dorchestercollection.com/ccpa"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00008",
+      "name": "Four Seasons",
+      "status": "no_public_evidence",
+      "planIds": [],
+      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "evidence": [
+        "https://www.fourseasons.com/about_four_seasons/four_seasons_history/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00009",
+      "name": "Harilela Group",
+      "status": "partner_only",
+      "planIds": [],
+      "detail": "同業主 IHG 個別飯店",
+      "evidence": [
+        "https://www.harilela.com/contact-us/hotel-locations/",
+        "https://www.ihg.com/holidayinn/hotels/us/en/hong-kong/hkgkl/hoteldetail"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00010",
+      "name": "Hilton",
+      "status": "linked_program",
+      "planIds": [
+        "honors"
+      ],
+      "detail": "Hilton Honors： Conrad、Waldorf Astoria、LXR Hotels & Resorts、Hilton Hotels & Resorts、Signia Hilton、DoubleTree by Hilton、Curio Collection by Hilton、Canopy Hotels、Hilton Garden Inn、Hampton by Hilton、Homewood Suites by Hilton、Embassy Suites by Hilton、Tapestry Collection by Hilton、Home2 Suites by Hilton、Tru by Hilton、Motto by Hilton、Tempo by Hilton、Spark by Hilton、Small Luxury Hotels of the World、NoMad、Graduate by Hilton、Apartment Collection by Hilton、Outset Collection by Hilton、YOTEL、LivSmart Studios by Hilton、Hilton Grand Vacations。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://www.hilton.com/en/help-center/hilton-honors-benefits/tiers-and-benefits/",
+        "https://www.hilton.com/en/hilton-honors/terms/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00011",
+      "name": "Hyatt",
+      "status": "linked_program",
+      "planIds": [
+        "hyatt"
+      ],
+      "detail": "World of Hyatt： Park Hyatt、Grand Hyatt、Andaz、Hyatt Regency、Alila、Thompson Hotels、Hyatt Centric、Hyatt Place、Hyatt House、Miraval、The Unbound Collection by Hyatt、The Standard、Hyatt Ziva、Hyatt Zilara、Caption by Hyatt、JdV by Hyatt、Destination by Hyatt、Hyatt Studios、Dream Hotels、Secrets Resorts & Spas、UrCove、Mr & Mrs Smith、Impression by Secrets、The StandardX、Breathless Resorts & Spas、Bunkhouse Hotels、Me and All Hotels、Zoëtry Wellness & Spa Resorts、Dreams Resorts & Spas、Hyatt Vivid Hotels & Resorts、Sunscape Resorts & Spas、Unscripted by Hyatt、Hyatt Select、Hyatt Vacation Club、Alua Hotels & Resorts、Hyatt、Bahia Principe Hotels & Resorts。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://world.hyatt.com/content/gp/en/tiers-and-benefits.html",
+        "https://world.hyatt.com/content/gp/en/my-account/badges/club-access-or-breakfast.html"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00012",
+      "name": "IHG Hotels & Resorts",
+      "status": "linked_program",
+      "planIds": [
+        "ihg",
+        "ambassador"
+      ],
+      "detail": "IHG One Rewards： InterContinental、Regent、Six Senses、Kimpton、Hotel Indigo、Crowne Plaza、Holiday Inn、Holiday Inn Express、voco、HUALUXE、Vignette Collection、Staybridge Suites、Candlewood Suites、EVEN Hotels、Atwell Suites、avid hotels、Garner、Ruby、Iberostar Beachfront Resorts、Holiday Inn Club Vacations、Noted Collection、Holiday Inn Resort；InterContinental Ambassador： InterContinental Hotels & Resorts。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://www.ihg.com/onerewards/content/gb/en/tier-benefits",
+        "https://www.ihg.com/content/us/en/customer-care/main/account/elite-upgrade-benefits",
+        "https://www.ihg.com/intercontinental/content/us/en/ambassador/terms-conditions.html",
+        "https://www.ihg.com/intercontinental/content/us/en/royal_ambassador"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00013",
+      "name": "Kempinski",
+      "status": "linked_alliance",
+      "planIds": [
+        "discovery"
+      ],
+      "detail": "GHA DISCOVERY： Capella、Patina、Kempinski、Anantara、Avani、NH Collection、NH、nhow、Tivoli、Pan Pacific、PARKROYAL、Corinthia、The Leela、Elewana Collection、Oaks、Bristoria、Niccolo、Marco Polo、iStay、The Set、Rotana、Divani、Outrigger、PARKROYAL COLLECTION、Nikki Beach、Lungarno Collection、Lanson Place、Sunway、Ultratravel Collection、Viceroy、SAii、Cinnamon、The Doyle Collection、The Sukhothai、Regal、Adeera、Almanac Hotels、Andronis、Araiya Hotels & Resorts、Arjaan Hotel Apartments、ASMALLWORLD、Centro Hotels、Cheval、Edge、iClub、JA Resorts & Hotels、Lore Group、Maqo、The Marmara Hotels、Mysk Hotels、NUO、Paramount Hotels、PURO Hotels、Rayhaan Hotels & Resorts、The Residence by Cenizaro、Shaza Hotels、STORY Hotels & Resorts、Sun International、TemptingPlaces Collection、Unike Hoteller、Colbert Collection、Minor Reserve Collection、The Wolseley Hotels。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://ghadiscoverysupport.ghadiscovery.com/hc/en-gb/articles/50387057049108-What-are-the-membership-tiers-in-GHA-DISCOVERY-and-their-exclusive-benefits",
+        "https://www.ghadiscovery.com/About-GHA"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00014",
+      "name": "Kerzner International",
+      "status": "excluded_named_scheme",
+      "planIds": [],
+      "detail": "Atlantis Circle 排除住宿；Unlocked 尚未確認持續住宿會員",
+      "evidence": [
+        "https://www.atlantis.com/dubai/uae-resident-exclusives/the-atlantis-circle",
+        "https://www.atlantis.com/dubai/atlantis-the-palm/stay/book-direct-benefits"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00015",
+      "name": "Langham Hospitality Group",
+      "status": "linked_program",
+      "planIds": [
+        "brilliant"
+      ],
+      "detail": "Brilliant by Langham： The Langham、Cordis、Eaton、Ying’nFlo。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://www.brilliantbylangham.com/tc/member-benefits",
+        "https://www.brilliantbylangham.com/en/member-benefits.html"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00016",
+      "name": "Mandarin Oriental Hotel Group",
+      "status": "linked_program",
+      "planIds": [
+        "fans"
+      ],
+      "detail": "Fans of M.O.： Mandarin Oriental、Mandarin Oriental Taipei。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://www.mandarinoriental.com/zh-hk/fans-of-mo/terms-conditions/benefits",
+        "https://www.oberoihotels.com/omo-alliance-offer/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00017",
+      "name": "Marriott International",
+      "status": "linked_program",
+      "planIds": [
+        "bonvoy"
+      ],
+      "detail": "Marriott Bonvoy： JW Marriott、St. Regis、The Ritz-Carlton、EDITION、W Hotels、Westin、Sheraton、Le Méridien、Luxury Collection、Autograph Collection、Renaissance Hotels、Marriott Hotels、Courtyard、Fairfield by Marriott、Four Points、Moxy Hotels、Aloft Hotels、AC Hotels、Delta Hotels by Marriott、Tribute Portfolio、Design Hotels、Residence Inn、Element Hotels、SpringHill Suites、TownePlace Suites、Gaylord Hotels、Protea Hotels、City Express、Ritz-Carlton Reserve、Series by Marriott、Four Points Flex by Sheraton、Apartments by Marriott Bonvoy、Marriott Executive Apartments、StudioRes、citizenM、Lefay、Outdoor Collection by Marriott Bonvoy、Homes & Villas by Marriott Bonvoy、Marriott Conference Centers、The Marriott Vacation Clubs、MGM Collection with Marriott Bonvoy、Postcard Cabins、Trailborn。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://www.marriott.com/en-gb/loyalty/member-benefits.mi",
+        "https://www.marriott.com/loyalty/member-benefits/guarantee.mi"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00018",
+      "name": "Maxx Royal Resorts",
+      "status": "linked_program",
+      "planIds": [
+        "maxx-royalty"
+      ],
+      "detail": "Maxx Royalty Card： Maxx Royal、Maxx Royal Belek Golf Resort、Maxx Royal Kemer Resort、Maxx Royal Bodrum Resort。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://www.maxxroyal.com/media/jd2jgkwv/maxxroyaltycard_kullanim_kosullari_en_2026.pdf",
+        "https://www.maxxroyal.com/media/5nqpytem/mr_royalty_en_2026.pdf"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00019",
+      "name": "Minor Hotels",
+      "status": "linked_alliance",
+      "planIds": [
+        "discovery"
+      ],
+      "detail": "GHA DISCOVERY： Capella、Patina、Kempinski、Anantara、Avani、NH Collection、NH、nhow、Tivoli、Pan Pacific、PARKROYAL、Corinthia、The Leela、Elewana Collection、Oaks、Bristoria、Niccolo、Marco Polo、iStay、The Set、Rotana、Divani、Outrigger、PARKROYAL COLLECTION、Nikki Beach、Lungarno Collection、Lanson Place、Sunway、Ultratravel Collection、Viceroy、SAii、Cinnamon、The Doyle Collection、The Sukhothai、Regal、Adeera、Almanac Hotels、Andronis、Araiya Hotels & Resorts、Arjaan Hotel Apartments、ASMALLWORLD、Centro Hotels、Cheval、Edge、iClub、JA Resorts & Hotels、Lore Group、Maqo、The Marmara Hotels、Mysk Hotels、NUO、Paramount Hotels、PURO Hotels、Rayhaan Hotels & Resorts、The Residence by Cenizaro、Shaza Hotels、STORY Hotels & Resorts、Sun International、TemptingPlaces Collection、Unike Hoteller、Colbert Collection、Minor Reserve Collection、The Wolseley Hotels。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://ghadiscoverysupport.ghadiscovery.com/hc/en-gb/articles/50387057049108-What-are-the-membership-tiers-in-GHA-DISCOVERY-and-their-exclusive-benefits",
+        "https://www.ghadiscovery.com/About-GHA"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00020",
+      "name": "Nobu Hospitality",
+      "status": "not_current",
+      "planIds": [],
+      "detail": "Friends of Nobu 尚未推出",
+      "evidence": [
+        "https://www.nobuhotels.com/london-portman/friends-of-nobu-sign-up/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00021",
+      "name": "Hotel Okura Group",
+      "status": "linked_program",
+      "planIds": [
+        "one-harmony"
+      ],
+      "detail": "One Harmony： Hotel Okura、The Okura Tokyo、Grand Nikko、Hotel Nikko、Nikko Style、Hotel JAL City、Okura Prestige、Okura Heritage。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://oneharmony.okura.com/zh-hant/",
+        "https://oneharmony.okura.com/zh-hant/benefits/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00024",
+      "name": "Rosewood Hotel Group",
+      "status": "excluded_named_scheme",
+      "planIds": [],
+      "detail": "Carlyle & Co 私人社交俱樂部",
+      "evidence": [
+        "https://www.rosewoodhotelgroup.com/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00025",
+      "name": "Swire Hotels",
+      "status": "no_public_evidence",
+      "planIds": [],
+      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "evidence": [
+        "https://www.swirehotels.com/en/our-story/who-we-are/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00026",
+      "name": "星野集團",
+      "status": "linked_program",
+      "planIds": [
+        "omo"
+      ],
+      "detail": "OMO Points： OMO by Hoshino Resorts、OMO 都市觀光飯店。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://hoshinoresorts.com/zh_tw/sp/faq/account/about/",
+        "https://hoshinoresorts.com/ja/sp/faq/omopoints/about/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00027",
+      "name": "Radisson Hotel Group",
+      "status": "linked_program",
+      "planIds": [
+        "radisson"
+      ],
+      "detail": "Radisson Rewards： Radisson Collection、Radisson Blu、Radisson RED、Radisson Individuals、Park Inn by Radisson、Park Plaza、Prize by Radisson。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://www.radissonhotels.com/zh-tw/rewards/benefits",
+        "https://www.radissonhotels.com/en-us/terms-and-conditions"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00028",
+      "name": "Key International Hotels Management",
+      "status": "linked_alliance",
+      "planIds": [
+        "discovery"
+      ],
+      "detail": "GHA DISCOVERY： Capella、Patina、Kempinski、Anantara、Avani、NH Collection、NH、nhow、Tivoli、Pan Pacific、PARKROYAL、Corinthia、The Leela、Elewana Collection、Oaks、Bristoria、Niccolo、Marco Polo、iStay、The Set、Rotana、Divani、Outrigger、PARKROYAL COLLECTION、Nikki Beach、Lungarno Collection、Lanson Place、Sunway、Ultratravel Collection、Viceroy、SAii、Cinnamon、The Doyle Collection、The Sukhothai、Regal、Adeera、Almanac Hotels、Andronis、Araiya Hotels & Resorts、Arjaan Hotel Apartments、ASMALLWORLD、Centro Hotels、Cheval、Edge、iClub、JA Resorts & Hotels、Lore Group、Maqo、The Marmara Hotels、Mysk Hotels、NUO、Paramount Hotels、PURO Hotels、Rayhaan Hotels & Resorts、The Residence by Cenizaro、Shaza Hotels、STORY Hotels & Resorts、Sun International、TemptingPlaces Collection、Unike Hoteller、Colbert Collection、Minor Reserve Collection、The Wolseley Hotels。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://ghadiscoverysupport.ghadiscovery.com/hc/en-gb/articles/50387057049108-What-are-the-membership-tiers-in-GHA-DISCOVERY-and-their-exclusive-benefits",
+        "https://www.ghadiscovery.com/About-GHA"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00029",
+      "name": "The Lux Collective",
+      "status": "linked_program",
+      "planIds": [
+        "lux-private"
+      ],
+      "detail": "LUX* Private Club： LUX*。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://www.luxresorts.com/en/membership-program",
+        "https://www.luxresorts.com/en/membership-terms-conditions"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00030",
+      "name": "Take and Give Needs (T&G)",
+      "status": "no_public_evidence",
+      "planIds": [],
+      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "evidence": [
+        "https://www.tgn.co.jp/company/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00031",
+      "name": "The Hongkong and Shanghai Hotels",
+      "status": "regional",
+      "planIds": [
+        "peninsula-companion"
+      ],
+      "detail": "半島臻伴僅三館",
+      "evidence": [
+        "https://www.peninsula.com/zh/global-pages/china-crm-programme"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00032",
+      "name": "Oetker Hotels",
+      "status": "no_public_evidence",
+      "planIds": [],
+      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "evidence": [
+        "https://www.oetkerhotels.com/about/history/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00033",
+      "name": "Maybourne",
+      "status": "no_public_evidence",
+      "planIds": [],
+      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "evidence": [
+        "https://www.maybourne.com/en/about-us/history"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00034",
+      "name": "Rocco Forte Hotels",
+      "status": "linked_program",
+      "planIds": [
+        "rocco-forte-friends"
+      ],
+      "detail": "Rocco Forte Friends： Rocco Forte Hotels。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://www.roccofortehotels.com/rocco-forte-friends/",
+        "https://www.roccofortehotels.com/the-finer-details/rocco-forte-friends-benefits-how-it-works/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00035",
+      "name": "COMO Hotels and Resorts",
+      "status": "linked_program",
+      "planIds": [
+        "como-club"
+      ],
+      "detail": "Comoclub： COMO Metropolitan、COMO Uma、COMO Hotels and Resorts、COMO Shambhala。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://www.comohotels.com/comoclub",
+        "https://www.comoclub.com/about/how-it-works/sg"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00036",
+      "name": "The Oberoi Group",
+      "status": "linked_program",
+      "planIds": [
+        "oberoi"
+      ],
+      "detail": "Oberoi One： The Oberoi Hotels & Resorts、The Oberoi, New Delhi、The Oberoi Cecil, Shimla。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://www.oberoihotels.com/oberoi-one/login-new-2/",
+        "https://www.oberoihotels.com/omo-alliance-offer/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00037",
+      "name": "LVMH Hospitality",
+      "status": "excluded_named_scheme",
+      "planIds": [],
+      "detail": "股東俱樂部非住宿常客",
+      "evidence": [
+        "https://www.lvmh.com/en/investors/shareholders-club/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00038",
+      "name": "Jumeirah",
+      "status": "linked_program",
+      "planIds": [
+        "jumeirah"
+      ],
+      "detail": "Jumeirah One： Jumeirah、Jumeirah Burj Al Arab、Jumeirah Residences。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://www.jumeirah.com/en/loyalty/help-and-support/terms-and-conditions/programme-rules",
+        "https://www.jumeirah.com/en/loyalty/tier-benefits"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00039",
+      "name": "Shangri-La Group",
+      "status": "linked_program",
+      "planIds": [
+        "shangri-la"
+      ],
+      "detail": "Shangri-La Circle： Shangri-La、Kerry Hotels、JEN、Traders、Shangri-La Signatures。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://www.shangri-la.com/corporate/shangrilacircle/membership-benefits/",
+        "https://www.shangri-la.com/corporate/shangrilacircle/terms-conditions/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00040",
+      "name": "Soneva",
+      "status": "no_public_evidence",
+      "planIds": [],
+      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "evidence": [
+        "https://soneva.com/press-release/sonevas-new-chapter-introducing-bare-luxury/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00041",
+      "name": "Montage International",
+      "status": "excluded_named_scheme",
+      "planIds": [],
+      "detail": "Discovery 員工家屬福利",
+      "evidence": [
+        "https://www.montageinternational.com/?p=24162"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00042",
+      "name": "Indian Hotels Company",
+      "status": "linked_program",
+      "planIds": [
+        "taj"
+      ],
+      "detail": "Taj InnerCircle – NeuPass： Taj、Claridges Collection、SeleQtions、Gateway、Vivanta、Ginger、Tree of Life、amã Stays & Trails。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://www.tajhotels.com/en-in/taj-innercircle/faqs",
+        "https://www.tajhotels.com/en-in/blog/taj-innercircle/neucoins-guide"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00043",
+      "name": "The Leela",
+      "status": "linked_alliance",
+      "planIds": [
+        "discovery"
+      ],
+      "detail": "GHA DISCOVERY： Capella、Patina、Kempinski、Anantara、Avani、NH Collection、NH、nhow、Tivoli、Pan Pacific、PARKROYAL、Corinthia、The Leela、Elewana Collection、Oaks、Bristoria、Niccolo、Marco Polo、iStay、The Set、Rotana、Divani、Outrigger、PARKROYAL COLLECTION、Nikki Beach、Lungarno Collection、Lanson Place、Sunway、Ultratravel Collection、Viceroy、SAii、Cinnamon、The Doyle Collection、The Sukhothai、Regal、Adeera、Almanac Hotels、Andronis、Araiya Hotels & Resorts、Arjaan Hotel Apartments、ASMALLWORLD、Centro Hotels、Cheval、Edge、iClub、JA Resorts & Hotels、Lore Group、Maqo、The Marmara Hotels、Mysk Hotels、NUO、Paramount Hotels、PURO Hotels、Rayhaan Hotels & Resorts、The Residence by Cenizaro、Shaza Hotels、STORY Hotels & Resorts、Sun International、TemptingPlaces Collection、Unike Hoteller、Colbert Collection、Minor Reserve Collection、The Wolseley Hotels。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://ghadiscoverysupport.ghadiscovery.com/hc/en-gb/articles/50387057049108-What-are-the-membership-tiers-in-GHA-DISCOVERY-and-their-exclusive-benefits",
+        "https://www.ghadiscovery.com/About-GHA"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00044",
+      "name": "The Shilla",
+      "status": "linked_program",
+      "planIds": [
+        "shilla"
+      ],
+      "detail": "Shilla Rewards： The Shilla Seoul、The Shilla Jeju、Shilla Monogram、Shilla Stay、Shilla Stay Plus。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://www.shillahotels.com/en/shillahotels/hub/membership/rewards/intro.do",
+        "https://www.shillahotels.com/en/shillahotels/hub/membership/rewards/benefit.do"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00045",
+      "name": "Lotte Hotels & Resorts",
+      "status": "linked_program",
+      "planIds": [
+        "lotte"
+      ],
+      "detail": "LOTTE HOTEL REWARDS： SIGNIEL、LOTTE HOTEL、LOTTE City Hotel、L7、LOTTE RESORT、THE GRAND LOTTE、BREEV by LOTTE HOTELS。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://www.lottehotel.com/global/en/membership/rewards",
+        "https://www.lottehotel.com/global/en/membership/rewards/benefits/member"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00046",
+      "name": "Sacher Hotels",
+      "status": "partner_only",
+      "planIds": [],
+      "detail": "兩館 Leaders Club",
+      "evidence": [
+        "https://www.sacher.com/en/leaders-club/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00047",
+      "name": "Katara Hospitality",
+      "status": "excluded_named_scheme",
+      "planIds": [],
+      "detail": "健康俱樂部／銀行優惠",
+      "evidence": [
+        "https://www.katarahospitality.com/special-offer/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00048",
+      "name": "Firmdale Hotels",
+      "status": "no_public_evidence",
+      "planIds": [],
+      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "evidence": [
+        "https://www.firmdalehotels.com/the-firmdale-journal/celebrating-40-years-of-firmdale"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00049",
+      "name": "Red Carnation Hotels Group",
+      "status": "no_public_evidence",
+      "planIds": [],
+      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "evidence": [
+        "https://redcarnationhotels.com/legal"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00050",
+      "name": "Airelles",
+      "status": "no_public_evidence",
+      "planIds": [],
+      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "evidence": [
+        "https://airelles.com/en"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00051",
+      "name": "Evok Collection",
+      "status": "excluded_named_scheme",
+      "planIds": [],
+      "detail": "Collectors Club 是旅遊顧問合作",
+      "evidence": [
+        "https://www.evokcollection.com/evok-collectors-club/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00052",
+      "name": "Maisons Pariente",
+      "status": "no_public_evidence",
+      "planIds": [],
+      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "evidence": [
+        "https://www.maisonspariente.com/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00053",
+      "name": "The Palace Company",
+      "status": "unresolved",
+      "planIds": [],
+      "detail": "Palace Elite 缺公開住宿資格",
+      "evidence": [
+        "https://www.thepalacecompany.com/palace-elite"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00054",
+      "name": "ROMEO Collection",
+      "status": "no_public_evidence",
+      "planIds": [],
+      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "evidence": [
+        "https://theromeocollection.com/en/all-about-romeo"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00055",
+      "name": "Michel Reybier Hospitality",
+      "status": "no_public_evidence",
+      "planIds": [],
+      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "evidence": [
+        "https://www.michelreybierhospitality.com/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00056",
+      "name": "Starwood Hotels",
+      "status": "linked_program",
+      "planIds": [
+        "mission"
+      ],
+      "detail": "Mission Membership： 1 Hotels、1 Hotel Brooklyn Bridge、1 Hotel Mayfair。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://www.1hotels.com/mission/faq",
+        "https://www.1hotels.com/mission/terms-conditions"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00057",
+      "name": "Imperial Hotel",
+      "status": "linked_program",
+      "planIds": [
+        "imperial"
+      ],
+      "detail": "Imperial Club International： 帝國飯店 東京、帝國飯店 大阪、帝國飯店 上高地。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://www.imperialhotel.co.jp/en/iclub",
+        "https://www.imperialhotel.co.jp/en/terms"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00058",
+      "name": "Palace Hotel Group",
+      "status": "linked_program",
+      "planIds": [
+        "palace"
+      ],
+      "detail": "THE PALACE CLUB： Palace Hotel Tokyo、東京皇宮酒店、Zentis Osaka。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://www.palacehotel.co.jp/thepalaceclub/",
+        "https://members.palacehotel.co.jp/ja-JP/Login/Member/Member"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00059",
+      "name": "Chedi Hospitality",
+      "status": "no_public_evidence",
+      "planIds": [],
+      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "evidence": [
+        "https://chedihospitality.com/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00060",
+      "name": "HKR International",
+      "status": "linked_alliance",
+      "planIds": [
+        "discovery"
+      ],
+      "detail": "GHA DISCOVERY： Capella、Patina、Kempinski、Anantara、Avani、NH Collection、NH、nhow、Tivoli、Pan Pacific、PARKROYAL、Corinthia、The Leela、Elewana Collection、Oaks、Bristoria、Niccolo、Marco Polo、iStay、The Set、Rotana、Divani、Outrigger、PARKROYAL COLLECTION、Nikki Beach、Lungarno Collection、Lanson Place、Sunway、Ultratravel Collection、Viceroy、SAii、Cinnamon、The Doyle Collection、The Sukhothai、Regal、Adeera、Almanac Hotels、Andronis、Araiya Hotels & Resorts、Arjaan Hotel Apartments、ASMALLWORLD、Centro Hotels、Cheval、Edge、iClub、JA Resorts & Hotels、Lore Group、Maqo、The Marmara Hotels、Mysk Hotels、NUO、Paramount Hotels、PURO Hotels、Rayhaan Hotels & Resorts、The Residence by Cenizaro、Shaza Hotels、STORY Hotels & Resorts、Sun International、TemptingPlaces Collection、Unike Hoteller、Colbert Collection、Minor Reserve Collection、The Wolseley Hotels。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://ghadiscoverysupport.ghadiscovery.com/hc/en-gb/articles/50387057049108-What-are-the-membership-tiers-in-GHA-DISCOVERY-and-their-exclusive-benefits",
+        "https://www.ghadiscovery.com/About-GHA"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00061",
+      "name": "Emaar Hospitality Group",
+      "status": "linked_program",
+      "planIds": [
+        "emaar"
+      ],
+      "detail": "U By Emaar： Address、Vida Hotels & Resorts、Address Downtown、Armani Hotels & Resorts、Rove Hotels、Palace Hotels + Resorts。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://www.ubyemaar.com/en-ae/u-by-emaar-benefits/",
+        "https://www.ubyemaar.com/en-ae/faq/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00062",
+      "name": "Singita",
+      "status": "no_public_evidence",
+      "planIds": [],
+      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "evidence": [
+        "https://singita.com/about/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00063",
+      "name": "&Beyond",
+      "status": "no_public_evidence",
+      "planIds": [],
+      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "evidence": [
+        "https://www.andbeyond.com/our-dream/history/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00064",
+      "name": "Wilderness",
+      "status": "no_public_evidence",
+      "planIds": [],
+      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "evidence": [
+        "https://www.wildernessdestinations.com/about/our-story"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00065",
+      "name": "Corinthia Group (IHI)",
+      "status": "linked_alliance",
+      "planIds": [
+        "discovery"
+      ],
+      "detail": "GHA DISCOVERY： Capella、Patina、Kempinski、Anantara、Avani、NH Collection、NH、nhow、Tivoli、Pan Pacific、PARKROYAL、Corinthia、The Leela、Elewana Collection、Oaks、Bristoria、Niccolo、Marco Polo、iStay、The Set、Rotana、Divani、Outrigger、PARKROYAL COLLECTION、Nikki Beach、Lungarno Collection、Lanson Place、Sunway、Ultratravel Collection、Viceroy、SAii、Cinnamon、The Doyle Collection、The Sukhothai、Regal、Adeera、Almanac Hotels、Andronis、Araiya Hotels & Resorts、Arjaan Hotel Apartments、ASMALLWORLD、Centro Hotels、Cheval、Edge、iClub、JA Resorts & Hotels、Lore Group、Maqo、The Marmara Hotels、Mysk Hotels、NUO、Paramount Hotels、PURO Hotels、Rayhaan Hotels & Resorts、The Residence by Cenizaro、Shaza Hotels、STORY Hotels & Resorts、Sun International、TemptingPlaces Collection、Unike Hoteller、Colbert Collection、Minor Reserve Collection、The Wolseley Hotels。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://ghadiscoverysupport.ghadiscovery.com/hc/en-gb/articles/50387057049108-What-are-the-membership-tiers-in-GHA-DISCOVERY-and-their-exclusive-benefits",
+        "https://www.ghadiscovery.com/About-GHA"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00066",
+      "name": "Aethos",
+      "status": "linked_program",
+      "planIds": [
+        "aethos-members"
+      ],
+      "detail": "Aethos Membership： Aethos。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://www.aethos.com/club",
+        "https://www.aethos.com/club?c=property-select&lg=en-US&p=base"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00067",
+      "name": "ÀNI Private Resorts",
+      "status": "no_public_evidence",
+      "planIds": [],
+      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "evidence": [
+        "https://aniprivateresorts.com/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00068",
+      "name": "JHSF",
+      "status": "unresolved",
+      "planIds": [],
+      "detail": "2023 LHW Fasano Itaim 歷史公告，當前未確認",
+      "evidence": [
+        "https://static.lhw.com/press-center/0523_q2_new-member"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00069",
+      "name": "Vestige Collection",
+      "status": "no_public_evidence",
+      "planIds": [],
+      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "evidence": [
+        "https://vestigecollection.com/about-us-vestige-collection/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00070",
+      "name": "Les Sources Hotels",
+      "status": "no_public_evidence",
+      "planIds": [],
+      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "evidence": [
+        "https://www.sources-hotels.com/en/history/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00071",
+      "name": "Aspen One",
+      "status": "no_public_evidence",
+      "planIds": [],
+      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "evidence": [
+        "https://aspen.com/our-brands/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00072",
+      "name": "Mitsui Fudosan Group",
+      "status": "linked_program",
+      "planIds": [
+        "mgh"
+      ],
+      "detail": "MGH Rewards Club： Mitsui Garden Hotels、THE CELESTINE HOTELS、sequence、MGH Mitsui Garden Hotel Taipei Zhongxiao、Mitsui Garden Hotels PREMIER。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://www.mitsuifudosan-hotelmanagement.com/mgh-rewards-club/tw/",
+        "https://www.mitsuifudosan-hotelmanagement.com/mgh-rewards-club/eng/faq.html"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00073",
+      "name": "Banyan Group",
+      "status": "linked_program",
+      "planIds": [
+        "accor",
+        "with-banyan"
+      ],
+      "detail": "ALL Accor： Raffles、Fairmont、Sofitel、Sofitel Legend、Pullman、Swissôtel、MGallery、Mövenpick、Novotel、Mercure、Grand Mercure、ibis、ibis Styles、The Hoxton、Banyan Tree、Angsana、Adagio、Mama Shelter、SO/、25hours、Mondrian、TRIBE、Handwritten Collection、21c Museum Hotels、Art Series、BreakFree、Delano、Emblems Collection、Faena、greet、Hyde、ibis budget、JO&JOE、Mantis、Mantra、Morgans Originals、Orient Express、Peppers、Rixos、SLS、The Sebel、Cassia、Dhawa、Folio、Garrya、Homm；withBanyan： Banyan Tree、Angsana、Garrya、Dhawa、Homm、Cassia、Banyan Tree Escape、Banyan Tree Veya、Folio、Angsana Heritage Collection。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://all.accor.com/loyalty-program/cards-status-benefits-details/index.en.shtml",
+        "https://all.accor.com/a/en/loyalty-program/legal/terms-and-conditions.html",
+        "https://www.withbanyan.com/member-benefits",
+        "https://www.withbanyan.com/participating-hotels"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00074",
+      "name": "PPHE Hotel Group",
+      "status": "partner_only",
+      "planIds": [],
+      "detail": "Radisson 合作，非全館",
+      "evidence": [
+        "https://www.pphe.com/about/radisson-hotel-group"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00075",
+      "name": "Seibu Prince Hotels Worldwide",
+      "status": "linked_program",
+      "planIds": [
+        "seibu"
+      ],
+      "detail": "Seibu Prince Global Rewards： The Prince、Grand Prince Hotel、Prince Hotel、The Prince Gallery Tokyo Kioicho、The Prince Park Tower Tokyo、Shin Furano Prince Hotel、Prince Smart Inn、The Prince Akatoki、Park Regis by Prince、Park Regis、Park Proxi、Leisure Inn。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://www.seibuprince.com/loyalty/support/tokuyaku",
+        "https://www.seibuprince.com/loyalty/tier-status/platinum"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00076",
+      "name": "Tokyu Hotels & Resorts",
+      "status": "linked_program",
+      "planIds": [
+        "tokyu"
+      ],
+      "detail": "Comfort Members： Tokyu Hotel、Excel Hotel Tokyu、Tokyu REI Hotel、Tokyu Resort Hotel。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://www.tokyuhotels.co.jp/tcm/index.html",
+        "https://www.tokyuhotels.co.jp/zh-CHT/155729/index.html"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00077",
+      "name": "Mori Trust Group",
+      "status": "no_public_evidence",
+      "planIds": [],
+      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "evidence": [
+        "https://www.mori-trust.co.jp/business/hotel/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00078",
+      "name": "Silks Hotel Group",
+      "status": "linked_program",
+      "planIds": [
+        "silks"
+      ],
+      "detail": "晶華會： 台南晶英酒店、太魯閣晶英酒店、晶泉丰旅、捷絲旅、台北晶華酒店。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://event.silkshotelgroup.com/",
+        "https://event.silkshotelgroup.com/Home/SilksPlace"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00079",
+      "name": "Shining Group",
+      "status": "no_public_evidence",
+      "planIds": [],
+      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "evidence": [
+        "https://shininggroup.com/about_shining_group"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00080",
+      "name": "Hotelday+ Tourism Group",
+      "status": "excluded_named_scheme",
+      "planIds": [],
+      "detail": "暫停註冊與贈點，非永久終止",
+      "evidence": [
+        "https://hotelday.com.tw/%E6%9C%83%E5%93%A1%E6%A2%9D%E6%AC%BE/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00081",
+      "name": "LDC Hotels & Resorts",
+      "status": "no_public_evidence",
+      "planIds": [],
+      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "evidence": [
+        "https://www.ldchotels.com/ldc-tw/pages/3"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00082",
+      "name": "Hotel Royal Group",
+      "status": "linked_program",
+      "planIds": [
+        "tainan"
+      ],
+      "detail": "老爺旅人 Ocard： 台南老爺行旅、The Place Tainan。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://www.hotelroyal.com.tw/zh-tw/tainan/Promotions/5359"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00083",
+      "name": "My Humble House Group",
+      "status": "linked_program",
+      "planIds": [
+        "humble-life"
+      ],
+      "detail": "寒舍生活： 礁溪寒沐酒店 MU JIAO XI HOTEL、寒居酒店 Humble Boutique Hotel、台北喜來登大飯店（指定餐飲及票券）、台北寒舍艾美酒店（指定餐飲及票券）。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://www.muhotels.com/zh-tw/pages/364",
+        "https://www.muhotels.com/zh-tw/news/899"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00084",
+      "name": "Gloria Hotel Group",
+      "status": "no_public_evidence",
+      "planIds": [],
+      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "evidence": [
+        "https://ghg.com.tw/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00085",
+      "name": "Grand Hilai Hotels & Resorts",
+      "status": "excluded_named_scheme",
+      "planIds": [],
+      "detail": "齊來卡跨業零售餐飲；健身俱樂部非住宿常客",
+      "evidence": [
+        "https://www.hsvibe.com/about",
+        "https://www.grand-hilai.com/news-detail/237/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00086",
+      "name": "Almae Collection",
+      "status": "no_public_evidence",
+      "planIds": [],
+      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "evidence": [
+        "https://almae-collection.com/en/about-us/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00087",
+      "name": "Les Hôtels Baverez",
+      "status": "no_public_evidence",
+      "planIds": [],
+      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "evidence": [
+        "https://leshotelsbaverez.com/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00088",
+      "name": "Pellicano Hotels Italy",
+      "status": "partner_only",
+      "planIds": [],
+      "detail": "個別 LHW 飯店",
+      "evidence": [
+        "https://www.lhw.com/hotel/Hotel-Il-Pellicano-Porto-Ercole-Italy",
+        "https://www.lhw.com/hotel/la-posta-vecchia-hotel-ladispoli-italy"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00089",
+      "name": "Sani/Ikos Group",
+      "status": "linked_program",
+      "planIds": [
+        "sani-rewards"
+      ],
+      "detail": "Sani Rewards： Sani Resort、Sani Beach、Sani Club、Sani Dunes、Porto Sani、Sani Asterias。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://sani-resort.com/sani-rewards",
+        "https://cms.sani-resort.com/media/2leln10z/sani-loyalty-terms-conditions-2026.pdf"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00090",
+      "name": "Althoff Hotels",
+      "status": "partner_only",
+      "planIds": [],
+      "detail": "Althoff Villa Belrose LHW 個案",
+      "evidence": [
+        "https://www.lhw.com/hotel/Althoff-Villa-Belrose-Saint-Tropez-France"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00091",
+      "name": "Blue Lagoon Iceland",
+      "status": "no_public_evidence",
+      "planIds": [],
+      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "evidence": [
+        "https://www.bluelagoon.com/about/our-story"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00092",
+      "name": "Monte-Carlo Société des Bains de Mer",
+      "status": "linked_program",
+      "planIds": [
+        "monte-carlo"
+      ],
+      "detail": "My Monte-Carlo： Hôtel de Paris Monte-Carlo、Hôtel Hermitage Monte-Carlo、Monte-Carlo Bay Hotel & Resort、Monte-Carlo Beach。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://www.montecarlosbm.com/en/loyalty-programme/benefits-with-every-loyalty-status",
+        "https://www.montecarlosbm.com/en/loyalty-programme/status-points-my-points"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00093",
+      "name": "Lanserhof Group",
+      "status": "no_public_evidence",
+      "planIds": [],
+      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "evidence": [
+        "https://lanserhof.com/en/history"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00094",
+      "name": "AG Group Italy",
+      "status": "no_public_evidence",
+      "planIds": [],
+      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "evidence": [
+        "https://www.aggroupitaly.it/en/the-group/history"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00095",
+      "name": "Kaya Hotels & Resorts",
+      "status": "linked_program",
+      "planIds": [
+        "kaya-club"
+      ],
+      "detail": "Kaya Club Rewards： Kaya Palazzo、Kaya Hotels。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://www.kayahotels.com/en/kaya-club",
+        "https://www.kayahotels.com/en"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00096",
+      "name": "WIN Hotels Group",
+      "status": "no_public_evidence",
+      "planIds": [],
+      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "evidence": [
+        "https://www.winhotels.com/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00097",
+      "name": "CHECK Hospitality Management",
+      "status": "linked_program",
+      "planIds": [
+        "check-hotels"
+      ],
+      "detail": "雀客國際酒店會員： 雀客旅館、雀客藏居、雀客快捷、雀客童媽吉、雀客嗨夫、永豐棧酒店、礁溪麒麟、梧邸酒店、承攜行旅、鵲絲旅店、夢樓旅店、拓程商旅、墾丁泊途、GETCHA Hostel。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://www.checkhotels.com/zh_tw/menber-benefits/",
+        "https://www.checkhotels.com/zh_tw/terms-of-service/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00098",
+      "name": "Meliá Hotels International",
+      "status": "linked_program",
+      "planIds": [
+        "melia-rewards"
+      ],
+      "detail": "MeliáRewards： Gran Meliá Hotels & Resorts、The Meliá Collection、ME by Meliá、Paradisus by Meliá、Meliá Hotels & Resorts、ZEL、INNSiDE by Meliá、Sol by Meliá、Affiliated by Meliá。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://www.melia.com/en/meliarewards/levels",
+        "https://www.melia.com/en/meliarewards/terms-conditions"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00099",
+      "name": "AYANA Hospitality",
+      "status": "linked_program",
+      "planIds": [
+        "ayana-rewards"
+      ],
+      "detail": "AYANA Rewards： AYANA、Delonix、AYANA Midplaza Jakarta、AYANA Komodo Waecicu Beach、AYANA Segara Bali、AYANA Villas Bali、AYANA Resort Bali、RIMBA by AYANA Bali、Delonix Hotel Karawang。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://www.ayana.com/rewards/terms-and-conditions/",
+        "https://www.ayana.com/rewards/member-benefits/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00100",
+      "name": "Santhiya Resorts & Spas",
+      "status": "linked_program",
+      "planIds": [
+        "santhiya-loyalty"
+      ],
+      "detail": "Santhiya Loyalty Program： Santhiya、Santhiya Koh Yao Yai Resort & Spa、Santhiya Koh Phangan Resort & Spa、Santhiya Koh Chang Resort、Santhiya Phuket Natai Resort & Spa。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://www.santhiya.com/privilege",
+        "https://www.santhiya.com/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00101",
+      "name": "Constance Hospitality",
+      "status": "linked_program",
+      "planIds": [
+        "constance-echo"
+      ],
+      "detail": "Echo Privilege Club： Constance Hotels & Resorts。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://www.constancehotels.com/en/loyalty-program/",
+        "https://www.constancehospitality.com/en/brands/constance-hotels-resorts/"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00102",
+      "name": "H World International",
+      "status": "linked_program",
+      "planIds": [
+        "h-rewards"
+      ],
+      "detail": "H Rewards： Steigenberger Icons、Steigenberger Hotels & Resorts、House of Beats、Jaz in the City、MAXX Hotels、IntercityHotel、Zleep Hotels、Ji Hotel。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://hrewards.com/de/legal/teilnahmebedingungen",
+        "https://hrewards.com/en/legal/terms-of-participation"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00103",
+      "name": "Crystalbrook Collection",
+      "status": "linked_program",
+      "planIds": [
+        "crystalbrook-crowd"
+      ],
+      "detail": "Crystalbrook Crowd： Crystalbrook Collection。參與依計畫條款，不推定全館。",
+      "evidence": [
+        "https://www.crystalbrookcollection.com/crowd",
+        "https://www.crystalbrookcollection.com/crowd-tcs"
+      ]
+    }
+  ]
+}

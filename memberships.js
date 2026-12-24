@@ -67,6 +67,9 @@
     'peninsula-companion':['半島·臻伴','PERFECT COMPANION','375b50','162c24','peninsula-green-car',2],
     'ayana-rewards':['AYANA','R E W A R D S','6d7c84','233d4a','jimbaran-cliff',2],
     'santhiya-loyalty':['SANTHIYA','LOYALTY PROGRAM','77593b','392a20','lanna-teak-gable',2],
+    'constance-echo':['CONSTANCE','ECHO PRIVILEGE','6d8b86','164641','echo-coral-branches',2],
+    'h-rewards':['H REWARDS','H WORLD','425166','172536','europaeischer-facade',2],
+    'crystalbrook-crowd':['CRYSTALBROOK','CROWD','95694e','453a35','story-bridge',2],
     'check-hotels':['CHECK','HOTELS  •  會員','637f76','203e35','ood-four-frames',2],
     'kaya-club':['Kaya Club','R E W A R D S','4b7355','243e32','side-mountain-lake',2],
     'sonesta-travel-pass':['Sonesta','TRAVEL PASS','a16a42','512e22','french-quarter-ironwork',2],
@@ -209,6 +212,19 @@
         P('M15 100L109 18L202 100H180L109 40L37 100Z','M44 107L109 50L173 107','M27 101V202M191 101V202','M38 198H180','M52 113V194H166V113','M67 125V189M151 125V189');
         for(const x of [83,109,135]){P('M'+x+' 130q-13 15 0 29q13 -14 0 -29','M'+x+' 160q-12 13 0 25q12 -12 0 -25');}
         P('M109 55V90','M89 87L109 69L129 87','M74 100H144','M19 207H199');fine('M45 108H171','M45 194H171');break;
+      }
+      case 'echo-coral-branches': {
+        P('M109 205V118L79 96L59 59M79 96L43 104L23 75M109 144L142 118L158 78M142 118L178 128L196 105','M109 118L110 69L90 35M110 69L134 44L140 20','M79 96L77 67M158 78L182 51M158 78L146 49','M109 165L69 146L38 152M142 118L137 91');
+        fine('M9 185Q29 176 49 185T89 185T129 185T169 185T209 185','M9 200Q29 191 49 200T89 200T129 200T169 200T209 200');circle(179,31,13);break;
+      }
+      case 'europaeischer-facade': {
+        P('M15 200H205M22 192H198V87H22Z','M16 87L110 24L204 87M39 87L110 42L181 87','M92 191V125Q110 99 128 125V191','M36 87V191M184 87V191');
+        for(const x of [51,151]){rect(x,105,19,29,1);rect(x,150,19,29,1);}
+        fine('M22 97H198','M22 142H88M132 142H198','M22 183H88M132 183H198');circle(110,71,10);break;
+      }
+      case 'story-bridge': {
+        P('M12 150H209M22 164H199M30 150L50 74L78 150L110 65L142 150L170 74L194 150','M50 74L110 65L170 74','M50 74V164M110 65V164M170 74V164','M40 164V201M180 164V201');
+        fine('M8 200Q35 190 62 200T116 200T170 200T224 200','M8 210Q35 200 62 210T116 210T170 210T224 210','M33 120H188');break;
       }
       case 'ood-four-frames': {
         for(const [x,y] of [[12,24],[116,24],[12,128],[116,128]]){rect(x,y,89,88,4);rect(x+5,y+5,79,78,2);}
@@ -824,6 +840,8 @@
     "maxx-royalty":{"Silver":"steel","Gold":"champagne","Platinum":"platinum","Black":"obsidian"},
     "ayana-rewards":{"Silver":"steel","Gold":"champagne","Platinum":"platinum"},
     "santhiya-loyalty":{"Silver":"steel","Gold":"champagne","Platinum":"platinum"},
+    "constance-echo":{"Silver Sea":"steel","Golden Earth":"champagne","Platinum Breeze":"platinum","Diamond Sky":"obsidian"},
+    "h-rewards":{"Silver":"steel","Gold":"champagne","Platinum":"platinum"},
     "kaya-club":{"Silver":"steel","Gold":"champagne","Platinum":"platinum"},
     "sonesta-travel-pass":{"Silver":"steel","Gold":"champagne","Platinum":"platinum"},
     "centara-the1":{"Silver":"steel","Gold":"champagne","Platinum Elite":"platinum"},

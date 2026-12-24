@@ -3191,7 +3191,7 @@
       {
         "name": "Member",
         "requirement": "註冊星野集團帳號",
-        "earn": "依訂房畫面，10,000 點可換 ¥10,000 禮券",
+        "earn": "英語條款附表 5%；依訂房畫面，10,000 點可換 ¥10,000 禮券",
         "breakfast": "",
         "lounge": "",
         "upgrade": "",
@@ -3203,7 +3203,8 @@
     "notes": [
       "禮券由本人在會員頁面申請，限寄送至日本境內地址，申請後無法取消。",
       "兌換先扣最早取得的點數。使用禮券前須另查適用設施、預訂方式和券面效期。",
-      "翌日入帳，以訂房時顯示的點數及不含稅與服務費的方案總價為準；多個帳戶的點數不得合併。"
+      "翌日入帳，以訂房時顯示的點數及不含稅與服務費的方案總價為準；多個帳戶的點數不得合併。",
+      "WBF 相關館別自 2026/2/1 退房起不再適用 OMO 點數；實際依預訂畫面。"
     ],
     "sources": [
       {
@@ -3217,6 +3218,14 @@
       {
         "label": "日文服務條款",
         "url": "https://hoshinoresorts.com/ja/sp/omopointstermsandconditions/"
+      },
+      {
+        "label": "官方累積 FAQ",
+        "url": "https://hoshinoresorts.com/ja/sp/faq/omopoints/earn/"
+      },
+      {
+        "label": "英文服務條款",
+        "url": "https://hoshinoresorts.com/en/sp/omopointstermsandconditions/"
       }
     ],
     "checked": "2026-12-23",
@@ -6644,5 +6653,259 @@
     "booking": "須登入集團官方網站訂房付款及依合格交易規定；第三方不推定享官網回饋。",
     "renewal": "未有合格住宿或交易，入會後 12 個月失效。曾使用會員後有效 60 個月，持續住宿延至最後住宿日起五年；失效時會籍、回饋及獎勵全數失效。",
     "rooms": "官方未公布明確多房合併規則，依實際會員合格交易與使用規定。"
+  },
+  {
+    "id": "constance-echo",
+    "name": "Echo Privilege Club",
+    "owner": "Constance Hotels & Resorts",
+    "groups": [
+      "LHI-GRP-00101"
+    ],
+    "brands": [
+      "Constance Hotels & Resorts"
+    ],
+    "aliases": [
+      "Constance Echo",
+      "Echo Privilege",
+      "康斯坦斯"
+    ],
+    "summary": "印度洋康斯坦斯飯店及度假村住房晚數或住宿次數升級，會員享館內禮遇與在地活動。",
+    "period": "合格累計住宿；官網未列統一計算或保級週期",
+    "notes": [
+      "免費個人會員，年滿18歲；僅入會後透過官方認可管道的 Constance Hotels & Resorts 合格住宿計入。C Resorts 不直接視為同一計畫參與館。",
+      "各級均可預先登記入住、迎賓禮、每週指定雞尾酒會。水療及洗衣折扣依級別10%、15%、20%、25%；特價及水療商品排除。",
+      "金級可選一項指定體驗；白金及鑽石可選兩項，如品酒、浪漫晚餐佈置、30分鐘按摩、料理或高爾夫體驗；高爾夫限指定三館，按摩限13歲以上及房況服務供應。",
+      "金級11:00早到、16:00晚退；白金及鑽石08:00早到、18:00晚退。升等不適用 Constance Tsarabanjina 及別墅。皆視實際房況。",
+      "集團按各級合格住宿每晚捐出 USD1、1.5、2、2 支持自然保育，非旅客本人可兌現點數。"
+    ],
+    "tiers": [
+      {
+        "name": "Silver Sea",
+        "requirement": "免費加入",
+        "earn": "水療、洗衣9折",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": ""
+      },
+      {
+        "name": "Golden Earth",
+        "requirement": "10 次住宿或40晚",
+        "earn": "水療、洗衣85折；1項體驗",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": "16:00，視房況"
+      },
+      {
+        "name": "Platinum Breeze",
+        "requirement": "20 次住宿或80晚",
+        "earn": "水療、洗衣8折；2項體驗",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "指定館別視房況",
+        "checkout": "18:00，視房況"
+      },
+      {
+        "name": "Diamond Sky",
+        "requirement": "僅限邀請",
+        "earn": "水療、洗衣75折；2項體驗",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "指定館別視房況",
+        "checkout": "18:00，視房況"
+      }
+    ],
+    "sources": [
+      {
+        "label": "官方會員門檻及完整權益表",
+        "url": "https://www.constancehotels.com/en/loyalty-program/"
+      },
+      {
+        "label": "官方品牌與度假村名錄",
+        "url": "https://www.constancehospitality.com/en/brands/constance-hotels-resorts/"
+      }
+    ],
+    "featured": 0,
+    "kind": "集團會員",
+    "checked": "2026-12-24",
+    "artwork": {
+      "title": "印度洋珊瑚保育",
+      "story": "Echo 計畫將紅樹林、珊瑚礁與海洋生態保育納入住宿體驗，卡面用珊瑚枝與潮汐線條呼應印度洋度假村的自然環境。",
+      "urls": [
+        "https://www.constancehotels.com/en/loyalty-program/"
+      ]
+    },
+    "booking": "入會後透過認可訂房管道於 Constance Hotels & Resorts 指定飯店實住。完整合格通路細項未公開，第三方不得預期計入。",
+    "renewal": "未公開明確統一的計算年度及保級／失效條件，請以會員帳戶與實際條款為準。",
+    "rooms": "會員本人為主要權益持有人；部分活動可依個別條款與同行者共享。公開權益表未列多房合併規則。"
+  },
+  {
+    "id": "h-rewards",
+    "name": "H Rewards",
+    "owner": "H World International",
+    "groups": [
+      "LHI-GRP-00102"
+    ],
+    "brands": [
+      "Steigenberger Icons",
+      "Steigenberger Hotels & Resorts",
+      "House of Beats",
+      "Jaz in the City",
+      "MAXX Hotels",
+      "IntercityHotel",
+      "Zleep Hotels",
+      "Ji Hotel"
+    ],
+    "aliases": [
+      "H Rewards",
+      "華住國際",
+      "Deutsche Hospitality",
+      "Award World"
+    ],
+    "summary": "華住國際營運體系住房會員，按各級週期住宿晚數或合格消費升級，基礎點數與會籍點數分開。",
+    "period": "由入會或各次級別變更日起12個月",
+    "notes": [
+      "年滿18歲免費註冊。每 EUR1 合格消費基本8點及1會籍點；Silver、Gold、Platinum分別加8、12、20獎勵點。H Rewards官網或App直訂另加8、12、12點。指定非住房餐飲每人每帳單最多 EUR1,000。",
+      "升級於達標後3天內生效，扣除用於升級的會籍點數及晚數並開始新週期；保級銀3晚／EUR350、金5晚／EUR500、白金30晚／EUR3,000。未達自動降下一級。",
+      "金及白金視房況升等，可能只是景觀、樓層、較大客房或其他設備；Zleep不適用升等或一般瓶裝水。金白金優惠餐飲至少9折，預付餐飲、送餐及房價內早餐排除。",
+      "2026/7/1起白金在參與館合格不含早餐房價享每日最多兩人免費早餐。中國大陸參與館的部分精英禮遇可能不同。",
+      "白金48小時訂房保證限合格情況，不含特價、會員折扣、獎勵夜、第三方及特殊高需求日期；不保證指定房型。",
+      "H Rewards 是獨立會員計畫；部分 H World International 飯店同時有 ALL 合作房價，僅按實際適用管道。條款不允許同次入住同時累積其他會員計畫點數或哩程。"
+    ],
+    "tiers": [
+      {
+        "name": "Star",
+        "requirement": "免費加入",
+        "earn": "每 EUR1 基礎8點",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": "12:00，視房況"
+      },
+      {
+        "name": "Silver",
+        "requirement": "3晚或 EUR350／350會籍點",
+        "earn": "每 EUR1 16點；官網/App 24點",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": "13:00，視房況"
+      },
+      {
+        "name": "Gold",
+        "requirement": "銀級後22晚或 EUR2,150／2,150會籍點",
+        "earn": "每 EUR1 20點；官網/App 32點",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "視房況，Zleep除外",
+        "checkout": "14:00，視房況"
+      },
+      {
+        "name": "Platinum",
+        "requirement": "金級後35晚或 EUR3,500／3,500會籍點",
+        "earn": "每 EUR1 28點；官網/App 40點",
+        "breakfast": "合格房價最多雙人每日",
+        "lounge": "",
+        "upgrade": "視房況，Zleep除外",
+        "checkout": "15:00，視房況"
+      }
+    ],
+    "sources": [
+      {
+        "label": "正式會員條款（德文為準）",
+        "url": "https://hrewards.com/de/legal/teilnahmebedingungen"
+      },
+      {
+        "label": "英文會員條款",
+        "url": "https://hrewards.com/en/legal/terms-of-participation"
+      },
+      {
+        "label": "官方權益表",
+        "url": "https://hrewards.com/en/loyalty"
+      },
+      {
+        "label": "2026/7/1早餐異動",
+        "url": "https://hrewards.com/en/loyalty/program-update2026"
+      },
+      {
+        "label": "現行八品牌目錄",
+        "url": "https://hrewards.com/en"
+      }
+    ],
+    "featured": 0,
+    "kind": "集團會員",
+    "checked": "2026-12-24",
+    "artwork": {
+      "title": "巴登巴登歷史飯店",
+      "story": "Albert Steigenberger 於1930年接手巴登巴登 Europäischer Hof，成為今日國際酒店事業的起點。卡面以古典立面及入口門廊的線條紀念這段歷史。",
+      "urls": [
+        "https://int.hworld.com/about-us/heritage"
+      ]
+    },
+    "booking": "官方 H Rewards 管道及合格房價；第三方及旅行社通常排除，指定協議企業房價例外；免費住宿券、員工及團體房價另有限制。",
+    "renewal": "每級會籍週期12個月；基本與獎勵點數取得後24個月、會籍點數與晚數12個月；缺點補登退房後3個月內。",
+    "rooms": "會員本人實住並付清合格房費，最多三房計點，住房會籍晚數按會員本人住宿。住房禮遇只限本人房；同房多人僅一會員計點。"
+  },
+  {
+    "id": "crystalbrook-crowd",
+    "name": "Crystalbrook Crowd",
+    "owner": "Crystalbrook Collection",
+    "groups": [
+      "LHI-GRP-00103"
+    ],
+    "brands": [
+      "Crystalbrook Collection"
+    ],
+    "aliases": [
+      "The Crowd",
+      "Crystalbrook"
+    ],
+    "summary": "澳洲 Crystalbrook 飯店的免費住宿會員，註冊取得數位會員卡、指定直訂住房折扣及餐飲禮遇。",
+    "period": "會籍固定有效期限未公開；優惠依官網條件",
+    "notes": [
+      "免費加入並取得不可轉讓的數位會員卡；既有會員帳戶可申請重寄。非單次訂房代碼或只能接收電子報。",
+      "直接預訂指定 Crowd Member Rate 或 Crowd Sale 合格日房價9折；不可追溯套用至其他已訂房價或第三方預訂。",
+      "指定餐廳及酒吧9折，須付款時掃描會員卡，每筆最高 AUD80 折扣。國定假日、特殊活動、客房餐飲、迷你吧、宴會、Crystalbrook Albion Honour Bar、Eléme Day Spa 排除。第三方住宿仍可依規則享未含在房價的餐飲折扣。",
+      "官網促銷可有額外住房優惠，但不視為固定會籍早餐、房型升等、酒廊或晚退。"
+    ],
+    "tiers": [
+      {
+        "name": "Member",
+        "requirement": "免費註冊",
+        "earn": "合格直訂房價9折；指定餐飲9折",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": ""
+      }
+    ],
+    "sources": [
+      {
+        "label": "官方會員註冊及數位卡",
+        "url": "https://www.crystalbrookcollection.com/crowd"
+      },
+      {
+        "label": "正式折扣與使用規則",
+        "url": "https://www.crystalbrookcollection.com/crowd-tcs"
+      },
+      {
+        "label": "集團飯店名錄",
+        "url": "https://www.crystalbrookcollection.com/hotels-resorts"
+      }
+    ],
+    "featured": 0,
+    "kind": "集團會員",
+    "checked": "2026-12-24",
+    "artwork": {
+      "title": "布里斯本故事橋",
+      "story": "Crystalbrook Vincent 位於布里斯本歷史性的 Story Bridge 下方，飯店與河岸景觀相連。卡面以橋樑桁架和河流線條呈現其在地設計。",
+      "urls": [
+        "https://www.crystalbrookcollection.com/vincent"
+      ]
+    },
+    "booking": "集團官網或官方電話直接預訂適用 Crowd 房價；特價、第三方或非會員方案不可追溯折扣。",
+    "renewal": "公開條款未列固定失效日或續會門檻；依會員帳戶及現行公告。",
+    "rooms": "數位卡不可轉讓；多房折扣上限未公開，依合格房價及實際訂單。"
   }
 ]
