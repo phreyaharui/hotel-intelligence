@@ -23,13 +23,13 @@
   },
   "064c418364d1a00a": {
     "state": "done",
-    "date": "2026-12-22",
-    "note": "星野公告 2026 年 9 月 25 日開始受理住宿預訂，2027 年 7 月 22 日開幕。",
+    "date": "2026-12-24",
+    "note": "12/24官網日曆2成人1晚，7/22 每人84,942日圓起，7/23及24每人73,326日圓起；價格為當下樣本。",
     "sources": [
-      "https://hoshinoresorts.com/en/news/09/2026/220408/",
-      "https://hoshinoresorts.com/zh_tw/hotels/hoshinoyaasuka/roomsearch/"
+      "https://hoshinoresorts.com/ja/hotels/hoshinoyaasuka/roomsearch/",
+      "https://hoshinoresorts.com/en/news/09/2026/220408/"
     ],
-    "hash": "52cddff49ef896fc17314ca081641a034025bd3f18d9d7f5e8a361cd548fbd8f"
+    "hash": "7945a2debdfa9d3ea484fe9e3cc6d988e4be323ea62913fe0eb97b2e0d47c9c1"
   },
   "4d4802b04b94b3eb": {
     "state": "issue",
@@ -55,24 +55,24 @@
   },
   "4f333e375bb71b80": {
     "state": "issue",
-    "date": "2026-12-22",
-    "due": "2027-01-04",
-    "note": "觀光協會預估 5 月，希爾頓公告列 2027 年，首批客房仍待開賣。",
+    "date": "2026-12-24",
+    "due": "2026-12-29",
+    "note": "更新開幕來源；沒有重新看到飯店實際可售房價或訂房開賣日，保留12月22日訂房查核日。",
     "sources": [
-      "https://stories.hilton.com/releases/hilton-to-expand-luxury-portfolio-in-japan-with-conrad-yokohama",
-      "https://business.yokohamajapan.com/media/ja/news/new/"
+      "https://business.yokohamajapan.com/media/ja/news/new/",
+      "https://www.japan.travel/en/au/media-releases/japan-s-big-year-ahead-the-2027-openings-and-events-australians-need-to-know/"
     ],
-    "hash": "753d75e9aa17d894858318e8012414378ab0a13d5373b9a4a3a3c1f5bd724083"
+    "hash": "2f26697de61ee3b8bc9b6ca8a4a0c12691fc529acd485f57dbe687febd098294"
   },
   "aa5443b447b5c69f": {
     "state": "done",
-    "date": "2026-12-22",
-    "note": "水星公告 11 月 6 日起接受預訂，4 月 26 日試營運，6 月 1 日正式開幕。",
+    "date": "2026-12-24",
+    "note": "12/24官網2成人1房未選方案、4/26至30房價77,440日圓起(含稅)，4/26試營運房價確認。",
     "sources": [
-      "https://suisei-inc.com/news/9l2mkuub2u-k/",
-      "https://www.chillnn.com/ja/1a0d2369d833b6"
+      "https://www.chillnn.com/ja/1a0d2369d833b6",
+      "https://suisei-inc.com/news/9l2mkuub2u-k/"
     ],
-    "hash": "259d74626c8bef880ca8abeb7fb151e38b9508115c44a9352d87254b758f9bae"
+    "hash": "cf31d211cff85c60765edaf8ba9788438c45031292e3755568e9517b5c6c1cf6"
   },
   "b05e20a23ddebe34": {
     "state": "issue",
@@ -95,5 +95,15 @@
       "https://www.the-north.co.jp/wp/wp-content/uploads/2026/11/membership_2027a.pdf"
     ],
     "hash": "d6cef4c7cda2fc0af53b46333b84d8e1ee638dc789791b98ef476ac8c1d9e455"
+  },
+  "e7d9d13349e9be52": {
+    "state": "done",
+    "date": "2026-12-24",
+    "note": "官方日曆 2 位成人／1 房／1 晚：2027-01-30 有3房、每人31,050日圓起；01-31有3房、26,100日圓起，為當下樣本。",
+    "sources": [
+      "https://maritimehotel.jp/en/reservation/",
+      "https://maritimehotel.jp/en/topics/1543/"
+    ],
+    "hash": "a897348ada41263ac56919b5190976fc4e2c93d45ea8d350a9345030c76d75d0"
   }
 }

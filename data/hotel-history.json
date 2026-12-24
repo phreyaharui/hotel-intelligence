@@ -682,7 +682,7 @@
     ]
   },
   "Conrad Yokohama": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "events": [
       {
         "date": "2024-04-10",
@@ -695,6 +695,12 @@
         "type": "開幕目標",
         "summary": "希爾頓再次確認 2027 年。",
         "source": "https://stories.hilton.com/releases/hilton-luxury-growth-in-japan-signing-of-conrad-kobe"
+      },
+      {
+        "date": "2026-12",
+        "type": "目前開幕計畫",
+        "summary": "日本國家旅遊局確認 272 間及 2027 年目標，未列確切月份。",
+        "source": "https://www.japan.travel/en/au/media-releases/japan-s-big-year-ahead-the-2027-openings-and-events-australians-need-to-know/"
       }
     ]
   },
@@ -762,13 +768,19 @@
     ]
   },
   "Kasara Niseko Village, LXR Hotels & Resorts": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "events": [
       {
         "date": "2025-09-04",
         "type": "品牌轉換計畫",
         "summary": "希爾頓與 YTL 宣布原有 8 棟別墅預計 2025 年底轉為 LXR；實際生效尚未證實。",
         "source": "https://stories.hilton.com/apac/releases/hilton-expands-partnership-with-ytl-hotels-with-four-luxury-and-lifestyle-hotels"
+      },
+      {
+        "date": "2026-11",
+        "type": "現行品牌資料差異",
+        "summary": "二世谷村官方冬季手冊的飯店名錄與滑雪地圖均標為 Curio Collection，與 2025 年 LXR 簽約計畫不一致，尚待確認實際品牌與生效日。",
+        "source": "https://www.niseko-village.com/ja/wp-content/uploads/2026/11/Winter-Guide_pdf.pdf#page=2"
       }
     ]
   },
@@ -1206,7 +1218,7 @@
     ]
   },
   "The Plaza Seoul": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "events": [
       {
         "date": "1976",
@@ -1219,6 +1231,12 @@
         "type": "品牌加盟",
         "summary": "加入 Autograph Collection。",
         "source": "https://www.hoteltheplaza.com/m/kr/about/brand.jsp"
+      },
+      {
+        "date": "2026-08-19",
+        "type": "整修計畫",
+        "summary": "韓華公布全面翻修與 2029 年工程目標，準備擴充高級套房、行政酒廊並研議加入 LHW，尚非正式入會。",
+        "source": "https://www.hwrc.co.kr/hwrc/news_room/news_room_view.do?news_room_seq=146&num=122&num=87"
       },
       {
         "date": "2026-09-30",
@@ -1246,7 +1264,7 @@
     ]
   },
   "JW Marriott Yeosu": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "events": [
       {
         "date": "2026-07",
@@ -1259,6 +1277,12 @@
         "type": "施工目標",
         "summary": "政府公告預計 2027 年 3 月動工，飯店開幕日仍未定。",
         "source": "https://www.gfez.go.kr/prog/bbsArticle/BBSMSTR_000000000063/view.do?bbsId=BBSMSTR_000000000063&nttId=B000000026544Dm6tY6n"
+      },
+      {
+        "date": "2026-12-20",
+        "type": "業者時程報導",
+        "summary": "報導引述主管機關：2027 年 3 月有條件動工，2028 年 9 月道路完工後主體興建，飯店以 2030 年上半年開幕為目標，約 260 間。",
+        "source": "https://mbiz.heraldcorp.com/article/10974962?sec="
       }
     ]
   },
@@ -12812,6 +12836,30 @@
         "type": "品牌特許簽約",
         "summary": "Minutocorp 與 Marriott 簽訂特許協議，154 間奢華客房，開發方公布 2027 上半年開工與 2029 下半年營運。",
         "source": "https://minutocorp.com/minutocorp-y-marriott-international-firman-acuerdo-de-franquicia-para-desarrollar-el-primer-hotel-autograph-collection-del-ecuador-en-samborondon-con-una-inversion-aproximada-de-usd-78-millones/"
+      }
+    ]
+  },
+  "THE MARITIME HOTEL YOKOHAMA BAY": {
+    "checked": "2026-12-24",
+    "events": [
+      {
+        "date": "1936",
+        "type": "前身建築落成",
+        "summary": "橫濱日本郵船大樓落成，原為航運據點。",
+        "source": "https://maritimehotel.jp/en/concept/"
+      },
+      {
+        "date": "2026-10-23",
+        "type": "開放預訂",
+        "summary": "飯店宣布受理住宿預訂，預定 2027 年 1 月 30 日起迎賓。",
+        "source": "https://maritimehotel.jp/en/topics/1543/"
+      },
+      {
+        "date": null,
+        "type": "目前資訊",
+        "summary": "官方雙人一房單晚訂房日曆已列 2027 年 1 月 30 日開幕首晚可售價格，實際開幕仍待當日確認。",
+        "source": "https://maritimehotel.jp/en/reservation/",
+        "observed": "2026-12-24"
       }
     ]
   }

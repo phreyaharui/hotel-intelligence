@@ -405,15 +405,15 @@
     "hash": "98abf7b55a7bd729302286263e4991b1cd70d2d0a83bd8dbb443b4ae9d045798"
   },
   "4e15564c0de61c58": {
-    "state": "done",
-    "date": "2026-12-22",
-    "note": "集團預計 2 月重開。單館開幕優惠預訂截止更新至 6 月 30 日，住宿適用 3 月 1 日至 10 月 31 日。",
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2026-12-29",
+    "note": "官網3/5/10晚分層水療、抵用額、接送與餐飲已核對。只更新專案條款，尚未重新查房價；保留12/22實測日。",
     "sources": [
-      "https://www.centarahotelsresorts.com/centarareserve/crk",
-      "https://www.centarahotelsresorts.com/centarareserve/crk/crk-opening",
-      "https://www.hospitalitynet.org/announcement/41015465/centara-reserve-krabi-a-new-reserve-story-to-unfold-on-the-shores-of-krabi"
+      "https://www.centarahotelsresorts.com/centarareserve/crk/crk-opening"
     ],
-    "hash": "c3601d26af8906f2e791f1356f1238ccdc8f5f74f9a2509a88eefd7eb180b017"
+    "hash": "90003bb1436c466c17ae19a016163b52bb88d663c94adabf1fb010741b16696f",
+    "lastDone": "2026-12-22"
   },
   "59729b111b1c57ab": {
     "state": "done",

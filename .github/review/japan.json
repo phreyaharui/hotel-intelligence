@@ -49,14 +49,17 @@
     "hash": "848bb38fec3b042444e0b71ba209fa9e2079d8e16920d49f4902b2c5db59d01a"
   },
   "4f333e375bb71b80": {
-    "state": "done",
-    "date": "2026-12-22",
-    "note": "觀光協會預估 5 月，希爾頓公告列 2027 年，首批客房仍待開賣。",
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-04",
+    "note": "希爾頓與12月日本國家旅遊局確認272間及2027年，尚缺確切月份。5月來自較早地方觀光協會規劃，保留為預估。",
     "sources": [
       "https://stories.hilton.com/releases/hilton-to-expand-luxury-portfolio-in-japan-with-conrad-yokohama",
-      "https://business.yokohamajapan.com/media/ja/news/new/"
+      "https://business.yokohamajapan.com/media/ja/news/new/",
+      "https://www.japan.travel/en/au/media-releases/japan-s-big-year-ahead-the-2027-openings-and-events-australians-need-to-know/"
     ],
-    "hash": "db6b295817b80b773aea97a9368b5fd8abe7dcee487ebd3651824728a1ea5f90"
+    "hash": "d2234fb51d4105016552b73609341cae8ca25ed602daf6e3032b8a8c71a2719b",
+    "lastDone": "2026-12-22"
   },
   "aa5443b447b5c69f": {
     "state": "done",
@@ -242,15 +245,15 @@
   },
   "e2b27962b1b6ccbc": {
     "state": "issue",
-    "date": "2026-12-22",
+    "date": "2026-12-24",
     "due": "2027-01-04",
-    "note": "品牌確認 8 棟別墅的換牌案，現有訂房頁為另一品牌，未確認換牌日。",
+    "note": "2026年11月二世谷村官方冬季手冊兩處列Curio，目的地網站仍用原名；Hilton及YTL原計畫LXR，正式品牌、會員適用及生效日期需釐清。",
     "sources": [
       "https://stories.hilton.com/apac/releases/hilton-expands-partnership-with-ytl-hotels-with-four-luxury-and-lifestyle-hotels",
-      "https://www.ytlhotels.com/hotels-and-resorts/japan/",
-      "https://www.hilton.com/en/hotels/ctshnqq-hinode-hills-niseko-village/"
+      "https://www.niseko-village.com/ja/wp-content/uploads/2026/11/Winter-Guide_pdf.pdf#page=2",
+      "https://www.niseko-village.com/niseko-village-stay/"
     ],
-    "hash": "5964c1b3b247ea2aab7b1fad5d5a10a4a7d69b96a4e1f7d0eb07fbb7dae50c44"
+    "hash": "e5c7fe9df2e07076aeef36aa9dbdf96635cce0f29416d5b7908284ef33ab933c"
   },
   "b0f2cd09cf62c60b": {
     "state": "done",
@@ -410,12 +413,23 @@
   },
   "d5048cdc968cff58": {
     "state": "done",
-    "date": "2026-12-22",
-    "note": "日方與集團均確認輕井澤安納塔拉預計 2030 年開幕。",
+    "date": "2026-12-24",
+    "note": "日方簽約公告共51個住宿單位，其中23間套房及18棟別墅的28個住宿單位均納入飯店營運。2030不變。",
     "sources": [
       "https://prtimes.jp/main/html/rd/p/000000449.000071323.html",
       "https://media.minorhotels.com/en-GLO/252105-royal-minor-and-list-development-sign-first-anantara-project-in-japan/"
     ],
-    "hash": "2527d9d9dbae44c21ea60d82015dbebd5ce64ba8ec5cc68cf78b207268c2e684"
+    "hash": "e8beba1ac8ca57330d4bbb0e4ac3a8968ffd1fc1d8e6cb2238a0d0ac1f93d4cc"
+  },
+  "e7d9d13349e9be52": {
+    "state": "done",
+    "date": "2026-12-24",
+    "note": "飯店官網奢華定位、1936年舊郵船大樓、50間；官網公告與日本觀光局確認2027-01-30預定開幕。",
+    "sources": [
+      "https://maritimehotel.jp/en/topics/1543/",
+      "https://maritimehotel.jp/en/concept/",
+      "https://www.japan.travel/en/au/media-releases/japan-s-big-year-ahead-the-2027-openings-and-events-australians-need-to-know/"
+    ],
+    "hash": "09945f6c7ad3dcb74a3721a9b7159bb9c7564b6033ab12e338314a8bc345331a"
   }
 }

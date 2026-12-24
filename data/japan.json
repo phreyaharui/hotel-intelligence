@@ -109,15 +109,16 @@
     ],
     "booking": {
       "status": "open",
-      "checked": "2026-12-22",
+      "checked": "2026-12-24",
       "localName": "虹夕諾雅 飛鳥",
       "openingLabel": "開幕日",
-      "note": "星野集團官網已列出開幕首晚房價。選好人數和住宿晚數，即可查看各日房價。",
+      "note": "12 月 24 日以兩成人、一晚在星野官網確認開幕首晚 2027 年 7 月 22 日有可售房價。選好人數與住宿晚數可查各日房價。",
       "channel": "飯店直訂",
       "url": "https://hoshinoresorts.com/zh_tw/hotels/hoshinoyaasuka/roomsearch/",
       "action": "查詢空房",
       "salesStart": "2026-09-25",
-      "firstStay": "2027-07-22"
+      "firstStay": "2027-07-22",
+      "sampleStay": "2027-07-22"
     }
   },
   {
@@ -457,7 +458,7 @@
       "橫濱",
       "Conrad",
       "2027",
-      "5 月 · 觀光協會預估",
+      "5 月為早期預估 · 272 間",
       "https://stories.hilton.com/releases/hilton-to-expand-luxury-portfolio-in-japan-with-conrad-yokohama",
       ""
     ],
@@ -475,11 +476,15 @@
       [
         "既有橫濱希爾頓酒店",
         "https://www.hilton.com/en/hotels/hndhihi-hilton-yokohama/"
+      ],
+      [
+        "日本國家旅遊局近期開幕資訊",
+        "https://www.japan.travel/en/au/media-releases/japan-s-big-year-ahead-the-2027-openings-and-events-australians-need-to-know/"
       ]
     ],
-    "progress": "希爾頓將橫濱館列入 2027 年開幕計畫。橫濱市觀光協會早期規劃列為 5 月，實際開幕月份仍待品牌確認。",
+    "progress": "希爾頓確認 2027 年，規劃 272 間客房；橫濱市觀光協會 2026 年 1 月的規劃為 5 月，12 月日本國家旅遊局僅指 2027 年稍晚，正式月份仍待品牌確認。",
     "risk": "",
-    "checked": "2026-12-22",
+    "checked": "2026-12-24",
     "adminDivision1": "神奈川縣",
     "searchAliases": [
       "橫濱康萊德酒店",
@@ -493,7 +498,7 @@
       "checked": "2026-12-22",
       "localName": "橫濱康萊德酒店",
       "openingLabel": "預計開幕",
-      "note": "橫濱市觀光協會預估 5 月開幕。希爾頓僅列出年份，詳細訂房日期待公布。",
+      "note": "2026 年 1 月橫濱市觀光協會列 5 月；12 月日本國家旅遊局僅指 2027 年稍晚。希爾頓詳細開幕及訂房日期待公布。",
       "url": "https://business.yokohamajapan.com/media/ja/news/new/",
       "action": "查看橫濱開幕預告",
       "terms": "預訂時請認明北仲通的「コンラッド横浜」。已營業的 Hilton Yokohama 位於港未來，兩館分開訂房。"
@@ -596,7 +601,7 @@
       "二世谷",
       "LXR Hotels & Resorts",
       "TBA",
-      "8棟別墅 · 換牌日待定",
+      "8 棟別墅 · 官方品牌資訊不一致",
       "https://stories.hilton.com/apac/releases/hilton-expands-partnership-with-ytl-hotels-with-four-luxury-and-lifestyle-hotels",
       "品牌轉換"
     ],
@@ -618,11 +623,19 @@
       [
         "目前訂房頁",
         "https://www.hilton.com/en/hotels/ctshnqq-hinode-hills-niseko-village/"
+      ],
+      [
+        "二世谷村 2026 年冬季官方手冊",
+        "https://www.niseko-village.com/ja/wp-content/uploads/2026/11/Winter-Guide_pdf.pdf#page=2"
+      ],
+      [
+        "二世谷村現行住宿名錄",
+        "https://www.niseko-village.com/niseko-village-stay/"
       ]
     ],
-    "progress": "YTL 年報仍列出 8 棟別墅轉入 LXR 的計畫。目前業主的訂房連結指向 Hinode Hills 的 Curio 頁面，LXR 換牌日期待確認。",
+    "progress": "希爾頓簽約及 YTL 年報曾列 LXR 計畫；二世谷村 2026 年 11 月官方冬季手冊卻列 Curio，住客官網仍稱 Kasara Townhouse，業主訂房入口仍指向 Hinode Hills Curio。LXR 正式換牌日及實際品牌皆待確認，勿假定可享 LXR 禮遇。",
     "risk": "",
-    "checked": "2026-12-17",
+    "checked": "2026-12-24",
     "adminDivision1": "北海道",
     "formerName": "Kasara Niseko Village Townhouse",
     "ownerReview": {
@@ -1051,16 +1064,17 @@
     ],
     "booking": {
       "status": "open",
-      "checked": "2026-12-22",
+      "checked": "2026-12-24",
       "localName": "花と翳",
       "openingLabel": "正式開幕",
-      "note": "4 月 26 日起試營運，6 月 1 日正式開幕。飯店直訂頁已列出試營運首晚房價。",
+      "note": "4 月 26 日起試營運、6 月 1 日正式開幕。12 月 24 日官網以兩成人一房檢查，已列試營運首晚及 4 月 27 至 30 日的房價。",
       "channel": "飯店直訂",
       "url": "https://www.chillnn.com/ja/1a0d2369d833b6",
       "action": "查看房價",
       "salesStart": "2026-11-06",
       "firstStay": "2027-04-26",
-      "stayLabel": "試營運入住起日"
+      "stayLabel": "試營運入住起日",
+      "sampleStay": "2027-04-26"
     }
   },
   {
@@ -1203,21 +1217,21 @@
       "輕井澤",
       "Anantara",
       "2030",
-      "預計開幕",
+      "51 個住宿單位",
       "https://prtimes.jp/main/html/rd/p/000000449.000071323.html",
       ""
     ],
     "official": true,
     "adminDivision1": "長野縣",
     "profile": "",
-    "progress": "Royal Minor Hotels 與 List Development 已簽訂管理合約，預計 2030 年在可眺望淺間山的林地迎賓。日方公告列出 51 個住宿單位，包含套房及別墅。",
+    "progress": "Royal Minor Hotels 與 List Development 已簽訂管理合約，預計 2030 年在可眺望淺間山的林地迎賓。規劃 23 間套房，加上 18 棟別墅所提供的 28 個住宿單位，共 51 個可作飯店營運的住宿單位。",
     "links": [
       [
         "Minor Hotels 簽約公告",
         "https://media.minorhotels.com/en-GLO/252105-royal-minor-and-list-development-sign-first-anantara-project-in-japan/"
       ]
     ],
-    "checked": "2026-12-22",
+    "checked": "2026-12-24",
     "risk": "",
     "searchAliases": [
       "Anantara Retreat Karuizawa",
@@ -1230,5 +1244,66 @@
       "source": "https://prtimes.jp/main/html/rd/p/000000449.000071323.html",
       "checked": "2026-12-17"
     }
+  },
+  {
+    "row": [
+      "THE MARITIME HOTEL YOKOHAMA BAY",
+      "日本",
+      "橫濱",
+      "THE MARITIME HOTEL YOKOHAMA BAY",
+      "2027",
+      "1 月 30 日 · 50 間",
+      "https://maritimehotel.jp/en/topics/1543/",
+      ""
+    ],
+    "official": true,
+    "profile": "飯店由1936年落成的橫濱日本郵船大樓改建，保留航運歷史與港口文化，50間客房以昔日航線所連結的世界港口為靈感，由 Plan・Do・See 的 PDS HOTELS 營運。",
+    "links": [
+      [
+        "飯店奢華定位與沿革",
+        "https://maritimehotel.jp/en/concept/"
+      ],
+      [
+        "日本國家旅遊局開幕資訊",
+        "https://www.japan.travel/en/au/media-releases/japan-s-big-year-ahead-the-2027-openings-and-events-australians-need-to-know/"
+      ],
+      [
+        "PDS HOTELS 飯店名錄",
+        "https://pdshotels.com/hotels/themaritimehotel/"
+      ]
+    ],
+    "progress": "飯店已於 2026 年 10 月 23 日開放預訂，預定 2027 年 1 月 30 日正式開幕。",
+    "risk": "",
+    "checked": "2026-12-24",
+    "adminDivision1": "神奈川縣",
+    "searchAliases": [
+      "ザ マリタイムホテル 横浜ベイ",
+      "橫濱海事飯店",
+      "橫濱海事酒店",
+      "Maritime Hotel",
+      "日本郵船大樓",
+      "PDS HOTELS"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://maritimehotel.jp/en/concept/",
+      "checked": "2026-12-24"
+    },
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-24",
+      "localName": "橫濱海事飯店",
+      "openingLabel": "預計開幕",
+      "note": "官方 2026 年 10 月 23 日公告開放預訂；12 月 24 日官網確有 2027 年 1 月 30 日開幕首晚可售房價。",
+      "url": "https://maritimehotel.jp/en/reservation/",
+      "channel": "飯店直訂",
+      "action": "查詢官網房價",
+      "salesStart": "2026-10-23",
+      "firstStay": "2027-01-30",
+      "sampleStay": "2027-01-30",
+      "stayLabel": "預訂入住起日",
+      "terms": "價格隨日期、房型及人數浮動，仍以當下官方訂房頁為準。"
+    },
+    "bookingStatus": "已開放訂房 · 飯店直訂"
   }
 ]
