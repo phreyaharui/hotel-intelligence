@@ -1,10 +1,10 @@
 {
   "date": "2026-12-24",
   "baselineActive": 582,
-  "activeAfter": 593,
+  "activeAfter": 599,
   "fullPropertyReviews": 0,
-  "scope": "Verified at least one relevant official/attributed secondary property-specific source or named pipeline entry, not all-field property audit; live price requires displayed date and rate.",
-  "uniqueActive": 225,
+  "scope": "至少一項官方／具名二手來源的實際飯店欄位或計畫核對，非全館逐欄完成；實際房價必須具明確日期與房型，分原廠直訂／第三方。",
+  "uniqueActive": 349,
   "rows": [
     {
       "region": "taiwan",
@@ -144,7 +144,8 @@
       "name": "HOSHINOYA Asuka",
       "scope": "official-specific",
       "livePrice": true,
-      "id": "064c418364d1a00a"
+      "id": "064c418364d1a00a",
+      "liveChannel": "official-direct"
     },
     {
       "region": "japan",
@@ -375,7 +376,8 @@
       "name": "花と翳",
       "scope": "official-specific",
       "livePrice": true,
-      "id": "aa5443b447b5c69f"
+      "id": "aa5443b447b5c69f",
+      "liveChannel": "official-direct"
     },
     {
       "region": "japan",
@@ -417,7 +419,8 @@
       "name": "THE MARITIME HOTEL YOKOHAMA BAY",
       "scope": "official-specific",
       "livePrice": true,
-      "id": "e7d9d13349e9be52"
+      "id": "e7d9d13349e9be52",
+      "liveChannel": "official-direct"
     },
     {
       "region": "korea",
@@ -480,7 +483,8 @@
       "name": "Banyan Tree Busan Haeundae",
       "scope": "official-specific",
       "livePrice": true,
-      "id": "465930a3b976de29"
+      "id": "465930a3b976de29",
+      "liveChannel": "official-direct"
     },
     {
       "region": "asia",
@@ -536,7 +540,8 @@
       "name": "Shanghai Sheshan Quarry Hotel",
       "scope": "official-specific",
       "livePrice": true,
-      "id": "4861ee3ce8c7e137"
+      "id": "4861ee3ce8c7e137",
+      "liveChannel": "official-direct"
     },
     {
       "region": "asia",
@@ -1530,7 +1535,8 @@
       "name": "InterContinental Penang Resort",
       "scope": "official-specific",
       "livePrice": true,
-      "id": "7a737f390c7d5e58"
+      "id": "7a737f390c7d5e58",
+      "liveChannel": "official-direct"
     },
     {
       "region": "asia",
@@ -1580,6 +1586,1004 @@
       "scope": "official-pipeline-only",
       "livePrice": false,
       "id": "404d116994c04eef"
+    },
+    {
+      "region": "europe",
+      "name": "Waldorf Astoria London – Admiralty Arch",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "af54999d379201dc",
+      "source": "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027"
+    },
+    {
+      "region": "europe",
+      "name": "Conrad Corfu",
+      "scope": "official-specific",
+      "livePrice": true,
+      "liveChannel": "third-party",
+      "id": "2cb56eb0a6919145",
+      "source": "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027"
+    },
+    {
+      "region": "europe",
+      "name": "Cambridge House, Auberge Collection",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "9b2c25e4db8cd0f6",
+      "source": "https://auberge.com/press/cambridge-house-london-now-accepting-reservations/"
+    },
+    {
+      "region": "europe",
+      "name": "Capella Florence",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "634d0c8ab4fe296b",
+      "source": "https://capellahotels.com/en"
+    },
+    {
+      "region": "europe",
+      "name": "Rosewood Milan",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "22ee7088686f5c5c",
+      "source": "https://www.rosewoodhotels.com/en/milan"
+    },
+    {
+      "region": "europe",
+      "name": "Rosewood Rome",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "9339d6cc1deedd86",
+      "source": "https://www.rosewoodhotels.com/en/rome"
+    },
+    {
+      "region": "europe",
+      "name": "Raffles Lake Como",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "7afae141fe725657",
+      "source": "https://www.raffles.com/opening-soon/"
+    },
+    {
+      "region": "europe",
+      "name": "Mandarin Oriental Rome",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "3f8bdd147216448a",
+      "source": "https://www.mandarinoriental.com/en/rome/via-veneto"
+    },
+    {
+      "region": "europe",
+      "name": "Rosewood Blue Palace",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "84f29dd9203ca067",
+      "source": "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/rosewood-blue-palace-to-mark-brand-s-debut-in-greece-with-first-european-coastal/"
+    },
+    {
+      "region": "europe",
+      "name": "The Langham Venice",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "6b673268e555e4b0",
+      "source": "https://www.langhamhospitalitygroup.com/en/media/latest-news/vincenzo-finizzola-appointed-general-manager-of-the-langham-venice/"
+    },
+    {
+      "region": "europe",
+      "name": "La Citadelle Vauban, Emblems Collection",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "cb204691faed4e27",
+      "source": "https://www.emblemscollection.com/hotel/la-citadelle-vauban/"
+    },
+    {
+      "region": "europe",
+      "name": "Masseria Furnirussi, Emblems Collection",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "de19d673a5a11155",
+      "source": "https://www.emblemscollection.com/masseria-furnirussi/"
+    },
+    {
+      "region": "europe",
+      "name": "Palazzo Sozzini Malavolti, Emblems Collection",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "64bbf9fe49a8fd69",
+      "source": "https://www.emblemscollection.com/palazzo-sozzini-malavolti/"
+    },
+    {
+      "region": "europe",
+      "name": "Relais San Clemente, Emblems Collection",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "6f03f1bb53041b7b",
+      "source": "https://www.emblemscollection.com/relais-san-clemente/"
+    },
+    {
+      "region": "europe",
+      "name": "Les Sources d’Isenbourg",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "54e47a0e48e6bb05",
+      "source": "https://www.grandesetapes.com/chateau-hotel-isenbourg-alsace/"
+    },
+    {
+      "region": "europe",
+      "name": "Raffles Courchevel",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "f58f8b52ae4932bb",
+      "source": "https://www.raffles.com/opening-soon/"
+    },
+    {
+      "region": "europe",
+      "name": "Six Senses Loire Valley",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "709ef7e577a34b7e",
+      "source": "https://www.sixsenses.com/en/new-openings/loire-valley/"
+    },
+    {
+      "region": "europe",
+      "name": "Nolinski Val d’Isère",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "1105dc635d43bbd6",
+      "source": "https://www.evokcollection.com/press/benjamin-piat-appointed-general-manager-of-nolinski-paris/"
+    },
+    {
+      "region": "europe",
+      "name": "The Luxury Collection Resort & Residences Marseillan",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "309f73f4f2dabd24",
+      "source": "https://marriott-international.pressarea.com/en/news/09072026/marriott-international-signs-agreement-to-bring-the-luxury-collection-to-southern-france-with-the-brands-first-residences-in-the-country"
+    },
+    {
+      "region": "europe",
+      "name": "One&Only Courchevel",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "a6559c92b680c5bf",
+      "source": "https://www.oneandonlyresorts.com/destinations/courchevel"
+    },
+    {
+      "region": "europe",
+      "name": "Le Manoir aux Quat’Saisons",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "a310ae8dd8b577bf",
+      "source": "https://mediahub.belmond.com/2027visionunveiled/"
+    },
+    {
+      "region": "europe",
+      "name": "Mandarin Oriental Cristallo, Cortina",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "e2e962fb733e491d",
+      "source": "https://press.mandarinoriental.com/rome-cortina-gm-appointment/?lang=eng"
+    },
+    {
+      "region": "europe",
+      "name": "Six Senses Quexigal Palace",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "e6e8c6b356c9c32f",
+      "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-prepares-for-a-landmark-year-of-regent-and-six-senses-openings"
+    },
+    {
+      "region": "europe",
+      "name": "Dukes London, Minor Reserve Collection",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "06c6973aaef92a73",
+      "source": "https://www.minorhotels.com/en/upcoming-openings/dukes-london-minor-reserve-collection"
+    },
+    {
+      "region": "europe",
+      "name": "Villa Emo",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "3e53933e6435f9fe",
+      "source": "https://www.relaischateaux.com/us/about/press-room/relais-and-chateaux-welcomes-16-new-members/"
+    },
+    {
+      "region": "europe",
+      "name": "Villa Cose",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "c8b80cf8dc91950a",
+      "source": "https://www.relaischateaux.com/us/about/press-room/relais-and-chateaux-welcomes-16-new-members/"
+    },
+    {
+      "region": "europe",
+      "name": "Château de Grissac",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "52643954a46afff0",
+      "source": "https://www.relaischateaux.com/us/about/press-room/relais-and-chateaux-welcomes-16-new-members/"
+    },
+    {
+      "region": "europe",
+      "name": "Landhuis de Wielewaal",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "89b71469e55cf0fc",
+      "source": "https://www.relaischateaux.com/us/about/press-room/relais-and-chateaux-welcomes-16-new-members/"
+    },
+    {
+      "region": "europe",
+      "name": "The Osório Hotel",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "9cd6f5dd33cf1d68",
+      "source": "https://preferredhotels.com/bulletin/preferred-hotels-resorts-revels-its-new-independent-hotel-openings-2027"
+    },
+    {
+      "region": "europe",
+      "name": "Hotel Palace Portorož, Minor Reserve Collection",
+      "scope": "official-specific",
+      "livePrice": true,
+      "liveChannel": "third-party",
+      "id": "aee2659da8b2b3af",
+      "source": "https://www.slovenia.info/en/press-centre/news-of-the-tourism-press-agency/41313-hotel-palace-portoroz-to-become-the-world-s-first-minor-reserve-collection-property"
+    },
+    {
+      "region": "europe",
+      "name": "Anantara Adriatic Istria Resort",
+      "scope": "official-specific",
+      "livePrice": true,
+      "liveChannel": "third-party",
+      "id": "7e4cf5f1c2f49258",
+      "source": "https://www.anantara.com/en/adriatic-istria-resort"
+    },
+    {
+      "region": "europe",
+      "name": "Hautes Roches · Pavillon des Vues",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "67763d0dafb61618",
+      "source": "https://www.relaischateaux.com/us/about/press-room/relais-and-chateaux-welcomes-16-new-members/"
+    },
+    {
+      "region": "europe",
+      "name": "ROMEO Massa Lubrense",
+      "scope": "official-specific",
+      "livePrice": true,
+      "liveChannel": "third-party",
+      "id": "de91c90b5a912eb8",
+      "source": "https://theromeocollection.com/massa-lubrense/en/exclusive-offers/"
+    },
+    {
+      "region": "europe",
+      "name": "Aethos Lisbon",
+      "scope": "official-specific",
+      "livePrice": true,
+      "liveChannel": "third-party",
+      "id": "b1d0112a339e305e",
+      "source": "https://www.aethos.com/pt/destinations/lisbon"
+    },
+    {
+      "region": "europe",
+      "name": "Cheval Blanc Pitrizza",
+      "scope": "attributed-secondary-specific",
+      "livePrice": false,
+      "id": "2cc52f9517a1ed34",
+      "source": "https://www.tendancehotellerie.fr/articles-breves/communique-de-presse/26312-article/hotel-pitrizza-rejoint-cheval-blanc-a-l-ete-2027"
+    },
+    {
+      "region": "europe",
+      "name": "Baccarat Hotel Rome",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "1da5cdc958ec2d25",
+      "source": "https://www.baccarathotels.com/rome"
+    },
+    {
+      "region": "europe",
+      "name": "The Ritz-Carlton Bellagio",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "28538d2b60a03e77",
+      "source": "https://marriott.pressarea.com/en/news/28022023/marriott-international-signs-agreement-to-bring-the-ritz-carlton-brand-to-bellagio"
+    },
+    {
+      "region": "europe",
+      "name": "Palazzo Sirignano, Rocco Forte Hotels",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "3b159c748befdc5e",
+      "source": "https://press.roccofortehotels.com/rocco-forte-hotels-and-capri-group-sign-a-management-agreement-for-palazzo-sirignano-in-naples/?lang=en"
+    },
+    {
+      "region": "europe",
+      "name": "Palazzo Castelluccio, Rocco Forte Hotels",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "78ebe8000c58c03b",
+      "source": "https://press.roccofortehotels.com/hotel-de-russie-amp-damiani-celebrate-a-family-legacy-of-beauty-this-festive-season/?lang=en"
+    },
+    {
+      "region": "europe",
+      "name": "Bellevue Hotel Cortina d’Ampezzo, Emblems Collection",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "2c90e244798d0c56",
+      "source": "https://www.emblemscollection.com/hotel/hotel-bellevue/"
+    },
+    {
+      "region": "europe",
+      "name": "Six Senses Lake Como",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "a4d2dcd4187a06ae",
+      "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2024/six-senses-introduces-two-new-gemstones-into-the-brand-prestigious-italian-collection"
+    },
+    {
+      "region": "europe",
+      "name": "Hotel Principe di Savoia",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "228f14f59d170fea",
+      "source": "https://media.dorchestercollection.com/dorchester-collection-announces-the-restoration-of-hotel-principe-di-savoia-milan/?lang=eng"
+    },
+    {
+      "region": "europe",
+      "name": "Six Senses Milan",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "306b68aec9a85deb",
+      "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-prepares-for-a-landmark-year-of-regent-and-six-senses-openings"
+    },
+    {
+      "region": "europe",
+      "name": "The Maybourne Saint-Germain",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "0a527540ea523baf",
+      "source": "https://www.maybourne.com/en/about-us/press-releases/the-maybourne-saint-germain"
+    },
+    {
+      "region": "europe",
+      "name": "The Oberoi, London",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "7ef0e323143cd1d3",
+      "source": "https://www.oberoihotels.com/media-press-releases/oberoi-hotels-and-resorts-to-debut-in-london-iconic-mayfair/"
+    },
+    {
+      "region": "europe",
+      "name": "Delano London",
+      "scope": "official-pipeline-only",
+      "livePrice": true,
+      "liveChannel": "third-party",
+      "id": "0da4bde19682c986",
+      "source": "https://group.accor.com/en/brands-and-experiences/our-hotel-brands/delano-hotels"
+    },
+    {
+      "region": "europe",
+      "name": "The St. Regis London",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "35604f298dd4f27e",
+      "source": "https://www.marriott.com/en-gb/destinations/united-kingdom/london/new-hotels.mi"
+    },
+    {
+      "region": "europe",
+      "name": "Le Mas Bellevue Saint-Tropez",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "8824db69adc34fb0",
+      "source": "https://www.oetkerhotels.com/hotels/le-mas-bellevue-saint-tropez/"
+    },
+    {
+      "region": "europe",
+      "name": "Monte-Carlo One Courchevel",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "6c0f62d518afe1a8",
+      "source": "https://www.montecarlosbm-corporate.com/brands/hotels/"
+    },
+    {
+      "region": "europe",
+      "name": "Kempinski The Augustine, Prague",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "8b6333e7bf8c8d13",
+      "source": "https://www.augustinehotelprague.com/en"
+    },
+    {
+      "region": "europe",
+      "name": "Park Hyatt Lisbon",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "b42769480034f439",
+      "source": "https://newsroom.hyatt.com/parkhyattlisbon"
+    },
+    {
+      "region": "europe",
+      "name": "Park Hyatt Comporta",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "df6d042b2dadff04",
+      "source": "https://newsroom.hyatt.com/parkhyattcomporta"
+    },
+    {
+      "region": "europe",
+      "name": "Six Senses Comporta",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "9bf9fc7845e242c8",
+      "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2025/a-natural-haven-on-portugals-blue-coast-six-senses-comporta-unveils-masterplan-for-new-resort-spa"
+    },
+    {
+      "region": "europe",
+      "name": "Nobu Hotel Monte Rei",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "59e38791eda0f0ad",
+      "source": "https://www.nobuhotels.com/hotel-collection/algarve/"
+    },
+    {
+      "region": "europe",
+      "name": "Nobu Hotel Lisbon",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "873247b2a8b971d8",
+      "source": "https://www.nobuhotels.com/hotel-collection/lisbon/"
+    },
+    {
+      "region": "europe",
+      "name": "Nobu Hotel Sofia",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "c4172c7b491f149c",
+      "source": "https://www.nobuhotels.com/hotel-collection/sofia/"
+    },
+    {
+      "region": "europe",
+      "name": "Nobu Hotel Varna",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "d63db9695e106ead",
+      "source": "https://www.nobuhotels.com/hotel-collection/varna/"
+    },
+    {
+      "region": "europe",
+      "name": "Corinthia Lake Como",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "ce182fa14cba5f45",
+      "source": "https://www.corinthia.com/en-gb/lake-como/"
+    },
+    {
+      "region": "europe",
+      "name": "Corinthia Oasis",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "f4f0888e692823bc",
+      "source": "https://www.corinthia.com/en-gb/development/our-portfolio/"
+    },
+    {
+      "region": "europe",
+      "name": "Mandarin Oriental Gellert, Budapest",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "782e106cca0144a6",
+      "source": "https://press.mandarinoriental.com/mandarin-oriental-announces-a-new-project-in-budapest-hungary"
+    },
+    {
+      "region": "europe",
+      "name": "Six Senses Porto Heli",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "1b3ac56adf7cd677",
+      "source": "https://www.sixsenses.com/en/new-openings/porto-heli/"
+    },
+    {
+      "region": "europe",
+      "name": "Waldorf Astoria Scarlet Bay",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "229d88ca3313376c",
+      "source": "https://stories.hilton.com/releases/waldorf-astoria-greece-peloponnese-scarlet-bay"
+    },
+    {
+      "region": "europe",
+      "name": "1 Hotel & Homes Elounda Hills",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "f82e0b2a89bd3ab3",
+      "source": "https://eloundahills.gr/resort/"
+    },
+    {
+      "region": "europe",
+      "name": "Waldhaus Flims Grand Resort & Spa, Curio Collection by Hilton",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "5408a89c67faf976",
+      "source": "https://www.hilton.com/en/hotels/zrhwfqq-waldhaus-flims-grand-resort-and-spa/hotel-location/"
+    },
+    {
+      "region": "europe",
+      "name": "Janu Montenegro",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "29b697932822c5c6",
+      "source": "https://www.janu.com/destinations/"
+    },
+    {
+      "region": "europe",
+      "name": "Janu Portugal",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "b04182f08c86af2f",
+      "source": "https://www.janu.com/development/"
+    },
+    {
+      "region": "europe",
+      "name": "Anantara Royal Vila Viçosa Resort",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "125e4e48a6a9cd0b",
+      "source": "https://www.anantara.com/en/royal-vila-vicosa-resort"
+    },
+    {
+      "region": "europe",
+      "name": "Kaya Palazzo Barcelona",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "85245e63877b5f92",
+      "source": "https://www.kayapalazzohotels.com/kaya-palazzo-hotel-barcelona/"
+    },
+    {
+      "region": "europe",
+      "name": "Lanserhof Marbella",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "6cac26dc063e29f3",
+      "source": "https://lanserhof.com/en/lanserhof-marbella"
+    },
+    {
+      "region": "europe",
+      "name": "San Bernardo, Vignette Collection",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "ceab16982af5c9b8",
+      "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-accelerates-luxury-and-lifestyle-growth-in-spain-with-vignette-collection-signing-in-madrid"
+    },
+    {
+      "region": "europe",
+      "name": "Kimpton Madrid",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "ef08d9fb3c670091",
+      "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-signs-first-kimpton-in-spains-capital"
+    },
+    {
+      "region": "europe",
+      "name": "Kempinski Poiana Brasov Ski Resort",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "47bea72aed813c8f",
+      "source": "https://www.kempinski.com/en/press-room/kempinski-hotels-unveils-plans-for-chic-ski-resort-in-romania-s-carpathian-mountains"
+    },
+    {
+      "region": "europe",
+      "name": "Four Seasons Copenhagen",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "37c3ffe79053d533",
+      "source": "https://www.visitdenmark.com/travel-trade/news-traveltrade/what-is-new-in-denmark-for-2027"
+    },
+    {
+      "region": "europe",
+      "name": "The Encounter Amsterdam",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "509c4f609c2a265c",
+      "source": "https://www.winhotels.com/contact-us/"
+    },
+    {
+      "region": "europe",
+      "name": "Amstel 111",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "1c7fd3132ffcb9b2",
+      "source": "https://www.aedes.co/en/our-places/amstel-111/"
+    },
+    {
+      "region": "europe",
+      "name": "Kotona Manor",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "05511206c2600abe",
+      "source": "https://kotonamanor.com/"
+    },
+    {
+      "region": "europe",
+      "name": "Maison Triomphe, Vignette Collection",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "ad199cd3da5cf27c",
+      "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-accelerates-expansion-in-france-with-six-signings-in-key-growth-market"
+    },
+    {
+      "region": "europe",
+      "name": "Vignette Collection, Paris 11th arrondissement",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "178ddf81dbee5cb8",
+      "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-accelerates-expansion-in-france-with-six-signings-in-key-growth-market"
+    },
+    {
+      "region": "europe",
+      "name": "Nolinski Golfe de Saint-Tropez",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "6e9fa52fb36076a8",
+      "source": "https://www.evokcollection.com/nolinski-golfe-de-saint-tropez/rooms-suites/"
+    },
+    {
+      "region": "europe",
+      "name": "Hôtel Raphael Champs-Élysées",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "6ec428d5ad160fcd",
+      "source": "https://www.raphael-hotel.com/"
+    },
+    {
+      "region": "europe",
+      "name": "Hortus Monti Rome, LXR Hotels & Resorts",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "8167cda0f1f558f0",
+      "source": "https://stories.hilton.com/releases/lxr-hotels-resorts-to-debut-in-the-eternal-city"
+    },
+    {
+      "region": "europe",
+      "name": "Aleni, a Rocco Forte Hotel",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "6a38dcbcd671222e",
+      "source": "https://www.roccofortehotels.com/hotels-and-resorts/costa-smeralda-sardinia/"
+    },
+    {
+      "region": "europe",
+      "name": "Masseria del Cardinale, Rocco Forte Hotels",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "1edd33663482a1a7",
+      "source": "https://press.roccofortehotels.com/rocco-forte-hotels-announces-masseria-del-cardinale-the-groups-second-hotel-in-puglia/?lang=en"
+    },
+    {
+      "region": "europe",
+      "name": "Rosewood Hotel Bauer",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "387457e60414a258",
+      "source": "https://www.rosewoodhotels.com/en/hotel-bauer-venice"
+    },
+    {
+      "region": "europe",
+      "name": "Sofitel Genoa Waterfront",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "6887391d912cfa8f",
+      "source": "https://www.aghotels.it/"
+    },
+    {
+      "region": "europe",
+      "name": "Ponte di Legno (AG Group)",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "f5b04fbc5a064583",
+      "source": "https://www.aggroupitaly.it/en/news-press/a-new-five-star-hotel-is-coming-to-ponte-di-legno-managed-by-ag-group"
+    },
+    {
+      "region": "europe",
+      "name": "Elatos Mountain Resort, Emblems Collection",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "835f8b3a83b0d177",
+      "source": "https://www.emblemscollection.com/hotel/elatos-resort/"
+    },
+    {
+      "region": "europe",
+      "name": "Aliis Resort Porto Heli – MGallery Collection",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "950ebe8ea5f411aa",
+      "source": "https://press.accor.com/mgallery-collection-expands-further-in-greece-with-a-new-seaside-retreat-in-porto-heli/?lang=eng"
+    },
+    {
+      "region": "europe",
+      "name": "Mandarin Oriental, Athens",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "4c23ce11b8554013",
+      "source": "https://press.mandarinoriental.com/mandarin-oriental-athens-a-new-landmark-on-the-athenian-coastline/?lang=eng"
+    },
+    {
+      "region": "europe",
+      "name": "Althoff Dom Hotel",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "711a1492e964f2b7",
+      "source": "https://www.althoffcollection.com/en/althoff-dom-hotel"
+    },
+    {
+      "region": "europe",
+      "name": "Fairmont Grand Hotel Geneva",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "1c722426968b4bd8",
+      "source": "https://www.fairmont.com/en/hotels/geneva/fairmont-grand-hotel-geneva.html"
+    },
+    {
+      "region": "europe",
+      "name": "Sofitel Porto",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "801e2d7edd7e2674",
+      "source": "https://press.accor.com/accor-and-propreal-capital-partners-expand-luxury-portfolio-with-the-signing-of-sofitel-porto/?lang=eng"
+    },
+    {
+      "region": "europe",
+      "name": "Radisson Collection Hotel, Madrid",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "773abd39d81c537d",
+      "source": "https://www.radissonhotels.com/en-us/corporate/media/press-releases/Madrid-welcomes-the-exceptional-as-Radisson-Collection-debuts-in-the-heart-of-the-capital"
+    },
+    {
+      "region": "europe",
+      "name": "Kimpton Salzburg",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "e434805713e47b7c",
+      "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-expands-kimpton-portfolio-with-first-austrian-signing-in-partnership-with-tristar-hotels"
+    },
+    {
+      "region": "europe",
+      "name": "Sofitel Porto Lalzi",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "353eff85ad6b4a59",
+      "source": "https://assets.group.accor.com/yrj0orc8tx24/2jHqLiFwwLrtkawBl5FNpm/879eb960b3b929179547fdc4a46f1284/Sofitel_Development_Brochure.pdf#page=14"
+    },
+    {
+      "region": "europe",
+      "name": "Nobu Hotel Montenegro",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "6ab0ea6656b7b581",
+      "source": "https://www.nobuhotels.com/hotel-collection/montenegro/"
+    },
+    {
+      "region": "europe",
+      "name": "Grand Hotel Locarno, a Luxury Collection Hotel & Spa, Lago Maggiore",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "55f1e8dc32503ca3",
+      "source": "https://www.marriott.com/en-us/hotels/milgl-grand-hotel-locarno-a-luxury-collection-hotel/overview/"
+    },
+    {
+      "region": "europe",
+      "name": "Guadalmina, a Luxury Collection Hotel, Marbella",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "4fd1c2fda350fc2b",
+      "source": "https://www.prnewswire.com/news-releases/beyond-the-stay-marriott-internationals-luxury-group-envisions-a-new-era-of-luxury-defined-by-belonging-302954875.html"
+    },
+    {
+      "region": "europe",
+      "name": "W Milan",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "ab326614372c772b",
+      "source": "https://www.prnewswire.com/news-releases/beyond-the-stay-marriott-internationals-luxury-group-envisions-a-new-era-of-luxury-defined-by-belonging-302954875.html"
+    },
+    {
+      "region": "europe",
+      "name": "W Manchester",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "d63e10044f0d0dc0",
+      "source": "https://www.st-michaels.com/stay"
+    },
+    {
+      "region": "europe",
+      "name": "Lefay Resort & SPA Toscana",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "0a888359f8c31b3e",
+      "source": "https://www.lefayresorts.com/en/luxury-resort"
+    },
+    {
+      "region": "europe",
+      "name": "Lefay Resort & SPA Crans-Montana",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "9a964d4285a922c1",
+      "source": "https://www.lefayresorts.com/en/luxury-resort"
+    },
+    {
+      "region": "europe",
+      "name": "Park Hyatt Taormina",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "e76088528516e079",
+      "source": "https://newsroom.hyatt.com/parkhyattlisbon"
+    },
+    {
+      "region": "europe",
+      "name": "Sofitel Dublin Airport",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "a06ddc3a1f36965e",
+      "source": "https://all.accor.com/hotel/B7B8/index.en.shtml"
+    },
+    {
+      "region": "europe",
+      "name": "Maison Rivoli Paris, A Radisson Collection Hotel",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "77f00aae9b7d807a",
+      "source": "https://www.radissonhotels.com/en-us/corporate/media/press-releases/looking-ahead-radisson-collection-expands-in-key-destinations-in-2026-and-2027"
+    },
+    {
+      "region": "europe",
+      "name": "Seljalandsfoss Horizons",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "cd601549c332b648",
+      "source": "https://seljalandsfoss.is/the-new-hotel/"
+    },
+    {
+      "region": "europe",
+      "name": "Mountain Retreat – Þjórsárdalur",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "1cb847aecd10a3df",
+      "source": "https://www.thjorsardalur.is/accommodation/mountain-retreat"
+    },
+    {
+      "region": "europe",
+      "name": "Sofitel Kaštela",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "9ff4111f42651d9b",
+      "source": "https://press.accor.com/sofitel-announces-sofitel-kastela-introducing-the-first-international-luxury-hotel-brand-to-croatia/?lang=eng"
+    },
+    {
+      "region": "europe",
+      "name": "Conrad Meia Praia Algarve",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "5ce5231b852b1ac7",
+      "source": "https://stories.hilton.com/emea/releases/hilton-signs-conrad-meia-praia-algarve-a-new-luxury-beachfront-resort-in-portugals-algarve"
+    },
+    {
+      "region": "europe",
+      "name": "Casa dels Artistes",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "9b5141aa45617503",
+      "source": "https://marriott-international.pressarea.com/de/pressrelease/details/26631"
+    },
+    {
+      "region": "europe",
+      "name": "El Foro, a Luxury Collection Hotel, Seville",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "9307ece5ffdef8ea",
+      "source": "https://www.elforo-sevilla.com/"
+    },
+    {
+      "region": "europe",
+      "name": "Brach Roma",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "fee068fd0e7f7e5c",
+      "source": "https://www.evokcollection.com/brach-roma/"
+    },
+    {
+      "region": "europe",
+      "name": "La Badia, Orvieto",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "d20d668e82efc931",
+      "source": "https://www.pellicanohotels.com/it/discover-also/nuove-aperture/la-badia.html?lang=en"
+    },
+    {
+      "region": "europe",
+      "name": "Ikos Cortesia",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "257dfec461c28340",
+      "source": "https://careers.saniikosgroup.com/about-us/"
+    },
+    {
+      "region": "europe",
+      "name": "Ikos Kassandra",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "e49364a9960d195d",
+      "source": "https://www.saniikos.com/news/sani%2Fikos-group-expands-mediterranean-footprint%2C-with-ikos-kassandra%2C-the-first-ikos-grand-resort"
+    },
+    {
+      "region": "europe",
+      "name": "Ikos Marbella",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "662a4505c255bddd",
+      "source": "https://www.saniikos.com/news/ikos-kissamos-crete%E2%80%99s-largest-luxury-hospitality-investment-welcomes-its-first-guests"
+    },
+    {
+      "region": "europe",
+      "name": "Ikos Resorts – Gournes（館名待定）",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "a8cf3b4966325b59",
+      "source": "https://dimand.gr/news/%CE%B7-dimand-%CE%BF%CE%BB%CE%BF%CE%BA%CE%BB%CE%AE%CF%81%CF%89%CF%83%CE%B5-%CE%B5%CF%80%CE%B9%CF%84%CF%85%CF%87%CF%8E%CF%82-%CF%84%CE%B7-%CF%83%CF%85%CE%BD%CE%B1%CE%BB%CE%BB%CE%B1%CE%B3%CE%AE-%CE%B3/"
+    },
+    {
+      "region": "europe",
+      "name": "Ikos Resorts – Agia Pelagia（館名待定）",
+      "scope": "attributed-secondary-specific",
+      "livePrice": false,
+      "id": "6a9a9502d0d1a4d1",
+      "source": "https://www.euro2day.gr/en/article/2377134/saniikos-group-makes-second-move-in-crete-with-inv"
+    },
+    {
+      "region": "europe",
+      "name": "Jumeirah Lake Como",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "eeb0646c588accdc",
+      "source": "https://mediahub.jumeirah.com/jumeirah-expands-its-global-portfolio-with-an-intimate-retreat-on-lake-como/?filter=image-filter&lang=eng"
+    },
+    {
+      "region": "europe",
+      "name": "Grand Hotel Sonnenhof",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "c0d3b32af2cf0688",
+      "source": "https://grandhotelsonnenhof.ch/"
+    },
+    {
+      "region": "europe",
+      "name": "Hilton Mykonos Beach Resort & Spa",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "34eef8ba2773a6a4",
+      "source": "https://www.hilton.com/en/hotels/jmksphi-hilton-mykonos-beach-resort-and-spa/"
+    },
+    {
+      "region": "europe",
+      "name": "Andronis Villa del Monte",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "b749037e8b921d8a",
+      "source": "https://www.andronis.com/hotels/andronis-villa-del-monte"
+    },
+    {
+      "region": "europe",
+      "name": "Mandarin Oriental Porto Cervo",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "170c37d688844e9e",
+      "source": "https://press.mandarinoriental.com/mandarin-oriental-announces-new-property-in-sardinia/?lang=eng"
+    },
+    {
+      "region": "europe",
+      "name": "Four Seasons Hotel and Residences Marbella",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "d4a3cc44b04aaae8",
+      "source": "https://www.immobelgroup.com/en/news/immobel-and-fort-partners-welcome-peruna-as-new-partner-in-four-seasons-marbella"
     }
   ]
 }

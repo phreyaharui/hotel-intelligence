@@ -575,11 +575,11 @@
     "state": "issue",
     "date": "2026-12-24",
     "due": "2027-01-05",
-    "note": "本輪核對開幕官方資料；沒有重新實測日期與房價。保留原訂房查核日期或維持待查。",
+    "note": "官方開幕或訂房資料分項核對；現行標示依來源，未取得特定日期實際房價，待續查。",
     "sources": [
       "https://www.kempinski.com/en/development/upcoming-openings/the-apurva-kempinski-lombok"
     ],
-    "hash": "70dc963c45dae98b4ede2e78d49f337f567db20b8b9fe9d5a88fdeb55919ec11"
+    "hash": "968ad326e3ea9510a719e9aa0a69590be4d5aaf5f9fe7429ddf367955bb5f956"
   },
   "7a737f390c7d5e58": {
     "state": "done",
@@ -594,10 +594,10 @@
     "state": "issue",
     "date": "2026-12-24",
     "due": "2027-01-05",
-    "note": "本輪核對開幕官方資料；沒有重新實測日期與房價。保留原訂房查核日期或維持待查。",
+    "note": "官方開幕或訂房資料分項核對；現行標示依來源，未取得特定日期實際房價，待續查。",
     "sources": [
       "https://www.anantara.com/en/xiling-snow-mountain-chengdu"
     ],
-    "hash": "4f84ae757e069367cef69d12186e588f057cdd8a55ba1dc5b4fc0a925509b4f1"
+    "hash": "bd1b2d19f51f8d1129a61423d21319a5262f867655b5ed82ec040332e522a091"
   }
 }

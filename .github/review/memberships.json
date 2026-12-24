@@ -957,5 +957,39 @@
       "https://www.crystalbrookcollection.com/vincent"
     ],
     "hash": "29e85ccb3e90a84e02b16f2a8295be65bd275bcc488656856a2b91ac71826c63"
+  },
+  "swire-membership": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "正式註冊帳戶及兩品牌公開住宿優惠確認；多房、房價例外與有效期未完整公開。",
+    "sources": [
+      "https://www.upperhouse.com/en/registration/",
+      "https://www.easthotels.com/en/registration/",
+      "https://www.swirehotels.com/tc/our-story/media/press-release/sh/2025/uh-rebrand/"
+    ],
+    "hash": "f8b9564fd073914d74b52935aba7e13a050129ac48b24b224bbb5c4d1cc1df45"
+  },
+  "brochner-a-list": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "正式住房條款完成；宣傳頁 >15 與正式至少15晚衝突。",
+    "sources": [
+      "https://brochner-hotels.com/terms-conditions-loyalty-programs",
+      "https://brochner-hotels.com/the-a-list",
+      "https://brochner-hotels.com/about-us"
+    ],
+    "hash": "b606c7fc3697fa9525ba6dec5ba81d01d32326a034ea23c3ea055015c2fb6521"
+  },
+  "mulia-privilege": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "正式基本 Silver 資格與住宿積兌點確認；高階門檻、圖文矛盾及續卡待核對。",
+    "sources": [
+      "https://muliaprivileges.com/member/mypoints",
+      "https://www.themulia.com/bali/themulia/offer/exclusive-member-rates",
+      "https://www.themulia.com/jakarta",
+      "https://www.themulia.com/bali/themulia"
+    ],
+    "hash": "f41f32b8ec1046a56b9669013734cdb5faa918d6753b6bc88cfd70b4214130db"
   }
 }

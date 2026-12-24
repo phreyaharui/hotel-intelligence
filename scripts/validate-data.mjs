@@ -5,6 +5,8 @@ const keys=['taiwan','japan','korea','asia','europe','mea','americas','oceania']
 const stats=keys.map(key=>{const rows=JSON.parse(read('data/'+key+'.json'));assert(Array.isArray(rows));return {key,rows,active:rows.filter(x=>!x.outOfScope)}});
 const rows=stats.flatMap(x=>x.rows),active=stats.flatMap(x=>x.active);
 const validUrl=x=>typeof x==='string'&&/^https:\/\/[^\s]+$/i.test(x);
+for(const h of active.filter(o=>o.row[4]==='2027')) assert(h.booking?.checked&&['open','closed','pending'].includes(h.booking.status)&&(h.booking.status!=='open'||h.booking.url),'Missing 2027 booking coverage: '+h.row[0]);
+for(const {key,active:hotels} of stats.filter(x=>['asia','europe','mea','americas','oceania'].includes(x.key))) for(const h of hotels.filter(o=>o.row[4]==='2027')) assert(validUrl(h.booking?.url), 'Missing 2027 booking source: '+key+' '+h.row[0]);
 const unique=(xs,label)=>assert.equal(new Set(xs).size,xs.length,label);
 for(const h of rows){assert(Array.isArray(h.row)&&h.row.length===8,'Invalid hotel row');assert(h.row[0]&&h.row[1]&&h.row[3]&&validUrl(h.row[6]),'Missing hotel fields: '+h.row[0]);assert(/^\d{4}-\d{2}-\d{2}$/.test(h.checked),'Invalid checked date: '+h.row[0]);assert(typeof h.official==='boolean');}
 // Keep seller names out of visible booking copy and exports. Retain real source URLs.
@@ -177,7 +179,7 @@ assert(meliaGroup.brands.every(b=>b.chainScale===null));
 assert(meliaGroup.brands.find(b=>b.name==='Affiliated by Meliá').description.includes('不代表'));
 assert.equal(data.groups.find(g=>g.id==='LHI-GRP-00099').brands.length,2);
 assert.equal(data.groups.find(g=>g.id==='LHI-GRP-00100').brands.length,1);
-for(const [id,count] of [['LHI-GRP-00101',2],['LHI-GRP-00102',8],['LHI-GRP-00103',1]])assert.equal(data.groups.find(g=>g.id===id).brands.length,count);
+for(const [id,count] of [['LHI-GRP-00101',2],['LHI-GRP-00102',8],['LHI-GRP-00103',1],['LHI-GRP-00104',1],['LHI-GRP-00105',1]])assert.equal(data.groups.find(g=>g.id===id).brands.length,count);
 const coverage=JSON.parse(read('audit/2026-12-24/membership-group-coverage.json'));
 assert.deepEqual(coverage.rows.map(r=>r.groupId).sort(),data.groups.map(g=>g.id).sort());
 assert(coverage.rows.every(r=>r.detail&&r.evidence.length&&Object.hasOwn(coverage.counts,r.status)));

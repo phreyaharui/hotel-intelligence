@@ -5171,7 +5171,7 @@
     ]
   },
   "Corinthia Oasis": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "events": [
       {
         "date": "2009",
@@ -5194,9 +5194,9 @@
       {
         "date": null,
         "type": "目前資訊",
-        "summary": "Corinthia 開發名錄現列2028年目標。",
+        "summary": "Corinthia 開發名錄現列2028年及162間客房，許可曾列161套房。",
         "source": "https://www.corinthia.com/en-gb/development/our-portfolio/",
-        "observed": "2026-12-23"
+        "observed": "2026-12-24"
       }
     ]
   },
@@ -5557,7 +5557,7 @@
     ]
   },
   "Rosewood Hotel Bauer": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "events": [
       {
         "date": "2022-06-13",
@@ -5580,9 +5580,9 @@
       {
         "date": null,
         "type": "目前資訊",
-        "summary": "瑰麗單館頁目前未列開業年份。",
+        "summary": "瑰麗單館頁列逾110間住宿，未列開幕年份。",
         "source": "https://www.rosewoodhotels.com/en/hotel-bauer-venice",
-        "observed": "2026-12-23"
+        "observed": "2026-12-24"
       }
     ]
   },
@@ -6591,7 +6591,7 @@
     ]
   },
   "1 Hotel & Homes Elounda Hills": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "events": [
       {
         "date": "2021",
@@ -6614,9 +6614,9 @@
       {
         "date": null,
         "type": "目前資訊",
-        "summary": "整體度假區另宣稱2029年，包含山頂飯店與13間套房的 Marina Hotel，兩處飯店應區分。",
+        "summary": "園區頁列山頂1 Hotel 129間與 Marina Hotel 13間；酒店特定開幕目標2030與2029整體分期應區分。",
         "source": "https://eloundahills.gr/resort/",
-        "observed": "2026-12-23"
+        "observed": "2026-12-24"
       }
     ]
   },
@@ -6794,7 +6794,7 @@
     ]
   },
   "Six Senses Loire Valley": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "events": [
       {
         "date": "2019-07",
@@ -6811,16 +6811,16 @@
       {
         "date": null,
         "type": "目前資訊",
-        "summary": "開發商目前預告2028年中至年底。",
+        "summary": "開發商酒店專頁現列2029年，開發商首頁仍列2028年中至年底。",
         "source": "https://lesbordesestate.com/six-senses",
-        "observed": "2026-12-23"
+        "observed": "2026-12-24"
       },
       {
         "date": null,
         "type": "目前資訊",
-        "summary": "六善官網則列2029年，確切開幕日尚未一致。",
+        "summary": "品牌及開發商酒店專頁現列2029年及88個住宿單位，開發商首頁仍列2028年中至年底。",
         "source": "https://www.sixsenses.com/en/new-openings/loire-valley/",
-        "observed": "2026-12-23"
+        "observed": "2026-12-24"
       }
     ]
   },
@@ -13074,6 +13074,75 @@
         "summary": "萬豪亞太新館名錄列 2028 年第 2 季、221 間。",
         "source": "https://www.marriott.com/marriott-brands/portfolio/openings",
         "observed": "2026-12-24"
+      }
+    ]
+  },
+  "Jumeirah Lake Como": {
+    "checked": "2026-12-24",
+    "events": [
+      {
+        "date": "2026-11-23",
+        "type": "開發／開幕公告",
+        "summary": "Jumeirah 宣布接手原 Il Sereno、40間套房及2027春季目標。",
+        "source": "https://mediahub.jumeirah.com/jumeirah-expands-its-global-portfolio-with-an-intimate-retreat-on-lake-como/?filter=image-filter&lang=eng"
+      }
+    ]
+  },
+  "Grand Hotel Sonnenhof": {
+    "checked": "2026-12-24",
+    "events": [
+      {
+        "date": null,
+        "type": "目前資訊",
+        "summary": "飯店官網列2027年12月開幕、31個住宿單位及2027/28冬季詢問。",
+        "source": "https://grandhotelsonnenhof.ch/",
+        "observed": "2026-12-24"
+      }
+    ]
+  },
+  "Hilton Mykonos Beach Resort & Spa": {
+    "checked": "2026-12-24",
+    "events": [
+      {
+        "date": null,
+        "type": "目前資訊",
+        "summary": "官網公告2027年7月1日起接受訂房，並非正式首位住客日期。",
+        "source": "https://www.hilton.com/en/hotels/jmksphi-hilton-mykonos-beach-resort-and-spa/",
+        "observed": "2026-12-24"
+      }
+    ]
+  },
+  "Andronis Villa del Monte": {
+    "checked": "2026-12-24",
+    "events": [
+      {
+        "date": null,
+        "type": "目前資訊",
+        "summary": "Andronis 官方飯店頁列2027年5月、56間套房和別墅。",
+        "source": "https://www.andronis.com/hotels/andronis-villa-del-monte",
+        "observed": "2026-12-24"
+      }
+    ]
+  },
+  "Mandarin Oriental Porto Cervo": {
+    "checked": "2026-12-24",
+    "events": [
+      {
+        "date": "2023-08-08",
+        "type": "開發／開幕公告",
+        "summary": "文華東方公布與 Gruppo Statuto 合作開發83間客房及套房。",
+        "source": "https://press.mandarinoriental.com/mandarin-oriental-announces-new-property-in-sardinia/?lang=eng"
+      }
+    ]
+  },
+  "Four Seasons Hotel and Residences Marbella": {
+    "checked": "2026-12-24",
+    "events": [
+      {
+        "date": "2026-11-26",
+        "type": "開發／開幕公告",
+        "summary": "Immobel 公布新增投資方、約120間酒店及158戶住宅，2027啟動住宅銷售。",
+        "source": "https://www.immobelgroup.com/en/news/immobel-and-fort-partners-welcome-peruna-as-new-partner-in-four-seasons-marbella"
       }
     ]
   }

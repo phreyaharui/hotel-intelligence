@@ -4649,6 +4649,16 @@
       "basis": "luxury",
       "source": "https://www.kempinski.com/en/press-room/island-escapism-kempinski-to-manage-lombok-resort",
       "checked": "2026-12-24"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-24",
+      "localName": "龍目島阿普爾瓦凱賓斯基度假村",
+      "openingLabel": "預計開幕",
+      "note": "原開幕目標 2027 年，現行單館頁仍列 200 個住宿單位，尚未確認實際房價或開賣日。",
+      "url": "https://www.kempinski.com/en/development/upcoming-openings/the-apurva-kempinski-lombok",
+      "action": "查看凱賓斯基新館"
     }
   },
   {
@@ -4804,6 +4814,16 @@
       "basis": "luxury",
       "source": "https://www.anantara.com/en/xiling-snow-mountain-chengdu",
       "checked": "2026-12-24"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-24",
+      "localName": "成都西嶺雪山安納塔拉度假村",
+      "openingLabel": "預計開幕",
+      "note": "集團預計 2027 年第 2 季開幕，單館資訊尚未確認可售房晚或實際房價。",
+      "url": "https://www.anantara.com/en/xiling-snow-mountain-chengdu",
+      "action": "查看安納塔拉新館"
     }
   },
   {

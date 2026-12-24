@@ -1,16 +1,16 @@
 {
   "checked": "2026-12-24",
   "baselineGroups": 97,
-  "addedGroups": 3,
-  "scope": "現有 100 集團住宿會籍公開來源索引；既有會員正式來源及未連結集團官方域名檢索。非旗下每一物業全面查核。",
+  "addedGroups": 5,
+  "scope": "現有 100 集團住宿會籍公開來源索引；既有會員正式來源及未連結集團官方域名檢索。非旗下每一物業全面查核。 第五批對原 32 個無公開證據集團另查官方集團及品牌頁，核對明示的非住宿、地區或合作類型。",
   "counts": {
-    "linked_program": 42,
-    "excluded_named_scheme": 9,
-    "no_public_evidence": 32,
+    "linked_program": 45,
+    "excluded_named_scheme": 14,
+    "no_public_evidence": 16,
     "linked_alliance": 7,
-    "unresolved": 3,
-    "partner_only": 5,
-    "not_current": 1,
+    "unresolved": 8,
+    "partner_only": 9,
+    "not_current": 2,
     "regional": 1
   },
   "rows": [
@@ -45,19 +45,20 @@
       "name": "Auberge Collection",
       "status": "no_public_evidence",
       "planIds": [],
-      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "detail": "再核對官方集團／品牌公開網站及住宿、會員、獎勵相關頁面；未找到足以建立獨立集團住宿會員之公開依據，不等同不存在。",
       "evidence": [
-        "https://aubergeresorts.com/press/auberge-resorts-collection-names-chris-gabaldon-chief-operating-officer/"
+        "https://aubergeresorts.com/press/auberge-resorts-collection-names-chris-gabaldon-chief-operating-officer/",
+        "https://shopaubergedusoleil.aubergeresorts.com/pages/shipping-returns-policy"
       ]
     },
     {
       "groupId": "LHI-GRP-00004",
       "name": "Belmond",
-      "status": "no_public_evidence",
+      "status": "excluded_named_scheme",
       "planIds": [],
-      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "detail": "Belmond Pro 為旅遊合作夥伴工具，未確認公開住客住宿常客會籍。",
       "evidence": [
-        "https://www.lvmh.com/en/our-maisons/other-activities/belmond"
+        "https://www.belmond.com/en/hotels/europe/italy/villa-san-michele-florence/contact-us"
       ]
     },
     {
@@ -86,11 +87,11 @@
     {
       "groupId": "LHI-GRP-00008",
       "name": "Four Seasons",
-      "status": "no_public_evidence",
+      "status": "excluded_named_scheme",
       "planIds": [],
-      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "detail": "Preferred Partner 正式限定受邀的高端旅遊顧問，非旅客本身常客會籍。",
       "evidence": [
-        "https://www.fourseasons.com/about_four_seasons/four_seasons_history/"
+        "https://preferredpartners.fourseasons.com/change-password-thank-you/"
       ]
     },
     {
@@ -271,11 +272,14 @@
     {
       "groupId": "LHI-GRP-00025",
       "name": "Swire Hotels",
-      "status": "no_public_evidence",
-      "planIds": [],
-      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "status": "linked_program",
+      "planIds": [
+        "swire-membership"
+      ],
+      "detail": "兩品牌共享實際可註冊住宿會籍；依顯示房價及館別。",
       "evidence": [
-        "https://www.swirehotels.com/en/our-story/who-we-are/"
+        "https://www.upperhouse.com/en/registration/",
+        "https://www.easthotels.com/en/registration/"
       ]
     },
     {
@@ -335,7 +339,7 @@
       "name": "Take and Give Needs (T&G)",
       "status": "no_public_evidence",
       "planIds": [],
-      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "detail": "再核對官方集團／品牌公開網站及住宿、會員、獎勵相關頁面；未找到足以建立獨立集團住宿會員之公開依據，不等同不存在。",
       "evidence": [
         "https://www.tgn.co.jp/company/"
       ]
@@ -357,19 +361,20 @@
       "name": "Oetker Hotels",
       "status": "no_public_evidence",
       "planIds": [],
-      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "detail": "再核對官方集團／品牌公開網站及住宿、會員、獎勵相關頁面；未找到足以建立獨立集團住宿會員之公開依據，不等同不存在。",
       "evidence": [
-        "https://www.oetkerhotels.com/about/history/"
+        "https://www.oetkerhotels.com/about/history/",
+        "https://www.oetkerhotels.com/zh/hotels/the-lanesborough/contact/"
       ]
     },
     {
       "groupId": "LHI-GRP-00033",
       "name": "Maybourne",
-      "status": "no_public_evidence",
+      "status": "excluded_named_scheme",
       "planIds": [],
-      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "detail": "Surrenne 身心健康會員主要使用健身、水療設施，非一般住房常客。",
       "evidence": [
-        "https://www.maybourne.com/en/about-us/history"
+        "https://dxp.maybourne.com/globalassets/surrenne/sur-riviera-brochures/membership-brochure/may-2026/surrenne-membership-brochure-2.pdf#page=17"
       ]
     },
     {
@@ -452,9 +457,10 @@
       "name": "Soneva",
       "status": "no_public_evidence",
       "planIds": [],
-      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "detail": "再核對官方集團／品牌公開網站及住宿、會員、獎勵相關頁面；未找到足以建立獨立集團住宿會員之公開依據，不等同不存在。",
       "evidence": [
-        "https://soneva.com/press-release/sonevas-new-chapter-introducing-bare-luxury/"
+        "https://soneva.com/press-release/sonevas-new-chapter-introducing-bare-luxury/",
+        "https://soneva.com/terms-conditions/"
       ]
     },
     {
@@ -544,9 +550,10 @@
       "name": "Firmdale Hotels",
       "status": "no_public_evidence",
       "planIds": [],
-      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "detail": "再核對官方集團／品牌公開網站及住宿、會員、獎勵相關頁面；未找到足以建立獨立集團住宿會員之公開依據，不等同不存在。",
       "evidence": [
-        "https://www.firmdalehotels.com/the-firmdale-journal/celebrating-40-years-of-firmdale"
+        "https://www.firmdalehotels.com/the-firmdale-journal/celebrating-40-years-of-firmdale",
+        "https://www.firmdalehotels.com/hotels/the-soho-hotel/contacts-faqs"
       ]
     },
     {
@@ -554,19 +561,20 @@
       "name": "Red Carnation Hotels Group",
       "status": "no_public_evidence",
       "planIds": [],
-      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "detail": "再核對官方集團／品牌公開網站及住宿、會員、獎勵相關頁面；未找到足以建立獨立集團住宿會員之公開依據，不等同不存在。",
       "evidence": [
-        "https://redcarnationhotels.com/legal"
+        "https://redcarnationhotels.com/legal",
+        "https://redcarnationhotels.com/careers/benefits-and-rewards"
       ]
     },
     {
       "groupId": "LHI-GRP-00050",
       "name": "Airelles",
-      "status": "no_public_evidence",
+      "status": "unresolved",
       "planIds": [],
-      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "detail": "官方正在招聘 VIC 與會員計畫主管，未公開賓客資格或可比較禮遇，不推定已上線。",
       "evidence": [
-        "https://airelles.com/en"
+        "https://careers.airelles.com/en/job/594650"
       ]
     },
     {
@@ -584,9 +592,10 @@
       "name": "Maisons Pariente",
       "status": "no_public_evidence",
       "planIds": [],
-      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "detail": "再核對官方集團／品牌公開網站及住宿、會員、獎勵相關頁面；未找到足以建立獨立集團住宿會員之公開依據，不等同不存在。",
       "evidence": [
-        "https://www.maisonspariente.com/"
+        "https://www.maisonspariente.com/",
+        "https://www.maisonspariente.com/commitments/"
       ]
     },
     {
@@ -604,19 +613,21 @@
       "name": "ROMEO Collection",
       "status": "no_public_evidence",
       "planIds": [],
-      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "detail": "再核對官方集團／品牌公開網站及住宿、會員、獎勵相關頁面；未找到足以建立獨立集團住宿會員之公開依據，不等同不存在。",
       "evidence": [
-        "https://theromeocollection.com/en/all-about-romeo"
+        "https://theromeocollection.com/en/all-about-romeo",
+        "https://theromeocollection.com/en/corporate/hotel-policy/"
       ]
     },
     {
       "groupId": "LHI-GRP-00055",
       "name": "Michel Reybier Hospitality",
-      "status": "no_public_evidence",
+      "status": "partner_only",
       "planIds": [],
-      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "detail": "La Réserve Paris 為 LHW 個別參與館，未確認獨立集團計畫。",
       "evidence": [
-        "https://www.michelreybierhospitality.com/"
+        "https://www.michelreybierhospitality.com/contact-us/",
+        "https://www.lhw.com/hotel/la-reserve-paris-hotel-spa-france"
       ]
     },
     {
@@ -661,11 +672,12 @@
     {
       "groupId": "LHI-GRP-00059",
       "name": "Chedi Hospitality",
-      "status": "no_public_evidence",
+      "status": "partner_only",
       "planIds": [],
-      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "detail": "The Chedi Muscat 正式 Leaders Club 會員住房禮遇；住宅業主權益另行區分。",
       "evidence": [
-        "https://chedihospitality.com/"
+        "https://www.lhw.com/hotel/The-Chedi-Muscat-Muscat-Oman?ot=g&rc=X9",
+        "https://chedihospitality.com/residences/szr/"
       ]
     },
     {
@@ -699,19 +711,20 @@
       "name": "Singita",
       "status": "no_public_evidence",
       "planIds": [],
-      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "detail": "再核對官方集團／品牌公開網站及住宿、會員、獎勵相關頁面；未找到足以建立獨立集團住宿會員之公開依據，不等同不存在。",
       "evidence": [
-        "https://singita.com/about/"
+        "https://singita.com/about/",
+        "https://singita.com/lodge/singita-pamushana-lodge/information/"
       ]
     },
     {
       "groupId": "LHI-GRP-00063",
       "name": "&Beyond",
-      "status": "no_public_evidence",
+      "status": "unresolved",
       "planIds": [],
-      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "detail": "官方隱私政策提及識別回訪旅客，未公開固定住房會籍。",
       "evidence": [
-        "https://www.andbeyond.com/our-dream/history/"
+        "https://www.andbeyond.com/notices/privacy-policy/"
       ]
     },
     {
@@ -719,9 +732,10 @@
       "name": "Wilderness",
       "status": "no_public_evidence",
       "planIds": [],
-      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "detail": "再核對官方集團／品牌公開網站及住宿、會員、獎勵相關頁面；未找到足以建立獨立集團住宿會員之公開依據，不等同不存在。",
       "evidence": [
-        "https://www.wildernessdestinations.com/about/our-story"
+        "https://www.wildernessdestinations.com/about/our-story",
+        "https://www.wildernessdestinations.com/journal/camp-news/wilderness-chitabe-concession-newsletter-nov-dec-2025"
       ]
     },
     {
@@ -753,11 +767,12 @@
     {
       "groupId": "LHI-GRP-00067",
       "name": "ÀNI Private Resorts",
-      "status": "no_public_evidence",
+      "status": "unresolved",
       "planIds": [],
-      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "detail": "官網 Unlock Your Benefits 資料收集及 Private Insights 會員需求調查，未確認固定資格與住宿禮遇。",
       "evidence": [
-        "https://aniprivateresorts.com/"
+        "https://aniprivateresorts.com/ani-loyalty-exclusive/",
+        "https://aniprivateresorts.com/private-insights/"
       ]
     },
     {
@@ -775,9 +790,10 @@
       "name": "Vestige Collection",
       "status": "no_public_evidence",
       "planIds": [],
-      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "detail": "再核對官方集團／品牌公開網站及住宿、會員、獎勵相關頁面；未找到足以建立獨立集團住宿會員之公開依據，不等同不存在。",
       "evidence": [
-        "https://vestigecollection.com/about-us-vestige-collection/"
+        "https://vestigecollection.com/about-us-vestige-collection/",
+        "https://vestigecollection.com/terms-and-conditions/"
       ]
     },
     {
@@ -785,19 +801,21 @@
       "name": "Les Sources Hotels",
       "status": "no_public_evidence",
       "planIds": [],
-      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "detail": "再核對官方集團／品牌公開網站及住宿、會員、獎勵相關頁面；未找到足以建立獨立集團住宿會員之公開依據，不等同不存在。",
       "evidence": [
-        "https://www.sources-hotels.com/en/history/"
+        "https://www.sources-hotels.com/en/history/",
+        "https://www.sources-hotels.com/contact/"
       ]
     },
     {
       "groupId": "LHI-GRP-00071",
       "name": "Aspen One",
-      "status": "no_public_evidence",
+      "status": "unresolved",
       "planIds": [],
-      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "detail": "Limelight 已有註冊登入之專屬會員房價，但無公開折扣或房價適用條款，未視為 Aspen One 所有品牌計畫。",
       "evidence": [
-        "https://aspen.com/our-brands/"
+        "https://www.limelighthotels.com/offers",
+        "https://www.limelighthotels.com/"
       ]
     },
     {
@@ -868,11 +886,11 @@
     {
       "groupId": "LHI-GRP-00077",
       "name": "Mori Trust Group",
-      "status": "no_public_evidence",
+      "status": "excluded_named_scheme",
       "planIds": [],
-      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "detail": "Laforet Club 為法人簽約企業員工福利，非公開個人常客。",
       "evidence": [
-        "https://www.mori-trust.co.jp/business/hotel/"
+        "https://www.mori-trust.co.jp/business/hotel/laforet/"
       ]
     },
     {
@@ -891,11 +909,12 @@
     {
       "groupId": "LHI-GRP-00079",
       "name": "Shining Group",
-      "status": "no_public_evidence",
+      "status": "unresolved",
       "planIds": [],
-      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "detail": "涵碧樓官方列行館會員及專屬活動，未公開獨立常客資格。",
       "evidence": [
-        "https://shininggroup.com/about_shining_group"
+        "https://www.thelaluhotel.com.tw/zh-tw/Member",
+        "https://www.thelaluhotel.com.tw/zh-tw/Member/activity"
       ]
     },
     {
@@ -911,11 +930,11 @@
     {
       "groupId": "LHI-GRP-00081",
       "name": "LDC Hotels & Resorts",
-      "status": "no_public_evidence",
+      "status": "not_current",
       "planIds": [],
-      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "detail": "翰兆假期2.0 自2026/10/31停止房晚點數累積，新優惠籌備尚未確認。",
       "evidence": [
-        "https://www.ldchotels.com/ldc-tw/pages/3"
+        "https://www.ldchotels.com/ldc-tw/pages/1/41"
       ]
     },
     {
@@ -946,11 +965,12 @@
     {
       "groupId": "LHI-GRP-00084",
       "name": "Gloria Hotel Group",
-      "status": "no_public_evidence",
+      "status": "partner_only",
       "planIds": [],
-      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "detail": "Hotel Proverbs Taipei 為 Design Hotels／Marriott 個別合作館，非整個華泰集團。",
       "evidence": [
-        "https://ghg.com.tw/"
+        "https://www.ghg.com.tw/pdf/GHG_Introduction.pdf#page=6",
+        "https://www.marriott.com/en-us/hotels/tpeds-hotel-proverbs-taipei-a-member-of-design-hotels/overview/"
       ]
     },
     {
@@ -969,9 +989,10 @@
       "name": "Almae Collection",
       "status": "no_public_evidence",
       "planIds": [],
-      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "detail": "再核對官方集團／品牌公開網站及住宿、會員、獎勵相關頁面；未找到足以建立獨立集團住宿會員之公開依據，不等同不存在。",
       "evidence": [
-        "https://almae-collection.com/en/about-us/"
+        "https://almae-collection.com/en/about-us/",
+        "https://almae-collection.com/contactez-nous/"
       ]
     },
     {
@@ -979,9 +1000,10 @@
       "name": "Les Hôtels Baverez",
       "status": "no_public_evidence",
       "planIds": [],
-      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "detail": "再核對官方集團／品牌公開網站及住宿、會員、獎勵相關頁面；未找到足以建立獨立集團住宿會員之公開依據，不等同不存在。",
       "evidence": [
-        "https://leshotelsbaverez.com/"
+        "https://leshotelsbaverez.com/",
+        "https://www.leshotelsbaverez.com/"
       ]
     },
     {
@@ -1023,9 +1045,10 @@
       "name": "Blue Lagoon Iceland",
       "status": "no_public_evidence",
       "planIds": [],
-      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "detail": "再核對官方集團／品牌公開網站及住宿、會員、獎勵相關頁面；未找到足以建立獨立集團住宿會員之公開依據，不等同不存在。",
       "evidence": [
-        "https://www.bluelagoon.com/about/our-story"
+        "https://www.bluelagoon.com/about/our-story",
+        "https://www.bluelagoon.com/contact"
       ]
     },
     {
@@ -1044,11 +1067,11 @@
     {
       "groupId": "LHI-GRP-00093",
       "name": "Lanserhof Group",
-      "status": "no_public_evidence",
+      "status": "excluded_named_scheme",
       "planIds": [],
-      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "detail": "Lanserhof Loyalty Program 為官方商店商品點數，非住宿。",
       "evidence": [
-        "https://lanserhof.com/en/history"
+        "https://shop.lanserhof.com/en/pages/loyalty-programm"
       ]
     },
     {
@@ -1056,9 +1079,10 @@
       "name": "AG Group Italy",
       "status": "no_public_evidence",
       "planIds": [],
-      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "detail": "再核對官方集團／品牌公開網站及住宿、會員、獎勵相關頁面；未找到足以建立獨立集團住宿會員之公開依據，不等同不存在。",
       "evidence": [
-        "https://www.aggroupitaly.it/en/the-group/history"
+        "https://www.aggroupitaly.it/en/the-group/history",
+        "https://www.aggroupitaly.it/en/contact"
       ]
     },
     {
@@ -1077,11 +1101,12 @@
     {
       "groupId": "LHI-GRP-00096",
       "name": "WIN Hotels Group",
-      "status": "no_public_evidence",
+      "status": "partner_only",
       "planIds": [],
-      "detail": "官方網域檢索未找到足以建立獨立集團住宿常客計畫的公開依據，不等同不存在。",
+      "detail": "WIN 的 Mercure Amsterdam Sloterdijk Station 由官方 WIN 及 ALL 雙重列名，非整個集團常客計畫。",
       "evidence": [
-        "https://www.winhotels.com/"
+        "https://www.winhotels.com/explore-hotels/mercure-hotel-amsterdam-sloterdijk-station/",
+        "https://all.accor.com/hotel/9844/index.en.shtml"
       ]
     },
     {
@@ -1173,6 +1198,34 @@
       "evidence": [
         "https://www.crystalbrookcollection.com/crowd",
         "https://www.crystalbrookcollection.com/crowd-tcs"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00104",
+      "name": "Brøchner Hotels",
+      "status": "linked_program",
+      "planIds": [
+        "brochner-a-list"
+      ],
+      "detail": "哥本哈根常客計畫，按一年內實住晚數取得次年實體會員卡及年度免費房。；公開未決條款另見會員。",
+      "evidence": [
+        "https://brochner-hotels.com/terms-conditions-loyalty-programs",
+        "https://brochner-hotels.com/the-a-list",
+        "https://brochner-hotels.com/about-us"
+      ]
+    },
+    {
+      "groupId": "LHI-GRP-00105",
+      "name": "Mulia Hotels",
+      "status": "linked_program",
+      "planIds": [
+        "mulia-privilege"
+      ],
+      "detail": "雅加達及峇里島會員可在合格住宿與餐飲累積並兌換點數；目前僅列確認的基本 Silver。；公開未決條款另見會員。",
+      "evidence": [
+        "https://muliaprivileges.com/member/mypoints",
+        "https://www.themulia.com/bali/themulia/offer/exclusive-member-rates",
+        "https://www.themulia.com/jakarta"
       ]
     }
   ]

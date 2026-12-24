@@ -114,6 +114,9 @@ assert.deepEqual(melia.groups,['LHI-GRP-00098']);
 assert.equal(melia.brands.length,9);
 for(const [id,n] of [['constance-echo',4],['h-rewards',4],['crystalbrook-crowd',1]])assert.equal(plans.find(p=>p.id===id).tiers.length,n);
 assert(plans.find(p=>p.id==='omo').notes.some(n=>n.includes('WBF')&&n.includes('2026/2/1')));
+for(const id of ['swire-membership','brochner-a-list','mulia-privilege'])assert.equal(plans.find(p=>p.id===id).tiers.length,1);
+assert(plans.find(p=>p.id==='brochner-a-list').notes.some(n=>n.includes('超過15晚')&&n.includes('正式條款')));
+assert(plans.find(p=>p.id==='mulia-privilege').tiers[0].name==='Silver');
 console.log({verifiedStories:storyIds.size,verifiedNaming:namingCount});
 for (const name of ['index.html','brands.html','memberships.html']) {
   const nav=read(name).match(/<nav[^>]*aria-label="主要導覽"[^>]*>(.*?)<\/nav>/s)?.[1]||'';
