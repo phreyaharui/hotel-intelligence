@@ -794,6 +794,11 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await page.locator('#list .program').first().waitFor();
    assert.equal(await page.locator('#list .program').count(),plans.length);
    const heritage=new Map(JSON.parse(readFileSync('data/loyalty-stories.json','utf8')).map(s=>[s.id,s]));
+   for(const id of ['hilai-hs','hotelday','relais']){
+     assert(!plans.some(p=>p.id===id),id+' not in current comparable plans');
+     assert(!heritage.has(id),id+' archived story not surfaced');
+     assert.equal(await page.locator('#list #'+id).count(),0,id+' archived card absent');
+   }
    const loyalty=page.locator('#loyaltyDialog');
    const openPlan=async(card)=>{await card.locator('.plan-head').click();await loyalty.waitFor({state:'visible'});assert(await loyalty.evaluate(e=>e.open));};
    const closePlan=async()=>{await loyalty.locator('#loyaltyDialogClose').click();await loyalty.waitFor({state:'hidden'});};
@@ -827,8 +832,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
      }
    };
    await checkChineseFace(page.locator('#silks .name'));
-   await checkChineseFace(page.locator('#tainan .name'));
-   if(plans.some(p=>p.id==='hilai-hs'))await checkChineseFace(page.locator('#hilai-hs .name'));
+   if(plans.some(p=>p.id==='tainan'))await checkChineseFace(page.locator('#tainan .name'));
    if(plans.some(p=>p.id==='amazzing-club'))await checkChineseFace(page.locator('#amazzing-club .name'));
    assert.match(await page.locator('#bonvoy .name').evaluate(e=>getComputedStyle(e).fontFamily),/^Georgia/,'Latin brand title preserves original typography');
    const shown=await page.locator('#list .program').evaluateAll(nodes=>nodes.map(el=>[
@@ -837,7 +841,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    assert.deepEqual(shown,plans.map(p=>[p.id,'0',p.tiers[0].name]));
    const designs=await page.locator('#list .pass [data-art]').evaluateAll(nodes=>nodes.map(n=>n.childElementCount?n.dataset.art:''));
    assert(designs.every(Boolean) && new Set(designs).size===plans.length,'Every program needs a distinct illustration');
-   const addedArt={fullon:'tamsui-lovers-tower','caesar-tw':'kenting-shore','hilai-hs':'sky-forest','rocco-forte-friends':'sicily-olive','lux-private':'two-cocos-isl','jr-hotel':'rail-journey-ticket','new-otani':'edo-koi-pond',fujita:'chinzanso-pagoda','como-club':'shambhala-ginger','sani-rewards':'sani-marina','aethos-members':'villa-helena-garden','humble-life':'onsen-gallery','dusit-gold':'dusit-spire','ascott-star':'raffles-brass-window','melia-rewards':'mallorca-window','onyx-rewards':'pattaya-bay','select-guest':'one-stay-one-meal','club-itc':'gardenia-lotus-pavilion','amazzing-club':'cozzi-blu-porthole','wyndham-rewards':'tbilisi-guest-ledger','choice-privileges':'quality-courts-road','worldhotels-rewards':'global-window-arcade','sonesta-travel-pass':'french-quarter-ironwork','centara-the1':'hua-hin-colonnade','my-millennium':'singapore-shophouse','kaya-club':'side-mountain-lake'};
+   const addedArt={fullon:'tamsui-lovers-tower','caesar-tw':'kenting-shore','rocco-forte-friends':'sicily-olive','lux-private':'two-cocos-isl','jr-hotel':'rail-journey-ticket','new-otani':'edo-koi-pond',fujita:'chinzanso-pagoda','como-club':'shambhala-ginger','sani-rewards':'sani-marina','aethos-members':'villa-helena-garden','humble-life':'onsen-gallery','dusit-gold':'dusit-spire','ascott-star':'raffles-brass-window','melia-rewards':'mallorca-window','onyx-rewards':'pattaya-bay','select-guest':'one-stay-one-meal','club-itc':'gardenia-lotus-pavilion','amazzing-club':'cozzi-blu-porthole','wyndham-rewards':'tbilisi-guest-ledger','choice-privileges':'quality-courts-road','worldhotels-rewards':'global-window-arcade','sonesta-travel-pass':'french-quarter-ironwork','centara-the1':'hua-hin-colonnade','my-millennium':'singapore-shophouse','kaya-club':'side-mountain-lake'};
    for(const [id,art] of Object.entries(addedArt)){
      if(plans.some(p=>p.id===id))assert.equal(await page.locator('#'+id+' .pass [data-art]').getAttribute('data-art'),art,id+' source-linked original artwork');
    }
@@ -864,6 +868,11 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await page.locator('#navSearch').click();
    assert(await page.locator('#query').evaluate(e=>e===document.activeElement));
    const q=page.locator('#query');
+   for(const name of ['齊來卡','承億文旅會員','Relais & Châteaux Guest Recognition']){
+     await q.fill(name);
+     assert.equal(await page.locator('#list .program:visible').count(),0,name+' excluded from current search');
+   }
+   await q.fill('');
    await page.locator('#compare').click();
    assert.deepEqual(await page.locator('#picks .pick-tier select').evaluateAll(els=>els.map(el=>el.value)),['0','0']);
    await page.locator('#back').click();

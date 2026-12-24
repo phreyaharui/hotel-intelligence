@@ -30,6 +30,10 @@ Include luxury hotels and resorts, or individual hotels explicitly positioned as
 
 See the [17 December luxury openings review](audit/2026-12-17/luxury-openings.md).
 
+## Hotel membership collection
+
+Include active programmes with qualified accommodation earning (nights, room spend, or stay-related rewards), or concrete recurring member-only lodging benefits. A single tier or annual paid subscription may qualify. A cross-industry programme is eligible only if the official rules establish substantial hotel-specific earning, tier recognition, or recurring stay privileges; incidental partner promotions, general retail/dining points, fitness or social access alone, newsletter profiles and occasional offers do not qualify. Distinguish hotel-operated, lodging-specific booking platform, alliance and paid programmes; never describe a social club lounge as an executive hotel lounge. Check exact participating properties and dates, and do not extend temporary single-property schemes without official evidence. Archive rather than delete prior records and review evidence when a programme is excluded or publicly suspended; preserve the brand and alliance directory. See [2026-12-24 scope review](audit/2026-12-24/membership-scope.md).
+
 ## Evidence and maintenance
 Retain research notes and original sources; distinguish verified evidence from uncertainty. Preserve existing brand IDs, classifications and references. Do not add or delete hotel opening records solely to support a brand narrative. Separate data validation, public deployment, browser tests and visual review.
 

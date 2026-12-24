@@ -1,0 +1,275 @@
+{
+  "archivedOn": "2026-12-24",
+  "scope": "historical and non-comparable membership records",
+  "records": [
+    {
+      "reason": "封存：漢神百貨、漢來美食及漢來飯店共用一般消費點數，並非旅宿本身分級或固定合格住宿禮遇；個別漢來住房專案可積點不構成飯店會籍。",
+      "plan": {
+        "id": "hilai-hs",
+        "name": "HS 超集點（齊來卡）",
+        "owner": "漢齊科技｜國揚集團",
+        "groups": [
+          "LHI-GRP-00085"
+        ],
+        "brands": [
+          "漢來大飯店 Grand Hilai"
+        ],
+        "aliases": [
+          "H's vibe",
+          "HS超集點",
+          "齊來卡",
+          "漢來日月行館",
+          "漢神百貨"
+        ],
+        "period": "免費加入；非住宿房晚分級制",
+        "summary": "漢來大飯店、漢來美食與漢神百貨等特約商共同的消費點數計畫，不是獨立飯店菁英會籍。",
+        "tiers": [
+          {
+            "name": "會員",
+            "requirement": "年滿 15 歲且具中華民國國籍，免費註冊 App",
+            "earn": "單筆合格消費每 NT$10 得 0.03 點；可折抵或兌換優惠券",
+            "breakfast": "",
+            "lounge": "",
+            "upgrade": "",
+            "checkout": ""
+          }
+        ],
+        "booking": "各特約商適用範圍及優惠依公告；消費當下須出示會員條碼，未出示不受理補登。",
+        "renewal": "點數至消費次年年底到期。優惠券期限各異。",
+        "rooms": "沒有公開住宿多房菁英禮遇；合格點數可轉移給其他已驗證會員，最少 1 點，原效期不變。",
+        "notes": [
+          "台北漢來飯店有直接住宿專案公告可累齊來卡點數，仍應逐館及方案確認。",
+          "此為跨產業點數回饋；高雄「勁．漢來國際俱樂部」是另外設施／休閒付費會籍，不能視為此計畫等級。"
+        ],
+        "sources": [
+          {
+            "label": "會員及點數",
+            "url": "https://www.hsvibe.com/about"
+          },
+          {
+            "label": "官方常見問題",
+            "url": "https://www.hsvibe.com/FAQ"
+          },
+          {
+            "label": "台北漢來住宿累點例",
+            "url": "https://taipei.grand-hilai.com.tw/news-detail/CathKidstonxHilai-Winter-Garden/"
+          }
+        ],
+        "artwork": {
+          "title": "城市天際線的天空森林",
+          "story": "台北漢來以南港城市景觀、戶外天空森林禮堂及無邊際泳池形成新的住宿風景，卡面用高樓與樹梢描出城市中的度假空間。",
+          "urls": [
+            "https://taipei.grand-hilai.com.tw/"
+          ]
+        },
+        "kind": "集團會員",
+        "checked": "2026-12-23",
+        "featured": 0
+      },
+      "story": {
+        "id": "hilai-hs",
+        "caption": "跨產業 · 齊來卡",
+        "history": "漢齊科技將國揚集團旗下漢來大飯店、漢神百貨、漢來美食等事業的會員服務整合為 HS 超集點，藉由共通點數連結旅宿、餐飲與購物生活。",
+        "sources": [
+          {
+            "label": "HS 超集點官方計畫介紹",
+            "url": "https://www.hsvibe.com/about"
+          }
+        ],
+        "checked": "2026-12-23"
+      },
+      "lastReview": {
+        "state": "done",
+        "date": "2026-12-23",
+        "note": "",
+        "sources": [
+          "https://www.hsvibe.com/about",
+          "https://www.hsvibe.com/FAQ"
+        ],
+        "hash": "bd36e7751cd8a1de979e4330188b032db398e9be342b1952fe9bc946b031ed3c"
+      }
+    },
+    {
+      "reason": "封存：2023/5/1 暫停新會員註冊及住宿贈點；2023/7 公告仍明列暫停。歷史是住宿計畫，但未見恢復。既有儲值權益不推定結束。",
+      "plan": {
+        "id": "hotelday",
+        "name": "承億文旅會員",
+        "owner": "承億集團｜承億文旅",
+        "groups": [
+          "LHI-GRP-00080"
+        ],
+        "brands": [
+          "承億文旅",
+          "Hotelday+"
+        ],
+        "aliases": [
+          "承億會員",
+          "憨吉"
+        ],
+        "kind": "集團會員",
+        "period": "原會員制度 · 新註冊及累點暫停",
+        "summary": "2023/5/1 起官方暫停新會員註冊及住宿贈點，未查得重新開放公告。以下保留原會籍資料供既有會員參考。",
+        "tiers": [
+          {
+            "name": "一般會員",
+            "requirement": "原為年滿 20 歲免費註冊；目前未確認恢復新會員註冊",
+            "earn": "原為每 NT$100 得 1 點；2023/5/1 起暫停住宿贈點",
+            "breakfast": "",
+            "lounge": "",
+            "upgrade": "",
+            "checkout": ""
+          },
+          {
+            "name": "VIP 會員",
+            "requirement": "原為單筆儲值 NT$10,000；目前未確認可新辦 VIP",
+            "earn": "原為每 NT$100 得 1 點；2023/5/1 起暫停住宿贈點",
+            "breakfast": "",
+            "lounge": "",
+            "upgrade": "",
+            "checkout": ""
+          }
+        ],
+        "booking": "原累點限本人經官網、電話或現場訂房，但 2023/5/1 起暫停住宿贈點，目前未有恢復公告。",
+        "renewal": "2023/8/31 一般住房贈點已到期；官方當年公告 VIP 儲值點數不受此到期限制，個別餘額及適用館別請向飯店確認。",
+        "notes": [
+          "官方 2023 年會員條款及 7 月公告載明暫停註冊及累點。官網仍提供既有會員登入頁，但不是新註冊開放的證據。舊 FAQ 的回饋及活動條件不宜視為現行權益。",
+          "官方 2023 年公告：2023/9/1 起 VIP 儲值點數不適用桃城茶樣子；其他既有儲值、可兌換項目與優惠請先向各館確認。以上不適用高雄承億酒店。"
+        ],
+        "sources": [
+          {
+            "label": "官方會員問答",
+            "url": "https://hotelday.com.tw/%E6%9C%83%E5%93%A1qa/"
+          },
+          {
+            "label": "官方會員條款（暫停註冊／贈點）",
+            "url": "https://hotelday.com.tw/%E6%9C%83%E5%93%A1%E6%A2%9D%E6%AC%BE/"
+          },
+          {
+            "label": "2023 年 7 月會員公告",
+            "url": "https://hotelday.com.tw/202307notice/"
+          },
+          {
+            "label": "既有會員登入",
+            "url": "https://custmer.hotelday.com.tw/member/login.php"
+          }
+        ],
+        "checked": "2026-12-23",
+        "featured": 0,
+        "artwork": {
+          "title": "寄給明年的明信片",
+          "story": "承億文旅的夢獸憨吉會替旅客保管明信片，一年後再寄出。卡面留下郵票、波浪郵戳和幾行字跡，等一年後的自己收信。",
+          "urls": [
+            "https://hotelday.com.tw/%E5%A4%A2%E7%8D%B8%E6%86%A8%E5%90%89/"
+          ]
+        }
+      },
+      "story": {
+        "id": "hotelday",
+        "caption": "2023 · 公告暫停會員點數服務",
+        "history": "承億文旅原有夢想卡及 VIP 會員。因組織調整，官方自 2023 年 5 月 1 日暫停註冊及累點，並於同年 7 月提醒一般住房贈點須於 8 月 31 日前使用。既有 VIP 儲值點數不受該次到期影響。",
+        "sources": [
+          {
+            "label": "承億文旅官方會員條款",
+            "url": "https://hotelday.com.tw/%E6%9C%83%E5%93%A1%E6%A2%9D%E6%AC%BE/"
+          },
+          {
+            "label": "2023 年會員公告",
+            "url": "https://hotelday.com.tw/202307notice/"
+          }
+        ],
+        "checked": "2026-12-23"
+      },
+      "lastReview": {
+        "state": "issue",
+        "lastDone": "2026-12-23",
+        "date": "2026-12-23",
+        "note": "官方 2023/5/1 暫停註冊與住宿贈點；舊 FAQ 仍列舊制，未找到恢復公告。保留歷史會籍，現行新辦及回饋不作承諾。",
+        "sources": [
+          "https://hotelday.com.tw/%E6%9C%83%E5%93%A1%E6%A2%9D%E6%AC%BE/",
+          "https://hotelday.com.tw/202307notice/",
+          "https://custmer.hotelday.com.tw/member/login.php"
+        ],
+        "hash": "6e121bee3a744fbe0cdb015d8e2e322ceef2e29343b562acb0e46ba73b6a7c3a"
+      }
+    },
+    {
+      "reason": "封存：飯店聯盟的個人化賓客認可，個人偏好與住宿地內容、偶爾住宿優惠或活動邀請；未見房晚、房費回饋、固定分級或可比較住宿禮遇。保留品牌聯盟。",
+      "plan": {
+        "id": "relais",
+        "name": "Relais & Châteaux Guest Recognition",
+        "owner": "羅萊夏朵",
+        "groups": [],
+        "brands": [
+          "Relais & Châteaux",
+          "羅萊夏朵精品酒店與餐廳"
+        ],
+        "aliases": [
+          "Relais et Châteaux",
+          "Travel Book",
+          "羅萊夏朵賓客計畫"
+        ],
+        "kind": "聯盟會員",
+        "period": "依賓客檔案與訂房紀錄提供服務",
+        "summary": "登錄住宿及餐飲偏好，讓接待旅館提前準備。沒有按消費或晚數劃分的等級。",
+        "tiers": [
+          {
+            "name": "Guest",
+            "requirement": "登錄賓客資料",
+            "earn": "依偏好安排接待，無分級積點",
+            "breakfast": "",
+            "lounge": "",
+            "upgrade": "",
+            "checkout": ""
+          }
+        ],
+        "booking": "請將訂房連結至本人賓客檔案。代訂時可請接待旅館確認旅客姓名與需求，已連結的有效預訂可在 Travel Book 查看。",
+        "renewal": "沒有按年度計算的升等或保級門檻。再次入住前可更新喜好及飲食需求。",
+        "notes": [
+          "禮遇由旅館按旅客偏好和實際供應安排。早餐、升等或延退仍須看個別訂房內容。"
+        ],
+        "sources": [
+          {
+            "label": "住宿紀錄用途",
+            "url": "https://support.relaischateaux.com/hc/en-us/articles/360030191512-Is-my-stay-history-taken-into-account-by-Relais-Ch%C3%A2teaux"
+          },
+          {
+            "label": "賓客服務",
+            "url": "https://support.relaischateaux.com/hc/en-us/articles/360030517491-What-are-the-benefits-reserved-for-guests-who-have-subscribed-to-the-Relais-Ch%C3%A2teaux-Guest-Recognition-Programme"
+          }
+        ],
+        "checked": "2026-12-23",
+        "featured": 0,
+        "artwork": {
+          "title": "通往南法的八站",
+          "story": "1954 年，八家旅宿與餐飲業者沿巴黎通往尼斯的道路串起羅萊夏朵的起點。卡面用八枚金點標出沿途的停靠站。",
+          "urls": [
+            "https://70years.relaischateaux.com/en/our-history/"
+          ]
+        },
+        "alliance": "Relais & Châteaux"
+      },
+      "story": {
+        "id": "relais",
+        "caption": "2019 · 個人化賓客認可",
+        "history": "Relais & Châteaux 的官方會員說明於 2019 年已記載 Guest Recognition Programme：透過賓客自願提供的個人偏好資料，協助各自獨立的成員飯店給予更適切的個人化服務。",
+        "sources": [
+          {
+            "label": "Relais & Châteaux 官方說明",
+            "url": "https://support.relaischateaux.com/hc/en-us/articles/360030514991-What-is-the-Relais-Ch%C3%A2teaux-Guest-Recognition-Programme"
+          }
+        ],
+        "checked": "2026-12-23"
+      },
+      "lastReview": {
+        "state": "done",
+        "date": "2026-12-23",
+        "note": "",
+        "sources": [
+          "https://support.relaischateaux.com/hc/en-us/articles/360030191512-Is-my-stay-history-taken-into-account-by-Relais-Ch%C3%A2teaux",
+          "https://support.relaischateaux.com/hc/en-us/articles/360030517491-What-are-the-benefits-reserved-for-guests-who-have-subscribed-to-the-Relais-Ch%C3%A2teaux-Guest-Recognition-Programme"
+        ],
+        "hash": "d6af6f99d56973e54c21ce0459976d806b5429f88003eecc2ab0fea9e0bdde29"
+      }
+    }
+  ]
+}

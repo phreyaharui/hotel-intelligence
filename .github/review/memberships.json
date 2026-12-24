@@ -338,16 +338,6 @@
     ],
     "hash": "53a148ff689571445fed928de70c1905418bf2786198c442c38c5ec5a8dcb498"
   },
-  "relais": {
-    "state": "done",
-    "date": "2026-12-23",
-    "note": "",
-    "sources": [
-      "https://support.relaischateaux.com/hc/en-us/articles/360030191512-Is-my-stay-history-taken-into-account-by-Relais-Ch%C3%A2teaux",
-      "https://support.relaischateaux.com/hc/en-us/articles/360030517491-What-are-the-benefits-reserved-for-guests-who-have-subscribed-to-the-Relais-Ch%C3%A2teaux-Guest-Recognition-Programme"
-    ],
-    "hash": "d6af6f99d56973e54c21ce0459976d806b5429f88003eecc2ab0fea9e0bdde29"
-  },
   "monte-carlo": {
     "state": "done",
     "date": "2026-12-23",
@@ -383,18 +373,6 @@
     ],
     "hash": "9361f03ffbc4892b6f71757af92c9cf6e8e1c36b357500b29c3e6f2fe5605349"
   },
-  "hotelday": {
-    "state": "issue",
-    "lastDone": "2026-12-23",
-    "date": "2026-12-23",
-    "note": "官方 2023/5/1 暫停註冊與住宿贈點；舊 FAQ 仍列舊制，未找到恢復公告。保留歷史會籍，現行新辦及回饋不作承諾。",
-    "sources": [
-      "https://hotelday.com.tw/%E6%9C%83%E5%93%A1%E6%A2%9D%E6%AC%BE/",
-      "https://hotelday.com.tw/202307notice/",
-      "https://custmer.hotelday.com.tw/member/login.php"
-    ],
-    "hash": "6e121bee3a744fbe0cdb015d8e2e322ceef2e29343b562acb0e46ba73b6a7c3a"
-  },
   "tainan": {
     "state": "done",
     "date": "2026-12-23",
@@ -426,16 +404,6 @@
       "https://www.caesarpark.com.tw/member/VIP/"
     ],
     "hash": "ab0fb532b306ef7fefd3fe1d8af0b42cc670cef4b2eb7b8f933956c24370e442"
-  },
-  "hilai-hs": {
-    "state": "done",
-    "date": "2026-12-23",
-    "note": "",
-    "sources": [
-      "https://www.hsvibe.com/about",
-      "https://www.hsvibe.com/FAQ"
-    ],
-    "hash": "bd36e7751cd8a1de979e4330188b032db398e9be342b1952fe9bc946b031ed3c"
   },
   "rocco-forte-friends": {
     "state": "done",

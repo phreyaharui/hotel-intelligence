@@ -76,6 +76,13 @@ for(const story of stories){
     assert(text(source.label)&&url.protocol==='https:'&&!url.username&&!url.password&&!url.port,story.id+' heritage source');
   }
 }
+const archived=JSON.parse(read('audit/2026-12-24/membership-archive.json'));
+const reviewLedger=JSON.parse(read('.github/review/memberships.json'));
+for(const id of ['hilai-hs','hotelday','relais']){
+  assert(!ids.has(id)&&!storyIds.has(id)&&!Object.hasOwn(reviewLedger,id),id+' archived');
+  const record=archived.records.find(r=>r.plan.id===id);
+  assert(record&&text(record.reason)&&record.plan.tiers.length&&record.story?.id===id&&record.lastReview?.hash,id+' complete archive');
+}
 console.log({verifiedStories:storyIds.size,verifiedNaming:namingCount});
 for (const name of ['index.html','brands.html','memberships.html']) {
   const nav=read(name).match(/<nav[^>]*aria-label="主要導覽"[^>]*>(.*?)<\/nav>/s)?.[1]||'';
