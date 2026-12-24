@@ -381,9 +381,13 @@
       [
         "飯店正式會員轉型問答",
         "https://www.farglory-hotel.com.tw/download/2026M_QA/"
+      ],
+      [
+        "飯店直訂住房專案",
+        "https://booking.farglory-hotel.com.tw/Farglory/FG-H/Package/Query?tags=86ef2e92-120a-4110-bfc4-a0249d5f66b6"
       ]
     ],
-    "progress": "遠雄悅來大飯店加盟洲際酒店集團旗下的洲至奢選，預計 2027 年 1 月 1 日以新品牌迎賓。 自 2027 年 1 月 1 日導入 IHG 優悅會；原悅心會停止新增累點與會籍禮遇（金卡及白金卡 Club Lounge 一併停止），已取得有效點數／升等券／生日券仍依原期限使用；點數不轉換、會籍不自動轉移。",
+    "progress": "遠雄悅來大飯店加盟洲際酒店集團旗下的洲至奢選，預計 2027 年 1 月 1 日以新品牌迎賓；IHG 單館介紹明列 385 間客房。自 2027 年 1 月 1 日導入 IHG 優悅會；原悅心會停止新增累點與會籍禮遇（金卡及白金卡 Club Lounge 一併停止），已取得有效點數／升等券／生日券仍依原期限使用；點數不轉換、會籍不自動轉移。",
     "risk": "",
     "checked": "2026-12-24",
     "adminDivision1": "花蓮縣",
@@ -411,13 +415,12 @@
       "checked": "2026-12-24",
       "localName": "洲至奢選花蓮遠雄悅來酒店",
       "openingLabel": "品牌轉換",
-      "note": "飯店直訂的「山海尋秘」適用至 2027 年 1 月 31 日，「金羊報喜」春節專案適用於 2 月 4 至 10 日。IHG 接單日期待確認。12 月 24 日第三方實查 2027-01-01 至 2027-01-02，2 人 1 房，標準客房 TWD 9,240（總價含已知必付稅費）。僅當時房況，非開幕或未來保證。 2027 年 1 月 1 日起適用 IHG 優悅會新計畫，原悅心會停止新增累點、會籍禮遇及金卡／白金卡 Club Lounge；有效舊點數／券原效期內仍可用。無點數互轉或會籍自動轉移。",
+      "note": "IHG 官網已接受預訂，2027 年 1 月 2 至 3 日雙人入住查到豪華山景、海景等房型。另有 1 月 1 至 2 日第三方房價樣本。原飯店「山海尋秘」至 1 月 31 日，「金羊報喜」春節專案適用 2 月 4 至 10 日。",
       "channel": "飯店直訂",
-      "url": "https://booking.farglory-hotel.com.tw/Farglory/FG-H/Package/Query?tags=86ef2e92-120a-4110-bfc4-a0249d5f66b6",
-      "action": "飯店住房專案",
-      "stayNote": "依專案日期",
+      "url": "https://www.ihg.com/vignettecollection/hotels/tw/zh/hualien/hunbo/hoteldetail",
+      "action": "查詢 IHG 房價",
       "terms": "春節專案如需花蓮車站或機場接駁，請至少在入住前 3 天向飯店預約。",
-      "sampleStay": "2027-01-01"
+      "sampleStay": "2027-01-02"
     },
     "bookingStatus": "已開放訂房"
   },

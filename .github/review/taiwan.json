@@ -21,14 +21,16 @@
   },
   "b008d87dad62015c": {
     "state": "issue",
-    "date": "2026-12-24",
-    "due": "2027-01-05",
     "lastDone": "2026-12-22",
-    "note": "本輪核對第三方未來房晚；新品牌實際迎賓及首晚仍需驗證。",
+    "date": "2026-12-24",
+    "due": "2027-01-02",
+    "note": "官方確認 1/1 新品牌及悅心會轉型；IHG 實測 1/2–3 新品牌房價，實際迎賓日期尚待確認。",
     "sources": [
-      "https://www.booking.com/hotel/tw/vignette-collection-farglory-hotel-hualien.html"
+      "https://www.farglory-hotel.com.tw/news-detail/VC2027/",
+      "https://www.ihg.com/vignettecollection/hotels/tw/zh/hualien/hunbo/hoteldetail",
+      "https://www.farglory-hotel.com.tw/download/2026M_QA/"
     ],
-    "hash": "b9e73c8cefb428eb0723828046dbd8c5a6b1ad3b548c4c07ebaa6f25286ca758"
+    "hash": "9c1ae388f4e3b2499ec7179512d64a4d7dc2bb8e107cb6da09b1523a7169fb98"
   },
   "c3564aaf79591833": {
     "state": "issue",

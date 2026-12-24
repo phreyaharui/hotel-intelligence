@@ -82,7 +82,8 @@
       "scope": "official-specific",
       "livePrice": true,
       "id": "b008d87dad62015c",
-      "liveChannel": "third-party"
+      "liveChannel": "official-direct",
+      "alsoThirdParty": true
     },
     {
       "region": "taiwan",

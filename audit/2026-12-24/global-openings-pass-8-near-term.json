@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "scope": "本輪 2 成人 1 房；已核對實際入住／退房及相符單館房型。價格為當時總額，含來源有金額的非條件式稅費，非保證未來或實際開幕。",
+  "scope": "本輪 2 成人 1 房；已核對實際入住／退房及相符單館房型。價格為當時總額，含來源有金額的非條件式稅費，非保證未來或實際開幕。 同一館同時有官方與第三方樣本者，計數優先歸入官方直訂。",
   "newThirdPartySamples": [
     {
       "r": "taiwan",
@@ -606,9 +606,39 @@
   },
   "all2027": 276,
   "allActive": 628,
-  "actualLiveDirect": 6,
-  "actualLiveThirdParty": 26,
+  "actualLiveDirect": 7,
+  "actualLiveThirdParty": 25,
   "pending": 203,
   "open": 65,
-  "closed": 8
+  "closed": 8,
+  "newDirectSamples": [
+    {
+      "region": "taiwan",
+      "name": "Farglory Hotel Hualien, Vignette Collection",
+      "id": "b008d87dad62015c",
+      "source": "https://www.ihg.com/vignettecollection/hotels/tw/zh/hualien/hunbo/hoteldetail",
+      "stay": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "guests": 2,
+      "rooms": 1,
+      "categoriesFound": 12,
+      "currency": "TWD",
+      "rates": [
+        {
+          "room": "豪華房 1張超大床 山景",
+          "beforeMemberDiscount": 8230,
+          "memberRate": 7818
+        },
+        {
+          "room": "豪華房 1張超大床 海景",
+          "beforeMemberDiscount": 9327,
+          "memberRate": 8860
+        }
+      ],
+      "taxAndFeesIncluded": true,
+      "note": "實際 IHG 新品牌頁查價，官網接受預訂。1/1–2 第三方另有樣本，兩日期來源不混用；以更直接的來源計為直訂，避免同一館雙重計數。"
+    }
+  ]
 }
