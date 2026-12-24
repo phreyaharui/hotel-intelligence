@@ -22,6 +22,13 @@ assert(index.exact('漢來大飯店 Grand Hilai'),'Grand Hilai brand remains');
 assert(!index.plansFor(index.exact('漢來大飯店 Grand Hilai'),plans).some(p=>p.id==='hilai-hs'));
 assert(data.alliances.some(a=>a.name==='Relais & Châteaux'),'Relais & Châteaux alliance remains');
 assert(!plans.some(p=>['hilai-hs','hotelday','relais'].includes(p.id)));
+// CHECK group contains only the nine officially self-owned labels. The
+// membership's roster also includes licensed hotels, not owned brands.
+const checkGroup=data.groups.find(g=>g.id==='LHI-GRP-00097');
+assert.equal(checkGroup.brands.length,9);
+for(const b of checkGroup.brands)assert(index.plansFor(index.byId.get(b.id),plans).some(p=>p.id==='check-hotels'),b.name+' membership crosslink');
+assert(!checkGroup.brands.some(b=>/永豐棧|礁溪麒麟|泊途|拓程/.test(b.name)));
+assert(plans.find(p=>p.id==='check-hotels').brands.includes('礁溪麒麟'));
 assert.equal(index.exact('The Ritz-Carlton').id,'LHI-BRD-00066');
 assert.equal(index.exact('Emblems').id,'LHI-BRD-00027');
 assert.equal(index.exact('品牌待公布'),null);

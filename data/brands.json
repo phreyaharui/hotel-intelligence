@@ -16880,6 +16880,378 @@
       "aliases": [
         "Win Hotels"
       ]
+    },
+    {
+      "id": "LHI-GRP-00097",
+      "name": "CHECK Hospitality Management",
+      "zh": "雀客國際酒店",
+      "country": "台灣",
+      "countryCode": "TW",
+      "description": "雀客國際酒店於 2013 年從台北松江的首間旅館起步，隨後發展智能住宿、社群交流、親子及設計旅宿等多元品牌。集團同時經營自有品牌與授權營運飯店；永豐棧、礁溪麒麟等授權營運名稱並非自有品牌。官方會員制度適用台灣指定飯店，不包含海外館別。",
+      "source": "https://www.checkhotels.com/zh_tw/about/overview/",
+      "brands": [
+        {
+          "id": "LHI-BRD-00417",
+          "name": "雀客旅館 CHECK inn",
+          "tier": "生活風格旅館",
+          "category": "lifestyle",
+          "originalSegment": "生活風格旅館",
+          "description": "雀客旅館從台北松江據點起步，將城市住宿與旅客交流結合。品牌設計多功能的公共區域，讓住客可在抵達旅館後休憩、聊天或安排在地行程，旅宿風格重視便利性及社群體驗。",
+          "source": "https://www.checkhotels.com/zh_tw/business/",
+          "aliases": [
+            "雀客旅館",
+            "CHECK inn",
+            "CHECK Inn"
+          ],
+          "countryCode": "TW",
+          "country": "台灣",
+          "categorySource": "https://www.checkhotels.com/zh_tw/business/",
+          "categoryCheckedAt": "2026-12-24",
+          "marketPosition": "社群型生活風格旅館",
+          "accommodationType": "生活風格旅館、都市旅宿、共享空間",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.checkhotels.com/zh_tw/business/",
+          "positioningSupportingSources": [
+            "https://www.checkhotels.com/zh_tw/",
+            "https://www.checkhotels.com/zh_tw/about/overview/"
+          ],
+          "officialSegmentSource": "https://www.checkhotels.com/zh_tw/business/",
+          "officialSegmentCheckedAt": "2026-12-24",
+          "officialDevelopmentSegment": "生活風格旅館",
+          "officialDevelopmentSegmentSource": "https://www.checkhotels.com/zh_tw/business/"
+        },
+        {
+          "id": "LHI-BRD-00418",
+          "name": "雀客藏居 CHECK inn SELECT",
+          "tier": "休閒與體驗旅宿",
+          "category": "mixed",
+          "originalSegment": "休閒與體驗旅宿",
+          "description": "雀客藏居著重旅遊途中較為舒緩的住宿體驗，以感官感受、休息空間和度假情境建立品牌特色。據點包括都市與自然環境附近的旅宿，個別館的客房、休閒設施與正式星等須按各館核對。",
+          "source": "https://www.checkhotels.com/zh_tw/business/",
+          "aliases": [
+            "雀客藏居",
+            "CHECK inn SELECT"
+          ],
+          "countryCode": "TW",
+          "country": "台灣",
+          "categorySource": "https://www.checkhotels.com/zh_tw/business/",
+          "categoryCheckedAt": "2026-12-24",
+          "marketPosition": "休閒體驗型飯店",
+          "accommodationType": "休閒飯店、都市旅宿",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.checkhotels.com/zh_tw/business/",
+          "positioningSupportingSources": [
+            "https://www.checkhotels.com/zh_tw/",
+            "https://www.checkhotels.com/zh_tw/about/overview/"
+          ],
+          "officialSegmentSource": "https://www.checkhotels.com/zh_tw/business/",
+          "officialSegmentCheckedAt": "2026-12-24",
+          "officialDevelopmentSegment": "休閒與體驗旅宿",
+          "officialDevelopmentSegmentSource": "https://www.checkhotels.com/zh_tw/business/"
+        },
+        {
+          "id": "LHI-BRD-00419",
+          "name": "雀客快捷 CHECK inn Express",
+          "tier": "智慧機能旅館",
+          "category": "mixed",
+          "originalSegment": "智慧機能旅館",
+          "description": "雀客快捷將數位科技與住宿流程結合，依旅客快速抵達、入住和離開的需求規劃服務。品牌強調機能性與效率，兼顧休息空間的舒適及個別旅客的需求，不以完整五星服務設施作為通用承諾。",
+          "source": "https://www.checkhotels.com/zh_tw/business/",
+          "aliases": [
+            "雀客快捷",
+            "CHECK inn Express"
+          ],
+          "countryCode": "TW",
+          "country": "台灣",
+          "categorySource": "https://www.checkhotels.com/zh_tw/business/",
+          "categoryCheckedAt": "2026-12-24",
+          "marketPosition": "智慧與機能旅館",
+          "accommodationType": "精簡住宿、智慧旅宿",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.checkhotels.com/zh_tw/business/",
+          "positioningSupportingSources": [
+            "https://www.checkhotels.com/zh_tw/",
+            "https://www.checkhotels.com/zh_tw/about/overview/"
+          ],
+          "officialSegmentSource": "https://www.checkhotels.com/zh_tw/business/",
+          "officialSegmentCheckedAt": "2026-12-24",
+          "officialDevelopmentSegment": "智慧機能旅館",
+          "officialDevelopmentSegmentSource": "https://www.checkhotels.com/zh_tw/business/"
+        },
+        {
+          "id": "LHI-BRD-00420",
+          "name": "承攜行旅 GUIDE HOTEL",
+          "tier": "精簡機能旅宿",
+          "category": "economy",
+          "originalSegment": "精簡機能旅宿",
+          "description": "承攜行旅於二零二一年開幕，面向重視交通、住宿預算及基本舒適的商務或休閒旅客。品牌精簡非必要設備，保留便利的過夜機能，讓旅客安排工作的同時也能探索城市周邊景點。",
+          "source": "https://www.checkhotels.com/zh_tw/business/",
+          "aliases": [
+            "承攜行旅",
+            "GUIDE HOTEL"
+          ],
+          "countryCode": "TW",
+          "country": "台灣",
+          "categorySource": "https://www.checkhotels.com/zh_tw/business/",
+          "categoryCheckedAt": "2026-12-24",
+          "marketPosition": "Economy",
+          "accommodationType": "商務旅館、精簡住宿",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.checkhotels.com/zh_tw/business/",
+          "positioningSupportingSources": [
+            "https://www.checkhotels.com/zh_tw/",
+            "https://www.checkhotels.com/zh_tw/about/overview/"
+          ],
+          "officialSegmentSource": "https://www.checkhotels.com/zh_tw/business/",
+          "officialSegmentCheckedAt": "2026-12-24",
+          "officialDevelopmentSegment": "精簡機能旅宿",
+          "officialDevelopmentSegmentSource": "https://www.checkhotels.com/zh_tw/business/",
+          "editorialMarketTier": "Economy",
+          "editorialMarketEvidence": "官方強調預算、精簡設施及基本住宿，本站編輯為經濟型；並非獨立 STR 級距。"
+        },
+        {
+          "id": "LHI-BRD-00421",
+          "name": "雀客童媽吉",
+          "tier": "親子主題旅宿",
+          "category": "mixed",
+          "originalSegment": "親子主題旅宿",
+          "description": "童媽吉以家庭出遊為設計主軸，透過符合不同年齡兒童需求的遊戲和互動空間，提供親子可一起參與的住宿體驗。旅館將遊戲、休息及陪伴融入旅程，不將所有館別的遊樂設施視為固定一致。",
+          "source": "https://www.checkhotels.com/zh_tw/business/",
+          "aliases": [
+            "雀客童媽吉",
+            "雀客宜蘭童媽吉親子旅館",
+            "宜蘭雀客童媽吉親子旅館",
+            "童媽吉"
+          ],
+          "countryCode": "TW",
+          "country": "台灣",
+          "categorySource": "https://www.checkhotels.com/zh_tw/business/",
+          "categoryCheckedAt": "2026-12-24",
+          "marketPosition": "親子主題旅館",
+          "accommodationType": "親子主題旅館、家庭休閒",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.checkhotels.com/zh_tw/business/",
+          "positioningSupportingSources": [
+            "https://www.checkhotels.com/zh_tw/",
+            "https://www.checkhotels.com/zh_tw/about/overview/"
+          ],
+          "officialSegmentSource": "https://www.checkhotels.com/zh_tw/business/",
+          "officialSegmentCheckedAt": "2026-12-24",
+          "officialDevelopmentSegment": "親子主題旅宿",
+          "officialDevelopmentSegmentSource": "https://www.checkhotels.com/zh_tw/business/"
+        },
+        {
+          "id": "LHI-BRD-00422",
+          "name": "梧邸酒店 OOD by CHECK",
+          "tier": "永續設計旅宿",
+          "category": "lifestyle",
+          "originalSegment": "永續設計旅宿",
+          "description": "梧邸酒店以永續與慢旅行為核心，將材質、室內配置及植物元素融入住宿空間。品牌鼓勵旅客透過較從容的步調認識旅居地的日常生活，並在旅館設計中兼顧環境理念和個人休憩需求。",
+          "source": "https://www.checkhotels.com/zh_tw/business/",
+          "aliases": [
+            "梧邸酒店",
+            "OOD",
+            "OOD by CHECK"
+          ],
+          "countryCode": "TW",
+          "country": "台灣",
+          "categorySource": "https://www.checkhotels.com/zh_tw/business/",
+          "categoryCheckedAt": "2026-12-24",
+          "marketPosition": "永續設計生活風格旅館",
+          "accommodationType": "設計旅館、生活風格住宿",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.checkhotels.com/zh_tw/business/",
+          "positioningSupportingSources": [
+            "https://www.checkhotels.com/zh_tw/",
+            "https://www.checkhotels.com/zh_tw/about/overview/"
+          ],
+          "officialSegmentSource": "https://www.checkhotels.com/zh_tw/business/",
+          "officialSegmentCheckedAt": "2026-12-24",
+          "officialDevelopmentSegment": "永續設計旅宿",
+          "officialDevelopmentSegmentSource": "https://www.checkhotels.com/zh_tw/business/"
+        },
+        {
+          "id": "LHI-BRD-00423",
+          "name": "鵲絲旅店",
+          "tier": "自助旅宿",
+          "category": "mixed",
+          "originalSegment": "自助旅宿",
+          "description": "鵲絲旅店是集團較早導入智能服務的旅館之一，以自助入住與數位化操作縮短辦理住宿的流程。品牌希望旅客在快速完成入住手續的同時保有個人隱私，可依自己的時間安排城市旅程。",
+          "source": "https://www.checkhotels.com/zh_tw/business/",
+          "aliases": [
+            "鵲絲旅店"
+          ],
+          "countryCode": "TW",
+          "country": "台灣",
+          "categorySource": "https://www.checkhotels.com/zh_tw/business/",
+          "categoryCheckedAt": "2026-12-24",
+          "marketPosition": "自助科技旅館",
+          "accommodationType": "自助旅館、智慧住宿",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.checkhotels.com/zh_tw/business/",
+          "positioningSupportingSources": [
+            "https://www.checkhotels.com/zh_tw/",
+            "https://www.checkhotels.com/zh_tw/about/overview/"
+          ],
+          "officialSegmentSource": "https://www.checkhotels.com/zh_tw/business/",
+          "officialSegmentCheckedAt": "2026-12-24",
+          "officialDevelopmentSegment": "自助旅宿",
+          "officialDevelopmentSegmentSource": "https://www.checkhotels.com/zh_tw/business/"
+        },
+        {
+          "id": "LHI-BRD-00424",
+          "name": "夢樓旅店",
+          "tier": "經濟型設計旅館",
+          "category": "economy",
+          "originalSegment": "經濟型設計旅館",
+          "description": "夢樓旅店提供預算友善的住宿選擇，以清楚的空間配置、現代材質及金屬細節營造簡潔的室內風格。品牌在基本休息需求與設計感之間取得平衡，讓不同旅行預算的住客也可享受具辨識度的旅宿。",
+          "source": "https://www.checkhotels.com/zh_tw/business/",
+          "aliases": [
+            "夢樓旅店",
+            "夢樓"
+          ],
+          "countryCode": "TW",
+          "country": "台灣",
+          "categorySource": "https://www.checkhotels.com/zh_tw/business/",
+          "categoryCheckedAt": "2026-12-24",
+          "marketPosition": "Economy",
+          "accommodationType": "平價旅館、城市旅宿",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.checkhotels.com/zh_tw/business/",
+          "positioningSupportingSources": [
+            "https://www.checkhotels.com/zh_tw/",
+            "https://www.checkhotels.com/zh_tw/about/overview/"
+          ],
+          "officialSegmentSource": "https://www.checkhotels.com/zh_tw/business/",
+          "officialSegmentCheckedAt": "2026-12-24",
+          "officialDevelopmentSegment": "經濟型設計旅館",
+          "officialDevelopmentSegmentSource": "https://www.checkhotels.com/zh_tw/business/",
+          "editorialMarketTier": "Economy",
+          "editorialMarketEvidence": "官方明確提出平價住宿，本站編輯為經濟型；並非獨立 STR 級距。"
+        },
+        {
+          "id": "LHI-BRD-00425",
+          "name": "GetCha Hostel & Bistro",
+          "tier": "社交青年旅舍",
+          "category": "economy",
+          "originalSegment": "社交青年旅舍",
+          "description": "GetCha Hostel & Bistro 以背包客及旅人交流為主要定位，將青年旅舍的住宿機能和酒吧社交空間結合。旅客可在公共區遇見其他同行者，安排休息或探索城市，與一般提供完整客房服務的飯店有所不同。",
+          "source": "https://www.checkhotels.com/zh_tw/business/",
+          "aliases": [
+            "GetCha Hostel",
+            "GETCHA Hostel",
+            "GETCHA旅店"
+          ],
+          "countryCode": "TW",
+          "country": "台灣",
+          "categorySource": "https://www.checkhotels.com/zh_tw/business/",
+          "categoryCheckedAt": "2026-12-24",
+          "marketPosition": "Economy",
+          "accommodationType": "青年旅舍、社交旅宿",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.checkhotels.com/zh_tw/business/",
+          "positioningSupportingSources": [
+            "https://www.checkhotels.com/zh_tw/",
+            "https://www.checkhotels.com/zh_tw/about/overview/"
+          ],
+          "officialSegmentSource": "https://www.checkhotels.com/zh_tw/business/",
+          "officialSegmentCheckedAt": "2026-12-24",
+          "officialDevelopmentSegment": "社交青年旅舍",
+          "officialDevelopmentSegmentSource": "https://www.checkhotels.com/zh_tw/business/",
+          "editorialMarketTier": "Economy",
+          "editorialMarketEvidence": "官方明定背包客棧旅宿，本站編輯為經濟型；並非獨立 STR 級距。"
+        }
+      ],
+      "history": [
+        {
+          "year": 2013,
+          "type": "founding",
+          "description": "雀客國際酒店於 4 月 24 日成立，當年開設台北松江創始旅館。",
+          "source": "https://www.checkhotels.com/zh_tw/about/overview/"
+        },
+        {
+          "year": 2015,
+          "type": "brand_launch",
+          "description": "集團開設以智能住宿為主題的鵲絲旅店。",
+          "source": "https://www.checkhotels.com/zh_tw/about/overview/"
+        },
+        {
+          "year": 2017,
+          "type": "brand_launch",
+          "description": "夢樓旅店開幕，延續智能旅宿與平價設計方向。",
+          "source": "https://www.checkhotels.com/zh_tw/about/overview/"
+        },
+        {
+          "year": 2018,
+          "type": "brand_launch",
+          "description": "推出以旅客交流為特色的 GetCha 住宿品牌。",
+          "source": "https://www.checkhotels.com/zh_tw/about/overview/"
+        },
+        {
+          "year": 2021,
+          "type": "brand_launch",
+          "description": "承攜行旅開幕；同年與敦謙國際策略結盟。",
+          "source": "https://www.checkhotels.com/zh_tw/about/overview/"
+        },
+        {
+          "year": 2023,
+          "type": "expansion",
+          "description": "開始永豐棧及礁溪麒麟的試營運，並於九月推出 REELAX 會員平台。",
+          "source": "https://www.checkhotels.com/zh_tw/about/overview/"
+        },
+        {
+          "year": 2024,
+          "type": "brand_launch",
+          "description": "五月發布 MAGI LAND 童媽吉樂園品牌。",
+          "source": "https://www.checkhotels.com/zh_tw/about/overview/"
+        },
+        {
+          "year": 2025,
+          "type": "expansion",
+          "description": "集團於菲律賓蘇比克灣開設首家度假型酒店，同年推出台北內湖雀客藏居。",
+          "source": "https://www.checkhotels.com/zh_tw/about/overview/"
+        },
+        {
+          "year": 2026,
+          "type": "integration",
+          "description": "三月九日起啟用新版會員制度，依合格住宿晚數計算會員級別；海外館不在適用範圍。",
+          "source": "https://www.checkhotels.com/zh_tw/media/branding/membership-update-2026/"
+        }
+      ],
+      "aliases": [
+        "CHECK Hotels",
+        "CHECK Hotels Group",
+        "雀客國際酒店股份有限公司",
+        "雀客國際",
+        "雀客集團"
+      ]
     }
   ],
   "alliances": [
@@ -16959,5 +17331,5 @@
       "country": "創立國家待確認"
     }
   ],
-  "heritageUpdated": "2026-12-21"
+  "heritageUpdated": "2026-12-24"
 }

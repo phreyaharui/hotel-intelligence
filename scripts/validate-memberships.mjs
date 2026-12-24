@@ -83,6 +83,13 @@ for(const id of ['hilai-hs','hotelday','relais']){
   const record=archived.records.find(r=>r.plan.id===id);
   assert(record&&text(record.reason)&&record.plan.tiers.length&&record.story?.id===id&&record.lastReview?.hash,id+' complete archive');
 }
+const check=plans.find(p=>p.id==='check-hotels');
+assert.equal(check.tiers.length,5);
+assert.deepEqual(check.tiers.map(t=>t.requirement),['免費加入','3 晚','5 晚','10 晚','20 晚']);
+assert.deepEqual(check.tiers.map(t=>t.name),['普卡','銀卡','金卡','白金卡','鑽石卡']);
+assert(check.tiers.every(t=>!t.breakfast&&!t.lounge&&!t.upgrade));
+assert(check.renewal.includes('2027/2/28')&&check.renewal.includes('2028/2/29'));
+assert(storyIds.has('check-hotels'));
 console.log({verifiedStories:storyIds.size,verifiedNaming:namingCount});
 for (const name of ['index.html','brands.html','memberships.html']) {
   const nav=read(name).match(/<nav[^>]*aria-label="主要導覽"[^>]*>(.*?)<\/nav>/s)?.[1]||'';

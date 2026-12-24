@@ -591,3 +591,7 @@ body:has(.hotel-dialog[open]){overflow:hidden}
 
 .hotel-dialog-content .hotel-history,.split-expanded .hotel-history{margin:.9rem 0}
 .hotel-history summary:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+
+/* Noto Sans CJK TC 2.004: supplemental glyphs for verified lodging data. */
+@font-face{font-family:"Hotel TC";src:url("fonts/hotel-tc-400-extra-check-20261224.woff2") format("woff2");font-weight:400 500;font-style:normal;font-display:swap;unicode-range:U+50B5,U+5211,U+5371,U+55E8,U+584A,U+5ABD,U+5B95,U+5D0D,U+5E62,U+5FD8,U+614E,U+62D2,U+6316,U+640D,U+64A4,U+66D9,U+68A7,U+68E7,U+6DEE,U+70F9,U+75AB,U+7834,U+79C0,U+7A81,U+7BC7,U+7D19,U+7DE9,U+804A,U+83F1,U+8A1F,U+8A34,U+8A93,U+8B19,U+8CB8,U+9055,U+9075,U+909B,U+966A,U+98B6,U+98EA,U+9B25,U+9E92,U+9E9F}
+@font-face{font-family:"Hotel TC";src:url("fonts/hotel-tc-700-extra-check-20261224.woff2") format("woff2");font-weight:600 900;font-style:normal;font-display:swap;unicode-range:U+50B5,U+5211,U+5371,U+55E8,U+584A,U+5ABD,U+5B95,U+5D0D,U+5E62,U+5FD8,U+614E,U+62D2,U+6316,U+640D,U+64A4,U+66D9,U+68A7,U+68E7,U+6DEE,U+70F9,U+75AB,U+7834,U+79C0,U+7A81,U+7BC7,U+7D19,U+7DE9,U+804A,U+83F1,U+8A1F,U+8A34,U+8A93,U+8B19,U+8CB8,U+9055,U+9075,U+909B,U+966A,U+98B6,U+98EA,U+9B25,U+9E92,U+9E9F}

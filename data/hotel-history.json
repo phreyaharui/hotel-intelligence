@@ -319,7 +319,7 @@
     ]
   },
   "HUALUXE Taipei": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "events": [
       {
         "date": "2026-06-05",
@@ -330,9 +330,16 @@
       {
         "date": null,
         "type": "現行開幕目標",
-        "summary": "品牌官網目前列 2027 年第一季；未標示修訂公告日。",
-        "source": "https://www.ihg.com/hualuxe/hotels/gb/en/taipei/tpetc/hoteldetail",
-        "observed": "2026-12-23"
+        "summary": "此前單館頁列 2027 年第一季；現頁未再顯示確切季別。福容 2026 年 10 月旅展條件仍列 2027 年試營運。",
+        "source": "https://www.fullon-hotels.com.tw/tw/news-detail/5402/",
+        "observed": "2026-12-24"
+      },
+      {
+        "date": null,
+        "type": "目前資訊",
+        "summary": "IHG 已列中文館名台北福容華邑酒店與大同區承德路三段255號，但單館頁未證明已營運或有可售客房。",
+        "source": "https://www.ihg.com/hualuxe/hotels/tw/zh/taipei/tpetc/hoteldetail",
+        "observed": "2026-12-24"
       }
     ]
   },

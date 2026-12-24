@@ -11,15 +11,15 @@
     "hash": "d9aee0e62844624da539c485a7447773918b8cead6b53d16fca5091baa67ec15"
   },
   "78bef9701ad811c9": {
-    "state": "done",
-    "date": "2026-12-22",
-    "note": "四季預告夏季開幕，含早優惠明列2027年6月11日至2028年3月11日適用。",
+    "state": "issue",
+    "lastDone": "2026-12-22",
+    "date": "2026-12-24",
+    "due": "2027-01-04",
+    "note": "官方開幕專案指定入住期間仍列 2027-06-11 至 2028-03-11；未逐日重測實際房價與可售房晚，保留既有訂房查核日。",
     "sources": [
-      "https://press.fourseasons.com/gstaad/hotel-news/2026/the-park-gstaad-general-manager-reto-moser/",
-      "https://www.fourseasons.com/gstaad/offers/discover-gstaad-15-off/",
-      "https://www.fourseasons.com/gstaad/offers/bed-and-breakfast/"
+      "https://www.fourseasons.com/gstaad/offers/discover-gstaad-15-off/"
     ],
-    "hash": "09c21e5d3420431a0b682cd18796a353344947bba9b25638512435df43d17619"
+    "hash": "9697fba2cd2212812bf6e9209d17f3f156178e9baa0fc4733938b4d22023bbb8"
   },
   "af54999d379201dc": {
     "state": "done",
