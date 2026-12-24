@@ -294,7 +294,7 @@
       "https://www.marriott.com/en-us/destinations/united-states/michigan/detroit/new-hotels.mi",
       "https://www.marriott.com/en-us/hotels/dtwjd-jw-marriott-detroit-water-square/overview/"
     ],
-    "hash": "2a9b7e4dc22335247af696ade808d1eeb74945f239053ee39655a72507efd8ef"
+    "hash": "03bfebd8caf5e308a15e739520f890fa22f8068ba553c5b6fdcd0447c82e9f3c"
   },
   "292b2036e052fcdf": {
     "state": "done",
@@ -1201,11 +1201,11 @@
     "state": "issue",
     "date": "2026-12-24",
     "due": "2027-01-05",
-    "note": "單館官網預告 2027 年初開幕，83 間客房套房；LHW 原列 2026/27 冬季。業主連續性尚未確認。",
+    "note": "本輪核對第三方未來房晚；新品牌實際迎賓及首晚仍需驗證。",
     "sources": [
-      "https://elyseehotel.com/"
+      "https://www.booking.com/hotel/us/elysee.html"
     ],
-    "hash": "02f9862b5bb157787cc383c02d683af36e8656734b522c49dd874ac30626a1ea"
+    "hash": "76d6b9baadeb021c26a8cbf9d384534c52a9073c721e3ced24ceff19f7deefa4"
   },
   "ffc9c062b66bfc40": {
     "state": "issue",

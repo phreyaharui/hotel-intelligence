@@ -22,15 +22,13 @@
     "hash": "9697fba2cd2212812bf6e9209d17f3f156178e9baa0fc4733938b4d22023bbb8"
   },
   "af54999d379201dc": {
-    "state": "issue",
+    "state": "done",
     "date": "2026-12-24",
-    "due": "2027-01-05",
-    "note": "本輪核對開幕資料，未重新實測房價。希爾頓公告114個住宿單位（客房、套房及住宅合計）。保留既有查價日期。",
+    "note": "12 月 24 日第三方實查 2027-03-01 至 2027-03-02，2 人 1 房，Grand Superior King Mansard Room GBP 950（來源未另列稅費）。僅當時房況，非開幕或未來保證。",
     "sources": [
-      "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027"
+      "https://www.booking.com/hotel/gb/waldorf-astoria-london-admiralty-arch.html"
     ],
-    "hash": "035892bf2dc8734d958e87549c3176b610c9656729c42e8f2232d7093ca7cff7",
-    "lastDone": "2026-12-22"
+    "hash": "991570d199ab0f5fa51f0d562b840c497392f6eefc84a6287c4266987cecfa3c"
   },
   "2cb56eb0a6919145": {
     "state": "done",
@@ -207,14 +205,12 @@
   },
   "89b71469e55cf0fc": {
     "state": "done",
-    "date": "2026-12-22",
-    "note": "聯盟列3月，莊園官網設套房預訂及住宿搭配餐廳的限制，當地公告稱3月1日起接待。",
+    "date": "2026-12-24",
+    "note": "12 月 24 日第三方實查 2027-03-02 至 2027-03-03，2 人 1 房，Zilverlinde Suite EUR 332.93（總價含已知必付稅費）。僅當時房況，非開幕或未來保證。",
     "sources": [
-      "https://www.relaischateaux.com/us/about/press-room/relais-and-chateaux-welcomes-16-new-members/",
-      "https://wielewaal.com/boutique-hotel",
-      "https://www.bcbgmagazine.nl/restaurant/restaurant/24062/exclusief-jan-sobecki-onthult-drie-gastronomische-concepten-in-landhuis-de-wielewaal"
+      "https://www.booking.com/hotel/nl/landhuis-de-wielewaal.html"
     ],
-    "hash": "866c3c40062dc2aba11ad169820f94f82b8834482df422704c3c5a9a93c83f1f"
+    "hash": "4bd0097971e6d68372db5fb4e3bd606d508335e75f9a24d5fcd234a7dfdbf7c8"
   },
   "9cd6f5dd33cf1d68": {
     "state": "issue",
@@ -458,15 +454,12 @@
   },
   "6e9fa52fb36076a8": {
     "state": "done",
-    "date": "2026-12-22",
-    "note": "集團早期新聞稿列55間，現行飯店首頁及客房頁兩處均列50間。官方已開放2027年4月起住宿預訂。",
+    "date": "2026-12-24",
+    "note": "12 月 24 日第三方實查 2027-04-28 至 2027-04-29，2 人 1 房，高級客房 EUR 881.3（總價含已知必付稅費）。僅當時房況，非開幕或未來保證。",
     "sources": [
-      "https://www.evokcollection.com/press/nolinski-golfe-de-saint-tropez-to-open-in-gassin-in-april-2027/",
-      "https://www.evokcollection.com/nolinski-golfe-de-saint-tropez/",
-      "https://www.linkedin.com/posts/evokcollection_evokcollection-nolinski-sainttropez-activity-7491055567520661504-EcPV",
-      "https://www.evokcollection.com/nolinski-golfe-de-saint-tropez/rooms-suites/"
+      "https://www.booking.com/hotel/fr/nolinski-golfe-de-saint-tropez-evok-collection.html"
     ],
-    "hash": "d6246350470b937e1b8f825a6e5c45dc24b3e5db130229bd6e6ccdff9305afa3"
+    "hash": "3f6c9d0b92204b00f3b162173e68e463914b94ab7d8651b4edc45f0856844b8e"
   },
   "6ec428d5ad160fcd": {
     "state": "issue",
@@ -578,14 +571,13 @@
     "hash": "e20c5252b480cdaae3ea8ffc9d98e5e67e6e30db67b001c458035001f5077257"
   },
   "a06ddc3a1f36965e": {
-    "state": "issue",
-    "date": "2026-12-22",
-    "due": "2026-12-29",
-    "note": "雅高單館頁列年初及412間客房，第三方6月初房型與房價尚未重現。",
+    "state": "done",
+    "date": "2026-12-24",
+    "note": "12 月 24 日第三方實查 2027-06-01 至 2027-06-02，2 人 1 房，高級雙床房 EUR 345（總價含已知必付稅費）。僅當時房況，非開幕或未來保證。",
     "sources": [
-      "https://all.accor.com/hotel/B7B8/index.en.shtml"
+      "https://www.booking.com/hotel/ie/sofitel-dublin-airport.html"
     ],
-    "hash": "aecf19668ab20d1c974d5c131641f66d048413b42950bc784532c75127b71ab5"
+    "hash": "aea7f7e4c067e01f61047f7a15ba805c8e26c7e94fb4692246d9ff1d1de2c9c4"
   },
   "77f00aae9b7d807a": {
     "state": "issue",
@@ -675,14 +667,13 @@
     "hash": "d3830365b5394ce3539a291678beccdb42424d7ee03cb8f698a9569de60f5ca4"
   },
   "34eef8ba2773a6a4": {
-    "state": "issue",
+    "state": "done",
     "date": "2026-12-24",
-    "due": "2027-01-05",
-    "note": "官方開幕或訂房資料分項核對；現行標示依來源，未取得特定日期實際房價，待續查。",
+    "note": "12 月 24 日第三方實查 2027-07-01 至 2027-07-02，2 人 1 房，特大雙人床客房 EUR 878.45（總價含已知必付稅費）。僅當時房況，非開幕或未來保證。",
     "sources": [
-      "https://www.hilton.com/en/hotels/jmksphi-hilton-mykonos-beach-resort-and-spa/"
+      "https://www.booking.com/hotel/gr/hilton-mykonos-beach-resort-spa.html"
     ],
-    "hash": "b2f3677583ed30cc0386cc1f2926edcb504f270183272f052c7637c8aecba89a"
+    "hash": "e39558684739ccce5b4b1175fffb302bab3bccb028efe99e755da76a82cb60b8"
   },
   "b749037e8b921d8a": {
     "state": "issue",

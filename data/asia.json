@@ -1906,25 +1906,30 @@
       [
         "萬豪峇里島開幕時程",
         "https://www.marriott.com/en-us/destinations/indonesia/bali/new-hotels.mi"
+      ],
+      [
+        "第三方房價樣本",
+        "https://www.booking.com/hotel/id/karv-a-luxury-collection-resort-spa-jimbaran.html"
       ]
     ],
     "progress": "萬豪預告金巴蘭 KARV 於 2027 年 3 月迎賓，規劃 39 間客房與套房及 25 棟別墅。",
     "risk": "",
     "checked": "2026-12-22",
     "adminDivision1": "峇里省",
-    "bookingStatus": "已開放訂房 · 開幕專案",
+    "bookingStatus": "已開放訂房",
     "booking": {
       "status": "open",
-      "checked": "2026-12-22",
+      "checked": "2026-12-24",
       "localName": "峇里島金巴蘭 KARV 豪華精選度假村",
       "openingLabel": "預計開幕",
-      "note": "Be Among The First 須連住至少 2 晚，含每日雙人早餐及一次雙人午餐。預訂時請確認優惠代碼 ES7。",
+      "note": "Be Among The First 須連住至少 2 晚，含每日雙人早餐及一次雙人午餐。預訂時請確認優惠代碼 ES7。12 月 24 日第三方實查 2027-04-15 至 2027-04-17，2 人 1 房，Kaja Studio with Two Double Beds and Ocean View IDR 23,716,000（總價含已知必付稅費）。僅當時房況，非開幕或未來保證。",
       "url": "https://www.marriott.com/offers/be-among-the-first-off-250468/dpsjl-karv-a-luxury-collection-resort-and-spa-jimbaran",
       "action": "查看萬豪專案",
       "channel": "開幕專案",
       "firstStay": "2027-03-01",
       "stayThrough": "2027-05-21",
-      "minNights": 2
+      "minNights": 2,
+      "sampleStay": "2027-04-15"
     },
     "searchAliases": [
       "峇里島金巴蘭 KARV 豪華精選度假村",
@@ -3085,6 +3090,10 @@
       [
         "連住套裝與取消政策",
         "https://www.thelindhotels.com/offer-location/coron/the-lind-coron-bundle/"
+      ],
+      [
+        "第三方房價樣本",
+        "https://www.booking.com/hotel/ph/the-lind-coron.html"
       ]
     ],
     "checked": "2026-12-22",
@@ -3106,19 +3115,20 @@
       "source": "https://www.thelindhotels.com/coron/",
       "checked": "2026-12-17"
     },
-    "bookingStatus": "已開放訂房 · 開幕專案",
+    "bookingStatus": "已開放訂房",
     "booking": {
       "status": "open",
-      "checked": "2026-12-22",
+      "checked": "2026-12-24",
       "localName": "科隆島 The Lind 度假村",
       "openingLabel": "試營運",
-      "note": "試營運期間部分設施可能受限。官網的取消期限有兩種說法，請在付款前確認所選房價的條款。",
+      "note": "試營運期間部分設施可能受限。官網的取消期限有兩種說法，請在付款前確認所選房價的條款。12 月 24 日第三方實查 2027-01-15 至 2027-01-16，2 人 1 房，Sea Room King PHP 17,904.74（總價含已知必付稅費）。僅當時房況，非開幕或未來保證。",
       "url": "https://www.thelindhotels.com/offer-location/coron/the-lind-coron-exclusive-launch-offer/",
       "action": "查看試營運專案",
       "channel": "開幕專案",
       "firstStay": "2027-01-15",
       "stayThrough": "2027-12-31",
-      "terms": "開幕專案含每日早餐及布桑加機場來回接送，環境費與碼頭費另計。優惠說明寫訂房後 24 小時內可取消，取消政策欄則寫入住前 21 天。另有 3、5、7 晚套裝，該方案的取消政策列為不可退款、不可改期。"
+      "terms": "開幕專案含每日早餐及布桑加機場來回接送，環境費與碼頭費另計。優惠說明寫訂房後 24 小時內可取消，取消政策欄則寫入住前 21 天。另有 3、5、7 晚套裝，該方案的取消政策列為不可退款、不可改期。",
+      "sampleStay": "2027-01-15"
     }
   },
   {
@@ -3479,6 +3489,10 @@
       [
         "Bali Awakens 優惠及付款條件",
         "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/indonesia/bali/offers/bali-awakens/"
+      ],
+      [
+        "第三方房價樣本",
+        "https://www.booking.com/hotel/id/six-senses-uluwatu.html"
       ]
     ],
     "progress": "度假村自 2026 年 2 月 1 日起閉館翻修，六善預計於 2027 年初在烏魯瓦圖重新迎賓。",
@@ -3491,13 +3505,13 @@
       "source": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/indonesia",
       "checked": "2026-12-22"
     },
-    "bookingStatus": "已開放訂房 · 開幕專案",
+    "bookingStatus": "已開放訂房",
     "booking": {
       "status": "open",
-      "checked": "2026-12-22",
+      "checked": "2026-12-24",
       "localName": "峇里島烏魯瓦圖六善度假村",
       "openingLabel": "預計重開",
-      "note": "Bali Awakens 須連住至少 2 晚，適用至 5 月 31 日。2 月 14 至 16 日可查到房價，重開首晚仍待確認。",
+      "note": "Bali Awakens 須連住至少 2 晚，適用至 5 月 31 日。2 月 14 至 16 日可查到房價，重開首晚仍待確認。12 月 24 日第三方實查 2027-02-14 至 2027-02-16，2 人 1 房，海景天空套房 IDR 38,471,994（總價含已知必付稅費）。僅當時房況，非開幕或未來保證。",
       "url": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/indonesia/bali/offers/bali-awakens/",
       "action": "查看六善專案",
       "channel": "開幕專案",

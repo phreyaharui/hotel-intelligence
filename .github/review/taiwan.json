@@ -20,14 +20,15 @@
     "hash": "5986ec5f99f69f422aadfac2554287080dec45b4b9ea27562bddf4822728c830"
   },
   "b008d87dad62015c": {
-    "state": "done",
-    "date": "2026-12-22",
-    "note": "館方確認元旦以新品牌迎賓，飯店直訂含 1 月及 2 月 4 至 10 日春節專案。",
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "lastDone": "2026-12-22",
+    "note": "本輪核對第三方未來房晚；新品牌實際迎賓及首晚仍需驗證。",
     "sources": [
-      "https://www.farglory-hotel.com.tw/news-detail/VC2027/",
-      "https://www.farglory-hotel.com.tw/news-detail/2027CNY/"
+      "https://www.booking.com/hotel/tw/vignette-collection-farglory-hotel-hualien.html"
     ],
-    "hash": "ee442f8bd0162c6b051a1f0c62c678e5cf085ab2e1374472ab54129a16af9c23"
+    "hash": "b9e73c8cefb428eb0723828046dbd8c5a6b1ad3b548c4c07ebaa6f25286ca758"
   },
   "c3564aaf79591833": {
     "state": "issue",

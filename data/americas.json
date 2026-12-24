@@ -2385,10 +2385,10 @@
     "adminDivision1": "密西根州",
     "booking": {
       "status": "open",
-      "checked": "2026-12-22",
+      "checked": "2026-12-24",
       "localName": "底特律水廣場 JW 萬豪酒店",
       "openingLabel": "預計開幕",
-      "note": "萬豪預告 3 月開幕。透過第三方可查到 5 月 2 至 4 日雙人入住的市景房與河景房，首個可訂日期仍待確認。",
+      "note": "萬豪預告 3 月開幕。透過第三方可查到 5 月 2 至 4 日雙人入住的市景房與河景房，首個可訂日期仍待確認。12 月 24 日第三方實查 2027-05-02 至 2027-05-03，2 人 1 房，特大雙人床房 USD 495.77（總價含已知必付稅費）。僅當時房況，非開幕或未來保證。",
       "url": "https://www.booking.com/hotel/us/jw-marriott-detroit-water-square.html",
       "action": "查詢第三方房價",
       "channel": "第三方",
@@ -5007,11 +5007,15 @@
     "official": true,
     "adminDivision1": "紐約州",
     "profile": "紐約曼哈頓東 54 街的歷史精品飯店整修重開；Leading Hotels of the World 列入奢華獨立飯店新開幕名錄。",
-    "progress": "單館官網預告 2027 年初開幕，83 間客房套房；LHW 原列 2026/27 冬季。業主連續性尚未確認。",
+    "progress": "單館官網預告 2027 年初開幕，83 間客房套房；LHW 原列 2026/27 冬季。業主連續性尚未確認。 本輪第三方查得新整修館實際可訂房型；尚未證實首位住客。",
     "links": [
       [
         "品牌／業主公告",
         "https://www.lhw.com/get-inspired/new-hotels/opening-soon"
+      ],
+      [
+        "第三方房價樣本",
+        "https://www.booking.com/hotel/us/elysee.html"
       ]
     ],
     "checked": "2026-12-24",
@@ -5031,15 +5035,17 @@
       ]
     },
     "booking": {
-      "status": "pending",
+      "status": "open",
       "checked": "2026-12-24",
       "localName": "Elysée New York",
       "openingLabel": "預計開幕",
-      "note": "本輪已核對正式開幕來源；尚未取得實際可售日期及房價。",
-      "url": "https://elyseehotel.com/",
-      "action": "查看官方開幕資訊"
+      "note": "本輪已核對正式開幕來源；尚未取得實際可售日期及房價。12 月 24 日第三方實查 2027-03-01 至 2027-03-02，2 人 1 房，大號床間 USD 989.78（總價含已知必付稅費）。僅當時房況，非開幕或未來保證。",
+      "url": "https://www.booking.com/hotel/us/elysee.html",
+      "action": "查詢第三方房價",
+      "sampleStay": "2027-03-01",
+      "channel": "第三方"
     },
-    "bookingStatus": "訂房狀態待確認"
+    "bookingStatus": "已開放訂房"
   },
   {
     "row": [

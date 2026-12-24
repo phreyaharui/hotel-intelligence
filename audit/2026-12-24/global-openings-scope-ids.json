@@ -80,8 +80,9 @@
       "region": "taiwan",
       "name": "Farglory Hotel Hualien, Vignette Collection",
       "scope": "official-specific",
-      "livePrice": false,
-      "id": "b008d87dad62015c"
+      "livePrice": true,
+      "id": "b008d87dad62015c",
+      "liveChannel": "third-party"
     },
     {
       "region": "taiwan",
@@ -525,15 +526,17 @@
       "region": "asia",
       "name": "The Lind Coron",
       "scope": "official-specific",
-      "livePrice": false,
-      "id": "c40decd5aab55d49"
+      "livePrice": true,
+      "id": "c40decd5aab55d49",
+      "liveChannel": "third-party"
     },
     {
       "region": "asia",
       "name": "Six Senses Bali",
       "scope": "official-specific",
-      "livePrice": false,
-      "id": "fce48a183801d33f"
+      "livePrice": true,
+      "id": "fce48a183801d33f",
+      "liveChannel": "third-party"
     },
     {
       "region": "asia",
@@ -1307,8 +1310,9 @@
       "region": "asia",
       "name": "KARV, a Luxury Collection Resort & Spa Jimbaran, Bali",
       "scope": "official-specific",
-      "livePrice": false,
-      "id": "7ff08e8609681878"
+      "livePrice": true,
+      "id": "7ff08e8609681878",
+      "liveChannel": "third-party"
     },
     {
       "region": "asia",
@@ -1609,9 +1613,10 @@
       "region": "europe",
       "name": "Waldorf Astoria London – Admiralty Arch",
       "scope": "official-specific",
-      "livePrice": false,
+      "livePrice": true,
       "id": "af54999d379201dc",
-      "source": "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027"
+      "source": "https://stories.hilton.com/apac/releases/new-hilton-openings-in-2027",
+      "liveChannel": "third-party"
     },
     {
       "region": "europe",
@@ -1826,9 +1831,10 @@
       "region": "europe",
       "name": "Landhuis de Wielewaal",
       "scope": "official-specific",
-      "livePrice": false,
+      "livePrice": true,
       "id": "89b71469e55cf0fc",
-      "source": "https://www.relaischateaux.com/us/about/press-room/relais-and-chateaux-welcomes-16-new-members/"
+      "source": "https://www.relaischateaux.com/us/about/press-room/relais-and-chateaux-welcomes-16-new-members/",
+      "liveChannel": "third-party"
     },
     {
       "region": "europe",
@@ -2239,9 +2245,10 @@
       "region": "europe",
       "name": "Nolinski Golfe de Saint-Tropez",
       "scope": "official-specific",
-      "livePrice": false,
+      "livePrice": true,
       "id": "6e9fa52fb36076a8",
-      "source": "https://www.evokcollection.com/nolinski-golfe-de-saint-tropez/rooms-suites/"
+      "source": "https://www.evokcollection.com/nolinski-golfe-de-saint-tropez/rooms-suites/",
+      "liveChannel": "third-party"
     },
     {
       "region": "europe",
@@ -2439,9 +2446,10 @@
       "region": "europe",
       "name": "Sofitel Dublin Airport",
       "scope": "official-specific",
-      "livePrice": false,
+      "livePrice": true,
       "id": "a06ddc3a1f36965e",
-      "source": "https://all.accor.com/hotel/B7B8/index.en.shtml"
+      "source": "https://all.accor.com/hotel/B7B8/index.en.shtml",
+      "liveChannel": "third-party"
     },
     {
       "region": "europe",
@@ -2575,9 +2583,10 @@
       "region": "europe",
       "name": "Hilton Mykonos Beach Resort & Spa",
       "scope": "official-specific",
-      "livePrice": false,
+      "livePrice": true,
       "id": "34eef8ba2773a6a4",
-      "source": "https://www.hilton.com/en/hotels/jmksphi-hilton-mykonos-beach-resort-and-spa/"
+      "source": "https://www.hilton.com/en/hotels/jmksphi-hilton-mykonos-beach-resort-and-spa/",
+      "liveChannel": "third-party"
     },
     {
       "region": "europe",
@@ -3034,7 +3043,8 @@
       "id": "9935fa382dfae33e",
       "scope": "official-specific",
       "source": "https://www.marriott.com/en-us/destinations/united-states/michigan/detroit/new-hotels.mi",
-      "livePrice": false
+      "livePrice": true,
+      "liveChannel": "third-party"
     },
     {
       "region": "americas",
@@ -3567,7 +3577,8 @@
       "id": "52d60e633ec5b70e",
       "scope": "official-specific",
       "source": "https://elyseehotel.com/",
-      "livePrice": false
+      "livePrice": true,
+      "liveChannel": "third-party"
     },
     {
       "region": "americas",

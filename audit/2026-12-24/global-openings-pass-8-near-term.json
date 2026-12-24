@@ -1,0 +1,614 @@
+{
+  "date": "2026-12-24",
+  "scope": "本輪 2 成人 1 房；已核對實際入住／退房及相符單館房型。價格為當時總額，含來源有金額的非條件式稅費，非保證未來或實際開幕。",
+  "newThirdPartySamples": [
+    {
+      "r": "taiwan",
+      "n": "Farglory Hotel Hualien, Vignette Collection",
+      "k": "b008d87dad62015c",
+      "txt": "12 月 24 日第三方實查 2027-01-01 至 2027-01-02，2 人 1 房，標準客房 TWD 9,240（總價含已知必付稅費）。僅當時房況，非開幕或未來保證。",
+      "source": "https://www.booking.com/hotel/tw/vignette-collection-farglory-hotel-hualien.html",
+      "exactURL": "https://www.booking.com/hotel/tw/vignette-collection-farglory-hotel-hualien.html?aid=2438770&checkin=2027-01-01&checkout=2027-01-02&no_rooms=1&group_adults=2&label=mcp_rid-378a86ae9c4f1e62",
+      "stay": [
+        "2027-01-01",
+        "2027-01-02"
+      ],
+      "room": "標準客房",
+      "price": 9240,
+      "currency": "TWD",
+      "charges": [
+        {
+          "name": "加值稅",
+          "amount": 400,
+          "included_in_display_price": true
+        },
+        {
+          "name": "服務費",
+          "amount": 840,
+          "included_in_display_price": true
+        }
+      ],
+      "prior": "open",
+      "newStatus": "open"
+    },
+    {
+      "r": "asia",
+      "n": "The Lind Coron",
+      "k": "c40decd5aab55d49",
+      "txt": "12 月 24 日第三方實查 2027-01-15 至 2027-01-16，2 人 1 房，Sea Room King PHP 17,904.74（總價含已知必付稅費）。僅當時房況，非開幕或未來保證。",
+      "source": "https://www.booking.com/hotel/ph/the-lind-coron.html",
+      "exactURL": "https://www.booking.com/hotel/ph/the-lind-coron.html?aid=2438770&checkin=2027-01-15&checkout=2027-01-16&no_rooms=1&group_adults=2&label=mcp_rid-e06af086fb44d1e1",
+      "stay": [
+        "2027-01-15",
+        "2027-01-16"
+      ],
+      "room": "Sea Room King",
+      "price": 17904.74,
+      "currency": "PHP",
+      "charges": [
+        {
+          "name": "服務費",
+          "amount": 765.16,
+          "included_in_display_price": false
+        },
+        {
+          "name": "加值稅",
+          "amount": 1836.38,
+          "included_in_display_price": false
+        }
+      ],
+      "prior": "open",
+      "newStatus": "open"
+    },
+    {
+      "r": "asia",
+      "n": "Six Senses Bali",
+      "k": "fce48a183801d33f",
+      "txt": "12 月 24 日第三方實查 2027-02-14 至 2027-02-16，2 人 1 房，海景天空套房 IDR 38,471,994（總價含已知必付稅費）。僅當時房況，非開幕或未來保證。",
+      "source": "https://www.booking.com/hotel/id/six-senses-uluwatu.html",
+      "exactURL": "https://www.booking.com/hotel/id/six-senses-uluwatu.html?aid=2438770&checkin=2027-02-14&checkout=2027-02-16&no_rooms=1&group_adults=2&label=mcp_rid-632dc2b7c1f26e1c",
+      "stay": [
+        "2027-02-14",
+        "2027-02-16"
+      ],
+      "room": "海景天空套房",
+      "price": 38471994,
+      "currency": "IDR",
+      "charges": [
+        {
+          "name": "稅費",
+          "amount": 3179504,
+          "included_in_display_price": true
+        },
+        {
+          "name": "服務費",
+          "amount": 3497454,
+          "included_in_display_price": true
+        }
+      ],
+      "prior": "open",
+      "newStatus": "open"
+    },
+    {
+      "r": "europe",
+      "n": "Waldorf Astoria London – Admiralty Arch",
+      "k": "af54999d379201dc",
+      "txt": "12 月 24 日第三方實查 2027-03-01 至 2027-03-02，2 人 1 房，Grand Superior King Mansard Room GBP 950（來源未另列稅費）。僅當時房況，非開幕或未來保證。",
+      "source": "https://www.booking.com/hotel/gb/waldorf-astoria-london-admiralty-arch.html",
+      "exactURL": "https://www.booking.com/hotel/gb/waldorf-astoria-london-admiralty-arch.html?aid=2438770&checkin=2027-03-01&checkout=2027-03-02&no_rooms=1&group_adults=2&label=mcp_rid-c93476b16356d364",
+      "stay": [
+        "2027-03-01",
+        "2027-03-02"
+      ],
+      "room": "Grand Superior King Mansard Room",
+      "price": 950,
+      "currency": "GBP",
+      "charges": [],
+      "prior": "open",
+      "newStatus": "open"
+    },
+    {
+      "r": "europe",
+      "n": "Landhuis de Wielewaal",
+      "k": "89b71469e55cf0fc",
+      "txt": "12 月 24 日第三方實查 2027-03-02 至 2027-03-03，2 人 1 房，Zilverlinde Suite EUR 332.93（總價含已知必付稅費）。僅當時房況，非開幕或未來保證。",
+      "source": "https://www.booking.com/hotel/nl/landhuis-de-wielewaal.html",
+      "exactURL": "https://www.booking.com/hotel/nl/landhuis-de-wielewaal.html?aid=2438770&checkin=2027-03-02&checkout=2027-03-03&no_rooms=1&group_adults=2&label=mcp_rid-565cb601a52f1466",
+      "stay": [
+        "2027-03-02",
+        "2027-03-03"
+      ],
+      "room": "Zilverlinde Suite",
+      "price": 332.93,
+      "currency": "EUR",
+      "charges": [
+        {
+          "name": "城市稅",
+          "amount": 10.5,
+          "included_in_display_price": false
+        }
+      ],
+      "prior": "open",
+      "newStatus": "open"
+    },
+    {
+      "r": "europe",
+      "n": "Sofitel Dublin Airport",
+      "k": "a06ddc3a1f36965e",
+      "txt": "12 月 24 日第三方實查 2027-06-01 至 2027-06-02，2 人 1 房，高級雙床房 EUR 345（總價含已知必付稅費）。僅當時房況，非開幕或未來保證。",
+      "source": "https://www.booking.com/hotel/ie/sofitel-dublin-airport.html",
+      "exactURL": "https://www.booking.com/hotel/ie/sofitel-dublin-airport.html?aid=2438770&checkin=2027-06-01&checkout=2027-06-02&no_rooms=1&group_adults=2&label=mcp_rid-f8cfd222bc03f2e7",
+      "stay": [
+        "2027-06-01",
+        "2027-06-02"
+      ],
+      "room": "高級雙床房",
+      "price": 345,
+      "currency": "EUR",
+      "charges": [
+        {
+          "name": "加值稅",
+          "amount": 41.04,
+          "included_in_display_price": true
+        }
+      ],
+      "prior": "open",
+      "newStatus": "open"
+    },
+    {
+      "r": "americas",
+      "n": "JW Marriott Detroit Water Square",
+      "k": "9935fa382dfae33e",
+      "txt": "12 月 24 日第三方實查 2027-05-02 至 2027-05-03，2 人 1 房，特大雙人床房 USD 495.77（總價含已知必付稅費）。僅當時房況，非開幕或未來保證。",
+      "source": "https://www.booking.com/hotel/us/jw-marriott-detroit-water-square.html",
+      "exactURL": "https://www.booking.com/hotel/us/jw-marriott-detroit-water-square.html?aid=2438770&checkin=2027-05-02&checkout=2027-05-03&no_rooms=1&group_adults=2&label=mcp_rid-9cd114f69295ec92",
+      "stay": [
+        "2027-05-02",
+        "2027-05-03"
+      ],
+      "room": "特大雙人床房",
+      "price": 495.77,
+      "currency": "USD",
+      "charges": [
+        {
+          "name": "觀光旅遊費",
+          "amount": 38.8,
+          "included_in_display_price": false
+        },
+        {
+          "name": "政府稅費",
+          "amount": 25.87,
+          "included_in_display_price": false
+        }
+      ],
+      "prior": "open",
+      "newStatus": "open"
+    },
+    {
+      "r": "americas",
+      "n": "Elysée New York",
+      "k": "52d60e633ec5b70e",
+      "txt": "12 月 24 日第三方實查 2027-03-01 至 2027-03-02，2 人 1 房，大號床間 USD 989.78（總價含已知必付稅費）。僅當時房況，非開幕或未來保證。",
+      "source": "https://www.booking.com/hotel/us/elysee.html",
+      "exactURL": "https://www.booking.com/hotel/us/elysee.html?aid=2438770&checkin=2027-03-01&checkout=2027-03-02&no_rooms=1&group_adults=2&label=mcp_rid-64802ed2f9f4247a",
+      "stay": [
+        "2027-03-01",
+        "2027-03-02"
+      ],
+      "room": "大號床間",
+      "price": 989.78,
+      "currency": "USD",
+      "charges": [
+        {
+          "name": "城市稅",
+          "amount": 3.5,
+          "included_in_display_price": false
+        },
+        {
+          "name": "稅費",
+          "amount": 126.78,
+          "included_in_display_price": false
+        }
+      ],
+      "prior": "pending",
+      "newStatus": "open"
+    },
+    {
+      "r": "asia",
+      "n": "KARV, a Luxury Collection Resort & Spa Jimbaran, Bali",
+      "k": "7ff08e8609681878",
+      "txt": "12 月 24 日第三方實查 2027-04-15 至 2027-04-17，2 人 1 房，Kaja Studio with Two Double Beds and Ocean View IDR 23,716,000（總價含已知必付稅費）。僅當時房況，非開幕或未來保證。",
+      "source": "https://www.booking.com/hotel/id/karv-a-luxury-collection-resort-spa-jimbaran.html",
+      "exactURL": "https://www.booking.com/hotel/id/karv-a-luxury-collection-resort-spa-jimbaran.html?aid=2438770&checkin=2027-04-15&checkout=2027-04-17&no_rooms=1&group_adults=2&label=mcp_rid-de92f870bc252969",
+      "stay": [
+        "2027-04-15",
+        "2027-04-17"
+      ],
+      "room": "Kaja Studio with Two Double Beds and Ocean View",
+      "price": 23716000,
+      "currency": "IDR",
+      "charges": [
+        {
+          "name": "加值稅",
+          "amount": 1960000,
+          "included_in_display_price": false
+        },
+        {
+          "name": "服務費",
+          "amount": 2156000,
+          "included_in_display_price": false
+        }
+      ],
+      "prior": "open",
+      "newStatus": "open"
+    },
+    {
+      "r": "europe",
+      "n": "Hilton Mykonos Beach Resort & Spa",
+      "k": "34eef8ba2773a6a4",
+      "txt": "12 月 24 日第三方實查 2027-07-01 至 2027-07-02，2 人 1 房，特大雙人床客房 EUR 878.45（總價含已知必付稅費）。僅當時房況，非開幕或未來保證。",
+      "source": "https://www.booking.com/hotel/gr/hilton-mykonos-beach-resort-spa.html",
+      "exactURL": "https://www.booking.com/hotel/gr/hilton-mykonos-beach-resort-spa.html?aid=2438770&checkin=2027-07-01&checkout=2027-07-02&no_rooms=1&group_adults=2&label=mcp_rid-dc020b4ebdab57a7",
+      "stay": [
+        "2027-07-01",
+        "2027-07-02"
+      ],
+      "room": "特大雙人床客房",
+      "price": 878.45,
+      "currency": "EUR",
+      "charges": [
+        {
+          "name": "環境維護費",
+          "amount": 15,
+          "included_in_display_price": false
+        },
+        {
+          "name": "城市稅",
+          "amount": 3.8,
+          "included_in_display_price": true
+        },
+        {
+          "name": "加值稅",
+          "amount": 98.9,
+          "included_in_display_price": true
+        }
+      ],
+      "prior": "open",
+      "newStatus": "open"
+    },
+    {
+      "r": "europe",
+      "n": "Nolinski Golfe de Saint-Tropez",
+      "k": "6e9fa52fb36076a8",
+      "txt": "12 月 24 日第三方實查 2027-04-28 至 2027-04-29，2 人 1 房，高級客房 EUR 881.3（總價含已知必付稅費）。僅當時房況，非開幕或未來保證。",
+      "source": "https://www.booking.com/hotel/fr/nolinski-golfe-de-saint-tropez-evok-collection.html",
+      "exactURL": "https://www.booking.com/hotel/fr/nolinski-golfe-de-saint-tropez-evok-collection.html?aid=2438770&checkin=2027-04-28&checkout=2027-04-29&no_rooms=1&group_adults=2&label=mcp_rid-d31305ce18a2d0a2",
+      "stay": [
+        "2027-04-28",
+        "2027-04-29"
+      ],
+      "room": "高級客房",
+      "price": 881.3,
+      "currency": "EUR",
+      "charges": [
+        {
+          "name": "城市稅",
+          "amount": 2.3,
+          "included_in_display_price": false
+        }
+      ],
+      "prior": "open",
+      "newStatus": "open"
+    }
+  ],
+  "attemptedNotCounted": [
+    {
+      "query": "HUALUXE Taipei",
+      "checkin": "2027-03-15",
+      "checkout": "2027-03-16",
+      "result": "lookup-unresolved",
+      "resolvedName": null
+    },
+    {
+      "query": "Conrad Bangkok Sukhumvit Queens Park",
+      "checkin": "2027-03-20",
+      "checkout": "2027-03-21",
+      "result": "lookup-unresolved",
+      "resolvedName": null
+    },
+    {
+      "query": "KARV Luxury Collection Resort Spa Jimbaran Bali",
+      "checkin": "2027-03-15",
+      "checkout": "2027-03-16",
+      "result": "no-room-result",
+      "resolvedName": "KARV, a Luxury Collection Resort & Spa Jimbaran, Bali"
+    },
+    {
+      "query": "The Hari Singapore Vignette Collection",
+      "checkin": "2027-04-15",
+      "checkout": "2027-04-16",
+      "result": "lookup-unresolved",
+      "resolvedName": null
+    },
+    {
+      "query": "Centara Reserve Krabi",
+      "checkin": "2027-03-01",
+      "checkout": "2027-03-02",
+      "result": "lookup-unresolved",
+      "resolvedName": null
+    },
+    {
+      "query": "New Delhi Marriott Marquis",
+      "checkin": "2027-03-15",
+      "checkout": "2027-03-16",
+      "result": "lookup-unresolved",
+      "resolvedName": null
+    },
+    {
+      "query": "Balak a Banyan Tree Escape",
+      "checkin": "2027-03-15",
+      "checkout": "2027-03-16",
+      "result": "lookup-unresolved",
+      "resolvedName": null
+    },
+    {
+      "query": "Relais San Clemente Emblems Collection",
+      "checkin": "2027-03-15",
+      "checkout": "2027-03-16",
+      "result": "lookup-unresolved",
+      "resolvedName": null
+    },
+    {
+      "query": "The Knox Hotel Residences Dallas",
+      "checkin": "2027-01-29",
+      "checkout": "2027-01-30",
+      "result": "lookup-unresolved",
+      "resolvedName": null
+    },
+    {
+      "query": "The Botany resort St Lucia",
+      "checkin": "2027-04-15",
+      "checkout": "2027-04-16",
+      "result": "lookup-unresolved",
+      "resolvedName": null
+    },
+    {
+      "query": "ANI Shoal Bay Anguilla",
+      "checkin": "2027-01-20",
+      "checkout": "2027-01-21",
+      "result": "lookup-unresolved",
+      "resolvedName": null
+    },
+    {
+      "query": "Signia Hilton Naples Grande Beach Resort",
+      "checkin": "2027-01-13",
+      "checkout": "2027-01-14",
+      "result": "no-room-result",
+      "resolvedName": "那不勒斯格蘭德海灘度假酒店"
+    },
+    {
+      "query": "The Ritz Carlton Bal Harbour Miami",
+      "checkin": "2027-02-20",
+      "checkout": "2027-02-21",
+      "result": "no-room-result",
+      "resolvedName": "邁阿密巴爾港麗思卡爾頓度假村"
+    },
+    {
+      "query": "Le Meridien Richmond Pinnacle Hotel",
+      "checkin": "2027-03-15",
+      "checkout": "2027-03-16",
+      "result": "no-room-result",
+      "resolvedName": "Le Méridien Richmond Pinnacle Hotel"
+    },
+    {
+      "query": "The St Regis London",
+      "checkin": "2027-03-16",
+      "checkout": "2027-03-17",
+      "result": "no-room-result",
+      "resolvedName": "倫敦威斯特伯里梅菲爾豪華精選酒店"
+    },
+    {
+      "query": "Seljalandsfoss Horizons",
+      "checkin": "2027-03-20",
+      "checkout": "2027-03-21",
+      "result": "not-counted-ambiguous-brand-or-existing-unit",
+      "resolvedName": "Seljalandsfoss Horizons"
+    },
+    {
+      "query": "The Oberoi Sukoonvilas Wadi Safar",
+      "checkin": "2027-03-20",
+      "checkout": "2027-03-21",
+      "result": "lookup-unresolved",
+      "resolvedName": null
+    },
+    {
+      "query": "Vestige Xaudum Namibia",
+      "checkin": "2027-03-15",
+      "checkout": "2027-03-16",
+      "result": "lookup-unresolved",
+      "resolvedName": null
+    },
+    {
+      "query": "Mapula Lodge Botswana",
+      "checkin": "2027-03-01",
+      "checkout": "2027-03-02",
+      "result": "lookup-unresolved",
+      "resolvedName": null
+    },
+    {
+      "query": "Virgin Limited Edition Marrakech",
+      "checkin": "2027-03-20",
+      "checkout": "2027-03-21",
+      "result": "lookup-unresolved",
+      "resolvedName": null
+    },
+    {
+      "query": "JW Marriott Fiji Resort Spa",
+      "checkin": "2027-02-20",
+      "checkout": "2027-02-21",
+      "result": "lookup-unresolved",
+      "resolvedName": null
+    },
+    {
+      "query": "Crystalbrook Aurora Canberra",
+      "checkin": "2027-03-20",
+      "checkout": "2027-03-21",
+      "result": "lookup-unresolved",
+      "resolvedName": null
+    },
+    {
+      "query": "Eco Suites Canberra",
+      "checkin": "2027-03-20",
+      "checkout": "2027-03-21",
+      "result": "lookup-unresolved",
+      "resolvedName": null
+    },
+    {
+      "query": "Sal Salis Ningaloo Reef",
+      "checkin": "2027-03-28",
+      "checkout": "2027-03-29",
+      "result": "no-room-result",
+      "resolvedName": "薩爾薩利斯寧哥路珊瑚礁酒店"
+    },
+    {
+      "query": "Sofitel Fiji Vatu Talei Resort",
+      "checkin": "2027-03-15",
+      "checkout": "2027-03-16",
+      "result": "no-room-result",
+      "resolvedName": "Sofitel Fiji Vatu Talei Resort"
+    },
+    {
+      "query": "QT Parramatta",
+      "checkin": "2027-03-20",
+      "checkout": "2027-03-21",
+      "result": "lookup-unresolved",
+      "resolvedName": null
+    },
+    {
+      "query": "Fasano Punta del Este",
+      "checkin": "2027-02-10",
+      "checkout": "2027-02-11",
+      "result": "no-room-result",
+      "resolvedName": "Fasano Punta del Este"
+    },
+    {
+      "query": "Andaz Turks and Caicos Grace Bay",
+      "checkin": "2027-04-01",
+      "checkout": "2027-04-02",
+      "result": "no-room-result",
+      "resolvedName": "Andaz Turks And Caicos At Grace Bay"
+    },
+    {
+      "query": "Mandarin Oriental Hangzhou",
+      "checkin": "2027-08-01",
+      "checkout": "2027-08-02",
+      "result": "lookup-unresolved",
+      "resolvedName": null
+    },
+    {
+      "query": "Casa Tuya",
+      "checkin": "2027-07-01",
+      "checkout": "2027-07-03",
+      "result": "no-room-result",
+      "resolvedName": "Casa Tuya"
+    },
+    {
+      "query": "The Park Gstaad Four Seasons Hotel",
+      "checkin": "2027-06-11",
+      "checkout": "2027-06-12",
+      "result": "lookup-unresolved",
+      "resolvedName": null
+    },
+    {
+      "query": "Rosewood Blue Palace Crete",
+      "checkin": "2027-07-15",
+      "checkout": "2027-07-16",
+      "result": "lookup-unresolved",
+      "resolvedName": null
+    },
+    {
+      "query": "The Osorio Hotel Lisbon",
+      "checkin": "2027-04-01",
+      "checkout": "2027-04-02",
+      "result": "lookup-unresolved",
+      "resolvedName": null
+    },
+    {
+      "query": "Kempinski The Augustine Prague",
+      "checkin": "2027-05-01",
+      "checkout": "2027-05-02",
+      "result": "lookup-unresolved",
+      "resolvedName": null
+    },
+    {
+      "query": "Maison Triomphe Vignette Collection",
+      "checkin": "2027-07-12",
+      "checkout": "2027-07-13",
+      "result": "lookup-unresolved",
+      "resolvedName": null
+    },
+    {
+      "query": "Brach Roma",
+      "checkin": "2027-05-15",
+      "checkout": "2027-05-16",
+      "result": "no-room-result",
+      "resolvedName": "Apartments Romana"
+    },
+    {
+      "query": "KARV, a Luxury Collection Resort & Spa Jimbaran, Bali",
+      "checkin": "2027-03-15",
+      "checkout": "2027-03-17",
+      "result": "no-room-result",
+      "resolvedName": "KARV, a Luxury Collection Resort & Spa Jimbaran, Bali"
+    },
+    {
+      "query": "Holiday Inn Singapore Orchard City Centre",
+      "checkin": "2027-01-19",
+      "checkout": "2027-01-20",
+      "result": "not-counted-ambiguous-brand-or-existing-unit",
+      "resolvedName": "Holiday Inn Singapore Orchard City Centre by IHG"
+    },
+    {
+      "query": "The St Regis New Delhi",
+      "checkin": "2027-02-20",
+      "checkout": "2027-02-21",
+      "result": "lookup-unresolved",
+      "resolvedName": null
+    },
+    {
+      "query": "Cambridge House Auberge London",
+      "checkin": "2027-04-01",
+      "checkout": "2027-04-02",
+      "result": "no-room-result",
+      "resolvedName": "Cambridge House, Auberge Collection"
+    },
+    {
+      "query": "Rosewood Calistoga",
+      "checkin": "2027-04-15",
+      "checkout": "2027-04-16",
+      "result": "lookup-unresolved",
+      "resolvedName": null
+    },
+    {
+      "query": "Conrad Kuala Lumpur",
+      "checkin": "2027-07-01",
+      "checkout": "2027-07-02",
+      "result": "no-room-result",
+      "resolvedName": "吉隆坡康萊德酒店"
+    }
+  ],
+  "exceptions": {
+    "Seljalandsfoss Horizons": "僅園區既有公寓價格；不得當成穀倉新館價格。",
+    "Holiday Inn Singapore Orchard City Centre": "舊名稱 OTA 房價未證實新品牌入住，IHG 自己的訂房系統明定 1/19 新名稱才適用，保留原官網證據。",
+    "Landhuis de Wielewaal": "來源同時回傳 1 人房價，排除僅 1 人較低報價；選擇 2 人計價。",
+    "HUALUXE Taipei": "搜尋索引仍有上週 Q1 2027，當日繁中與英文單館正文無 2027 日期。OTA 未匹配，保留待確認。",
+    "New Delhi Marriott Marquis": "萬豪當日城市名錄仍列 2026 年 12 月但集團公告 2027 Q1；城市名錄 2027/2 是另一 St Regis，未將其日期錯套本館。"
+  },
+  "all2027": 276,
+  "allActive": 628,
+  "actualLiveDirect": 6,
+  "actualLiveThirdParty": 26,
+  "pending": 203,
+  "open": 65,
+  "closed": 8
+}

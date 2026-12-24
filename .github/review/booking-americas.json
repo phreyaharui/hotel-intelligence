@@ -302,13 +302,12 @@
   },
   "9935fa382dfae33e": {
     "state": "done",
-    "date": "2026-12-22",
-    "note": "萬豪名錄列3月迎賓。當地媒體確認5月起房晚已可預訂，首個可訂日待定。",
+    "date": "2026-12-24",
+    "note": "12 月 24 日第三方實查 2027-05-02 至 2027-05-03，2 人 1 房，特大雙人床房 USD 495.77（總價含已知必付稅費）。僅當時房況，非開幕或未來保證。",
     "sources": [
-      "https://www.marriott.com/en-us/destinations/united-states/michigan/detroit/new-hotels.mi",
-      "https://www.marriott.com/en-us/hotels/dtwjd-jw-marriott-detroit-water-square/overview/"
+      "https://www.booking.com/hotel/us/jw-marriott-detroit-water-square.html"
     ],
-    "hash": "749f643a3b953395c5b21ae492bcceef70491b74fbaf8fd80429a1dbf5676b12"
+    "hash": "55839c6da71cb69a0b5f5c1261a0bdbd21fb272b96edf7977e2bfaa7db380b75"
   },
   "292b2036e052fcdf": {
     "state": "done",
@@ -580,13 +579,12 @@
     "hash": "208fffb6567c2e810d147f9404fe2a52f997aa026141b0115ff244afac11794c"
   },
   "52d60e633ec5b70e": {
-    "state": "issue",
+    "state": "done",
     "date": "2026-12-24",
-    "due": "2027-01-05",
-    "note": "尚無本輪實際房價；日期為公告或預估，非已開放訂房。",
+    "note": "12 月 24 日第三方實查 2027-03-01 至 2027-03-02，2 人 1 房，大號床間 USD 989.78（總價含已知必付稅費）。僅當時房況，非開幕或未來保證。",
     "sources": [
-      "https://elyseehotel.com/"
+      "https://www.booking.com/hotel/us/elysee.html"
     ],
-    "hash": "db471834b28dd5a94bc2a9472bea68a49c73464e254322af1710a2e4b2ffe8af"
+    "hash": "e09c7e02b962ab360725677bec7c5ecfc675e7754a3a88f5086c4bb838d481c6"
   }
 }

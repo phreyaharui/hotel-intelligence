@@ -238,6 +238,10 @@
       [
         "希爾頓最新可訂日期",
         "https://www.hilton.com/en/locations/united-kingdom/london/piccadilly-circus/spa/"
+      ],
+      [
+        "第三方房價樣本",
+        "https://www.booking.com/hotel/gb/waldorf-astoria-london-admiralty-arch.html"
       ]
     ],
     "progress": "希爾頓與 Reuben Brothers 修復海軍拱門，預計 2027 年初以華爾道夫品牌開業。 希爾頓開幕公告列 114 個客房、套房及住宅住宿單位。",
@@ -247,15 +251,16 @@
     "bookingStatus": "已開放訂房",
     "booking": {
       "status": "open",
-      "checked": "2026-12-22",
+      "checked": "2026-12-24",
       "localName": "倫敦海軍拱門華爾道夫酒店",
       "openingLabel": "預計開幕",
-      "note": "希爾頓最初公告 3 月 1 日起可入住，訂房清單已提前至 2 月 1 日。部分第三方管道較晚才有房價，請優先查詢希爾頓官網。",
+      "note": "希爾頓最初公告 3 月 1 日起可入住，訂房清單已提前至 2 月 1 日。部分第三方管道較晚才有房價，請優先查詢希爾頓官網。12 月 24 日第三方實查 2027-03-01 至 2027-03-02，2 人 1 房，Grand Superior King Mansard Room GBP 950（來源未另列稅費）。僅當時房況，非開幕或未來保證。",
       "url": "https://www.hilton.com/zh-hant/hotels/lonenwa-waldorf-astoria-london-admiralty-arch/",
       "action": "查看希爾頓房價",
       "channel": "飯店直訂",
       "salesStart": "2026-06-17",
-      "firstStay": "2027-02-01"
+      "firstStay": "2027-02-01",
+      "sampleStay": "2027-03-01"
     },
     "searchAliases": [
       "倫敦海軍拱門華爾道夫酒店",
@@ -1411,6 +1416,10 @@
       [
         "莊園預約時程",
         "https://www.bcbgmagazine.nl/restaurant/restaurant/24062/exclusief-jan-sobecki-onthult-drie-gastronomische-concepten-in-landhuis-de-wielewaal"
+      ],
+      [
+        "第三方房價樣本",
+        "https://www.booking.com/hotel/nl/landhuis-de-wielewaal.html"
       ]
     ],
     "progress": "聯盟預告 2027 年 3 月開幕，莊園官網與聯盟名錄均列 9 間套房。",
@@ -1436,10 +1445,10 @@
     "alliance": "Relais & Châteaux",
     "booking": {
       "status": "open",
-      "checked": "2026-12-22",
+      "checked": "2026-12-24",
       "localName": "恩荷芬 De Wielewaal 莊園",
       "openingLabel": "預計開幕",
-      "note": "3 月 2 至 4 日可訂 Zilverlinde Suite。若向莊園預訂週三至週六的住宿，且提前超過半年，須搭配指定餐廳晚餐。",
+      "note": "3 月 2 至 4 日可訂 Zilverlinde Suite。若向莊園預訂週三至週六的住宿，且提前超過半年，須搭配指定餐廳晚餐。12 月 24 日第三方實查 2027-03-02 至 2027-03-03，2 人 1 房，Zilverlinde Suite EUR 332.93（總價含已知必付稅費）。僅當時房況，非開幕或未來保證。",
       "url": "https://wielewaal.com/boutique-hotel",
       "action": "預訂莊園套房",
       "channel": "飯店直訂／第三方",
@@ -3512,6 +3521,10 @@
       [
         "飯店客房與套房",
         "https://www.evokcollection.com/nolinski-golfe-de-saint-tropez/rooms-suites/"
+      ],
+      [
+        "第三方房價樣本",
+        "https://www.booking.com/hotel/fr/nolinski-golfe-de-saint-tropez-evok-collection.html"
       ]
     ],
     "progress": "飯店位於通往聖特羅佩的加桑，預計 2027 年 4 月迎賓。飯店官網列有 50 間客房與套房。",
@@ -3531,10 +3544,10 @@
     ],
     "booking": {
       "status": "open",
-      "checked": "2026-12-22",
+      "checked": "2026-12-24",
       "localName": "聖特羅佩灣 Nolinski 酒店",
       "openingLabel": "預計開幕",
-      "note": "Evok 已宣布接受 4 月起的預訂。第三方可查到 4 月 28 至 29 日的附露台豪華客房，首個可入住日期待確認。",
+      "note": "Evok 已宣布接受 4 月起的預訂。第三方可查到 4 月 28 至 29 日的附露台豪華客房，首個可入住日期待確認。12 月 24 日第三方實查 2027-04-28 至 2027-04-29，2 人 1 房，高級客房 EUR 881.3（總價含已知必付稅費）。僅當時房況，非開幕或未來保證。",
       "url": "https://www.evokcollection.com/nolinski-golfe-de-saint-tropez/",
       "action": "查詢房型與房價",
       "channel": "飯店直訂／第三方",
@@ -4540,10 +4553,10 @@
     },
     "booking": {
       "status": "open",
-      "checked": "2026-12-22",
+      "checked": "2026-12-24",
       "localName": "都柏林機場索菲特酒店",
       "openingLabel": "預計開幕",
-      "note": "第三方曾列出 6 月 1 至 3 日的高級雙床房與高級特大床房。飯店以空橋連通第二航廈，實際開幕日仍待公布。",
+      "note": "第三方曾列出 6 月 1 至 3 日的高級雙床房與高級特大床房。飯店以空橋連通第二航廈，實際開幕日仍待公布。12 月 24 日第三方實查 2027-06-01 至 2027-06-02，2 人 1 房，高級雙床房 EUR 345（總價含已知必付稅費）。僅當時房況，非開幕或未來保證。",
       "url": "https://www.booking.com/hotel/ie/sofitel-dublin-airport.html",
       "action": "查詢第三方房價",
       "channel": "第三方",
@@ -5381,6 +5394,10 @@
       [
         "品牌開幕公告",
         "https://stories.hilton.com/releases/hiltons-growth-in-greece-continues-with-standout-openings"
+      ],
+      [
+        "第三方房價樣本",
+        "https://www.booking.com/hotel/gr/hilton-mykonos-beach-resort-spa.html"
       ]
     ],
     "checked": "2026-12-24",
@@ -5397,12 +5414,13 @@
       "checked": "2026-12-24",
       "localName": "米克諾斯海灘希爾頓度假酒店",
       "openingLabel": "預計開幕",
-      "note": "希爾頓官方單館頁公告接受 2027 年 7 月 1 日起的住宿預訂；本輪未取得特定房型的即時價格。集團先前春季目標不等同第一晚。",
+      "note": "希爾頓官方單館頁公告接受 2027 年 7 月 1 日起的住宿預訂；本輪未取得特定房型的即時價格。集團先前春季目標不等同第一晚。12 月 24 日第三方實查 2027-07-01 至 2027-07-02，2 人 1 房，特大雙人床客房 EUR 878.45（總價含已知必付稅費）。僅當時房況，非開幕或未來保證。",
       "url": "https://www.hilton.com/en/hotels/jmksphi-hilton-mykonos-beach-resort-and-spa/",
       "action": "查詢希爾頓房價",
       "channel": "飯店直訂",
       "firstStay": "2027-07-01",
-      "stayLabel": "官網公告入住起日"
+      "stayLabel": "官網公告入住起日",
+      "sampleStay": "2027-07-01"
     }
   },
   {
