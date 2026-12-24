@@ -90,6 +90,18 @@ assert.deepEqual(check.tiers.map(t=>t.name),['普卡','銀卡','金卡','白金�
 assert(check.tiers.every(t=>!t.breakfast&&!t.lounge&&!t.upgrade));
 assert(check.renewal.includes('2027/2/28')&&check.renewal.includes('2028/2/29'));
 assert(storyIds.has('check-hotels'));
+
+const maxx=plans.find(p=>p.id==='maxx-royalty');
+assert.deepEqual(maxx.tiers.map(t=>t.requirement),['累計 EUR 600','累計 EUR 15,000','累計 EUR 75,000','累計 EUR 150,000']);
+assert(maxx.tiers.every(t=>!t.breakfast&&!t.lounge&&!t.upgrade&&!t.checkout));
+const walkerhill=plans.find(p=>p.id==='walkerhill-rewards');
+assert.equal(walkerhill.tiers.length,1);
+assert(walkerhill.notes.some(n=>n.includes('Classic、Plus、Premier')&&n.includes('門檻')));
+const peninsula=plans.find(p=>p.id==='peninsula-companion');
+assert.equal(peninsula.tiers.length,1);
+assert.deepEqual(peninsula.brands,['The Peninsula Hong Kong','The Peninsula Shanghai','The Peninsula Beijing']);
+assert.equal(peninsula.groups.length,0);
+assert(storyIds.has('peninsula-companion'));
 console.log({verifiedStories:storyIds.size,verifiedNaming:namingCount});
 for (const name of ['index.html','brands.html','memberships.html']) {
   const nav=read(name).match(/<nav[^>]*aria-label="主要導覽"[^>]*>(.*?)<\/nav>/s)?.[1]||'';

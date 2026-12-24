@@ -877,6 +877,10 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    for(const p of plans)await checkCardType(page.locator('#'+p.id+' .pass svg'),p.id+' gallery');
    assert.equal(await page.locator('#check-hotels .pass [data-art]').getAttribute('data-art'),'ood-four-frames');
    await checkChineseFace(page.locator('#check-hotels .name'));
+   for(const [id,motif] of [['maxx-royalty','belek-golf-course'],['walkerhill-rewards','kimchi-pottery'],['peninsula-companion','peninsula-green-car']]){
+      assert.equal(await page.locator('#'+id+' .pass [data-art]').getAttribute('data-art'),motif);
+   }
+   await checkChineseFace(page.locator('#peninsula-companion .name'));
    const designs=await page.locator('#list .pass [data-art]').evaluateAll(nodes=>nodes.map(n=>n.childElementCount?n.dataset.art:''));
    assert(designs.every(Boolean) && new Set(designs).size===plans.length,'Every program needs a distinct illustration');
    const addedArt={fullon:'tamsui-lovers-tower','caesar-tw':'kenting-shore','rocco-forte-friends':'sicily-olive','lux-private':'two-cocos-isl','jr-hotel':'rail-journey-ticket','new-otani':'edo-koi-pond',fujita:'chinzanso-pagoda','como-club':'shambhala-ginger','sani-rewards':'sani-marina','aethos-members':'villa-helena-garden','humble-life':'onsen-gallery','dusit-gold':'dusit-spire','ascott-star':'raffles-brass-window','melia-rewards':'mallorca-window','onyx-rewards':'pattaya-bay','select-guest':'one-stay-one-meal','club-itc':'gardenia-lotus-pavilion','amazzing-club':'cozzi-blu-porthole','wyndham-rewards':'tbilisi-guest-ledger','choice-privileges':'quality-courts-road','worldhotels-rewards':'global-window-arcade','sonesta-travel-pass':'french-quarter-ironwork','centara-the1':'hua-hin-colonnade','my-millennium':'singapore-shophouse','kaya-club':'side-mountain-lake'};
