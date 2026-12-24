@@ -1,14 +1,13 @@
 {
   "465930a3b976de29": {
     "state": "done",
-    "date": "2026-12-22",
-    "note": "新聞及專案均指向 1 月 11 日，專案適用至 3 月 31 日，額度每房每次住宿只給一次。",
+    "date": "2026-12-24",
+    "note": "12/24首晚1/11至12，2大人 Serenity Pool Suite King BAR ₩850,000；First Discovery ₩1,000,000，未稅費，取消可至入住前2天。",
     "sources": [
-      "https://www.banyantree.com/south-korea/busan",
-      "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065574978694275",
-      "https://www.banyantree.com/south-korea/busan/offers/first-discovery-package"
+      "https://www.banyantree.com/south-korea/busan/offers/first-discovery-package",
+      "https://www.banyantree.com/south-korea/busan"
     ],
-    "hash": "2b6f690b9887d8517eef0e94439ad044255972451e19d1349faa681adc1f166e"
+    "hash": "27bdce6c695f0114ec1b4f104db776198f206cef5b3ff4717296bccec4f166ec"
   },
   "88a66f3bcebfc593": {
     "state": "issue",
@@ -45,14 +44,12 @@
   },
   "f38c046a7e5d5fc0": {
     "state": "issue",
-    "date": "2026-12-22",
+    "date": "2026-12-24",
     "due": "2027-01-04",
-    "note": "2027 年 3 月預計動工，2029 年為完工目標。入住日期未定。",
+    "note": "僅更新開幕報導，未有新房價或正式訂房日，維持此前12月22日訂房查核日期。",
     "sources": [
-      "https://www.gfez.go.kr/prog/bbsArticle/BBSMSTR_000000000063/view.do?mno=sub04_0303&nttId=B000000025840Jh8vA7w",
-      "https://www.cms.gfez.go.kr/kor/index.do",
-      "https://biz.heraldcorp.com/article/10965878"
+      "https://mbiz.heraldcorp.com/article/10974962?sec="
     ],
-    "hash": "73a84c87b38b1950160f90d5f75ac2f8b0c6a0d5042a3ce96798b7d9e2b8981a"
+    "hash": "ad14cd2dda812d9bbd3b782ac02eb30ec1b0ca3c8abc7d1d211025c059d64558"
   }
 }

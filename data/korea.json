@@ -248,11 +248,15 @@
       [
         "翻修報導",
         "https://biz.chosun.com/en/en-retail/2026/11/20/QDZHTNQKNZEZFB5WXM6SXCGATU/"
+      ],
+      [
+        "韓華飯店整修公告",
+        "https://www.hwrc.co.kr/hwrc/news_room/news_room_view.do?news_room_seq=146&num=122&num=87"
       ]
     ],
-    "progress": "飯店公告自 2026 年 9 月 30 日起暫停營業，目標於 2029 年完成整修後重新開幕。",
+    "progress": "飯店公告自 2026 年 9 月 30 日起暫停營業。韓華計畫 2029 年完工重開、擴充套房及行政酒廊，並研議加入全球奢華酒店聯盟；尚未正式入會或確定未來加盟品牌。",
     "risk": "",
-    "checked": "2026-12-22",
+    "checked": "2026-12-24",
     "adminDivision1": "首爾特別市"
   },
   {
@@ -351,8 +355,8 @@
       "韓國",
       "麗水",
       "JW Marriott",
-      "TBA",
-      "規劃 261 間 · 開幕年待定",
+      "2030",
+      "上半年 · 報導目標 · 約 260 間",
       "https://www.gfez.go.kr/prog/bbsArticle/BBSMSTR_000000000063/view.do?mno=sub04_0303&nttId=B000000025840Jh8vA7w",
       ""
     ],
@@ -374,11 +378,15 @@
       [
         "工程時程",
         "https://www.yna.co.kr/view/AKR20260212074200054"
+      ],
+      [
+        "12 月 20 日開發時程報導",
+        "https://mbiz.heraldcorp.com/article/10974962?sec="
       ]
     ],
-    "progress": "光陽灣圈經濟自由區廳預計 2027 年 3 月動工。2029 年底是完工目標，尚待公布飯店開幕日。",
+    "progress": "12 月 20 日報導引述光陽灣圈經濟自由區廳：若許可案於年底前送件，預計 2027 年 3 月開始初期施工，2028 年 9 月聯外道路完工後全面興建，力拚 2030 年上半年迎賓；約 260 間。仍待業主或萬豪正式公告。",
     "risk": "",
-    "checked": "2026-12-22",
+    "checked": "2026-12-24",
     "adminDivision1": "全羅南道",
     "searchAliases": [
       "麗水 JW 萬豪酒店",
@@ -391,7 +399,7 @@
       "checked": "2026-12-22",
       "localName": "麗水 JW 萬豪酒店",
       "openingLabel": "預計開幕",
-      "note": "2027 年 3 月是預計動工時間。飯店尚未公布可預訂的住宿日期。"
+      "note": "2027 年 3 月是有條件的預計初期施工時間，媒體引述主管機關指 2030 年上半年為迎賓目標。飯店未公布訂房日。"
     },
     "bookingStatus": "訂房待確認"
   },
@@ -438,10 +446,10 @@
     ],
     "booking": {
       "status": "open",
-      "checked": "2026-12-22",
+      "checked": "2026-12-24",
       "localName": "釜山海雲臺悅榕庄",
       "openingLabel": "預計開幕",
-      "note": "官網或訂房部受理 First Discovery 專案，入住至 2027 年 3 月 31 日。開幕前試住限指定會員。",
+      "note": "12 月 24 日官網確認 2027 年 1 月 11 日開幕首晚的 Serenity Pool Suite King 一般房價及 First Discovery 專案均可售。專案入住至 3 月 31 日。開幕前試住限指定會員。",
       "channel": "開幕專案",
       "url": "https://www.banyantree.com/south-korea/busan/offers/first-discovery-package",
       "action": "查看開幕專案",
@@ -449,7 +457,8 @@
       "firstStay": "2027-01-11",
       "salesEnd": "2027-03-31",
       "stayThrough": "2027-03-31",
-      "terms": "專案含每日雙人早餐及每房每次住宿 10 萬韓元抵用額，連住不累加。須在同一指定餐廳或水療中心單筆消費滿 10 萬韓元，一次抵用。"
+      "terms": "專案含每日雙人早餐及每房每次住宿 10 萬韓元抵用額，連住不累加。須在同一指定餐廳或水療中心單筆消費滿 10 萬韓元，一次抵用。 專案含適用商品 95 折優惠。付款、取消依所選房價條款。",
+      "sampleStay": "2027-01-11"
     }
   }
 ]

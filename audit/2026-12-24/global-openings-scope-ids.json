@@ -1,0 +1,710 @@
+{
+  "date": "2026-12-24",
+  "baselineActive": 582,
+  "activeAfter": 583,
+  "fullPropertyReviews": 0,
+  "scope": "分項來源與實際房價樣本。不是所有欄位完成。",
+  "uniqueActive": 100,
+  "rows": [
+    {
+      "region": "taiwan",
+      "name": "Four Seasons Hotel Taipei",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "6934d2856a6e44ae"
+    },
+    {
+      "region": "taiwan",
+      "name": "Signia Hilton Tainan",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "29ce3de2684cf84a"
+    },
+    {
+      "region": "taiwan",
+      "name": "Park Hyatt Taipei",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "2ae86264aed99a9b"
+    },
+    {
+      "region": "taiwan",
+      "name": "Andaz Taipei",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "85af322eaf2ab349"
+    },
+    {
+      "region": "taiwan",
+      "name": "Andaz Taichung CBD",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "6df2a5db4c336166"
+    },
+    {
+      "region": "taiwan",
+      "name": "JW Marriott Taichung",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "8c0a6e2e3da14ef2"
+    },
+    {
+      "region": "taiwan",
+      "name": "Diyida Kempinski Hotel",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "0861fa1c6f0d49bc"
+    },
+    {
+      "region": "taiwan",
+      "name": "Hyatt Regency Kaohsiung",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "0bbb982c59081149"
+    },
+    {
+      "region": "taiwan",
+      "name": "Capella Kenting",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "6b85fa5b59fd4555"
+    },
+    {
+      "region": "taiwan",
+      "name": "Marriott Taipei Twin Towers",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "8a7227bd0026aa08"
+    },
+    {
+      "region": "taiwan",
+      "name": "Farglory Hotel Hualien, Vignette Collection",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "b008d87dad62015c"
+    },
+    {
+      "region": "taiwan",
+      "name": "Ambassador Palace Hotel Taipei",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "407a5585707d631d"
+    },
+    {
+      "region": "taiwan",
+      "name": "HUALUXE Taipei",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "c3564aaf79591833"
+    },
+    {
+      "region": "taiwan",
+      "name": "新竹承億酒店",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "ce31134943d8812f"
+    },
+    {
+      "region": "taiwan",
+      "name": "曇－聽琉嶼",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "38751f633a2f97c5"
+    },
+    {
+      "region": "taiwan",
+      "name": "曇－池上早稻",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "f0a0f848ffa0bed6"
+    },
+    {
+      "region": "taiwan",
+      "name": "林口晶英酒店",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "de5e8eb492be4b3b"
+    },
+    {
+      "region": "japan",
+      "name": "Four Seasons Resort and Residences Okinawa",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "0d7ae2a079f8694f"
+    },
+    {
+      "region": "japan",
+      "name": "Waldorf Astoria Tokyo Nihonbashi",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "62866458610ffeeb"
+    },
+    {
+      "region": "japan",
+      "name": "HOSHINOYA Asuka",
+      "scope": "official-specific",
+      "livePrice": true,
+      "id": "064c418364d1a00a"
+    },
+    {
+      "region": "japan",
+      "name": "Andaz Hiroshima",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "4d4802b04b94b3eb"
+    },
+    {
+      "region": "japan",
+      "name": "Alila Sengokuhara Hakone",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "6462ebe149f8ec3a"
+    },
+    {
+      "region": "japan",
+      "name": "Aman Niseko",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "e874e132f3c708e4"
+    },
+    {
+      "region": "japan",
+      "name": "Tokyo, Dorchester Collection",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "171989c28d5fc813"
+    },
+    {
+      "region": "japan",
+      "name": "Regent Kyoto",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "ce1d5ddaf4a6ef68"
+    },
+    {
+      "region": "japan",
+      "name": "Rosewood Tokyo",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "a9c051ac5a9234e7"
+    },
+    {
+      "region": "japan",
+      "name": "Mandarin Oriental Setouchi at Naoshima",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "39950a10722e5ae6"
+    },
+    {
+      "region": "japan",
+      "name": "Fairmont Niseko",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "a96e8bedcafcb815"
+    },
+    {
+      "region": "japan",
+      "name": "TRUNK(HOTEL) SAPPORO",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "1b7740ddbdfac8af"
+    },
+    {
+      "region": "japan",
+      "name": "Mandarin Oriental Setouchi at Takamatsu",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "7beb545f6098ab63"
+    },
+    {
+      "region": "japan",
+      "name": "Upper House Tokyo",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "ec490b427533f5f0"
+    },
+    {
+      "region": "japan",
+      "name": "Conrad Yokohama",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "4f333e375bb71b80"
+    },
+    {
+      "region": "japan",
+      "name": "Raffles Tokyo",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "384c6e8be5a83ec9"
+    },
+    {
+      "region": "japan",
+      "name": "Conrad Kobe",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "cec1adfb59b384b5"
+    },
+    {
+      "region": "japan",
+      "name": "LXR Hotels & Resorts, Hakone Gora",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "f068d13b625163e4"
+    },
+    {
+      "region": "japan",
+      "name": "Umiuta Hiroshima, LXR Hotels & Resorts",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "8007ca9e0be6980a"
+    },
+    {
+      "region": "japan",
+      "name": "Kasara Niseko Village, LXR Hotels & Resorts",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "e2b27962b1b6ccbc"
+    },
+    {
+      "region": "japan",
+      "name": "TRUNK(HOTEL) DOGENZAKA",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "b0f2cd09cf62c60b"
+    },
+    {
+      "region": "japan",
+      "name": "GRAND GENTLE KOBE",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "1034683be82f6af3"
+    },
+    {
+      "region": "japan",
+      "name": "Atona Yufu",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "48f0ed45a7fcfdbb"
+    },
+    {
+      "region": "japan",
+      "name": "Atona Yakushima",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "ce8a1cec24b90c52"
+    },
+    {
+      "region": "japan",
+      "name": "Atona Hakone",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "8562eb1acc2cd080"
+    },
+    {
+      "region": "japan",
+      "name": "Atona Kuju",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "341bee7976e3738d"
+    },
+    {
+      "region": "japan",
+      "name": "Atona Yoichi",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "203074951df370df"
+    },
+    {
+      "region": "japan",
+      "name": "THE GENTLE OSAKA KITAHAMA",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "3b345c05f6667b80"
+    },
+    {
+      "region": "japan",
+      "name": "T&G Hotel Project, Tokyo Minato",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "53eed29b512c8db9"
+    },
+    {
+      "region": "japan",
+      "name": "Regent Karuizawa",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "f5c28abe30661d85"
+    },
+    {
+      "region": "japan",
+      "name": "Park Hyatt Sapporo",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "479b329dd27a0696"
+    },
+    {
+      "region": "japan",
+      "name": "HOTEL NEI NARA",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "08a3d6ce41ad5eea"
+    },
+    {
+      "region": "japan",
+      "name": "Yokohama Royal Park Hotel, The Luxury Collection",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "e109adff055a6989"
+    },
+    {
+      "region": "japan",
+      "name": "NOWA by RIHGA Kobe Arima",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "9f90b517e3bb3f80"
+    },
+    {
+      "region": "japan",
+      "name": "NOWA by RIHGA Hakone Gora",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "acc445153ca51530"
+    },
+    {
+      "region": "japan",
+      "name": "花と翳",
+      "scope": "official-specific",
+      "livePrice": true,
+      "id": "aa5443b447b5c69f"
+    },
+    {
+      "region": "japan",
+      "name": "NAPHA KWANYA",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "b05e20a23ddebe34"
+    },
+    {
+      "region": "japan",
+      "name": "HOTEL THE NORTH -TSURUGA-",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "47442b7521e49986"
+    },
+    {
+      "region": "japan",
+      "name": "Regina Resort Nasu",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "fbf5db8d119891fb"
+    },
+    {
+      "region": "japan",
+      "name": "Six Senses Myoko",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "558c577c421ce5d9"
+    },
+    {
+      "region": "japan",
+      "name": "Anantara Karuizawa Retreat",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "d5048cdc968cff58"
+    },
+    {
+      "region": "japan",
+      "name": "THE MARITIME HOTEL YOKOHAMA BAY",
+      "scope": "official-specific",
+      "livePrice": true,
+      "id": "e7d9d13349e9be52"
+    },
+    {
+      "region": "korea",
+      "name": "Rosewood Seoul",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "c3f365ca6fb119c1"
+    },
+    {
+      "region": "korea",
+      "name": "Mandarin Oriental Seoul",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "cc5acbf9ea892032"
+    },
+    {
+      "region": "korea",
+      "name": "Paradise Jangchung",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "a1478841ff0f707b"
+    },
+    {
+      "region": "korea",
+      "name": "Sheraton Seoul (Yongsan)",
+      "scope": "attributed-secondary-specific",
+      "livePrice": false,
+      "id": "c628208146161483"
+    },
+    {
+      "region": "korea",
+      "name": "Aman Seoul",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "454c23a04a9215a0"
+    },
+    {
+      "region": "korea",
+      "name": "The Plaza Seoul",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "e42f2e5dacf37594"
+    },
+    {
+      "region": "korea",
+      "name": "InterContinental Pyeongtaek",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "88a66f3bcebfc593"
+    },
+    {
+      "region": "korea",
+      "name": "JW Marriott Yeosu",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "f38c046a7e5d5fc0"
+    },
+    {
+      "region": "korea",
+      "name": "Banyan Tree Busan Haeundae",
+      "scope": "official-specific",
+      "livePrice": true,
+      "id": "465930a3b976de29"
+    },
+    {
+      "region": "asia",
+      "name": "Four Seasons Hotel Shanghai",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "8e5c4997199a92c5"
+    },
+    {
+      "region": "asia",
+      "name": "Conrad Kuala Lumpur",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "cabdc15825982c08"
+    },
+    {
+      "region": "asia",
+      "name": "Mandarin Oriental Hangzhou",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "0e99a2fc9cb575f0"
+    },
+    {
+      "region": "asia",
+      "name": "Conrad Bangkok Sukhumvit Queen’s Park",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "f61d59dec22eb0f2"
+    },
+    {
+      "region": "asia",
+      "name": "The Hari Singapore, Vignette Collection",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "ae0524ad442d92bf"
+    },
+    {
+      "region": "asia",
+      "name": "The Lind Coron",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "c40decd5aab55d49"
+    },
+    {
+      "region": "asia",
+      "name": "Six Senses Bali",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "fce48a183801d33f"
+    },
+    {
+      "region": "asia",
+      "name": "Shanghai Sheshan Quarry Hotel",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "4861ee3ce8c7e137"
+    },
+    {
+      "region": "asia",
+      "name": "Centara Reserve Krabi",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "4e15564c0de61c58"
+    },
+    {
+      "region": "europe",
+      "name": "Four Seasons Hotel Berlin",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "b1d8f811c8f986c6"
+    },
+    {
+      "region": "europe",
+      "name": "The Park Gstaad, A Four Seasons Hotel",
+      "scope": "official-specific",
+      "livePrice": false,
+      "id": "78bef9701ad811c9"
+    },
+    {
+      "region": "europe",
+      "name": "Four Seasons Hotel Sevilla",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "4b7924440060dc30"
+    },
+    {
+      "region": "europe",
+      "name": "Four Seasons Resort and Residences Porto Heli",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "fbf37d6ac22b9402"
+    },
+    {
+      "region": "europe",
+      "name": "Four Seasons Resort Puglia",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "a8241d3dd1125196"
+    },
+    {
+      "region": "mea",
+      "name": "Four Seasons Hotel Madinah",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "334a5ba2ff217e83"
+    },
+    {
+      "region": "mea",
+      "name": "Four Seasons Hotel and Private Residences Jeddah at the Corniche",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "b6287e7dd2892486"
+    },
+    {
+      "region": "mea",
+      "name": "Four Seasons Hotel Diriyah",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "3c471e873601c9b0"
+    },
+    {
+      "region": "mea",
+      "name": "Four Seasons Resort NEOM at Sindalah",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "80cf665ad25e116c"
+    },
+    {
+      "region": "mea",
+      "name": "Four Seasons Resort Ajman at Al Zorah",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "1e03f239489d632e"
+    },
+    {
+      "region": "mea",
+      "name": "Four Seasons Resort and Residences Ras Al Khaimah at Mina",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "f6bb19f683df3a37"
+    },
+    {
+      "region": "mea",
+      "name": "Four Seasons Hotel and Private Residences New Cairo Capital at Madinaty",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "60cabe54b615e293"
+    },
+    {
+      "region": "mea",
+      "name": "Four Seasons Hotel Luxor",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "7c1f5b81b4b98f94"
+    },
+    {
+      "region": "mea",
+      "name": "Four Seasons Resort Zanzibar",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "7850a4200e374004"
+    },
+    {
+      "region": "mea",
+      "name": "Four Seasons Hotel Beirut",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "99ea2b25a275b675"
+    },
+    {
+      "region": "americas",
+      "name": "Four Seasons Hotel and Private Residences Jacksonville",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "a12d354a73c29117"
+    },
+    {
+      "region": "americas",
+      "name": "Four Seasons Resort The Biltmore Santa Barbara",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "7e1f84305a4b3436"
+    },
+    {
+      "region": "americas",
+      "name": "Four Seasons Resort and Residences Deer Valley",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "97e6e8709fe93e63"
+    },
+    {
+      "region": "americas",
+      "name": "Four Seasons Resort and Residences Telluride",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "dbd38b75d6c35c5a"
+    },
+    {
+      "region": "americas",
+      "name": "Four Seasons Hotel and Residences Charleston",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "818f7d34120440f4"
+    },
+    {
+      "region": "americas",
+      "name": "Four Seasons Hotel Rio de Janeiro",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "a1181037f4b74b88"
+    },
+    {
+      "region": "americas",
+      "name": "Four Seasons Resort and Residences Caye Chapel",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "0827b7b0af4d1679"
+    },
+    {
+      "region": "americas",
+      "name": "Four Seasons Resort and Residences Dominican Republic at Tropicalia",
+      "scope": "official-pipeline-only",
+      "livePrice": false,
+      "id": "55b8ccf823245a7a"
+    }
+  ]
+}

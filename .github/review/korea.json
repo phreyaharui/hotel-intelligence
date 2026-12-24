@@ -74,23 +74,22 @@
   },
   "e42f2e5dacf37594": {
     "state": "done",
-    "date": "2026-12-22",
-    "note": "韓媒列整修後於 2029 年重開，確切日期待定。",
+    "date": "2026-12-24",
+    "note": "韓華正式公告9/30停業、2029工程目標、套房/酒廊擴充及LHW申請規劃，非已加入，未確認未來加盟品牌。",
     "sources": [
-      "https://biz.chosun.com/en/en-retail/2026/11/20/QDZHTNQKNZEZFB5WXM6SXCGATU/"
+      "https://www.hwrc.co.kr/hwrc/news_room/news_room_view.do?news_room_seq=146&num=122&num=87"
     ],
-    "hash": "a97c32e9b44ab035ad91e6c54b0a818b74858a56f53d422eab14b716dd29d1c8"
+    "hash": "1a5ae1faf1cf576c87eab1f66683e5b40844d636c57a3a056a3fb34ef995f71f"
   },
   "f38c046a7e5d5fc0": {
     "state": "issue",
-    "date": "2026-12-22",
+    "date": "2026-12-24",
     "due": "2027-01-04",
-    "note": "2027 年 3 月預計動工，2029 年為完工目標。入住日期未定。",
+    "note": "12/20報導引主管機關2030上半年開幕及約260房。官方7月證實五星JW，業主正式迎賓日未公布；3月僅初期施工，勿當作開幕。",
     "sources": [
       "https://www.gfez.go.kr/prog/bbsArticle/BBSMSTR_000000000063/view.do?mno=sub04_0303&nttId=B000000025840Jh8vA7w",
-      "https://www.cms.gfez.go.kr/kor/index.do",
-      "https://biz.heraldcorp.com/article/10965878"
+      "https://mbiz.heraldcorp.com/article/10974962?sec="
     ],
-    "hash": "5b717db152e5cd066ac8c484f147a7228130b104362257cc3f0d6c0c43141413"
+    "hash": "2780b21126f80e4a214208f1455ce78381e191f47f8a0622ac3cd24c313ea0ae"
   }
 }
