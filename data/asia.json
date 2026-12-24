@@ -6,16 +6,21 @@
       "上海",
       "Four Seasons",
       "2028",
-      "月份待定",
+      "月份待定 · 160 間",
       "https://www.fourseasons.com/newopenings/",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "四季在新開幕清單列出上海新館，目標為 2028 年。",
+    "links": [
+      [
+        "四季開發公告",
+        "https://press.fourseasons.com/content/fourseasons_pressroom/printView.html?pageToPrint=%2Fcontent%2Ffourseasons_pressroom%2Fen%2Fnews%2Fcorporate%2F2023%2Fnew_four_seasons_in__221060065"
+      ]
+    ],
+    "progress": "四季新開幕清單以 2028 年為目標。2023 年原公告為 2027 年，規劃淮海中路 44 層建物內 160 間客房與套房。",
     "risk": "",
-    "checked": "2026-12-22",
+    "checked": "2026-12-24",
     "adminDivision1": "上海市"
   },
   {
@@ -1556,16 +1561,21 @@
       "寧波",
       "Rosewood",
       "TBA",
-      "開幕年待定",
+      "200 間",
       "https://www.rosewoodhotels.com/en/ningbo",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "瑰麗已設置寧波單館頁，尚未公布開幕日期。",
+    "links": [
+      [
+        "品牌官方詳細介紹",
+        "https://m.rosewoodhotels.com/en/ningbo"
+      ]
+    ],
+    "progress": "瑰麗單館介紹規劃 185 間客房及 15 間套房，位於複合大樓第 43 至 56 層。舊版網站 2024 年已過，未見可靠更新開幕日。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-24",
     "adminDivision1": "浙江省"
   },
   {
@@ -1641,11 +1651,15 @@
       [
         "AWC 閉館整修公告",
         "https://www.assetworldcorp-th.com/en/portfolio/hospitalities/890/the-westin-siray-bay-resort-and-spa-phuket"
+      ],
+      [
+        "AWC 2026 年第 3 季投資人簡報",
+        "https://hub.optiwise.io/storage/8/presentation/2026/20261125-awc-oppday-3q2026.pdf#page=28"
       ]
     ],
-    "progress": "AWC 收購原威斯汀後，與萬豪簽約改建為麗思卡爾頓。AWC 於 2026 年第 1 季簡報中預估 2027 年開幕。",
+    "progress": "AWC 收購原威斯汀後與萬豪簽約改建；原業主已更換。2026 年 11 月 25 日 AWC 投資人簡報仍列 2027 年，正式開幕日待確認。",
     "risk": "",
-    "checked": "2026-12-22",
+    "checked": "2026-12-24",
     "adminDivision1": "普吉府",
     "formerName": "The Westin Siray Bay Resort & Spa, Phuket",
     "ownerReview": {
@@ -1662,7 +1676,7 @@
       "checked": "2026-12-22",
       "localName": "普吉島麗思卡爾頓度假村",
       "openingLabel": "暫定重開",
-      "note": "原西瑞灣威斯汀已閉館整修。2027 年為開發商早期預估，麗思卡爾頓的重開與訂房日期待公布。",
+      "note": "原西瑞灣威斯汀仍閉館整修。AWC 2026 年 11 月簡報仍列 2027 年重開目標，正式開幕與客房開賣日待公布。",
       "url": "https://www.assetworldcorp-th.com/en/newsroom/news-activities/590/awc-signs-agreement-with-marriott-international-to-launch-the-ritz-carlton-phuket-creating-a-new-benchmark-in-luxury-hospitality-on-the-island",
       "action": "查看開發商公告"
     },
@@ -1763,8 +1777,8 @@
       "泰國",
       "芭達雅",
       "Banyan Tree",
-      "TBA",
-      "2029 或 2030 年",
+      "2030",
+      "開發商目標年 · 約 80 間",
       "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=101",
       ""
     ],
@@ -1774,11 +1788,15 @@
       [
         "Globlex 研究報告",
         "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf#page=2"
+      ],
+      [
+        "AWC 2026 年第 3 季投資人簡報",
+        "https://hub.optiwise.io/storage/8/presentation/2026/20261125-awc-oppday-3q2026.pdf#page=28"
       ]
     ],
-    "progress": "AWC 與悅榕集團已簽管理合約，規劃約 80 間。開發商年報預估 2029 年，Globlex 估計 2030 年。",
+    "progress": "AWC 年報原預估 2029 年；2026 年 11 月 25 日投資人簡報改列 2030 年，約 80 間。仍屬開發商目標，未公告正式開幕日。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-24",
     "adminDivision1": "春武里府"
   },
   {
@@ -1787,8 +1805,8 @@
       "泰國",
       "曼谷",
       "InterContinental",
-      "TBA",
-      "街區目標 2030 年 · 300 間",
+      "2030",
+      "開發商目標年 · 300 間",
       "https://www.assetworldcorp-th.com/en/newsroom/news-activities/1145/awc-and-ihg-hotels-and-resorts-sign-management-agreement-for-ruby-in-bangkok-bringing-the-first-ruby-hotel-in-thailand-and-asia-pacific",
       ""
     ],
@@ -1802,11 +1820,15 @@
       [
         "Globlex 研究報告",
         "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf#page=2"
+      ],
+      [
+        "AWC 2026 年第 3 季投資人簡報",
+        "https://hub.optiwise.io/storage/8/presentation/2026/20261125-awc-oppday-3q2026.pdf#page=28"
       ]
     ],
-    "progress": "AWC 與 IHG 已簽約。洲際與金普頓同屬 Woeng Nakornkasem Yaowaraj 開發案。街區預計 2030 年開幕，單館日期待定。",
+    "progress": "2026 年 11 月 25 日 AWC 投資人簡報將本館單獨列入 2030 年開發排程，不再僅是街區整體目標。單館正式開幕日待定。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-24",
     "adminDivision1": "曼谷"
   },
   {
@@ -2136,16 +2158,16 @@
       "成都",
       "Regent",
       "2029",
-      "第 3 季",
+      "第 3 季 · 180 間",
       "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-expands-its-upper-luxury-presence-in-greater-china-with-the-signing-of-regent-chengdu",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [],
-    "progress": "洲際酒店集團公布成都麗晶簽約，預計於 2029 年第 3 季開幕。",
+    "progress": "洲際酒店集團與新希望地產簽約，預計 2029 年第 3 季開幕，位於成都錦江區 233 公尺地標大樓第 39 至 48 層，規劃 180 間客房與套房。",
     "risk": "",
-    "checked": "2026-12-22",
+    "checked": "2026-12-24",
     "adminDivision1": "四川省"
   },
   {
@@ -2310,7 +2332,7 @@
       "曼谷",
       "JW Marriott",
       "2028",
-      "開發商預估",
+      "開發商預估 · 368 間",
       "https://www.assetworldcorp-th.com/en/newsroom/news-activities/918/awc-and-marriott-international-to-launch-bangkok-s-first-and-largest-recreation-led-leisure-mice-destination-with-jw-marriott-at-jubilee-prestige-tower",
       "改裝重開"
     ],
@@ -2328,11 +2350,15 @@
       [
         "收購紀錄",
         "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=29"
+      ],
+      [
+        "AWC 2026 年第 3 季投資人簡報",
+        "https://hub.optiwise.io/storage/8/presentation/2026/20261125-awc-oppday-3q2026.pdf#page=28"
       ]
     ],
-    "progress": "AWC 收購 Le Concorde 後，暫以 Jubilee Prestige 營運，預計改裝後於 2028 年以 JW 萬豪品牌迎賓。",
+    "progress": "AWC 收購 Le Concorde 後暫以 Jubilee Prestige 營運。管理協議公布 368 間客房，2026 年 11 月投資人簡報維持 2028 年改裝重開目標。",
     "risk": "",
-    "checked": "2026-12-22",
+    "checked": "2026-12-24",
     "adminDivision1": "曼谷",
     "formerName": "Jubilee Prestige Hotel Ratchadapisek",
     "ownerReview": {
@@ -2394,8 +2420,8 @@
       "泰國",
       "曼谷",
       "Kimpton",
-      "TBA",
-      "街區目標 2030 年 · 逾 110 間",
+      "2030",
+      "開發商目標年 · 逾 110 間",
       "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=100",
       ""
     ],
@@ -2409,11 +2435,15 @@
       [
         "Globlex 研究報告",
         "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf#page=2"
+      ],
+      [
+        "AWC 2026 年第 3 季投資人簡報",
+        "https://hub.optiwise.io/storage/8/presentation/2026/20261125-awc-oppday-3q2026.pdf#page=28"
       ]
     ],
-    "progress": "AWC 與 IHG 已簽約。洲際與金普頓同屬 Woeng Nakornkasem Yaowaraj 開發案。街區預計 2030 年開幕，單館日期待定。",
+    "progress": "2026 年 11 月 25 日 AWC 投資人簡報將本館單獨列入 2030 年開發排程，不再僅是街區整體目標。單館正式開幕日待定。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-24",
     "adminDivision1": "曼谷"
   },
   {
@@ -3489,7 +3519,7 @@
       "Shanghai Sheshan Quarry Hotel",
       "中國大陸",
       "上海",
-      "Hilton（品牌待確認）",
+      "獨立飯店（Hilton Honors）",
       "2027",
       "1 月 1 日",
       "https://www.hilton.com/en/hotels/shacaci-shanghai-sheshan-quarry-hotel/",
@@ -3515,9 +3545,9 @@
         "https://www.ihg.com/intercontinental/hotels/gb/en/shanghai/shghe/hoteldetail"
       ]
     ],
-    "progress": "飯店向《時代財經》確認，業主仍為世茂集團。2027 年 1 月起由希爾頓接手營運，飯店沿用原有客房。",
+    "progress": "飯店向《時代財經》確認業主仍為世茂集團。2027 年 1 月起由希爾頓接手營運；希爾頓官網明示為加入 Hilton Honors 的獨立飯店，康萊德正式掛牌仍待確認。",
     "risk": "",
-    "checked": "2026-12-22",
+    "checked": "2026-12-24",
     "adminDivision1": "上海市",
     "scopeReview": {
       "basis": "luxury",
@@ -3536,13 +3566,13 @@
     "bookingStatus": "已開放訂房 · 飯店直訂",
     "booking": {
       "status": "open",
-      "checked": "2026-12-22",
+      "checked": "2026-12-24",
       "channel": "飯店直訂",
       "openingLabel": "營運轉換",
       "localName": "上海佘山世茂深坑酒店",
       "firstStay": "2027-01-01",
       "stayLabel": "新館名適用",
-      "note": "希爾頓已接受 1 月 1 日起的住宿預訂，訂房頁使用深坑酒店館名。康萊德正式掛牌日期仍待確認。",
+      "note": "希爾頓官網已接受 1 月 1 日起預訂，查到 1 月 1 日至 2 日的雙人房價。官網說明為加入 Hilton Honors 的獨立飯店，仍未確認康萊德掛牌。",
       "url": "https://www.hilton.com/en/hotels/shacaci-shanghai-sheshan-quarry-hotel/",
       "action": "查詢希爾頓房價"
     },
@@ -4535,6 +4565,45 @@
       "巴內帕山谷",
       "Aarunya Nepal",
       "巴尼帕"
+    ]
+  },
+  {
+    "row": [
+      "Paradisus Jomtien Resort",
+      "泰國",
+      "芭達雅",
+      "Paradisus by Meliá",
+      "TBA",
+      "2030 或 2031 年",
+      "https://hub.optiwise.io/storage/8/presentation/2026/20261125-awc-oppday-3q2026.pdf#page=28",
+      ""
+    ],
+    "official": true,
+    "profile": "Paradisus by Meliá 在泰國的首個規劃項目，以中天海灘為基地，主打奢華全包式住宿，結合休閒活動、海灘俱樂部及當地文化體驗。",
+    "links": [
+      [
+        "2026 年 9 月雙方合作公告",
+        "https://www.assetworldcorp-th.com/en/newsroom/news-activities/1133/awc-and-meli%C3%A1-hotels-international-scale-strategic-partnership-to-expand-luxury-and-lifestyle-portfolio-with-over-3000-keys-across-destinations"
+      ],
+      [
+        "2024 年原始管理協議公告",
+        "https://www.assetworldcorp-th.com/en/newsroom/news-activities/771/awc-and-meli%C3%A1-hotels-international-introduce-meli%C3%A1-and-paradisus-brands-in-pattaya-offering-a-world-class-luxury-experience-to-strengthen-sustainable-beachfront-tourism-for-thailand"
+      ]
+    ],
+    "progress": "AWC 與 Meliá 規劃在芭達雅中天海灘開設奢華全包式度假村。2026 年 9 月公告以 2031 年為目標，11 月投資人簡報改列 2030 年；兩份官方時程不同，尚待確認。",
+    "risk": "官方開發時程有差異，最早目標可能是 2030 年，亦可能超出 2027–2030 追蹤範圍。",
+    "checked": "2026-12-24",
+    "adminDivision1": "春武里府",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.assetworldcorp-th.com/en/newsroom/news-activities/1133/awc-and-meli%C3%A1-hotels-international-scale-strategic-partnership-to-expand-luxury-and-lifestyle-portfolio-with-over-3000-keys-across-destinations",
+      "checked": "2026-12-24"
+    },
+    "searchAliases": [
+      "Paradisus Jomtien Hotel by Melia",
+      "芭達雅中天海灘",
+      "Paradisus by Meliá",
+      "Jomtien"
     ]
   }
 ]

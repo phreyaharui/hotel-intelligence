@@ -170,4 +170,11 @@ for(const [name,origin,debut] of [['Ruby','DE','AT'],['InterContinental','US','B
   assert.equal(b.countryCode,origin,name+' origin');
   assert.equal(b.debutCode,debut,name+' debut');
 }
+const meliaGroup=data.groups.find(g=>g.id==='LHI-GRP-00098');
+assert.equal(meliaGroup.brands.length,9);
+assert.deepEqual(meliaGroup.brands.map(b=>b.officialDevelopmentSegment),['Luxury','Luxury','Luxury','Luxury','Premium','Premium','Premium','Essential','Essential']);
+assert(meliaGroup.brands.every(b=>b.chainScale===null));
+assert(meliaGroup.brands.find(b=>b.name==='Affiliated by Meliá').description.includes('不代表'));
+assert.equal(data.groups.find(g=>g.id==='LHI-GRP-00099').brands.length,2);
+assert.equal(data.groups.find(g=>g.id==='LHI-GRP-00100').brands.length,1);
 console.log('Brand history, introduction length and country consistency passed');

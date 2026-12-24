@@ -4945,17 +4945,19 @@
     "id": "melia-rewards",
     "name": "MeliáRewards",
     "owner": "Meliá Hotels International 美利亞",
-    "groups": [],
+    "groups": [
+      "LHI-GRP-00098"
+    ],
     "brands": [
-      "Gran Meliá",
+      "Gran Meliá Hotels & Resorts",
+      "The Meliá Collection",
       "ME by Meliá",
       "Paradisus by Meliá",
       "Meliá Hotels & Resorts",
-      "The Meliá Collection",
       "ZEL",
       "INNSiDE by Meliá",
       "Sol by Meliá",
-      "Affiliated by Meliá（參與館）"
+      "Affiliated by Meliá"
     ],
     "aliases": [
       "Meliá Rewards",
@@ -5018,7 +5020,8 @@
       "2027 年新制 Status Credits 為會籍進度單位，每 EUR1 合格消費得 1，不能兌獎；可兌換的 MeliáRewards Points 是另一種點數。",
       "2027 年金級以上新增視房況提早入住都市館 11:00、度假館 12:00、迎賓禮；白金以上指定 VIP 休息區私人入住登記及兩次 LoungeKey 機場貴賓室（與飯店酒廊分開）。",
       "同行早餐為會員付原價早餐後的同行者免費，不是雙人免費早餐；全包或非自營餐廳排除。",
-      "2027 年起一般點數連續 12 個月未賺取或兌換即失效；購點不會重置活動期限，指定贈點另為 24 個月。白金以上兩次 LoungeKey 機場貴賓室須於會籍期間申請，失去白金／終身白金後未用額度取消。"
+      "2027 年起一般點數連續 12 個月未賺取或兌換即失效；購點不會重置活動期限，指定贈點另為 24 個月。白金以上兩次 LoungeKey 機場貴賓室須於會籍期間申請，失去白金／終身白金後未用額度取消。",
+      "集團九個官方品牌／合作標籤均有參與館，並非每間合作酒店均適用。正式條款附件排除 Madrid Airport Suites Affiliated by Meliá 七晚以上住宅型住宿、Meliá White House Apartments、ME Dubai Residences 及其他未列入的非集團行銷或管理館。"
     ],
     "sources": [
       {
@@ -5036,6 +5039,10 @@
       {
         "label": "2027 新制完整條款",
         "url": "https://dam.melia.com/melia/file/FJUPSHLVZFoXxjFrt2YQ.pdf"
+      },
+      {
+        "label": "官方參與館及兌換說明",
+        "url": "https://www.melia.com/en/meliarewards/partners/hoteles"
       }
     ],
     "checked": "2026-12-24",
@@ -6453,5 +6460,189 @@
     "booking": "經指定微信小程式預訂適用房價；不直接套用至其他半島酒店或其他訂房管道。",
     "renewal": "未公開固定保級週期；依個別會員禮券與活動期限。",
     "rooms": "目前未公開多房共用權益的通用條款。"
+  },
+  {
+    "id": "ayana-rewards",
+    "name": "AYANA Rewards",
+    "owner": "AYANA Hospitality",
+    "groups": [
+      "LHI-GRP-00099"
+    ],
+    "brands": [
+      "AYANA",
+      "Delonix",
+      "AYANA Midplaza Jakarta",
+      "AYANA Komodo Waecicu Beach",
+      "AYANA Segara Bali",
+      "AYANA Villas Bali",
+      "AYANA Resort Bali",
+      "RIMBA by AYANA Bali",
+      "Delonix Hotel Karawang"
+    ],
+    "aliases": [
+      "阿雅娜會員",
+      "AYANA"
+    ],
+    "summary": "印尼指定飯店及度假村合格住宿晚數或消費點數升級，點數可折抵房價及兌換住宿等獎勵。",
+    "period": "每曆年，按合格晚數或會籍點數",
+    "notes": [
+      "免費個人會員。多數參與館合格消費每 IDR10,000 得 1 點；Delonix Hotel／Residences Karawang、Midplaza Prima Office、The Plaza Residence、AYANA Residences、Riverside Golf Club 每 IDR15,000 得 1 點。稅、服務費與小費不計。",
+      "Gold/Platinum 加贈分別 25/50%，但 Delonix Residences 10/25%；Midplaza Prima Office、The Plaza Residence 及 AYANA Residences 無菁英加贈。加贈不列為會籍點數。",
+      "Gold 及 Platinum 的 11:00 早到、16:00／18:00 晚退及同客房類型升一級均視抵達房況；不適用住宅、多臥客房及別墅升等。30 晚以上連住及住宅不享標準住宿禮遇。",
+      "Platinum 一次雙人早餐僅限不含早餐的合格房價，峇里島與科莫多館不適用；該兩地 Gold／Platinum 提供每次住宿 IDR750,000／1,500,000 合格掛房帳餐飲或水療額度，不能抵房費，不可轉讓，當次未用失效。",
+      "指定餐廳與水療折扣 10/15/20%，部分第三方餐廳及水療項目除外。餐飲積點每帳單最多 10 人。非合格房價住宿仍可累積合格掛房帳雜費。",
+      "點數加現金最低 500 點，限官方合格標示房型價，仍可得合格點數；免費住宿券等不計合格房費點數。一般兌換券最長 180 天。"
+    ],
+    "tiers": [
+      {
+        "name": "Silver",
+        "requirement": "免費加入",
+        "earn": "每 IDR10,000 1 點；例外館 IDR15,000",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": ""
+      },
+      {
+        "name": "Gold",
+        "requirement": "20 晚或 8,000 會籍點",
+        "earn": "合格積點 +25%；例外另計",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "同類房型升 1 級，視房況",
+        "checkout": "16:00，視房況"
+      },
+      {
+        "name": "Platinum",
+        "requirement": "50 晚或 20,000 會籍點",
+        "earn": "合格積點 +50%；例外另計",
+        "breakfast": "一次雙人，合格館別與房價",
+        "lounge": "",
+        "upgrade": "同類房型升 1 級，視房況",
+        "checkout": "18:00，視房況"
+      }
+    ],
+    "sources": [
+      {
+        "label": "正式條款（2025/6/20）",
+        "url": "https://www.ayana.com/rewards/terms-and-conditions/"
+      },
+      {
+        "label": "官方現行會員權益",
+        "url": "https://www.ayana.com/rewards/member-benefits/"
+      },
+      {
+        "label": "官方 FAQ",
+        "url": "https://www.ayana.com/rewards/faqs/"
+      },
+      {
+        "label": "2024 會員制度改版公告",
+        "url": "https://www.ayana.com/media-center/press-release/ayana-rewards-update/"
+      }
+    ],
+    "featured": 0,
+    "kind": "集團會員",
+    "checked": "2026-12-24",
+    "artwork": {
+      "title": "金巴蘭海崖",
+      "story": "峇里島 AYANA 的 Rock Bar 位於金巴蘭海邊岩崖，卡面以層疊崖線、海平面及夕陽勾勒此地標。",
+      "urls": [
+        "https://www.ayana.com/bali/meetings/rock-bar/"
+      ]
+    },
+    "booking": "會員本人合格住房，官網、指定會員網站或飯店直訂；第三方、旅行社、批發、團體及免費券排除。合格雜費可按個別規則積點。",
+    "renewal": "會籍達標或續級有效至次年底，按年度晚數或會籍點數保級。最後一次合格活動（含會員網站登入）起 24 個月無活動，帳戶停用、點數失效；補登須於退房或消費後 60 天內提出。",
+    "rooms": "本人實住、同日期及同會員號／電子郵件，最多五房可積點；條款以訂房數與住宿天數定義合格晚數。住宿禮遇只給本人所住房，不能把多房額度合併。"
+  },
+  {
+    "id": "santhiya-loyalty",
+    "name": "Santhiya Loyalty Program",
+    "owner": "Santhiya Resorts & Spas",
+    "groups": [
+      "LHI-GRP-00100"
+    ],
+    "brands": [
+      "Santhiya",
+      "Santhiya Koh Yao Yai Resort & Spa",
+      "Santhiya Koh Phangan Resort & Spa",
+      "Santhiya Koh Chang Resort",
+      "Santhiya Phuket Natai Resort & Spa"
+    ],
+    "aliases": [
+      "Santhiya Rewards",
+      "Santhiya Membership"
+    ],
+    "summary": "泰國四間度假村免費住房會員，依合格住宿與館內消費升級，獲官網付款回饋。",
+    "period": "合格消費累計，效期依會員活動",
+    "notes": [
+      "合格消費涵蓋住房、館內設施、服務及餐飲；外包服務排除，已用回饋不得再積累。",
+      "官方稱 Cashback，非可兌現現金，亦不能作為住宿折扣；官網付款取得的回饋可於四館依規則用於館內付款；現場付款回饋依條文限後續住宿時使用。不可轉售、分享、轉讓或兌現。",
+      "各級會員享官網最佳房價保證；金／白金延遲退房須入住時通知櫃檯，視房況。未公開固定跨房累計規則或會員早餐、酒廊、升等承諾。"
+    ],
+    "tiers": [
+      {
+        "name": "Member",
+        "requirement": "免費註冊",
+        "earn": "官網合格付款 5% 回饋",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": ""
+      },
+      {
+        "name": "Silver",
+        "requirement": "THB 100,001–200,000",
+        "earn": "官網合格付款 10% 回饋",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": ""
+      },
+      {
+        "name": "Gold",
+        "requirement": "THB 200,001–300,000",
+        "earn": "官網合格付款 15% 回饋",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": "15:00，視房況"
+      },
+      {
+        "name": "Platinum",
+        "requirement": "超過 THB 300,000",
+        "earn": "官網合格付款 20% 回饋",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": "18:00，視房況"
+      }
+    ],
+    "sources": [
+      {
+        "label": "官方會員權益、條款及有效期限",
+        "url": "https://www.santhiya.com/privilege"
+      },
+      {
+        "label": "四間度假村及品牌介紹",
+        "url": "https://www.santhiya.com/"
+      },
+      {
+        "label": "飯店會員條款",
+        "url": "https://kohphangan.santhiya.com/membership"
+      }
+    ],
+    "featured": 0,
+    "kind": "集團會員",
+    "checked": "2026-12-24",
+    "artwork": {
+      "title": "蘭納柚木雕飾",
+      "story": "品牌於帕岸島發展以泰國北部蘭納建築與家族柚木手雕為核心的度假旅宿。卡面以木構屋簷與雕飾線條呈現這項工藝。",
+      "urls": [
+        "https://www.santhiya.com/"
+      ]
+    },
+    "booking": "須登入集團官方網站訂房付款及依合格交易規定；第三方不推定享官網回饋。",
+    "renewal": "未有合格住宿或交易，入會後 12 個月失效。曾使用會員後有效 60 個月，持續住宿延至最後住宿日起五年；失效時會籍、回饋及獎勵全數失效。",
+    "rooms": "官方未公布明確多房合併規則，依實際會員合格交易與使用規定。"
   }
 ]

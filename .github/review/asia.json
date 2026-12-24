@@ -191,14 +191,13 @@
   },
   "aae05f1830804c30": {
     "state": "issue",
-    "date": "2026-12-22",
-    "due": "2027-01-04",
-    "note": "開發商確認改建，2027 年為初步規劃。缺近期重開或預訂日期。",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "AWC 收購原威斯汀後與萬豪簽約改建；原業主已更換。2026 年 11 月 25 日 AWC 投資人簡報仍列 2027 年，正式開幕日待確認。",
     "sources": [
-      "https://www.assetworldcorp-th.com/en/newsroom/news-activities/590/awc-signs-agreement-with-marriott-international-to-launch-the-ritz-carlton-phuket-creating-a-new-benchmark-in-luxury-hospitality-on-the-island",
-      "https://hub.optiwise.io/storage/8/presentation/2026/20260514-awc-oppday-1q2026.pdf#page=26"
+      "https://hub.optiwise.io/storage/8/presentation/2026/20261125-awc-oppday-3q2026.pdf#page=28"
     ],
-    "hash": "ecfa9ee4a73614d17904038839b05cf3ccf3df96d155fdd69f21213d3461f290"
+    "hash": "188304cc3a4093d3ca1b0cc7be4c2318fdc006186af6df6c4429b201cda661d0"
   },
   "130d6474d2857ade": {
     "state": "issue",
@@ -341,13 +340,13 @@
   },
   "4861ee3ce8c7e137": {
     "state": "issue",
-    "date": "2026-12-22",
-    "due": "2026-12-29",
-    "note": "希爾頓明列接受元旦起住宿，暫以深坑酒店館名接單。康萊德掛牌日期待定。",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "飯店向《時代財經》確認業主仍為世茂集團。2027 年 1 月起由希爾頓接手營運；希爾頓官網明示為加入 Hilton Honors 的獨立飯店，康萊德正式掛牌仍待確認。",
     "sources": [
       "https://www.hilton.com/en/hotels/shacaci-shanghai-sheshan-quarry-hotel/"
     ],
-    "hash": "f33c8d7caa3c8c24ac084ccb0decd5c7b81abe1d8531cfc383e2f668bb12bfa7"
+    "hash": "39b7f6854b8f114a0281829fcd94c346a7645e533a5364222135caa1add4d38a"
   },
   "9ed2b41c55fedda3": {
     "state": "issue",
@@ -550,13 +549,15 @@
     "hash": "d7b41d1fda2dfca82c873dc3f63b1723c177f0173365d34d4750f9d73f60333e"
   },
   "8e5c4997199a92c5": {
-    "state": "done",
-    "date": "2026-12-22",
-    "note": "四季新館計畫列 2028 年，未列月份。",
+    "state": "issue",
+    "lastDone": "2026-12-22",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "四季新開幕清單以 2028 年為目標。2023 年原公告為 2027 年，規劃淮海中路 44 層建物內 160 間客房與套房。",
     "sources": [
-      "https://www.fourseasons.com/newopenings/"
+      "https://press.fourseasons.com/content/fourseasons_pressroom/printView.html?pageToPrint=%2Fcontent%2Ffourseasons_pressroom%2Fen%2Fnews%2Fcorporate%2F2023%2Fnew_four_seasons_in__221060065"
     ],
-    "hash": "21a3fe09f8e6e845a9ab7c60ce73705ad18794a52584305b517b6843b232dbf7"
+    "hash": "d5bd1c2a74a1dd0d21f88d1c6295029fbc5b93f16795cf98be6bb8d2ca840eeb"
   },
   "cabdc15825982c08": {
     "state": "issue",
@@ -844,13 +845,13 @@
   },
   "5db1173196429fec": {
     "state": "issue",
-    "date": "2026-12-22",
-    "due": "2027-01-04",
-    "note": "瑰麗單館頁標為未來開幕，未確認新年份。",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "瑰麗單館介紹規劃 185 間客房及 15 間套房，位於複合大樓第 43 至 56 層。舊版網站 2024 年已過，未見可靠更新開幕日。",
     "sources": [
-      "https://www.rosewoodhotels.com/en/ningbo"
+      "https://m.rosewoodhotels.com/en/ningbo"
     ],
-    "hash": "25354b5faa0f9e78aff86d152891e7651f571cac63f9ca26fe9e5b30d99ca819"
+    "hash": "ef2200dbb6e0e059dab71feddf0ab79d5013a4bf1f09ed0b0c02666d0f51bf4f"
   },
   "526169f794f8e02b": {
     "state": "done",
@@ -896,25 +897,23 @@
   },
   "8ac86d4f63539fc4": {
     "state": "issue",
-    "date": "2026-12-22",
-    "due": "2027-01-04",
-    "note": "2029 及 2030 年各有說法，未定案。",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "AWC 年報原預估 2029 年；2026 年 11 月 25 日投資人簡報改列 2030 年，約 80 間。仍屬開發商目標，未公告正式開幕日。",
     "sources": [
-      "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=101",
-      "https://www.globlex.co.th/research/research_36738_1_AWC_Review3Q69_011226.pdf#page=2"
+      "https://hub.optiwise.io/storage/8/presentation/2026/20261125-awc-oppday-3q2026.pdf#page=28"
     ],
-    "hash": "e1fe5bbeb75cf7c21b144a4d249e70cbd14589ae7d2a7bee8280570c6de86d1e"
+    "hash": "5091ec6c04ae3e3788eb4b1e01c853909a096af35f01e963f9ce1dd5b84c1f53"
   },
   "6da454ca8efcc1f7": {
     "state": "issue",
-    "date": "2026-12-22",
-    "due": "2027-01-04",
-    "note": "2030 年屬街區計畫，洲際單館日期待定。",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "2026 年 11 月 25 日 AWC 投資人簡報將本館單獨列入 2030 年開發排程，不再僅是街區整體目標。單館正式開幕日待定。",
     "sources": [
-      "https://www.assetworldcorp-th.com/en/newsroom/news-activities/1145/awc-and-ihg-hotels-and-resorts-sign-management-agreement-for-ruby-in-bangkok-bringing-the-first-ruby-hotel-in-thailand-and-asia-pacific",
-      "https://hub.optiwise.io/storage/8/annual-report/2025/awc-one-report2025-en.pdf#page=100"
+      "https://hub.optiwise.io/storage/8/presentation/2026/20261125-awc-oppday-3q2026.pdf#page=28"
     ],
-    "hash": "83a08eb550de8e865b45de403c39110daf061f4b3e1924cbbb9207899af8c2aa"
+    "hash": "700231209d467e11fc0426d83467bc9ed3eeb324eaaee38209469acb64c4dc50"
   },
   "8b713668120d40ee": {
     "state": "done",
@@ -926,13 +925,15 @@
     "hash": "d8d25e58f34f9c5121b8f23bd5d9ee6f96f49529c00d705d000d4d904e45b058"
   },
   "65b961d56ea9fbd3": {
-    "state": "done",
-    "date": "2026-12-22",
-    "note": "成都麗晶預計 2029 年第 3 季開幕。",
+    "state": "issue",
+    "lastDone": "2026-12-22",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "洲際酒店集團與新希望地產簽約，預計 2029 年第 3 季開幕，位於成都錦江區 233 公尺地標大樓第 39 至 48 層，規劃 180 間客房與套房。",
     "sources": [
       "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-expands-its-upper-luxury-presence-in-greater-china-with-the-signing-of-regent-chengdu"
     ],
-    "hash": "66600da0bc9781dfd5f1fdb10d224b0ffbb41787b85f945cf7887506ddafc1a4"
+    "hash": "b251134a1bb607df59337796b1089134c0c96c2d9d382934c9803f2e20c1386c"
   },
   "8b988a3c8bcb89ce": {
     "state": "issue",
@@ -993,14 +994,15 @@
     "hash": "05b8b0870bc46838a09f43fabb9ee928b062d34b0da28e7b687aa6fdf8da1ca4"
   },
   "5cc23d0282aa4073": {
-    "state": "done",
-    "date": "2026-12-22",
-    "note": "先以 Jubilee 過渡，開發商預計 2028 年以 JW 萬豪迎賓。",
+    "state": "issue",
+    "lastDone": "2026-12-22",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "AWC 收購 Le Concorde 後暫以 Jubilee Prestige 營運。管理協議公布 368 間客房，2026 年 11 月投資人簡報維持 2028 年換牌目標。",
     "sources": [
-      "https://www.assetworldcorp-th.com/en/newsroom/news-activities/918/awc-and-marriott-international-to-launch-bangkok-s-first-and-largest-recreation-led-leisure-mice-destination-with-jw-marriott-at-jubilee-prestige-tower",
-      "https://hub.optiwise.io/storage/8/presentation/2026/20260514-awc-oppday-1q2026.pdf#page=26"
+      "https://hub.optiwise.io/storage/8/presentation/2026/20261125-awc-oppday-3q2026.pdf#page=28"
     ],
-    "hash": "a168e7e3b5b3096829da74674a7c17407c3177a7b74cf136ee0505de7787ec56"
+    "hash": "9035892c9fc723f024bdc421077f653dec538e84fff4dda22790fccc17e78bd9"
   },
   "5b71ab8c34e3daa4": {
     "state": "done",
@@ -1014,13 +1016,13 @@
   },
   "2a217ff44ecf8007": {
     "state": "issue",
-    "date": "2026-12-22",
-    "due": "2027-01-04",
-    "note": "2030 年是街區目標，金普頓館尚無單獨時程。",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "2026 年 11 月 25 日 AWC 投資人簡報將本館單獨列入 2030 年開發排程，不再僅是街區整體目標。單館正式開幕日待定。",
     "sources": [
-      "https://www.assetworldcorp-th.com/en/newsroom/news-activities/1145/awc-and-ihg-hotels-and-resorts-sign-management-agreement-for-ruby-in-bangkok-bringing-the-first-ruby-hotel-in-thailand-and-asia-pacific"
+      "https://hub.optiwise.io/storage/8/presentation/2026/20261125-awc-oppday-3q2026.pdf#page=28"
     ],
-    "hash": "6a7a76848fb632ff01dc48ea5b69e4768d6d6a1b26817897554222b1aed3725f"
+    "hash": "48e708b4c0e77ee7154eb1687f8481d1e08331c18b2a0dd20607662e49617570"
   },
   "d58afbd036668e25": {
     "state": "done",
@@ -1233,5 +1235,15 @@
       "https://www.travelwires.com/anantara-to-open-rebak-island-resort-in-langkawi-by-2030/"
     ],
     "hash": "b493ecfe5e3634edd45eac4f428b2648cf4ed1295a496167540c9b38cecb7f58"
+  },
+  "04b59e9824e1416d": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "AWC 與 Meliá 規劃在芭達雅中天海灘開設奢華全包式度假村。2026 年 9 月公告以 2031 年為目標，11 月投資人簡報改列 2030 年；兩份官方時程不同，尚待確認。",
+    "sources": [
+      "https://hub.optiwise.io/storage/8/presentation/2026/20261125-awc-oppday-3q2026.pdf#page=28"
+    ],
+    "hash": "5b56a843087c1174f595bdf3a401e92db005873015fc57bc274d68f2ead273b3"
   }
 }

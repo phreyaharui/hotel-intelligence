@@ -17252,6 +17252,558 @@
         "雀客國際",
         "雀客集團"
       ]
+    },
+    {
+      "id": "LHI-GRP-00098",
+      "name": "Meliá Hotels International",
+      "zh": "美利亞酒店集團",
+      "country": "西班牙",
+      "countryCode": "ES",
+      "description": "美利亞酒店集團於 1956 年在西班牙馬略卡島帕爾馬由 Gabriel Escarrer Juliá 創立，從家族式度假旅館發展，之後拓展都市及度假飯店。現有九個官方品牌及合作系列標籤，分作 Luxury、Premium、Essential 三類；Affiliated 為獨立飯店合作體系，而非各館由集團擁有。",
+      "source": "https://sites.melia.com/en/development-melia",
+      "aliases": [
+        "Melia Hotels International",
+        "Meliá",
+        "Melia",
+        "美利亞",
+        "梅利亞",
+        "Sol Meliá"
+      ],
+      "brands": [
+        {
+          "id": "LHI-BRD-00426",
+          "name": "Gran Meliá Hotels & Resorts",
+          "tier": "奢華都市與度假飯店",
+          "category": "luxury",
+          "originalSegment": "Luxury",
+          "description": "Gran Meliá 延續西班牙式待客文化，重視藝術、精緻設計、在地生活與個人化服務，涵蓋歷史建築中的城市飯店及海濱度假村。在指定館提供特色 RedLevel 服務，但不將它另當獨立飯店品牌。",
+          "source": "https://www.melia.com/en/discover/luxury-hotels",
+          "aliases": [
+            "Gran Meliá",
+            "Gran Melia",
+            "Gran Melia Hotels & Resorts"
+          ],
+          "countryCode": "ES",
+          "country": "西班牙",
+          "marketPosition": "Luxury",
+          "accommodationType": "奢華都市與度假飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.melia.com/en/discover/luxury-hotels",
+          "positioningSupportingSources": [
+            "https://www.melia.com/en/discover/luxury-hotels",
+            "https://sites.melia.com/en/development-melia"
+          ],
+          "categorySource": "https://www.meliahotelsinternational.com/es/shareholdersAndInvestors/FinancialDocs/2025/MHI%20Investors%20Presentation%20-%20Q1%202025.pdf#page=16",
+          "categoryCheckedAt": "2026-12-24",
+          "categoryBasis": "集團官方品牌組合及定位；不是 STR 房價級距或星級。",
+          "officialSegmentSource": "https://www.meliahotelsinternational.com/es/shareholdersAndInvestors/FinancialDocs/2025/MHI%20Investors%20Presentation%20-%20Q1%202025.pdf#page=16",
+          "officialSegmentCheckedAt": "2026-12-24",
+          "officialDevelopmentSegment": "Luxury",
+          "officialDevelopmentSegmentSource": "https://www.meliahotelsinternational.com/es/shareholdersAndInvestors/FinancialDocs/2025/MHI%20Investors%20Presentation%20-%20Q1%202025.pdf#page=16"
+        },
+        {
+          "id": "LHI-BRD-00427",
+          "name": "The Meliá Collection",
+          "tier": "奢華精選飯店系列",
+          "category": "luxury",
+          "originalSegment": "Luxury",
+          "description": "此精選系列於 2021 年成立，集合擁有獨立故事、建築特色及文化淵源的飯店；地方生活、美食及當地歷史是旅宿體驗的一部分。各館保留個人風格，不將所有飯店的設施視為統一標準。",
+          "source": "https://www.melia.com/en/discover/luxury-hotels",
+          "aliases": [
+            "Meliá Collection",
+            "Melia Collection",
+            "The Melia Collection"
+          ],
+          "countryCode": "ES",
+          "country": "西班牙",
+          "marketPosition": "Luxury",
+          "accommodationType": "奢華精選飯店系列",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.melia.com/en/discover/luxury-hotels",
+          "positioningSupportingSources": [
+            "https://www.melia.com/en/discover/luxury-hotels",
+            "https://sites.melia.com/en/development-melia"
+          ],
+          "categorySource": "https://www.meliahotelsinternational.com/es/shareholdersAndInvestors/FinancialDocs/2025/MHI%20Investors%20Presentation%20-%20Q1%202025.pdf#page=16",
+          "categoryCheckedAt": "2026-12-24",
+          "categoryBasis": "集團官方品牌組合及定位；不是 STR 房價級距或星級。",
+          "officialSegmentSource": "https://www.meliahotelsinternational.com/es/shareholdersAndInvestors/FinancialDocs/2025/MHI%20Investors%20Presentation%20-%20Q1%202025.pdf#page=16",
+          "officialSegmentCheckedAt": "2026-12-24",
+          "officialDevelopmentSegment": "Luxury",
+          "officialDevelopmentSegmentSource": "https://www.meliahotelsinternational.com/es/shareholdersAndInvestors/FinancialDocs/2025/MHI%20Investors%20Presentation%20-%20Q1%202025.pdf#page=16"
+        },
+        {
+          "id": "LHI-BRD-00428",
+          "name": "ME by Meliá",
+          "tier": "奢華生活風格飯店",
+          "category": "luxury",
+          "originalSegment": "Luxury",
+          "description": "ME by Meliá 為集團於 2006 年推出的奢華生活風格品牌，透過當代藝術、設計、音樂與城市文化連結旅客，包含都市飯店及高辨識度的度假據點。其餐飲與公共空間亦反映所在城市的創意氛圍。",
+          "source": "https://www.melia.com/en/discover/luxury-hotels",
+          "aliases": [
+            "ME by Melia",
+            "ME by Meliá Hotels"
+          ],
+          "countryCode": "ES",
+          "country": "西班牙",
+          "marketPosition": "Luxury",
+          "accommodationType": "奢華生活風格飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.melia.com/en/discover/luxury-hotels",
+          "positioningSupportingSources": [
+            "https://www.melia.com/en/discover/luxury-hotels",
+            "https://sites.melia.com/en/development-melia"
+          ],
+          "categorySource": "https://www.meliahotelsinternational.com/es/shareholdersAndInvestors/FinancialDocs/2025/MHI%20Investors%20Presentation%20-%20Q1%202025.pdf#page=16",
+          "categoryCheckedAt": "2026-12-24",
+          "categoryBasis": "集團官方品牌組合及定位；不是 STR 房價級距或星級。",
+          "officialSegmentSource": "https://www.meliahotelsinternational.com/es/shareholdersAndInvestors/FinancialDocs/2025/MHI%20Investors%20Presentation%20-%20Q1%202025.pdf#page=16",
+          "officialSegmentCheckedAt": "2026-12-24",
+          "officialDevelopmentSegment": "Luxury",
+          "officialDevelopmentSegmentSource": "https://www.meliahotelsinternational.com/es/shareholdersAndInvestors/FinancialDocs/2025/MHI%20Investors%20Presentation%20-%20Q1%202025.pdf#page=16"
+        },
+        {
+          "id": "LHI-BRD-00429",
+          "name": "Paradisus by Meliá",
+          "tier": "奢華全包式度假村",
+          "category": "luxury",
+          "originalSegment": "Luxury",
+          "description": "Paradisus 於 1995 年推出，專注奢華全包式度假體驗。度假村以海濱及自然環境、特色餐飲和在地活動呈現目的地文化，Destination Inclusive 概念將部分館外體驗融入住客旅程；具體內容依各館方案。",
+          "source": "https://www.melia.com/en/discover/luxury-hotels",
+          "aliases": [
+            "Paradisus",
+            "Paradisus by Melia",
+            "Paradisus Resorts"
+          ],
+          "countryCode": "ES",
+          "country": "西班牙",
+          "marketPosition": "Luxury",
+          "accommodationType": "奢華全包式度假村",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.melia.com/en/discover/luxury-hotels",
+          "positioningSupportingSources": [
+            "https://www.melia.com/en/discover/luxury-hotels",
+            "https://sites.melia.com/en/development-melia"
+          ],
+          "categorySource": "https://www.meliahotelsinternational.com/es/shareholdersAndInvestors/FinancialDocs/2025/MHI%20Investors%20Presentation%20-%20Q1%202025.pdf#page=16",
+          "categoryCheckedAt": "2026-12-24",
+          "categoryBasis": "集團官方品牌組合及定位；不是 STR 房價級距或星級。",
+          "officialSegmentSource": "https://www.meliahotelsinternational.com/es/shareholdersAndInvestors/FinancialDocs/2025/MHI%20Investors%20Presentation%20-%20Q1%202025.pdf#page=16",
+          "officialSegmentCheckedAt": "2026-12-24",
+          "officialDevelopmentSegment": "Luxury",
+          "officialDevelopmentSegmentSource": "https://www.meliahotelsinternational.com/es/shareholdersAndInvestors/FinancialDocs/2025/MHI%20Investors%20Presentation%20-%20Q1%202025.pdf#page=16"
+        },
+        {
+          "id": "LHI-BRD-00430",
+          "name": "Meliá Hotels & Resorts",
+          "tier": "都市與度假飯店",
+          "category": "premium",
+          "originalSegment": "Premium",
+          "description": "美利亞核心酒店品牌橫跨都市飯店與休閒度假村，承襲地中海熱情待客傳統，提供兼顧商務與度假的住宿環境。集團將其歸入 Premium 品牌，個別館餐飲、休閒及 The Level 服務依各館不同。",
+          "source": "https://sites.melia.com/en/development-melia",
+          "aliases": [
+            "Meliá",
+            "Melia",
+            "Melia Hotels & Resorts",
+            "Melia Hotels",
+            "美利亞飯店",
+            "Meliá Vinpearl"
+          ],
+          "countryCode": "ES",
+          "country": "西班牙",
+          "marketPosition": "Premium",
+          "accommodationType": "都市與度假飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://sites.melia.com/en/development-melia",
+          "positioningSupportingSources": [
+            "https://sites.melia.com/en/development-melia",
+            "https://onboarding.melia.com/landings/home_english.html"
+          ],
+          "categorySource": "https://www.meliahotelsinternational.com/es/shareholdersAndInvestors/FinancialDocs/2025/MHI%20Investors%20Presentation%20-%20Q1%202025.pdf#page=16",
+          "categoryCheckedAt": "2026-12-24",
+          "categoryBasis": "集團官方品牌組合及定位；不是 STR 房價級距或星級。",
+          "officialSegmentSource": "https://www.meliahotelsinternational.com/es/shareholdersAndInvestors/FinancialDocs/2025/MHI%20Investors%20Presentation%20-%20Q1%202025.pdf#page=16",
+          "officialSegmentCheckedAt": "2026-12-24",
+          "officialDevelopmentSegment": "Premium",
+          "officialDevelopmentSegmentSource": "https://www.meliahotelsinternational.com/es/shareholdersAndInvestors/FinancialDocs/2025/MHI%20Investors%20Presentation%20-%20Q1%202025.pdf#page=16"
+        },
+        {
+          "id": "LHI-BRD-00431",
+          "name": "ZEL",
+          "tier": "生活風格與度假飯店",
+          "category": "premium",
+          "originalSegment": "Premium",
+          "description": "ZEL 為美利亞與網球選手 Rafael Nadal 於 2023 年共同推出的生活風格品牌，以地中海家庭生活、戶外文化及庭院作為設計靈感。開放公共空間營造度假中的社群交流及自然活動。",
+          "source": "https://onboarding.melia.com/landings/home_english.html",
+          "aliases": [
+            "Zel",
+            "ZEL by Meliá",
+            "ZEL by Melia"
+          ],
+          "countryCode": "ES",
+          "country": "西班牙",
+          "marketPosition": "Premium",
+          "accommodationType": "生活風格與度假飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://onboarding.melia.com/landings/home_english.html",
+          "positioningSupportingSources": [
+            "https://onboarding.melia.com/landings/home_english.html",
+            "https://sites.melia.com/en/development-melia"
+          ],
+          "categorySource": "https://www.meliahotelsinternational.com/es/shareholdersAndInvestors/FinancialDocs/2025/MHI%20Investors%20Presentation%20-%20Q1%202025.pdf#page=16",
+          "categoryCheckedAt": "2026-12-24",
+          "categoryBasis": "集團官方品牌組合及定位；不是 STR 房價級距或星級。",
+          "officialSegmentSource": "https://www.meliahotelsinternational.com/es/shareholdersAndInvestors/FinancialDocs/2025/MHI%20Investors%20Presentation%20-%20Q1%202025.pdf#page=16",
+          "officialSegmentCheckedAt": "2026-12-24",
+          "officialDevelopmentSegment": "Premium",
+          "officialDevelopmentSegmentSource": "https://www.meliahotelsinternational.com/es/shareholdersAndInvestors/FinancialDocs/2025/MHI%20Investors%20Presentation%20-%20Q1%202025.pdf#page=16"
+        },
+        {
+          "id": "LHI-BRD-00432",
+          "name": "INNSiDE by Meliá",
+          "tier": "生活風格都市與度假飯店",
+          "category": "premium",
+          "originalSegment": "Premium",
+          "description": "INNSiDE 原為德國酒店品牌，美利亞於 2007 年併入集團。品牌透過現代設計、可工作又可放鬆的空間、健身與藝術體驗，接待將工作與休閒結合的旅客；營運據點逐步從城市延伸至海濱。",
+          "source": "https://sites.melia.com/en/development-melia",
+          "aliases": [
+            "INNSIDE by Meliá",
+            "INNSIDE by Melia",
+            "Innside",
+            "INNSiDE"
+          ],
+          "countryCode": "DE",
+          "country": "德國",
+          "marketPosition": "Premium",
+          "accommodationType": "生活風格都市與度假飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://sites.melia.com/en/development-melia",
+          "positioningSupportingSources": [
+            "https://sites.melia.com/en/development-melia",
+            "https://onboarding.melia.com/landings/home_english.html"
+          ],
+          "categorySource": "https://www.meliahotelsinternational.com/es/shareholdersAndInvestors/FinancialDocs/2025/MHI%20Investors%20Presentation%20-%20Q1%202025.pdf#page=16",
+          "categoryCheckedAt": "2026-12-24",
+          "categoryBasis": "集團官方品牌組合及定位；不是 STR 房價級距或星級。",
+          "officialSegmentSource": "https://www.meliahotelsinternational.com/es/shareholdersAndInvestors/FinancialDocs/2025/MHI%20Investors%20Presentation%20-%20Q1%202025.pdf#page=16",
+          "officialSegmentCheckedAt": "2026-12-24",
+          "officialDevelopmentSegment": "Premium",
+          "officialDevelopmentSegmentSource": "https://www.meliahotelsinternational.com/es/shareholdersAndInvestors/FinancialDocs/2025/MHI%20Investors%20Presentation%20-%20Q1%202025.pdf#page=16"
+        },
+        {
+          "id": "LHI-BRD-00433",
+          "name": "Sol by Meliá",
+          "tier": "休閒度假飯店",
+          "category": "mixed",
+          "originalSegment": "Essential",
+          "description": "Sol 延續集團在海濱度假旅遊的傳統，面向家庭、朋友與休閒旅客，提供日光、沙灘、泳池及多元娛樂體驗。住宿產品涵蓋飯店、全包式度假村與公寓，依目的地設定，官方歸入 Essential 類。",
+          "source": "https://sites.melia.com/en/development-melia",
+          "aliases": [
+            "SOL",
+            "Sol Hotels",
+            "Sol by Melia",
+            "SOL Hotels & Resorts"
+          ],
+          "countryCode": "ES",
+          "country": "西班牙",
+          "marketPosition": "Essential",
+          "accommodationType": "休閒度假飯店",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://sites.melia.com/en/development-melia",
+          "positioningSupportingSources": [
+            "https://sites.melia.com/en/development-melia",
+            "https://onboarding.melia.com/landings/home_english.html"
+          ],
+          "categorySource": "https://www.meliahotelsinternational.com/es/shareholdersAndInvestors/FinancialDocs/2025/MHI%20Investors%20Presentation%20-%20Q1%202025.pdf#page=16",
+          "categoryCheckedAt": "2026-12-24",
+          "categoryBasis": "集團官方品牌組合及定位；不是 STR 房價級距或星級。",
+          "officialSegmentSource": "https://www.meliahotelsinternational.com/es/shareholdersAndInvestors/FinancialDocs/2025/MHI%20Investors%20Presentation%20-%20Q1%202025.pdf#page=16",
+          "officialSegmentCheckedAt": "2026-12-24",
+          "officialDevelopmentSegment": "Essential",
+          "officialDevelopmentSegmentSource": "https://www.meliahotelsinternational.com/es/shareholdersAndInvestors/FinancialDocs/2025/MHI%20Investors%20Presentation%20-%20Q1%202025.pdf#page=16"
+        },
+        {
+          "id": "LHI-BRD-00434",
+          "name": "Affiliated by Meliá",
+          "tier": "獨立飯店合作系列",
+          "category": "mixed",
+          "originalSegment": "Essential",
+          "description": "Affiliated by Meliá 是集團於 2021 年建立的獨立飯店合作體系，透過通路、行銷及管理經驗支援中端至高端飯店。參與館保留名稱與自身特色，加盟合作不代表改採集團自有品牌或由集團持有。",
+          "source": "https://onboarding.melia.com/landings/home_english.html",
+          "aliases": [
+            "Affiliated by Melia",
+            "Meliá Affiliated",
+            "Melia Affiliated"
+          ],
+          "countryCode": "ES",
+          "country": "西班牙",
+          "marketPosition": "Essential",
+          "accommodationType": "獨立飯店合作系列",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://onboarding.melia.com/landings/home_english.html",
+          "positioningSupportingSources": [
+            "https://onboarding.melia.com/landings/home_english.html",
+            "https://sites.melia.com/en/development-melia"
+          ],
+          "categorySource": "https://www.meliahotelsinternational.com/es/shareholdersAndInvestors/FinancialDocs/2025/MHI%20Investors%20Presentation%20-%20Q1%202025.pdf#page=16",
+          "categoryCheckedAt": "2026-12-24",
+          "categoryBasis": "集團官方品牌組合及定位；不是 STR 房價級距或星級。",
+          "officialSegmentSource": "https://www.meliahotelsinternational.com/es/shareholdersAndInvestors/FinancialDocs/2025/MHI%20Investors%20Presentation%20-%20Q1%202025.pdf#page=16",
+          "officialSegmentCheckedAt": "2026-12-24",
+          "officialDevelopmentSegment": "Essential",
+          "officialDevelopmentSegmentSource": "https://www.meliahotelsinternational.com/es/shareholdersAndInvestors/FinancialDocs/2025/MHI%20Investors%20Presentation%20-%20Q1%202025.pdf#page=16"
+        }
+      ],
+      "history": [
+        {
+          "year": 1956,
+          "type": "founding",
+          "description": "Gabriel Escarrer Juliá 開始租賃營運馬略卡島帕爾馬的 Altair Hotel，共 60 間客房。",
+          "source": "https://www.meliahotelsinternational.com/en/shareholdersAndInvestors/AnnualReportDocs/2003/Annual%20Report%202003.pdf#page=14"
+        },
+        {
+          "year": 1984,
+          "type": "acquisition",
+          "description": "收購 HOTASA，擴大西班牙飯店業務.",
+          "source": "https://sites.melia.com/en/development-melia"
+        },
+        {
+          "year": 1987,
+          "type": "acquisition",
+          "description": "收購 Meliá，集團改名 Sol Meliá。",
+          "source": "https://sites.melia.com/en/development-melia"
+        },
+        {
+          "year": 1994,
+          "type": "integration",
+          "description": "推出自家 MaS 會員忠誠計畫，成為 MeliáRewards 前身。",
+          "source": "https://www.meliahotelsinternational.com/en/shareholdersAndInvestors/AnnualReportDocs/2003/Annual%20Report%202003.pdf#page=41"
+        },
+        {
+          "year": 1995,
+          "type": "brand_launch",
+          "description": "創立奢華度假品牌 Paradisus。",
+          "source": "https://sites.melia.com/en/development-melia"
+        },
+        {
+          "year": 2006,
+          "type": "brand_launch",
+          "description": "推出當代設計品牌 ME by Meliá。",
+          "source": "https://sites.melia.com/en/development-melia"
+        },
+        {
+          "year": 2007,
+          "type": "acquisition",
+          "description": "併入德國 INNSiDE。",
+          "source": "https://sites.melia.com/en/development-melia"
+        },
+        {
+          "year": 2011,
+          "type": "rebranding",
+          "description": "改用 Meliá Hotels International 名稱。",
+          "source": "https://sites.melia.com/en/development-melia"
+        },
+        {
+          "year": 2021,
+          "type": "brand_launch",
+          "description": "成立 The Meliá Collection 及 Affiliated by Meliá。",
+          "source": "https://sites.melia.com/en/development-melia"
+        },
+        {
+          "year": 2023,
+          "type": "joint_venture",
+          "description": "與 Rafael Nadal 合作推出 ZEL。",
+          "source": "https://sites.melia.com/en/development-melia"
+        }
+      ]
+    },
+    {
+      "id": "LHI-GRP-00099",
+      "name": "AYANA Hospitality",
+      "zh": "阿雅娜酒店集團",
+      "country": "印尼",
+      "countryCode": "ID",
+      "description": "AYANA Hospitality 成立於 2009 年，從峇里島金巴蘭海崖度假旅宿發展，現涵蓋峇里島、雅加達、科莫多與卡拉旺地區的飯店、住宅及其他旅遊體驗，以峇里島 Tri Hita Karana 哲學為待客核心，於 2022 年整合 AYANA 與 Delonix 品牌。",
+      "source": "https://www.ayana.com/media-center/press-release/ayana-hospitality-philosophy-driven-luxury/",
+      "aliases": [
+        "AYANA Hotels",
+        "阿雅娜",
+        "阿雅娜酒店"
+      ],
+      "brands": [
+        {
+          "id": "LHI-BRD-00435",
+          "name": "AYANA",
+          "tier": "奢華都市飯店、度假村及別墅",
+          "category": "luxury",
+          "originalSegment": "Luxury",
+          "description": "AYANA 以印尼在地文化為待客核心，從峇里島金巴蘭海崖上的度假村延伸至都市及海島住宿；峇里島園區由四個不同型態飯店組成，含客房、別墅及 RIMBA 家庭度假村，各館仍有各自的設施。",
+          "source": "https://www.ayana.com/media-center/press-release/ayana-hospitality-philosophy-driven-luxury/",
+          "aliases": [
+            "AYANA Resort",
+            "RIMBA by AYANA",
+            "AYANA Segara",
+            "AYANA Villas",
+            "AYANA Komodo",
+            "AYANA Midplaza"
+          ],
+          "countryCode": "ID",
+          "country": "印尼",
+          "marketPosition": "Luxury",
+          "accommodationType": "奢華都市飯店、度假村及別墅",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.ayana.com/media-center/press-release/ayana-hospitality-philosophy-driven-luxury/",
+          "positioningSupportingSources": [
+            "https://www.ayana.com/media-center/press-release/ayana-hospitality-philosophy-driven-luxury/",
+            "https://www-old.ayana.com/media-center/ayana-hospitality-unveils-rebrand/"
+          ],
+          "categorySource": "https://www.ayana.com/media-center/press-release/ayana-hospitality-philosophy-driven-luxury/",
+          "categoryCheckedAt": "2026-12-24",
+          "categoryBasis": "集團官方品牌組合及定位；不是 STR 房價級距或星級。",
+          "officialSegmentSource": "https://www.ayana.com/media-center/press-release/ayana-hospitality-philosophy-driven-luxury/",
+          "officialSegmentCheckedAt": "2026-12-24",
+          "officialDevelopmentSegment": "Luxury",
+          "officialDevelopmentSegmentSource": "https://www.ayana.com/media-center/press-release/ayana-hospitality-philosophy-driven-luxury/"
+        },
+        {
+          "id": "LHI-BRD-00436",
+          "name": "Delonix",
+          "tier": "商務飯店、服務式住宅",
+          "category": "mixed",
+          "originalSegment": "Luxury hotel and serviced residences",
+          "description": "Delonix 位於西爪哇卡拉旺，以景觀客房、服務式住宅、日式浴池和飯店設施服務長短期商務及休閒旅客。屬於印尼 AYANA Hospitality 品牌，與其他同名境外飯店管理集團不同。",
+          "source": "https://www.delonixhotel.com/about-us/",
+          "aliases": [
+            "Delonix Hotel Karawang",
+            "Delonix Residences"
+          ],
+          "countryCode": "ID",
+          "country": "印尼",
+          "marketPosition": "Luxury hotel and serviced residences",
+          "accommodationType": "商務飯店、服務式住宅",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.delonixhotel.com/about-us/",
+          "positioningSupportingSources": [
+            "https://www.delonixhotel.com/about-us/",
+            "https://www-old.ayana.com/media-center/ayana-hospitality-unveils-rebrand/"
+          ],
+          "categorySource": "https://www.delonixhotel.com/about-us/",
+          "categoryCheckedAt": "2026-12-24",
+          "categoryBasis": "集團官方品牌組合及定位；不是 STR 房價級距或星級。",
+          "officialSegmentSource": "https://www.delonixhotel.com/about-us/",
+          "officialSegmentCheckedAt": "2026-12-24",
+          "officialDevelopmentSegment": "Luxury hotel and serviced residences",
+          "officialDevelopmentSegmentSource": "https://www.delonixhotel.com/about-us/"
+        }
+      ],
+      "history": [
+        {
+          "year": 2009,
+          "type": "founding",
+          "description": "AYANA Hospitality 成立。",
+          "source": "https://www.ayana.com/media-center/press-release/ayana-hospitality-philosophy-driven-luxury/"
+        },
+        {
+          "year": 2022,
+          "type": "rebranding",
+          "description": "集團重新整合 AYANA 和 Delonix 品牌形象。",
+          "source": "https://www-old.ayana.com/media-center/ayana-hospitality-unveils-rebrand/"
+        },
+        {
+          "year": 2024,
+          "type": "integration",
+          "description": "AYANA Rewards 公告會員制度更新。",
+          "source": "https://www.ayana.com/media-center/press-release/ayana-rewards-update/"
+        }
+      ]
+    },
+    {
+      "id": "LHI-GRP-00100",
+      "name": "Santhiya Resorts & Spas",
+      "zh": "",
+      "country": "泰國",
+      "countryCode": "TH",
+      "description": "Santhiya Resorts & Spas 於 2006 年從泰國帕岸島起步，以家族傳承的柚木工藝和泰北蘭納建築語彙結合南部島嶼景觀。集團目前經營四間海島及海岸度假村，重視木構工藝、自然環境與在地旅行體驗。",
+      "source": "https://www.santhiya.com/",
+      "aliases": [
+        "Santhiya",
+        "Santhiya Resorts"
+      ],
+      "brands": [
+        {
+          "id": "LHI-BRD-00437",
+          "name": "Santhiya",
+          "tier": "海島與海岸度假村",
+          "category": "luxury",
+          "originalSegment": "Eco-luxury",
+          "description": "Santhiya 以泰國蘭納傳統建築、手雕柚木及海岸自然景觀形成度假村辨識度，住宿分布於帕岸島、瑤亞島、象島及普吉北側海岸。集團定位為結合工藝與環境的奢華度假體驗，各館海景及設施須按所在地查詢。",
+          "source": "https://www.santhiya.com/",
+          "aliases": [
+            "Santhiya Resort",
+            "Santhiya Resorts & Spas"
+          ],
+          "countryCode": "TH",
+          "country": "泰國",
+          "marketPosition": "Eco-luxury",
+          "accommodationType": "海島與海岸度假村",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.santhiya.com/",
+          "positioningSupportingSources": [
+            "https://www.santhiya.com/"
+          ],
+          "categorySource": "https://www.santhiya.com/",
+          "categoryCheckedAt": "2026-12-24",
+          "categoryBasis": "集團官方品牌組合及定位；不是 STR 房價級距或星級。",
+          "officialSegmentSource": "https://www.santhiya.com/",
+          "officialSegmentCheckedAt": "2026-12-24",
+          "officialDevelopmentSegment": "Eco-luxury",
+          "officialDevelopmentSegmentSource": "https://www.santhiya.com/"
+        }
+      ],
+      "history": [
+        {
+          "year": 2006,
+          "type": "founding",
+          "description": "家族在帕岸島展開以泰式柚木工藝為核心的度假村事業，逐步拓展其他海岸目的地。",
+          "source": "https://www.santhiya.com/"
+        }
+      ]
     }
   ],
   "alliances": [
