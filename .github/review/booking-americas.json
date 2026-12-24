@@ -44,24 +44,23 @@
   },
   "4f47e77367b51013": {
     "state": "done",
-    "date": "2026-12-22",
-    "note": "凱悅確認首季迎賓及155間客房，單館頁明示已接受預訂。",
+    "date": "2026-12-24",
+    "note": "第三方 2027-03-01 一晚2位成人有明確公園景特大雙人床房及房價；非官方首個入住日。",
     "sources": [
-      "https://newsroom.hyatt.com/MexicoOpenings2026",
-      "https://www.hyatt.com/park-hyatt/en-US/mexph-park-hyatt-mexico-city-polanco"
+      "https://www.booking.com/hotel/mx/park-hyatt-mexico-city.html?aid=2438770&checkin=2027-03-01&checkout=2027-03-02&no_rooms=1&group_adults=2&label=mcp_rid-018f1746a4c60998"
     ],
-    "hash": "0a392dde805f771c7443a3487b0eddfe4c62d472ea03d02d4d2ff73f9afd8cfa"
+    "hash": "f63991727dce85784d832b140232fa95eb9d4a8e9558b5baf8f5c477cbb76994"
   },
   "41db405f68714b01": {
-    "state": "done",
-    "date": "2026-12-22",
-    "note": "瑰麗公告確認4月15日起可入住，單館頁已有住宿專案。",
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "lastDone": "2026-12-22",
+    "note": "本輪開幕與官方公告來源核對，未重新實測房價。瑰麗最新訂房公告95間（65房及30套房），另20住宅，保留4/15公告入住起日。",
     "sources": [
-      "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/a-new-chapter-unfolds-on-calistoga-s-ridgeline/",
-      "https://www.rosewoodhotels.com/en/calistoga/offers",
-      "https://www.rosewoodhotels.com/en/calistoga/offers/rosewood-escapes"
+      "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/a-new-chapter-unfolds-on-calistoga-s-ridgeline/"
     ],
-    "hash": "78003e1abcb50edee87f10f324d1631d1b8043987bc2dd324b05f604d59b880d"
+    "hash": "03b94c944afc22a7f14605e4f6de6964f608fc9edcba2315a9fe39143e21c436"
   },
   "b54cb0b370849980": {
     "state": "issue",
@@ -180,15 +179,15 @@
     "hash": "3d9d2f316a160502338fef4b942f1473474384a197b136a58215c04a087a9892"
   },
   "569e6693637869e6": {
-    "state": "done",
-    "date": "2026-12-22",
-    "note": "開發案列春季迎賓，業界媒體確認4月1日起接受預訂。",
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "lastDone": "2026-12-22",
+    "note": "本輪開幕與官方公告來源核對，未重新實測房價。現行Hyatt單館59客房及73住宅（早期74），本輪未重現房價；4/1是媒體日期。",
     "sources": [
-      "https://www.turksandcaicosresidences.com/",
-      "https://www.hyatt.com/andaz/en-US/plsaz-andaz-turks-and-caicos-at-grace-bay",
-      "https://www.paxnews.com/news/hotel/andaz-turks-caicos-accepting-reservations-april-2027-stays/"
+      "https://www.hyatt.com/andaz/en-US/plsaz-andaz-turks-and-caicos-at-grace-bay"
     ],
-    "hash": "b643f9542b74c5e8259411e0cdfcc9be387f6a5f6d36ef938606af4bf9e4bfff"
+    "hash": "3244e1615c7a134bf5b7dc3a51e19daca2836835bbe375e35b7cbada6ad2f3d1"
   },
   "6fe5a03ed808625e": {
     "state": "issue",
@@ -282,25 +281,24 @@
   },
   "37619f7420dbf7c4": {
     "state": "issue",
-    "date": "2026-12-22",
-    "due": "2027-01-04",
-    "note": "單館頁與封頂公告均列2027年，尚未確認客房訂房日。",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "本輪開幕與官方公告來源核對，未重新實測房價。Preferred 11/17 公告 218住宿，190私人住宅，年底目標。",
     "sources": [
-      "https://www.pendry.com/tampa/",
-      "https://www.pendry.com/media/pendry-tampa-celebrates-topping-off-of-hotel-and-pendry-residences/"
+      "https://preferredhotels.com/bulletin/preferred-hotels-resorts-revels-its-new-independent-hotel-openings-2027"
     ],
-    "hash": "f9c77e0e39f32368e4dbff08e7ced64a239bc1d8bca4b2e6e237cb892a42e493"
+    "hash": "3fb33ad1b311e41ff8e02c208db93ce81a71fc3d81c2bee22ff074f04894983a"
   },
   "c7fea1dc257d4af0": {
-    "state": "done",
-    "date": "2026-12-22",
-    "note": "希爾頓接單日期已更新至1月13日起。舊新聞稿所列1月1日不再適用。",
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "lastDone": "2026-12-22",
+    "note": "本輪開幕與官方公告來源核對，未重新實測房價。希爾頓直接頁接受1/13後住宿，早期1/1；474個住宿單位含50別墅，不是474純客房。",
     "sources": [
-      "https://stories.hilton.com/releases/signia-hilton-naples-grande-beach-resort-to-debut-five-new-culinary-concepts",
-      "https://www.hilton.com/en/hotels/apfsasa-signia-naples-grande-beach-resort/",
-      "https://stories.hilton.com/releases/naples-grande-beach-resort-to-debut-as-signia-hilton"
+      "https://www.hilton.com/en/hotels/apfsasa-signia-naples-grande-beach-resort/"
     ],
-    "hash": "20d682cd214aee7e2f2cd4348ac3a3c89cd5bc1c3a82ba444506a513def5e8a6"
+    "hash": "de1946c49d15cbfcf7d4489b32bbc61306bbe6200a17faf832adab6534144d35"
   },
   "9935fa382dfae33e": {
     "state": "done",
@@ -426,17 +424,13 @@
     "hash": "fa39655de4de247403faf9313497ff0667e299cee355ae170f0f0088d526bc45"
   },
   "fd817138cb418a92": {
-    "state": "issue",
-    "date": "2026-12-22",
-    "due": "2026-12-29",
-    "note": "12月21日旅遊媒體稱飯店直訂與第三方均已受理；本次直訂引擎停在載入，希爾頓明示尚未接單，未重現指定日期房價。",
+    "state": "done",
+    "date": "2026-12-24",
+    "note": "第三方 2027-01-19 一晚2位成人有明確豪華卡薩爾公寓及房價；非官方首個入住日。",
     "sources": [
-      "https://www.thealmerhotels.com.br/the-almer-porto-alegre",
-      "https://www.hilton.com/en/hotels/poaamup-the-almer-porto-alegre/",
-      "https://reservas.thealmerhotels.com.br/",
-      "https://www.melhoresdestinos.com.br/the-almer-porto-alegre-inauguracao.html"
+      "https://www.booking.com/hotel/br/the-almer-porto-alegre.html?aid=2438770&checkin=2027-01-19&checkout=2027-01-20&no_rooms=1&group_adults=2&label=mcp_rid-7036aa396aa38bdb"
     ],
-    "hash": "0e242a2671b853e0ca1fdff5ff67ce33564688de9af43567f35c235a21621ea3"
+    "hash": "de0906e4c8fa5cf5068a3d0c8b25d111f8704446b3b08c6468047439112121a3"
   },
   "4c978cf0bade6fcc": {
     "state": "done",
@@ -488,5 +482,111 @@
       "https://press.accor.com/the-world-awaits-accor-unveils-some-of-its-most-notable-2027-hotel-openings/?lang=eng"
     ],
     "hash": "c1e17aa399ac867df42877559a11abeef877b096455c8a8dc9c1274748443b14"
+  },
+  "67ddf8eaf3ce9f61": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "本輪開幕與官方公告來源核對，未重新實測房價。現行1 Hotels頁97住宿、48住宅；未重申原2027，保留原公告目標而非新確認。",
+    "sources": [
+      "https://www.1hotels.com/sprouting-soon"
+    ],
+    "hash": "2eac01f094af7e404c31eb2a66d61803f971befe7b91ee6fea36f240a9cca18c"
+  },
+  "99c41ec414cf5e84": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "本輪開幕與官方公告來源核對，未重新實測房價。1 Hotels 現列115間與50住宅；目前迎賓是1 Homes Preview，非全酒店。",
+    "sources": [
+      "https://www.1hotels.com/sprouting-soon"
+    ],
+    "hash": "7c9d8d35b673565706803e1c239897ae97bf55c4c28340d5b87e1101b36b4379"
+  },
+  "4ab500baabfd02ad": {
+    "state": "done",
+    "date": "2026-12-24",
+    "note": "第三方 2027-05-15 一晚2位成人有明確海景豪華客房雙大床及房價；非官方首個入住日。",
+    "sources": [
+      "https://www.booking.com/hotel/mx/inna-resort-amp-spa.html?aid=2438770&checkin=2027-05-15&checkout=2027-05-16&no_rooms=1&group_adults=2&label=mcp_rid-992425d9caffddbf"
+    ],
+    "hash": "b945d2049b0861aafd176c93231d2e30d7262c14af45f4cf0e250a57345369e2"
+  },
+  "e6a7bdbf896c35de": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "尚無本輪實際房價；日期為公告或預估，非已開放訂房。",
+    "sources": [
+      "https://www.hyattinclusivecollection.com/es/resorts-y-hoteles/secrets/mexico/marina-riviera-maya/"
+    ],
+    "hash": "1f0a405ed43edbd8c1808a9fe33335965e1c22795acf954a4111dea63bc63b42"
+  },
+  "7775f995ef29ba43": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "尚無本輪實際房價；日期為公告或預估，非已開放訂房。",
+    "sources": [
+      "https://www.thestelle.com/"
+    ],
+    "hash": "2777004cc7188b784341ffc6fbcd8cf3c40314cdb0d034f78b339845a0f25746"
+  },
+  "bced1fcdc2ba344c": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "尚無本輪實際房價；日期為公告或預估，非已開放訂房。",
+    "sources": [
+      "https://www.hyatt.com/the-standard/en-US/mexsm-the-standard-mexico-city"
+    ],
+    "hash": "f69defc189e99b78de8c2d8e91b7817696b22f03f6aaf21ecb8365c61988cc8b"
+  },
+  "8cc90f56af3f2511": {
+    "state": "done",
+    "date": "2026-12-24",
+    "note": "第三方 2027-03-01 一晚2位成人有明確海景尊貴雙大床房及房價；非官方首個入住日。",
+    "sources": [
+      "https://www.booking.com/hotel/mx/omni-pontoque-resort-at-punta-de-mita-jalisco.html?aid=2438770&checkin=2027-03-01&checkout=2027-03-02&no_rooms=1&group_adults=2&label=mcp_rid-7a22fc984ddfda8b"
+    ],
+    "hash": "26d2ed6a18e5326b5f20fa80e48333b9ac26dd8d420f58be3afb1736cb426e58"
+  },
+  "1f3dcf4cc3cbd928": {
+    "state": "done",
+    "date": "2026-12-24",
+    "note": "第三方 2027-04-01 一晚2位成人有明確附露台尊貴套房及房價；非官方首個入住日。",
+    "sources": [
+      "https://www.booking.com/hotel/mx/tivoli-merida-residences.html?aid=2438770&checkin=2027-04-01&checkout=2027-04-02&no_rooms=1&group_adults=2&label=mcp_rid-8cd9486224413724"
+    ],
+    "hash": "c3e014c5d79b549255c2d111bb506897fdb3b01070a2d1b2fb1116d16bb1ebae"
+  },
+  "bee74e8c36270da4": {
+    "state": "done",
+    "date": "2026-12-24",
+    "note": "第三方 2027-04-01 一晚2位成人有明確高樓層雙大床房及房價；非官方首個入住日。",
+    "sources": [
+      "https://www.booking.com/hotel/us/le-meridien-san-diego-downtown.html?aid=2438770&checkin=2027-04-01&checkout=2027-04-02&no_rooms=1&group_adults=2&label=mcp_rid-7aa4bbb7753d0c3e"
+    ],
+    "hash": "aea7418524b724640a4812bc42c5341504059ab100d0ee54c2b4464530e8b0f5"
+  },
+  "88be4eddf086d4ad": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "尚無本輪實際房價；日期為公告或預估，非已開放訂房。",
+    "sources": [
+      "https://www.marriott.com/en-us/hotels/yvrrl-le-meridien-richmond-pinnacle-hotel/overview/"
+    ],
+    "hash": "208fffb6567c2e810d147f9404fe2a52f997aa026141b0115ff244afac11794c"
+  },
+  "52d60e633ec5b70e": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "尚無本輪實際房價；日期為公告或預估，非已開放訂房。",
+    "sources": [
+      "https://elyseehotel.com/"
+    ],
+    "hash": "db471834b28dd5a94bc2a9472bea68a49c73464e254322af1710a2e4b2ffe8af"
   }
 }

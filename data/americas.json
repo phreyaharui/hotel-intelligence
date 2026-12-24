@@ -319,6 +319,10 @@
       [
         "第三方房型",
         "https://www.booking.com/hotel/mx/park-hyatt-mexico-city.html"
+      ],
+      [
+        "第三方房型與房價",
+        "https://www.booking.com/hotel/mx/park-hyatt-mexico-city.html?aid=2438770&checkin=2027-03-01&checkout=2027-03-02&no_rooms=1&group_adults=2&label=mcp_rid-018f1746a4c60998"
       ]
     ],
     "progress": "飯店位於波蘭科區，鄰近查普爾特佩克公園。凱悅預計於 2027 年第 1 季迎賓，全館 155 間客房中有 38 間套房。",
@@ -338,16 +342,17 @@
     "bookingStatus": "已開放訂房",
     "booking": {
       "status": "open",
-      "checked": "2026-12-22",
+      "checked": "2026-12-24",
       "localName": "墨西哥城波蘭科柏悅酒店",
       "openingLabel": "預計開幕",
-      "note": "凱悅官網已接受 3 月 1 日起的住宿預訂，當日也查到公園景特大雙人床房。",
+      "note": "凱悅官網已接受 3 月 1 日起的住宿預訂，當日也查到公園景特大雙人床房。 本輪第三方另查到 3 月 1 至 2 日公園景特大床房。",
       "url": "https://www.hyatt.com/park-hyatt/en-US/mexph-park-hyatt-mexico-city-polanco",
       "action": "查詢柏悅房價",
-      "channel": "飯店直訂",
+      "channel": "飯店直訂／第三方",
       "firstStay": "2027-03-01",
       "stayLabel": "公告入住起日",
-      "terms": "可透過凱悅訂房管道或洽 ParkHyattMexicoCity@hyatt.com。適用房價可累積或兌換 World of Hyatt 點數。"
+      "terms": "可透過凱悅訂房管道或洽 ParkHyattMexicoCity@hyatt.com。適用房價可累積或兌換 World of Hyatt 點數。",
+      "sampleStay": "2027-03-01"
     }
   },
   {
@@ -357,7 +362,7 @@
       "Calistoga",
       "Rosewood",
       "2027",
-      "4 月 15 日起可入住",
+      "4 月 15 日起可入住 · 95 間",
       "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/a-new-chapter-unfolds-on-calistoga-s-ridgeline/",
       ""
     ],
@@ -373,9 +378,9 @@
         "https://www.rosewoodhotels.com/en/calistoga/offers/rosewood-escapes"
       ]
     ],
-    "progress": "瑰麗在 2026 年 11 月 5 日開放預訂，公告列出最早可入住日。",
+    "progress": "瑰麗在 2026 年 11 月 5 日開放預訂，公告列出最早可入住日。 最新訂房公告列 65 間客房與 30 間套房（共 95 間），20 戶私人住宅另計，早期規劃 96 間。",
     "risk": "",
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "adminDivision1": "加利福尼亞州",
     "bookingStatus": "已開放訂房",
     "booking": {
@@ -1044,7 +1049,7 @@
       "Providenciales",
       "Andaz",
       "2027",
-      "春季",
+      "春季 · 59 間",
       "https://www.turksandcaicosresidences.com/",
       "奢華度假村"
     ],
@@ -1068,9 +1073,9 @@
         "https://www.booking.com/hotel/tc/andaz-turks-and-caicos-at-grace-bay.html"
       ]
     ],
-    "progress": "開發案官網列為 2027 年春季，媒體查到 4 月 1 日起可訂房。",
+    "progress": "開發案官網列為 2027 年春季，媒體查到 4 月 1 日起可訂房。 凱悅單館現列 59 間客房、套房與 73 戶住宅；早期規劃 74 戶住宅。",
     "risk": "",
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "adminDivision1": "Providenciales",
     "bookingStatus": "已開放訂房",
     "booking": {
@@ -1447,7 +1452,7 @@
       "Punta Mita",
       "Pendry",
       "2028",
-      "預計開幕",
+      "125 間",
       "https://www.pendry.com/punta-mita/",
       ""
     ],
@@ -1462,11 +1467,15 @@
       [
         "原動土公告",
         "https://www.pendry.com/media/montage-and-pendry-punta-mita-officially-break-ground-in-nayarit/"
+      ],
+      [
+        "本輪資料來源",
+        "https://www.montage.com/press-room/montage-and-pendry-punta-mita-officially-break-ground-in-nayarit/"
       ]
     ],
-    "progress": "Pendry 單館頁與開發商 DINE 年報均列出 2028 年，較動土公告晚一年。",
+    "progress": "Pendry 單館頁與開發商 DINE 年報均列出 2028 年，較動土公告晚一年。 原動土公告規劃 125 間客房及 32 戶私人住宅，開幕仍依現行單館 2028 年。",
     "risk": "DELAYED",
-    "checked": "2026-12-23"
+    "checked": "2026-12-24"
   },
   {
     "row": [
@@ -1715,8 +1724,8 @@
       "Riviera Maya",
       "Park Hyatt",
       "2026",
-      "12 月 · 品牌預告",
-      "https://newsroom.hyatt.com/MexicoOpenings2026",
+      "12 月 14 日 · 官方開幕公告",
+      "https://newsroom.hyatt.com/ParkHyattRivieraMayaOpens",
       ""
     ],
     "adminDivision1": "金塔納羅奧州",
@@ -1730,11 +1739,15 @@
       [
         "單館資訊",
         "https://www.hyatt.com/park-hyatt/en-US/canph-park-hyatt-riviera-maya?src=agn_scrpil_prop_sem_canph_brand_bing_noram"
+      ],
+      [
+        "先前開幕計畫",
+        "https://newsroom.hyatt.com/MexicoOpenings2026"
       ]
     ],
-    "progress": "凱悅 2026 年 12 月公布的墨西哥開幕名單與柏悅新館公告均列為當月開幕。",
+    "progress": "Hyatt 2026 年 12 月 14 日正式宣布開幕，148 間客房及套房（含 42 間套房），為首座 Park Hyatt 奢華全包式度假村。維持 2026 年範圍外存檔，公告日期不代表最早實際入住。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-24",
     "outOfScope": true
   },
   {
@@ -2139,8 +2152,8 @@
       "Ambergris Caye",
       "Six Senses",
       "TBA",
-      "開幕年待定",
-      "https://www.sixsenses.com/en/new-openings",
+      "40 棟水上旅宿 · 年份待定",
+      "https://aventradevelopment.com/projects/six-senses-belize/",
       ""
     ],
     "adminDivision1": "貝里斯區",
@@ -2154,11 +2167,15 @@
       [
         "度假村規劃",
         "https://www.sixsenses.com/en/corporate/media-center/press-releases/2021/six-senses-belize-announcement"
+      ],
+      [
+        "品牌開幕名單",
+        "https://www.sixsenses.com/en/new-openings"
       ]
     ],
-    "progress": "六善現行名錄保留貝里斯開發案，尚未列出開幕年。",
+    "progress": "六善現行新開幕總表未再列 Belize，但開發顧問 Aventra 現行專案頁仍確認 40 棟水上飯店別墅及 16 戶私人住宅的施工計畫。2028 年媒體／住宅銷售時程非酒店官方入住公告。",
     "risk": "",
-    "checked": "2026-12-23"
+    "checked": "2026-12-24"
   },
   {
     "row": [
@@ -2210,18 +2227,22 @@
       [
         "封頂公告",
         "https://www.pendry.com/media/pendry-tampa-celebrates-topping-off-of-hotel-and-pendry-residences/"
+      ],
+      [
+        "本輪資料來源",
+        "https://preferredhotels.com/bulletin/preferred-hotels-resorts-revels-its-new-independent-hotel-openings-2027"
       ]
     ],
     "risk": "",
-    "progress": "Pendry 於 2026 年 10 月公布飯店封頂，單館頁仍以 2027 年為目標。",
-    "checked": "2026-12-23",
+    "progress": "Pendry 於 2026 年 10 月公布飯店封頂，單館頁仍以 2027 年為目標。 Preferred 11 月公告列 2027 年底目標、218 間客房與套房及 190 戶住宅；早期開發曾列 220 間。",
+    "checked": "2026-12-24",
     "row": [
       "Pendry Tampa",
       "美國",
       "Tampa",
       "Pendry",
       "2027",
-      "預計開幕",
+      "年底 · 218 間",
       "https://www.pendry.com/tampa/",
       ""
     ],
@@ -2285,15 +2306,15 @@
       ]
     ],
     "risk": "",
-    "progress": "希爾頓確認將於 2027 年 1 月以 Signia 品牌迎賓，飯店共有 474 間客房。",
-    "checked": "2026-12-23",
+    "progress": "希爾頓確認將於 2027 年 1 月以 Signia 品牌迎賓，官方原始簽約公告共 474 個住宿單位（含 50 棟別墅）。官網現列 1 月 13 日起接受住宿預訂；原公告為 1 月 1 日。",
+    "checked": "2026-12-24",
     "row": [
       "Signia Hilton Naples Grande Beach Resort",
       "美國",
       "Naples",
       "Signia Hilton",
       "2027",
-      "1 月 · 換牌",
+      "1 月 · 474 個住宿單位",
       "https://stories.hilton.com/releases/signia-hilton-naples-grande-beach-resort-to-debut-five-new-culinary-concepts",
       "品牌轉換"
     ],
@@ -2313,12 +2334,12 @@
       "checked": "2026-12-22",
       "localName": "佛州那不勒斯格蘭德希爾頓 Signia 度假村",
       "openingLabel": "預計換牌",
-      "note": "希爾頓訂房頁已將首個入住日從原公告的 1 月 1 日調整至 1 月 13 日。",
+      "note": "希爾頓官網現列 2027 年 1 月 13 日起接受預訂，較早公告列 1 月 1 日。本輪未重新實測房價。",
       "url": "https://www.hilton.com/en/hotels/apfsasa-signia-naples-grande-beach-resort/",
       "action": "查詢希爾頓房價",
       "channel": "飯店直訂",
       "firstStay": "2027-01-13",
-      "stayLabel": "官網入住起日",
+      "stayLabel": "公告入住起日",
       "terms": "開幕加碼活動另有日期限制。1 月 15 日至 7 月 15 日符合活動資格的住宿滿 3 晚，可額外獲得 5,000 點 Hilton Honors 點數。請確認所選方案有列出此優惠。"
     },
     "searchAliases": [
@@ -3508,6 +3529,10 @@
       [
         "12 月旅遊媒體訂房報導",
         "https://www.melhoresdestinos.com.br/the-almer-porto-alegre-inauguracao.html"
+      ],
+      [
+        "第三方房型與房價",
+        "https://www.booking.com/hotel/br/the-almer-porto-alegre.html?aid=2438770&checkin=2027-01-19&checkout=2027-01-20&no_rooms=1&group_adults=2&label=mcp_rid-7036aa396aa38bdb"
       ]
     ],
     "checked": "2026-12-23",
@@ -3528,15 +3553,17 @@
       "checked": "2026-12-17"
     },
     "booking": {
-      "status": "pending",
-      "checked": "2026-12-23",
+      "status": "open",
+      "checked": "2026-12-24",
       "localName": "阿雷格里港 The Almer 酒店",
       "openingLabel": "預計開幕",
-      "note": "第三方先前曾查到 1 月 19 日起連住兩晚；目前未能重新確認該房價，希爾頓官網仍明示尚未接受訂房。",
-      "url": "https://www.hilton.com/en/hotels/poaamup-the-almer-porto-alegre/",
-      "action": "查看希爾頓飯店頁"
+      "note": "本輪第三方重新確認 2027 年 1 月 19 至 20 日的雙人房型與房價；希爾頓先前官網未開放，第三方可售不等於Hilton直訂。",
+      "url": "https://www.booking.com/hotel/br/the-almer-porto-alegre.html?aid=2438770&checkin=2027-01-19&checkout=2027-01-20&no_rooms=1&group_adults=2&label=mcp_rid-7036aa396aa38bdb",
+      "action": "查詢第三方房價",
+      "sampleStay": "2027-01-19",
+      "channel": "第三方"
     },
-    "bookingStatus": "訂房狀態待確認"
+    "bookingStatus": "已開放訂房"
   },
   {
     "row": [
@@ -4408,9 +4435,9 @@
         "https://www.starwoodhotels.com/press-release/sh-hotels-resorts-announces-1-hotel-homes-san-miguel-de-allende"
       ]
     ],
-    "progress": "Starwood 原目標 2027 年，目前品牌仍列 97 間客房及 48 戶住宅，確切開幕日期待更新。",
+    "progress": "Starwood 原目標 2027 年，目前品牌仍列 97 間客房及 48 戶住宅，確切開幕日期待更新。 現行品牌頁明列 97 個飯店住宿單位及 48 戶住宅，但未重申原 2027 年目標。",
     "risk": "",
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "adminDivision1": "瓜納華托州",
     "searchAliases": [
       "聖米格爾德阿連德 1 Hotel"
@@ -4470,7 +4497,7 @@
       "Cabo San Lucas",
       "1 Hotels",
       "2027",
-      "原公告目標 · 正式酒店待確認",
+      "115 間 · 正式酒店待確認",
       "https://www.1hotels.com/sprouting-soon",
       ""
     ],
@@ -4486,9 +4513,9 @@
         "https://www.1hotels.com/cabo"
       ]
     ],
-    "progress": "品牌預計 115 間客房和 50 戶住宅；1 Homes Preview 已接待住宅旅客，正式酒店開幕仍待確認。",
+    "progress": "品牌預計 115 間客房和 50 戶住宅；1 Homes Preview 已接待住宅旅客，正式酒店開幕仍待確認。 現行品牌頁列正式飯店 115 間與 50 戶住宅，現已迎賓者為 1 Homes Preview Cabo，不能據此認定飯店開幕。",
     "risk": "",
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "adminDivision1": "南下加利福尼亞州",
     "searchAliases": [
       "卡波聖盧卡斯 1 Hotel"
@@ -4534,6 +4561,649 @@
       "basis": "luxury",
       "source": "https://minutocorp.com/minutocorp-y-marriott-international-firman-acuerdo-de-franquicia-para-desarrollar-el-primer-hotel-autograph-collection-del-ecuador-en-samborondon-con-una-inversion-aproximada-de-usd-78-millones/",
       "checked": "2026-12-23"
+    }
+  },
+  {
+    "row": [
+      "Inna Resort & Spa",
+      "墨西哥",
+      "Puerto Morelos",
+      "Independent",
+      "2027",
+      "5 月 · 109 個住宿單位",
+      "https://www.innaresorts.com/",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "金塔納羅奧州",
+    "profile": "位於坎昆與卡曼海灘之間的濱海度假小鎮，Preferred Residences 收錄，以豪華客房、公寓套房、水療及屋頂餐飲為特色。",
+    "progress": "官網接受 2027 年 5 月預訂；Preferred 11 月 17 日公告規劃 109 個住宿單位。",
+    "links": [
+      [
+        "品牌／業主公告",
+        "https://preferredhotels.com/bulletin/preferred-hotels-resorts-revels-its-new-independent-hotel-openings-2027"
+      ],
+      [
+        "第三方房型與房價",
+        "https://www.booking.com/hotel/mx/inna-resort-amp-spa.html?aid=2438770&checkin=2027-05-15&checkout=2027-05-16&no_rooms=1&group_adults=2&label=mcp_rid-992425d9caffddbf"
+      ]
+    ],
+    "checked": "2026-12-24",
+    "risk": "",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.innaresorts.com/",
+      "checked": "2026-12-24"
+    },
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-24",
+      "localName": "Inna Resort & Spa",
+      "openingLabel": "預計開幕",
+      "note": "第三方實測 2027-05-15 起一晚，2 位成人 1 間房可查到海景豪華客房雙大床及房價；正式開幕日仍以飯店為準。",
+      "url": "https://www.booking.com/hotel/mx/inna-resort-amp-spa.html?aid=2438770&checkin=2027-05-15&checkout=2027-05-16&no_rooms=1&group_adults=2&label=mcp_rid-992425d9caffddbf",
+      "action": "查詢第三方房價",
+      "channel": "第三方",
+      "sampleStay": "2027-05-15"
+    },
+    "bookingStatus": "已開放訂房"
+  },
+  {
+    "row": [
+      "Secrets Marina Riviera Maya",
+      "墨西哥",
+      "Puerto Morelos",
+      "Secrets Resorts & Spas",
+      "2027",
+      "450 間套房 · 月份待定",
+      "https://www.hyattinclusivecollection.com/es/resorts-y-hoteles/secrets/mexico/marina-riviera-maya/",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "金塔納羅奧州",
+    "profile": "凱悅旗下成年人限定的奢華全包式度假村，位於 Puerto Morelos 港灣，規劃 450 間套房及七個餐飲概念。",
+    "progress": "品牌單館預告 2027 年開幕，未取得本輪實際房價。",
+    "links": [
+      [
+        "品牌／業主公告",
+        "https://www.hyatt.com/secrets/en-US/mxaac-secrets-marina-riviera-maya"
+      ],
+      [
+        "補充來源",
+        "https://newsroom.hyatt.com/MexicoOpenings2026"
+      ]
+    ],
+    "checked": "2026-12-24",
+    "risk": "",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.hyattinclusivecollection.com/es/resorts-y-hoteles/secrets/mexico/marina-riviera-maya/",
+      "checked": "2026-12-24"
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-24",
+      "localName": "Secrets Marina Riviera Maya",
+      "openingLabel": "預計開幕",
+      "note": "本輪已核對正式開幕來源；尚未取得實際可售日期及房價。",
+      "url": "https://www.hyattinclusivecollection.com/es/resorts-y-hoteles/secrets/mexico/marina-riviera-maya/",
+      "action": "查看官方開幕資訊"
+    },
+    "bookingStatus": "訂房狀態待確認"
+  },
+  {
+    "row": [
+      "The Stelle",
+      "美國",
+      "Heber City",
+      "Independent",
+      "2027",
+      "年底 · 84 個住宿單位",
+      "https://www.thestelle.com/",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "猶他州",
+    "profile": "位於 Park City 以東、鄰近 Deer Valley East Village 與 Jordanelle Reservoir 的奢華山區精品飯店。",
+    "progress": "飯店官網列 2027 年；Preferred 11 月公告列年底、84 間。早期營運商預估 2026 年底，10 月新聞稿預估 2027 夏季。",
+    "links": [
+      [
+        "品牌／業主公告",
+        "https://preferredhotels.com/bulletin/preferred-hotels-resorts-revels-its-new-independent-hotel-openings-2027"
+      ],
+      [
+        "補充來源",
+        "https://www.coraltreehospitality.com/portfolio/thestelle-lodge/"
+      ],
+      [
+        "補充來源",
+        "https://www.utahbusiness.com/press-releases/2026/10/14/the-stelle-announces-summer-2027-opening-gateway-deer-valley-east/"
+      ]
+    ],
+    "checked": "2026-12-24",
+    "risk": "",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.thestelle.com/",
+      "checked": "2026-12-24"
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-24",
+      "localName": "The Stelle",
+      "openingLabel": "預計開幕",
+      "note": "本輪已核對正式開幕來源；尚未取得實際可售日期及房價。",
+      "url": "https://www.thestelle.com/",
+      "action": "查看官方開幕資訊"
+    },
+    "bookingStatus": "訂房狀態待確認"
+  },
+  {
+    "row": [
+      "The Standard, Mexico City",
+      "墨西哥",
+      "墨西哥城",
+      "The Standard",
+      "2027",
+      "206 間 · 月份待定",
+      "https://www.hyatt.com/the-standard/en-US/mexsm-the-standard-mexico-city",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "墨西哥城",
+    "profile": "位於 Tabacalera 的 18 層設計飯店，由 ACCIONA Living & Culture 開發，該業主明列為奢華酒店。",
+    "progress": "Hyatt 12 月 10 日公告 2027 年開幕，單館頁列 206 間客房與套房及 27 戶住宅。媒體提春季，未實測房價。",
+    "links": [
+      [
+        "品牌／業主公告",
+        "https://newsroom.hyatt.com/MexicoOpenings2026"
+      ],
+      [
+        "補充來源",
+        "https://www.acciona.com/updates/news/the-standard-operate-acciona-living-culture-hotel-mexico-city"
+      ]
+    ],
+    "checked": "2026-12-24",
+    "risk": "",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.acciona.com/updates/news/the-standard-operate-acciona-living-culture-hotel-mexico-city",
+      "checked": "2026-12-24"
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-24",
+      "localName": "The Standard, Mexico City",
+      "openingLabel": "預計開幕",
+      "note": "本輪已核對正式開幕來源；尚未取得實際可售日期及房價。",
+      "url": "https://www.hyatt.com/the-standard/en-US/mexsm-the-standard-mexico-city",
+      "action": "查看官方開幕資訊"
+    },
+    "bookingStatus": "訂房狀態待確認"
+  },
+  {
+    "row": [
+      "Omni Pontoque Resort at Punta de Mita",
+      "墨西哥",
+      "Punta de Mita",
+      "Omni",
+      "2027",
+      "3 月 · 246 個住宿單位",
+      "https://www.omnihotels.com/hotels/pontoque-punta-de-mita",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "納亞里特州",
+    "profile": "Omni 在墨西哥首座奢華度假村，規劃 202 間客房、42 間套房及兩棟別墅，位於 Riviera Nayarit。",
+    "progress": "品牌首頁列 2027 年 3 月、官方開幕專案適用 3 月 1 日至 6 月 30 日。",
+    "links": [
+      [
+        "品牌／業主公告",
+        "https://www.omnihotels.com/media-center/recent-news/2026/11/19/21/47/omni-pontoque-resort-at-punta-de-mita-appoints-oscar-rito-as-executive-chef"
+      ],
+      [
+        "補充來源",
+        "https://www.omnihotels.com/hotels/pontoque-punta-de-mita/specials/new-wave-of-luxury"
+      ],
+      [
+        "第三方房型與房價",
+        "https://www.booking.com/hotel/mx/omni-pontoque-resort-at-punta-de-mita-jalisco.html?aid=2438770&checkin=2027-03-01&checkout=2027-03-02&no_rooms=1&group_adults=2&label=mcp_rid-7a22fc984ddfda8b"
+      ]
+    ],
+    "checked": "2026-12-24",
+    "risk": "",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.omnihotels.com/media-center/recent-news/2026/11/19/21/47/omni-pontoque-resort-at-punta-de-mita-appoints-oscar-rito-as-executive-chef",
+      "checked": "2026-12-24"
+    },
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-24",
+      "localName": "Omni Pontoque Resort at Punta de Mita",
+      "openingLabel": "預計開幕",
+      "note": "第三方實測 2027-03-01 起一晚，2 位成人 1 間房可查到海景尊貴雙大床房及房價；正式開幕日仍以飯店為準。",
+      "url": "https://www.booking.com/hotel/mx/omni-pontoque-resort-at-punta-de-mita-jalisco.html?aid=2438770&checkin=2027-03-01&checkout=2027-03-02&no_rooms=1&group_adults=2&label=mcp_rid-7a22fc984ddfda8b",
+      "action": "查詢第三方房價",
+      "channel": "第三方",
+      "sampleStay": "2027-03-01"
+    },
+    "bookingStatus": "已開放訂房"
+  },
+  {
+    "row": [
+      "The Ritz-Carlton, Cancun, Punta Nizuc",
+      "墨西哥",
+      "Cancún",
+      "Ritz-Carlton",
+      "2028",
+      "131 間 · 業主目標",
+      "https://fibrahotel.com/documents/Presentacion_a_Inversionistas_T4_2025_.pdf#page=16",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "金塔納羅奧州",
+    "profile": "FibraHotel 與 Fibra Danhos 合作開發的 131 間奢華酒店，另與 Beyond Ventures 開發 126 戶私人住宅。",
+    "progress": "早期萬豪公告 2027 年；業主 2025 年第四季投資簡報列 2028 年，確切日期待定。",
+    "links": [
+      [
+        "品牌／業主公告",
+        "https://www.prnewswire.com/news-releases/marriott-international-fibrahotel-fibra-danhos-and-beyond-ventures-announce-the-highly-anticipated-return-of-the-ritz-carlton-brand-to-cancun-302271905.html"
+      ]
+    ],
+    "checked": "2026-12-24",
+    "risk": "",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://fibrahotel.com/documents/Presentacion_a_Inversionistas_T4_2025_.pdf#page=16",
+      "checked": "2026-12-24"
+    }
+  },
+  {
+    "row": [
+      "Tivoli Mérida Residences",
+      "墨西哥",
+      "Mérida",
+      "Tivoli",
+      "2027",
+      "首季 · 104 間可配置客房",
+      "https://www.minorhotels.com/es/destinations/mexico/merida/tivoli-merida-residences",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "尤卡坦州",
+    "profile": "Minor 明確將此歷史莊園改建及高層住宅案以五星級住宅式飯店銷售，現行官網列 70 戶可配置為 104 間客房。",
+    "progress": "原公告規劃 69 戶住宅，最新單館頁為 70 戶可配置 104 間，集團預估 2027 年首季。",
+    "links": [
+      [
+        "品牌／業主公告",
+        "https://media.minorhotels.com/es-AMS/249242-minor-hotels-anuncia-el-debut-de-la-marca-tivoli-hotels-amp-resorts-en-mexico-con-el-tivoli-merida-residences/"
+      ],
+      [
+        "補充來源",
+        "https://media.minorhotels.com/en-GLO/274283-new-minor-hotels-openings-in-2027/"
+      ],
+      [
+        "第三方房型與房價",
+        "https://www.booking.com/hotel/mx/tivoli-merida-residences.html?aid=2438770&checkin=2027-04-01&checkout=2027-04-02&no_rooms=1&group_adults=2&label=mcp_rid-8cd9486224413724"
+      ]
+    ],
+    "checked": "2026-12-24",
+    "risk": "",
+    "scopeReview": {
+      "basis": "both",
+      "source": "https://www.minorhotels.com/es/destinations/mexico/merida/tivoli-merida-residences",
+      "checked": "2026-12-24"
+    },
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-24",
+      "localName": "Tivoli Mérida Residences",
+      "openingLabel": "預計開幕",
+      "note": "第三方實測 2027-04-01 起一晚，2 位成人 1 間房可查到附露台尊貴套房及房價；正式開幕日仍以飯店為準。",
+      "url": "https://www.booking.com/hotel/mx/tivoli-merida-residences.html?aid=2438770&checkin=2027-04-01&checkout=2027-04-02&no_rooms=1&group_adults=2&label=mcp_rid-8cd9486224413724",
+      "action": "查詢第三方房價",
+      "channel": "第三方",
+      "sampleStay": "2027-04-01"
+    },
+    "bookingStatus": "已開放訂房"
+  },
+  {
+    "row": [
+      "Le Méridien San Diego Downtown",
+      "美國",
+      "San Diego",
+      "Le Méridien",
+      "2027",
+      "2 月 · 231 間",
+      "https://www.marriott.com/en-us/hotels/sanmd-le-meridien-san-diego-downtown/overview/",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "加利福尼亞州",
+    "profile": "Pinnacle 將三間同品牌新館定位奢華酒店；聖地牙哥館設 231 間客房與套房及 39 樓屋頂泳池。",
+    "progress": "萬豪地區名錄現列 2027 年 2 月，早期觀光局列 1 月。未據此推算實際首日。",
+    "links": [
+      [
+        "品牌／業主公告",
+        "https://www.lemeridienpinnacle.com/"
+      ],
+      [
+        "補充來源",
+        "https://www.marriott.com/en-us/destinations/united-states/california/san-diego.mi?pg=2"
+      ],
+      [
+        "補充來源",
+        "https://www.sandiego.org/members/le-meridien-pinnacle-san-diego/7952"
+      ],
+      [
+        "第三方房型與房價",
+        "https://www.booking.com/hotel/us/le-meridien-san-diego-downtown.html?aid=2438770&checkin=2027-04-01&checkout=2027-04-02&no_rooms=1&group_adults=2&label=mcp_rid-7aa4bbb7753d0c3e"
+      ]
+    ],
+    "checked": "2026-12-24",
+    "risk": "",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.lemeridienpinnacle.com/",
+      "checked": "2026-12-24"
+    },
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-24",
+      "localName": "Le Méridien San Diego Downtown",
+      "openingLabel": "預計開幕",
+      "note": "第三方實測 2027-04-01 起一晚，2 位成人 1 間房可查到高樓層雙大床房及房價；正式開幕日仍以飯店為準。",
+      "url": "https://www.booking.com/hotel/us/le-meridien-san-diego-downtown.html?aid=2438770&checkin=2027-04-01&checkout=2027-04-02&no_rooms=1&group_adults=2&label=mcp_rid-7aa4bbb7753d0c3e",
+      "action": "查詢第三方房價",
+      "channel": "第三方",
+      "sampleStay": "2027-04-01"
+    },
+    "bookingStatus": "已開放訂房"
+  },
+  {
+    "row": [
+      "Le Méridien Richmond Pinnacle Hotel",
+      "加拿大",
+      "Richmond",
+      "Le Méridien",
+      "2027",
+      "3 月 · 143 間",
+      "https://www.marriott.com/en-us/hotels/yvrrl-le-meridien-richmond-pinnacle-hotel/overview/",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "卑詩省",
+    "profile": "Pinnacle 官方將 Richmond 館列為奢華酒店系列，位於 Capstan Station 附近，設 143 間住宿客房。",
+    "progress": "萬豪地區名錄列 2027 年 3 月，未取得本輪實際房價。",
+    "links": [
+      [
+        "品牌／業主公告",
+        "https://www.lemeridienpinnacle.com/"
+      ],
+      [
+        "補充來源",
+        "https://www.marriott.com/en-us/destinations/canada/vancouver.mi"
+      ]
+    ],
+    "checked": "2026-12-24",
+    "risk": "",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.lemeridienpinnacle.com/",
+      "checked": "2026-12-24"
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-24",
+      "localName": "Le Méridien Richmond Pinnacle Hotel",
+      "openingLabel": "預計開幕",
+      "note": "本輪已核對正式開幕來源；尚未取得實際可售日期及房價。",
+      "url": "https://www.marriott.com/en-us/hotels/yvrrl-le-meridien-richmond-pinnacle-hotel/overview/",
+      "action": "查看官方開幕資訊"
+    },
+    "bookingStatus": "訂房狀態待確認"
+  },
+  {
+    "row": [
+      "Raffles Estera East Cape Resort & Residences",
+      "墨西哥",
+      "East Cape",
+      "Raffles",
+      "2029",
+      "首期 80 間",
+      "https://press.accor.com/raffles-hotels-amp-resorts-to-debut-a-haven-of-enchanted-glamour-in-mexico/?lang=eng",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "南下加利福尼亞州",
+    "profile": "萊佛士與 ONE Development Group 在 Los Cabos 東海岸合作規劃度假村，首期 80 間酒店與另 46 戶品牌住宅。",
+    "progress": "品牌正式公告 2029 年，現行開幕名錄亦列 2029 年。",
+    "links": [
+      [
+        "品牌／業主公告",
+        "https://www.raffles.com/opening-soon/"
+      ]
+    ],
+    "checked": "2026-12-24",
+    "risk": "",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://press.accor.com/raffles-hotels-amp-resorts-to-debut-a-haven-of-enchanted-glamour-in-mexico/?lang=eng",
+      "checked": "2026-12-24"
+    }
+  },
+  {
+    "row": [
+      "Elysée New York",
+      "美國",
+      "紐約",
+      "Independent",
+      "2027",
+      "年初 · 83 間",
+      "https://elyseehotel.com/",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "紐約州",
+    "profile": "紐約曼哈頓東 54 街的歷史精品飯店整修重開；Leading Hotels of the World 列入奢華獨立飯店新開幕名錄。",
+    "progress": "單館官網預告 2027 年初開幕，83 間客房套房；LHW 原列 2026/27 冬季。業主連續性尚未確認。",
+    "links": [
+      [
+        "品牌／業主公告",
+        "https://www.lhw.com/get-inspired/new-hotels/opening-soon"
+      ]
+    ],
+    "checked": "2026-12-24",
+    "risk": "",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://elyseehotel.com/",
+      "checked": "2026-12-24"
+    },
+    "formerName": "Hotel Elysée",
+    "ownerReview": {
+      "continuity": "unverified",
+      "checked": "2026-12-24",
+      "sources": [
+        "https://elyseehotel.com/",
+        "https://www.lhw.com/get-inspired/new-hotels/opening-soon"
+      ]
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-24",
+      "localName": "Elysée New York",
+      "openingLabel": "預計開幕",
+      "note": "本輪已核對正式開幕來源；尚未取得實際可售日期及房價。",
+      "url": "https://elyseehotel.com/",
+      "action": "查看官方開幕資訊"
+    },
+    "bookingStatus": "訂房狀態待確認"
+  },
+  {
+    "row": [
+      "The Imperial Hotel & Private Residences",
+      "美國",
+      "Breckenridge",
+      "Independent",
+      "2028",
+      "12 月 · 36 間",
+      "https://www.lhw.com/get-inspired/new-hotels/opening-soon",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "科羅拉多州",
+    "profile": "位於 Peak 8 山腳的奢華飯店及私人住宅計畫，開發方明列 36 個酒店住宿單位。",
+    "progress": "LHW 最新名錄預估 2028 年 12 月，開發方舊資料列 2027 年 12 月部分開放、2029 年冬全面完成；分期計畫不等於實際住宿開賣。",
+    "links": [
+      [
+        "品牌／業主公告",
+        "https://imperialchalets.com/imperial-hotel-private-residences-breckenridge-colorado/"
+      ],
+      [
+        "補充來源",
+        "https://bgvowners.com/imperial-hotel-private-residences-property-update-q42026/"
+      ]
+    ],
+    "checked": "2026-12-24",
+    "risk": "",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.lhw.com/get-inspired/new-hotels/opening-soon",
+      "checked": "2026-12-24"
+    }
+  },
+  {
+    "row": [
+      "Equinox Resort Anguilla Port Nimara",
+      "安圭拉",
+      "South West End",
+      "Equinox",
+      "2029",
+      "62 間",
+      "https://portnimara.com/news/port-nimara-announces-partnership/",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "安圭拉",
+    "profile": "Port Nimara 開發商與 Equinox Hotels 合作興建 62 間五星級奢華度假飯店及私人住宅。",
+    "progress": "官方開發商訂定度假酒店 2029 年，2027 年迎接遊艇的是碼頭而非飯店。",
+    "links": [
+      [
+        "品牌／業主公告",
+        "https://portnimara.com/hotel/"
+      ],
+      [
+        "補充來源",
+        "https://portnimara.com/news/new-luxury/"
+      ]
+    ],
+    "checked": "2026-12-24",
+    "risk": "",
+    "scopeReview": {
+      "basis": "both",
+      "source": "https://portnimara.com/news/port-nimara-announces-partnership/",
+      "checked": "2026-12-24"
+    }
+  },
+  {
+    "row": [
+      "Ritz-Carlton Reserve MARAEY",
+      "巴西",
+      "Maricá",
+      "Ritz-Carlton Reserve",
+      "TBA",
+      "工程停工 · 開幕年待定",
+      "https://maraey.com/hoteis/",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "里約熱內盧州",
+    "profile": "Marriott 首個南美 Ritz-Carlton Reserve 奢華酒店，規劃自然保留區內私人泳池別墅。",
+    "progress": "開發商及市政府確認酒店計畫，2026 年 9 月 16 日州檢察機關公告法院暫停環評許可及任何工地作業；原 2029 整體第一期不等於酒店日期，未確認復工或取消。",
+    "links": [
+      [
+        "品牌／業主公告",
+        "https://www.marica.rj.gov.br/noticia/marica-avanca-com-obras-de-infraestrutura-e-amplia-geracao-de-empregos/"
+      ],
+      [
+        "補充來源",
+        "https://transparencia.mprj.mp.br/web/guest/visualizar?noticiaId=241401"
+      ]
+    ],
+    "checked": "2026-12-24",
+    "risk": "ON HOLD",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://maraey.com/hoteis/",
+      "checked": "2026-12-24"
+    }
+  },
+  {
+    "row": [
+      "JW Marriott MARAEY All-Inclusive",
+      "巴西",
+      "Maricá",
+      "JW Marriott",
+      "TBA",
+      "工程停工 · 開幕年待定",
+      "https://maraey.com/hoteis/",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "里約熱內盧州",
+    "profile": "規劃為巴西首個 JW Marriott 奢華全包式度假村，濱臨 Maricá 潟湖。",
+    "progress": "開發商及市政府確認酒店計畫，2026 年 9 月 16 日州檢察機關公告法院暫停環評許可及任何工地作業；原 2029 整體第一期不等於酒店日期，未確認復工或取消。",
+    "links": [
+      [
+        "品牌／業主公告",
+        "https://www.marica.rj.gov.br/noticia/marica-avanca-com-obras-de-infraestrutura-e-amplia-geracao-de-empregos/"
+      ],
+      [
+        "補充來源",
+        "https://transparencia.mprj.mp.br/web/guest/visualizar?noticiaId=241401"
+      ]
+    ],
+    "checked": "2026-12-24",
+    "risk": "ON HOLD",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://maraey.com/hoteis/",
+      "checked": "2026-12-24"
+    }
+  },
+  {
+    "row": [
+      "Rock in Rio Autograph Collection MARAEY",
+      "巴西",
+      "Maricá",
+      "Autograph Collection",
+      "TBA",
+      "工程停工 · 開幕年待定",
+      "https://maraey.com/hoteis/",
+      ""
+    ],
+    "official": true,
+    "adminDivision1": "里約熱內盧州",
+    "profile": "Marriott 奢華全包式主題飯店，開發商規劃以 Rock in Rio 音樂節結合濱海客房。",
+    "progress": "開發商及市政府確認酒店計畫，2026 年 9 月 16 日州檢察機關公告法院暫停環評許可及任何工地作業；原 2029 整體第一期不等於酒店日期，未確認復工或取消。",
+    "links": [
+      [
+        "品牌／業主公告",
+        "https://www.marica.rj.gov.br/noticia/marica-avanca-com-obras-de-infraestrutura-e-amplia-geracao-de-empregos/"
+      ],
+      [
+        "補充來源",
+        "https://transparencia.mprj.mp.br/web/guest/visualizar?noticiaId=241401"
+      ]
+    ],
+    "checked": "2026-12-24",
+    "risk": "ON HOLD",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://maraey.com/hoteis/",
+      "checked": "2026-12-24"
     }
   }
 ]

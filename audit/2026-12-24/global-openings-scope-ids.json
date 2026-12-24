@@ -1,10 +1,10 @@
 {
   "date": "2026-12-24",
   "baselineActive": 582,
-  "activeAfter": 599,
+  "activeAfter": 615,
   "fullPropertyReviews": 0,
   "scope": "至少一項官方／具名二手來源的實際飯店欄位或計畫核對，非全館逐欄完成；實際房價必須具明確日期與房型，分原廠直訂／第三方。",
-  "uniqueActive": 349,
+  "uniqueActive": 474,
   "rows": [
     {
       "region": "taiwan",
@@ -658,58 +658,66 @@
     {
       "region": "americas",
       "name": "Four Seasons Hotel and Private Residences Jacksonville",
+      "id": "a12d354a73c29117",
       "scope": "official-pipeline-only",
-      "livePrice": false,
-      "id": "a12d354a73c29117"
+      "source": "https://www.fourseasons.com/newopenings/",
+      "livePrice": false
     },
     {
       "region": "americas",
       "name": "Four Seasons Resort The Biltmore Santa Barbara",
+      "id": "7e1f84305a4b3436",
       "scope": "official-pipeline-only",
-      "livePrice": false,
-      "id": "7e1f84305a4b3436"
+      "source": "https://www.fourseasons.com/newopenings/",
+      "livePrice": false
     },
     {
       "region": "americas",
       "name": "Four Seasons Resort and Residences Deer Valley",
+      "id": "97e6e8709fe93e63",
       "scope": "official-pipeline-only",
-      "livePrice": false,
-      "id": "97e6e8709fe93e63"
+      "source": "https://www.fourseasons.com/newopenings/",
+      "livePrice": false
     },
     {
       "region": "americas",
       "name": "Four Seasons Resort and Residences Telluride",
+      "id": "dbd38b75d6c35c5a",
       "scope": "official-pipeline-only",
-      "livePrice": false,
-      "id": "dbd38b75d6c35c5a"
+      "source": "https://www.fourseasons.com/newopenings/",
+      "livePrice": false
     },
     {
       "region": "americas",
       "name": "Four Seasons Hotel and Residences Charleston",
+      "id": "818f7d34120440f4",
       "scope": "official-pipeline-only",
-      "livePrice": false,
-      "id": "818f7d34120440f4"
+      "source": "https://www.fourseasons.com/newopenings/",
+      "livePrice": false
     },
     {
       "region": "americas",
       "name": "Four Seasons Hotel Rio de Janeiro",
+      "id": "a1181037f4b74b88",
       "scope": "official-pipeline-only",
-      "livePrice": false,
-      "id": "a1181037f4b74b88"
+      "source": "https://www.fourseasons.com/newopenings/",
+      "livePrice": false
     },
     {
       "region": "americas",
       "name": "Four Seasons Resort and Residences Caye Chapel",
+      "id": "0827b7b0af4d1679",
       "scope": "official-pipeline-only",
-      "livePrice": false,
-      "id": "0827b7b0af4d1679"
+      "source": "https://www.fourseasons.com/newopenings/",
+      "livePrice": false
     },
     {
       "region": "americas",
       "name": "Four Seasons Resort and Residences Dominican Republic at Tropicalia",
+      "id": "55b8ccf823245a7a",
       "scope": "official-pipeline-only",
-      "livePrice": false,
-      "id": "55b8ccf823245a7a"
+      "source": "https://www.fourseasons.com/newopenings/",
+      "livePrice": false
     },
     {
       "region": "asia",
@@ -2584,6 +2592,1012 @@
       "livePrice": false,
       "id": "d4a3cc44b04aaae8",
       "source": "https://www.immobelgroup.com/en/news/immobel-and-fort-partners-welcome-peruna-as-new-partner-in-four-seasons-marbella"
+    },
+    {
+      "region": "americas",
+      "name": "NoMad Detroit Michigan Central",
+      "id": "dc746eb23e6875b7",
+      "scope": "official-specific",
+      "source": "https://stories.hilton.com/releases/new-hilton-openings-in-2027",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Park Hyatt Vancouver",
+      "id": "6555850d2efbaff3",
+      "scope": "official-pipeline-only",
+      "source": "https://newsroom.hyatt.com/parkhyattcomporta",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Park Hyatt Mexico City Polanco",
+      "id": "4f47e77367b51013",
+      "scope": "official-specific",
+      "source": "https://www.hyatt.com/park-hyatt/en-US/mexph-park-hyatt-mexico-city-polanco/faqs",
+      "livePrice": true,
+      "liveChannel": "third-party"
+    },
+    {
+      "region": "americas",
+      "name": "Rosewood Calistoga",
+      "id": "41db405f68714b01",
+      "scope": "official-specific",
+      "source": "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/a-new-chapter-unfolds-on-calistoga-s-ridgeline/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "The Birdsall",
+      "id": "b54cb0b370849980",
+      "scope": "official-specific",
+      "source": "https://transwestern.com/news-detail/transwestern-announces-fully-pre-leased-office-building-at-the-ro",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "The Knox Hotel & Residences",
+      "id": "788525e3d059665d",
+      "scope": "official-specific",
+      "source": "https://auberge.com/the-knox/press/the-knox-accepting-reservations/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Waldorf Astoria Miami Beach",
+      "id": "730016512cc698a5",
+      "scope": "official-specific",
+      "source": "https://stories.hilton.com/releases/new-hilton-openings-in-2027",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Aman Beverly Hills",
+      "id": "f53104f53fe0098a",
+      "scope": "official-pipeline-only",
+      "source": "https://www.aman.com/destinations/country/usa-caribbean",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Aman Miami Beach",
+      "id": "26e9258fc2fd7e19",
+      "scope": "official-pipeline-only",
+      "source": "https://www.aman.com/destinations/country/usa-caribbean",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Milaroca, A Belmond Hotel, Riviera Nayarit",
+      "id": "7f1958380f9fa95d",
+      "scope": "official-specific",
+      "source": "https://mediahub.belmond.com/a-legend-in-the-makingmilaroca-a-belmond-hotel-rivieranayarit-opening-2025/?lang=en",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Shell Bay Club and Resort",
+      "id": "90d118bc41b415ee",
+      "scope": "official-specific",
+      "source": "https://auberge.com/shell-bay/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "The Wolseley Hotel New York",
+      "id": "4024d5328fc535a6",
+      "scope": "official-specific",
+      "source": "https://media.minorhotels.com/en-GLO/274283-new-minor-hotels-openings-in-2027/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "The Nell New York",
+      "id": "4585c1c35acc3888",
+      "scope": "official-specific",
+      "source": "https://www.nellhotels.com/new-york",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "The Botany",
+      "id": "226c8bd181423f6c",
+      "scope": "official-specific",
+      "source": "https://preferredhotels.com/bulletin/preferred-hotels-resorts-revels-its-new-independent-hotel-openings-2027",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "ÀNI Shoal Bay",
+      "id": "28e90db40e768cac",
+      "scope": "official-specific",
+      "source": "https://aniprivateresorts.com/ani-shoal-bay/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Mandarin Oriental Kanai, Riviera Maya",
+      "id": "746129f78dc8ebac",
+      "scope": "official-specific",
+      "source": "https://press.mandarinoriental.com/riviera-maya-groundbreaking/?lang=eng",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Andaz Turks & Caicos at Grace Bay",
+      "id": "569e6693637869e6",
+      "scope": "official-specific",
+      "source": "https://www.hyatt.com/andaz/en-US/plsaz-andaz-turks-and-caicos-at-grace-bay",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Pendry Barbados",
+      "id": "6fe5a03ed808625e",
+      "scope": "official-specific",
+      "source": "https://www.pendry.com/media/pendry-barbados-tops-off-resort-and-residences-ahead-of-2027-opening/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Cipriani Resort, Residences & Casino, Punta del Este",
+      "id": "8b9fabb781d9420d",
+      "scope": "official-specific",
+      "source": "https://www.uruguayxxi.gub.uy/en/news/article/the-summer-season-is-getting-underway-with-new-partners-for-marca-pais-uruguay/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Fasano Punta Del Este",
+      "id": "aee591d51d560b72",
+      "scope": "official-specific",
+      "source": "https://fasano.com.br/en/hotel/fasano-punta-del-este",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Casa Duhau Mendoza",
+      "id": "cf5849f4a035a9b1",
+      "scope": "official-specific",
+      "source": "https://newsroom.hyatt.com/CasaDuhauDevelopment",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "The Langham San Francisco",
+      "id": "cc729bfe5a587d63",
+      "scope": "official-specific",
+      "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0924/2026092400237.pdf#page=25",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "The Langham Seattle",
+      "id": "49f5215bde80343f",
+      "scope": "official-specific",
+      "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0924/2026092400237.pdf#page=25",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Montage Punta Mita",
+      "id": "352083b80c993e3e",
+      "scope": "official-specific",
+      "source": "https://www.montage.com/destinations/puntamita/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Pendry Punta Mita",
+      "id": "1588c8628fe20267",
+      "scope": "official-specific",
+      "source": "https://www.pendry.com/punta-mita/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Rosewood Mexico City",
+      "id": "077a4a3e29680055",
+      "scope": "official-specific",
+      "source": "https://www.rosewoodhotels.com/en/mexico-city",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Six Senses Xala",
+      "id": "e211024e1b707204",
+      "scope": "official-specific",
+      "source": "https://www.sixsenses.com/en/new-openings/xala/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Six Senses Napa",
+      "id": "3b0d2f408cfb7b63",
+      "scope": "official-pipeline-only",
+      "source": "https://www.sixsenses.com/en/new-openings",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Six Senses Telluride",
+      "id": "9fde5a6810705529",
+      "scope": "official-pipeline-only",
+      "source": "https://www.sixsenses.com/en/new-openings",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "One&Only Hudson Valley",
+      "id": "9e75c5242cb93c7a",
+      "scope": "official-pipeline-only",
+      "source": "https://www.oneandonlyresorts.com/destinations/the-americas/united-states",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "The Shore Club Resort and Residences, Auberge Collection",
+      "id": "f527cf23e61bfc8d",
+      "scope": "official-pipeline-only",
+      "source": "https://auberge.com/about-us/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Rosewood The Raleigh Miami Beach",
+      "id": "d7cbe93244ec70b6",
+      "scope": "official-specific",
+      "source": "https://www.rosewoodhotels.com/en/residences/ownership/miami-beach",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Bvlgari Hotel Miami Beach",
+      "id": "f04f516c9fac7ee3",
+      "scope": "official-specific",
+      "source": "https://www.bulgarihotels.com/en-US/miami-beach",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Amangani",
+      "id": "76de9902df274a93",
+      "scope": "official-specific",
+      "source": "https://www.aman.com/resorts/amangani",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Katanchel, A Belmond Hotel",
+      "id": "dd5d8a9e3f740f7c",
+      "scope": "official-specific",
+      "source": "https://mediahub.belmond.com/2024-hot-news-from-the-legendary-world-of-belmond/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "The Hearst Hotel, Auberge Collection",
+      "id": "d6f290e94fe62b76",
+      "scope": "official-specific",
+      "source": "https://jmaventuresllc.com/portfolio/hearst-hotel/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Pendry Nashville",
+      "id": "fe9ab339518050a1",
+      "scope": "official-specific",
+      "source": "https://www.pendry.com/nashville/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "The Nashville EDITION",
+      "id": "10a685b9553b0083",
+      "scope": "official-pipeline-only",
+      "source": "https://www.editionhotels.com/destinations",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "The Detroit EDITION",
+      "id": "4cca28dcbfc6d0e0",
+      "scope": "official-pipeline-only",
+      "source": "https://www.prnewswire.com/news-releases/beyond-the-stay-marriott-internationals-luxury-group-envisions-a-new-era-of-luxury-defined-by-belonging-302954875.html",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "The Nayarit EDITION",
+      "id": "85e44798bff4e452",
+      "scope": "official-pipeline-only",
+      "source": "https://www.editionhotels.com/destinations",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "The Scottsdale EDITION",
+      "id": "a15a78d20e338d15",
+      "scope": "official-specific",
+      "source": "https://eservices.scottsdaleaz.gov/bldgresources/EDM/Viewer?docId=13262321&docName=City+Council+Report+-+Part+1.pdf+%2819198335-v1%29&fileExt=pdf#page=8",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Banyan Tree Bimini",
+      "id": "2aa76b46d5b021ec",
+      "scope": "official-specific",
+      "source": "https://banyantreeresidencesbimini.com/services-amenities/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Nobu Hotel Tulum",
+      "id": "040a28a4c7398138",
+      "scope": "official-specific",
+      "source": "https://www.nobuhotels.com/hotel-collection/tulum/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "The Ritz-Carlton Paradise Valley",
+      "id": "5cbb72cd5c287f5c",
+      "scope": "official-specific",
+      "source": "https://www.paradisevalleyaz.gov/504/Projects---Five-Star-Development",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Pendry Mexico City",
+      "id": "d1fe8bc10363edc0",
+      "scope": "official-specific",
+      "source": "https://www.pendry.com/mexico-city/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Waldorf Astoria San Miguel de Allende",
+      "id": "40e49799a046e234",
+      "scope": "attributed-secondary-specific",
+      "source": "https://oem.com.mx/elsoldelbajio/local/desarrollo-urbano-clausura-obra-del-hotel-waldorf-astoria-en-san-miguel-de-allende-32479907",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Rosewood Exuma",
+      "id": "8d97ffb6fcf3d1c6",
+      "scope": "official-specific",
+      "source": "https://www.rosewoodhotels.com/en/exuma",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Six Senses Belize",
+      "id": "3625a8a0dd772408",
+      "scope": "official-specific",
+      "source": "https://aventradevelopment.com/projects/six-senses-belize/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Six Senses Haciendas",
+      "id": "3bc3f2ef86f64fa4",
+      "scope": "official-pipeline-only",
+      "source": "https://www.sixsenses.com/en/corporate/media-center/press-releases/2026/six-senses-camo-korongo-announcement/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Six Senses RiverStone Estate",
+      "id": "a9b30ed2d89e80a2",
+      "scope": "official-pipeline-only",
+      "source": "https://www.sixsenses.com/en/new-openings",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Pendry Tampa",
+      "id": "37619f7420dbf7c4",
+      "scope": "official-specific",
+      "source": "https://www.pendry.com/tampa/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Amansanu",
+      "id": "74a97ada3c4b3545",
+      "scope": "official-specific",
+      "source": "https://www.aman.com/resorts/amansanu",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Signia Hilton Naples Grande Beach Resort",
+      "id": "c7fea1dc257d4af0",
+      "scope": "official-specific",
+      "source": "https://www.hilton.com/en/hotels/apfsasa-signia-naples-grande-beach-resort/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "JW Marriott Detroit Water Square",
+      "id": "9935fa382dfae33e",
+      "scope": "official-specific",
+      "source": "https://www.marriott.com/en-us/destinations/united-states/michigan/detroit/new-hotels.mi",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "The Ritz-Carlton Bal Harbour, Miami",
+      "id": "292b2036e052fcdf",
+      "scope": "official-specific",
+      "source": "https://www.ritzcarlton.com/en/hotels/miazl-the-ritz-carlton-bal-harbour-miami/overview/renovation/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "The Resort at Pelican Hill, A St. Regis Estate",
+      "id": "6bd7739238f1e1ef",
+      "scope": "official-specific",
+      "source": "https://pelicanhill.com/the-next-chapter/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "The Kapalua, a St. Regis Estate",
+      "id": "4aa057e1de49cdb1",
+      "scope": "official-specific",
+      "source": "https://www.prnewswire.com/news-releases/marriott-international-signs-agreement-to-bring-st-regis-hotels--resorts-to-kapalua-bay-hawaii-302713857.html",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Planters Inn, a Luxury Collection Hotel, Charleston",
+      "id": "7063df748fd934a5",
+      "scope": "official-specific",
+      "source": "https://www.prnewswire.com/news-releases/beyond-the-stay-marriott-internationals-luxury-group-envisions-a-new-era-of-luxury-defined-by-belonging-302954875.html",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Waldorf Astoria Miami",
+      "id": "899953bcb1c15ecf",
+      "scope": "official-pipeline-only",
+      "source": "https://stories.hilton.com/releases/waldorf-astoria-hotels-resorts-to-debut-in-miami-beach",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Waldorf Astoria Deer Valley",
+      "id": "c739142c2b92e9cb",
+      "scope": "official-specific",
+      "source": "https://stories.hilton.com/releases/waldorf-astoria-hotels-resorts-coming-to-deer-valley-east-village-park-city-utah",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "The Dallas EDITION",
+      "id": "857f24d129ce15ea",
+      "scope": "official-pipeline-only",
+      "source": "https://www.editionhotels.com/destinations",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Six Senses Camp Korongo",
+      "id": "15eff750b7702525",
+      "scope": "official-specific",
+      "source": "https://www.sixsenses.com/en/corporate/media-center/press-releases/2026/six-senses-camo-korongo-announcement/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "The Mexico City EDITION",
+      "id": "d20942316b0dc395",
+      "scope": "official-specific",
+      "source": "https://www.prnewswire.com/news-releases/beyond-the-stay-marriott-internationals-luxury-group-envisions-a-new-era-of-luxury-defined-by-belonging-302954875.html",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Conrad Los Cabos",
+      "id": "f8156f3493bed7dd",
+      "scope": "official-pipeline-only",
+      "source": "https://stories.hilton.com/releases/hilton-expands-lxr-hotels-resorts-in-costa-rica-marave-manuel-antonio-signing",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Montage Valle de Guadalupe",
+      "id": "758e63e2566de81f",
+      "scope": "official-specific",
+      "source": "https://www.montage.com/press-room/6942-2/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "The St. Regis Turks & Caicos Resort",
+      "id": "6d09c9c196c8b7c7",
+      "scope": "official-specific",
+      "source": "https://www.prnewswire.com/news-releases/new-year-new-destinations-marriott-internationals-luxury-openings-across-the-caribbean--latin-america-in-2027-302961357.html",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Waldorf Astoria Turks and Caicos Dellis Cay",
+      "id": "d6e6e1be0e92dea2",
+      "scope": "official-pipeline-only",
+      "source": "https://stories.hilton.com/releases/hilton-caribbean-footprint-tops-100-open-and-planned-hotels",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Janu Turks & Caicos",
+      "id": "257266fbb88df015",
+      "scope": "official-specific",
+      "source": "https://www.janu.com/janu-turks-and-caicos/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Serena, a Luxury Collection Resort, Punta Cana",
+      "id": "b6f1e31ef8699e40",
+      "scope": "official-specific",
+      "source": "https://www.prnewswire.com/news-releases/new-year-new-destinations-marriott-internationals-luxury-openings-across-the-caribbean--latin-america-in-2027-302961357.html",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "The Ritz-Carlton, San Juan",
+      "id": "6db5d1f2ce78c13d",
+      "scope": "official-pipeline-only",
+      "source": "https://www.marriott.com/en-us/destinations/puerto-rico/new-hotels.mi",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Moncayo, Auberge Collection",
+      "id": "903af25ff4483792",
+      "scope": "official-specific",
+      "source": "https://auberge.com/moncayo/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Maravé Manuel Antonio, LXR Hotels & Resorts",
+      "id": "16200a56d80fa524",
+      "scope": "official-specific",
+      "source": "https://stories.hilton.com/releases/hilton-expands-lxr-hotels-resorts-in-costa-rica-marave-manuel-antonio-signing",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Nobu Beach Inn, Barbuda",
+      "id": "538f0b6875b51c52",
+      "scope": "official-specific",
+      "source": "https://www.nobuhotels.com/hotel-collection/barbuda/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Six Senses Galapagos",
+      "id": "e9e8bb582270499f",
+      "scope": "official-pipeline-only",
+      "source": "https://www.sixsenses.com/en/new-openings",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Hotel Plaza Athénée Nobu New York",
+      "id": "b48b7dcdca534d39",
+      "scope": "official-specific",
+      "source": "https://www.nobuhotels.com/hotel-collection/plaza-athenee-nobu-hotel-new-york/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Amancaya",
+      "id": "f4f2af13717a4787",
+      "scope": "official-specific",
+      "source": "https://www.aman.com/amancaya",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Amantaru",
+      "id": "bbab40f9a1e75782",
+      "scope": "official-specific",
+      "source": "https://www.aman.com/amantaru",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Anantara Ushuaia Patagonia Resort",
+      "id": "23cf3bad9f5a7740",
+      "scope": "official-specific",
+      "source": "https://www.anantara.com/en/ushuaia-patagonia",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Aventora Resort Baía Formosa, Minor Reserve Collection",
+      "id": "14f8a89dca191af0",
+      "scope": "official-specific",
+      "source": "https://www.minorhotels.com/en/upcoming-openings/aventora-resort-baia-formosa-minor-reserve-collection",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "AMARIS Grace Bay, LXR Hotels & Resorts",
+      "id": "18c7b76f09e58cc1",
+      "scope": "official-pipeline-only",
+      "source": "https://stories.hilton.com/releases/hilton-caribbean-footprint-tops-100-open-and-planned-hotels",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Anantara Turks and Caicos Resort & Residences",
+      "id": "95066abf0e70a465",
+      "scope": "official-specific",
+      "source": "https://www.anantara.com/en/turks-and-caicos-resort-and-residences",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Anantara Miami Resort & Residences",
+      "id": "8896bdbff750161a",
+      "scope": "official-specific",
+      "source": "https://www.anantara.com/en/miami-resort-and-residences",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Anantara Preá Ceará Resort",
+      "id": "83058a8a4e52b6e9",
+      "scope": "official-specific",
+      "source": "https://www.anantara.com/en/prea-ceara",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Anantara Mamucabo Bahia Resort",
+      "id": "c5337546d5cb37d4",
+      "scope": "official-specific",
+      "source": "https://www.anantara.com/en/mamucabo-bahia-resort",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Arroyo Pescado",
+      "id": "9d5fcb037807b156",
+      "scope": "official-specific",
+      "source": "https://www.theriverhousegroup.com/arroyo-pescado/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "The Almer Porto Alegre",
+      "id": "fd817138cb418a92",
+      "scope": "official-specific",
+      "source": "https://www.thealmerhotels.com.br/the-almer-porto-alegre",
+      "livePrice": true,
+      "liveChannel": "third-party"
+    },
+    {
+      "region": "americas",
+      "name": "The Almer Jurerê Internacional",
+      "id": "78c6eab52b8290b8",
+      "scope": "official-specific",
+      "source": "https://www.thealmerhotels.com.br/sobre-nos",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Conrad Lima",
+      "id": "0329ed1b2a92a7b2",
+      "scope": "official-pipeline-only",
+      "source": "https://stories.hilton.com/releases/hilton-ends-2025-with-robust-luxury-and-lifestyle-growth-across-the-caribbean-and-latin-america",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Aria Maria",
+      "id": "0f1bd241c2eef3a9",
+      "scope": "official-specific",
+      "source": "https://www.ariahotels.gr/hotels/aria-maria/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Samkani Camp, an A&K Sanctuary",
+      "id": "4c978cf0bade6fcc",
+      "scope": "official-specific",
+      "source": "https://www.abercrombiekent.com/press-releases/samkani-camp-an-aandk-sanctuary-opens-for-bookings-on-bolivias-uyuni-salt-flats",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "InterContinental Guayaquil",
+      "id": "8e49063eaadbc26f",
+      "scope": "official-specific",
+      "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-to-bring-its-pioneering-intercontinental-brand-to-ecuador",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "The St. Regis Papagayo Resort",
+      "id": "268f66db5db75bee",
+      "scope": "official-specific",
+      "source": "https://srresidencespapagayo.com/the-st-regis-papagayo-resort-in-costa-rica-breaks-ground/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Kempinski Laje de Pedra",
+      "id": "2ab33d41d5b5b4d2",
+      "scope": "official-specific",
+      "source": "https://www.kempinski.com/en/development/upcoming-openings/kempinski-laje-de-pedra-canela-brazil",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "The Meliá Collection Valle de Uco",
+      "id": "631c104f0e208266",
+      "scope": "official-specific",
+      "source": "https://es.linkedin.com/posts/almarena-global_presentamos-nuestros-pr%C3%B3ximos-hoteles-en-activity-7468055625688576001-DSBD",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Casa Origen, Autograph Collection",
+      "id": "a761468a0087862a",
+      "scope": "official-specific",
+      "source": "https://landglobalgroup.com/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Roca Winery San Rafael",
+      "id": "0fe5b244d9059078",
+      "scope": "attributed-secondary-specific",
+      "source": "https://www.iprofesional.com/vinos/453667-una-tradicional-bodega-de-mendoza-alojara-un-hotel-de-alta-gama.amp",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "The Ritz-Carlton, Lima",
+      "id": "07c50d5b919f4510",
+      "scope": "attributed-secondary-specific",
+      "source": "https://forbes.pe/negocios/2026-05-12/marriott-international-introducira-su-marca-the-ritz-carlton-a-peru",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "JW Marriott Hotel Lima",
+      "id": "f8b8d684e84974fe",
+      "scope": "official-specific",
+      "source": "https://es.linkedin.com/posts/intursa_talentointursa-activity-7506358814267359232-Rfya",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Rixos Cancun",
+      "id": "ce11b4ffefa61477",
+      "scope": "official-specific",
+      "source": "https://press.accor.com/the-world-awaits-accor-unveils-some-of-its-most-notable-2027-hotel-openings/?lang=eng",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "The Ritz-Carlton, Houston",
+      "id": "a254cc7a85382b47",
+      "scope": "official-specific",
+      "source": "https://www.prweb.com/releases/the-ritz-carlton-residences-houston-surpasses-200m-in-sales-in-just-four-months-302773175.html",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Chablé Costalegre",
+      "id": "1df29571404b8a30",
+      "scope": "official-specific",
+      "source": "https://www.prnewswire.com/news-releases/costalegre-emerges-as-the-definitive-luxury-destination-for-2027-uniting-private-aviation-access-ultra-low-density-living-and-regenerative-immersion-302961143.html",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "The Ritz-Carlton Reserve at Cotton Bay",
+      "id": "8a3f1a32745efa9a",
+      "scope": "official-specific",
+      "source": "https://cottonbayholdings.com/2026/03/12/cotton-bay-project-moves-forward/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Montage Cay",
+      "id": "0db06e586e7d3584",
+      "scope": "official-pipeline-only",
+      "source": "https://www.montage.com/destinations/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Sian Ka’an, a Banyan Tree Escape",
+      "id": "6fff8939cd4ea0ee",
+      "scope": "official-pipeline-only",
+      "source": "https://www.banyantree.com/escape",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Nobu Hotel Nashville",
+      "id": "011b9f14dc044bd2",
+      "scope": "official-specific",
+      "source": "https://www.prnewswire.com/news-releases/nobu-hospitality-announces-nobu-hotel-and-restaurant-nashville-302578184.html",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "1 Hotel & Homes San Miguel de Allende",
+      "id": "67ddf8eaf3ce9f61",
+      "scope": "official-pipeline-only",
+      "source": "https://www.1hotels.com/sprouting-soon",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "1 Hotel & Homes Hudson Valley",
+      "id": "84a3fdab7d1d8657",
+      "scope": "official-pipeline-only",
+      "source": "https://www.1hotels.com/sprouting-soon",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "1 Hotel & Homes Cabo",
+      "id": "99c41ec414cf5e84",
+      "scope": "official-pipeline-only",
+      "source": "https://www.1hotels.com/sprouting-soon",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Autograph Collection Samborondón",
+      "id": "40cf15051d7698b7",
+      "scope": "official-specific",
+      "source": "https://minutocorp.com/minutocorp-y-marriott-international-firman-acuerdo-de-franquicia-para-desarrollar-el-primer-hotel-autograph-collection-del-ecuador-en-samborondon-con-una-inversion-aproximada-de-usd-78-millones/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Inna Resort & Spa",
+      "id": "4ab500baabfd02ad",
+      "scope": "official-specific",
+      "source": "https://www.innaresorts.com/",
+      "livePrice": true,
+      "liveChannel": "third-party"
+    },
+    {
+      "region": "americas",
+      "name": "Secrets Marina Riviera Maya",
+      "id": "e6a7bdbf896c35de",
+      "scope": "official-specific",
+      "source": "https://www.hyattinclusivecollection.com/es/resorts-y-hoteles/secrets/mexico/marina-riviera-maya/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "The Stelle",
+      "id": "7775f995ef29ba43",
+      "scope": "official-specific",
+      "source": "https://www.thestelle.com/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "The Standard, Mexico City",
+      "id": "bced1fcdc2ba344c",
+      "scope": "official-specific",
+      "source": "https://www.hyatt.com/the-standard/en-US/mexsm-the-standard-mexico-city",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Omni Pontoque Resort at Punta de Mita",
+      "id": "8cc90f56af3f2511",
+      "scope": "official-specific",
+      "source": "https://www.omnihotels.com/hotels/pontoque-punta-de-mita",
+      "livePrice": true,
+      "liveChannel": "third-party"
+    },
+    {
+      "region": "americas",
+      "name": "The Ritz-Carlton, Cancun, Punta Nizuc",
+      "id": "b8026c0d6d457389",
+      "scope": "official-specific",
+      "source": "https://fibrahotel.com/documents/Presentacion_a_Inversionistas_T4_2025_.pdf#page=16",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Tivoli Mérida Residences",
+      "id": "1f3dcf4cc3cbd928",
+      "scope": "official-specific",
+      "source": "https://www.minorhotels.com/es/destinations/mexico/merida/tivoli-merida-residences",
+      "livePrice": true,
+      "liveChannel": "third-party"
+    },
+    {
+      "region": "americas",
+      "name": "Le Méridien San Diego Downtown",
+      "id": "bee74e8c36270da4",
+      "scope": "official-specific",
+      "source": "https://www.marriott.com/en-us/hotels/sanmd-le-meridien-san-diego-downtown/overview/",
+      "livePrice": true,
+      "liveChannel": "third-party"
+    },
+    {
+      "region": "americas",
+      "name": "Le Méridien Richmond Pinnacle Hotel",
+      "id": "88be4eddf086d4ad",
+      "scope": "official-specific",
+      "source": "https://www.marriott.com/en-us/hotels/yvrrl-le-meridien-richmond-pinnacle-hotel/overview/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Raffles Estera East Cape Resort & Residences",
+      "id": "99ba8977b097e863",
+      "scope": "official-specific",
+      "source": "https://press.accor.com/raffles-hotels-amp-resorts-to-debut-a-haven-of-enchanted-glamour-in-mexico/?lang=eng",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Elysée New York",
+      "id": "52d60e633ec5b70e",
+      "scope": "official-specific",
+      "source": "https://elyseehotel.com/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "The Imperial Hotel & Private Residences",
+      "id": "ffc9c062b66bfc40",
+      "scope": "official-specific",
+      "source": "https://www.lhw.com/get-inspired/new-hotels/opening-soon",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Equinox Resort Anguilla Port Nimara",
+      "id": "599e7d72e7470783",
+      "scope": "official-specific",
+      "source": "https://portnimara.com/news/port-nimara-announces-partnership/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Ritz-Carlton Reserve MARAEY",
+      "id": "5d1860cb79f9b4e1",
+      "scope": "official-specific",
+      "source": "https://maraey.com/hoteis/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "JW Marriott MARAEY All-Inclusive",
+      "id": "c50ac9f2edd963fa",
+      "scope": "official-specific",
+      "source": "https://maraey.com/hoteis/",
+      "livePrice": false
+    },
+    {
+      "region": "americas",
+      "name": "Rock in Rio Autograph Collection MARAEY",
+      "id": "b167e3f66bc4f585",
+      "scope": "official-specific",
+      "source": "https://maraey.com/hoteis/",
+      "livePrice": false
     }
   ]
 }

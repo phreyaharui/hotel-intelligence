@@ -9974,11 +9974,17 @@
         "summary": "凱悅官網 FAQ 確認接受 2027 年 3 月 1 日起入住的訂房。",
         "source": "https://www.hyatt.com/park-hyatt/en-US/mexph-park-hyatt-mexico-city-polanco/faqs",
         "observed": "2026-12-23"
+      },
+      {
+        "date": "2026-12-24",
+        "type": "第三方查價",
+        "summary": "第三方實測 2027-03-01 一晚2成人，公園景特大雙人床房有房價。與直訂及正式開幕日分開。",
+        "source": "https://www.booking.com/hotel/mx/park-hyatt-mexico-city.html?aid=2438770&checkin=2027-03-01&checkout=2027-03-02&no_rooms=1&group_adults=2&label=mcp_rid-018f1746a4c60998"
       }
     ]
   },
   "Rosewood Calistoga": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "events": [
       {
         "date": "2016",
@@ -10001,7 +10007,7 @@
       {
         "date": "2026-11-05",
         "type": "開放訂房",
-        "summary": "瑰麗官宣已接受 2027 年 4 月 15 日起入住的訂房。",
+        "summary": "瑰麗最新公告接受2027年4月15日起入住，規模95間（65房及30套房）及20私人住宅。",
         "source": "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/a-new-chapter-unfolds-on-calistoga-s-ridgeline/"
       }
     ]
@@ -11425,7 +11431,7 @@
     ]
   },
   "Six Senses Belize": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "events": [
       {
         "date": "2020",
@@ -11444,6 +11450,13 @@
         "type": "工程進度及住宅銷售",
         "summary": "開發商 CRDG 發布 Emerald Caye 已施工，現行為 40 間水上套房與 16 戶水上住宅，目標 2028 年。",
         "source": "https://resident.com/press-releases/2026/04/02/sales-launch-at-six-senses-residences-belize-a-new-overwater-residential-development-on-emerald-caye"
+      },
+      {
+        "date": null,
+        "type": "目前資訊",
+        "summary": "開發顧問現行頁確認40棟水上旅宿及16戶私人住宅，品牌新開幕名錄本輪未列 Belize。日期仍待公布。",
+        "source": "https://aventradevelopment.com/projects/six-senses-belize/",
+        "observed": "2026-12-24"
       }
     ]
   },
@@ -12427,6 +12440,12 @@
         "type": "曾查得第三方房價",
         "summary": "先前查得 2027-01-19 兩晚第三方房價，但 12 月 23 日未能重新確認；Hilton 官方仍未開放。",
         "source": "https://www.booking.com/hotel/br/the-almer-porto-alegre.html"
+      },
+      {
+        "date": "2026-12-24",
+        "type": "第三方查價",
+        "summary": "第三方實測 2027-01-19 一晚2成人，豪華卡薩爾公寓有房價。與直訂及正式開幕日分開。",
+        "source": "https://www.booking.com/hotel/br/the-almer-porto-alegre.html?aid=2438770&checkin=2027-01-19&checkout=2027-01-20&no_rooms=1&group_adults=2&label=mcp_rid-7036aa396aa38bdb"
       }
     ]
   },
@@ -13143,6 +13162,216 @@
         "type": "開發／開幕公告",
         "summary": "Immobel 公布新增投資方、約120間酒店及158戶住宅，2027啟動住宅銷售。",
         "source": "https://www.immobelgroup.com/en/news/immobel-and-fort-partners-welcome-peruna-as-new-partner-in-four-seasons-marbella"
+      }
+    ]
+  },
+  "Inna Resort & Spa": {
+    "checked": "2026-12-24",
+    "events": [
+      {
+        "date": null,
+        "type": "目前資訊",
+        "summary": "官網接受 2027 年 5 月預訂；Preferred 11 月 17 日公告規劃 109 個住宿單位。",
+        "source": "https://www.innaresorts.com/",
+        "observed": "2026-12-24"
+      }
+    ]
+  },
+  "Secrets Marina Riviera Maya": {
+    "checked": "2026-12-24",
+    "events": [
+      {
+        "date": null,
+        "type": "目前資訊",
+        "summary": "品牌單館預告 2027 年開幕，未取得本輪實際房價。",
+        "source": "https://www.hyattinclusivecollection.com/es/resorts-y-hoteles/secrets/mexico/marina-riviera-maya/",
+        "observed": "2026-12-24"
+      }
+    ]
+  },
+  "The Stelle": {
+    "checked": "2026-12-24",
+    "events": [
+      {
+        "date": null,
+        "type": "目前資訊",
+        "summary": "飯店官網列 2027 年；Preferred 11 月公告列年底、84 間。早期營運商預估 2026 年底，10 月新聞稿預估 2027 夏季。",
+        "source": "https://www.thestelle.com/",
+        "observed": "2026-12-24"
+      }
+    ]
+  },
+  "The Standard, Mexico City": {
+    "checked": "2026-12-24",
+    "events": [
+      {
+        "date": null,
+        "type": "目前資訊",
+        "summary": "Hyatt 12 月 10 日公告 2027 年開幕，單館頁列 206 間客房與套房及 27 戶住宅。媒體提春季，未實測房價。",
+        "source": "https://www.hyatt.com/the-standard/en-US/mexsm-the-standard-mexico-city",
+        "observed": "2026-12-24"
+      }
+    ]
+  },
+  "Omni Pontoque Resort at Punta de Mita": {
+    "checked": "2026-12-24",
+    "events": [
+      {
+        "date": null,
+        "type": "目前資訊",
+        "summary": "品牌首頁列 2027 年 3 月、官方開幕專案適用 3 月 1 日至 6 月 30 日。",
+        "source": "https://www.omnihotels.com/hotels/pontoque-punta-de-mita",
+        "observed": "2026-12-24"
+      }
+    ]
+  },
+  "The Ritz-Carlton, Cancun, Punta Nizuc": {
+    "checked": "2026-12-24",
+    "events": [
+      {
+        "date": null,
+        "type": "目前資訊",
+        "summary": "早期萬豪公告 2027 年；業主 2025 年第四季投資簡報列 2028 年，確切日期待定。",
+        "source": "https://fibrahotel.com/documents/Presentacion_a_Inversionistas_T4_2025_.pdf#page=16",
+        "observed": "2026-12-24"
+      }
+    ]
+  },
+  "Tivoli Mérida Residences": {
+    "checked": "2026-12-24",
+    "events": [
+      {
+        "date": null,
+        "type": "目前資訊",
+        "summary": "原公告規劃 69 戶住宅，最新單館頁為 70 戶可配置 104 間，集團預估 2027 年首季。",
+        "source": "https://www.minorhotels.com/es/destinations/mexico/merida/tivoli-merida-residences",
+        "observed": "2026-12-24"
+      }
+    ]
+  },
+  "Le Méridien San Diego Downtown": {
+    "checked": "2026-12-24",
+    "events": [
+      {
+        "date": null,
+        "type": "目前資訊",
+        "summary": "萬豪地區名錄現列 2027 年 2 月，早期觀光局列 1 月。未據此推算實際首日。",
+        "source": "https://www.marriott.com/en-us/hotels/sanmd-le-meridien-san-diego-downtown/overview/",
+        "observed": "2026-12-24"
+      }
+    ]
+  },
+  "Le Méridien Richmond Pinnacle Hotel": {
+    "checked": "2026-12-24",
+    "events": [
+      {
+        "date": null,
+        "type": "目前資訊",
+        "summary": "萬豪地區名錄列 2027 年 3 月，未取得本輪實際房價。",
+        "source": "https://www.marriott.com/en-us/hotels/yvrrl-le-meridien-richmond-pinnacle-hotel/overview/",
+        "observed": "2026-12-24"
+      }
+    ]
+  },
+  "Raffles Estera East Cape Resort & Residences": {
+    "checked": "2026-12-24",
+    "events": [
+      {
+        "date": null,
+        "type": "目前資訊",
+        "summary": "品牌正式公告 2029 年，現行開幕名錄亦列 2029 年。",
+        "source": "https://press.accor.com/raffles-hotels-amp-resorts-to-debut-a-haven-of-enchanted-glamour-in-mexico/?lang=eng",
+        "observed": "2026-12-24"
+      }
+    ]
+  },
+  "Elysée New York": {
+    "checked": "2026-12-24",
+    "events": [
+      {
+        "date": null,
+        "type": "目前資訊",
+        "summary": "單館官網預告 2027 年初開幕，83 間客房套房；LHW 原列 2026/27 冬季。業主連續性尚未確認。",
+        "source": "https://elyseehotel.com/",
+        "observed": "2026-12-24"
+      }
+    ]
+  },
+  "The Imperial Hotel & Private Residences": {
+    "checked": "2026-12-24",
+    "events": [
+      {
+        "date": null,
+        "type": "目前資訊",
+        "summary": "LHW 最新名錄預估 2028 年 12 月，開發方舊資料列 2027 年 12 月部分開放、2029 年冬全面完成；分期計畫不等於實際住宿開賣。",
+        "source": "https://www.lhw.com/get-inspired/new-hotels/opening-soon",
+        "observed": "2026-12-24"
+      }
+    ]
+  },
+  "Equinox Resort Anguilla Port Nimara": {
+    "checked": "2026-12-24",
+    "events": [
+      {
+        "date": null,
+        "type": "目前資訊",
+        "summary": "官方開發商訂定度假酒店 2029 年，2027 年迎接遊艇的是碼頭而非飯店。",
+        "source": "https://portnimara.com/news/port-nimara-announces-partnership/",
+        "observed": "2026-12-24"
+      }
+    ]
+  },
+  "Ritz-Carlton Reserve MARAEY": {
+    "checked": "2026-12-24",
+    "events": [
+      {
+        "date": null,
+        "type": "目前資訊",
+        "summary": "開發商及市政府確認酒店計畫，2026 年 9 月 16 日州檢察機關公告法院暫停環評許可及任何工地作業；原 2029 整體第一期不等於酒店日期，未確認復工或取消。",
+        "source": "https://maraey.com/hoteis/",
+        "observed": "2026-12-24"
+      },
+      {
+        "date": "2026-09-16",
+        "type": "工程暫停",
+        "summary": "州檢察機關公告法院暫停環評許可與任何工地作業；未確認取消或復工。",
+        "source": "https://transparencia.mprj.mp.br/web/guest/visualizar?noticiaId=241401"
+      }
+    ]
+  },
+  "JW Marriott MARAEY All-Inclusive": {
+    "checked": "2026-12-24",
+    "events": [
+      {
+        "date": null,
+        "type": "目前資訊",
+        "summary": "開發商及市政府確認酒店計畫，2026 年 9 月 16 日州檢察機關公告法院暫停環評許可及任何工地作業；原 2029 整體第一期不等於酒店日期，未確認復工或取消。",
+        "source": "https://maraey.com/hoteis/",
+        "observed": "2026-12-24"
+      },
+      {
+        "date": "2026-09-16",
+        "type": "工程暫停",
+        "summary": "州檢察機關公告法院暫停環評許可與任何工地作業；未確認取消或復工。",
+        "source": "https://transparencia.mprj.mp.br/web/guest/visualizar?noticiaId=241401"
+      }
+    ]
+  },
+  "Rock in Rio Autograph Collection MARAEY": {
+    "checked": "2026-12-24",
+    "events": [
+      {
+        "date": null,
+        "type": "目前資訊",
+        "summary": "開發商及市政府確認酒店計畫，2026 年 9 月 16 日州檢察機關公告法院暫停環評許可及任何工地作業；原 2029 整體第一期不等於酒店日期，未確認復工或取消。",
+        "source": "https://maraey.com/hoteis/",
+        "observed": "2026-12-24"
+      },
+      {
+        "date": "2026-09-16",
+        "type": "工程暫停",
+        "summary": "州檢察機關公告法院暫停環評許可與任何工地作業；未確認取消或復工。",
+        "source": "https://transparencia.mprj.mp.br/web/guest/visualizar?noticiaId=241401"
       }
     ]
   }
