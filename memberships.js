@@ -70,6 +70,9 @@
     'constance-echo':['CONSTANCE','ECHO PRIVILEGE','6d8b86','164641','echo-coral-branches',2],
     'h-rewards':['H REWARDS','H WORLD','425166','172536','europaeischer-facade',2],
     'crystalbrook-crowd':['CRYSTALBROOK','CROWD','95694e','453a35','story-bridge',2],
+    'swire-membership':['UPPER HOUSE','EAST','767867','2a332a','urban-lattice',2],
+    'brochner-a-list':['BRØCHNER','THE A-LIST','65474b','312127','copenhagen-gables',2],
+    'mulia-privilege':['MULIA','PRIVILEGE','7f8890','343d42','geger-sculpture',2],
     'check-hotels':['CHECK','HOTELS  •  會員','637f76','203e35','ood-four-frames',2],
     'kaya-club':['Kaya Club','R E W A R D S','4b7355','243e32','side-mountain-lake',2],
     'sonesta-travel-pass':['Sonesta','TRAVEL PASS','a16a42','512e22','french-quarter-ironwork',2],
@@ -225,6 +228,16 @@
       case 'story-bridge': {
         P('M12 150H209M22 164H199M30 150L50 74L78 150L110 65L142 150L170 74L194 150','M50 74L110 65L170 74','M50 74V164M110 65V164M170 74V164','M40 164V201M180 164V201');
         fine('M8 200Q35 190 62 200T116 200T170 200T224 200','M8 210Q35 200 62 210T116 210T170 210T224 210','M33 120H188');break;
+      }
+      case 'urban-lattice': {
+        P('M28 198V25H190V198M18 198H200M39 39H179V180H39Z','M79 39V180M119 39V180M159 39V180','M39 83H179M39 128H179','M63 198V180H151V198');fine('M48 52L73 77M90 52L115 77M130 52L155 77','M48 97L73 122M90 97L115 122M130 97L155 122');break;
+      }
+      case 'copenhagen-gables': {
+        P('M15 205H205M20 198V87H32V72H44V56H69V72H81V87H93V198','M99 198V108L143 56L188 108V198','M111 198V119H177V198');
+        for(const x of [34,64,122,152]){rect(x,126,16,22,1);rect(x,159,16,22,1);}fine('M20 96H93M111 115H177');break;
+      }
+      case 'geger-sculpture': {
+        circle(110,42,22);P('M31 174V100L51 78L70 100V174M148 174V100L168 78L188 100V174','M51 78V61M168 78V61','M40 120Q51 107 62 120V154H40Z','M157 120Q168 107 179 120V154H157Z','M70 174H148');fine('M8 188Q35 178 62 188T116 188T170 188T224 188','M8 204Q35 194 62 204T116 204T170 204T224 204');break;
       }
       case 'ood-four-frames': {
         for(const [x,y] of [[12,24],[116,24],[12,128],[116,128]]){rect(x,y,89,88,4);rect(x+5,y+5,79,78,2);}

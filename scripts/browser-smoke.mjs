@@ -881,7 +881,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
       assert.equal(await page.locator('#'+id+' .pass [data-art]').getAttribute('data-art'),motif);
    }
    await checkChineseFace(page.locator('#peninsula-companion .name'));
-   for(const [id,motif] of [['ayana-rewards','jimbaran-cliff'],['santhiya-loyalty','lanna-teak-gable'],['constance-echo','echo-coral-branches'],['h-rewards','europaeischer-facade'],['crystalbrook-crowd','story-bridge']]){
+   for(const [id,motif] of [['ayana-rewards','jimbaran-cliff'],['santhiya-loyalty','lanna-teak-gable'],['constance-echo','echo-coral-branches'],['h-rewards','europaeischer-facade'],['crystalbrook-crowd','story-bridge'],['swire-membership','urban-lattice'],['brochner-a-list','copenhagen-gables'],['mulia-privilege','geger-sculpture']]){
      assert.equal(await page.locator('#'+id+' .pass [data-art]').getAttribute('data-art'),motif);
    }
    const designs=await page.locator('#list .pass [data-art]').evaluateAll(nodes=>nodes.map(n=>n.childElementCount?n.dataset.art:''));

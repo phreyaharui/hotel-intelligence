@@ -333,5 +333,23 @@
       "https://www.crystalbrookcollection.com/more/about-us"
     ],
     "hash": "ff7a607fa59708a9d8628ec0e92ab1f8ab61a9cfd1e958b9b83cdb96d6b72f17"
+  },
+  "LHI-BRD-00449": {
+    "state": "done",
+    "date": "2026-12-24",
+    "note": "官方品牌定位，非 STR 與個別飯店星級。",
+    "sources": [
+      "https://brochner-hotels.com/about-us"
+    ],
+    "hash": "66765d7526b1d7c2ed6a9b25e86f6be6358cb1b6e7977f4dc9632d520012ec47"
+  },
+  "LHI-BRD-00450": {
+    "state": "done",
+    "date": "2026-12-24",
+    "note": "官方品牌定位，非 STR 與個別飯店星級。",
+    "sources": [
+      "https://www.themulia.com/bali?dest=bali"
+    ],
+    "hash": "73aee9b67ef8db4377e742f766d1646bf965cff1589727b29abb68a2ec70c87f"
   }
 }

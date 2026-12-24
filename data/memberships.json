@@ -6907,5 +6907,196 @@
     "booking": "集團官網或官方電話直接預訂適用 Crowd 房價；特價、第三方或非會員方案不可追溯折扣。",
     "renewal": "公開條款未列固定失效日或續會門檻；依會員帳戶及現行公告。",
     "rooms": "數位卡不可轉讓；多房折扣上限未公開，依合格房價及實際訂單。"
+  },
+  {
+    "id": "swire-membership",
+    "name": "Upper House & EAST Membership",
+    "owner": "太古酒店",
+    "groups": [
+      "LHI-GRP-00025"
+    ],
+    "brands": [
+      "Upper House",
+      "EAST"
+    ],
+    "aliases": [
+      "居舍",
+      "東隅",
+      "The House Collective",
+      "The Club"
+    ],
+    "summary": "居舍及東隅共用住宿會員帳戶，提供會員房價及指定住宿方案。",
+    "period": "未公開固定升等、保級及帳戶有效期",
+    "notes": [
+      "免費註冊後透過電子郵件或手機驗證建立共用帳戶；非單次訂房折扣碼。",
+      "官方兩品牌註冊頁皆列至少 5% 住宿折扣、會員獨家的 The Breakfast Club 房價方案及入住迎賓飲品。早餐方案不等同所有房價免費早餐；實際館別及房價以訂房頁為準。",
+      "未公開房晚或點數升等、多房合計、固定升等或晚退條款；不推定每個品牌未開幕新館亦適用。"
+    ],
+    "tiers": [
+      {
+        "name": "Member",
+        "requirement": "註冊會員帳戶",
+        "earn": "會員住宿至少95折；指定迎賓飲品",
+        "breakfast": "Breakfast Club 指定方案",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": ""
+      }
+    ],
+    "sources": [
+      {
+        "label": "居舍官方入會及權益",
+        "url": "https://www.upperhouse.com/en/registration/"
+      },
+      {
+        "label": "東隅官方共用會員",
+        "url": "https://www.easthotels.com/en/registration/"
+      },
+      {
+        "label": "居舍品牌重塑公告",
+        "url": "https://www.swirehotels.com/tc/our-story/media/press-release/sh/2025/uh-rebrand/"
+      }
+    ],
+    "featured": 0,
+    "kind": "集團會員",
+    "checked": "2026-12-24",
+    "artwork": {
+      "title": "居舍城市建築輪廓",
+      "story": "居舍將城市飯店的建築空間與地方藝術連結，卡面引用窗格、垂直線條及門廊，表現其城市旅宿理念。",
+      "urls": [
+        "https://www.swirehotels.com/tc/our-story/media/press-release/sh/2025/uh-rebrand/"
+      ]
+    },
+    "booking": "登入兩品牌官方會員帳戶，選擇實際顯示的會員專屬房價。第三方訂單適用未公開。",
+    "renewal": "官方未公開固定會籍年度、積分或保級條件。",
+    "rooms": "共用會員帳戶僅為會員本人；公開資料未列同房及多房通用折扣範圍。"
+  },
+  {
+    "id": "brochner-a-list",
+    "name": "THE A-LIST",
+    "owner": "Brøchner Hotels",
+    "groups": [
+      "LHI-GRP-00104"
+    ],
+    "brands": [
+      "Brøchner Hotels"
+    ],
+    "aliases": [
+      "Brochner Hotels",
+      "Brøchner",
+      "A-LIST"
+    ],
+    "summary": "哥本哈根常客計畫，按一年內實住晚數取得次年實體會員卡及年度免費房。",
+    "period": "日曆年 1/1–12/31；次年有效",
+    "notes": [
+      "正式條款 §2.1 以至少15個合格房晚為取得及保級門檻，宣傳頁則寫超過15晚（>15）；尚未一致，正好15晚請先確認，本站以正式條款為參考。",
+      "年滿18歲；六個哥本哈根住宿據點均可累積：Hotel Ottilia、Hotel Hans、Hotel SP34、Hotel Danmark、Ottilia Heritage、SP34 Apartments。後兩者不享一般 A-LIST 權益，Ottilia Heritage 住客可在 Hotel Ottilia 使用酒吧及自行車75折。",
+      "年度免費一晚含早餐，會員及最多3位同行者；限指定房量，年底到期不可結轉。自費或原房價含會員本人的早餐時，可每日帶1位賓客免費用餐。",
+      "本人實住可邀最多4人參加每日17:00–18:00 Wine Hour；指定酒吧飲品及自行車75折，酒品例外及房況限制適用。AIRE 90分鐘體驗買一送一另有預約限制。",
+      "Brøchner’s Friends 自2026/1/1不再發新集章卡；已持卡者可累積至2027/12/31，未集滿到期，集滿的免費住宿券可按條款無期限兌換。該舊計畫非 A-LIST 卡級。",
+      "Hey Neighbour! 居民方案 2026/12/31 後取消私用住宿8折，2027/1/1起為餐飲折扣，非現行住宿常客卡級。"
+    ],
+    "tiers": [
+      {
+        "name": "THE A-LIST",
+        "requirement": "正式條款至少15晚；宣傳頁 >15晚",
+        "earn": "每年免費1晚含早餐，最多4人",
+        "breakfast": "本人含早餐時每日帶1位賓客",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": ""
+      }
+    ],
+    "sources": [
+      {
+        "label": "正式會員條款 §2.1–2.3",
+        "url": "https://brochner-hotels.com/terms-conditions-loyalty-programs"
+      },
+      {
+        "label": "官方 A-LIST 權益及宣傳門檻",
+        "url": "https://brochner-hotels.com/the-a-list"
+      },
+      {
+        "label": "官方家族及飯店品牌介紹",
+        "url": "https://brochner-hotels.com/about-us"
+      }
+    ],
+    "featured": 0,
+    "kind": "集團會員",
+    "checked": "2026-12-24",
+    "artwork": {
+      "title": "丹麥歷史建築屋頂",
+      "story": "布勒希納家族將哥本哈根歷史建築轉為設計飯店，卡面以北歐街屋的階梯山牆和窗洞表達地方建築特色。",
+      "urls": [
+        "https://brochner-hotels.com/about-us"
+      ]
+    },
+    "booking": "僅官網或 GDS 合格實住；電話、電郵、現場、OTA、免費夜、禮券及獎品不計入。須建立個人帳戶，GDS 可能延遲入帳。",
+    "renewal": "12/31 結算；次年 1/1 至 12/31 有效，保級正式至少15個合格晚；行銷頁門檻不一致。年度贈送免費晚不得跨年。",
+    "rooms": "只計本人實住客房，多房不累積。指定禮遇僅本人及條款所列同行者。"
+  },
+  {
+    "id": "mulia-privilege",
+    "name": "Mulia Privilege",
+    "owner": "Mulia Hotels",
+    "groups": [
+      "LHI-GRP-00105"
+    ],
+    "brands": [
+      "Mulia Hotels"
+    ],
+    "aliases": [
+      "穆麗雅",
+      "Hotel Mulia",
+      "The Mulia",
+      "Mulia Resort",
+      "Mulia Villas"
+    ],
+    "summary": "雅加達及峇里島會員可在合格住宿與餐飲累積並兌換點數；目前僅列確認的基本 Silver。",
+    "period": "完整累積、保級及點數有效期尚未公開確認",
+    "notes": [
+      "符合資格的客人首次住房或餐飲後受邀入會，官方列 Silver 基本卡，入會迎賓點數與合格住宿及餐飲積點；點數可兌換住宿、餐飲或水療。",
+      "官網列雅加達 Hotel Mulia 及 The Suites、峇里 The Mulia、Mulia Resort、Mulia Villas。確認兩地住宿會員，不只是餐廳折扣卡。",
+      "峇里島指定會員專屬直訂房價含每日早餐，特殊日期可排除；The Mulia 與 Mulia Villas 的下午茶及管家屬該房價／住宿產品內容，非 Silver 固定升等或酒廊權益。",
+      "現行官網高階文字標為 Gold、Diamond，但 Diamond 圖像文字為 Platinum，正式門檻、續卡及完整條款未確認；暫不新增高階卡級或推定點數。"
+    ],
+    "tiers": [
+      {
+        "name": "Silver",
+        "requirement": "首次合格住宿或餐飲後受邀",
+        "earn": "住房、餐飲積點及初次迎賓點數；比例未公開確認",
+        "breakfast": "峇里指定會員房價含早餐",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": ""
+      }
+    ],
+    "sources": [
+      {
+        "label": "官方會員資格、積兌點及卡級",
+        "url": "https://muliaprivileges.com/member/mypoints"
+      },
+      {
+        "label": "峇里會員住宿及每日早餐房價",
+        "url": "https://www.themulia.com/bali/themulia/offer/exclusive-member-rates"
+      },
+      {
+        "label": "雅加達官方飯店",
+        "url": "https://www.themulia.com/jakarta"
+      }
+    ],
+    "featured": 0,
+    "kind": "集團會員",
+    "checked": "2026-12-24",
+    "artwork": {
+      "title": "峇里海濱雕飾",
+      "story": "The Mulia 海濱泳池融入峇里島傳統雕刻與海景，卡面以對稱石雕輪廓、海浪與日出線條呈現。",
+      "urls": [
+        "https://www.themulia.com/bali/themulia"
+      ]
+    },
+    "booking": "合格住宿及會員官網直訂房價可積點；第三方通路、合格款項及多房細則未公開確認。",
+    "renewal": "基本 Silver 入會已確認；高階門檻、有效期與點數失效仍待正式條款。",
+    "rooms": "公開會員頁未完整提供多房及同行賓客積點規則。"
   }
 ]

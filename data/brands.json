@@ -18322,6 +18322,125 @@
           "source": "https://www.crystalbrookcollection.com/media-2019"
         }
       ]
+    },
+    {
+      "id": "LHI-GRP-00104",
+      "name": "Brøchner Hotels",
+      "zh": "",
+      "country": "丹麥",
+      "countryCode": "DK",
+      "description": "丹麥家族飯店品牌由 Bergliot 與 Hans Brøchner-Mortensen 於 1982 年創立，現由家族第二代延續營運。旗下哥本哈根飯店及設計公寓以歷史建築改造、當代丹麥設計與在地社區互動為核心。",
+      "source": "https://brochner-hotels.com/about-us",
+      "aliases": [
+        "Brochner Hotels",
+        "Brøchner"
+      ],
+      "brands": [
+        {
+          "id": "LHI-BRD-00449",
+          "name": "Brøchner Hotels",
+          "tier": "精品飯店／設計公寓",
+          "category": "premium",
+          "originalSegment": "Boutique hotels / luxury apartments",
+          "description": "布勒希納飯店系列專注哥本哈根的精品住宿與設計公寓，將原有歷史建築、各街區文化及丹麥當代設計融合為不同旅宿體驗。各館保留自己的個性，酒吧、早餐及在地推薦是接待特色，並非每館俱有一致的服務星級。",
+          "source": "https://brochner-hotels.com/about-us",
+          "aliases": [
+            "Brochner Hotels",
+            "Hotel Ottilia",
+            "Hotel Hans",
+            "Hotel SP34",
+            "Hotel Danmark",
+            "Ottilia Heritage",
+            "SP34 Apartments"
+          ],
+          "countryCode": "DK",
+          "country": "丹麥",
+          "marketPosition": "Boutique hotels / luxury apartments",
+          "accommodationType": "精品飯店／設計公寓",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://brochner-hotels.com/about-us",
+          "positioningSupportingSources": [
+            "https://brochner-hotels.com/about-us"
+          ],
+          "categorySource": "https://brochner-hotels.com/about-us",
+          "categoryCheckedAt": "2026-12-24",
+          "categoryBasis": "官方住宿產品定位，非 STR 房價級距或通用星級。",
+          "officialSegmentSource": "https://brochner-hotels.com/about-us",
+          "officialSegmentCheckedAt": "2026-12-24",
+          "officialDevelopmentSegment": "Boutique hotels / luxury apartments",
+          "officialDevelopmentSegmentSource": "https://brochner-hotels.com/about-us"
+        }
+      ],
+      "history": [
+        {
+          "year": 1982,
+          "type": "founding",
+          "description": "Bergliot 與 Hans Brøchner-Mortensen 創立家族飯店品牌。",
+          "source": "https://brochner-hotels.com/about-us"
+        }
+      ]
+    },
+    {
+      "id": "LHI-GRP-00105",
+      "name": "Mulia Hotels",
+      "zh": "穆麗雅飯店",
+      "country": "印尼",
+      "countryCode": "ID",
+      "description": "穆麗雅以 1997 年雅加達 Hotel Mulia Senayan 為城市奢華旅宿據點，峇里島則以努沙杜瓦海濱三種互補度假產品，提供全套房、綜合度假村及私人泳池別墅。會員計畫跨雅加達及峇里島指定旅宿，品牌並非一家國際大型管理集團的統一星級。",
+      "source": "https://www.themulia.com/jakarta",
+      "aliases": [
+        "Mulia",
+        "The Mulia",
+        "Hotel Mulia Senayan"
+      ],
+      "brands": [
+        {
+          "id": "LHI-BRD-00450",
+          "name": "Mulia Hotels",
+          "tier": "奢華飯店及度假村",
+          "category": "luxury",
+          "originalSegment": "Luxury hotels and resorts",
+          "description": "穆麗雅的雅加達飯店位於市中心商務區，提供現代奢華住房及獨立套房體驗；峇里島在努沙杜瓦結合海濱全套房、度假飯店和私人泳池別墅，著重精緻餐飲、水療、泳池景觀及管家服務。各住宿產品的設施及房價包含內容應分開理解。",
+          "source": "https://www.themulia.com/bali?dest=bali",
+          "aliases": [
+            "Hotel Mulia Senayan",
+            "The Suites at Hotel Mulia",
+            "The Mulia",
+            "Mulia Resort",
+            "Mulia Villas"
+          ],
+          "countryCode": "ID",
+          "country": "印尼",
+          "marketPosition": "Luxury hotels and resorts",
+          "accommodationType": "奢華飯店及度假村",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://www.themulia.com/bali?dest=bali",
+          "positioningSupportingSources": [
+            "https://www.themulia.com/bali?dest=bali"
+          ],
+          "categorySource": "https://www.themulia.com/bali?dest=bali",
+          "categoryCheckedAt": "2026-12-24",
+          "categoryBasis": "官方住宿產品定位，非 STR 房價級距或通用星級。",
+          "officialSegmentSource": "https://www.themulia.com/bali?dest=bali",
+          "officialSegmentCheckedAt": "2026-12-24",
+          "officialDevelopmentSegment": "Luxury hotels and resorts",
+          "officialDevelopmentSegmentSource": "https://www.themulia.com/bali?dest=bali"
+        }
+      ],
+      "history": [
+        {
+          "year": 1997,
+          "type": "brand_launch",
+          "description": "Hotel Mulia Senayan 雅加達自 1997 年接待住客。",
+          "source": "https://www.themulia.com/jakarta"
+        }
+      ]
     }
   ],
   "alliances": [

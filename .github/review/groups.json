@@ -72,5 +72,23 @@
       "https://www.crystalbrookcollection.com/media-2019"
     ],
     "hash": "6837d8e765af5308c924f1489998d4fea03fdd06cbbfa512626a985a89bfe3fb"
+  },
+  "LHI-GRP-00104": {
+    "state": "done",
+    "date": "2026-12-24",
+    "note": "官方集團產品、沿革及品牌範圍。",
+    "sources": [
+      "https://brochner-hotels.com/about-us"
+    ],
+    "hash": "d8df98a9885dd2e1e43c1c8800540a1bd72c24c91f0f3c55027773aa22cac297"
+  },
+  "LHI-GRP-00105": {
+    "state": "done",
+    "date": "2026-12-24",
+    "note": "官方集團產品、沿革及品牌範圍。",
+    "sources": [
+      "https://www.themulia.com/jakarta"
+    ],
+    "hash": "e5d3d8355abd87020932ee0449c181c2c50202fc4fd6a8c9f13c5ee6fb367662"
   }
 }
