@@ -102,6 +102,16 @@ assert.equal(peninsula.tiers.length,1);
 assert.deepEqual(peninsula.brands,['The Peninsula Hong Kong','The Peninsula Shanghai','The Peninsula Beijing']);
 assert.equal(peninsula.groups.length,0);
 assert(storyIds.has('peninsula-companion'));
+const ayana=plans.find(p=>p.id==='ayana-rewards');
+assert.equal(ayana.tiers.length,3);
+assert(ayana.notes.some(n=>n.includes('峇里島與科莫多館不適用')));
+assert(ayana.rooms.includes('最多五房'));
+const santhiya=plans.find(p=>p.id==='santhiya-loyalty');
+assert.equal(santhiya.tiers.length,4);
+assert(santhiya.tiers.every(t=>!t.breakfast&&!t.lounge&&!t.upgrade));
+const melia=plans.find(p=>p.id==='melia-rewards');
+assert.deepEqual(melia.groups,['LHI-GRP-00098']);
+assert.equal(melia.brands.length,9);
 console.log({verifiedStories:storyIds.size,verifiedNaming:namingCount});
 for (const name of ['index.html','brands.html','memberships.html']) {
   const nav=read(name).match(/<nav[^>]*aria-label="主要導覽"[^>]*>(.*?)<\/nav>/s)?.[1]||'';

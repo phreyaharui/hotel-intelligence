@@ -65,6 +65,8 @@
     'maxx-royalty':['MAXX ROYAL','ROYALTY','536f4d','203627','belek-golf-course',2],
     'walkerhill-rewards':['WALKERHILL','R E W A R D S','774d39','30271b','kimchi-pottery',2],
     'peninsula-companion':['半島·臻伴','PERFECT COMPANION','375b50','162c24','peninsula-green-car',2],
+    'ayana-rewards':['AYANA','R E W A R D S','6d7c84','233d4a','jimbaran-cliff',2],
+    'santhiya-loyalty':['SANTHIYA','LOYALTY PROGRAM','77593b','392a20','lanna-teak-gable',2],
     'check-hotels':['CHECK','HOTELS  •  會員','637f76','203e35','ood-four-frames',2],
     'kaya-club':['Kaya Club','R E W A R D S','4b7355','243e32','side-mountain-lake',2],
     'sonesta-travel-pass':['Sonesta','TRAVEL PASS','a16a42','512e22','french-quarter-ironwork',2],
@@ -196,6 +198,17 @@
         for(const x of [48,178]){circle(x,183,24);circle(x,183,17);circle(x,183,6);times(8,i=>ray(x,183,7,15,i*45,1.15))}
         P('M81 185H144','M18 188H25M202 188H212','M92 129H106','M157 134H189','M20 217H212');
         rect(15,125,9,20,2);rect(199,126,10,20,2);break;
+      }
+      case 'jimbaran-cliff': {
+        circle(151,62,29);fine('M119 94H209','M115 104H209','M113 114H209');
+        P('M8 29L52 48L61 83L84 95L97 130L118 148L134 178H9Z','M15 72L41 86L55 112L75 125L91 151','M14 108L29 120L49 153L68 171','M92 144H144V154H105');
+        fine('M8 190Q28 180 48 190T88 190T128 190T168 190T208 190','M16 204Q36 194 56 204T96 204T136 204T176 204T216 204');
+        P('M99 130H133L143 143H110','M115 126V109M126 125V114');break;
+      }
+      case 'lanna-teak-gable': {
+        P('M15 100L109 18L202 100H180L109 40L37 100Z','M44 107L109 50L173 107','M27 101V202M191 101V202','M38 198H180','M52 113V194H166V113','M67 125V189M151 125V189');
+        for(const x of [83,109,135]){P('M'+x+' 130q-13 15 0 29q13 -14 0 -29','M'+x+' 160q-12 13 0 25q12 -12 0 -25');}
+        P('M109 55V90','M89 87L109 69L129 87','M74 100H144','M19 207H199');fine('M45 108H171','M45 194H171');break;
       }
       case 'ood-four-frames': {
         for(const [x,y] of [[12,24],[116,24],[12,128],[116,128]]){rect(x,y,89,88,4);rect(x+5,y+5,79,78,2);}
@@ -809,6 +822,8 @@
   const tierEditions={
     "check-hotels":{"銀卡":"steel","金卡":"champagne","白金卡":"platinum","鑽石卡":"diamond"},
     "maxx-royalty":{"Silver":"steel","Gold":"champagne","Platinum":"platinum","Black":"obsidian"},
+    "ayana-rewards":{"Silver":"steel","Gold":"champagne","Platinum":"platinum"},
+    "santhiya-loyalty":{"Silver":"steel","Gold":"champagne","Platinum":"platinum"},
     "kaya-club":{"Silver":"steel","Gold":"champagne","Platinum":"platinum"},
     "sonesta-travel-pass":{"Silver":"steel","Gold":"champagne","Platinum":"platinum"},
     "centara-the1":{"Silver":"steel","Gold":"champagne","Platinum Elite":"platinum"},

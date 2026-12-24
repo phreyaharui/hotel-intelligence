@@ -8,5 +8,36 @@
       "https://www.checkhotels.com/zh_tw/media/branding/membership-update-2026/"
     ],
     "hash": "2cb0a17e3d1d97e92dd46a523e215ab81511f25602a4309d6d412f34a1b9f3cb"
+  },
+  "LHI-GRP-00098": {
+    "state": "done",
+    "date": "2026-12-24",
+    "note": "對照官方集團資料、品牌名錄及沿革。",
+    "sources": [
+      "https://sites.melia.com/en/development-melia",
+      "https://www.meliahotelsinternational.com/en/shareholdersAndInvestors/AnnualReportDocs/2003/Annual%20Report%202003.pdf#page=14",
+      "https://www.meliahotelsinternational.com/en/shareholdersAndInvestors/AnnualReportDocs/2003/Annual%20Report%202003.pdf#page=41"
+    ],
+    "hash": "d16595de97bae0d0896d884f9bc1f5ec09bcd00743e0dde01b79900dd70dc63a"
+  },
+  "LHI-GRP-00099": {
+    "state": "done",
+    "date": "2026-12-24",
+    "note": "對照官方集團資料、品牌名錄及沿革。",
+    "sources": [
+      "https://www.ayana.com/media-center/press-release/ayana-hospitality-philosophy-driven-luxury/",
+      "https://www-old.ayana.com/media-center/ayana-hospitality-unveils-rebrand/",
+      "https://www.ayana.com/media-center/press-release/ayana-rewards-update/"
+    ],
+    "hash": "0131f0eb9c906584dffd1afb653f329c53c2c5e28a9d2027fb5637ac1eb01fae"
+  },
+  "LHI-GRP-00100": {
+    "state": "done",
+    "date": "2026-12-24",
+    "note": "對照官方集團資料、品牌名錄及沿革。",
+    "sources": [
+      "https://www.santhiya.com/"
+    ],
+    "hash": "3ce00b488c6ab615f868ddf785ee188924e51611044d5bda731f8e339684d9a1"
   }
 }

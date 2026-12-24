@@ -525,15 +525,19 @@
   },
   {
     "id": "melia-rewards",
-    "caption": "2012 · 國際化改版",
-    "history": "Meliá Hotels International 的 2013 年報記載，會員計畫在 2012 年重新推出，著重全球化及更個人化的回饋，讓旅客不論旅遊或商務住宿都能延續與集團的關係。",
+    "caption": "1994 · 從 MaS 到 MeliáRewards",
+    "history": "Sol Meliá 於 1994 年推出自家的 MaS 常客計畫，依 2003 年報記載，目的為回饋旅客及建立持續會員關係。2012 年再推出國際化的 MeliáRewards，著重全球適用及更個人化的回饋。",
     "sources": [
       {
         "label": "Meliá 2013 年報",
         "url": "https://www.meliahotelsinternational.com/en/shareholdersAndInvestors/AnnualReportDocs/2012/Informe%20Anual%20and%20RSC%202013%20MHI_en.pdf#page=30"
+      },
+      {
+        "label": "Sol Meliá 2003 年報，會員計畫沿革",
+        "url": "https://www.meliahotelsinternational.com/en/shareholdersAndInvestors/AnnualReportDocs/2003/Annual%20Report%202003.pdf#page=41"
       }
     ],
-    "checked": "2026-12-23"
+    "checked": "2026-12-24"
   },
   {
     "id": "onyx-rewards",
@@ -692,6 +696,22 @@
       {
         "label": "官方會員問答",
         "url": "https://www.peninsula.com/zh/global-pages/china-crm-programme/faq"
+      }
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "id": "ayana-rewards",
+    "caption": "2024 · 擴展住宿回饋",
+    "history": "AYANA Hospitality 於 2024 年 10 月宣布擴展 AYANA Rewards 禮遇，增加金級及白金級迎賓服務、晚退及跨館回饋，並於 2025 年 6 月 20 日更換正式會員條款，明確區分合格晚數與會籍點數。",
+    "sources": [
+      {
+        "label": "AYANA 2024 會員改版公告",
+        "url": "https://www.ayana.com/media-center/press-release/ayana-rewards-update/"
+      },
+      {
+        "label": "2025 現行會員條款",
+        "url": "https://www.ayana.com/rewards/terms-and-conditions/"
       }
     ],
     "checked": "2026-12-24"

@@ -692,15 +692,16 @@
   "melia-rewards": {
     "state": "done",
     "date": "2026-12-24",
-    "note": "現行官方核心欄位已核對；個別館別依各項條款。",
+    "note": "核心會員欄位及九個品牌適用館條款核對。",
     "sources": [
       "https://www.melia.com/en/meliarewards/levels",
       "https://www.melia.com/en/meliarewards/terms-conditions",
       "https://sites.melia.com/en/concepts/newmeliarewards",
       "https://dam.melia.com/melia/file/FJUPSHLVZFoXxjFrt2YQ.pdf",
+      "https://www.melia.com/en/meliarewards/partners/hoteles",
       "https://www.meliahotelsinternational.com/es/ourCompany/Documents/gran-melia-factsheet-2020.pdf"
     ],
-    "hash": "ef1bbc987a64b19ed5eadb703b7286b514ece86a03059ee59128561721560577",
+    "hash": "66bfbb32443809d6ebfeaf7ca79903772231b80c21919e457c4bc12329573339",
     "due": "2027-01-01"
   },
   "onyx-rewards": {
@@ -894,5 +895,29 @@
       "https://www.peninsula.com/en/newsroom/hong-kong/news/20250508-rolls-royce"
     ],
     "hash": "a2882849af8b5a5895030884783f10038ae5ac7419f86c0a2d89614f20c08d3f"
+  },
+  "ayana-rewards": {
+    "state": "done",
+    "date": "2026-12-24",
+    "note": "2025/6/20 正式條款、現行權益表、FAQ 核對合格晚數及點數、館別、早餐、升等、延退、五房積點與效期。",
+    "sources": [
+      "https://www.ayana.com/rewards/terms-and-conditions/",
+      "https://www.ayana.com/rewards/member-benefits/",
+      "https://www.ayana.com/rewards/faqs/",
+      "https://www.ayana.com/media-center/press-release/ayana-rewards-update/",
+      "https://www.ayana.com/bali/meetings/rock-bar/"
+    ],
+    "hash": "05743a3449eb4f7023f36f1bb33549e0b8e30b7173a1c4d49b51cfc735a8a5c3"
+  },
+  "santhiya-loyalty": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "四館公開會員制度與效期確認；多房合併積點及個別館未公告的住宿權益未核實。",
+    "sources": [
+      "https://www.santhiya.com/privilege",
+      "https://www.santhiya.com/",
+      "https://kohphangan.santhiya.com/membership"
+    ],
+    "hash": "f6c8501e1c773da1f91a13ff1835b8b52f3c1c0a232b54aa737fa3accf486912"
   }
 }
