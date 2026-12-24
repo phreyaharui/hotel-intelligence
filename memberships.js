@@ -3,7 +3,7 @@
   const $ = id => document.getElementById(id);
   // East Asian titles and card engravings must use the same bundled sans font
   // as the rest of the Chinese UI, rather than a platform serif fallback.
-  const hasEastAsian = value => /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}]/u.test(value);
+  const hasEastAsian = value => /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}\u3000-\u303f\uff00-\uffef]/u.test(value);
   const cardSans = '"Hotel TC", "Noto Sans TC", "Noto Sans CJK TC", "Microsoft JhengHei", "PingFang TC", system-ui, sans-serif';
   const columns = {requirement:'會籍門檻',earn:'點數與回饋',breakfast:'早餐',lounge:'行政酒廊',upgrade:'客房升等',checkout:'延遲退房'};
   const normalize = value => value.normalize('NFKD').replace(/[\p{M}\p{P}\p{Z}\s]/gu,'').toLowerCase().replaceAll('臺','台');
@@ -850,6 +850,7 @@
     for(let i=1;i<chars.length;i++){
       const before=chars[i-1],after=chars[i];
       if(/\s/u.test(before)&&!/\s/u.test(after)||
+        /[a-z]/.test(before)&&/[A-Z]/.test(after)||
         /^[（(／\/–—]$/u.test(after)&&!/^[（(]$/u.test(before)||
         (hasEastAsian(before)||hasEastAsian(after))&&!/^[，。、；：）】！？]$/u.test(after)&&!/^[（【]$/u.test(before))cuts.push(i);
     }
@@ -873,16 +874,34 @@
       const lines=two(size,cuts);
       if(lines)return {...options,size,lines,family};
     }
-    // Last resort for future unusually long single tokens: use a normal-width
-    // two-line break at the readability floor instead of squeezing letters.
-    const lines=two(options.min,chars.slice(1).map((_,i)=>i+1));
-    if(lines)return {...options,size:options.min,lines,family};
-    // A three-line tier still fits between the divider and rank markers.
-    if(options.role==='tier'){
-      for(let a=1;a<chars.length-1;a++)for(let b=a+1;b<chars.length;b++){
+    // A very long tier can use three intact words at the readability floor,
+    // with its redundant caption omitted. Prefer that to breaking an English
+    // word in two just to fit the usual two-line card space.
+    const three=(positions)=>{
+      const fits=[];
+      for(const a of positions)for(const b of positions){
+        if(b<=a)continue;
         const lines=[chars.slice(0,a).join(''),chars.slice(a,b).join(''),chars.slice(b).join('')];
-        if(lines.every(line=>line.trim()&&measure(line,options.min)<=options.max))return {...options,size:options.min,lines,family};
+        if(lines.every(line=>line.trim()&&measure(line,options.min)<=options.max))fits.push(lines);
       }
+      fits.sort((a,b)=>{
+        const spread=lines=>Math.max(...lines.map(x=>measure(x,options.min)))-Math.min(...lines.map(x=>measure(x,options.min)));
+        return spread(a)-spread(b);
+      });
+      return fits[0];
+    };
+    if(options.role==='tier'){
+      const wholeWords=three(cuts);
+      if(wholeWords)return {...options,size:options.min,lines:wholeWords,family};
+    }
+    // Single tokens with no useful break, e.g. a future programme name,
+    // still keep native glyph proportions rather than condensed lettering.
+    const every=chars.slice(1).map((_,i)=>i+1);
+    const lines=two(options.min,every);
+    if(lines)return {...options,size:options.min,lines,family};
+    if(options.role==='tier'){
+      const wrapped=three(every);
+      if(wrapped)return {...options,size:options.min,lines:wrapped,family};
     }
     // Long future brand names are carried in full immediately below the artwork;
     // use the shortest natural-width size needed for this exceptional label.

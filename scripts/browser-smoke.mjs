@@ -837,7 +837,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
          const b=n.getBBox(),cs=getComputedStyle(n),lines=n.querySelectorAll('tspan');
          return {role:n.dataset.cardLabel,text:n.textContent,size:parseFloat(cs.fontSize),px:parseFloat(cs.fontSize)*scale,
            left:b.x,right:b.x+b.width,top:b.y,bottom:b.y+b.height,
-           spans:[...lines].map(line=>{const b=line.getBBox();return {left:b.x,right:b.x+b.width,top:b.y,bottom:b.y+b.height}}),
+           spans:[...lines].map(line=>{const b=line.getBBox();return {left:b.x,right:b.x+b.width,top:b.y,bottom:b.y+b.height,text:line.textContent}}),
            distorted:n.hasAttribute('textLength')||n.hasAttribute('lengthAdjust')||[...lines].some(x=>x.hasAttribute('textLength')||x.hasAttribute('lengthAdjust'))};
        });
        return {width:rect.width,labels};
@@ -849,6 +849,12 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
        if(a.role==='tier')assert(a.size>=30&&a.px>=15,label+' tier too small: '+JSON.stringify(a));
        if(a.role==='brand')assert(a.size>=28&&a.px>=14,label+' brand too small: '+JSON.stringify(a));
        assert(a.spans.every(b=>b.right<=249&&b.left>=30),label+' multiline width overflow');
+       if(a.text==='InterContinental'||a.text==='Diamond Select（2026）'){
+         for(let i=1;i<a.spans.length;i++){
+           const left=a.spans[i-1].text,right=a.spans[i].text;
+           assert(!/[A-Za-z]$/.test(left)||!/^[a-z]/.test(right),label+' keep intact Latin words: '+JSON.stringify(a.spans));
+         }
+       }
      }
      const brand=result.labels.find(a=>a.role==='brand'),sub=result.labels.find(a=>a.role==='subtitle'),caption=result.labels.find(a=>a.role==='caption'),tier=result.labels.find(a=>a.role==='tier');
      assert(brand&&tier,label+' full card labels required');
