@@ -410,7 +410,7 @@
       "釜山機張郡",
       "Banyan Tree",
       "2027",
-      "1 月 11 日",
+      "1 月 11 日目標 · 195 個住宿單位",
       "https://www.banyantree.com/south-korea/busan",
       ""
     ],
@@ -428,11 +428,15 @@
       [
         "開幕日期報導",
         "https://www.koreadaily.com/article/20261219160005689"
+      ],
+      [
+        "館方設施及住宿單位",
+        "https://banyantreebusan.com/facilities/"
       ]
     ],
-    "progress": "2026 年 12 月 15 日至 2027 年 1 月 9 日為 HONORS 會員優先體驗期。韓媒報導預計 1 月 11 日開幕，飯店開幕專案也從這天起接受入住。",
+    "progress": "館方設施頁列 195 個住宿單位。2026 年 12 月 15 日至 2027 年 1 月 9 日為館方 HONORS 契約會員試住期（非 Hilton Honors 或一般開放）；韓媒預告 1 月 11 日開幕，官網開幕專案亦自該日接受入住。",
     "risk": "",
-    "checked": "2026-12-22",
+    "checked": "2026-12-29",
     "adminDivision1": "釜山廣域市",
     "bookingStatus": "已開放訂房 · 開幕專案",
     "searchAliases": [
@@ -449,7 +453,7 @@
       "checked": "2026-12-24",
       "localName": "釜山海雲臺悅榕庄",
       "openingLabel": "預計開幕",
-      "note": "12 月 24 日官網確認 2027 年 1 月 11 日開幕首晚的 Serenity Pool Suite King 一般房價及 First Discovery 專案均可售。專案入住至 3 月 31 日。開幕前試住限指定會員。",
+      "note": "12 月 24 日官網曾查到 2027 年 1 月 11 日 Serenity Pool Suite King 一般房價及 First Discovery 專案；目前官網仍列 1 月 11 日至 3 月 31 日專案入住期間，實際首夜接待待確認。開幕前試住限館方 HONORS 契約會員。",
       "channel": "開幕專案",
       "url": "https://www.banyantree.com/south-korea/busan/offers/first-discovery-package",
       "action": "查看開幕專案",
@@ -457,7 +461,7 @@
       "firstStay": "2027-01-11",
       "salesEnd": "2027-03-31",
       "stayThrough": "2027-03-31",
-      "terms": "專案含每日雙人早餐及每房每次住宿 10 萬韓元抵用額，連住不累加。須在同一指定餐廳或水療中心單筆消費滿 10 萬韓元，一次抵用。 專案含適用商品 95 折優惠。付款、取消依所選房價條款。",
+      "terms": "專案含每日雙人早餐及每房每次住宿 10 萬韓元抵用額，連住不累加。須在同一指定餐廳或水療中心單筆消費滿 10 萬韓元，一次抵用。 專案含適用商品 95 折優惠。付款、取消依所選房價條款。 限官網或飯店訂房部門直接預訂，除特別明示外不可與其他促銷、合作折扣或禮券併用。",
       "sampleStay": "2027-01-11"
     }
   }

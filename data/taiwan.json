@@ -482,11 +482,15 @@
       [
         "IHG 英文單館頁",
         "https://www.ihg.com/hualuxe/hotels/gb/en/taipei/tpetc/hoteldetail"
+      ],
+      [
+        "12 月 25 日飯店開幕報導",
+        "https://money.udn.com/money/amp/story/10871/9961318"
       ]
     ],
-    "progress": "此前品牌列 2027 年第 1 季；福容目前確認 2027 年試營運，單館官網已列台北福容華邑酒店及大同區承德路三段 255 號，未再明載開幕日。實際開業及客房預訂待確認。",
+    "progress": "此前品牌列 2027 年第 1 季；福容目前確認 2027 年試營運，單館官網已列台北福容華邑酒店及大同區承德路三段 255 號，未再明載開幕日。實際開業及客房預訂待確認。 12 月 25 日媒體報導最快 2027 年上半年，仍非正式開幕日期。",
     "risk": "",
-    "checked": "2026-12-24",
+    "checked": "2026-12-29",
     "adminDivision1": "臺北市",
     "searchAliases": [
       "台北福容華邑酒店",
@@ -502,10 +506,9 @@
       "checked": "2026-12-22",
       "localName": "台北福容華邑酒店",
       "openingLabel": "預計開幕",
-      "note": "12 月 22 日曾查 2027 年 8 月 30 日未見可售房價；目前單館官網設訂房入口，不等於已有可售房。旅展券須待實際營運後方能使用。",
+      "note": "12 月 22 日曾查單一入住日期 2027 年 8 月 30 日未取得可售房價，不能推論該日期以前都無房。單館官網設訂房入口及旅展券須實際營運後方可使用，未確認開賣日。",
       "url": "https://www.ihg.com/hualuxe/hotels/tw/zh/taipei/tpetc/hoteldetail",
       "action": "IHG 飯店頁",
-      "noRoomsBefore": "2027-08-30",
       "terms": "訂房請認明台北市大同區承德路三段 255 號，IHG 館別代碼為 TPETC。"
     },
     "bookingStatus": "訂房狀態待確認"
@@ -613,7 +616,7 @@
       "新北林口",
       "晶英酒店",
       "2027",
-      "年中 · 月份待定",
+      "年中目標 · 176／178 間待確認",
       "https://esg.silkshotelgroup.com/uploads/files/shares/2025/2025_Corporate_Governance.pdf#page=22",
       ""
     ],
@@ -639,11 +642,27 @@
       [
         "東森恩典大樓啟用計畫",
         "https://www.etgroup.com.tw/?p=20013"
+      ],
+      [
+        "東森法說會簡報",
+        "https://mopsov.twse.com.tw/nas/STR/261420261224M001.pdf#page=11"
+      ],
+      [
+        "東森集團啟用公告",
+        "https://www.cna.com.tw/business/chinese/454081"
+      ],
+      [
+        "新北市大樓部分啟用公告",
+        "https://www.economic.ntpc.gov.tw/Api/News/Page?id=9349"
+      ],
+      [
+        "12 月 25 日飯店開幕報導",
+        "https://money.udn.com/money/amp/story/10871/9961318"
       ]
     ],
-    "progress": "晶華預計 2027 年中在林口東森恩典大樓開設晶英酒店，與另行規劃的林口捷絲旅分屬兩館。",
+    "progress": "東森恩典大樓於 2026 年 12 月 24 日部分啟用；晶英酒店規劃位於 28–37 樓，晶華原預計 2027 年中與林口捷絲旅同步開幕。東森同日法說列 176 房，集團新聞稿列 178 房，最終房數待確認；大樓啟用不等於飯店開業。",
     "risk": "",
-    "checked": "2026-12-22",
+    "checked": "2026-12-29",
     "adminDivision1": "新北市",
     "previousNames": [
       "林口晶英薈旅",
@@ -657,10 +676,10 @@
     ],
     "booking": {
       "status": "pending",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "localName": "林口晶英酒店",
       "openingLabel": "預計開幕",
-      "note": "林口晶英與林口捷絲旅預計 2027 年中同步開幕。東森公告的 12 月底是恩典大樓啟用時程，飯店客房開賣日仍待公布。",
+      "note": "大樓已於 2026 年 12 月 24 日啟用，晶英酒店仍維持原 2027 年中目標，客房開賣日未公布。另有 66 房捷絲旅，非晶英房數。",
       "url": "https://money.udn.com/money/story/10871/9899751",
       "action": "查看林口兩館時程"
     },

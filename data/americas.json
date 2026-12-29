@@ -4755,7 +4755,7 @@
     "official": true,
     "adminDivision1": "納亞里特州",
     "profile": "Omni 在墨西哥首座奢華度假村，規劃 202 間客房、42 間套房及兩棟別墅，位於 Riviera Nayarit。",
-    "progress": "品牌首頁列 2027 年 3 月、官方開幕專案適用 3 月 1 日至 6 月 30 日。",
+    "progress": "品牌首頁列 2027 年 3 月、官網開幕專案適用 3 月 1 日至 6 月 30 日，預訂至 2 月 15 日；1 月 31 日為會員加倍活動訂房期限。",
     "links": [
       [
         "品牌／業主公告",
@@ -4770,7 +4770,7 @@
         "https://www.booking.com/hotel/mx/omni-pontoque-resort-at-punta-de-mita-jalisco.html?aid=2438770&checkin=2027-03-01&checkout=2027-03-02&no_rooms=1&group_adults=2&label=mcp_rid-7a22fc984ddfda8b"
       ]
     ],
-    "checked": "2026-12-24",
+    "checked": "2026-12-29",
     "risk": "",
     "scopeReview": {
       "basis": "luxury",
@@ -4782,11 +4782,12 @@
       "checked": "2026-12-24",
       "localName": "Omni Pontoque Resort at Punta de Mita",
       "openingLabel": "預計開幕",
-      "note": "第三方實測 2027-03-01 起一晚，2 位成人 1 間房可查到海景尊貴雙大床房及房價；正式開幕日仍以飯店為準。",
+      "note": "第三方實測 2027-03-01 起一晚，2 位成人 1 間房可查到海景尊貴雙大床房及房價；正式開幕日仍以飯店為準。 官網另有開幕專案，2026 年 12 月 14 日至 2027 年 2 月 15 日訂房，入住期間為 3 月 1 日至 6 月 30 日。本次未另驗官網房價。",
       "url": "https://www.booking.com/hotel/mx/omni-pontoque-resort-at-punta-de-mita-jalisco.html?aid=2438770&checkin=2027-03-01&checkout=2027-03-02&no_rooms=1&group_adults=2&label=mcp_rid-7a22fc984ddfda8b",
       "action": "查詢第三方房價",
       "channel": "第三方",
-      "sampleStay": "2027-03-01"
+      "sampleStay": "2027-03-01",
+      "terms": "官網開幕專案至少 2 晚，含每日雙人早餐、標準客房每次住宿 USD 100／套房 USD 200 抵用額；升等、提前入住及延後退房依供應。會員額外雙倍 Omni Credits 須 1 月 31 日前訂房，與專案截止日不同。"
     },
     "bookingStatus": "已開放訂房"
   },

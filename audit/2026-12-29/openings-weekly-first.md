@@ -1,0 +1,12 @@
+# 2026-12-29 近期開幕與訂房第一批
+- 以 main aeaa93ef95b413107d7e037e0f7c185d069ca54d 為基準；本次限定欄位查核 11 個有異動物件（新增 5、修正 6），另核對無實質變動的台南 Signia、Jumeirah Lake Como、廣島 Andaz、東京日本橋 WA（維持既有資料）。不聲稱全球逐館完成。
+- 林口晶英：12/24 法說 PDF 第 11 頁實讀 176；同日集團稿 178、28–37 樓；12/25 報導 178、捷絲旅 66，整棟部分啟用非飯店開幕。維持年中目標、訂房待確認。新北市公告： https://www.economic.ntpc.gov.tw/Api/News/Page?id=9349
+- 台北華邑：8/30 單日先前未查得房價，不能推論此前都無房；移除錯誤截止欄。12/25 報導最快上半年，原第一季目標保留，正式日期待證。
+- Rawai Phuket：Hilton 2026/7/30 與 YTL 2026 財年年報列 2027；2025/10/23 Hilton、2026/11 C9 仍列 2029，保留矛盾，尚無可售證據。
+- 釜山悅榕庄：館方設施頁 195，First Discovery 2027/1/11–3/31 入住、直訂條件；引用 12/24 既有實際查價記錄，不聲稱今日新查價；契約 HONORS 非希爾頓。
+- Conrad KL：481，1/18 為 Spa 開幕；保留 12/28 可接受入住起日，不以此聲稱正式迎賓。
+- Omni Pontoque：官方專案 12/14–2/15 訂、3/1–6/30 住，至少兩晚；原第三方單晚實證保留，並非直訂查價；會員雙倍點數的 1/31 不等於專案終止。
+- 新增：Conrad Ulaanbaatar 2028/227；Waldorf Astoria Goa 2030/148；Diamond Crown Westlake 2029/181（原 178，酒店式公寓與套房，非全數可售）；The Crest Collection Ho Chi Minh City 暫名 2028/146 與 154 衝突；The Carlyle Dubai 2029 房數未公布，與 Rosewood Dubai 分開。所有具名及未定名計畫只按正式啟動公告收錄，不宣稱實際開業/訂房。
+- 既有台南 Signia 官網仍列 2027 年 5 月且未開放，保留；Jumeirah Lake Como 官方 2027 春季 40 套房無新可售證據；Andaz Hiroshima 235 / 2027 及 Waldorf Astoria Tokyo Nihonbashi 197 / 2027 秋季既有列正確。
+- 2026 年已確認 NoMad Singapore、Gajoen Tokyo、Hotel THE MITSUI Hakone 不加進未來開幕。Ascott Nangang／Tay Ho 等混合酒店式公寓項目仍待範圍及入住階段證實。
+- 本輪沒有新鮮實際房價樣本，12/24 舊證據未改日期；後續優先 1/1 起實際 reflag/首夜及 2027 年待查清單。其餘全球月查按原排程。

@@ -413,7 +413,7 @@
     ]
   },
   "林口晶英酒店": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-29",
     "events": [
       {
         "date": "2024-11-24",
@@ -432,6 +432,24 @@
         "type": "業者受訪",
         "summary": "晶華董事長表示林口晶英及捷絲旅預計 2027 年中開幕，兩案分開。",
         "source": "https://www.cna.com.tw/news/afe/202606210019.aspx"
+      },
+      {
+        "date": "2026-12-24",
+        "type": "建築啟用",
+        "summary": "恩典大樓部分啟用；集團新聞稿列 28–37 樓規劃 178 房，飯店開業日待公布。",
+        "source": "https://www.cna.com.tw/business/chinese/454081"
+      },
+      {
+        "date": "2026-12-24",
+        "type": "房數待確認",
+        "summary": "同日法說簡報列 176 房，與 178 房公告不同。",
+        "source": "https://mopsov.twse.com.tw/nas/STR/261420261224M001.pdf#page=11"
+      },
+      {
+        "date": "2026-12-24",
+        "type": "建築部分啟用",
+        "summary": "新北市政府公布大樓部分啟用，不是飯店開業。",
+        "source": "https://www.economic.ntpc.gov.tw/Api/News/Page?id=9349"
       }
     ]
   },
@@ -1299,7 +1317,7 @@
     ]
   },
   "Banyan Tree Busan Haeundae": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-29",
     "events": [
       {
         "date": "2026-12-21",
@@ -1312,6 +1330,13 @@
         "type": "訂房報導",
         "summary": "媒體引述悅榕庄一般及會員訂房開放；預計 2027 年 1 月 11 日正式開幕。",
         "source": "https://www.hotelrestaurant.co.kr/news/articleView.html?idxno=22687"
+      },
+      {
+        "date": null,
+        "type": "館方住宿規模",
+        "summary": "館方設施資料列 195 間住宿單位，非全數可售。",
+        "source": "https://banyantreebusan.com/facilities/",
+        "observed": "2026-12-29"
       }
     ]
   },
@@ -1334,7 +1359,7 @@
     ]
   },
   "Conrad Kuala Lumpur": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-29",
     "events": [
       {
         "date": "2019-10-02",
@@ -1359,6 +1384,13 @@
         "type": "時程待確認",
         "summary": "品牌另一份新聞稿列 2026 年底。",
         "source": "https://stories.hilton.com/releases/conrad-kuala-lumpur-dining-and-social-experiences"
+      },
+      {
+        "date": null,
+        "type": "館方資訊",
+        "summary": "官網列 481 間客房及套房，2027 年 1 月 18 日是水療中心開幕，非飯店開幕。",
+        "source": "https://www.hilton.com/en/hotels/kulskci-conrad-kuala-lumpur/",
+        "observed": "2026-12-29"
       }
     ]
   },
@@ -2815,7 +2847,7 @@
     ]
   },
   "The Rawai Phuket, LXR Hotels & Resorts": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-29",
     "events": [
       {
         "date": "2025-09-04",
@@ -2830,10 +2862,22 @@
         "source": "https://stories.hilton.com/apac/releases/hilton-to-add-nearly-4000-new-luxury-and-lifestyle-keys-across-south-east-asia"
       },
       {
-        "date": "2026",
+        "date": "2026-07-30",
         "type": "時程待確認",
         "summary": "希爾頓另一新聞稿列 2027 年，確切開幕日仍待釐清。",
         "source": "https://stories.hilton.com/apac/releases/hilton-lifestyle-growth-signings-in-thailand-and-the-maldives"
+      },
+      {
+        "date": "2026",
+        "type": "開幕目標",
+        "summary": "YTL 財年年報確認 275 間及 2027 年目標；舊 2029 時程仍待釐清。",
+        "source": "https://www.ytl.com/wp-content/uploads/ytles/sites/5/files/annual-report/YTL_Corporation_Berhad_Annual_Report_2026.pdf#page=42"
+      },
+      {
+        "date": "2026-11",
+        "type": "產業時程資料",
+        "summary": "產業報告仍列 2029 年，與兩份官方 2027 年目標不同。",
+        "source": "https://c9hotelworks.com/wp-content/uploads/2026/11/Phuket-Property-Hospitality-Branded-Residences-2026.pdf#page=5"
       }
     ]
   },
@@ -13654,6 +13698,80 @@
         "summary": "南澳旅遊局奢華體驗開幕清單列 2028 年酒店式住宿；營運方曾公告 133 間、2027 年 5 月，保留早期與現行觀光局時程差異，未核得實際開幕。",
         "source": "https://trade.southaustralia.com/special-interest/luxury-experiences/coming-soon",
         "observed": "2026-12-24"
+      }
+    ]
+  },
+  "Conrad Ulaanbaatar": {
+    "checked": "2026-12-29",
+    "events": [
+      {
+        "date": "2026-03-13",
+        "type": "簽約／開幕目標",
+        "summary": "希爾頓首度進駐蒙古，227 房，預計 2028 年開幕。",
+        "source": "https://stories.hilton.com/releases/hilton-enters-mongolia-signing-of-conrad-ulaanbaatar"
+      }
+    ]
+  },
+  "Waldorf Astoria Goa": {
+    "checked": "2026-12-29",
+    "events": [
+      {
+        "date": "2026-02-26",
+        "type": "簽約／開幕目標",
+        "summary": "希爾頓公布南果阿華爾道夫 148 房，目標 2030 年。",
+        "source": "https://stories.hilton.com/apac/releases/hilton-to-introduce-iconic-luxury-brand-waldorf-astoria-hotels-resorts-to-goa"
+      }
+    ]
+  },
+  "Diamond Crown Westlake by The Crest Collection": {
+    "checked": "2026-12-29",
+    "events": [
+      {
+        "date": "2026-07-30",
+        "type": "品牌拓展公告",
+        "summary": "雅詩閣更新為 181 個住宿單位，品牌為奢華精選系列。",
+        "source": "https://www.discoverasr.com/en/the-ascott-limited/newsroom/2026/ascott-accelerates-vietnam-expansion-with-nine-signings-in-1h-2026-growing-portfolio-by-over-30"
+      },
+      {
+        "date": "2026-10-13",
+        "type": "動土",
+        "summary": "正式動土，工程公告仍列 178 個住宿單位。",
+        "source": "https://dojiland.vn/chinh-thuc-khoi-cong-diamond-crown-westlake-by-the-crest-collection-kiet-tac-nghi-duong-ben-ho-tay/"
+      },
+      {
+        "date": null,
+        "type": "現行開幕目標",
+        "summary": "單館頁列 2029 年與 181 個住宿單位，尚無可售證據。",
+        "source": "https://www.discoverasr.com/en/the-crest-collection/vietnam/diamond-crown-westlake-by-the-crest-collection",
+        "observed": "2026-12-29"
+      }
+    ]
+  },
+  "The Crest Collection Ho Chi Minh City (name TBA)": {
+    "checked": "2026-12-29",
+    "events": [
+      {
+        "date": "2026-06-11",
+        "type": "簽約／開幕目標",
+        "summary": "2028 年目標，146 個住宿單位，正式館名待公布。",
+        "source": "https://www.discoverasr.com/en/the-ascott-limited/newsroom/2026/ascott-and-sun-group-deepen-strategic-partnership-with-four-new-projects-in-phu-quoc-and-ho-chi-minh-city"
+      },
+      {
+        "date": "2026-07-30",
+        "type": "房數待確認",
+        "summary": "雅詩閣越南拓展公告修訂為 154 個住宿單位。",
+        "source": "https://www.discoverasr.com/en/the-ascott-limited/newsroom/2026/ascott-accelerates-vietnam-expansion-with-nine-signings-in-1h-2026-growing-portfolio-by-over-30"
+      }
+    ]
+  },
+  "The Carlyle Dubai": {
+    "checked": "2026-12-29",
+    "events": [
+      {
+        "date": "2026-12-16",
+        "type": "品牌擴展公告",
+        "summary": "瑰麗集團公布 The Carlyle Dubai 2029 年目標，與東京 2032 年計畫分開。",
+        "source": "https://www.rosewoodhotels.com/en/global/media-hub/press-releases/introducing-the-world-of-the-carlyle/"
       }
     ]
   }

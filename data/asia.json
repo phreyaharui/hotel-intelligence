@@ -30,7 +30,7 @@
       "吉隆坡",
       "Conrad",
       "TBA",
-      "2026 年底或 2027 年首季",
+      "2026 年底或 2027 年首季 · 481 間",
       "https://www.hilton.com/en/hotels/kulskci-conrad-kuala-lumpur/",
       ""
     ],
@@ -50,9 +50,9 @@
         "https://stories.hilton.com/releases/where-hilton-is-opening-and-renovating-this-season-2026-q4"
       ]
     ],
-    "progress": "希爾頓第 4 季清單預告 2026 年 12 月開幕，隔年新館清單則列 2027 年第 1 季。正式開幕日待確認。",
+    "progress": "希爾頓第 4 季清單預告 2026 年 12 月，隔年新館清單列 2027 年第 1 季；單館現列 481 間客房及套房，並預告水療中心 2027 年 1 月 18 日開幕（非飯店開幕日期）。正式開幕及首次接待日期待確認。",
     "risk": "",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "adminDivision1": "吉隆坡聯邦直轄區",
     "bookingStatus": "官網可預訂 2026 年 12 月 28 日起的住宿。",
     "booking": {
@@ -2321,18 +2321,41 @@
       "泰國",
       "普吉島",
       "LXR Hotels & Resorts",
-      "2029",
-      "275 間",
-      "https://stories.hilton.com/apac/releases/hilton-to-add-nearly-4000-new-luxury-and-lifestyle-keys-across-south-east-asia",
+      "2027",
+      "目標 · 275 間（另有 2029 時程）",
+      "https://stories.hilton.com/apac/releases/hilton-lifestyle-growth-signings-in-thailand-and-the-maldives",
       ""
     ],
     "official": true,
     "profile": "",
-    "links": [],
-    "progress": "希爾頓東南亞發展公告列出普吉島南端的海濱度假村，預計 2029 年開幕。",
+    "links": [
+      [
+        "希爾頓 2025 年時程",
+        "https://stories.hilton.com/apac/releases/hilton-to-add-nearly-4000-new-luxury-and-lifestyle-keys-across-south-east-asia"
+      ],
+      [
+        "YTL 2026 財年年報",
+        "https://www.ytl.com/wp-content/uploads/ytles/sites/5/files/annual-report/YTL_Corporation_Berhad_Annual_Report_2026.pdf#page=42"
+      ],
+      [
+        "2026 年普吉產業報告",
+        "https://c9hotelworks.com/wp-content/uploads/2026/11/Phuket-Property-Hospitality-Branded-Residences-2026.pdf#page=5"
+      ]
+    ],
+    "progress": "希爾頓 2026 年 7 月公告與 YTL 2026 財年年報均以 2027 年為目標；2025 年 10 月希爾頓區域清單及 2026 年 11 月產業報告仍為 2029 年。確切開幕時間待確認。",
     "risk": "",
-    "checked": "2026-12-22",
-    "adminDivision1": "普吉府"
+    "checked": "2026-12-29",
+    "adminDivision1": "普吉府",
+    "bookingStatus": "訂房狀態待確認",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-29",
+      "localName": "普吉島 Rawai LXR 度假村",
+      "openingLabel": "預計開幕",
+      "note": "2027 年為目前兩份官方資料的目標，仍有 2029 年時程；未確認客房預訂或房價。",
+      "url": "https://stories.hilton.com/apac/releases/hilton-lifestyle-growth-signings-in-thailand-and-the-maldives",
+      "action": "查看希爾頓公告"
+    }
   },
   {
     "row": [
@@ -4934,5 +4957,134 @@
       "source": "https://www.marriott.com/brands.mi",
       "checked": "2026-12-24"
     }
+  },
+  {
+    "row": [
+      "Conrad Ulaanbaatar",
+      "蒙古",
+      "烏蘭巴托",
+      "Conrad",
+      "2028",
+      "227 間",
+      "https://stories.hilton.com/releases/hilton-enters-mongolia-signing-of-conrad-ulaanbaatar",
+      ""
+    ],
+    "official": true,
+    "profile": "希爾頓宣布進駐蒙古，飯店規劃於 Ulaanbaatar Eco Tower 複合大樓，鄰近蘇赫巴托廣場及主要文化設施。",
+    "links": [],
+    "progress": "2026 年 3 月 13 日正式簽約，預計 2028 年開幕，227 間酒店客房；大樓其他用途不計入飯店房數。",
+    "risk": "",
+    "checked": "2026-12-29",
+    "adminDivision1": "烏蘭巴托市",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://stories.hilton.com/releases/hilton-enters-mongolia-signing-of-conrad-ulaanbaatar",
+      "checked": "2026-12-29"
+    },
+    "searchAliases": [
+      "烏蘭巴托康萊德酒店",
+      "蒙古康萊德"
+    ]
+  },
+  {
+    "row": [
+      "Waldorf Astoria Goa",
+      "印度",
+      "南果阿",
+      "Waldorf Astoria",
+      "2030",
+      "148 間",
+      "https://stories.hilton.com/apac/releases/hilton-to-introduce-iconic-luxury-brand-waldorf-astoria-hotels-resorts-to-goa",
+      ""
+    ],
+    "official": true,
+    "profile": "南果阿海濱奢華度假村，規劃療癒與餐飲設施及婚宴、聚會空間。",
+    "links": [],
+    "progress": "希爾頓 2026 年 2 月 26 日宣布簽約，148 間，2030 年開幕目標；與果阿萊佛士及費爾蒙為獨立計畫。",
+    "risk": "",
+    "checked": "2026-12-29",
+    "adminDivision1": "果阿邦",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://stories.hilton.com/apac/releases/hilton-to-introduce-iconic-luxury-brand-waldorf-astoria-hotels-resorts-to-goa",
+      "checked": "2026-12-29"
+    },
+    "searchAliases": [
+      "果阿華爾道夫酒店"
+    ]
+  },
+  {
+    "row": [
+      "Diamond Crown Westlake by The Crest Collection",
+      "越南",
+      "河內",
+      "The Crest Collection",
+      "2029",
+      "181 個住宿單位（含酒店式公寓）",
+      "https://www.discoverasr.com/en/the-crest-collection/vietnam/diamond-crown-westlake-by-the-crest-collection",
+      ""
+    ],
+    "official": true,
+    "profile": "位於西湖畔，規劃一至四臥房、套房及樓中樓，提供短住與長住的奢華住宿。",
+    "links": [
+      [
+        "雅詩閣越南拓展公告",
+        "https://www.discoverasr.com/en/the-ascott-limited/newsroom/2026/ascott-accelerates-vietnam-expansion-with-nine-signings-in-1h-2026-growing-portfolio-by-over-30"
+      ],
+      [
+        "原簽約公告",
+        "https://www.discoverasr.com/en/the-ascott-limited/newsroom/2026/ascott-and-doji-group-announce-inaugural-partnership-with-signing-of-diamond-crown-westlake-by-the-crest-collection"
+      ],
+      [
+        "2026 年 10 月動土公告",
+        "https://dojiland.vn/chinh-thuc-khoi-cong-diamond-crown-westlake-by-the-crest-collection-kiet-tac-nghi-duong-ben-ho-tay/"
+      ]
+    ],
+    "progress": "單館及雅詩閣 7 月公告列 2029 年目標、181 個住宿單位；原簽約與 10 月動土資料為 178。未確認正式可售數量。",
+    "risk": "",
+    "checked": "2026-12-29",
+    "adminDivision1": "河內市",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.discoverasr.com/en/the-ascott-limited/newsroom/2026/ascott-accelerates-vietnam-expansion-with-nine-signings-in-1h-2026-growing-portfolio-by-over-30",
+      "checked": "2026-12-29"
+    },
+    "searchAliases": [
+      "河內西湖 Diamond Crown",
+      "河內 The Crest Collection"
+    ]
+  },
+  {
+    "row": [
+      "The Crest Collection Ho Chi Minh City (name TBA)",
+      "越南",
+      "胡志明市",
+      "The Crest Collection",
+      "2028",
+      "暫名 · 146／154 個住宿單位待確認",
+      "https://www.discoverasr.com/en/the-ascott-limited/newsroom/2026/ascott-and-sun-group-deepen-strategic-partnership-with-four-new-projects-in-phu-quoc-and-ho-chi-minh-city",
+      ""
+    ],
+    "official": true,
+    "profile": "位於胡志明市主要奢華商業與生活街區，鄰近阮惠步行街及歌劇院；規劃餐飲、閱讀空間、行政酒廊及健身中心。",
+    "links": [
+      [
+        "雅詩閣 7 月更新",
+        "https://www.discoverasr.com/en/the-ascott-limited/newsroom/2026/ascott-accelerates-vietnam-expansion-with-nine-signings-in-1h-2026-growing-portfolio-by-over-30"
+      ]
+    ],
+    "progress": "雅詩閣 6 月簽約公告列 2028 年與 146 個住宿單位，7 月更新列 154 個；正式館名、最終房數及確切開幕日未公布。",
+    "risk": "",
+    "checked": "2026-12-29",
+    "adminDivision1": "胡志明市",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.discoverasr.com/en/the-ascott-limited/newsroom/2026/ascott-accelerates-vietnam-expansion-with-nine-signings-in-1h-2026-growing-portfolio-by-over-30",
+      "checked": "2026-12-29"
+    },
+    "searchAliases": [
+      "胡志明市 The Crest Collection",
+      "胡志明市 Crest Collection"
+    ]
   }
 ]
