@@ -6,6 +6,7 @@ on:
     paths:
       - '.github/workflows/browser-acceptance.yml'
       - 'scripts/browser-smoke.mjs'
+      - 'scripts/story-smoke.mjs'
       - '**/*.html'
       - '**/*.js'
       - '**/*.css'
