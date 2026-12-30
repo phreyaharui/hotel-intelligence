@@ -599,6 +599,25 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await closeGroup();await page.locator('#marketFilter').selectOption('');await page.locator('#brandSearch').fill('');await overflow();
    await page.getByRole('link',{name:'開幕與訂房',exact:true}).click();await expectIdle();
  });
+ await check('Club Med guide only, excluded from opening tracker',async()=>{
+   await page.goto(base,{waitUntil:'domcontentloaded'});
+   // Former Club Med properties now operated under an unrelated brand remain searchable.
+   await page.locator('#q').fill('Club Med Gramado');await expectCount(0);
+   await page.goto(base+'brands.html',{waitUntil:'domcontentloaded'});
+   await page.locator('#brandSearch').fill('Exclusive Collection');
+   const group=page.locator('.group-expand[data-group-id=LHI-GRP-00106]');
+   await group.waitFor();assert.equal(await group.count(),1);
+   await openGroup(group);
+   await brandDialog.locator('[data-guide-tab=history]').click();
+   assert((await brandDialog.locator('#guidePanel-history').textContent()).includes('2007'));
+   await brandDialog.locator('[data-guide-tab=brands]').click();
+   await brandDialog.locator('[data-brand-id=LHI-BRD-00451]').click();
+   const detail=brandDialog.locator('[data-brand-intro-id=LHI-BRD-00451]');
+   await detail.waitFor();const text=await detail.textContent();
+   for(const v of ['法國','西班牙','Exclusive Collection','謐境探索','非統一星等','未獨立確認'])assert(text.includes(v),'Club Med guide missing '+v);
+   await overflow();await closeGroup();
+   await page.goto(base,{waitUntil:'domcontentloaded'});await expectIdle();assert.deepEqual(errors,[]);
+ });
  await check('editorial group cards, overview and chronology',async()=>{
    await page.goto(base+'brands.html',{waitUntil:'domcontentloaded'});
    await page.locator('.group-expand').first().waitFor();

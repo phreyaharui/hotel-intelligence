@@ -4,6 +4,7 @@ const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const keys=['taiwan','japan','korea','asia','europe','mea','americas','oceania'];
 const stats=keys.map(key=>{const rows=JSON.parse(read('data/'+key+'.json'));assert(Array.isArray(rows));return {key,rows,active:rows.filter(x=>!x.outOfScope)}});
 const rows=stats.flatMap(x=>x.rows),active=stats.flatMap(x=>x.active);
+assert(!active.some(o=>/club\s*med/i.test(o.row[0]+' '+o.row[3])), 'Club Med is excluded from the openings tracker');
 const validUrl=x=>typeof x==='string'&&/^https:\/\/[^\s]+$/i.test(x);
 for(const h of active.filter(o=>o.row[4]==='2027')) assert(h.booking?.checked&&['open','closed','pending'].includes(h.booking.status)&&(h.booking.status!=='open'||h.booking.url),'Missing 2027 booking coverage: '+h.row[0]);
 for(const {key,active:hotels} of stats.filter(x=>['asia','europe','mea','americas','oceania'].includes(x.key))) for(const h of hotels.filter(o=>o.row[4]==='2027')) assert(validUrl(h.booking?.url), 'Missing 2027 booking source: '+key+' '+h.row[0]);

@@ -1,6 +1,6 @@
 {
-  "groups": 102,
-  "brands": 428,
+  "groups": 103,
+  "brands": 429,
   "groupChanges": [
     [
       "Aman Group",
@@ -61,7 +61,7 @@
   "brandCountryChanges": 135,
   "basis": {
     "independent": 77,
-    "group": 351
+    "group": 352
   },
   "rows": [
     {
@@ -5199,6 +5199,19 @@
       "basis": "group",
       "debut": null,
       "evidence": "https://www.themulia.com/jakarta"
+    },
+    {
+      "groupId": "LHI-GRP-00106",
+      "group": "Club Med",
+      "brandId": "LHI-BRD-00451",
+      "brand": "Club Med",
+      "previous": null,
+      "country": "FR",
+      "groupCountry": "FR",
+      "basis": "group",
+      "debut": "ES",
+      "evidence": "https://corporate.clubmed/terms-amp-conditions/",
+      "addedOn": "2026-12-30"
     }
   ]
 }

@@ -1,0 +1,90 @@
+[
+  {
+    "region": "americas",
+    "record": {
+      "row": [
+        "Club Med Gramado",
+        "巴西",
+        "Gramado",
+        "Club Med Exclusive Collection",
+        "2027",
+        "目標年底 · 250 間",
+        "https://www.clubmed.com.br/l/resort-all-inclusive-no-brasil",
+        ""
+      ],
+      "official": true,
+      "profile": "",
+      "links": [
+        [
+          "州政府奠基公告",
+          "https://desenvolvimento.rs.gov.br/governo-do-rs-participa-do-lancamento-da-pedra-fundamental-de-novo-complexo-imobiliario-e-de-lazer-em-gramado"
+        ],
+        [
+          "開發方住宿規劃",
+          "https://sirenagramado.com.br/estrutura/"
+        ],
+        [
+          "開發階段訪談",
+          "https://coletiva.net/pelo-rs/club-med-prepara-estrategia-de-marketing-para-resort-em-gramado/"
+        ],
+        [
+          "營運方主管訪談",
+          "https://www.panrotas.com.br/hotelaria/investimentos/2026/11/em-evento-de-dez-anos-do-lake-paradise-club-med-fala-sobre-expansao-no-brasil_233469.html"
+        ]
+      ],
+      "progress": "Club Med 巴西官網列 2027 年、100% Exclusive Collection，即其奢華系列；Sirena 與州政府列 250 間酒店客房，不含綜合開發內另行規劃的住宅。2026 年 11 月媒體引述區域 CEO 計畫 2027 年 11 月；另有開發方受訪指出第一階段交付為 2027 年底至 2028 年初，確切迎賓日待確認。",
+      "risk": "",
+      "checked": "2026-12-30",
+      "adminDivision1": "南里奧格蘭德州",
+      "searchAliases": [
+        "格拉馬多 Club Med 奢華度假村"
+      ],
+      "scopeReview": {
+        "basis": "luxury",
+        "source": "https://www.clubmed.com.br/l/resort-all-inclusive-no-brasil",
+        "checked": "2026-12-30"
+      },
+      "booking": {
+        "status": "pending",
+        "checked": "2026-12-30",
+        "localName": "格拉馬多 Club Med 奢華度假村",
+        "openingLabel": "預計開幕",
+        "note": "營運方公布 2027 年計畫，正式開賣日期及房價尚未核實。",
+        "url": "https://www.clubmed.com.br/l/resort-all-inclusive-no-brasil",
+        "action": "查看開幕公告"
+      },
+      "bookingStatus": "訂房狀態待確認"
+    },
+    "history": {
+      "checked": "2026-12-30",
+      "events": [
+        {
+          "date": "2026-03-20",
+          "type": "工程進度",
+          "summary": "州政府宣布奠基，計畫 250 間酒店客房。",
+          "source": "https://desenvolvimento.rs.gov.br/governo-do-rs-participa-do-lancamento-da-pedra-fundamental-de-novo-complexo-imobiliario-e-de-lazer-em-gramado"
+        },
+        {
+          "date": "2026-09",
+          "type": "工程交付目標",
+          "summary": "開發方受訪表示第一階段交付目標為 2027 年底至 2028 年初。",
+          "source": "https://coletiva.net/pelo-rs/club-med-prepara-estrategia-de-marketing-para-resort-em-gramado/"
+        },
+        {
+          "date": "2026-11",
+          "type": "開幕目標",
+          "summary": "區域 CEO 受訪提及 2027 年 11 月目標。",
+          "source": "https://www.panrotas.com.br/hotelaria/investimentos/2026/11/em-evento-de-dez-anos-do-lake-paradise-club-med-fala-sobre-expansao-no-brasil_233469.html"
+        },
+        {
+          "date": null,
+          "type": "現行開幕目標",
+          "summary": "Club Med 巴西官網預告 2027 年、100% Exclusive Collection。",
+          "source": "https://www.clubmed.com.br/l/resort-all-inclusive-no-brasil",
+          "observed": "2026-12-30"
+        }
+      ]
+    },
+    "decision": "2026-12-30 使用者指定的本站開幕追蹤編輯範圍：排除所有 Club Med 及 Exclusive Collection。非開發取消，非業者定位變動。"
+  }
+]

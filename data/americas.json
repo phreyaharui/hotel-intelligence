@@ -5448,7 +5448,10 @@
       "url": "https://www.clubmed.com.br/l/resort-all-inclusive-no-brasil",
       "action": "查看開幕公告"
     },
-    "bookingStatus": "訂房狀態待確認"
+    "bookingStatus": "訂房狀態待確認",
+    "outOfScope": true,
+    "scopeExclusion": "編輯範圍排除：Club Med（包括 Exclusive Collection）",
+    "scopeExclusionDate": "2026-12-30"
   },
   {
     "row": [

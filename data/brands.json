@@ -19061,6 +19061,126 @@
           "source": "https://www.themulia.com/jakarta"
         }
       ]
+    },
+    {
+      "id": "LHI-GRP-00106",
+      "name": "Club Med",
+      "zh": "Club Med 地中海俱樂部",
+      "country": "法國",
+      "countryCode": "FR",
+      "countryNote": "以法國 Club Med SAS 實際營運公司及品牌歷史判斷；比利時籍創辦人、首座西班牙度假村及現由復星控股是不同概念。",
+      "countrySource": "https://corporate.clubmed/terms-amp-conditions/",
+      "description": "1950 年，比利時籍水球選手 Gérard Blitz 發起以共同生活、運動及休閒為核心的全包式假期，在西班牙馬約卡島創設帳篷度假村；法國商人 Gilbert Trigano 隨後加入，逐步拓展海濱、滑雪及家庭度假。Club Med 以 G.O.（度假村活動與服務團隊）及兒童俱樂部為主要特色，後因旅客對舒適與私密性需求提升而轉向高端全包式度假。2007 年推出 Exclusive Collection 謐境探索系列。復星於 2010 年投資、2015 年成為主要股東；法國 Club Med SAS 仍是營運公司，2026 年復星公布 ClubMed Lifestyle Group 擬分拆上市的申請，不代表已完成上市。",
+      "source": "https://corporate.clubmed/about-club-med/?lang=eng",
+      "heritageSource": "https://corporate.clubmed/our-story/?lang=eng",
+      "aliases": [
+        "Club Méditerranée",
+        "Club Mediterranee",
+        "地中海俱樂部",
+        "地中海度假集團",
+        "ClubMed",
+        "Club Med SAS",
+        "ClubMed Lifestyle Group",
+        "謐境探索",
+        "Exclusive Collection"
+      ],
+      "brands": [
+        {
+          "id": "LHI-BRD-00451",
+          "name": "Club Med",
+          "tier": "高端全包式度假村",
+          "category": "premium",
+          "originalSegment": "Premium all-inclusive resorts",
+          "description": "Club Med 的全包式度假將住宿、餐飲、部分運動課程與娛樂活動整合為假期體驗，G.O. 團隊帶領活動並提供旅客服務。其最高端產品線 Exclusive Collection（謐境探索系列）於 2007 年在模里西斯 La Plantation d’Albion 推出，涵蓋整座高端度假村、一般度假村內專屬私享區、獨棟別墅／滑雪木屋及郵輪等不同形式。依各館提供專屬禮賓、升級房型、香檳、夜床及優先預約等差異化服務；並非所有 Club Med 都屬此系列。品牌三叉戟是自有產品分級，不等同獨立酒店星級。",
+          "source": "https://www.clubmed.com.tw/l/club-med-exclusive-collection",
+          "aliases": [
+            "ClubMed",
+            "地中海俱樂部",
+            "Club Med Exclusive Collection",
+            "Exclusive Collection",
+            "謐境探索系列",
+            "謐境系列",
+            "專屬私享空間",
+            "5 Trident"
+          ],
+          "countryCode": "FR",
+          "country": "法國",
+          "marketPosition": "Premium",
+          "accommodationType": "全包式度假村及海濱、滑雪、家庭活動型旅宿",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://corporate.clubmed/about-club-med/?lang=eng",
+          "positioningSupportingSources": [
+            "https://corporate.clubmed/about-club-med/?lang=eng",
+            "https://www.clubmed.com.tw/l/club-med-exclusive-collection",
+            "https://traveladvisors.clubmed.com/wp-content/uploads/2023/02/Press-kit_Exclusive-Collection_VEN.pdf",
+            "https://en.fosun.com/business/happy.html"
+          ],
+          "categorySource": "https://corporate.clubmed/about-club-med/?lang=eng",
+          "categoryCheckedAt": "2026-12-30",
+          "categoryBasis": "官方稱高端全包式，Exclusive Collection 為其高端產品系列而非獨立住宿品牌；本站編輯分類非獨立 STR 房價級距。",
+          "editorialMarketTier": "Upscale",
+          "editorialMarketEvidence": "品牌官方高端全包式度假定位",
+          "officialSegmentSource": "https://www.clubmed.com.tw/l/club-med-exclusive-collection",
+          "officialSegmentCheckedAt": "2026-12-30",
+          "officialDevelopmentSegment": "Premium all-inclusive resorts",
+          "officialDevelopmentSegmentSource": "https://corporate.clubmed/about-club-med/?lang=eng",
+          "officialStarPositioning": "自有三叉戟分級，非統一星等",
+          "positioningNote": "Exclusive Collection 為 Club Med 高端產品線；此品牌資料僅供指南參考，不納入本站新開幕飯店追蹤。",
+          "debutCode": "ES",
+          "debutCountry": "西班牙",
+          "heritageSource": "https://www.clubmed.com.tw/l/brand-heritage",
+          "countryBasis": "group",
+          "countrySource": "https://corporate.clubmed/terms-amp-conditions/",
+          "countryNote": "法國營運公司與歷史品牌；首座度假村在西班牙馬約卡島。"
+        }
+      ],
+      "history": [
+        {
+          "year": 1950,
+          "type": "founding",
+          "description": "Gérard Blitz 在西班牙馬約卡島開設首座帳篷度假村，發展共同參與活動的全包式假期模式。",
+          "source": "https://www.clubmed.com.tw/l/brand-heritage"
+        },
+        {
+          "year": 1967,
+          "type": "expansion",
+          "description": "推出 Mini Club 兒童俱樂部，讓家庭成為度假村的重要客群。",
+          "source": "https://corporate.clubmed/club-med-celebrates-75-years-of-the-all-inclusive-concept/"
+        },
+        {
+          "year": 2007,
+          "type": "brand_launch",
+          "description": "於模里西斯 La Plantation d’Albion 創立 Exclusive Collection 高端產品系列。",
+          "source": "https://corporate.clubmed/our-story/?lang=eng"
+        },
+        {
+          "year": 2010,
+          "type": "investment",
+          "description": "復星策略投資 Club Med，並協助拓展中國市場。",
+          "source": "https://en.fosun.com/content/details46_5421.html"
+        },
+        {
+          "year": 2015,
+          "type": "acquisition",
+          "description": "復星成為主要股東並完成 Club Med 私有化。",
+          "source": "https://en.fosun.com/content/details46_5421.html"
+        },
+        {
+          "year": 2018,
+          "type": "brand_launch",
+          "description": "義大利 Cefalù 翻修後成為歐洲第一座完整 Exclusive Collection 度假村。",
+          "source": "https://ns.clubmed.com/amn/rwd/landing/press-room/ClubMedCefaluNowOpen.PDF#page=3"
+        },
+        {
+          "year": 2026,
+          "type": "restructuring",
+          "description": "復星宣布 ClubMed Lifestyle Group 向香港交易所提交擬分拆上市申請；不代表上市已完成。",
+          "source": "https://en.fosun.com/content/details46_5603.html"
+        }
+      ]
     }
   ],
   "alliances": [

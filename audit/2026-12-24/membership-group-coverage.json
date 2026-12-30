@@ -1,14 +1,14 @@
 {
   "checked": "2026-12-24",
   "baselineGroups": 97,
-  "addedGroups": 5,
+  "addedGroups": 6,
   "scope": "現有 100 集團住宿會籍公開來源索引；既有會員正式來源及未連結集團官方域名檢索。非旗下每一物業全面查核。 第五批對原 32 個無公開證據集團另查官方集團及品牌頁，核對明示的非住宿、地區或合作類型。",
   "counts": {
     "linked_program": 45,
     "excluded_named_scheme": 14,
     "no_public_evidence": 16,
     "linked_alliance": 7,
-    "unresolved": 8,
+    "unresolved": 9,
     "partner_only": 9,
     "not_current": 2,
     "regional": 1
@@ -1227,6 +1227,17 @@
         "https://www.themulia.com/bali/themulia/offer/exclusive-member-rates",
         "https://www.themulia.com/jakarta"
       ]
+    },
+    {
+      "groupId": "LHI-GRP-00106",
+      "name": "Club Med",
+      "status": "unresolved",
+      "planIds": [],
+      "detail": "12/30 新增品牌指南；官網 Great Members 已有住宿回饋及會員制度，地區條款與各級完整資格另案精查，本輪不新增會員方案。",
+      "evidence": [
+        "https://www.clubmed.com.tw/great-members"
+      ],
+      "checked": "2026-12-30"
     }
   ]
 }
