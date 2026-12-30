@@ -308,7 +308,10 @@
         [
           "1996",
           "依四季提交 SEC 的資料，Carlson 取得麗晶名稱的新開發權；四季仍可在若干既有管理飯店使用 Regent 名稱，兩者權利不完全相同。",
-          2
+          [
+            2,
+            10
+          ]
         ],
         [
           "2010",
@@ -370,6 +373,10 @@
         [
           "晶華 2026 半年合併財報第 41 頁（分兩階段股權移轉）",
           "https://digital.silkshotelgroup.com/Downloads/GroupWeb/Investment/Q2_2026_Consolidated_Financial_Report.pdf#page=41"
+        ],
+        [
+          "四季 2005 年報（Carlson 品牌權與管理合約）",
+          "https://www.sec.gov/Archives/edgar/data/1030555/000095013606001798/file002.htm"
         ]
       ],
       "narrative": [
@@ -377,7 +384,8 @@
           "麗晶的曲折在於，一個飯店品牌的管理合約與商標權可以被分開交易。四季在 1992 年收購原 Regent 公司，獲得亞洲飯店營運與開發平台；數年後 Carlson 買下新開發所需的品牌權利，四季卻仍能管理若干既有麗晶飯店。因此那段時間可出現麗晶名稱相同、營運者不同的情況。",
           [
             1,
-            2
+            2,
+            10
           ]
         ],
         [
@@ -451,7 +459,7 @@
         ],
         [
           "2024.01.09",
-          "希爾頓宣布翻修後的 Conrad Singapore Orchard 正式開幕，445 間客房，並保留原址的餐飲特色，如 Manhattan Bar。",
+          "希爾頓宣布翻修後的 Conrad Singapore Orchard 全面開幕，445 間客房，並保留原址的餐飲特色，如 Manhattan Bar。",
           3
         ]
       ],
@@ -466,7 +474,7 @@
           "https://stories.hilton.com/releases/conrad-singapore-orchard-signing"
         ],
         [
-          "希爾頓正式開幕公告",
+          "希爾頓全面開幕公告",
           "https://stories.hilton.com/releases/conrad-singapore-orchard-debuts-bringing-a-new-sense-of-bold-yet-refined-luxury-to-the-garden-city"
         ]
       ],
@@ -478,7 +486,7 @@
           ]
         ],
         [
-          "業主之後選擇與 Hilton 展開新的品牌合作。2022 年簽約後分階段翻修，2024 年正式以 Conrad Singapore Orchard 開幕。原址、445 間客房的飯店及 Manhattan Bar 等特色得以延續，改變的是管理和品牌。這個例子說明，旅客看到招牌改變的背後，常常是一份管理合約的交接，而非幾大飯店集團彼此收購。",
+          "業主之後選擇與 Hilton 展開新的品牌合作。2022 年簽約後分階段翻修，2024 年 1 月全面開幕。原址、445 間客房的飯店及 Manhattan Bar 等特色得以延續，改變的是管理和品牌。這個例子說明，旅客看到招牌改變的背後，常常是一份管理合約的交接，而非幾大飯店集團彼此收購。",
           [
             2,
             3
@@ -595,7 +603,7 @@
     {
       "id": "hyatt-minor-nh",
       "kind": "商業競爭",
-      "title": "差一點屬於凱悅的 NH，最後為何進入 Minor？",
+      "title": "凱悅曾有意收購 NH，最後為何由 Minor 取得？",
       "summary": "西班牙的 NH Hotel Group 一度吸引凱悅表達收購興趣，最終由泰國 Minor 拿下控制權。",
       "groups": [
         [
@@ -665,7 +673,7 @@
           ]
         ],
         [
-          "凱悅在檢視最大股東新公布的資訊後，公開表示成功提出收購要約已不切實際，並退出該路徑。Minor 後來完成強制收購要約、持有 NH 94.1% 股權；2024 年公司更名 Minor Hotels Europe & Americas，保留 NH 等品牌。所謂凱悅「差點得到 NH」，實際上是有意競購卻未完成交易。",
+          "凱悅在檢視最大股東新公布的資訊後，公開表示成功提出收購要約已不切實際，並退出該路徑。Minor 後來完成強制收購要約、持有 NH 94.1% 股權；2024 年公司更名 Minor Hotels Europe & Americas，保留 NH 等品牌。凱悅只曾表達收購興趣，未提出正式公開要約，NH 並未由凱悅控制。",
           [
             1,
             2
@@ -790,7 +798,10 @@
         [
           "2016.07.12",
           "雅高經股東會核准後完成收購。依 2016 財報，交易對價含 8.4 億美元現金及約 4,670 萬股雅高股份。",
-          2
+          [
+            2,
+            3
+          ]
         ],
         [
           "2016",
@@ -807,6 +818,10 @@
         [
           "雅高 2016 合併財報第 10 頁",
           "https://group.accor.com/-/media/corporate/investors/documents-financiers/2017/02/24/ah_plaquette_conso_31_dec_2016_en.pdf#page=10"
+        ],
+        [
+          "雅高 2016 年 7 月交易完成公告",
+          "https://press.accor.com/accorhotels-officially-welcomes-fairmont-raffles-and-swissotel/?lang=eng"
         ]
       ],
       "narrative": [
@@ -855,8 +870,11 @@
       "facts": [
         [
           "1972",
-          "法國航空創建巴黎 Le Méridien Paris Arc de Triomphe。品牌名稱源自地理上的經線，與航空旅行的全球路網相呼應。",
-          1
+          "法國航空創立 Le Méridien，首間飯店位於巴黎凱旋門附近，為旅客提供抵達後的住宿。法文 Méridien 意指經線，令人聯想到全球旅行。",
+          [
+            1,
+            4
+          ]
         ],
         [
           "2005.11",
@@ -872,8 +890,8 @@
       "takeaway": "艾美與法國航空的淵源是真實歷史，但今日的艾美不是法國航空旗下飯店，也不據此推論法航會員可獲萬豪會籍禮遇。",
       "sources": [
         [
-          "艾美官方品牌歷史（德文）",
-          "https://le-meridien.marriott.com/de-DE/europaeisches-erbe/"
+          "喜達屋官方企業沿革（PDF 第 8 頁）",
+          "https://marriott.gcs-web.com/static-files/4cb4e011-ddff-4613-984f-1e08d799227c/#page=8"
         ],
         [
           "喜達屋 2005 年 SEC 年報",
@@ -882,13 +900,18 @@
         [
           "萬豪官方沿革",
           "https://www.marriott.com/about/culture-and-values/history.mi"
+        ],
+        [
+          "《Le Monde》1972 年當時報導",
+          "https://www.lemonde.fr/archives/article/1972/04/15/air-france-se-place-sur-le-meridien-de-l-hotellerie-de-grand-luxe_2400877_1819218.html"
         ]
       ],
       "narrative": [
         [
-          "當長途飛行愈來愈普及，航空公司面對的問題不只是如何把客人載到目的地，也包括抵達後的住宿體驗。1972 年法國航空開創 Le Méridien，第一個據點在巴黎凱旋門附近；品牌名稱取自地理經線，與跨國旅行的概念相呼應。",
+          "當長途飛行逐漸普及，航空公司也開始關注旅客抵達後的住宿。1972 年法國航空創立 Le Méridien，首間飯店位於巴黎凱旋門附近。法文名稱意指經線，讓人聯想到跨國旅行；喜達屋的企業沿革則明確記載，最初希望為旅客提供如家一般的住宿體驗。",
           [
-            1
+            1,
+            4
           ]
         ],
         [
@@ -988,7 +1011,7 @@
       ],
       "narrative": [
         [
-          "台北車站對面的凱撒大飯店，1973 年其實以台北希爾頓起家。隨著原業主與希爾頓的委託經營關係於 2002 年底至 2003 年初終止，原館改以凱撒名義營運。這不是建築拆除，也不是希爾頓在台灣完全失去飯店地產，而是前一段品牌合作結束。",
+          "台北車站對面的凱撒大飯店，1973 年其實以台北希爾頓起家。隨著原業主與希爾頓的委託經營關係於 2002 年底至 2003 年初終止，原館改以凱撒名義營運。這是委託管理合作結束，而非建築拆除或希爾頓出售不動產；原址繼續營運，希爾頓品牌則暫別台灣市場。",
           [
             1,
             3,
@@ -1233,7 +1256,8 @@
           "萬豪從周大福關係公司及公眾股東取得 Renaissance Hotel Group；萬豪的申報記錄指出，收購後繼續管理原關係企業持有的部分飯店。",
           [
             1,
-            2
+            2,
+            6
           ]
         ],
         [
@@ -1271,6 +1295,10 @@
         [
           "Rosewood Hotel Group 官方簡介",
           "https://www.rosewoodhotelgroup.com/en-us/"
+        ],
+        [
+          "萬豪 1997 年報（Renaissance 收購）",
+          "https://marriott.gcs-web.com/static-files/bcc6da11-7401-4f7d-8a6e-fe00fe7e5b00#page=10"
         ]
       ],
       "narrative": [
@@ -1332,7 +1360,10 @@
         [
           "1994",
           "據四季官方公告，Kingdom Holding 自 1994 年就是四季的投資者。",
-          1
+          [
+            1,
+            7
+          ]
         ],
         [
           "2016",
@@ -1352,7 +1383,8 @@
           "Cascade Investment 完成向 Kingdom 關係公司購買部分四季持股。四季 2022 官方資料列 Cascade 71.25%、Kingdom 23.75%、創辦人 Isadore Sharp 的 Triples Holdings 5%。",
           [
             5,
-            6
+            6,
+            8
           ]
         ]
       ],
@@ -1381,6 +1413,14 @@
         [
           "四季 2021 ESG 報告（第 41 頁，2022 交割）",
           "https://www.fourseasons.com/content/dam/fourseasons/images/web/PDFs/Four_Seasons_2021_ESG_Summary_Report.pdf#page=41"
+        ],
+        [
+          "四季 2004 年 SEC 申報（1994 初始投資）",
+          "https://www.sec.gov/Archives/edgar/data/1030555/000089882204000303/april16exhibit1.txt"
+        ],
+        [
+          "Kingdom 官方 2022 股權交易完成公告",
+          "https://kingdomhotels.com/investor-relations/kingdom-holding-companys-affiliate-completes-sale-of-23-75-ownership-in-four-seasons-hotels-and-resorts-to-its-long-time-strategic-partner-an-affiliate-of-cascade-investment/"
         ]
       ],
       "narrative": [
@@ -1694,6 +1734,11 @@
           ]
         ],
         [
+          "2024.03.06",
+          "雙方宣布 MGM Collection with Marriott Bonvoy 正式推出，當時 16 個飯店及度假村據點已可透過萬豪渠道預訂。",
+          5
+        ],
+        [
           "目前",
           "Marriott 官方 FAQ 列 Bellagio 為 Luxury Collection，ARIA 為 Autograph Collection，Park MGM 為 Tribute Portfolio，也明確說明雙方並未互相收購。",
           4
@@ -1716,6 +1761,10 @@
         [
           "萬豪 MGM Collection 官方 FAQ",
           "https://www.marriott.com/brands/mgm-collection/faqs.mi"
+        ],
+        [
+          "MGM／萬豪 2024 年 3 月正式推出公告",
+          "https://newsroom.mgmresorts.com/2024-03-06-Its-Showtime-MGM-Collection-with-Marriott-Bonvoy-Debuts-in-Grand-Style"
         ]
       ],
       "narrative": [
@@ -1726,11 +1775,12 @@
           ]
         ],
         [
-          "十年後，MGM 宣布與萬豪簽署獨家長期策略授權，原凱悅合作於 2023 年 9 月結束。從那時起，Bellagio、ARIA 等館逐步以萬豪的 Luxury Collection 或 Autograph Collection 等身份接入其會員網路。公開資料沒有交代所有轉換談判，不能假設雙方鬧翻；萬豪 FAQ 也特別指出，雙方沒有互相收購。",
+          "十年後，MGM 宣布與萬豪簽署獨家長期策略授權，原凱悅合作於 2023 年 9 月結束。2024 年 3 月雙方宣布 MGM Collection 正式推出；Bellagio、ARIA 等館透過不同品牌合作接入萬豪會員網路。公開資料沒有交代所有轉換談判，不能假設雙方鬧翻；萬豪 FAQ 也特別指出，雙方沒有互相收購。",
           [
             2,
             3,
-            4
+            4,
+            5
           ]
         ]
       ]
@@ -1797,7 +1847,10 @@
         [
           "1992",
           "Zecha 與 Hans R. Jenni 共同創立 GHM；旗下 The Chedi 等品牌逐步拓展。",
-          3
+          [
+            3,
+            6
+          ]
         ],
         [
           "之後／2025",
@@ -1829,6 +1882,10 @@
         [
           "Chedi Hospitality 2025 轉型公告",
           "https://chedihospitality.com/a-new-era-ghm-reveals-the-evolution-of-the-groupunder-the-leadership-of-ceo-stephan-schupbach/"
+        ],
+        [
+          "GHM 30 週年官方公告",
+          "https://www.ghmhotels.com/en/news/ghm-celebrates-three-decades-of-a-style-to-remember/"
         ]
       ],
       "narrative": [
@@ -1898,7 +1955,7 @@
         ],
         [
           "1957.01",
-          "Twin Bridges Motor Hotel 在維吉尼亞州 Arlington 開業，365 間客房；Bill Marriott 回憶成本約 300 萬美元。官方沿革與 2008 年演講為 1957，早期另一訪談口述 1956，採官方開業日期。",
+          "Twin Bridges Motor Hotel 在維吉尼亞州 Arlington 開業。現行萬豪官方沿革列 370 間；Bill Marriott 於 2008 年回憶 365 間、成本約 300 萬美元。開業年採官方與該次演講一致的 1957 年，另有早期訪談口述 1956 年。",
           [
             1,
             4,
@@ -1960,7 +2017,7 @@
           ]
         ],
         [
-          "1950 年代美國開車旅行逐漸盛行。第二代 Bill Marriott 在訪談中回憶，父親觀察到人們更需要靠近公路、方便停車的住宿，而不一定要進市中心住飯店。於是家族投入約 300 萬美元，興建 365 間客房的 Twin Bridges Motor Hotel，於 1957 年開業。對向來保守的創辦人而言，這筆投資與借款是很大的冒險。",
+          "1950 年代美國開車旅行逐漸盛行。第二代 Bill Marriott 在訪談中回憶，父親觀察到人們更需要靠近公路、方便停車的住宿，而不一定要進市中心住飯店。家族投資興建 Twin Bridges Motor Hotel，於 1957 年開業。Bill 於 2008 年回憶約花費 300 萬美元、365 間客房；現行官方沿革則列 370 間，房數保留兩種記載。對向來保守的創辦人而言，這筆投資與借款是很大的冒險。",
           [
             1,
             4,
@@ -2103,7 +2160,7 @@
       "sources": [
         [
           "Isadore Sharp 官方履歷",
-          "https://press.fourseasons.com/corporate-bios/isadore-sharp.html"
+          "https://www.fourseasons.com/about_four_seasons/corporate_bios/isadore_sharp/"
         ],
         [
           "四季 1960 年代官方沿革",
@@ -2491,7 +2548,7 @@
           3
         ]
       ],
-      "takeaway": "James Hilton 是小說作者，不是 Conrad Hilton 家族或希爾頓酒店創辦人；同姓不能作為集團的關係證明。",
+      "takeaway": "James Hilton 是小說作者，並非希爾頓創辦人 Conrad Hilton；兩人同姓不足以證明家族或品牌關聯。",
       "sources": [
         [
           "香格里拉官方品牌手冊（第 2 頁）",
@@ -2526,8 +2583,8 @@
     {
       "id": "raffles-singapore-sling",
       "kind": "經典服務",
-      "title": "新加坡司令，為什麼誕生在萊佛士的酒吧？",
-      "summary": "一杯粉紅色調酒的故事，與 20 世紀初的飲酒文化息息相關。",
+      "title": "新加坡司令的傳說：萊佛士、Long Bar 與毛姆",
+      "summary": "一杯粉紅調酒的飯店傳說、早期酒單與文學故事，哪些有史料支持？",
       "groups": [
         [
           "LHI-GRP-00001",
@@ -2537,13 +2594,13 @@
       "relations": [
         [
           "Raffles Singapore",
-          "Long Bar",
-          "調酒師 Ngiam Tong Boon"
+          "飯店傳統記載的 1915 年調酒師",
+          "Ngiam Tong Boon"
         ],
         [
-          "舊時社會飲酒習俗",
-          "1915 經典調酒的靈感",
-          "Singapore Sling"
+          "Singapore Sling",
+          "飯店的經典調酒",
+          "今日 Long Bar"
         ],
         [
           "Raffles Singapore",
@@ -2553,25 +2610,33 @@
       ],
       "facts": [
         [
+          "1903–1913",
+          "早期報刊與酒單已記載粉紅色 sling、Singapore Gin Sling 及相關配方；不能據此認定今日萊佛士版配方當時已確立。",
+          4
+        ],
+        [
           "1915",
-          "依萊佛士與新加坡國家圖書館的記錄，海南裔調酒師 Ngiam Tong Boon 於 Long Bar 創作 Singapore Sling。在當時女性公開飲酒受到社會規範限制，粉紅色的飲品外觀有如果汁。",
+          "萊佛士的代表性起源故事將粉紅調酒歸功於館內調酒師 Ngiam Tong Boon，外觀像果汁以配合當時女性公開飲酒所受限制。",
           [
             1,
             2
           ]
         ],
         [
-          "2015",
-          "萊佛士官方紀念 Singapore Sling 百年，推出紀念活動。",
+          "1960 年代／1991",
+          "飯店官方史料說明後來名為 Long Bar 的酒吧設於舞廳區，1991 年移至 Arcade；並非 1915 年同一個實體酒吧。",
           1
         ],
         [
-          "傳承",
-          "萊佛士自己的歷史文章也說明，今日版本與早期配方並不完全相同。",
-          3
+          "2015",
+          "飯店舉行新加坡司令百年紀念；現在的版本與早期配方不完全相同。",
+          [
+            1,
+            3
+          ]
         ]
       ],
-      "takeaway": "1915 年是飯店及新加坡國家圖書館所記載的傳統起源；今日喝到的配方並非可證實完全還原 1915 年的版本。",
+      "takeaway": "1915 年屬於飯店傳統起源敘事，較早的酒類史料已有類似飲品。Long Bar、毛姆與《月亮與六便士》的經歷，不應混同成同一段史實。",
       "sources": [
         [
           "新加坡萊佛士官方沿革",
@@ -2584,21 +2649,57 @@
         [
           "Raffles 官方 Singapore Sling 故事",
           "https://www.raffles.com/magazine/singapore/How-the-Singapore-Sling-conquered-the-world-"
+        ],
+        [
+          "Oxford Companion：Singapore Sling 早期史料",
+          "https://www.spiritsanddistilling.com/dictionary/acref-9780199311132-e-419"
+        ],
+        [
+          "新加坡國家圖書館：毛姆在新加坡的旅行",
+          "https://biblioasia.nlb.gov.sg/all-sections/vol-20-issue-4-jan-mar-2025-william-somerset-maugham-secrets/"
+        ],
+        [
+          "《月亮與六便士》英文原文",
+          "https://www.gutenberg.org/files/222/222-h/222-h.htm"
+        ],
+        [
+          "萊佛士 Writers Bar 官方介紹",
+          "https://www.raffles.com/singapore/dining/writers-bar/"
+        ],
+        [
+          "毛姆《信》英文原文",
+          "https://quizlit.org/the-letter-by-w-somerset-maugham"
+        ],
+        [
+          "Morgan Library：1919 年《月亮與六便士》初版",
+          "https://www.themorgan.org/printed-books/85276"
         ]
       ],
       "narrative": [
         [
-          "萊佛士的 Long Bar 在早期新加坡是社交場所，但當時女性公開飲酒受到社會習俗限制。依飯店及新加坡國家圖書館的傳統記載，海南裔調酒師 Ngiam Tong Boon 在 1915 年做出一杯粉紅色、外觀像果汁的含酒精調酒，讓女性也能較自在地在公開場所點用。",
+          "萊佛士流傳的代表故事，是調酒師 Ngiam Tong Boon 在 1915 年調製粉紅色、看似果汁的含酒精飲品，回應當時女性公開飲酒所受限制。不過，酒類史料在 1903 年至 1913 年已留下類似 sling 的記錄，因此不能將飯店版本直接認定為新加坡第一杯 sling。",
           [
             1,
-            2
+            2,
+            4
           ]
         ],
         [
-          "這杯 Singapore Sling 後來成為當地飲食文化的代表，萊佛士在 2015 年舉行百年紀念。即使各地酒吧如今都能調製它，Long Bar 仍因那段在地社交文化故事而特別有意義。飯店官方也承認今日版本與早期配方並不完全一致，因此真正傳承的是故事及飲酒文化，而不一定是原封不動的配方。",
+          "今天旅客在 Long Bar 喝到這杯酒，酒吧本身的歷史卻較晚。飯店官方記載，名為 Long Bar 的吧檯在 1960 年代位於舞廳區，1991 年才移至 Arcade。2015 年飯店紀念新加坡司令百年，而配方歷經變化，不能宣稱原汁原味保留 1915 年版本。",
           [
             1,
             3
+          ]
+        ],
+        [
+          "毛姆與萊佛士也有文學淵源，但與新加坡司令的創作是不同故事。飯店文章記載毛姆偏愛的是 Gin Pahit；他的短篇《信》則寫到另一款 Million Dollar Cocktail，並未指明在萊佛士飲用。《月亮與六便士》1919 年出版，英文原文沒有提到 Singapore Sling 或 Raffles；新加坡國家圖書館記載他 1921 年的到訪。沒有證據顯示毛姆創作新加坡司令，或在該飯店寫成這部小說。",
+          [
+            3,
+            5,
+            6,
+            7,
+            8,
+            9
           ]
         ]
       ]
@@ -3222,7 +3323,8 @@
           "Coroin 財報記載公司股本由 Séléné 收購；其最終控制方為 Constellation Hotels Holding。",
           [
             2,
-            3
+            3,
+            5
           ]
         ]
       ],
@@ -3243,6 +3345,10 @@
         [
           "Maybourne 官網",
           "https://www.maybourne.com/en/about-us"
+        ],
+        [
+          "Maybourne 2015 法定財報（2015 年 4 月收購）",
+          "https://find-and-update.company-information.service.gov.uk/company/03669284/filing-history/MzEzNjQzODMyM2FkaXF6a2N4/document#page=23"
         ]
       ],
       "narrative": [
@@ -4206,7 +4312,7 @@
     {
       "id": "lotte-bando-seoul",
       "kind": "品牌身世",
-      "title": "從半島飯店到樂天酒店：首爾地標如何改變？",
+      "title": "從舊 Bando（반도）飯店到樂天酒店：首爾地標如何改變？",
       "summary": "老牌商業酒店在競爭及設施老化下被重建，韓國樂天由食品跨入大型旅遊事業。",
       "groups": [
         [
@@ -4223,7 +4329,7 @@
         [
           "樂天",
           "1973–1974 進軍旅宿及取得地產",
-          "半島飯店原址等"
+          "舊 Bando 飯店原址等"
         ],
         [
           "樂天酒店首爾",
@@ -4605,7 +4711,7 @@
       "sources": [
         [
           "香港總商會創辦人訪談",
-          "https://www1.chamber.org.hk/en/membership/profile_detail.aspx?profile_id=40"
+          "https://www.chamber.org.hk/en/member-profile-detail/40"
         ],
         [
           "香港科技大學商學院家族傳承案例",
@@ -5526,10 +5632,11 @@
         ],
         [
           "2007",
-          "集團與地方社區達成土地歸還及保育用途合作。",
+          "官方沿革及 2025 年報告記載 2007 年簽訂土地歸還與保育合作，另 2021 年報告時間軸列 2005 年土地歸還，日期口徑不一致。",
           [
             1,
-            3
+            3,
+            5
           ]
         ],
         [
@@ -5541,7 +5648,7 @@
           ]
         ]
       ],
-      "takeaway": "官方報告對社區土地公頃數有 9,085 與 9,032 兩種表述，故不固定面積；不將品牌自述等同獨立成效證明。",
+      "takeaway": "官方報告對土地移轉年份與公頃數（9,085／9,032）有不同記載，故保留時間差異，不固定面積；不將品牌自述等同獨立成效證明。",
       "sources": [
         [
           "&Beyond 官方歷史",
@@ -5558,6 +5665,10 @@
         [
           "&Beyond 官方理念與命名",
           "https://www.andbeyond.com/our-dream/"
+        ],
+        [
+          "&Beyond 2021 Phinda 影響報告時間軸（第 11 頁）",
+          "https://www.andbeyond.com/wp-content/uploads/sites/5/Phinda-Impact-Review_October2021_LR.pdf#page=11"
         ]
       ],
       "narrative": [
@@ -5570,10 +5681,11 @@
           ]
         ],
         [
-          "另一個轉折在 2007 年：集團與 Makhasa、Mnqobokazi 社區達成土地歸還合作，社區同意土地仍用於保育。2019 年，包含相關土地與保育區的 Munywana Conservancy 獲法定保護區認定。度假村不是故事中的唯一主角，如何讓土地、地方居民與旅遊維繫關係，才是這個案例的核心。",
+          "另一個轉折是土地回歸：依集團官方沿革，2007 年與 Makhasa、Mnqobokazi 社區簽訂合作（2021 年報告另列 2005 年土地歸還），社區同意土地仍用於保育。2019 年，包含相關土地與保育區的 Munywana Conservancy 獲法定保護區認定。度假村不是故事中的唯一主角，如何讓土地、地方居民與旅遊維繫關係，才是這個案例的核心。",
           [
             1,
-            3
+            3,
+            5
           ]
         ]
       ]
@@ -5703,7 +5815,8 @@
           "收購 Hoteles Meliá 的 22 間飯店。",
           [
             1,
-            2
+            2,
+            3
           ]
         ],
         [
@@ -5721,6 +5834,10 @@
         [
           "Meliá 官方證券登記文件",
           "https://www.meliahotelsinternational.com/es/shareholdersAndInvestors/Documents/OPVS/BonosSimples/Documento%20de%20Registro%20de%20la%20Sociedad.pdf#page=17"
+        ],
+        [
+          "Meliá 2011 年永續報告（企業沿革正文）",
+          "https://www.meliahotelsinternational.com/en/shareholdersAndInvestors/AnnualReportDocs/2010/Sustainability%20Report%202011.pdf#page=95"
         ]
       ],
       "narrative": [
@@ -6433,8 +6550,11 @@
       "facts": [
         [
           "1976",
-          "潘思銳等人籌備興建國際觀光旅館。",
-          1
+          "潘孝銳等人設立公司，籌建國際觀光旅館；集團歷史簡介另追溯到 1973 年的籌設構想。",
+          [
+            1,
+            4
+          ]
         ],
         [
           "1990",
@@ -6443,18 +6563,18 @@
         ],
         [
           "2009",
-          "宜蘭晶英及捷絲旅加入營運規劃。",
+          "宜蘭晶英與捷絲旅西門館等自有品牌據點開業。",
           [
-            1,
-            3
+            3,
+            4
           ]
         ]
       ],
       "takeaway": "1976 是公司籌備歷史，1990 是集團官方品牌起點；SILKS 自有品牌的發展與 Regent 全球商標權交易是兩件事。",
       "sources": [
         [
-          "晶華 2021 永續報告（公司沿革）",
-          "https://digital.silkshotelgroup.com/Downloads/GroupWeb/Report/2021%E5%B9%B4%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8s.pdf#page=5"
+          "晶華官方歷史簡介（第 2 頁）",
+          "https://www.silkshotelgroup.com/pdf/2ddc7c_e52f0168802f4b6bacd79bc70b3ae950.pdf#page=2"
         ],
         [
           "晶華官方品牌故事",
@@ -6463,6 +6583,10 @@
         [
           "晶華 2008 年報股東報告",
           "https://www.silkshotelgroup.com/backstage/upload/report/20190110-d428a69bd0e6841b31106c2c5fe1d334.pdf#page=6"
+        ],
+        [
+          "晶華 2014 年報（公司沿革及 2009 年開幕記錄）",
+          "https://www.silkshotelgroup.com/backstage/upload/report/20181127-dbe6df705e7145668d935a6f9f8f8a68.pdf#page=4"
         ]
       ],
       "narrative": [
@@ -6474,11 +6598,12 @@
           ]
         ],
         [
-          "2008 年度股東報告已透露，集團希望在經營現有飯店之外，繼續發展自有品牌；2009 年規劃加入宜蘭晶英和捷絲旅等住宿選擇。晶英強調文化與精緻旅宿，捷絲旅則面向便利、舒適的住宿需求，後來又有晶泉丰旅。這與收購或授權 Regent 的歷史是兩條不同發展路線：一邊運用國際品牌，一邊建立自己的品牌識別。",
+          "2008 年度股東報告已透露，集團希望在經營現有飯店之外，繼續發展自有品牌；2009 年，宜蘭晶英及捷絲旅西門館等自有品牌據點正式開業。晶英強調文化與精緻旅宿，捷絲旅則面向便利、舒適的住宿需求，後來又有晶泉丰旅。這與收購或授權 Regent 的歷史是兩條不同發展路線：一邊運用國際品牌，一邊建立自己的品牌識別。",
           [
             1,
             2,
-            3
+            3,
+            4
           ]
         ]
       ]
@@ -6513,9 +6638,9 @@
       ],
       "facts": [
         [
-          "1703",
-          "梶井宮門建成。",
-          1
+          "1703／1935",
+          "梶井宮門原建於京都河原町今出川附近，1935 年移至三井總領家北家宅邸。",
+          3
         ],
         [
           "2019",
@@ -6550,10 +6675,11 @@
       ],
       "narrative": [
         [
-          "京都二條城旁曾有三井總領家北家的宅邸，這片土地與三井家有超過 250 年的淵源。三井不動產規劃自家奢華飯店時，並未把這段歷史當成無關的過去，而是把原有的園林遺構與建築元素保留。入口所見的梶井宮門更是在 1703 年建成。",
+          "京都二條城旁曾有三井總領家北家的宅邸，這片土地與三井家有超過 250 年的淵源。三井不動產規劃自家奢華飯店時，並未把這段歷史當成無關的過去，而是把原有的園林遺構與建築元素保留。入口所見的梶井宮門原建於 1703 年，1935 年從河原町今出川附近移到三井宅邸，並非自 1703 年起便位於此地。",
           [
             1,
-            2
+            2,
+            3
           ]
         ],
         [
