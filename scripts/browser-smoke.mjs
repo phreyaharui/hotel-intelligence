@@ -2,7 +2,7 @@ import {chromium,webkit} from 'playwright';
 import assert from 'node:assert/strict';
 import {mkdirSync,readFileSync} from 'node:fs';
 const base=process.argv.includes('--local')?'http://127.0.0.1:8765/':'https://phreyaharui.github.io/hotel-intelligence/';
-const regions=['taiwan','japan','korea','asia','europe','mea','americas','oceania'];
+const regions=['taiwan','japan','korea','china','asia','europe','mea','americas','oceania'];
 const histories=JSON.parse(readFileSync('data/hotel-history.json','utf8'));
 const data=regions.flatMap(k=>JSON.parse(readFileSync('data/'+k+'.json','utf8'))).filter(h=>!h.outOfScope);
 const brandData=JSON.parse(readFileSync('data/brands.json','utf8'));
@@ -54,6 +54,27 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await page.locator('#resetFilters').click();await expectIdle();
    await showFilters();await page.locator('#official').check();
    await expectCount(data.filter(h=>h.official).length);
+ });
+ await check('China region independent from other Asia',async()=>{
+   const mainland=data.filter(h=>h.row[1]==='中國大陸');
+   const other=JSON.parse(readFileSync('data/asia.json','utf8')).filter(h=>!h.outOfScope);
+   await page.locator('#resetFilters').click();await expectIdle();
+   await region.selectOption('china');await expectCount(mainland.length);
+   assert.equal(await region.locator('option:checked').textContent(),'中國');
+   await showFilters();
+   assert.deepEqual(await page.locator('#country option').evaluateAll(opts=>opts.map(o=>o.value)),['','中國大陸']);
+   await page.locator('#country').selectOption('中國大陸');
+   await expectCount(mainland.length);
+   assert.equal(new URL(page.url()).searchParams.get('region'),'china');
+   await region.selectOption('asia');await expectCount(other.length);
+   assert(!(await page.locator('#country option').evaluateAll(opts=>opts.map(o=>o.value))).includes('中國大陸'));
+   assert((await page.locator('#country option').evaluateAll(opts=>opts.map(o=>o.value))).includes('香港'));
+   await page.goto(base+'?region=asia&country='+encodeURIComponent('中國大陸'),{waitUntil:'domcontentloaded'});
+   await expectCount(mainland.length);assert.equal(await region.inputValue(),'china');
+   await page.goto(base+'?region=booking&area=asia&country='+encodeURIComponent('中國大陸'),{waitUntil:'domcontentloaded'});
+   await expectCount(mainland.filter(h=>h.row[4]==='2027').length);
+   assert.equal(await region.inputValue(),'china');
+   await overflow();await page.locator('#resetFilters').click();await expectIdle();
  });
  await check('idle view, explicit selections and clear',async()=>{
    await page.locator('#resetFilters').click();
@@ -1330,7 +1351,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    }
    await page.locator('#resetFilters').click();
    const areaSearch={europe:'Brach Roma',mea:'Mokolwane Plains',americas:'The Knox',oceania:'Bullo River Station'};
-   for(const area of ['asia','europe','mea','americas','oceania']){
+   for(const area of ['china','asia','europe','mea','americas','oceania']){
      const expected=JSON.parse(readFileSync('data/'+area+'.json','utf8')).filter(o=>!o.outOfScope&&o.row[4]==='2027');
      assert(expected.length>0&&expected.every(o=>o.booking?.checked&&o.booking?.url));
      await page.goto(base+'?region=booking&area='+area,{waitUntil:'domcontentloaded'});

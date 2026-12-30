@@ -70,3 +70,6 @@ Record the date and URLs in `ownerReview.checked` and `ownerReview.sources`. Rec
 - Retain 翻修重開 for a renovation reopening under the existing brand. Do not infer a new build from a missing former name.
 
 See the [17 December ownership review](audit/2026-12-17/owner-review.md) for case evidence.
+
+### 開幕地區分類
+中國大陸館別獨立列為「中國」（data/china.json）；台灣、日本、韓國維持現行獨立分類。香港與澳門若有收錄資料，仍依原市場欄位歸入其他亞洲；不變更各館國家／市場、行政區、來源或歷史。

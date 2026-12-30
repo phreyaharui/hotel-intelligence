@@ -1,0 +1,336 @@
+{
+  "0e99a2fc9cb575f0": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "單館列春季開幕，品牌公告確已受理訂房。8 月以前房價仍須另查。",
+    "sources": [
+      "https://www.mandarinoriental.com/en/hangzhou/wulin",
+      "https://www.sina.cn/news/detail/5367097606802476.html"
+    ],
+    "hash": "e0f5d025e18d294beeec54988436fcd5c74bdc53fea816cf9050bf6f40e26ca6"
+  },
+  "0d255d3082c5cba8": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "蘇州館官網仍列 2027 年，未確認可售房晚。",
+    "sources": [
+      "https://press.mandarinoriental.com/mo-suzhou",
+      "https://www.mandarinoriental.com/en/suzhou/jinji-lake"
+    ],
+    "hash": "2e487a69da1dd1cc899cfb919212afb75a554b9f83c04ab7dc11f833f3683663"
+  },
+  "f11efd9148c4a539": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "IHG 公告春季、317 間。三亞官網名錄仍標為即將開業。",
+    "sources": [
+      "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-prepares-for-a-landmark-year-of-regent-and-six-senses-openings",
+      "https://www.ihg.com/zh-cn/sanya-mainland-china"
+    ],
+    "hash": "2f7c5e05e1233727e40c7ab737919276fecd4792b108ebe985570b2051328d1c"
+  },
+  "2d5258aa96a1833c": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "飯店與集團開幕清單列 2027 年。媒體資料庫另有 2028 年的紀錄，待確認。",
+    "sources": [
+      "https://www.anantara.com/en/thousand-island-lake",
+      "https://www.minorhotels.com/en/upcoming-openings"
+    ],
+    "hash": "2d0eb63e6212ec53c12cb82ab977c5ad7b2e73b58d71503807ac3b2196d04378"
+  },
+  "1fd73b3b99bf1c86": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "單館及集團開幕清單列 2027 年。媒體資料庫另有 2028 年的紀錄，待確認。",
+    "sources": [
+      "https://www.anantara.com/en/clear-water-bay-sanya",
+      "https://www.minorhotels.com/en/upcoming-openings"
+    ],
+    "hash": "e9da7bb50f7de53f7b733251f0ddaffa74c303046c953b69128a5181f8183731"
+  },
+  "d566d658cdebee05": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "太古酒店新館頁列深圳灣 2027 年，尚待可訂日期。",
+    "sources": [
+      "https://www.upperhouse.com/en/our-new-houses/"
+    ],
+    "hash": "bc3df55843256b71252924b869fab26fa6e7457817299073963f8f163a27fb07"
+  },
+  "f137b1ab0f4d7538": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "雅高公布年中、125 間，未見可訂房晚。",
+    "sources": [
+      "https://press.accor.com/the-world-awaits-accor-unveils-some-of-its-most-notable-2027-hotel-openings/?lang=eng"
+    ],
+    "hash": "2df7bc0692c6e88afa4d709d449bbd8635e83bcda072c8b974f80de862365802"
+  },
+  "62f686186df0ef5e": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "TUI 確認 2027 年拉薩首館計畫，未見首個可訂房晚。",
+    "sources": [
+      "https://www.tuigroup.com/en/newsroom/news/from-balis-beaches-to-the-himalayas-tui-hotels-resorts-signs-five-new-hotels-across-asia"
+    ],
+    "hash": "39047fe7f4cde697a574b642484b2912d2f277c3ba7ccf8b04e0cb1a57739ab2"
+  },
+  "4861ee3ce8c7e137": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "飯店向《時代財經》確認業主仍為世茂集團。2027 年 1 月起由希爾頓接手營運；希爾頓官網明示為加入 Hilton Honors 的獨立飯店，康萊德正式掛牌仍待確認。",
+    "sources": [
+      "https://www.hilton.com/en/hotels/shacaci-shanghai-sheshan-quarry-hotel/"
+    ],
+    "hash": "39b7f6854b8f114a0281829fcd94c346a7645e533a5364222135caa1add4d38a"
+  },
+  "8e5c4997199a92c5": {
+    "state": "issue",
+    "lastDone": "2026-12-22",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "四季新開幕清單以 2028 年為目標。2023 年原公告為 2027 年，規劃淮海中路 44 層建物內 160 間客房與套房。",
+    "sources": [
+      "https://press.fourseasons.com/content/fourseasons_pressroom/printView.html?pageToPrint=%2Fcontent%2Ffourseasons_pressroom%2Fen%2Fnews%2Fcorporate%2F2023%2Fnew_four_seasons_in__221060065"
+    ],
+    "hash": "d5bd1c2a74a1dd0d21f88d1c6295029fbc5b93f16795cf98be6bb8d2ca840eeb"
+  },
+  "f18f4aadc76a2eb5": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "早期公告的 2026 年未有新迎賓資訊佐證。",
+    "sources": [
+      "https://press.fourseasons.com/news-releases/2022/new-four-seasons-in-xian/"
+    ],
+    "hash": "53872ba9ef35e69ea31b0de6a9a657017a416b5cddcb9dee117c52af57b7b47f"
+  },
+  "0f66adcc3ee79881": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "品牌列 267 間，未確認開幕年份。",
+    "sources": [
+      "https://press.mandarinoriental.com/mandarin-oriental-increases-footprint-in-china-with-a-luxury-hotel-in-new-business-district-of-chengdu/?lang=eng"
+    ],
+    "hash": "6d563eb734e3f857ccd316fd4ce9a4ddce853adcb980d6c5bff8e43a02c46f97"
+  },
+  "de1eb7d43131df50": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "品牌列三亞館 2029 年開幕。",
+    "sources": [
+      "https://patinahotels.com/destinations"
+    ],
+    "hash": "9c001c94303b2cf16671dbd89fa8b3f813668d3947c19f7419a427b5978b7317"
+  },
+  "7e5ed9fd36bded18": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "原計畫指向 2028 年，現行開幕年待確認。",
+    "sources": [
+      "https://www.rosewoodhotels.com/en/shanghai",
+      "https://www.rosewoodhotels.com/content/dam/rosewoodhotels/brand/en/document/250107_RHR_Factsheet%20EN%20%281%29.pdf#page=4"
+    ],
+    "hash": "9904483ace1f8eefb89c40324cf113d43d46ba71828ec6fa0460501211b783a1"
+  },
+  "9bd090e2cdf27ea4": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "嘉佩樂目前列深圳館 2029 年。",
+    "sources": [
+      "https://capellahotels.com/en"
+    ],
+    "hash": "96f1c14e0044331f403f5e97993fb814e5025a53e7e20cac284c09aa01cd223a"
+  },
+  "ec3451a9c0dc4510": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "萬豪 2024 年簽約公告以 2026 年為目標，仍待新日期。",
+    "sources": [
+      "https://www.prnasia.com/story/469646-1.shtml"
+    ],
+    "hash": "c6510158cd1d62d9379f9456d1b6a3d04e8b7d1b7c91156e01371fcd3b489e91"
+  },
+  "46fc3eed297b0b87": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "朗廷名錄預告廈門海上世界，迎賓年未定。",
+    "sources": [
+      "https://www.langhamhotels.com/en/hotels/destination-listing/"
+    ],
+    "hash": "3789e27c896a4d8431effce93393846bffcf0981ab62a942a4c45a420a1fa095"
+  },
+  "738c703bd84ba655": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "朗廷名錄預告南京，迎賓年未定。",
+    "sources": [
+      "https://www.langhamhotels.com/en/hotels/destination-listing/"
+    ],
+    "hash": "f4085ec8bd4c9a64a3617bebf94adb343c60973b79d071dabc70691761df69ce"
+  },
+  "15a6a79241980ec3": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "朗廷名錄預告佛山，迎賓年未定。",
+    "sources": [
+      "https://www.langhamhotels.com/en/hotels/destination-listing/"
+    ],
+    "hash": "da782e17583140d599d8b2c0fafea6dd5ec36a94c841b2dbbdafcd0570fbb57b"
+  },
+  "5db1173196429fec": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "瑰麗單館介紹規劃 185 間客房及 15 間套房，位於複合大樓第 43 至 56 層。舊版網站 2024 年已過，未見可靠更新開幕日。",
+    "sources": [
+      "https://m.rosewoodhotels.com/en/ningbo"
+    ],
+    "hash": "ef2200dbb6e0e059dab71feddf0ab79d5013a4bf1f09ed0b0c02666d0f51bf4f"
+  },
+  "8b713668120d40ee": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "品牌預計西安館於 2028 年開幕。",
+    "sources": [
+      "https://www.upperhouse.com/en/our-new-houses/"
+    ],
+    "hash": "d8d25e58f34f9c5121b8f23bd5d9ee6f96f49529c00d705d000d4d904e45b058"
+  },
+  "65b961d56ea9fbd3": {
+    "state": "issue",
+    "lastDone": "2026-12-22",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "洲際酒店集團與新希望地產簽約，預計 2029 年第 3 季開幕，位於成都錦江區 233 公尺地標大樓第 39 至 48 層，規劃 180 間客房與套房。",
+    "sources": [
+      "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-expands-its-upper-luxury-presence-in-greater-china-with-the-signing-of-regent-chengdu"
+    ],
+    "hash": "b251134a1bb607df59337796b1089134c0c96c2d9d382934c9803f2e20c1386c"
+  },
+  "8b988a3c8bcb89ce": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "2022 年簽約時預估 2028 年，未取得近期單館日期。",
+    "sources": [
+      "https://www.ihgplc.com/en/news-and-media/news-releases/2022/ihg-partners-with-szba-ucd-to-bring-luxury-hotel-brand-regent-to-shenzhen-bay-area"
+    ],
+    "hash": "981b86e82c3267441e9c082c11b0ff69f87d7985fde55365f5d682bfd1aaa7c6"
+  },
+  "cd84d52b7a2310e5": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "杭州瑰麗規劃 140 間，開幕年待定。",
+    "sources": [
+      "https://www.rosewoodhotels.com/en/hangzhou"
+    ],
+    "hash": "e7a2f8eee4da0f520318ab185e8299da5c48095231afdeb454344dba9556495a"
+  },
+  "14f9b1f0bde24a5f": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "朗廷預告濟南館，未列迎賓年份。",
+    "sources": [
+      "https://www.langhamhotels.com/en/hotels/destination-listing/"
+    ],
+    "hash": "c73065c757c064178bdee07ef3a01e961a81e9e284244a239b96308dd47472cc"
+  },
+  "3998e7042a6f97df": {
+    "state": "issue",
+    "date": "2026-12-22",
+    "due": "2027-01-04",
+    "note": "朗廷預告寧波館，未列迎賓年份。",
+    "sources": [
+      "https://www.langhamhotels.com/en/hotels/destination-listing/"
+    ],
+    "hash": "a4705458647bba9abb998e7c9eb416e6bbac46885861412a48bb394ab3edcd7f"
+  },
+  "5a2fe902fa94440b": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "集團公告北外灘館 2028 年第 1 季，約 100 間。",
+    "sources": [
+      "https://www.luxresorts.com/about-us"
+    ],
+    "hash": "298934273901f4276e8b7f6e95bf3cd89925ab2f2e10cbba21c57cd6b59f3cde"
+  },
+  "62c4cd080da50ba2": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "集團將韶關列入 2028 年開幕計畫。",
+    "sources": [
+      "https://www.luxresorts.com/about-us"
+    ],
+    "hash": "63e2c65d3acab65ab39f63387e9bed1efc2a2b61a4e12204903f763111eaa894"
+  },
+  "14db4b9d62c8604c": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "集團將廣州列入 2028 年開幕計畫。",
+    "sources": [
+      "https://www.luxresorts.com/about-us"
+    ],
+    "hash": "b3ad0118de9782fe90b1cc68142086af8eda50a3f8480c8203be4106e051362f"
+  },
+  "0f88b2dda09b7cfb": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "集團將天台山列入 2028 年開幕計畫。",
+    "sources": [
+      "https://www.luxresorts.com/about-us"
+    ],
+    "hash": "1f9c14d147dc094341b4bbd42a9d89126bd41af7822ad74740ddbdd4851ec4ff"
+  },
+  "ce775b7400185bbc": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "索菲特傳奇名錄列無錫 2028 年、67 間。",
+    "sources": [
+      "https://assets.group.accor.com/yrj0orc8tx24/2jHqLiFwwLrtkawBl5FNpm/879eb960b3b929179547fdc4a46f1284/Sofitel_Development_Brochure.pdf#page=15"
+    ],
+    "hash": "dd747b431dd09c1f0cb45b70599a38cb582dfc24b48460caec797e6126c77273"
+  },
+  "1ff89e73b4e3b71a": {
+    "state": "done",
+    "date": "2026-12-22",
+    "note": "開發及旅遊媒體資訊指向 2030 年，館名暫定。",
+    "sources": [
+      "https://www.gzw.sh.gov.cn/shgzw_zxzx_gqdt/20260825/63cb9398308e4fcb874994e7acd7798e.html",
+      "https://www.hospitalitynet.org/announcement/41014973/marriott-international-signs-agreement-to-introduce-ritz-carlton-reserve-to-shanghai-marking-the-brands-first-urban-concept"
+    ],
+    "hash": "420154a2b71bd9d807df34cc66d216ca15b79eb3dcf68fb84faeab6cafa3c291"
+  },
+  "b04a67d71715e801": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "Minor Hotels 與 Chongqing Yuanchu Culture Tourism Group 合作翻修 2013 年已開幕的 Chongqing Beibei Resort，預計 2028 年第 1 季重開，96 間套房及別墅。前後業主權利關係尚待獨立確認。",
+    "sources": [
+      "https://media.minorhotels.com/en-GLO/275188-minor-hotels-expands-china-presence-with-the-announcement-of-anantara-chongqing-beibei-resort/"
+    ],
+    "hash": "acd3b8b24f721b04f00e3329851ee04c5d54c17f07988b127439e7518daf1b2b"
+  },
+  "97186a1b4afaf6ab": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-05",
+    "note": "安納塔拉現行館頁列 2027 年與 111 間客房，Minor Hotels 2026 年 11 月群組開幕公告列第二季及 113 間客房套房；房數差異暫保留。",
+    "sources": [
+      "https://www.anantara.com/en/xiling-snow-mountain-chengdu"
+    ],
+    "hash": "c01ac33ed8996de9ebaf017b34567cca60a9deaed737aab8e390f61f8e38bc2e"
+  }
+}

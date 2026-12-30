@@ -30,27 +30,6 @@
     ],
     "hash": "840d592f32018eef48c975ef34ef99d42f14a5230f0f367f3e7f53a5d24b8b65"
   },
-  "0e99a2fc9cb575f0": {
-    "state": "done",
-    "date": "2026-12-22",
-    "note": "單館列春季開幕，品牌公告確已受理訂房。8 月以前房價仍須另查。",
-    "sources": [
-      "https://www.mandarinoriental.com/en/hangzhou/wulin",
-      "https://www.sina.cn/news/detail/5367097606802476.html"
-    ],
-    "hash": "2ca5fdeab64b4d60e895a2a8130ce0d7839530326eb9c809d28a7f0d06a8d8b6"
-  },
-  "0d255d3082c5cba8": {
-    "state": "issue",
-    "date": "2026-12-22",
-    "due": "2027-01-04",
-    "note": "蘇州館官網仍列 2027 年，未確認可售房晚。",
-    "sources": [
-      "https://press.mandarinoriental.com/mo-suzhou",
-      "https://www.mandarinoriental.com/en/suzhou/jinji-lake"
-    ],
-    "hash": "2f7d3ae71b15b285bd0f23fed028f7e0bfdb91aa7b6423699455c2793d05b6b5"
-  },
   "f61d59dec22eb0f2": {
     "state": "issue",
     "date": "2026-12-22",
@@ -114,49 +93,6 @@
       "https://www.rosewoodhotels.com/en/ranfaru"
     ],
     "hash": "57b9cc198e4bf93f7c40b4ef4c389885cf9194cc87f932e61bac3c3fa17cee06"
-  },
-  "f11efd9148c4a539": {
-    "state": "issue",
-    "date": "2026-12-22",
-    "due": "2027-01-04",
-    "note": "IHG 公告春季、317 間。三亞官網名錄仍標為即將開業。",
-    "sources": [
-      "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-prepares-for-a-landmark-year-of-regent-and-six-senses-openings",
-      "https://www.ihg.com/zh-cn/sanya-mainland-china"
-    ],
-    "hash": "e0835111d3beecf58e739a5cd5deb82921a8e3499d7123ae144c3782bb07cc76"
-  },
-  "2d5258aa96a1833c": {
-    "state": "issue",
-    "date": "2026-12-22",
-    "due": "2027-01-04",
-    "note": "飯店與集團開幕清單列 2027 年。媒體資料庫另有 2028 年的紀錄，待確認。",
-    "sources": [
-      "https://www.anantara.com/en/thousand-island-lake",
-      "https://www.minorhotels.com/en/upcoming-openings"
-    ],
-    "hash": "da978e5bac1018191f5ae134da66d0421a817b885164845b4fef25192a24f42c"
-  },
-  "1fd73b3b99bf1c86": {
-    "state": "issue",
-    "date": "2026-12-22",
-    "due": "2027-01-04",
-    "note": "單館及集團開幕清單列 2027 年。媒體資料庫另有 2028 年的紀錄，待確認。",
-    "sources": [
-      "https://www.anantara.com/en/clear-water-bay-sanya",
-      "https://www.minorhotels.com/en/upcoming-openings"
-    ],
-    "hash": "e6687a61458eee762e4aa0bee8bacf9fbc76ba148a7bc6422507a94ec3879a7a"
-  },
-  "d566d658cdebee05": {
-    "state": "issue",
-    "date": "2026-12-22",
-    "due": "2027-01-04",
-    "note": "太古酒店新館頁列深圳灣 2027 年，尚待可訂日期。",
-    "sources": [
-      "https://www.upperhouse.com/en/our-new-houses/"
-    ],
-    "hash": "a4954516bc7d07e8354156e4815619cf316b2db5c0e62ef14915ad846e8ff5dd"
   },
   "17a3876d7546504b": {
     "state": "issue",
@@ -317,16 +253,6 @@
     ],
     "hash": "042dedc18b440f9696d9e37de0b500d5615d1583dc1573e55c8d08f21aa29199"
   },
-  "f137b1ab0f4d7538": {
-    "state": "issue",
-    "date": "2026-12-22",
-    "due": "2027-01-04",
-    "note": "雅高公布年中、125 間，未見可訂房晚。",
-    "sources": [
-      "https://press.accor.com/the-world-awaits-accor-unveils-some-of-its-most-notable-2027-hotel-openings/?lang=eng"
-    ],
-    "hash": "1a196f4c6cc78edea1cfd06660f5a454e85593c1f9983a3d3228e16743989a84"
-  },
   "6d6b67fa481e9a78": {
     "state": "issue",
     "date": "2026-12-22",
@@ -337,16 +263,6 @@
     ],
     "hash": "137909881fac865f8fc25f931c4040a089c00882ac66263c89dcbba85ef502b1"
   },
-  "62f686186df0ef5e": {
-    "state": "issue",
-    "date": "2026-12-22",
-    "due": "2027-01-04",
-    "note": "TUI 確認 2027 年拉薩首館計畫，未見首個可訂房晚。",
-    "sources": [
-      "https://www.tuigroup.com/en/newsroom/news/from-balis-beaches-to-the-himalayas-tui-hotels-resorts-signs-five-new-hotels-across-asia"
-    ],
-    "hash": "b941b66080a9392b3840fee027e61e7ec86adc95846e7cf80ada26728118d637"
-  },
   "fce48a183801d33f": {
     "state": "done",
     "date": "2026-12-24",
@@ -355,16 +271,6 @@
       "https://www.booking.com/hotel/id/six-senses-uluwatu.html"
     ],
     "hash": "efbf1104a16b7615b6b0537f97cff7b7822d4c8c7aa17f1569846868c0b44b21"
-  },
-  "4861ee3ce8c7e137": {
-    "state": "done",
-    "date": "2026-12-24",
-    "due": "2027-01-05",
-    "note": "官方即時查價：1/1–2、2 人 1 室，2 Single Classic CNY 1,965 起，含 10% 服務費、不含稅及政府費用。獨立酒店加入 Hilton Honors；非康萊德掛牌。",
-    "sources": [
-      "https://www.hilton.com/en/hotels/shacaci-shanghai-sheshan-quarry-hotel/"
-    ],
-    "hash": "c403f96a45272c942aad8f874b62bb077c82b754c8c9a9c55517ecc42db72b8e"
   },
   "9ed2b41c55fedda3": {
     "state": "issue",
@@ -585,15 +491,5 @@
       "https://www.ihg.com/intercontinental/hotels/us/en/pulau-pinang/penpa/hoteldetail"
     ],
     "hash": "234845ab0df00d2b1a76aa77cc0e3ab3120429b718bed67077c0279ec1ef29fa"
-  },
-  "97186a1b4afaf6ab": {
-    "state": "issue",
-    "date": "2026-12-24",
-    "due": "2027-01-05",
-    "note": "官方開幕或訂房資料分項核對；現行標示依來源，未取得特定日期實際房價，待續查。",
-    "sources": [
-      "https://www.anantara.com/en/xiling-snow-mountain-chengdu"
-    ],
-    "hash": "bd1b2d19f51f8d1129a61423d21319a5262f867655b5ed82ec040332e522a091"
   }
 }

@@ -4,7 +4,7 @@ const { join } = require('node:path');
 const { createHash } = require('node:crypto');
 
 const regions = {
-  taiwan: '台灣', japan: '日本', korea: '韓國', asia: '亞洲其他地區',
+  taiwan: '台灣', japan: '日本', korea: '韓國', china: '中國', asia: '亞洲其他地區',
   europe: '歐洲', mea: '中東與非洲', americas: '美洲', oceania: '大洋洲'
 };
 const scopes = {};

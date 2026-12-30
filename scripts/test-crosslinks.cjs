@@ -38,7 +38,7 @@ assert.equal(index.plansFor(park,[{id:'wrong',groups:['LHI-GRP-00017'],brands:['
 assert.equal(index.plansFor(park,[{id:'old',groups:[park.groupId],brands:['Park Hyatt'],end:'2000-01-01'}]).length,0);
 const ambiguous=links.createIndex({groups:[{id:'LHI-GRP-00001',name:'A',brands:[{id:'LHI-BRD-00001',name:'Example'}]},{id:'LHI-GRP-00002',name:'B',brands:[{id:'LHI-BRD-00002',name:'Example'}]}]});
 assert.equal(ambiguous.exact('Example'),null);
-const regions=['taiwan','japan','korea','asia','europe','mea','americas','oceania'];
+const regions=['taiwan','japan','korea','china','asia','europe','mea','americas','oceania'];
 const hotels=regions.flatMap(r=>require('../data/'+r+'.json')).filter(h=>!h.outOfScope);
 let matched=0,withPlan=0;
 for(const h of hotels){

@@ -1,6 +1,6 @@
 import {readFileSync,writeFileSync} from 'node:fs';
 const read=p=>JSON.parse(readFileSync(new URL('../data/'+p+'.json',import.meta.url),'utf8'));
-const hotels=['taiwan','japan','korea','asia','europe','mea','americas','oceania'].flatMap(read);
+const hotels=['taiwan','japan','korea','china','asia','europe','mea','americas','oceania'].flatMap(read);
 const data=read('brands');
 const urls=[...new Set([...hotels.map(h=>h.row[6]),...data.groups.flatMap(g=>[g.source,...g.brands.map(b=>b.source),...(g.history||[]).map(h=>h.source)])].filter(x=>/^https?:\/\//i.test(x||'')))];
 const results=[];let cursor=0;const busy=new Set();const sleep=ms=>new Promise(r=>setTimeout(r,ms));

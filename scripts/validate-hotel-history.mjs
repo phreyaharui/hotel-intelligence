@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import vm from 'node:vm';
 const read=key=>JSON.parse(readFileSync('data/'+key+'.json','utf8'));
-const regions=['taiwan','japan','korea','asia','europe','mea','americas','oceania'];
+const regions=['taiwan','japan','korea','china','asia','europe','mea','americas','oceania'];
 const groups=Object.fromEntries(regions.map(k=>[k,read(k).filter(o=>!o.outOfScope)]));
 const allowed=new Set(Object.values(groups).flat().map(o=>o.row[0]));
 const history=read('hotel-history');

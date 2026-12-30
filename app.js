@@ -1,4 +1,4 @@
-const $=id=>document.getElementById(id), groups=[{"key":"taiwan","label":"台灣","count":19,"official":18},{"key":"japan","label":"日本","count":48,"official":48},{"key":"korea","label":"韓國","count":11,"official":9},{"key":"asia","label":"其他亞洲","count":146,"official":146},{"key":"europe","label":"歐洲","count":135,"official":135},{"key":"mea","label":"中東與非洲","count":132,"official":130},{"key":"americas","label":"美洲","count":144,"official":141},{"key":"oceania","label":"大洋洲","count":40,"official":40}], cache=new Map();
+const $=id=>document.getElementById(id), groups=[{"key":"taiwan","label":"台灣","count":19,"official":18},{"key":"japan","label":"日本","count":48,"official":48},{"key":"korea","label":"韓國","count":11,"official":9},{"key":"china","label":"中國","count":37,"official":37},{"key":"asia","label":"其他亞洲","count":109,"official":109},{"key":"europe","label":"歐洲","count":135,"official":135},{"key":"mea","label":"中東與非洲","count":132,"official":130},{"key":"americas","label":"美洲","count":144,"official":141},{"key":"oceania","label":"大洋洲","count":40,"official":40}], cache=new Map();
 let records=[],shown=[],fav=[],page=1,bookState='',ready=false;
 let visibleRows=[],splitHotel='';
 let linkedBrand=null,linkIndex=null,hotelTimeline=Object.create(null);
@@ -514,7 +514,9 @@ function readView(){
   const params=new URLSearchParams(location.search);
   const legacy=params.get('region')==='booking',area=legacy?params.get('area'):params.get('region');
   linkedBrand=linkIndex?.byId.get(params.get('brandId'))||linkedBrand;
-  const market=groups.find(g=>g.key===area);
+  const requestedCountry=params.get('country')||(legacy&&area==='中國大陸'?'中國大陸':'');
+  const resolvedArea=(area==='asia'&&requestedCountry==='中國大陸')||area==='中國大陸'?'china':area;
+  const market=groups.find(g=>g.key===resolvedArea);
   $('region').value=market?.key||'overview';
   $('year').value=params.get('year')??(legacy?'2027':'');
   if($('year').selectedIndex<0)$('year').value='';
@@ -526,7 +528,7 @@ function readView(){
   $('official').checked=!!saved.official;
   $('sort').value=saved.sort||'booking';
   $('country').value='';choices();
-  $('country').value=params.get('country')||(legacy&&!market&&area)||'';
+  $('country').value=requestedCountry||(legacy&&!market&&area)||'';
   if($('country').selectedIndex<0)$('country').value='';
   choices();
   for(const id of ['adminDivision1','brand','openingType']){
