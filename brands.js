@@ -45,9 +45,9 @@ function marketLabel(b){if(b.officialMarketSegment==="Upscale–Upper Upscale")r
 const officialPositionLabels={"Private retreats / quiet luxury":"私密度假旅宿／低調奢華","Performance-led wellness":"運動表現導向的健康養生","Distinctive hotels, resorts and safari lodges":"特色飯店、度假村及野生動物探索旅宿","Historic hotels and slow travel":"歷史飯店及慢旅行","Bespoke luxury":"客製化奢華體驗","Extended stay / apartments":"長住型住宿／公寓","Upscale / all-suite":"高端／全套房","Upper upscale lifestyle":"高階高端生活風格","Upper midscale":"中高階","Upscale":"高端","Vacation ownership / upscale suites":"度假產權會籍／高端套房","Lower midscale / long-stay":"偏低價位的中階／長住型","Premium economy":"高級經濟型","Midscale":"中階","Upper midscale lifestyle":"中高階生活風格","Upscale / select-service":"高端／精選服務型","Select-service":"精選服務型","Upper midscale / short stay":"中高階／短期住宿","Upper midscale / extended stay":"中高階／長住型","Upscale collection":"高端精選系列","Upper Midscale":"中高階","Upper Upscale":"高階高端","Luxury":"奢華","Upscale–Upper Upscale":"高端至高階高端","Ultra Luxury":"頂級奢華","Lifestyle":"生活風格","Midscale / Upscale":"中階至高端","Upper Upscale–entry-level Luxury":"高階高端至入門奢華","Historic icons":"歷史地標飯店","Urban landmarks":"都市地標飯店","Timeless quality":"歷久彌新的品質","Oasis for the senses":"感官休憩體驗","Gateway to a new world":"探索新世界的旅宿","Upmarket lifestyle":"高端生活風格","Advanced simplicity":"進階簡約住宿","Alternative to traditional luxury":"有別於傳統奢華的住宿體驗","Personalised hospitality":"個人化款待","Contemporary urban hotels":"當代都市飯店","Rural experiential hotels":"鄉村體驗型飯店","Personalised Maisons":"個人化宅邸式旅宿","Bare Luxury":"自然簡約奢華","Premium homestays":"高級民宿","Experiential leisure":"體驗式度假","Intimate design-led hotels":"小型設計導向飯店","Individualised hotels reflecting local culture":"展現當地文化的個性化飯店","Relaxed contemporary hospitality":"自在的當代款待","Contemporary spacious rooms and suites":"當代寬敞客房及套房","Flagship luxury hotels and resorts":"旗艦奢華飯店及度假村","Hotel residences":"酒店式公寓","Design and lifestyle":"設計及生活風格","Compact functional hotels":"精簡機能型飯店","Minimalist wellbeing":"簡約健康養生","Relatively affordable / home comfort":"相對實惠／居家舒適","Nature immersion":"自然沉浸體驗","Wellbeing":"健康養生","Heritage collection":"歷史文化精選系列","Mixed collection":"多元旅宿精選系列"};
 function officialPositionLabel(value){return value?(officialPositionLabels[value]||value):'';}
 function brandLocation(b){
-  const first=b.debutCode&&(!b.countryCode||$('countryScope')?.value==='debut');
+  const first=b.debutCode&&$('countryScope')?.value==='debut';
   if(first)return flag(b.debutCode)+esc((b.debutMultiple?'首批 · ':'首店 · ')+b.debutCountry);
-  return flag(b.countryCode)+esc(b.countryCode?b.country:'發源地待確認');
+  return flag(b.countryCode)+esc(b.countryCode?b.country:'歸屬地待確認');
 }
 function brandDetails(b,groupId){
   const m=brandMarket(b),tags=typeLabels(b);
@@ -63,7 +63,7 @@ function brandDetails(b,groupId){
   const line=(label,value,cls='',icon='')=>value?'<div class="brand-fact'+(cls?' '+cls:'')+'"><strong>'+esc(label)+'</strong><span>'+icon+esc(value)+'</span></div>':'';
   const primary='<div class="brand-key-grid">'+
     line('集團／收錄關係',ownerLabel,'brand-key-owner')+
-    line('品牌發源地',b.countryCode?b.country:'待確認','brand-key-origin',flag(b.countryCode))+
+    line('品牌歸屬地',b.countryCode?b.country:'待確認','brand-key-origin',flag(b.countryCode))+
     line('官方品牌定位',official,'brand-key-position')+
     line('STR 房價級距',str,'brand-key-str')+'</div>';
   const secondary='<div class="brand-secondary-facts">'+
@@ -75,10 +75,10 @@ function brandDetails(b,groupId){
     (tags.length?'<div class="brand-type-tags">'+tags.map(t=>'<span class="brand-type-tag">'+esc(t)+'</span>').join('')+'</div>':'')+'</div>';
   const sources=sourceLink(b.officialSegmentSource||b.source||b.positioningSource,'品牌資料來源')+
     (b.officialDevelopmentSegmentSource&&b.officialDevelopmentSegmentSource!==(b.officialSegmentSource||b.source||b.positioningSource)?' '+sourceLink(b.officialDevelopmentSegmentSource,'官方定位來源'):'')+' '+
-    sourceLink(b.heritageSource,'品牌沿革與背景')+(b.chainScaleSource?sourceLink(b.chainScaleSource,'STR 級距來源'):'');
+    sourceLink(b.heritageSource,'品牌沿革與背景')+(b.countrySource&&b.countrySource!==b.heritageSource?' '+sourceLink(b.countrySource,'國別依據'):'')+(b.chainScaleSource?sourceLink(b.chainScaleSource,'STR 級距來源'):'');
   return '<article class="brand-intro" data-brand-intro-id="'+esc(b.id)+'"><div class="brand-intro-title"><h2 class="brand-name">'+esc(b.name)+'</h2></div>'+
     '<div class="brand-facts"><h3 class="brand-section-title">品牌概覽</h3>'+primary+secondary+'</div>'+
-    '<div class="brand-story"><h3 class="brand-section-title">品牌故事</h3><p>'+esc(b.description)+'</p></div>'+
+    '<div class="brand-story"><h3 class="brand-section-title">品牌故事</h3><p>'+esc(b.description)+'</p>'+(b.countryNote?'<p class="brand-country-note">國別依據：'+esc(b.countryNote)+'</p>':'')+'</div>'+
     '<div class="brand-related-section"><h3 class="brand-section-title">相關資訊</h3>'+brandRelated(b.id)+'</div>'+
     '<div class="brand-source-section"><h3 class="brand-section-title">資料來源</h3><div class="brand-evidence">'+sources+'</div></div></article>';
 }
@@ -161,7 +161,7 @@ function populateCountries(){
   const labels={CN:'中國大陸',AE:'阿聯酋'};
   for(const item of records){
     const code=originKey(item);
-    names.set(code,code==='unknown'?'發源地待確認':labels[code]||(byDebut()?item.debutCountry:item.country)||code);
+    names.set(code,code==='unknown'?'歸屬地待確認':labels[code]||(byDebut()?item.debutCountry:item.country)||code);
   }
   const rank=code=>code==='TW'?0:code==='unknown'?2:1;
   const entries=[...names].sort(([a,x],[b,y])=>rank(a)-rank(b)||x.localeCompare(y,'zh-TW'));
@@ -230,7 +230,7 @@ function groupContent(g){
   return '<div class="guide-group-intro"><div class="guide-group-cover"><div class="group-country">'+flag(g.countryCode)+esc(g.country)+'</div><h2>'+esc(g.name)+'</h2>'+(g.zh&&g.zh!==g.name?'<p class="group-zh">'+esc(g.zh)+'</p>':'')+'<div class="guide-group-stats"><span><strong>'+full.brands.length+'</strong> 筆紀錄</span><span><strong>'+(full.history||[]).length+'</strong> 筆沿革</span></div></div><div class="guide-group-plans" data-plan-key="'+esc(g.id)+'">'+membershipLinks(g.id)+'</div>'+storyLink+'</div>'+
     '<div class="guide-group-tabs" role="group" aria-label="集團介紹分頁">'+buttons+'</div>'+
     panel('brands','<div class="guide-section-heading"><h3>旗下品牌分類</h3><span>'+brands.length+' 筆紀錄</span></div>'+more+'<div class="brand-list">'+brandSections(brands,true,g.id)+'</div>')+
-    panel('about','<section class="group-story"><div class="group-section-kicker" aria-hidden="true">THE GROUP</div><h3>集團故事</h3><p class="guide-group-description">'+esc(g.description)+'</p></section><section class="group-source"><h3>官方資料</h3><div class="brand-evidence">'+sourceLink(g.source,g.countryCode==='TW'?'集團官方資料':'集團官方品牌目錄')+' '+sourceLink(g.heritageSource,'集團沿革來源')+'</div></section>'+subgroupSection(full))+
+    panel('about','<section class="group-story"><div class="group-section-kicker" aria-hidden="true">THE GROUP</div><h3>集團故事</h3><p class="guide-group-description">'+esc(g.description)+'</p>'+(g.countryNote?'<p class="guide-group-description brand-country-note">國別依據：'+esc(g.countryNote)+'</p>':'')+'</section><section class="group-source"><h3>官方資料</h3><div class="brand-evidence">'+sourceLink(g.source,g.countryCode==='TW'?'集團官方資料':'集團官方品牌目錄')+' '+sourceLink(g.heritageSource,'集團沿革來源')+(g.countrySource?' '+sourceLink(g.countrySource,'集團國別依據'):'')+'</div></section>'+subgroupSection(full))+
     panel('history',historySection(full)||'<p class="guide-group-description">目前沒有已查證的集團沿革紀錄。</p>');
 }
 function setGroupTab(tab){
@@ -342,7 +342,7 @@ async function load(){try{
  const storyRequest=fetch('data/group-stories.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
  const planRequest=fetch('data/memberships.json',{cache:'no-cache'})
     .then(r=>r.ok?r.json():[]).catch(()=>[]);
- const r=await fetch('data/brands.json',{cache:'no-cache'});if(!r.ok)throw Error(r.status);const data=await r.json();groups=data.groups;alliances=data.alliances||[];guideIndex=HotelLinks.createIndex(data);updateGuideDate(groups,data.heritageUpdated);populateCountries();
+ const r=await fetch('data/brands.json',{cache:'no-cache'});if(!r.ok)throw Error(r.status);const data=await r.json();groups=data.groups;alliances=data.alliances||[];guideIndex=HotelLinks.createIndex(data);updateGuideDate(groups,[data.heritageUpdated,data.countryUpdated].filter(Boolean).sort().at(-1));populateCountries();
  const storyData=await storyRequest;
  groupStoryCounts=new Map();
  for(const story of storyData?.stories||[])for(const [id] of story.groups||[])groupStoryCounts.set(id,(groupStoryCounts.get(id)||0)+1);

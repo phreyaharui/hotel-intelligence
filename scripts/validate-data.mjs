@@ -172,6 +172,21 @@ for(const [name,origin,debut] of [['Ruby','DE','AT'],['InterContinental','US','B
   assert.equal(b.countryCode,origin,name+' origin');
   assert.equal(b.debutCode,debut,name+' debut');
 }
+// Brand-country audit: inherited countries must equal the actual group, never debut.
+for(const g of data.groups)for(const b of g.brands){
+  assert(['group','independent','pending'].includes(b.countryBasis),'Missing country classification '+b.name);
+  if(b.countryBasis==='group')assert.equal(b.countryCode,g.countryCode,'Group-based country '+b.name);
+  if(b.countryBasis==='independent')assert(b.countryCode&&b.countryNote&&validUrl(b.countrySource),'Independent country evidence '+b.name);
+  if(b.countryBasis==='pending')assert(!b.countryCode&&!g.countryCode,'Pending group country '+b.name);
+  if(b.countrySource)assert(validUrl(b.countrySource),'Brand country source '+b.name);
+}
+for(const [name,code,debut] of [['Aman','HK','TH'],['Janu','HK','JP'],['Conrad','US','AU'],['Canopy Hotels','US','IS'],['Moxy Hotels','US','IT'],['Banyan Tree','SG','TH'],['HUALUXE','GB','CN'],['Patina','SG','MV'],['The Prince Akatoki','JP','GB'],['Shangri-La','HK','SG']]){
+  const b=byName(name);assert.equal(b.countryCode,code,name+' affiliation');assert.equal(b.debutCode,debut,name+' debut retained');
+}
+const countryAudit=JSON.parse(read('audit/2026-12-30/brand-country-audit.json'));
+assert.equal(countryAudit.brands,brands.length);assert.equal(countryAudit.groups,data.groups.length);
+assert.deepEqual(countryAudit.rows.map(r=>r.brandId).sort(),brands.map(b=>b.id).sort());
+console.log('Brand country inheritance and historical exception audit passed');
 const meliaGroup=data.groups.find(g=>g.id==='LHI-GRP-00098');
 assert.equal(meliaGroup.brands.length,9);
 assert.deepEqual(meliaGroup.brands.map(b=>b.officialDevelopmentSegment),['Luxury','Luxury','Luxury','Luxury','Premium','Premium','Premium','Essential','Essential']);

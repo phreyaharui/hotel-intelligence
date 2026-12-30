@@ -531,7 +531,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    const card=brandDialog.locator('[data-brand-intro-id="'+brandId+'"]');
    assert(await card.isVisible());
    const labels=await card.locator('.brand-fact strong').allTextContents();
-   const requiredLabels=['集團／收錄關係','品牌發源地','官方品牌定位','集團品牌分類','品牌星等','市場級距參考','STR 房價級距'];
+   const requiredLabels=['集團／收錄關係','品牌歸屬地','官方品牌定位','集團品牌分類','品牌星等','市場級距參考','STR 房價級距'];
    assert(requiredLabels.every(label=>labels.includes(label)),'Public card must separate portfolio, stars, market and STR');
    assert(labels.every(label=>[...requiredLabels,'STR 適用範圍','首店所在地','首批據點'].includes(label)),'Internal research fields must not appear on public cards');
    await page.screenshot({path:'browser-results/'+name+'-brand-card.png',scale:'css'});
@@ -583,7 +583,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    }
    await brandDialog.locator('[data-guide-tab=about]').click();
    const group=brandData.groups.find(g=>g.name==='Accor');
-   assert.equal(await brandDialog.locator('.group-story .guide-group-description').textContent(),group.description);
+   assert.equal(await brandDialog.locator('.group-story .guide-group-description:not(.brand-country-note)').textContent(),group.description);
    const layout=await brandDialog.locator('.group-story').evaluate(story=>{
      const heading=story.querySelector('h3').getBoundingClientRect(),body=story.querySelector('.guide-group-description').getBoundingClientRect(),kicker=story.querySelector('.group-section-kicker').getBoundingClientRect();
      return {display:getComputedStyle(story).display,bodyWidth:body.width,cardWidth:story.clientWidth,headingLeft:heading.left,bodyLeft:body.left,headingTop:heading.top,kickerBottom:kicker.bottom,bodyTop:body.top,headingBottom:heading.bottom};
@@ -627,7 +627,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
  await check('brand guide update date',async()=>{
    const label=page.locator('header #lastUpdated.last-updated');
    const dates=brandData.groups.flatMap(g=>g.brands.flatMap(b=>[b.categoryCheckedAt,b.officialSegmentCheckedAt,b.positioningReviewCheckedAt])).filter(Boolean).sort();
-   if(brandData.heritageUpdated){dates.push(brandData.heritageUpdated);dates.sort()}
+   for(const date of [brandData.heritageUpdated,brandData.countryUpdated])if(date)dates.push(date);dates.sort()
    assert(await label.isVisible());
    assert.equal(await label.innerText(),'Last updated · '+dates.at(-1).replaceAll('-','.'));
    await overflow();
@@ -694,8 +694,10 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    await page.locator('#brandSearch').fill('');
    await page.locator('#typeFilter').selectOption('');
    await page.locator('#marketFilter').selectOption('');
-   await country.selectOption('unknown');
-   await verifyBrands(brands.filter(b=>!b.countryCode));
+   if(brands.some(b=>!b.countryCode)){await country.selectOption('unknown');await verifyBrands(brands.filter(b=>!b.countryCode));}else assert.equal(await country.locator('option[value=unknown]').count(),0);
+   await country.selectOption('US');
+   await verifyBrands(brands.filter(b=>b.countryCode==='US'));
+   const conrad=brands.find(b=>b.name==='Conrad');assert.equal(conrad.countryCode,'US');assert.equal(conrad.debutCode,'AU');
    await country.selectOption('SG');
    await verifyBrands(brands.filter(b=>b.countryCode==='SG'));
    await scope.selectOption('group');
@@ -722,7 +724,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    assert((await rubyButton.locator('.brand-country').innerText()).includes('奧地利'));await rubyButton.click();
    const ruby=brandDialog.locator('[data-brand-intro-id="'+rubyId+'"]');
    const places=await ruby.locator('.brand-fact').evaluateAll(facts=>Object.fromEntries(facts.map(el=>[el.querySelector('strong').textContent,el.querySelector('span').textContent])));
-   assert.equal(places['品牌發源地'],'德國');
+   assert.equal(places['品牌歸屬地'],'德國');
    assert.equal(places['首店所在地'],'奧地利');
    assert((await ruby.locator('.brand-facts').innerText()).includes('德國'));
    assert(await ruby.getByRole('link',{name:/品牌沿革與背景/}).isVisible());
@@ -807,10 +809,10 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
      const intro=brandDialog.locator('[data-brand-intro-id="'+b.id+'"]');
      await intro.waitFor();
      const labels=await intro.locator('.brand-key-grid .brand-fact strong').allTextContents();
-     assert.deepEqual(labels,['集團／收錄關係','品牌發源地','官方品牌定位','STR 房價級距']);
+     assert.deepEqual(labels,['集團／收錄關係','品牌歸屬地','官方品牌定位','STR 房價級距']);
      const facts=await intro.locator('.brand-fact').evaluateAll(facts=>Object.fromEntries(facts.map(el=>[el.querySelector('strong').textContent,el.querySelector('span').textContent])));
      assert(facts['集團／收錄關係'].includes(g.name));
-     assert.equal(facts['品牌發源地'],b.countryCode?b.country:'待確認');
+     assert.equal(facts['品牌歸屬地'],b.countryCode?b.country:'待確認');
      assert.equal(facts['品牌星等'],b.officialStarPositioning||'未確認統一星等');
      assert.equal(facts['STR 房價級距'],b.chainScale?b.chainScale+(b.chainScaleAsOf?'（'+b.chainScaleAsOf+'）':''):b.recordKind==='operatingPlatform'?'不適用（營運平台）':'未獨立確認');
      if(b.chainScaleScope&&b.chainScaleScope!=='品牌整體')assert.equal(facts['STR 適用範圍'],b.chainScaleScope);
@@ -820,7 +822,9 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
        assert(facts['市場級距參考'].includes('本站編輯分類'));
      }
      if(name==='Ruby')assert.equal(facts['首店所在地'],'奧地利');
-     assert.equal(await intro.locator('.brand-story p').textContent(),b.description);
+     assert.equal(await intro.locator('.brand-story p:not(.brand-country-note)').textContent(),b.description);
+     if(b.countryNote)assert.equal(await intro.locator('.brand-country-note').textContent(),'國別依據：'+b.countryNote);
+     else assert.equal(await intro.locator('.brand-country-note').count(),0);
      assert.deepEqual(await intro.locator('.brand-section-title').allTextContents(),['品牌概覽','品牌故事','相關資訊','資料來源']);
      assert(await intro.locator('.brand-source-section .brand-evidence a').count()>0);
      assert(await brandDialog.locator('#guideDialogContent').evaluate(e=>e.scrollWidth<=e.clientWidth+2));

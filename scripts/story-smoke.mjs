@@ -17,8 +17,12 @@ for(const [name,engine,opts] of [
  try{
   await page.goto(base,{waitUntil:'domcontentloaded'});
   await page.locator('#startPrompt').waitFor({state:'visible'});
-  assert.equal(await page.locator('.latest-update-link').getAttribute('href'),'stories.html');
-  await page.locator('.latest-update-link').click();await waitCount(stories.length);
+  const updateLink=page.locator('.latest-update-link');
+  const updateHref=await updateLink.getAttribute('href');
+  assert.equal(updateHref,'brands.html');
+  await updateLink.click();
+  assert.equal(await page.title(),'Hotel Group & Brand Guide');
+  await page.locator('.group-stories-entry').click();await waitCount(stories.length);
   assert.equal(await page.title(),'飯店拾光｜品牌沿革與小故事');await overflow();
   await page.goto(base+'brands.html',{waitUntil:'domcontentloaded'});
   await page.locator('.group-stories-entry').click();await waitCount(stories.length);await overflow();
