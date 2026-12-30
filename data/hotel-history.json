@@ -14220,5 +14220,103 @@
         "observed": "2026-12-30"
       }
     ]
+  },
+  "Shilla Monogram Busan": {
+    "checked": "2026-12-30",
+    "events": [
+      {
+        "date": "2024-11-14",
+        "type": "合作／工程目標",
+        "summary": "釜山市公告簽署合作備忘錄，工程目標為 2028 年 11 月竣工，飯店開幕年未單獨公布。",
+        "source": "https://www.busan.go.kr/nbtnewsBU/1656646"
+      },
+      {
+        "date": "2026-04",
+        "type": "開發計畫",
+        "summary": "地方政府仍列為觀光園區的酒店與度假公寓開發案。",
+        "source": "https://www.busan.go.kr/news/snsbusan05/view?curPage=7&dataNo=72617"
+      }
+    ]
+  },
+  "Hyatt Regency Daegu": {
+    "checked": "2026-12-30",
+    "events": [
+      {
+        "date": "2026-10-02",
+        "type": "合作計畫",
+        "summary": "地方媒體報導雙方簽署協議，預計 2027 年啟用。",
+        "source": "https://www.imaeil.com/page/view/2026100212483968494"
+      },
+      {
+        "date": "2026-11-11",
+        "type": "簽約／開幕目標",
+        "summary": "營運方與凱悅主管公開說明五星級飯店改裝計畫，預計 2027 年開幕。",
+        "source": "https://www.news1.kr/local/daegu-gyeongbuk/6350089"
+      }
+    ]
+  },
+  "Roki Collection Paradise": {
+    "checked": "2026-12-30",
+    "events": [
+      {
+        "date": "2026-10",
+        "type": "投資許可／開發計畫",
+        "summary": "紐西蘭土地資訊局公布 23 間客房的奢華住宿開發案，未列開幕年。",
+        "source": "https://www.linz.govt.nz/our-work/overseas-investment-regulation/decisions/2026-10/202600225"
+      }
+    ]
+  },
+  "The Westin Adelaide": {
+    "checked": "2026-12-30",
+    "events": [
+      {
+        "date": null,
+        "type": "開發計畫",
+        "summary": "澳洲旅遊局列入新建奢華飯店開發案。",
+        "source": "https://www.businessevents.australia.com/en/news/infrastructure-developments-2026-and-beyond",
+        "observed": "2026-12-30"
+      },
+      {
+        "date": null,
+        "type": "現行開幕目標",
+        "summary": "南澳州旅遊局列 2028 年開幕目標。",
+        "source": "https://trade.southaustralia.com/special-interest/luxury-experiences/coming-soon",
+        "observed": "2026-12-30"
+      }
+    ]
+  },
+  "Manyoni Ridge Safari Lodge": {
+    "checked": "2026-12-30",
+    "events": [
+      {
+        "date": null,
+        "type": "現行開幕目標",
+        "summary": "單館官網公布 2027 年 4 月迎賓目標，現階段接受意向登記。",
+        "source": "https://www.manyoniridge.com/about",
+        "observed": "2026-12-30"
+      }
+    ]
+  },
+  "Mara Ardhi": {
+    "checked": "2026-12-30",
+    "events": [
+      {
+        "date": "2026-07-07",
+        "type": "翻修／開幕目標",
+        "summary": "Marasa 公布原 Mara Leisure Camp 全面重建計畫，預計 2027 年初迎賓。",
+        "source": "https://marasa.net/mara-leisure-camp-reborn-as-mara-ardhi/"
+      }
+    ]
+  },
+  "Upeo Serengeti Lodge": {
+    "checked": "2026-12-30",
+    "events": [
+      {
+        "date": "2026-09-21",
+        "type": "開幕目標",
+        "summary": "營運方在 ATTA 會員公告確認 2027 年 7 月及 8 棟別墅。",
+        "source": "https://atta.travel/resource/introducing--upeo-serengeti-lodge-by-nyumbu-tanzania.html"
+      }
+    ]
   }
 }

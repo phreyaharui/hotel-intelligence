@@ -1791,5 +1791,68 @@
       "source": "https://trade.southaustralia.com/special-interest/luxury-experiences/coming-soon",
       "checked": "2026-12-24"
     }
+  },
+  {
+    "row": [
+      "Roki Collection Paradise",
+      "紐西蘭",
+      "Glenorchy–Paradise",
+      "Roki Collection",
+      "TBA",
+      "23 間 · 年份待確認",
+      "https://www.linz.govt.nz/our-work/overseas-investment-regulation/decisions/2026-10/202600225",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "紐西蘭土地資訊局 2026 年 10 月外國投資審批文件確認，申請方擬取得約 28.8 公頃土地開發並營運 23 間客房的奢華旅宿，另有康體設施及員工住宿。未公布飯店開幕日期；與皇后鎮現有 ROKI 分開追蹤。",
+    "risk": "",
+    "checked": "2026-12-30",
+    "adminDivision1": "奧塔哥大區",
+    "searchAliases": [
+      "天堂谷 Roki Collection 奢華旅宿"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.linz.govt.nz/our-work/overseas-investment-regulation/decisions/2026-10/202600225",
+      "checked": "2026-12-30"
+    }
+  },
+  {
+    "row": [
+      "The Westin Adelaide",
+      "澳洲",
+      "阿德雷德",
+      "Westin",
+      "2028",
+      "房數待確認",
+      "https://www.businessevents.australia.com/en/news/infrastructure-developments-2026-and-beyond",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "南澳州旅遊局開幕清單",
+        "https://trade.southaustralia.com/special-interest/luxury-experiences/coming-soon"
+      ],
+      [
+        "開發方工程資料",
+        "https://baracon.com.au/portfolio/westin-adelaide"
+      ]
+    ],
+    "progress": "澳洲旅遊局將單館列為奢華住宿開發案，南澳州旅遊局目前列 2028 年。位於 North Terrace 254 號 Keystone 綜合開發案；開發方 Baracon 列 200 間酒店客房、另 60 間住宅，其他早期資料房數不同，故暫不確定最終房數。",
+    "risk": "",
+    "checked": "2026-12-30",
+    "adminDivision1": "南澳州",
+    "searchAliases": [
+      "阿德雷德威斯汀酒店"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.businessevents.australia.com/en/news/infrastructure-developments-2026-and-beyond",
+      "checked": "2026-12-30"
+    }
   }
 ]

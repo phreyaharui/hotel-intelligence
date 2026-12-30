@@ -464,5 +464,92 @@
       "terms": "專案含每日雙人早餐及每房每次住宿 10 萬韓元抵用額，連住不累加。須在同一指定餐廳或水療中心單筆消費滿 10 萬韓元，一次抵用。 專案含適用商品 95 折優惠。付款、取消依所選房價條款。 限官網或飯店訂房部門直接預訂，除特別明示外不可與其他促銷、合作折扣或禮券併用。",
       "sampleStay": "2027-01-11"
     }
+  },
+  {
+    "row": [
+      "Shilla Monogram Busan",
+      "韓國",
+      "釜山機張郡",
+      "Shilla Monogram",
+      "TBA",
+      "工程目標 2028 年 11 月 · 238 間",
+      "https://www.busan.go.kr/news/hotissue/view?dataNo=70671&gugun=Next",
+      ""
+    ],
+    "official": true,
+    "profile": "位於機張郡東岸的 Osiria 觀光園區。酒店與度假公寓分開計算。",
+    "links": [
+      [
+        "釜山市正式合作公告",
+        "https://www.busan.go.kr/nbtnewsBU/1656646"
+      ],
+      [
+        "地方政府後續開發規劃",
+        "https://www.busan.go.kr/news/snsbusan05/view?curPage=7&dataNo=72617"
+      ]
+    ],
+    "progress": "釜山市與新羅酒店、East Bay 簽訂合作備忘錄，規劃 238 間五星級酒店客房及另 240 間度假公寓。原訂 2028 年 11 月竣工後營運，實際飯店開幕日及訂房尚待確認。",
+    "risk": "",
+    "checked": "2026-12-30",
+    "adminDivision1": "釜山廣域市",
+    "searchAliases": [
+      "釜山新羅莫諾格蘭酒店"
+    ],
+    "scopeReview": {
+      "basis": "five-star",
+      "source": "https://www.busan.go.kr/news/hotissue/view?dataNo=70671&gugun=Next",
+      "checked": "2026-12-30"
+    }
+  },
+  {
+    "row": [
+      "Hyatt Regency Daegu",
+      "韓國",
+      "大邱北區",
+      "Hyatt Regency",
+      "2027",
+      "月份待定 · 房數待確認",
+      "https://www.news1.kr/local/daegu-gyeongbuk/6350089",
+      ""
+    ],
+    "official": false,
+    "profile": "",
+    "links": [
+      [
+        "韓國地方媒體報導",
+        "https://www.imaeil.com/page/view/2026100212483968494"
+      ]
+    ],
+    "progress": "Hotel Inter-Burgo EXCO 與凱悅於 2026 年 11 月舉行合作簽約儀式，將全面翻修並以 Hyatt Regency Daegu 啟用，定位五星級。前身原有 290 間客房，不等同翻修後房數；業主延續性及凱悅直訂尚待確認。",
+    "risk": "",
+    "checked": "2026-12-30",
+    "adminDivision1": "大邱廣域市",
+    "searchAliases": [
+      "大邱凱悅酒店"
+    ],
+    "scopeReview": {
+      "basis": "five-star",
+      "source": "https://www.news1.kr/local/daegu-gyeongbuk/6350089",
+      "checked": "2026-12-30"
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-30",
+      "localName": "大邱凱悅酒店",
+      "openingLabel": "預計開幕",
+      "note": "開幕目標已公布，訂房日期及可售房價待確認。",
+      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6350089",
+      "action": "查看開幕公告"
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "formerName": "Hotel Inter-Burgo EXCO",
+    "ownerReview": {
+      "continuity": "unverified",
+      "checked": "2026-12-30",
+      "sources": [
+        "https://www.news1.kr/local/daegu-gyeongbuk/6350089",
+        "https://www.imaeil.com/page/view/2026100212483968494"
+      ]
+    }
   }
 ]
