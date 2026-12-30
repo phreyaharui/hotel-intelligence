@@ -79,6 +79,57 @@ function stayFacts(b){
   const limit=b.noRoomsBefore?'<p class="book-limit">IHG 顯示 '+esc(bookDate(b.noRoomsBefore))+' 前無房</p>':'';
   return (facts.length?'<dl class="book-facts">'+facts.join('')+'</dl>':'')+limit;
 }
+// The opening-focused view selects source-backed milestones, not a computed delay.
+// The broader history below retains every event, including construction and former properties.
+function openingScheduleEvidence(e){
+  const t=e.type||'', summary=e.summary||'';
+  if(/^(?:原館|前身|原飯店|原建物|原建築|原住宅|建築|住宅|部分設施)/.test(t))return false;
+  if(/^(?:房價查核|房價文件|第三方查價|曾查得第三方房價|會員制度|原址|土地|融資)/.test(t))return false;
+  if(/延期公告|開幕延後|時程差異|時程待確認|產業時程|原開幕|早期開幕|^時程更新$|^時程資訊$|^開發目標更新$|^營運時程更新$|^預計品牌轉換$|^品牌轉換(?:公告|計畫|報導|協議)$|^業主時程說明$/.test(t))return true;
+  if(!/工程|施工|建築|住宅|政府|規劃許可/.test(t)&&/(?:原訂|原目標|原先預計|原定|原預計|預計|目標|改列)\s*(?:為|是)?\s*20\d{2}/.test(summary))return true;
+  if(/(?:開幕|重開|換牌|開業)/.test(t)&&/(?:目標|計畫|規劃|時程|預估|預告|公告|更新|日期|狀態|清單|資訊|實際|正式|飯店開幕|開幕日)/.test(t))return true;
+  // Some editorial summaries put the year before the target or use a current
+  // directory's abbreviated wording. Preserve the whole source summary, including
+  // qualifications (e.g. phased operation or building completion is not a hotel opening).
+  if(/20\d{2}(?:\s*年|[-–/]|\s*Q|\s*[上下][半季])/.test(summary)){
+    if(/^(?:目前資訊|現行(?:開幕|重開|翻修|品牌|開發|營運|飯店)|營運目標|分階段重開|品牌開發名錄|政府時程預估|開發商時程|翻修進度及時程|官方開放訂房)/.test(t))return true;
+    if(!/工程|施工|政府|住宅|建築/.test(t)&&
+      /(?:開幕|開業|迎賓|試營運|重開|營運|換牌|轉為|目標|預定|暫定)/.test(summary))return true;
+  }
+  // General announcements may contain a specific opening forecast; require an explicit
+  // opening statement or an original target, rather than room counts or building completion.
+  return /(?:開幕|開業|迎賓|試營運|重開|換牌)/.test(summary)&&
+    /(?:原訂|原目標|原先|原預估|預計|目標|預估|預告|宣布|待確認|待釐清|尚無|未公布|延期|延後|開幕日)/.test(summary);
+}
+function historyDate(e){
+  if(!e.date)return '<span class="schedule-observed">查核於 '+esc(bookDate(e.observed)||'未註日期')+'</span>';
+  const raw=String(e.date);
+  const formatted=raw.replace(/-(Q[1-4])$/,(_,q)=>' 年第 '+q.slice(1)+' 季').replaceAll('-','.');
+  return /^\d{4}(?:-\d{2}(?:-\d{2})?)?$/.test(raw)?
+    '<time datetime="'+esc(raw)+'">'+esc(formatted)+'</time>':'<span>'+esc(formatted)+'</span>';
+}
+function openingSchedule(o){
+  const record=Object.hasOwn(hotelTimeline,o.row[0])?hotelTimeline[o.row[0]]:null;
+  const all=Array.isArray(record?.events)?record.events:[];
+  const events=all.filter(openingScheduleEvidence).filter(e=>sourceAddress(e.source));
+  const dated=events.filter(e=>e.date);
+  const undated=events.filter(e=>!e.date);
+  // Order by recorded event year/month when available. Never invent missing precision.
+  const order=e=>String(e.date).replace(/-Q([1-4])$/,(_,q)=>'-'+String((Number(q)-1)*3+1).padStart(2,'0'));
+  dated.sort((a,b)=>order(a).localeCompare(order(b)));
+  const item=e=>'<li><div class="schedule-event-meta">'+historyDate(e)+'<span class="schedule-type">'+esc(e.type)+'</span></div>'+
+    '<p>'+esc(e.summary)+'</p>'+sourceLink(e.source,'資料來源','schedule-source')+'</li>';
+  const list=(label,entries)=>entries.length?'<div class="schedule-list-label">'+label+'</div><ol class="schedule-list">'+entries.map(item).join('')+'</ol>':'';
+  const type=openingType(o),b=o.booking;
+  const targetLabel=b?.openingLabel==='品牌轉換'?'預計換牌':b?.openingLabel||(type==='品牌轉換'?'預計換牌':type?'預計重開':'預計開幕');
+  return '<details class="opening-schedule" open><summary><span>開幕時間軸</span><span class="schedule-count">'+events.length+' 筆時程紀錄</span></summary>'+
+    '<div class="schedule-body"><div class="schedule-current"><div><span>目前追蹤 · '+esc(targetLabel)+'</span><strong>'+esc(timingText(o))+'</strong></div>'+
+    sourceLink(o.row[6],o.official?'官方來源':'資訊來源','schedule-source')+'</div>'+
+    '<p class="schedule-hint">日期為公告或事件日期，不一定是開幕日。未公布的日期不推測，來源有差異則並列；僅在來源明載時標示延期。</p>'+
+    (events.length?list('有日期的時程紀錄',dated)+list('未註公告日期的紀錄',undated):
+      '<p class="schedule-empty">'+(record?'目前歷史資料未收錄明確的早期開幕時程；不代表曾經延期或從未延期。':'沿革資料暫未載入，請稍後再試。')+'</p>')+
+    '</div></details>';
+}
 // Curated hotel milestones are distinct from this website's own update dates.
 function actualHotelHistory(o){
   const record=Object.hasOwn(hotelTimeline,o.row[0])?hotelTimeline[o.row[0]]:null;
@@ -107,7 +158,7 @@ function hotelDetails(o,full=false){
     (!b?info('訂房資訊',o.bookingStatus):'')+
     info(b?.status==='open'?'預訂條件':'訂房洽詢',terms)+info('Formerly',o.formerName)+info('原開發案',o.originalDevelopment)+
     info('飯店聯盟',[o.alliance,o.allianceCollection].filter(Boolean).join(' · '))+info('品牌背景',o.profile)+
-    actualHotelHistory(o)+
+    openingSchedule(o)+actualHotelHistory(o)+
     '<div class="fact related-guides" data-hotel-brand="'+esc(r[3])+'" hidden></div>'+
     '<div class="fact"><b>資料來源</b><div class="sources">'+sources+'</div></div>'+
     '<div class="dates">'+dates+'</div></div>'+'</div>';

@@ -13,7 +13,7 @@ for(const [name,record] of Object.entries(history)){
  assert(/^\d{4}-\d{2}-\d{2}$/.test(record.checked),name+' checked date');
  assert(Array.isArray(record.events)&&record.events.length,name+' events');
  for(const e of record.events){
-  assert(e.date===null?e.observed===record.checked:validDate.test(e.date),name+' event date');
+  assert(e.date===null?/^\d{4}-\d{2}-\d{2}$/.test(e.observed)&&e.observed<=record.checked:validDate.test(e.date),name+' event date');
   assert(typeof e.type==='string'&&e.type.trim()&&typeof e.summary==='string'&&e.summary.trim(),name+' empty event');
   assert(source(e.source),name+' unsafe or missing source');
  }

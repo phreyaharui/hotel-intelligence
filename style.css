@@ -615,3 +615,29 @@ body:has(.hotel-dialog[open]){overflow:hidden}
 /* Noto Sans CJK TC 2.004: supplemental glyphs for verified lodging data. */
 @font-face{font-family:"Hotel TC";src:url("fonts/hotel-tc-400-extra-global7-20261224.woff2") format("woff2");font-weight:400 500;font-style:normal;font-display:swap;unicode-range:U+5E7B,U+67F3,U+68C9}
 @font-face{font-family:"Hotel TC";src:url("fonts/hotel-tc-700-extra-global7-20261224.woff2") format("woff2");font-weight:600 900;font-style:normal;font-display:swap;unicode-range:U+5E7B,U+67F3,U+68C9}
+
+/* Opening forecasts are a focused reading of the existing sourced hotel history. */
+.opening-schedule{margin:1rem 0;border:1px solid #d5dfd5;border-radius:10px;background:#fff;overflow:hidden;color:#213d34}
+.card-actions .hotel-detail .opening-schedule>summary{display:flex;width:100%;min-height:48px;padding:11px 14px;gap:10px;background:#edf3ed;color:#153f37;font-size:15px;font-weight:700;box-sizing:border-box}
+.opening-schedule summary::before{content:'+'}
+.opening-schedule[open]>summary::before{content:'−'}
+.opening-schedule summary:focus-visible{outline:2px solid #316c57;outline-offset:-3px}
+.schedule-count{margin-left:auto;color:#52665a;white-space:nowrap;font-size:12px;font-weight:500}
+.schedule-body{padding:12px 14px}
+.schedule-current{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px;background:#f2f5ef;border-left:3px solid #447865;border-radius:5px}
+.schedule-current>div{min-width:0;flex:1;display:grid;gap:4px}
+.schedule-current>div>span{font-size:12px;color:#52665a}
+.schedule-current strong{font-size:18px;line-height:1.35;color:#163f35;overflow-wrap:anywhere}
+.schedule-source{display:inline-block;font-size:13px;color:#316c57;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.schedule-current .schedule-source{flex:none}
+.hotel-detail-body .schedule-hint{margin:10px 0 14px;font-size:13px;color:#52665a;line-height:1.55}
+.schedule-list-label{font-size:12px;font-weight:700;color:#52665a;margin:12px 0 8px}
+.schedule-list{list-style:none;margin:0 0 6px 5px;padding:0 0 0 17px;border-left:2px solid #dae4da}
+.schedule-list li{position:relative;padding:0 0 14px 0;min-width:0;overflow-wrap:anywhere}
+.schedule-list li:last-child{padding-bottom:4px}
+.schedule-list li::before{content:'';position:absolute;left:-23px;top:6px;width:10px;height:10px;border-radius:50%;background:#4a7765;box-shadow:0 0 0 3px #fff}
+.schedule-event-meta{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 9px;font-size:13px;font-weight:700;color:#244f40;font-variant-numeric:tabular-nums}
+.schedule-type{font-size:12px;font-weight:500;background:#eef3ed;padding:2px 7px;border-radius:4px;color:#496356}
+.hotel-detail-body .schedule-list p{font-size:14px;line-height:1.6;margin:4px 0}
+.hotel-detail-body .schedule-empty{font-size:14px;color:#52665a;margin:10px 0 0}
+@media(max-width:420px){.schedule-body{padding:11px 12px}.card-actions .hotel-detail .opening-schedule>summary{padding:10px 12px}.schedule-current{align-items:flex-start;flex-wrap:wrap;gap:7px}.schedule-current>div{flex-basis:100%}.schedule-current strong{font-size:17px}.schedule-count{font-size:12px}}

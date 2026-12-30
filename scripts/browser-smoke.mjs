@@ -126,6 +126,51 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    }
    await page.locator('#resetFilters').click();await expectIdle();
  });
+ await check('opening schedule evidence distinguishes targets, conflicts and missing dates',async()=>{
+   const q=page.locator('#q');
+   await page.locator('#resetFilters').click();await expectIdle();
+   const cases=[
+     ['Signia Hilton Tainan','Signia Hilton Tainan',['2026 年 7 月','2027 年上半年','2027 年 5 月','未註公告日期'],3],
+     ['Mandarin Oriental Setouchi at Naoshima','Mandarin Oriental Setouchi at Naoshima',['2027 年夏季','延期','新的日期未定','2028 年春季左右'],3],
+     ['The Rawai Phuket','The Rawai Phuket, LXR Hotels & Resorts',['2029 年','2027 年','仍待釐清'],4],
+     ['QT Parramatta','QT Parramatta',['2026 年開業','2027 年初開幕','未註公告日期'],2],
+     ['Diyida Kempinski','Diyida Kempinski Hotel',['目前歷史資料未收錄明確的早期開幕時程'],0]
+   ];
+   for(const [query,key,terms,minEntries] of cases){
+     await q.fill(query);await expectCount(1);await openHotel();
+     const schedule=dialog.locator('.opening-schedule');
+     assert(await schedule.isVisible()&&await schedule.evaluate(el=>el.open));
+     assert(await schedule.locator('.schedule-current strong').isVisible());
+     const contents=await schedule.innerText();
+     for(const term of terms)assert(contents.includes(term),key+' schedule missing '+term);
+     const rows=schedule.locator('.schedule-list li');
+     assert((await rows.count())>=minEntries);
+     if(!minEntries)assert.equal(await rows.count(),0);
+     const links=await rows.locator('a.schedule-source').evaluateAll(els=>els.map(el=>el.href));
+     assert.equal(links.length,await rows.count());
+     assert(links.every(href=>histories[key].events.some(e=>new URL(e.source).href===href)));
+     assert(await dialog.locator('#hotelDialogContent').evaluate(el=>el.scrollWidth<=el.clientWidth+2),'Schedule overflow');
+     assert(!(await dialog.locator('.hotel-history').evaluate(el=>el.open)));
+     if(query==='Signia Hilton Tainan'){
+       const times=await schedule.locator('time').allTextContents();
+       assert.deepEqual(times,['2025.11.12','2026.11.30']);
+       await schedule.locator('summary').scrollIntoViewIfNeeded();
+       await page.screenshot({path:'browser-results/'+name+'-opening-schedule.png',scale:'css'});
+       await schedule.locator('summary').click();assert(!await schedule.evaluate(el=>el.open));
+       await schedule.locator('summary').click();assert(await schedule.evaluate(el=>el.open));
+     }
+     await closeHotel();
+   }
+   if(name==='desktop'){
+     await q.fill('Signia Hilton Tainan');await expectCount(1);
+     await page.locator('#resultLine [data-layout=split]').click();
+     const schedule=page.locator('#splitDetail .opening-schedule');
+     assert(await schedule.isVisible()&&await schedule.evaluate(el=>el.open));
+     assert((await schedule.innerText()).includes('2026 年 7 月'));
+     await page.locator('#resultLine [data-layout=cards]').click();
+   }
+   await page.locator('#resetFilters').click();await expectIdle();
+ });
  await check('compact rows, quick controls and individual filters',async()=>{
    const mode=(group,layout)=>page.locator('#'+group+' [data-layout='+layout+']');
    const first=page.locator('.hotel-card').first();

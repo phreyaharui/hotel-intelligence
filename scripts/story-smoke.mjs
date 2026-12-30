@@ -19,9 +19,11 @@ for(const [name,engine,opts] of [
   await page.locator('#startPrompt').waitFor({state:'visible'});
   const updateLink=page.locator('.latest-update-link');
   const updateHref=await updateLink.getAttribute('href');
-  assert.equal(updateHref,'brands.html');
+  assert.equal(updateHref,'index.html?region=taiwan');
   await updateLink.click();
-  assert.equal(await page.title(),'Hotel Group & Brand Guide');
+  await page.locator('#results .hotel-card').first().waitFor({state:'visible'});
+  assert.equal(await page.locator('#region').inputValue(),'taiwan');
+  await page.goto(base+'brands.html',{waitUntil:'domcontentloaded'});
   await page.locator('.group-stories-entry').click();await waitCount(stories.length);
   assert.equal(await page.title(),'飯店拾光｜品牌沿革與小故事');await overflow();
   await page.goto(base+'brands.html',{waitUntil:'domcontentloaded'});
