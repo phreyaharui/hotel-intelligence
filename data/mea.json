@@ -4882,5 +4882,79 @@
       "杜拜卡萊爾酒店",
       "Carlyle Dubai DIFC"
     ]
+  },
+  {
+    "row": [
+      "Fairmont Sharm El Sheikh",
+      "埃及",
+      "Sharm El Sheikh",
+      "Fairmont",
+      "2027",
+      "月份待定 · 414 間",
+      "https://press.accor.com/the-world-awaits-accor-unveils-some-of-its-most-notable-2027-hotel-openings/?lang=eng",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "雅高籌備職缺",
+        "https://jobs.smartrecruiters.com/AccorHotel/744000156350136"
+      ],
+      [
+        "工程承包商公告",
+        "https://www.hassanallam.com/news/mechanical-and-electrical-work-for-fairmont-hotel-sharm-el-sheikh-egypt"
+      ]
+    ],
+    "progress": "雅高名單列 2027 年；官方籌備總經理職缺公布 414 間飯店客房及套房、316 戶品牌住宅另計。",
+    "risk": "設施工程與實際開幕日不同；房價尚未核實。",
+    "checked": "2026-12-30",
+    "adminDivision1": "南西奈省",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://press.accor.com/the-world-awaits-accor-unveils-some-of-its-most-notable-2027-hotel-openings/?lang=eng",
+      "checked": "2026-12-30"
+    },
+    "searchAliases": [
+      "沙姆沙伊赫費爾蒙",
+      "Sharm el-Sheikh"
+    ],
+    "bookingStatus": "訂房狀態待確認",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-30",
+      "openingLabel": "預計開幕",
+      "note": "尚無已核實的指定日期、房型及房價；開賣日期待確認。",
+      "url": "https://press.accor.com/the-world-awaits-accor-unveils-some-of-its-most-notable-2027-hotel-openings/?lang=eng",
+      "action": "查看官方資訊"
+    }
+  },
+  {
+    "row": [
+      "Mazeej Giza, Vignette Collection（暫名）",
+      "埃及",
+      "Giza",
+      "Vignette Collection",
+      "TBA",
+      "品牌確認 · 開幕年及房數待定",
+      "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-partners-with-guira-developments-to-bring-vignette-collection-to-the-pyramids-of-giza-in-egypt",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "2026 年 12 月 IHG 與 Guira Developments 簽約在 Mazeej Giza 開發奢華飯店，毗鄰金字塔與大埃及博物館。",
+    "risk": "官方未公布開幕年，Egypt Vision 2030 非本館開幕承諾。",
+    "checked": "2026-12-30",
+    "adminDivision1": "吉薩省",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-partners-with-guira-developments-to-bring-vignette-collection-to-the-pyramids-of-giza-in-egypt",
+      "checked": "2026-12-30"
+    },
+    "searchAliases": [
+      "吉薩金字塔 Vignette",
+      "Mazeej Giza"
+    ]
   }
 ]

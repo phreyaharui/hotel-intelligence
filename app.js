@@ -1,4 +1,4 @@
-const $=id=>document.getElementById(id), groups=[{"key":"taiwan","label":"台灣","count":17,"official":16},{"key":"japan","label":"日本","count":42,"official":42},{"key":"korea","label":"韓國","count":9,"official":8},{"key":"asia","label":"其他亞洲","count":138,"official":138},{"key":"europe","label":"歐洲","count":129,"official":129},{"key":"mea","label":"中東與非洲","count":127,"official":125},{"key":"americas","label":"美洲","count":133,"official":131},{"key":"oceania","label":"大洋洲","count":38,"official":38}], cache=new Map();
+const $=id=>document.getElementById(id), groups=[{"key":"taiwan","label":"台灣","count":19,"official":18},{"key":"japan","label":"日本","count":48,"official":48},{"key":"korea","label":"韓國","count":9,"official":8},{"key":"asia","label":"其他亞洲","count":146,"official":146},{"key":"europe","label":"歐洲","count":135,"official":135},{"key":"mea","label":"中東與非洲","count":129,"official":127},{"key":"americas","label":"美洲","count":136,"official":134},{"key":"oceania","label":"大洋洲","count":38,"official":38}], cache=new Map();
 let records=[],shown=[],fav=[],page=1,bookState='',ready=false;
 let visibleRows=[],splitHotel='';
 let linkedBrand=null,linkIndex=null,hotelTimeline=Object.create(null);
@@ -302,7 +302,7 @@ $('results').addEventListener('click',event=>{
   const hotel=visibleRows.find(o=>o.row[0]===row.dataset.hotelCard);
   openHotelDialog(hotel,trigger||row.querySelector($('results').classList.contains('compact')?'.row-toggle':'.detail-trigger'));
 });
-const summary=[['已收錄',groups.reduce((sum,g)=>sum+g.count,0)],['官方來源',groups.reduce((sum,g)=>sum+g.official,0)],['媒體資訊',groups.reduce((sum,g)=>sum+g.count-g.official,0)],['有資料市場',86]];
+const summary=[['已收錄',groups.reduce((sum,g)=>sum+g.count,0)],['官方來源',groups.reduce((sum,g)=>sum+g.official,0)],['媒體資訊',groups.reduce((sum,g)=>sum+g.count-g.official,0)],['有資料市場',88]];
 $('stats').textContent=summary.map(([key,value])=>key+' '+value).join('　·　');
 for(const g of groups)$('region').add(new Option(g.label,g.key));
 for(const [key,label] of Object.entries(states)){

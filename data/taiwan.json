@@ -684,5 +684,114 @@
       "action": "查看林口兩館時程"
     },
     "bookingStatus": "訂房待確認"
+  },
+  {
+    "row": [
+      "The Howard Taipei, Autograph Collection",
+      "台灣",
+      "台北大安區",
+      "Autograph Collection",
+      "2027",
+      "5 月 · 606 間",
+      "https://www.marriott.com/en-us/destinations/china/taiwan/new-hotels.mi",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "萬豪飯店頁",
+        "https://www.marriott.com/en-us/hotels/tpeth-the-howard-taipei-autograph-collection/overview/"
+      ],
+      [
+        "觀光署旅宿資料",
+        "https://media.taiwan.net.tw/zh-tw/portal/travel/details/hotel_a15010000h_006209"
+      ],
+      [
+        "飯店簽約及翻修公告報導",
+        "https://www.cna.com.tw/news/ahel/202401290296.aspx"
+      ]
+    ],
+    "progress": "萬豪新開幕名單列 2027 年 5 月，觀光署旅宿資料列 606 間；台北福華原館仍可營運，新品牌訂房尚未開放。",
+    "risk": "觀光署敘述記載 2011 年五星評鑑，現行星等欄未列；保留原館五星定位，不宣稱新館已獲有效五星評鑑。產權延續及正式品牌啟用日待確認。",
+    "checked": "2026-12-30",
+    "adminDivision1": "臺北市",
+    "scopeReview": {
+      "basis": "five-star",
+      "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/hotel_a15010000h_006209",
+      "checked": "2026-12-30"
+    },
+    "searchAliases": [
+      "台北福華大飯店傲途格精選",
+      "台北福華大飯店",
+      "Howard Plaza Taipei"
+    ],
+    "formerName": "The Howard Plaza Hotel Taipei",
+    "ownerReview": {
+      "continuity": "unverified",
+      "checked": "2026-12-30",
+      "sources": [
+        "https://www.marriott.com/en-us/destinations/china/taiwan/new-hotels.mi",
+        "https://www.marriott.com/en-us/hotels/tpeth-the-howard-taipei-autograph-collection/overview/",
+        "https://media.taiwan.net.tw/zh-tw/portal/travel/details/hotel_a15010000h_006209",
+        "https://www.cna.com.tw/news/ahel/202401290296.aspx"
+      ]
+    },
+    "bookingStatus": "尚未開放訂房",
+    "booking": {
+      "status": "closed",
+      "checked": "2026-12-30",
+      "openingLabel": "預計開幕",
+      "note": "萬豪飯店頁明示尚未接受此品牌的訂房；原福華營運或訂房並非萬豪新品牌已開放。",
+      "url": "https://www.marriott.com/en-us/hotels/tpeth-the-howard-taipei-autograph-collection/overview/",
+      "action": "查看官方資訊"
+    }
+  },
+  {
+    "row": [
+      "Sheraton New Taipei Xinzhuang",
+      "台灣",
+      "新北新莊區",
+      "Sheraton",
+      "2027",
+      "1 月 · 146 間",
+      "https://www.marriott.com/en-us/destinations/china/taiwan/new-hotels.mi",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "萬豪飯店頁",
+        "https://www.marriott.com/en-us/hotels/tpesx-sheraton-new-taipei-xinzhuang/overview/"
+      ],
+      [
+        "飯店開幕規劃報導",
+        "https://travel.udn.com/travel/story/7934/9712414"
+      ]
+    ],
+    "progress": "萬豪名單列 2027 年 1 月開幕，飯店官網公布 146 間客房與套房、餐廳及泳池；先前報導目標 2026 年第 4 季。",
+    "risk": "五星為該館開發定位報導，非觀光署已取得五星評鑑證明。官方房價及正式開幕日待確認。",
+    "checked": "2026-12-30",
+    "adminDivision1": "新北市",
+    "scopeReview": {
+      "basis": "five-star",
+      "source": "https://travel.udn.com/travel/story/7934/9712414",
+      "checked": "2026-12-30"
+    },
+    "searchAliases": [
+      "新北炎洲喜來登酒店",
+      "炎洲喜來登",
+      "新莊喜來登"
+    ],
+    "bookingStatus": "訂房狀態待確認",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-30",
+      "openingLabel": "預計開幕",
+      "note": "尚無已核實的指定日期、房型及房價；開賣日期待確認。",
+      "url": "https://www.marriott.com/en-us/hotels/tpesx-sheraton-new-taipei-xinzhuang/overview/",
+      "action": "查看官方資訊"
+    }
   }
 ]

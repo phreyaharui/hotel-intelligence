@@ -1305,5 +1305,276 @@
       "terms": "價格隨日期、房型及人數浮動，仍以當下官方訂房頁為準。"
     },
     "bookingStatus": "已開放訂房 · 飯店直訂"
+  },
+  {
+    "row": [
+      "Madarao Kogen Hotel – MGallery Collection",
+      "日本",
+      "斑尾高原",
+      "MGallery",
+      "2027",
+      "年底 · 80 間",
+      "https://press.accor.com/mgallery-collection-and-patience-capital-group-ascend-over-japans-twin-peaks-with-two-exciting-signing-announcements/?lang=eng",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "雅高與 Patience Capital Group 宣布翻修現有斑尾高原飯店，預計 2027 年底重開，規劃 80 間客房及滑雪與溫泉設施。",
+    "risk": "未確認前後實際不動產業主相同；不標品牌轉換。",
+    "checked": "2026-12-30",
+    "adminDivision1": "長野縣",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://press.accor.com/mgallery-collection-and-patience-capital-group-ascend-over-japans-twin-peaks-with-two-exciting-signing-announcements/?lang=eng",
+      "checked": "2026-12-30"
+    },
+    "searchAliases": [
+      "斑尾高原ホテル",
+      "斑尾高原美憬閣"
+    ],
+    "formerName": "Madarao Kogen Hotel",
+    "ownerReview": {
+      "continuity": "unverified",
+      "checked": "2026-12-30",
+      "sources": [
+        "https://press.accor.com/mgallery-collection-and-patience-capital-group-ascend-over-japans-twin-peaks-with-two-exciting-signing-announcements/?lang=eng"
+      ]
+    },
+    "bookingStatus": "訂房狀態待確認",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-30",
+      "openingLabel": "預計開幕",
+      "note": "尚無已核實的指定日期、房型及房價；開賣日期待確認。",
+      "url": "https://press.accor.com/mgallery-collection-and-patience-capital-group-ascend-over-japans-twin-peaks-with-two-exciting-signing-announcements/?lang=eng",
+      "action": "查看官方資訊"
+    }
+  },
+  {
+    "row": [
+      "Hotel Mount Fuji, Vignette Collection",
+      "日本",
+      "山中湖村",
+      "Vignette Collection",
+      "2029",
+      "春季 · 約 150 間",
+      "https://www.ihgplc.com/en/news-and-media/news-releases/2026/third-iconic-hotel-joins-ihgs-vignette-collection-in-japan",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "飯店整修公告",
+        "https://mtfuji-hotel.com/new/stay/l5kk3r00000033cp.html"
+      ]
+    ],
+    "progress": "富士急行與洲際集團合作引進 Vignette Collection；官網指 2027 年 9 月開始大規模整修、縮小營業，2029 年春目標啟用新品牌。",
+    "risk": "工程期間部分客房及設施繼續營業，非全館閉館；實際不動產業主延續待確認。",
+    "checked": "2026-12-30",
+    "adminDivision1": "山梨縣",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/third-iconic-hotel-joins-ihgs-vignette-collection-in-japan",
+      "checked": "2026-12-30"
+    },
+    "searchAliases": [
+      "ホテルマウント富士",
+      "富士山大飯店",
+      "山中湖"
+    ],
+    "formerName": "Hotel Mount Fuji",
+    "ownerReview": {
+      "continuity": "unverified",
+      "checked": "2026-12-30",
+      "sources": [
+        "https://www.ihgplc.com/en/news-and-media/news-releases/2026/third-iconic-hotel-joins-ihgs-vignette-collection-in-japan",
+        "https://mtfuji-hotel.com/new/stay/l5kk3r00000033cp.html"
+      ]
+    }
+  },
+  {
+    "row": [
+      "SHUHARI Izu Oshima",
+      "日本",
+      "伊豆大島",
+      "SHUHARI",
+      "2028",
+      "月份及房數待公布",
+      "https://shuharesorts.co.jp/",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "母公司成立及品牌公告",
+        "https://prtimes.jp/main/html/rd/p/000000022.000128983.html"
+      ]
+    ],
+    "progress": "Shu Ha Resorts 官方網站列伊豆大島首館於 2028 年開幕；母公司 Maruhan 公告新品牌為奢華飯店。",
+    "risk": "",
+    "checked": "2026-12-30",
+    "adminDivision1": "東京都",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://prtimes.jp/main/html/rd/p/000000022.000128983.html",
+      "checked": "2026-12-30"
+    },
+    "searchAliases": [
+      "守破離 伊豆大島",
+      "シュハリ 伊豆大島",
+      "SHUHARI"
+    ]
+  },
+  {
+    "row": [
+      "AWAJI LAGOON SUITES 天澪",
+      "日本",
+      "洲本市小路谷",
+      "AWAJI LAGOON SUITES",
+      "2027",
+      "1 月 29 日 · 25 間",
+      "https://www.tenrei-awaji.com/",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "業者訂房公告",
+        "https://prtimes.com/main/html/rd/p/000000025.000122012.html"
+      ],
+      [
+        "早期開發計畫",
+        "https://prtimes.com/main/html/rd/p/000000023.000122012.html"
+      ]
+    ],
+    "progress": "Hotel New Awaji 集團公布 2027 年 1 月 29 日正式開幕，第一期 4 間加新建 21 間共 25 間套房／別墅，皆附私人溫泉露天浴池。2026 年 11 月 1 日已開始訂房。",
+    "risk": "",
+    "checked": "2026-12-30",
+    "adminDivision1": "兵庫縣",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://prtimes.com/main/html/rd/p/000000023.000122012.html",
+      "checked": "2026-12-30"
+    },
+    "searchAliases": [
+      "淡路ラグーンスイート 天澪",
+      "淡路潟湖套房天澪",
+      "Awaji Lagoon Suites Tenrei"
+    ],
+    "bookingStatus": "已開放訂房 · 飯店直訂",
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-30",
+      "openingLabel": "預計開幕",
+      "note": "業者公告 2026 年 11 月 1 日開始接受宿泊預訂，官網連至專案訂房系統。未核實指定兩人房型及含稅總價，不列實測房價。",
+      "url": "https://reserve.489ban.net/client/tenrei-awaji/0/detail/1364701",
+      "action": "查看飯店訂房",
+      "channel": "飯店直訂",
+      "salesStart": "2026-11-01",
+      "localName": "淡路ラグーンスイート 天澪"
+    }
+  },
+  {
+    "row": [
+      "あわじ浜離宮 ヴィラ松濤",
+      "日本",
+      "南淡路市慶野松原",
+      "New Awaji",
+      "2027",
+      "3 月 30 日 · 36 間",
+      "https://www.hamarikyu-shoto.com/",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "業者開幕及開賣公告",
+        "https://www.newawaji-hotels.com/corporate/news/44/"
+      ],
+      [
+        "早期開發計畫",
+        "https://prtimes.com/main/html/rd/p/000000023.000122012.html"
+      ],
+      [
+        "9 月開幕計畫",
+        "https://prtimes.jp/main/html/rd/p/000000024.000122012.html"
+      ]
+    ],
+    "progress": "Hotel New Awaji 集團新建全包式奢華度假飯店，36 間客房中 16 間附溫泉露天浴池。12 月 24 日公告 2027 年 3 月 30 日開幕，1 月 1 日日本時間中午開始預訂。",
+    "risk": "全館有不同房型級距，不是 36 棟私人別墅。",
+    "checked": "2026-12-30",
+    "adminDivision1": "兵庫縣",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://prtimes.com/main/html/rd/p/000000023.000122012.html",
+      "checked": "2026-12-30"
+    },
+    "searchAliases": [
+      "淡路濱離宮 Villa 松濤",
+      "Awaji Hamarikyu Villa Shoto",
+      "ヴィラ松濤"
+    ],
+    "bookingStatus": "尚未開放訂房",
+    "booking": {
+      "status": "closed",
+      "checked": "2026-12-30",
+      "openingLabel": "預計開幕",
+      "note": "依 12 月 24 日更新，2027 年 1 月 1 日日本時間 12:00／台灣 11:00 才開放。",
+      "url": "https://www.newawaji-hotels.com/corporate/news/44/",
+      "action": "查看官方資訊",
+      "salesStart": "2027-01-01"
+    }
+  },
+  {
+    "row": [
+      "別邸 蝦夷富士",
+      "日本",
+      "洞爺湖溫泉",
+      "別邸 蝦夷富士",
+      "2027",
+      "12 月 · 61 間",
+      "https://www.belluna.co.jp/news/newsrelease/2026/20260605.html",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "集團財務簡報第 16 頁",
+        "https://www.belluna.co.jp/irinfo/pdf/J/BusinessResults2609J.pdf#page=16"
+      ],
+      [
+        "鄰館工程公告",
+        "https://www.konosumika.com/en/archives/5244"
+      ]
+    ],
+    "progress": "Belluna 子公司 Granbell Hokkaido 宣布新奢華度假村 2027 年 12 月開幕，61 間均有露天浴池及露台；不同於鄰近的湖の栖與洞爺 Sun Palace。",
+    "risk": "",
+    "checked": "2026-12-30",
+    "adminDivision1": "北海道",
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.belluna.co.jp/news/newsrelease/2026/20260605.html",
+      "checked": "2026-12-30"
+    },
+    "searchAliases": [
+      "別邸蝦夷富士",
+      "Bettei Ezo Fuji",
+      "洞爺湖"
+    ],
+    "bookingStatus": "訂房狀態待確認",
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-30",
+      "openingLabel": "預計開幕",
+      "note": "尚無已核實的指定日期、房型及房價；開賣日期待確認。",
+      "url": "https://www.belluna.co.jp/news/newsrelease/2026/20260605.html",
+      "action": "查看官方資訊"
+    }
   }
 ]
