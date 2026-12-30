@@ -250,3 +250,9 @@ body:has(.guide-dialog[open]){overflow:hidden}
 @media (min-width:601px){
  .guide-dialog-content .brand-choice-grid:has(>.brand-select:last-child:nth-child(odd))::after{content:"";display:block;min-width:0;background:#fff;pointer-events:none}
 }
+
+/* Link to the editorial stories without adding a fourth primary tab. */
+.group-stories-entry{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:13px 0 0;padding:12px 15px;border:1px solid #d3ded1;border-radius:9px;background:#eaf0e7;color:#264c3c;text-decoration:none;min-width:0}
+.group-stories-entry:hover{background:#e1eadf}.group-stories-entry-name{font:700 16px/1.5 var(--sans)}.group-stories-entry-note{font-size:13px;color:#51685a}.group-stories-entry-cta{margin-left:auto;font-weight:700;font-size:13px;color:#2c624b}
+.group-stories-shortcut{display:inline-flex;align-items:center;min-height:36px;padding:6px 10px;border:1px solid #cfdccd;border-radius:6px;background:#f0f5ed;color:#265a44;font-size:13px;font-weight:700;text-decoration:none;margin-top:8px;overflow-wrap:anywhere}
+@media(max-width:390px){.group-stories-entry{gap:6px;padding:10px 12px}.group-stories-entry-cta{font-size:12px}.group-stories-entry-note{font-size:12px}}

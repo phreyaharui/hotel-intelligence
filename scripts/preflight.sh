@@ -9,6 +9,8 @@ node --check crosslinks.js
 node scripts/test-crosslinks.cjs
 node --check app.js
 node --check brands.js
+node --check stories.js
+node scripts/validate-group-stories.mjs
 node --check memberships.js
 node scripts/validate-memberships.mjs
 node --check legacy-guide.js

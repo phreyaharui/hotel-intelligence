@@ -1,6 +1,7 @@
 const $=id=>document.getElementById(id);
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let groups=[],alliances=[],guideIndex=null,targetBrand='',visibleGroups=[],directoryView='group';
+let groupStoryCounts=new Map();
 const disclosureState=new Map();
 let disclosureMode='browse';
 function disclosure(key,defaultOpen=false){key=disclosureMode+'|'+key;return ' data-disclosure="'+esc(key)+'"'+((disclosureState.has(key)?disclosureState.get(key):defaultOpen)?' open':'')}
@@ -221,10 +222,12 @@ function groupContent(g){
   const full=groups.find(x=>x.id===g.id)||g;
   const brands=showAllBrands?full.brands:g.brands;
   const more=brands.length<full.brands.length?'<button type="button" class="group-show-all">查看全部 '+full.brands.length+' 筆旗下紀錄</button>':'';
+  const storyCount=groupStoryCounts.get(g.id)||0;
+  const storyLink=storyCount?'<a class="group-stories-shortcut" href="stories.html?group='+esc(g.id)+'">飯店拾光 · '+storyCount+' 則小故事</a>':'';
   const tabs=[['brands','旗下品牌',brands.length],['about','集團介紹',''],['history','企業沿革',(full.history||[]).length]];
   const buttons=tabs.map(([key,label,count])=>'<button type="button" data-guide-tab="'+key+'" aria-pressed="'+(guideTab===key)+'" aria-controls="guidePanel-'+key+'">'+label+(count!==''?' <small>'+count+'</small>':'')+'</button>').join('');
   const panel=(key,content)=>'<section id="guidePanel-'+key+'" data-guide-panel="'+key+'"'+(guideTab===key?'':' hidden')+'>'+content+'</section>';
-  return '<div class="guide-group-intro"><div class="guide-group-cover"><div class="group-country">'+flag(g.countryCode)+esc(g.country)+'</div><h2>'+esc(g.name)+'</h2>'+(g.zh&&g.zh!==g.name?'<p class="group-zh">'+esc(g.zh)+'</p>':'')+'<div class="guide-group-stats"><span><strong>'+full.brands.length+'</strong> 筆紀錄</span><span><strong>'+(full.history||[]).length+'</strong> 筆沿革</span></div></div><div class="guide-group-plans" data-plan-key="'+esc(g.id)+'">'+membershipLinks(g.id)+'</div></div>'+
+  return '<div class="guide-group-intro"><div class="guide-group-cover"><div class="group-country">'+flag(g.countryCode)+esc(g.country)+'</div><h2>'+esc(g.name)+'</h2>'+(g.zh&&g.zh!==g.name?'<p class="group-zh">'+esc(g.zh)+'</p>':'')+'<div class="guide-group-stats"><span><strong>'+full.brands.length+'</strong> 筆紀錄</span><span><strong>'+(full.history||[]).length+'</strong> 筆沿革</span></div></div><div class="guide-group-plans" data-plan-key="'+esc(g.id)+'">'+membershipLinks(g.id)+'</div>'+storyLink+'</div>'+
     '<div class="guide-group-tabs" role="group" aria-label="集團介紹分頁">'+buttons+'</div>'+
     panel('brands','<div class="guide-section-heading"><h3>旗下品牌分類</h3><span>'+brands.length+' 筆紀錄</span></div>'+more+'<div class="brand-list">'+brandSections(brands,true,g.id)+'</div>')+
     panel('about','<section class="group-story"><div class="group-section-kicker" aria-hidden="true">THE GROUP</div><h3>集團故事</h3><p class="guide-group-description">'+esc(g.description)+'</p></section><section class="group-source"><h3>官方資料</h3><div class="brand-evidence">'+sourceLink(g.source,g.countryCode==='TW'?'集團官方資料':'集團官方品牌目錄')+' '+sourceLink(g.heritageSource,'集團沿革來源')+'</div></section>'+subgroupSection(full))+
@@ -336,9 +339,13 @@ function updateGuideDate(groups,heritageUpdated){
   if(label && latest) label.textContent='Last updated · '+latest.replaceAll('-','.');
 }
 async function load(){try{
+ const storyRequest=fetch('data/group-stories.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
  const planRequest=fetch('data/memberships.json',{cache:'no-cache'})
     .then(r=>r.ok?r.json():[]).catch(()=>[]);
  const r=await fetch('data/brands.json',{cache:'no-cache'});if(!r.ok)throw Error(r.status);const data=await r.json();groups=data.groups;alliances=data.alliances||[];guideIndex=HotelLinks.createIndex(data);updateGuideDate(groups,data.heritageUpdated);populateCountries();
+ const storyData=await storyRequest;
+ groupStoryCounts=new Map();
+ for(const story of storyData?.stories||[])for(const [id] of story.groups||[])groupStoryCounts.set(id,(groupStoryCounts.get(id)||0)+1);
  const filter=$('groupFilter');
  filter.replaceChildren(new Option('所有集團',''),...groups.map(g=>new Option(g.zh||g.name,g.id)));
  const params=new URLSearchParams(location.search);

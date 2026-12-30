@@ -1,0 +1,3451 @@
+{
+  "updated": "2026-12-30",
+  "stories": [
+    {
+      "id": "hilton-host-marriott",
+      "kind": "人物淵源",
+      "title": "希爾頓的掌舵人，為什麼曾在 Host Marriott？",
+      "summary": "兩個競爭集團之間，還隔著一家從萬豪拆分出來的飯店地產公司。",
+      "groups": [
+        [
+          "LHI-GRP-00010",
+          "Hilton 希爾頓"
+        ],
+        [
+          "LHI-GRP-00017",
+          "Marriott 萬豪"
+        ]
+      ],
+      "relations": [
+        [
+          "Marriott Corporation",
+          "1993 分拆",
+          "Marriott International"
+        ],
+        [
+          "Marriott Corporation",
+          "1993 地產事業分拆",
+          "Host Marriott"
+        ],
+        [
+          "Host Marriott",
+          "2006 更名",
+          "Host Hotels & Resorts"
+        ],
+        [
+          "Christopher Nassetta",
+          "2000–2007 掌舵 Host；2007 加入",
+          "Hilton"
+        ]
+      ],
+      "facts": [
+        [
+          "1993",
+          "原萬豪公司分拆。Marriott International 承接住宿品牌管理與特許等業務；Host Marriott 保留住宿不動產與其他事業。",
+          1
+        ],
+        [
+          "2006.04",
+          "Host Marriott 於 4 月 10 日宣布已完成從喜達屋購入 28 間飯店，為該筆較大交易的主要部分，並於 4 月 17 日改名 Host Hotels & Resorts，以反映跨品牌資產組合。",
+          2
+        ],
+        [
+          "2007",
+          "Christopher Nassetta 自 Host 卸任後加入希爾頓；他從 2000 年起擔任 Host 的 CEO，並於 2007 年開始領導希爾頓。",
+          3
+        ]
+      ],
+      "takeaway": "Host Hotels 是飯店地產投資公司，並非今天的 Marriott International。這段關係是企業分拆及人才流動，不能據此認為希爾頓是萬豪旗下公司。",
+      "sources": [
+        [
+          "Host Hotels 官方沿革",
+          "https://www.hosthotels.com/Our-Company/History"
+        ],
+        [
+          "Host 2006 收購公告",
+          "https://ir.hosthotels.com/news-releases/news-release-details/host-marriott-corporation-announces-completion-acquisition-28"
+        ],
+        [
+          "Hilton 官方高階主管履歷",
+          "https://stories.hilton.com/bio/christopher-j-nassetta"
+        ]
+      ],
+      "narrative": [
+        [
+          "希爾頓和萬豪一直是飯店市場上的對手，但 Hilton 的 Christopher Nassetta 卻曾掌舵一家名叫 Host Marriott 的公司。要理解這件事，得先回到 1993 年：萬豪把旗下業務拆分，其中 Marriott International 主攻品牌與飯店管理，Host Marriott 則保有相當多的飯店不動產。從此，兩家公司並非同一個營運集團。",
+          [
+            1
+          ]
+        ],
+        [
+          "Host 的定位愈來愈接近跨品牌不動產投資，而不是專為萬豪經營飯店。2006 年它從喜達屋購入一大批飯店，同年改名 Host Hotels & Resorts。Nassetta 在這個地產平台擔任 CEO 多年後，於 2007 年加入 Hilton。因此這場人才流動的背景是飯店地產與管理事業的分離，並不是萬豪把主管派往旗下品牌。",
+          [
+            2,
+            3
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "denizen-starwood",
+      "kind": "商業競爭",
+      "title": "還沒開成的 Denizen：希爾頓與喜達屋的官司",
+      "summary": "一個生活風格品牌的計畫，讓兩家競爭對手對簿公堂；當年的喜達屋後來又進入萬豪。",
+      "groups": [
+        [
+          "LHI-GRP-00010",
+          "Hilton 希爾頓"
+        ],
+        [
+          "LHI-GRP-00017",
+          "Marriott 萬豪"
+        ]
+      ],
+      "relations": [
+        [
+          "原 Starwood Hotels & Resorts",
+          "2009 提起訴訟",
+          "Hilton"
+        ],
+        [
+          "Hilton",
+          "2010 達成和解",
+          "原 Starwood"
+        ],
+        [
+          "原 Starwood",
+          "2016 被收購",
+          "Marriott International"
+        ]
+      ],
+      "facts": [
+        [
+          "2009.04",
+          "原喜達屋向希爾頓及曾在喜達屋任職的高階主管提告，主張專有及機密資料遭不當取得、被用於新生活風格品牌的開發。法院隨後下達初步禁制令，暫停 Denizen 品牌發展。",
+          1
+        ],
+        [
+          "2010.12",
+          "雙方達成和解。希爾頓披露文件記載支付喜達屋 7,500 萬美元，另有其他擔保及對價，並接受兩年生活風格／精品飯店業務相關限制。",
+          2
+        ],
+        [
+          "2013.01",
+          "兩年禁制限制於 2012 年底屆滿，訴訟在 2013 年 1 月 30 日結案。",
+          2
+        ],
+        [
+          "2016",
+          "萬豪收購原喜達屋集團，包含 W、Westin、Sheraton 等品牌。",
+          3
+        ]
+      ],
+      "takeaway": "這是當時希爾頓與原喜達屋的法律爭議，不是萬豪在 2009 年提告；和解及訴訟主張也不等同法院就全部指控作出實體判決。Denizen 本身沒有成為今日希爾頓的營運品牌。",
+      "sources": [
+        [
+          "喜達屋 2009 年 SEC 披露",
+          "https://www.sec.gov/Archives/edgar/data/316206/000095015309000311/p14819b2e424b2.htm"
+        ],
+        [
+          "希爾頓 LXR 特許經營披露文件（PDF 第 21 頁）",
+          "https://hilton-ds.go-vip.net/wp-content/uploads/2023/04/Franchise-Disclosure-Document-2023-US-LXR.pdf#page=21"
+        ],
+        [
+          "萬豪官方沿革",
+          "https://www.marriott.com/about/culture-and-values/history.mi"
+        ]
+      ],
+      "narrative": [
+        [
+          "2009 年希爾頓正準備推出名為 Denizen 的生活風格飯店品牌。這類品牌的難處不只是設計房間，而是建立能快速展店的定位與營運方法。喜達屋發現競爭對手聘用了曾在己方任職的主管，遂提出訴訟，主張包括機密資料在內的資訊遭到不當取得與利用。法院先暫停 Denizen 的開發，案件尚未進入對全部指控的終局判決。",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "2010 年兩家公司選擇和解。希爾頓後來公開披露支付的 7,500 萬美元與兩年的業務限制，Denizen 也沒有成為今日仍營運的品牌。此事真正連到萬豪是在 2016 年收購喜達屋之後；不能將較晚發生的集團收購，回推成萬豪當年就與希爾頓打官司。",
+          [
+            2,
+            3
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "two-starwoods",
+      "kind": "品牌身世",
+      "title": "喜達屋消失了嗎？兩個 Starwood 的故事",
+      "summary": "萬豪收購的舊喜達屋與 2025 年重新使用 Starwood 名稱的公司，原來有共同創辦人，卻是不同企業。",
+      "groups": [
+        [
+          "LHI-GRP-00017",
+          "Marriott 萬豪"
+        ],
+        [
+          "LHI-GRP-00056",
+          "Starwood Hotels 喜達屋"
+        ]
+      ],
+      "relations": [
+        [
+          "Barry Sternlicht",
+          "1995 創立",
+          "原 Starwood Hotels & Resorts"
+        ],
+        [
+          "原 Starwood",
+          "2016 被收購",
+          "Marriott International"
+        ],
+        [
+          "Barry Sternlicht",
+          "另創 SH Hotels & Resorts",
+          "Starwood Capital 關係企業"
+        ],
+        [
+          "SH Hotels & Resorts",
+          "2025.03 更名",
+          "現 Starwood Hotels"
+        ]
+      ],
+      "facts": [
+        [
+          "1995",
+          "Barry Sternlicht 創立原 Starwood Hotels & Resorts Worldwide；他也是 1991 年創立的 Starwood Capital Group 的創辦人。",
+          1
+        ],
+        [
+          "2016",
+          "Marriott International 完成對原喜達屋的收購；2019 年將 SPG 等計畫整合為 Marriott Bonvoy。",
+          2
+        ],
+        [
+          "2025.03.05",
+          "Sternlicht 後來創立的 SH Hotels & Resorts 正式宣布改名 Starwood Hotels；經營 1 Hotels、Baccarat Hotels 和 Treehouse Hotels。",
+          3
+        ]
+      ],
+      "takeaway": "現在的 Starwood Hotels 是 Starwood Capital Group 的關係企業，不是當年被萬豪收購的原喜達屋。兩者有創辦人淵源，但現在的 1 Hotels、Baccarat 和 Treehouse 不因同名而隸屬萬豪。",
+      "sources": [
+        [
+          "Starwood Capital 官方團隊履歷",
+          "https://www.starwoodcapital.com/who-we-are/our-team/"
+        ],
+        [
+          "萬豪官方沿革",
+          "https://www.marriott.com/about/culture-and-values/history.mi"
+        ],
+        [
+          "Starwood Hotels 2025 更名公告",
+          "https://www.starwoodhotels.com/press-release/sh-hotels-resorts-becomes-starwood-hotels-marking-decade-transformation-and-growth"
+        ]
+      ],
+      "narrative": [
+        [
+          "如果今天看到「Starwood Hotels」的招牌，可能會以為萬豪旗下的舊喜達屋又回來了。其實兩個名字背後的橋梁是同一個人：Barry Sternlicht。他先創立 Starwood Capital，再建立當年的 Starwood Hotels & Resorts Worldwide，將其發展成擁有 W、Sheraton、Westin 等品牌的飯店集團。",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "原集團在 2016 年被萬豪收購，之後會員計畫併入 Bonvoy；Sternlicht 的另一個飯店平台 SH Hotels & Resorts 卻持續發展自己的品牌。2025 年該平台宣布重新採用 Starwood Hotels 名稱，延續創辦人的品牌淵源，但經營的是 1 Hotels、Baccarat 和 Treehouse 等。因此名稱重現不等於舊喜達屋從萬豪分拆，也不代表這些新品牌加入 Bonvoy。",
+          [
+            2,
+            3
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "regent-silks-ihg",
+      "kind": "品牌身世",
+      "title": "麗晶的旅行：從四季、Carlson 到台灣晶華與 IHG",
+      "summary": "台北晶華曾以麗晶之名開業，後來反過來買下全球品牌，再與洲際酒店集團合作。",
+      "groups": [
+        [
+          "LHI-GRP-00008",
+          "Four Seasons 四季"
+        ],
+        [
+          "LHI-GRP-00012",
+          "IHG 洲際"
+        ],
+        [
+          "LHI-GRP-00078",
+          "Silks 晶華"
+        ]
+      ],
+      "relations": [
+        [
+          "Four Seasons",
+          "1992 收購 Regent International Hotels",
+          "Regent"
+        ],
+        [
+          "Carlson",
+          "1996 取得新開發品牌權",
+          "Regent"
+        ],
+        [
+          "晶華",
+          "2010 向 Carlson 收購商標及特許權",
+          "Regent"
+        ],
+        [
+          "IHG",
+          "2018 入股 51%（海外品牌公司）",
+          "RHW"
+        ]
+      ],
+      "facts": [
+        [
+          "1992",
+          "四季收購 Regent International Hotels，從中取得亞洲多個飯店營運合約與後續以四季品牌開業的開發案。",
+          1
+        ],
+        [
+          "1996",
+          "依四季提交 SEC 的資料，Carlson 取得麗晶名稱的新開發權；四季仍可在若干既有管理飯店使用 Regent 名稱，兩者權利不完全相同。",
+          2
+        ],
+        [
+          "2010",
+          "台北晶華原名台北麗晶；官方歷史簡介與 2021 永續報告記載更名時間分別為 1993 年及 1994 年 7 月（後者同時列公司更名）。2010 年晶華向 Carlson 買下 Regent 全球商標及特許權。",
+          [
+            3,
+            8
+          ]
+        ],
+        [
+          "2018",
+          "IHG 以 3,900 萬美元取得與晶華合資之 Regent 海外品牌業務的 51% 股權，並約定分階段收購剩餘股份。",
+          4
+        ],
+        [
+          "2026.06–09",
+          "IHG 3 月行使額外 25 個百分點收購權，晶華半年報確認第一階段 13 個百分點已交割，6 月底晶華持股 36%；第二階段 12 個百分點預計 2027/1/31 前完成。IHG 9 月文件另預期剩餘 24 個百分點於 2028 年收購。",
+          [
+            5,
+            6,
+            9
+          ]
+        ]
+      ],
+      "takeaway": "截至晶華 2026 年 6 月財報，仍持有 RHW 36% 股份。RHW 掌握海外品牌商標與特許權；晶華集團官網仍說明台灣區的授權及管理事業。切勿把海外品牌交易誤寫成台北晶華飯店不動產出售或必然導入 IHG One Rewards。",
+      "sources": [
+        [
+          "四季官方 1990 年代沿革",
+          "https://www.fourseasons.com/about_four_seasons/four_seasons_history/1990_to_1999/"
+        ],
+        [
+          "四季年度資料：Carlson 合作（PDF 第 43 頁）",
+          "https://www.sec.gov/Archives/edgar/vprr/0202/02027807.pdf#page=43"
+        ],
+        [
+          "晶華官方歷史簡介（PDF 第 2 頁）",
+          "https://www.silkshotelgroup.com/pdf/2ddc7c_e52f0168802f4b6bacd79bc70b3ae950.pdf#page=2"
+        ],
+        [
+          "IHG 2018 收購公告",
+          "https://www.ihgplc.com/en/news-and-media/news-releases/2018/ihg-completes-acquisition-of-stake-in-regent-hotels-and-resorts"
+        ],
+        [
+          "晶華 2026 半年合併財報第 19–20 頁",
+          "https://digital.silkshotelgroup.com/Downloads/GroupWeb/Investment/Q2_2026_Consolidated_Financial_Report.pdf#page=19"
+        ],
+        [
+          "IHG 2026 年 9 月公開說明書第 112 頁",
+          "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/debt-investors/base-prospectus%20dated-3-september-2026.pdf#page=112"
+        ],
+        [
+          "晶華集團現行介紹",
+          "https://www.silkshotelgroup.com/tw/about"
+        ],
+        [
+          "晶華 2021 永續報告書公司沿革（PDF 第 5 頁）",
+          "https://digital.silkshotelgroup.com/Downloads/GroupWeb/Report/2021%E5%B9%B4%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8s.pdf#page=5"
+        ],
+        [
+          "晶華 2026 半年合併財報第 41 頁（分兩階段股權移轉）",
+          "https://digital.silkshotelgroup.com/Downloads/GroupWeb/Investment/Q2_2026_Consolidated_Financial_Report.pdf#page=41"
+        ]
+      ],
+      "narrative": [
+        [
+          "麗晶的曲折在於，一個飯店品牌的管理合約與商標權可以被分開交易。四季在 1992 年收購原 Regent 公司，獲得亞洲飯店營運與開發平台；數年後 Carlson 買下新開發所需的品牌權利，四季卻仍能管理若干既有麗晶飯店。因此那段時間可出現麗晶名稱相同、營運者不同的情況。",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "台灣晶華本來就是與麗晶有歷史關係的飯店集團，2010 年向 Carlson 取得全球商標與特許權。IHG 在 2018 年尋求強化頂級奢華品牌組合，透過合資取得海外麗晶業務的控制權，並約定逐步收購其餘股權。到 2026 年部分交割已完成、晶華仍持股，未完成的收購不能寫成既成事實。這也是為什麼麗晶的海外權利變動與台北晶華飯店本身，必須分開討論。",
+          [
+            3,
+            4,
+            5,
+            6,
+            7,
+            9
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "regent-conrad-singapore",
+      "kind": "單館換牌",
+      "title": "同一棟新加坡飯店，四季、嘉佩樂與希爾頓先後接手",
+      "summary": "昔日 Regent Singapore 曾由四季管理、之後由 Capella 接手；今天旅客認識它的名字是 Conrad Singapore Orchard。",
+      "groups": [
+        [
+          "LHI-GRP-00005",
+          "Capella 嘉佩樂"
+        ],
+        [
+          "LHI-GRP-00008",
+          "Four Seasons 四季"
+        ],
+        [
+          "LHI-GRP-00010",
+          "Hilton 希爾頓"
+        ],
+        [
+          "LHI-GRP-00012",
+          "IHG 洲際"
+        ]
+      ],
+      "relations": [
+        [
+          "Regent Singapore",
+          "1992–2018 管理",
+          "Four Seasons"
+        ],
+        [
+          "Regent Singapore",
+          "2019 營運交接",
+          "Capella Hotel Group"
+        ],
+        [
+          "Regent Singapore",
+          "分期翻修換牌",
+          "Conrad Singapore Orchard"
+        ]
+      ],
+      "facts": [
+        [
+          "1992–2018",
+          "四季管理 Regent Singapore 長達 26 年。業主 Pontiac Land 與四季同意管理合約於 2018 年底期滿不續約。",
+          1
+        ],
+        [
+          "2019.01.01",
+          "四季官方公告確認 Capella Hotel Group 接手營運，並沒有說飯店改掛 Capella 品牌。",
+          1
+        ],
+        [
+          "2022.10",
+          "希爾頓宣布與 Pontiac Land、Kajima Development 簽約，將原 Regent Singapore 分階段改造為 Conrad Singapore Orchard。",
+          2
+        ],
+        [
+          "2024.01.09",
+          "希爾頓宣布翻修後的 Conrad Singapore Orchard 正式開幕，445 間客房，並保留原址的餐飲特色，如 Manhattan Bar。",
+          3
+        ]
+      ],
+      "takeaway": "這是特定飯店的營運合約和品牌變化，不是四季、嘉佩樂、希爾頓或 IHG 之間的股權收購。",
+      "sources": [
+        [
+          "四季 2018 停止管理通知",
+          "https://press.fourseasons.com/content/fourseasons_pressroom/printView.html?pageToPrint=%2Fcontent%2Ffourseasons_pressroom%2Fen%2Fnews%2Fcorporate%2F2018%2Fexecutive_transition11"
+        ],
+        [
+          "希爾頓 2022 簽約公告",
+          "https://stories.hilton.com/releases/conrad-singapore-orchard-signing"
+        ],
+        [
+          "希爾頓正式開幕公告",
+          "https://stories.hilton.com/releases/conrad-singapore-orchard-debuts-bringing-a-new-sense-of-bold-yet-refined-luxury-to-the-garden-city"
+        ]
+      ],
+      "narrative": [
+        [
+          "新加坡原 Regent Singapore 的業主是 Pontiac Land。四季曾替這間飯店管理二十多年，但是管理合約有期限；2018 年底雙方選擇不續約，並不等於飯店消失。下一任營運者 Capella Hotel Group 在 2019 年接手，飯店仍以 Regent 名稱對外營運。",
+          [
+            1
+          ]
+        ],
+        [
+          "業主之後選擇與 Hilton 展開新的品牌合作。2022 年簽約後分階段翻修，2024 年正式以 Conrad Singapore Orchard 開幕。原址、445 間客房的飯店及 Manhattan Bar 等特色得以延續，改變的是管理和品牌。這個例子說明，旅客看到招牌改變的背後，常常是一份管理合約的交接，而非幾大飯店集團彼此收購。",
+          [
+            2,
+            3
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "slh-hyatt-hilton",
+      "kind": "會員合作",
+      "title": "SLH 為何從凱悅的會員世界走進希爾頓？",
+      "summary": "飯店精選聯盟不是品牌旗下飯店；會員渠道的合作也能改變旅客用點數入住的選擇。",
+      "groups": [
+        [
+          "LHI-GRP-00011",
+          "Hyatt 凱悅"
+        ],
+        [
+          "LHI-GRP-00010",
+          "Hilton 希爾頓"
+        ]
+      ],
+      "relations": [
+        [
+          "SLH",
+          "2018 會員合作",
+          "World of Hyatt"
+        ],
+        [
+          "Hyatt",
+          "2023 收購訂房平台",
+          "Mr & Mrs Smith"
+        ],
+        [
+          "SLH",
+          "2024 獨家策略合作",
+          "Hilton Honors"
+        ]
+      ],
+      "facts": [
+        [
+          "2018.08",
+          "凱悅與 Small Luxury Hotels of the World（SLH）宣布會員合作，合格參與飯店可透過凱悅渠道累積及兌換點數。",
+          1
+        ],
+        [
+          "2023.06",
+          "凱悅宣布完成收購精品奢華訂房平台 Mr & Mrs Smith，而非買下其所有成員飯店的資產。",
+          2
+        ],
+        [
+          "2024.02",
+          "希爾頓與 SLH 公布獨家策略合作。原凱悅與 SLH 的合作於同年結束。",
+          [
+            3,
+            6
+          ]
+        ],
+        [
+          "2024.04–07",
+          "凱悅 4 月開放 Mr & Mrs Smith 逾 700 間參與住宿；希爾頓 7 月公告近 400 間 SLH 參與合作的精品飯店進入其會員渠道。",
+          [
+            4,
+            5
+          ]
+        ]
+      ],
+      "takeaway": "SLH 是獨立飯店的集合；合作更換不是希爾頓收購 SLH 飯店。Mr & Mrs Smith 的平台收購和會員合作也應分開理解，各飯店權益以當前參與規定為準。",
+      "sources": [
+        [
+          "凱悅 2018 SLH 合作公告",
+          "https://newsroom.hyatt.com/news-releases?item=123717"
+        ],
+        [
+          "凱悅 2023 收購公告",
+          "https://newsroom.hyatt.com/2023-06-02-Hyatts-Transformative-Growth-Continues-More-Markets%2C-More-Segments%2C-More-Opportunities"
+        ],
+        [
+          "希爾頓 2024 策略合作公告",
+          "https://stories.hilton.com/releases/hilton-partners-with-small-luxury-hotels-of-the-world-to-dramatically-expand-global-luxury-portfolio"
+        ],
+        [
+          "凱悅 2024 Mr & Mrs Smith 開放公告",
+          "https://newsroom.hyatt.com/mmshotels"
+        ],
+        [
+          "希爾頓 2024 年 7 月 SLH 加入公告",
+          "https://stories.hilton.com/releases/hilton-expands-global-luxury-portfolio-with-nearly-400-extraordinary-boutique-hotels-through-its-exclusive-partnership-with-small-luxury-hotels-of-the-world"
+        ],
+        [
+          "原合作終止通知（凱悅會員公告）",
+          "https://world.hyatt.com/content/gp/zh-hant/landing/small-luxury-hotels-update.html"
+        ]
+      ],
+      "narrative": [
+        [
+          "SLH 的價值是把各地小型奢華獨立飯店聚集在同一平台。大型飯店集團若能合作，便能讓會員前往自己原本沒有品牌據點的目的地。凱悅於 2018 年與 SLH 建立會員合作，讓參與飯店進入 World of Hyatt 的訂房與點數體系。",
+          [
+            1
+          ]
+        ],
+        [
+          "五年後凱悅買下另一個精品飯店訂房平台 Mr & Mrs Smith，而 Hilton 在 2024 年宣布與 SLH 的獨家合作。原合作結束後，凱悅轉而接入自己的平台，希爾頓也擴充近 400 家 SLH 參與飯店。雖然時間順序清楚，公開公告沒有交代所有談判細節，不應斷言合作破裂出於私人恩怨。對會員來說，最重要的改變是訂房渠道與可用點數，而不是飯店被誰買走。",
+          [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "hyatt-minor-nh",
+      "kind": "商業競爭",
+      "title": "差一點屬於凱悅的 NH，最後為何進入 Minor？",
+      "summary": "西班牙的 NH Hotel Group 一度吸引凱悅表達收購興趣，最終由泰國 Minor 拿下控制權。",
+      "groups": [
+        [
+          "LHI-GRP-00011",
+          "Hyatt 凱悅"
+        ],
+        [
+          "LHI-GRP-00019",
+          "Minor Hotels 美諾"
+        ]
+      ],
+      "relations": [
+        [
+          "Hyatt",
+          "2018 表達收購興趣（未完成）",
+          "NH Hotel Group"
+        ],
+        [
+          "Minor International",
+          "2018 取得控制權",
+          "NH Hotel Group"
+        ],
+        [
+          "NH Hotel Group",
+          "2024 更名公司",
+          "Minor Hotels Europe & Americas"
+        ]
+      ],
+      "facts": [
+        [
+          "2018.07.26",
+          "凱悅向 NH 董事會提交收購意向函，構想將不動產與飯店管理平台分開。",
+          1
+        ],
+        [
+          "2018.07.30",
+          "凱悅更新公開聲明，認為當時成功公開收購的途徑已窄到不具可行性，未繼續提出公開收購。",
+          1
+        ],
+        [
+          "2018.10",
+          "Minor 完成強制公開收購要約，取得 NH Hotel Group 94.1% 股權。",
+          2
+        ],
+        [
+          "2024.04",
+          "NH Hotel Group 更改公司名為 Minor Hotels Europe & Americas；NH、NH Collection 等飯店品牌仍繼續營運。",
+          2
+        ]
+      ],
+      "takeaway": "凱悅曾表達意向，不代表 NH 曾隸屬凱悅，也不要把公司改名當作所有 NH 飯店集體換牌。",
+      "sources": [
+        [
+          "凱悅 2018 年 7 月 30 日公開聲明",
+          "https://newsroom.hyatt.com/nhhotelsupdate"
+        ],
+        [
+          "Minor 2024 公司更名公告（含 2018 交易）",
+          "https://www.minor.com/storage/update/press-releases/2024/04/20240422-mint-news1-en.pdf#page=1"
+        ]
+      ],
+      "narrative": [
+        [
+          "2018 年，凱悅看上 NH Hotel Group，希望把 NH 的不動產與飯店管理平台分開，再利用凱悅的品牌和全球網路提升價值。這個構想如果成功，凱悅便能大幅拓展歐洲據點；但當時 NH 已有重要股東，收購不是只憑一份出價就能成事。",
+          [
+            1
+          ]
+        ],
+        [
+          "凱悅在檢視最大股東新公布的資訊後，公開表示成功提出收購要約已不切實際，並退出該路徑。Minor 後來完成強制收購要約、持有 NH 94.1% 股權；2024 年公司更名 Minor Hotels Europe & Americas，保留 NH 等品牌。所謂凱悅「差點得到 NH」，實際上是有意競購卻未完成交易。",
+          [
+            1,
+            2
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ritz-four-seasons-chicago",
+      "kind": "單館換牌",
+      "title": "名字是麗思卡爾頓，服務卻曾由四季提供",
+      "summary": "The Ritz-Carlton Chicago 曾在四季管理下經營近四十年，是品牌名稱與營運商不同的經典例子。",
+      "groups": [
+        [
+          "LHI-GRP-00008",
+          "Four Seasons 四季"
+        ],
+        [
+          "LHI-GRP-00017",
+          "Marriott 萬豪"
+        ]
+      ],
+      "relations": [
+        [
+          "The Ritz-Carlton Chicago",
+          "1977 起長期管理",
+          "Four Seasons"
+        ],
+        [
+          "Four Seasons",
+          "2015.07.31 結束管理",
+          "The Ritz-Carlton Chicago"
+        ],
+        [
+          "The Ritz-Carlton Chicago",
+          "現行品牌體系",
+          "The Ritz-Carlton"
+        ]
+      ],
+      "facts": [
+        [
+          "1977",
+          "四季開始管理 The Ritz-Carlton Chicago。四季當年的公開申報資料記載它是四季管理的飯店。",
+          1
+        ],
+        [
+          "2015.07.31",
+          "四季與當時業主 JMB Realty 關係企業共同宣布結束該館管理合約；同城市的 Four Seasons Hotel Chicago 則繼續營運。",
+          2
+        ],
+        [
+          "現況",
+          "芝加哥麗思卡爾頓仍以 The Ritz-Carlton, Chicago 名稱列在品牌官方網站，與同城市的四季飯店不同。",
+          3
+        ]
+      ],
+      "takeaway": "一間掛麗思卡爾頓名稱的飯店曾由四季管理，不表示兩個飯店集團曾合併。此案例的關鍵是單館的管理權。",
+      "sources": [
+        [
+          "四季 2005 年 SEC 公開文件",
+          "https://www.sec.gov/Archives/edgar/data/1030555/000089882205000512/jun07_ex.txt"
+        ],
+        [
+          "四季 2015 停止管理公告",
+          "https://press.fourseasons.com/content/fourseasons_pressroom/printView.html?pageToPrint=%2Fcontent%2Ffourseasons_pressroom%2Fen%2Fnews%2Fcorporate%2F2015%2Frcchicago"
+        ],
+        [
+          "麗思卡爾頓芝加哥官網",
+          "https://www.ritzcarlton.com/en/hotels/chirz-the-ritz-carlton-chicago/overview/"
+        ]
+      ],
+      "narrative": [
+        [
+          "芝加哥曾出現一個很有趣的情況：一間名為 The Ritz-Carlton 的飯店，卻由 Four Seasons 經營。原因是飯店的名字與操作飯店的管理公司未必相同。1977 年四季取得該館管理合約；就算旅客看到的是 Ritz-Carlton，營運管理仍由四季提供。",
+          [
+            1
+          ]
+        ],
+        [
+          "2015 年管理合約結束後，這個安排才告一段落。今日芝加哥麗思卡爾頓依舊以該名稱經營，四季在同一城市也有自己另一間飯店。兩個集團不曾因這一棟飯店的合作而合併，這種單館管理權的歷史比表面招牌更有意思。",
+          [
+            2,
+            3
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "accor-frhi",
+      "kind": "集團收購",
+      "title": "雅高一次收進三個傳奇品牌：Fairmont、Raffles 與 Swissôtel",
+      "summary": "加拿大的歷史飯店、新加坡的經典奢華品牌及瑞士品牌，透過 FRHI 進入法國雅高的品牌組合。",
+      "groups": [
+        [
+          "LHI-GRP-00001",
+          "Accor 雅高"
+        ]
+      ],
+      "relations": [
+        [
+          "Fairmont · Raffles · Swissôtel",
+          "旗下三品牌",
+          "FRHI"
+        ],
+        [
+          "Accor",
+          "2016 收購 FRHI",
+          "FRHI"
+        ],
+        [
+          "QIA · KHC",
+          "交易對價包含股份",
+          "Accor"
+        ]
+      ],
+      "facts": [
+        [
+          "2015.12.09",
+          "雅高與 FRHI 股東簽訂收購全部股本的協議。",
+          1
+        ],
+        [
+          "2016.07.12",
+          "雅高經股東會核准後完成收購。依 2016 財報，交易對價含 8.4 億美元現金及約 4,670 萬股雅高股份。",
+          2
+        ],
+        [
+          "2016",
+          "原股東 Qatar Investment Authority 及 Kingdom Holding Company 因交易取得雅高當時的股權約 10.36% 與 5.79%。這是交易當時的數字，非現今持股。",
+          2
+        ]
+      ],
+      "takeaway": "收購的是 FRHI 的集團與品牌管理業務。大量飯店當時由長期管理合約營運，並非把世界各地所有 Fairmont、Raffles、Swissôtel 的房地產一起買下。",
+      "sources": [
+        [
+          "雅高 2016 交易公開文件",
+          "https://assets.group.accor.com/yrj0orc8tx24/7pJZpZoFUUiDxJ4QuM7ZTX/97376ab6f36653da6f4dc73a8b17f2a5/document_eva.pdf#page=86"
+        ],
+        [
+          "雅高 2016 合併財報第 10 頁",
+          "https://group.accor.com/-/media/corporate/investors/documents-financiers/2017/02/24/ah_plaquette_conso_31_dec_2016_en.pdf#page=10"
+        ]
+      ],
+      "narrative": [
+        [
+          "雅高原本就有龐大的飯店版圖，但高階品牌的歷史聲望與分布需要時間建立。FRHI 已集合 Fairmont、Raffles、Swissôtel 三個各自有歷史的品牌，於是雅高在 2015 年與 FRHI 股東談成交易。相較逐間開發，收購一整個品牌管理平台可以一次取得多個成熟網路。",
+          [
+            1
+          ]
+        ],
+        [
+          "2016 年交易交割，對價由現金及雅高新股組成。也就是說，原來的部分投資者並非單純拿錢離場，而是成為當時雅高股東。FRHI 的管理合約和品牌進入雅高體系，許多飯店的不動產仍由各自業主持有。這就是一次品牌組合的大轉折，而不是三個品牌旗下每一棟建築全被雅高買走。",
+          [
+            2
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "le-meridien-air-france",
+      "kind": "品牌身世",
+      "title": "艾美飯店的起點，其實是一家航空公司",
+      "summary": "Le Méridien 曾沿著法國航空的航線發展，後來透過喜達屋成為萬豪的一員。",
+      "groups": [
+        [
+          "LHI-GRP-00017",
+          "Marriott 萬豪"
+        ]
+      ],
+      "relations": [
+        [
+          "Air France",
+          "1972 創建巴黎首館",
+          "Le Méridien"
+        ],
+        [
+          "原 Starwood",
+          "2005 收購品牌及管理／特許業務",
+          "Le Méridien"
+        ],
+        [
+          "原 Starwood",
+          "2016 併入",
+          "Marriott"
+        ]
+      ],
+      "facts": [
+        [
+          "1972",
+          "法國航空創建巴黎 Le Méridien Paris Arc de Triomphe。品牌名稱源自地理上的經線，與航空旅行的全球路網相呼應。",
+          1
+        ],
+        [
+          "2005.11",
+          "喜達屋收購艾美品牌及約 122 間飯店度假村的相關管理和特許業務；當時部分自有及承租物業由其他投資方收購。",
+          2
+        ],
+        [
+          "2016",
+          "萬豪收購原喜達屋後，艾美加入萬豪品牌組合。",
+          3
+        ]
+      ],
+      "takeaway": "艾美與法國航空的淵源是真實歷史，但今日的艾美不是法國航空旗下飯店，也不據此推論法航會員可獲萬豪會籍禮遇。",
+      "sources": [
+        [
+          "艾美官方品牌歷史（德文）",
+          "https://le-meridien.marriott.com/de-DE/europaeisches-erbe/"
+        ],
+        [
+          "喜達屋 2005 年 SEC 年報",
+          "https://www.sec.gov/Archives/edgar/data/316206/000095015306000650/p71921e10vk.htm"
+        ],
+        [
+          "萬豪官方沿革",
+          "https://www.marriott.com/about/culture-and-values/history.mi"
+        ]
+      ],
+      "narrative": [
+        [
+          "當長途飛行愈來愈普及，航空公司面對的問題不只是如何把客人載到目的地，也包括抵達後的住宿體驗。1972 年法國航空開創 Le Méridien，第一個據點在巴黎凱旋門附近；品牌名稱取自地理經線，與跨國旅行的概念相呼應。",
+          [
+            1
+          ]
+        ],
+        [
+          "後來艾美的飯店事業逐漸成為可獨立交易的管理品牌。2005 年喜達屋買下品牌與相關管理、特許業務，部分不動產另由投資者處理。2016 年喜達屋併入萬豪，艾美也隨之進入 Bonvoy 的品牌家族。航空公司是它的創始背景，並不是今日的母公司。",
+          [
+            2,
+            3
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "taipei-hilton-caesar",
+      "kind": "單館換牌",
+      "title": "台北凱撒，原來是希爾頓？",
+      "summary": "希爾頓離開台灣約十五年，又與昔日投資方的關係企業在新板特區重逢。",
+      "groups": [
+        [
+          "LHI-GRP-00010",
+          "Hilton 希爾頓"
+        ]
+      ],
+      "relations": [
+        [
+          "台北希爾頓",
+          "1973 開幕；約 2003 年改名",
+          "台北凱撒"
+        ],
+        [
+          "宏國關係事業大盟開發",
+          "新板特區投資興建",
+          "台北新板希爾頓"
+        ],
+        [
+          "凱撒飯店連鎖",
+          "同列兩間不同飯店",
+          "台北凱撒、台北新板希爾頓"
+        ]
+      ],
+      "facts": [
+        [
+          "1973",
+          "凱撒官方品牌沿革指出，台北希爾頓是集團在台灣發展飯店事業的重要起點。當年開幕的這棟建物位於台北車站前。",
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          "2002 年底至 2003 年初",
+          "觀光主管機關館藏資料記載 2002 年底改名；2002 年 11 月的記者會報導則引述雙方同意於翌年元旦終止委託經營管理。因記載口徑有差異，依同時期資料保留交接區間。",
+          [
+            5,
+            6
+          ]
+        ],
+        [
+          "2018.10.04",
+          "新北市政府見證新板希爾頓開幕。投資興建者大盟開發屬宏國關係事業；新址位於板橋，而非台北車站前的原館。",
+          [
+            2,
+            4,
+            7
+          ]
+        ]
+      ],
+      "takeaway": "新板希爾頓不是台北凱撒改回原名，也不是把隔壁板橋凱撒換牌。共同投資脈絡與品牌授權是不同概念，不能將凱撒會員制度與 Hilton Honors 視為相同。",
+      "sources": [
+        [
+          "凱撒官方品牌故事",
+          "https://www.caesarpark.com.tw/about/"
+        ],
+        [
+          "新北市政府 2018 年開幕新聞",
+          "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=201810040088&id=28&mcustomize=news_view.jsp&parentpath=0%2C6%2C27"
+        ],
+        [
+          "中央社：台北凱撒沿革",
+          "https://www.cna.com.tw/news/ahel/202504115005.aspx"
+        ],
+        [
+          "Hilton 新板飯店官方頁",
+          "https://www.hilton.com/zh-hant/hotels/tsatchi-hilton-taipei-sinban/"
+        ],
+        [
+          "觀光主管機關館藏：國際觀光旅館發展概況（第 19 頁）",
+          "https://webpac.tad.gov.tw/ebook/A20012488.pdf#page=19"
+        ],
+        [
+          "2002 年 11 月鉅亨網記者會報導（IPO 贏家收錄）",
+          "https://www.unlistedstock.com.tw/news/detail/19755385"
+        ],
+        [
+          "新北市政府 2017 年簽約說明",
+          "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=201707110014&id=28&mcustomize=multimessages_view.jsp&parentpath=0%2C6%2C27"
+        ]
+      ],
+      "narrative": [
+        [
+          "台北車站對面的凱撒大飯店，1973 年其實以台北希爾頓起家。隨著原業主與希爾頓的委託經營關係於 2002 年底至 2003 年初終止，原館改以凱撒名義營運。這不是建築拆除，也不是希爾頓在台灣完全失去飯店地產，而是前一段品牌合作結束。",
+          [
+            1,
+            3,
+            5,
+            6
+          ]
+        ],
+        [
+          "約十五年後，宏國關係事業旗下大盟開發在板橋投資興建新的旅館，並重新引進 Hilton。新北市府的 2017 簽約、2018 開幕新聞都提到與原台北希爾頓業主的再合作。於是老地方變成凱撒，新地方迎回希爾頓，兩者共享投資歷史，並沒有把原館改回 Hilton。",
+          [
+            2,
+            4,
+            7
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "hilton-itt-sheraton",
+      "kind": "商業競爭",
+      "title": "希爾頓曾經競購喜來登的母公司？",
+      "summary": "1997 年希爾頓競購喜來登母公司 ITT，最後取得這家公司的卻是舊喜達屋。",
+      "groups": [
+        [
+          "LHI-GRP-00010",
+          "Hilton 希爾頓"
+        ],
+        [
+          "LHI-GRP-00017",
+          "Marriott 萬豪"
+        ]
+      ],
+      "relations": [
+        [
+          "Hilton",
+          "1997 競購未成",
+          "ITT（Sheraton 母公司）"
+        ],
+        [
+          "原 Starwood",
+          "1998 收購",
+          "ITT / Sheraton"
+        ],
+        [
+          "Marriott",
+          "2016 收購",
+          "原 Starwood"
+        ]
+      ],
+      "facts": [
+        [
+          "1997",
+          "美國內華達聯邦地方法院的判決記錄了 Hilton 對 ITT 的每股 55 美元初步收購提議，以及 ITT 提出的企業分拆計畫。法院禁止 ITT 在未交股東表決前施行相關分拆。",
+          [
+            1
+          ]
+        ],
+        [
+          "1998 年第一季",
+          "原喜達屋在其年報中記載，收購 ITT 與另一筆 Westin 交易均於 1998 年第一季完成；Hilton 並未取得 ITT。",
+          2
+        ],
+        [
+          "2016.09.23",
+          "萬豪完成收購原喜達屋，Sheraton 與 Westin 因此進入萬豪體系。",
+          3
+        ]
+      ],
+      "takeaway": "1997 年的競購是 Hilton 與當時的 ITT、原喜達屋之間的歷史事件；當時萬豪尚未收購原喜達屋。法院的禁制令並不是批准 Hilton 收購。",
+      "sources": [
+        [
+          "1997 年法院判決原文（Justia 收錄）",
+          "https://law.justia.com/cases/federal/district-courts/FSupp/978/1342/2136304/"
+        ],
+        [
+          "原喜達屋 2001 年年報／SEC",
+          "https://www.sec.gov/Archives/edgar/data/316206/000095015302000584/p66293e10-k405.htm"
+        ],
+        [
+          "萬豪 2017 社會影響報告（第 13 頁）",
+          "https://serve360.marriott.com/wp-content/uploads/2018/06/2017_Sustainability_and_Social_Impact_Report.pdf#page=13"
+        ]
+      ],
+      "narrative": [
+        [
+          "1997 年希爾頓希望擴張版圖，向擁有 Sheraton 的 ITT 提出每股 55 美元的初步收購要約。ITT 則提出企業分拆方案，兩方為此進入法院。法院要求在股東表決前不得實施分拆，留下當年的公開紀錄，但沒有因此把 ITT 判給 Hilton。",
+          [
+            1
+          ]
+        ],
+        [
+          "真正完成交易的，是原喜達屋。1998 年第一季它先後完成 ITT 與 Westin 的交易，Sheraton 和 Westin 成為日後喜達屋的重要品牌。十八年後萬豪收購喜達屋，兩個品牌終於進入萬豪。今日在希爾頓與萬豪之間看到的競爭格局，背後其實曾有這場收購未成、對手勝出的轉折。",
+          [
+            2,
+            3
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "belmond-orient-express",
+      "kind": "品牌身世",
+      "title": "兩個東方快車，究竟是哪一家？",
+      "summary": "Belmond 曾經叫 Orient-Express Hotels，後來 LVMH 又成為雅高東方快車事業的合作投資方。",
+      "groups": [
+        [
+          "LHI-GRP-00004",
+          "Belmond"
+        ],
+        [
+          "LHI-GRP-00001",
+          "Accor 雅高"
+        ],
+        [
+          "LHI-GRP-00037",
+          "LVMH Hospitality"
+        ]
+      ],
+      "relations": [
+        [
+          "Orient-Express Hotels",
+          "2014 更名",
+          "Belmond"
+        ],
+        [
+          "LVMH",
+          "2019 收購",
+          "Belmond"
+        ],
+        [
+          "SNCF",
+          "2018–2022 股權讓渡",
+          "Accor／Orient Express"
+        ],
+        [
+          "LVMH",
+          "2024 投資合作",
+          "Accor／Orient Express"
+        ]
+      ],
+      "facts": [
+        [
+          "2014",
+          "Orient-Express Hotels 自 3 月 10 日起改用 Belmond 品牌，6 月 30 日股東批准公司更名。與 SNCF 結束飯店用途的 Orient-Express 授權，但保留 Venice Simplon-Orient-Express 列車的長期授權。",
+          [
+            1,
+            5
+          ]
+        ],
+        [
+          "2018–2022",
+          "雅高自 2018 年持有 Orient Express SAS 過半股權，2022 年收購 SNCF 剩餘股份，當時成為全資持有。",
+          2
+        ],
+        [
+          "2019.04.17",
+          "LVMH 完成收購 Belmond，將其飯店與列車體驗納入旗下。",
+          3
+        ],
+        [
+          "2024.06.13",
+          "雅高與 LVMH 公布策略合作，LVMH 入股東方快車品牌、未來飯店／列車營運及船舶相關事業。",
+          4
+        ]
+      ],
+      "takeaway": "Belmond 與雅高的 Orient Express 不是同一個飯店品牌。Venice Simplon-Orient-Express 仍是 Belmond 列車體驗；LVMH 同時參與兩方，並不等於 LVMH 收購整個雅高。",
+      "sources": [
+        [
+          "Belmond 2014 年報／SEC",
+          "https://www.sec.gov/Archives/edgar/data/1115836/000111583615000005/bel-20141231x10k.htm"
+        ],
+        [
+          "雅高 2022 半年財報（第 32 頁）",
+          "https://assets.group.accor.com/yrj0orc8tx24/2M8EgOCQhkhDsbSomZ6ZYz/7449940ba1bd0715034f8ea2900b776b/Interim-Financial-Report-2022-Accor-vDef.pdf#page=32"
+        ],
+        [
+          "LVMH 完成 Belmond 收購",
+          "https://www.lvmh.com/en/publications/lvmh-completes-the-agreement-with-belmond/"
+        ],
+        [
+          "雅高 2024 半年財報（第 28 頁）",
+          "https://assets.group.accor.com/yrj0orc8tx24/1mAMGfnTPzlQkXp1Vu3QSW/362ae040b3239ac1e586e85d0267f594/Interim_Financial_Report_2024_Accor.pdf#page=28"
+        ],
+        [
+          "Belmond 2014 年 2 月正式新聞稿／SEC",
+          "https://www.sec.gov/Archives/edgar/data/1115836/000111583614000011/oeh-ex991_02282014x8k.htm"
+        ]
+      ],
+      "narrative": [
+        [
+          "Belmond 曾直接使用 Orient-Express Hotels 名稱，旗下既有歷史飯店也有列車。但法國鐵路 SNCF 持有 Orient-Express 商標，名稱是依授權使用。2014 年公司為建立自己的品牌，改名 Belmond 並與 SNCF 結束飯店方面的商標授權，保留 Venice Simplon-Orient-Express 列車授權。",
+          [
+            1,
+            5
+          ]
+        ],
+        [
+          "之後兩條路各自發展：雅高與 SNCF 合作取得 Orient Express 品牌控制權，LVMH 則買下 Belmond。2024 年兩條路再度交會，LVMH 入股雅高的東方快車事業，與雅高合作發展飯店、列車與船舶。於是同一豪華旅遊意象在市場上出現兩套事業，並非 Belmond 改回舊名，也不是 LVMH 買下整個雅高。",
+          [
+            2,
+            3,
+            4
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "rosewood-new-world-renaissance",
+      "kind": "集團收購",
+      "title": "瑰麗與萬豪，背後曾有同一個香港家族",
+      "summary": "周大福關係企業曾出售 Renaissance 飯店管理集團給萬豪，後來新世界酒店事業又買下美國瑰麗。",
+      "groups": [
+        [
+          "LHI-GRP-00017",
+          "Marriott 萬豪"
+        ],
+        [
+          "LHI-GRP-00024",
+          "Rosewood 瑰麗"
+        ]
+      ],
+      "relations": [
+        [
+          "周大福關係企業",
+          "1997 出售 Renaissance Hotel Group",
+          "Marriott"
+        ],
+        [
+          "New World Hospitality",
+          "2011 收購美國飯店管理公司",
+          "Rosewood Hotels & Resorts"
+        ],
+        [
+          "周大福企業",
+          "現行集團母公司",
+          "Rosewood Hotel Group"
+        ]
+      ],
+      "facts": [
+        [
+          "1997.03",
+          "萬豪從周大福關係公司及公眾股東取得 Renaissance Hotel Group；萬豪的申報記錄指出，收購後繼續管理原關係企業持有的部分飯店。",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "2011.07.29",
+          "香港 New World Hospitality 完成收購 Dallas 起家的 Rosewood 管理事業。當時宣布的交易與港交所財報證實交割日期；不同文件的金額及涵蓋權利口徑不完全相同，因此不以單一金額定義整筆交易。",
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          "目前",
+          "Rosewood Hotel Group 官方介紹列明由 Chow Tai Fook Enterprises 私有持有，其旗下包括 Rosewood 與 New World Hotels & Resorts 等品牌。",
+          5
+        ]
+      ],
+      "takeaway": "萬豪收購的是 Renaissance 飯店管理集團，不是整個新世界集團；瑰麗是後來另一宗收購。兩者有共同的歷史資本脈絡，不代表目前隸屬同一家飯店集團。",
+      "sources": [
+        [
+          "萬豪 2005 季報／SEC",
+          "https://www.sec.gov/Archives/edgar/data/1048286/000119312505092654/d10q.htm"
+        ],
+        [
+          "萬豪 2000 股東委託書／SEC",
+          "https://www.sec.gov/Archives/edgar/data/832179/000094018000000945/0001.txt"
+        ],
+        [
+          "New World Hospitality 2011 交割新聞稿",
+          "https://www.prnewswire.com/news-releases/new-world-hospitality-completes-purchase-of-rosewood-hotels--resorts-126433278.html"
+        ],
+        [
+          "新世界中國地產 2011 年報（港交所，第 199 頁）",
+          "https://www.hkexnews.hk/listedco/listconews/sehk/2011/1019/ltn20111019213.pdf#page=199"
+        ],
+        [
+          "Rosewood Hotel Group 官方簡介",
+          "https://www.rosewoodhotelgroup.com/en-us/"
+        ]
+      ],
+      "narrative": [
+        [
+          "萬豪的 Renaissance 品牌與今天的瑰麗看似無關，卻都有香港周大福相關企業的資本歷史。1997 年萬豪收購從周大福關係公司及公眾股東取得的 Renaissance Hotel Group。因管理與地產權利不同，交易後萬豪仍替那些原關係企業管理部分飯店。",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "到了 2011 年，同一香港商業家族的酒店事業 New World Hospitality 向原業者買下德州起家的 Rosewood 管理公司，把發展重心帶到國際奢華市場。此後品牌群以 Rosewood Hotel Group 發展，目前官方列周大福企業為私人股東。換句話說，同一財團曾出售一個品牌平台、又收購另一個奢華平台，而不是 Renaissance 改名為 Rosewood。",
+          [
+            3,
+            4,
+            5
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "kingdom-four-seasons-accor",
+      "kind": "集團收購",
+      "title": "四季、費爾蒙與 Mövenpick 背後的沙烏地投資者",
+      "summary": "Kingdom Holding 串起多個奢華品牌的股權歷史，卻不是把這些品牌合併成同一集團。",
+      "groups": [
+        [
+          "LHI-GRP-00008",
+          "Four Seasons 四季"
+        ],
+        [
+          "LHI-GRP-00001",
+          "Accor 雅高"
+        ]
+      ],
+      "relations": [
+        [
+          "Kingdom Holding",
+          "1994 起投資",
+          "Four Seasons"
+        ],
+        [
+          "Kingdom Holding",
+          "2016 參與出售 FRHI",
+          "Accor"
+        ],
+        [
+          "Kingdom 關係公司",
+          "2018 出售 Mövenpick 持股",
+          "Accor"
+        ],
+        [
+          "Cascade Investment",
+          "2022 取得 71.25% 股權",
+          "Four Seasons"
+        ]
+      ],
+      "facts": [
+        [
+          "1994",
+          "據四季官方公告，Kingdom Holding 自 1994 年就是四季的投資者。",
+          1
+        ],
+        [
+          "2016",
+          "Kingdom Hotel Investments 的 Sarmad Zok 參與將 Fairmont、Raffles 所屬的 FRHI 出售給雅高。",
+          2
+        ],
+        [
+          "2018.09.03",
+          "雅高完成收購 Mövenpick Hotels & Resorts；其股東之一 Kingdom Hotels (Europe) 原持有 33.33%。",
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          "2022.01",
+          "Cascade Investment 完成向 Kingdom 關係公司購買部分四季持股。四季 2022 官方資料列 Cascade 71.25%、Kingdom 23.75%、創辦人 Isadore Sharp 的 Triples Holdings 5%。",
+          [
+            5,
+            6
+          ]
+        ]
+      ],
+      "takeaway": "Kingdom 是多家飯店事業的投資者，不代表四季加入雅高，也不代表歷史股權比例在每個時點都相同。四季 2026 公告仍列這三個股東，但並未再提供新的持股比例。",
+      "sources": [
+        [
+          "四季 2026 董事長公告",
+          "https://press.fourseasons.com/news-releases/2026/new-executive-chairman/"
+        ],
+        [
+          "雅高董事 Sarmad Zok 官方履歷",
+          "https://group.accor.com/en/sarmad-zok"
+        ],
+        [
+          "雅高 2018 年報（第 289 頁）",
+          "https://assets.group.accor.com/yrj0orc8tx24/1AxNRbQYsCTWSf5vG50QFQ/3013e52e7347e7d54cde08304e375620/2018_rd_accor_vdef.pdf#page=289"
+        ],
+        [
+          "雅高 2018 完成 Mövenpick 收購",
+          "https://assets.group.accor.com/yrj0orc8tx24/O2VJGGwZHdNJ5SVGMpdPA/b96ea19e23170509f97bb485e7e6da50/pr_accorhotels_completion_movenpick_040918.pdf#page=1"
+        ],
+        [
+          "四季 2022 ESG 報告（第 43 頁）",
+          "https://www.fourseasons.com/content/dam/fourseasons/images/web/PDFs/2022-ESG-Report.pdf#page=43"
+        ],
+        [
+          "四季 2021 ESG 報告（第 41 頁，2022 交割）",
+          "https://www.fourseasons.com/content/dam/fourseasons/images/web/PDFs/Four_Seasons_2021_ESG_Summary_Report.pdf#page=41"
+        ]
+      ],
+      "narrative": [
+        [
+          "Four Seasons 與雅高看似是截然不同的飯店集團，但沙烏地投資公司 Kingdom Holding 曾是多個高階旅宿事業的重要投資方。它從 1994 年起投資四季，也參與持有、處分 Fairmont 與 Raffles 所在的平台，因此 2016 年雅高取得 FRHI 時，Kingdom 也成了這筆交易的一方。",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "2018 年，雅高再收購 Kingdom 關係公司持有部分股權的 Mövenpick。四季則走向另一條路：2022 年 Cascade 向 Kingdom 購買其部分股份，取得四季多數控制權，Kingdom 仍保留持股。幾家飯店集團的關連在於共同的投資資本與不同交易，並不是四季成為雅高品牌。",
+          [
+            3,
+            4,
+            5,
+            6
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "madrid-ritz-belmond-mo",
+      "kind": "單館換牌",
+      "title": "馬德里的 Ritz：從 Belmond 到文華東方",
+      "summary": "這座百年宮殿曾屬 Belmond 合資事業，改由文華東方營運後，仍保留 Ritz 名稱。",
+      "groups": [
+        [
+          "LHI-GRP-00004",
+          "Belmond"
+        ],
+        [
+          "LHI-GRP-00016",
+          "Mandarin Oriental 文華東方"
+        ]
+      ],
+      "relations": [
+        [
+          "Hotel Ritz Madrid",
+          "曾由 Belmond 與夥伴合資持有、管理",
+          "Belmond"
+        ],
+        [
+          "Mandarin Oriental＋Olayan",
+          "2015 合資收購",
+          "Hotel Ritz Madrid"
+        ],
+        [
+          "Hotel Ritz Madrid",
+          "2021 修復後重開",
+          "Mandarin Oriental Ritz, Madrid"
+        ]
+      ],
+      "facts": [
+        [
+          "1910",
+          "據文華東方飯店官方沿革，飯店由西班牙國王 Alfonso XIII 與王后 Victoria Eugenia 主持開幕。",
+          1
+        ],
+        [
+          "2015.05",
+          "Belmond 及其合資夥伴各出售持有飯店的 50% 股權；Belmond 結束管理協議。文華東方官方沿革記載同年透過合資收購飯店。",
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          "2018–2021",
+          "飯店閉館修復，文華東方營運統計確認 2021 年 4 月 15 日重新開放，並列集團於該館有 50% 權益。",
+          4
+        ]
+      ],
+      "takeaway": "名稱中的 Ritz 不代表萬豪旗下的 The Ritz-Carlton。這裡是特定歷史飯店的不動產股權及管理權變動，不是 Belmond 整體賣給文華東方。",
+      "sources": [
+        [
+          "文華東方馬德里麗池官方介紹",
+          "https://www.mandarinoriental.com/en/madrid/hotel-ritz/about"
+        ],
+        [
+          "Belmond 2016 年報／SEC",
+          "https://www.sec.gov/Archives/edgar/data/1115836/000111583617000004/bel-20161231x10k.htm"
+        ],
+        [
+          "文華東方官方企業沿革",
+          "https://www.mandarinoriental.com/ja/our-company/our-history"
+        ],
+        [
+          "文華東方營運統計（重開日及股權）",
+          "https://photos.mandarinoriental.com/is/content/MandarinOriental/corporate-22HYOperating#page=1"
+        ]
+      ],
+      "narrative": [
+        [
+          "馬德里的 Hotel Ritz 在 1910 年就已迎接皇室訪客，早於現在許多全球飯店管理集團。這間百年飯店後來由 Belmond 與合作方共同持有，Belmond 也負責管理。資產和管理合約並不必然綁在同一家企業身上。",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "2015 年兩家原股東出售各自股權，Belmond 同時結束管理。文華東方與 Olayan 的合資接手後，飯店在 2018 年關閉整修，直到 2021 年才重開，名稱保留 Ritz 卻增添 Mandarin Oriental。旅客仍能認識同一座歷史宮殿，然而飯店的品牌與營運安排已改變。Ritz 這個歷史名稱也不等於萬豪 Ritz-Carlton。",
+          [
+            2,
+            3,
+            4
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "radisson-choice-americas",
+      "kind": "品牌身世",
+      "title": "麗笙同名飯店，為什麼不一定用同一套會員？",
+      "summary": "2022 年麗笙在美洲與其他地區的品牌權利分開，美洲事業由 Choice Hotels 接手。",
+      "groups": [
+        [
+          "LHI-GRP-00027",
+          "Radisson 麗笙"
+        ]
+      ],
+      "relations": [
+        [
+          "Radisson Hotel Group",
+          "2022 出售美洲事業",
+          "Choice Hotels"
+        ],
+        [
+          "美洲 Radisson／Radisson Blu",
+          "Choice 訂房與會員體系",
+          "Choice Privileges"
+        ],
+        [
+          "美洲以外 Radisson",
+          "保留原集團品牌權",
+          "Radisson Hotel Group"
+        ]
+      ],
+      "facts": [
+        [
+          "2022.08.11",
+          "Choice 公告完成收購 Radisson Hotels Americas 的特許、營運及智慧財產權業務，價格約 6.75 億美元，包含三間自有飯店的不動產價值。",
+          1
+        ],
+        [
+          "2023.12",
+          "Choice 宣布完成美洲事業整合，約 600 間飯店轉入其系統；同年 7 月，美洲麗笙品牌已移轉至 Choice 的中央訂房平台。",
+          2
+        ],
+        [
+          "目前",
+          "Choice 的官方品牌資料說明，麗笙品牌在美洲由 Choice 持有，在美洲以外則由與 Choice 無從屬關係的 Radisson Hotel Group 持有。",
+          3
+        ]
+      ],
+      "takeaway": "相同的 Radisson 或 Radisson Blu 招牌，不代表相同的母公司或會員制度。訂房前應按飯店地區及個別參與規則確認積分，不可認定全球通用。",
+      "sources": [
+        [
+          "Choice 完成交割公告",
+          "https://media.choicehotels.com/2022-08-11-Choice-Hotels-International-Completes-Acquisition-of-Radisson-Hotels-Americas"
+        ],
+        [
+          "Choice 2023 完成整合公告",
+          "https://media.choicehotels.com/2023-12-13-Choice-Hotels-Completes-Radisson-Hotels-Americas-Integration-Just-16-Months-After-Acquisition"
+        ],
+        [
+          "Choice Radisson 官方品牌資料",
+          "https://media.choicehotels.com/Radisson-press-kit"
+        ]
+      ],
+      "narrative": [
+        [
+          "麗笙最容易令人誤會的一點，就是同一個招牌在不同地區可以屬於不同公司。2022 年 Choice Hotels 收購 Radisson 的美洲營運、特許與智慧財產權，而不是收購其全球事業。透過這筆交易，Choice 將大量美洲高階及中高階飯店帶入自己的網路。",
+          [
+            1
+          ]
+        ],
+        [
+          "真正影響旅客的是後續系統整合：到 2023 年，原美洲麗笙訂房系統移轉至 Choice，約 600 間飯店完成整合；美洲以外仍由另一家 Radisson Hotel Group 持有品牌權。這也解釋為何一個 Radisson Blu 的會員待遇不能直接套用到另一個洲的同名飯店。",
+          [
+            2,
+            3
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "standard-sansiri-hyatt",
+      "kind": "集團收購",
+      "title": "從紐約到曼谷：The Standard 如何進入凱悅？",
+      "summary": "The Standard 曾由泰國建商 Sansiri 支持全球擴張，最後由凱悅收購品牌及大多數關係企業。",
+      "groups": [
+        [
+          "LHI-GRP-00011",
+          "Hyatt 凱悅"
+        ]
+      ],
+      "relations": [
+        [
+          "André Balazs",
+          "2013 品牌交由投資團隊",
+          "Standard International"
+        ],
+        [
+          "Sansiri 泰國",
+          "2017 取得多數股權",
+          "Standard International"
+        ],
+        [
+          "Hyatt",
+          "2024 收購品牌及多數關係企業",
+          "Standard International"
+        ]
+      ],
+      "facts": [
+        [
+          "2013",
+          "Amar Lalvani 帶領投資人取得 André Balazs 的 The Standard 品牌，成立 Standard International。",
+          1
+        ],
+        [
+          "2015–2017",
+          "Standard International 買下美國 Bunkhouse 的多數股權；泰國地產企業 Sansiri 於 2017 年成為 Standard International 多數股東，支持其拓展國際市場。",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "2024.10.01",
+          "凱悅完成收購 Standard International 的品牌與大多數關係企業，納入 The Standard、Bunkhouse；以 Lalvani 領導新生活風格事業。",
+          3
+        ]
+      ],
+      "takeaway": "交易以品牌、管理、特許及授權合約為核心，不是收購每棟飯店。Sansiri 保留若干飯店資產，可繼續由收購後的品牌管理或授權經營。",
+      "sources": [
+        [
+          "Hyatt 官方 Lalvani 履歷",
+          "https://newsroom.hyatt.com/amar-lalvani?pagetemplate=popup"
+        ],
+        [
+          "Hyatt 2024 收購規劃",
+          "https://newsroom.hyatt.com/standardinternational"
+        ],
+        [
+          "Hyatt 完成 Standard International 收購",
+          "https://newsroom.hyatt.com/standardinternationalclose"
+        ]
+      ],
+      "narrative": [
+        [
+          "The Standard 的成長路線不只是從美國飯店賣給凱悅。2013 年，Amar Lalvani 帶領投資人取得品牌並成立 Standard International，接著納入 Bunkhouse 等特色飯店。泰國建商 Sansiri 成為大股東後，提供國際化擴張的資本背景，讓品牌在曼谷等市場發展。",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "2024 年凱悅收購品牌與大部分關係企業，意在強化自己的生活風格飯店事業，並讓 Lalvani 領導新部門。交易不同於買下所有飯店地產；Sansiri 可以保有部分資產，透過新的管理合約繼續與品牌合作。這是泰國資本支持美國品牌、再由全球品牌平台延伸的故事。",
+          [
+            2,
+            3
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "mgm-hyatt-marriott",
+      "kind": "會員合作",
+      "title": "拉斯維加斯 Bellagio，從凱悅會員走到萬豪",
+      "summary": "曾經可用 Hyatt 點數訂住的 MGM 飯店，後來成了 Marriott Bonvoy 的合作夥伴。",
+      "groups": [
+        [
+          "LHI-GRP-00011",
+          "Hyatt 凱悅"
+        ],
+        [
+          "LHI-GRP-00017",
+          "Marriott 萬豪"
+        ]
+      ],
+      "relations": [
+        [
+          "MGM Resorts",
+          "2013 會員合作",
+          "Hyatt Gold Passport"
+        ],
+        [
+          "MGM Rewards",
+          "2023 結束與凱悅的合作",
+          "World of Hyatt"
+        ],
+        [
+          "MGM Resorts",
+          "2023 長期獨家品牌授權",
+          "Marriott Bonvoy"
+        ]
+      ],
+      "facts": [
+        [
+          "2013.06.20",
+          "Hyatt Gold Passport 與 MGM 的 M life 開始合作，會員在 12 間參與的拉斯維加斯飯店可依規則累積或兌換點數。",
+          1
+        ],
+        [
+          "2023.07–09",
+          "MGM 與 Marriott 於 7 月宣布獨家長期授權協議；據當時會員公告的媒體轉述，原 MGM Rewards 與 World of Hyatt 合作於 9 月 30 日結束。",
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          "目前",
+          "Marriott 官方 FAQ 列 Bellagio 為 Luxury Collection，ARIA 為 Autograph Collection，Park MGM 為 Tribute Portfolio，也明確說明雙方並未互相收購。",
+          4
+        ]
+      ],
+      "takeaway": "這是會員與品牌授權合作轉換，並非 Hyatt 曾持有 Bellagio 或 Marriott 買下 MGM。實際積分及會籍禮遇以參與飯店與當時條款為準。",
+      "sources": [
+        [
+          "Hyatt 與 MGM 2013 共同公告",
+          "https://newsroom.hyatt.com/2013-06-05-HYATT-AND-MGM-RESORTS-INTERNATIONAL-ANNOUNCE-NEW-LOYALTY-PROGRAM-RELATIONSHIP"
+        ],
+        [
+          "MGM 投資人關係 2023 萬豪合作公告",
+          "https://investors.mgmresorts.com/2023-07-17-MARRIOTT-INTERNATIONAL-AND-MGM-RESORTS-INTERNATIONAL-ANNOUNCE-LONG-TERM-LICENSE-AGREEMENT-AND-CREATION-OF-MGM-COLLECTION-WITH-MARRIOTT-BONVOY"
+        ],
+        [
+          "AwardWallet 當時合作終止報導（轉述會員公告）",
+          "https://awardwallet.com/news/world-of-hyatt/mgm-partnership-ends/"
+        ],
+        [
+          "萬豪 MGM Collection 官方 FAQ",
+          "https://www.marriott.com/brands/mgm-collection/faqs.mi"
+        ]
+      ],
+      "narrative": [
+        [
+          "拉斯維加斯大型渡假村的客人與全世界的飯店會員有高度重疊，但 MGM 和凱悅各有獨立營運網路。2013 年兩方合作前，這些會員並不能直接使用同一套點數；合作後，特定 MGM 飯店得以在凱悅渠道預訂與累積、兌換點數。",
+          [
+            1
+          ]
+        ],
+        [
+          "十年後，MGM 宣布與萬豪簽署獨家長期策略授權，原凱悅合作於 2023 年 9 月結束。從那時起，Bellagio、ARIA 等館逐步以萬豪的 Luxury Collection 或 Autograph Collection 等身份接入其會員網路。公開資料沒有交代所有轉換談判，不能假設雙方鬧翻；萬豪 FAQ 也特別指出，雙方沒有互相收購。",
+          [
+            2,
+            3,
+            4
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "adrian-zecha-aman-regent-chedi",
+      "kind": "人物淵源",
+      "title": "一位創辦人，如何串起麗晶、安縵、澈笛與 Azerai？",
+      "summary": "Adrian Zecha 是亞洲奢華度假村風格的重要開拓者，也參與不只一個傳奇品牌的創立。",
+      "groups": [
+        [
+          "LHI-GRP-00002",
+          "Aman 安縵"
+        ],
+        [
+          "LHI-GRP-00059",
+          "Chedi Hospitality"
+        ],
+        [
+          "LHI-GRP-00012",
+          "IHG 洲際"
+        ],
+        [
+          "LHI-GRP-00078",
+          "Silks 晶華"
+        ]
+      ],
+      "relations": [
+        [
+          "Adrian Zecha",
+          "創始合夥人之一",
+          "Regent International Hotels"
+        ],
+        [
+          "Adrian Zecha",
+          "1988 創立",
+          "Aman"
+        ],
+        [
+          "Adrian Zecha＋Hans R. Jenni",
+          "1992 創立",
+          "GHM／Chedi Hospitality"
+        ],
+        [
+          "Adrian Zecha",
+          "之後創立",
+          "Azerai"
+        ]
+      ],
+      "facts": [
+        [
+          "麗晶時期",
+          "Azerai 官方創辦人介紹指出，Zecha 是 Regent International Hotels 的三位創始合夥人之一，負責飯店開發與融資。",
+          1
+        ],
+        [
+          "1988",
+          "Zecha 創立 Aman，首間 Amanpuri 在泰國普吉島開幕，以私密度假、在地文化及設計建立品牌風格。",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "1992",
+          "Zecha 與 Hans R. Jenni 共同創立 GHM；旗下 The Chedi 等品牌逐步拓展。",
+          3
+        ],
+        [
+          "之後／2025",
+          "Zecha 後來創立 Azerai，越南成為其品牌發展地點；2025 年 GHM 公告轉型成 Chedi Hospitality。",
+          [
+            4,
+            5
+          ]
+        ]
+      ],
+      "takeaway": "這些品牌共享創辦人與理念脈絡，但並非今天隸屬同一家公司；也不能因此把 Aman、Chedi、Azerai 和現有麗晶的預訂或會員權益合併。",
+      "sources": [
+        [
+          "Azerai 官方創辦人介紹",
+          "https://azerai.com/about-us/"
+        ],
+        [
+          "Aman 官方沿革",
+          "https://www.aman.com/stories/spirit-aman"
+        ],
+        [
+          "GHM 二十週年官方刊物（第 3 頁）",
+          "https://www.ghmhotels.com/wp-content/uploads/ghm_no11.pdf#page=3"
+        ],
+        [
+          "Azerai 官方越南品牌介紹",
+          "https://azerai.com/accessible-luxury-discover-vietnams-most-enchanting-and-emerging-destinations-differently-with-azerai/"
+        ],
+        [
+          "Chedi Hospitality 2025 轉型公告",
+          "https://chedihospitality.com/a-new-era-ghm-reveals-the-evolution-of-the-groupunder-the-leadership-of-ceo-stephan-schupbach/"
+        ]
+      ],
+      "narrative": [
+        [
+          "麗晶、安縵與澈笛看起來風格迥異，但其品牌創立史有一條重要的共同線索：Adrian Zecha。他先是麗晶創始合夥人之一，擅長飯店開發與融資。後來在泰國普吉島建立 Amanpuri，把私密性、當地文化與設計帶入一種不同於大型豪華飯店的度假形式。",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "Zecha 又與 Hans R. Jenni 共同建立 GHM，發展 The Chedi 等設計導向品牌，後來另創 Azerai，將理念延續至越南。GHM 則於 2025 年以 Chedi Hospitality 開啟新階段。這個故事不是某個集團收購了另外三個，而是創辦人把累積的經驗帶到不同企業，留下各自獨立的品牌。",
+          [
+            3,
+            4,
+            5
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "marriott-root-beer",
+      "kind": "創辦故事",
+      "title": "萬豪為什麼從九席汽水店變成飯店集團？",
+      "summary": "從冬天賣不動的沙士，到美國汽車旅行的浪潮；萬豪的轉型不只是換了一個產業。",
+      "groups": [
+        [
+          "LHI-GRP-00017",
+          "Marriott 萬豪"
+        ]
+      ],
+      "relations": [
+        [
+          "A&W 沙士店",
+          "冬季需求降，開始賣熱食",
+          "Hot Shoppes"
+        ],
+        [
+          "Hot Shoppes",
+          "餐飲服務延伸至旅途",
+          "航空餐飲與公路旅行"
+        ],
+        [
+          "J. Willard Marriott",
+          "1957 投資汽車旅館",
+          "Twin Bridges"
+        ],
+        [
+          "Bill Marriott Jr.",
+          "餐飲標準化＋管理及特許",
+          "全球飯店平台"
+        ]
+      ],
+      "facts": [
+        [
+          "1927",
+          "在 Washington, D.C. 開設九席 A&W 沙士店；逢寒冷天氣增加熱食，逐步發展為 Hot Shoppes。",
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          "1937",
+          "進入航空餐飲市場。",
+          1
+        ],
+        [
+          "1957.01",
+          "Twin Bridges Motor Hotel 在維吉尼亞州 Arlington 開業，365 間客房；Bill Marriott 回憶成本約 300 萬美元。官方沿革與 2008 年演講為 1957，早期另一訪談口述 1956，採官方開業日期。",
+          [
+            1,
+            4,
+            5
+          ]
+        ],
+        [
+          "1957–1970 年代",
+          "Bill Marriott 負責住宿事業，將餐廳的流程與區域管理經驗帶入飯店，並轉向飯店管理、特許經營。",
+          [
+            4,
+            6,
+            7
+          ]
+        ],
+        [
+          "1999",
+          "最後一家 Hot Shoppe 結束營業，企業重心已轉向住宿。",
+          1
+        ]
+      ],
+      "takeaway": "1927 年是企業前身的創業年份，1957 年才是第一家 Marriott 飯店開業；並非 1927 年就有萬豪酒店。",
+      "sources": [
+        [
+          "萬豪官方企業沿革",
+          "https://www.marriott.com/about/culture-and-values/history.mi"
+        ],
+        [
+          "萬豪 2025 Serve 360 報告（第 2 頁）",
+          "https://serve360.marriott.com/wp-content/uploads/2025/07/2025AroundTheWorld.pdf#page=2"
+        ],
+        [
+          "Bill Marriott 2008 國家記者俱樂部演講（第 4 頁）",
+          "https://www.press.org/sites/default/files/20080117_marriott.pdf#page=4"
+        ],
+        [
+          "Bill Marriott 2008 國家記者俱樂部問答（第 13 頁）",
+          "https://www.press.org/sites/default/files/20080117_marriott.pdf#page=13"
+        ],
+        [
+          "Bill Marriott 美國之音本人訪談",
+          "https://www.voanews.com/amp/a-13-2006-09-11-voa45/316014.html"
+        ],
+        [
+          "猶他大學校友訪談及回憶錄介紹",
+          "https://continuum.utah.edu/features/lessons-along-the-way/"
+        ],
+        [
+          "Bill Marriott 官方履歷",
+          "https://www.marriott.com/culture-and-values/jw-marriott-jr.mi"
+        ]
+      ],
+      "narrative": [
+        [
+          "1927 年，J. Willard Marriott 與妻子 Alice、合夥人 Hugh Colton 在華盛頓特區開了一間只有九個座位的 A&W 沙士店。到了冬天，冰飲生意變差，Alice 開始在自家廚房製作熱食，將原本季節性的小生意轉成能全年營業的 Hot Shoppes 餐廳。後來餐廳甚至開始替航空公司準備飛機餐。",
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          "1950 年代美國開車旅行逐漸盛行。第二代 Bill Marriott 在訪談中回憶，父親觀察到人們更需要靠近公路、方便停車的住宿，而不一定要進市中心住飯店。於是家族投入約 300 萬美元，興建 365 間客房的 Twin Bridges Motor Hotel，於 1957 年開業。對向來保守的創辦人而言，這筆投資與借款是很大的冒險。",
+          [
+            1,
+            4,
+            5
+          ]
+        ],
+        [
+          "兒子 Bill 接手住宿事業後，將餐廳累積的營運流程帶入飯店：區域主管、食譜標準與客房清潔規範都能系統化。他也在 1970 年代末逐步從自行持有飯店轉向管理、特許經營，使品牌不必每次都自行買地建屋便能擴展。這一路並非突然從汽水店跳去做豪華飯店，而是先靠餐飲與旅客接觸，再因交通方式變化找到住宿需求，最後把可複製的管理能力做成規模。",
+          [
+            4,
+            6,
+            7
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "hilton-first-bank",
+      "kind": "創辦故事",
+      "title": "想買銀行的男人，卻買下了人生第一間飯店",
+      "summary": "德州石油熱潮意外讓 Conrad Hilton 走進飯店產業；買下的第一館甚至還不叫 Hilton。",
+      "groups": [
+        [
+          "LHI-GRP-00010",
+          "Hilton 希爾頓"
+        ]
+      ],
+      "relations": [
+        [
+          "Conrad Hilton",
+          "1919 原想買銀行",
+          "Cisco 德州"
+        ],
+        [
+          "Conrad Hilton",
+          "改買",
+          "Mobley Hotel"
+        ],
+        [
+          "Dallas Hilton",
+          "1925 開幕",
+          "首家掛 Hilton 名稱"
+        ]
+      ],
+      "facts": [
+        [
+          "1919",
+          "Conrad Hilton 前往石油產業興盛的德州 Cisco，原想投資銀行，後來改買 Mobley Hotel；官方記載當地油田工人分班租房，讓房間能在同一天服務多批客人。",
+          1
+        ],
+        [
+          "1925",
+          "Dallas Hilton 開幕，才是第一家正式掛名 Hilton 的飯店。當時尚未普及中央空調，建築把電梯與服務設施安排在西側，避免客房曝曬午後西陽。",
+          2
+        ]
+      ],
+      "takeaway": "Mobley 是創辦人第一間買下的飯店，Dallas Hilton 才是第一家使用 Hilton 名稱的飯店。官方不同文章的 Mobley 客房數有 40 與 42 的差異，故不把房間數寫死。",
+      "sources": [
+        [
+          "Hilton：第一間購入的飯店",
+          "https://stories.hilton.com/hilton-history/hiltons-first-hilton-2"
+        ],
+        [
+          "Hilton：第一間掛名 Hilton 的飯店",
+          "https://stories.hilton.com/hilton-history/hiltons-first-hilton"
+        ],
+        [
+          "Hilton 歷史研究者訪談（房數差異）",
+          "https://stories.hilton.com/apac/hilton-100th-anniversary/qa-100-years-on-a-look-back-at-the-mystery-magic-and-marketing-genius-of-hilton-founder-conrad-hilton"
+        ]
+      ],
+      "narrative": [
+        [
+          "1919 年 Conrad Hilton 到德州 Cisco，本來想趁石油產業發展投資銀行。他沒有完成原先的銀行交易，卻發現當地油田工人分班工作，飯店住宿需量很大。Mobley Hotel 可以在同一天接待不同班次的客人，這個有真實需求的事業讓他轉而買下人生第一間飯店。",
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          "之後 Conrad 才逐漸將飯店當作事業擴展。1925 年開幕的 Dallas Hilton 是第一間正式掛上他姓氏的飯店。當時德州暑熱且中央空調尚不普及，他把服務空間安排在建物西側，避免客房向西曝曬。這個從商業需求到旅客舒適都納入設計的起點，逐步成為 Hilton 的飯店事業。",
+          [
+            2
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "four-seasons-thunderbird",
+      "kind": "創辦故事",
+      "title": "四季差點不叫四季",
+      "summary": "創辦人最初想叫飯店 Thunderbird Inn，名字已被使用，才因親友建議選定 Four Seasons。",
+      "groups": [
+        [
+          "LHI-GRP-00008",
+          "Four Seasons 四季"
+        ]
+      ],
+      "relations": [
+        [
+          "Isadore Sharp",
+          "原擬使用（已被使用）",
+          "Thunderbird Inn"
+        ],
+        [
+          "親友建議",
+          "採用",
+          "Four Seasons"
+        ],
+        [
+          "多倫多 motor hotel",
+          "1961 經營起點",
+          "1970 倫敦奢華轉型"
+        ]
+      ],
+      "facts": [
+        [
+          "1960–1961",
+          "創辦人 Isadore Sharp 的官方履歷說明，親友建議採 Four Seasons 名稱，因原想使用的 Thunderbird Inn 已被使用；第一家 125 間客房的汽車旅館於 1961 年開在多倫多。",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "1970",
+          "倫敦 Inn on the Park 開幕，提供更貼身的服務，成為四季奢華定位的重要轉折。",
+          3
+        ],
+        [
+          "往後",
+          "Sharp 將待人如己的準則（Golden Rule）作為企業文化的根本，強調服務比裝潢更能體現奢華。",
+          [
+            1,
+            3
+          ]
+        ]
+      ],
+      "takeaway": "Four Seasons 名稱的由來以創辦人的官方履歷為準，沒有必要虛構與四季氣候或季節植物相關的命名故事。",
+      "sources": [
+        [
+          "Isadore Sharp 官方履歷",
+          "https://press.fourseasons.com/corporate-bios/isadore-sharp.html"
+        ],
+        [
+          "四季 1960 年代官方沿革",
+          "https://www.fourseasons.com/about_four_seasons/four_seasons_history/1960_to_1969/"
+        ],
+        [
+          "四季 1970 年代官方沿革",
+          "https://www.fourseasons.com/about_four_seasons/four_seasons_history/1970_to_1979/"
+        ]
+      ],
+      "narrative": [
+        [
+          "加拿大年輕建築師 Isadore Sharp 想開一間重視客人感受的飯店。他最初打算叫 Thunderbird Inn，發現名稱已被使用，親友才建議 Four Seasons。1961 年在多倫多開幕的第一間四季是有 125 間客房的汽車旅館，並不是今日大家聯想到的宮殿式頂級飯店。",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "真正的奢華轉折出現在 1970 年的倫敦 Inn on the Park。面對成熟飯店市場，四季以貼心及個人化的服務建立差異，Sharp 認為奢華不只是建築與裝飾，更在於人怎麼被對待。後來他把待人如己的 Golden Rule 明確納入企業文化。這個定位不是名字預先決定，而是事業發展過程中形成的。",
+          [
+            1,
+            3
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "mo-fan-origin",
+      "kind": "品牌符號",
+      "title": "文華東方的扇子，原來代表兩座亞洲城市",
+      "summary": "香港 The Mandarin 與曼谷 The Oriental 的結合生出了名稱，也孕育了集團的扇子識別。",
+      "groups": [
+        [
+          "LHI-GRP-00016",
+          "Mandarin Oriental 文華東方"
+        ]
+      ],
+      "relations": [
+        [
+          "The Mandarin",
+          "1963 香港開幕",
+          "雙據點之一"
+        ],
+        [
+          "The Oriental",
+          "1974 加入集團",
+          "曼谷旗艦"
+        ],
+        [
+          "兩個名字",
+          "1985 品牌識別",
+          "Mandarin Oriental 扇子"
+        ]
+      ],
+      "facts": [
+        [
+          "1876／1963",
+          "曼谷 The Oriental 的歷史可追溯至 1876，香港 The Mandarin 則於 1963 年開幕。",
+          1
+        ],
+        [
+          "1974–1985",
+          "集團取得曼谷 The Oriental 的部分權益；此後結合兩家旗艦的名稱，1985 年開始採用扇子作為品牌象徵。",
+          1
+        ],
+        [
+          "1980 年代中期",
+          "香港設計團隊 Pentagram 設計集團扇形標誌；各飯店亦能以自己的在地文化和工藝設計專屬扇子。",
+          2
+        ],
+        [
+          "2025.04.10",
+          "集團宣布更新扇形標誌、字體及色彩，加入呼應中國及泰國青瓷文化的 Celadon Green。",
+          1
+        ]
+      ],
+      "takeaway": "每家文華東方的扇子可以不同；集團共同的扇形識別與各館專屬扇子並非相互矛盾。",
+      "sources": [
+        [
+          "文華東方 2025 品牌識別更新",
+          "https://press.mandarinoriental.com/new-visual-id/?lang=eng"
+        ],
+        [
+          "文華東方官方 Press Information（第 7 頁）",
+          "https://press.mandarinoriental.com/wp-content/uploads/2024/09/4fbd7035bce7a713c73abc99c7ff2399.pdf#page=7"
+        ]
+      ],
+      "narrative": [
+        [
+          "香港 The Mandarin 與曼谷 The Oriental 本來是兩間各具代表性的亞洲飯店。1963 年香港 The Mandarin 開幕，1974 年集團取得曼谷 The Oriental 部分權益；兩個名字後來合而為一，代表亞洲兩個不同的歷史起點。",
+          [
+            1
+          ]
+        ],
+        [
+          "為了將兩間旗艦的傳承凝聚成共同識別，集團在 1985 年採用扇子標誌，並由設計公司 Pentagram 設計。扇子也是在地化的媒介：不同飯店可以選用當地工藝、歷史與圖案。2025 年甚至在更新識別時使用呼應中泰青瓷文化的綠色，因此一把扇子能讓人認出集團，同時保有每個城市自己的樣貌。",
+          [
+            1,
+            2
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "banyan-tin-mine",
+      "kind": "創辦故事",
+      "title": "悅榕莊的第一個家，原本是一座廢棄錫礦",
+      "summary": "從土地復育到普吉島旗艦飯店，Banyan Tree 的環境理念起源於一片被開採破壞的土地。",
+      "groups": [
+        [
+          "LHI-GRP-00073",
+          "Banyan Group 悅榕集團"
+        ]
+      ],
+      "relations": [
+        [
+          "普吉島 Bang Tao Bay",
+          "1984 購入廢錫礦",
+          "土地復育"
+        ],
+        [
+          "Laguna Phuket",
+          "1987 綜合度假區開業",
+          "1994 Banyan Tree Phuket"
+        ],
+        [
+          "Banyan Tree Phuket",
+          "1994 首間品牌水療",
+          "Banyan Tree Spa"
+        ]
+      ],
+      "facts": [
+        [
+          "1984",
+          "集團年報的沿革寫明，Laguna Resorts & Hotels 買入普吉島 Bang Tao Bay 超過 550 英畝廢棄錫礦土地。",
+          1
+        ],
+        [
+          "1987",
+          "經過大規模土地整治，Laguna Phuket 綜合度假區開業。",
+          1
+        ],
+        [
+          "1994",
+          "Banyan Tree 酒店品牌推出，第一間旗艦 Banyan Tree Phuket 與首間品牌水療同在 Laguna Phuket 開幕。",
+          1
+        ],
+        [
+          "其後",
+          "集團將這個土地復育案例視為其重視自然與社區的經營理念起點。",
+          2
+        ]
+      ],
+      "takeaway": "1984 是取得土地，不是悅榕莊品牌開業；1987 是整體度假區，1994 才是 Banyan Tree Phuket。敘事性文章對早期年份較概括，精確年份採財報。",
+      "sources": [
+        [
+          "Banyan Group 2025 年報（第 46 頁）",
+          "https://www.groupbanyan.com/sites/btg/files/2026-04/Banyan_Group_AR_2025_Full_AR.pdf#page=46"
+        ],
+        [
+          "集團官方回顧土地復育故事",
+          "https://www.groupbanyan.com/stories/a-homecoming"
+        ]
+      ],
+      "narrative": [
+        [
+          "1980 年代的普吉島 Bang Tao Bay 有一片曾開採錫礦的土地。因長期採礦而受破壞，這裡不是一開始就適合發展度假飯店的理想海灘。Laguna Resorts & Hotels 在 1984 年購入大面積土地，必須先進行修復，才有後來的 Laguna Phuket。",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "綜合度假區於 1987 年開業，而悅榕莊品牌與第一間 Banyan Tree Spa 在 1994 年才誕生。多年後集團回顧這段歷史，把土地整治視為其環境與社區經營理念的重要起點。旅客如今看到的度假景觀不是開發前原本就存在的自然環境，而是早期廢棄礦地轉變成旅宿的結果。",
+          [
+            1,
+            2
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "peninsula-rolls-royce",
+      "kind": "經典服務",
+      "title": "為什麼半島酒店的接送車總是綠色？",
+      "summary": "香港半島將禮車接送發展成品牌識別，最著名的是訂製的 Peninsula Green 勞斯萊斯。",
+      "groups": [
+        [
+          "LHI-GRP-00031",
+          "The Hongkong and Shanghai Hotels 香港上海大酒店"
+        ]
+      ],
+      "relations": [
+        [
+          "香港半島",
+          "1970 購入 Rolls-Royce",
+          "Silver Shadow 車隊"
+        ],
+        [
+          "香港半島",
+          "2006 訂製 14 輛",
+          "Phantom EWB"
+        ],
+        [
+          "Peninsula Green",
+          "品牌接送傳統",
+          "跨地區專屬車隊"
+        ]
+      ],
+      "facts": [
+        [
+          "1970",
+          "香港半島開始購入勞斯萊斯 Silver Shadow 車隊並長期合作。較新的官方資料記載首次訂單為 7 輛；2016 年母公司周年資料則記為 8 輛，因此保留年份而不固定初次車數。",
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          "2006.12",
+          "香港半島迎來 14 輛特製延長軸距 Phantom，車身使用標誌性的半島綠。",
+          1
+        ],
+        [
+          "2025.04.25",
+          "再迎來 6 輛新訂製 Phantom Extended，延續接送服務，也代表車型與車隊會持續演變。",
+          2
+        ]
+      ],
+      "takeaway": "半島綠是品牌車隊的識別，不代表所有半島飯店都提供相同車型、同一接送價格或免費接送。",
+      "sources": [
+        [
+          "香港半島 2024 官方車隊沿革",
+          "https://www.peninsula.com/en/newsroom/hong-kong/news/20241127-bentley"
+        ],
+        [
+          "香港半島 2025 新 Phantom 公告",
+          "https://www.peninsula.com/en/newsroom/hong-kong/news/20250508-rolls-royce"
+        ],
+        [
+          "HSH 150 週年官方資料（第 11 頁）",
+          "https://www.hshgroup.com/-/media/Files/HSH/Press-Releases/2016/HSH-150th-anniversarypress-releaseEN.ashx#page=11"
+        ]
+      ],
+      "narrative": [
+        [
+          "香港半島從很早就注重旅客在飯店外的交通體驗。1970 年飯店開始購入 Rolls-Royce 車隊，將從抵達機場到下車進入飯店的旅程，視作款待的一部分，而不只是把客人從甲地載到乙地。",
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          "2006 年半島引入十四輛特製 Phantom EWB，車身以相同的標誌性深綠色呈現。2025 年又增添六輛新車延續這項傳統。隨著各地半島飯店發展自己的專屬車隊，綠色禮車成為品牌辨識的一部分；具體車型和接送服務則會隨年代及飯店而變化。",
+          [
+            1,
+            2
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "intercontinental-pan-am",
+      "kind": "創辦故事",
+      "title": "洲際酒店竟然是為航空旅客而生",
+      "summary": "Pan Am 創辦人 Juan Trippe 希望飛行旅程的終點也有令人安心的高品質住宿。",
+      "groups": [
+        [
+          "LHI-GRP-00012",
+          "IHG 洲際"
+        ]
+      ],
+      "relations": [
+        [
+          "Pan American Airways",
+          "Juan Trippe 1946 創立",
+          "InterContinental"
+        ],
+        [
+          "Hotel Grande",
+          "1949 開業",
+          "巴西 Belém"
+        ],
+        [
+          "Bass 飯店事業",
+          "歷史演變",
+          "IHG"
+        ]
+      ],
+      "facts": [
+        [
+          "1946",
+          "泛美航空創辦人 Juan Trippe 創立 InterContinental 品牌，希望在國際航線的目的地提供高品質住宿。",
+          1
+        ],
+        [
+          "1949",
+          "第一家 InterContinental 飯店 Hotel Grande 在巴西 Belém 開幕，而不是美國。",
+          2
+        ],
+        [
+          "其後",
+          "首館經理的家人回憶，由於當地一度難以供應足夠冰塊，飯店曾設自有製冰設備及發電設備。這是 IHG 收錄的個人回憶。",
+          3
+        ]
+      ],
+      "takeaway": "InterContinental 的航空淵源是品牌創始故事，不代表現在的 IHG 由泛美航空持有。個人回憶也不應擴大為同時期所有洲際飯店的規格。",
+      "sources": [
+        [
+          "IHG 官方企業沿革",
+          "https://www.ihgplc.com/en/about-us/our-history"
+        ],
+        [
+          "IHG 2013 年報（第 2 頁）",
+          "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/business/pensions/ihg-report-2013.pdf#page=2"
+        ],
+        [
+          "IHG 官方首館經理家屬回憶",
+          "https://www.ihgplc.com/en/news-and-media/news-releases/2021/growing-up-at-the-grande-living-at-the-worlds-first-intercontinental-hotel"
+        ]
+      ],
+      "narrative": [
+        [
+          "國際飛行興起時，如何在航線的終點找到可信賴的住宿是一個真實問題。1946 年，Pan Am 創辦人 Juan Trippe 因此創立 InterContinental，希望旅客飛到海外後，也有高品質飯店可以入住。品牌的發展最初並不是以美國本土為重心。",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "第一家 Hotel Grande 在巴西 Belém 於 1949 年開幕。IHG 收錄的首館經理家屬回憶，當地冰塊短缺，飯店甚至需要自己的製冰與發電設備。這讓洲際最早的服務理念變得具體：在旅遊基礎設施不同的目的地，透過飯店營運創造可靠的住宿體驗。品牌後來隨企業交易發展為 IHG 旗下事業。",
+          [
+            2,
+            3
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "shangri-la-lost-horizon",
+      "kind": "品牌符號",
+      "title": "香格里拉的名稱，其實來自小說中的世外桃源",
+      "summary": "James Hilton 筆下的想像世界，成為一家亞洲飯店集團的品牌靈感。",
+      "groups": [
+        [
+          "LHI-GRP-00039",
+          "Shangri-La 香格里拉"
+        ]
+      ],
+      "relations": [
+        [
+          "James Hilton",
+          "1930 年代小說",
+          "Lost Horizon（失去的地平線）"
+        ],
+        [
+          "Shangri-La 世外桃源",
+          "品牌命名靈感",
+          "Shangri-La Hotels"
+        ],
+        [
+          "新加坡",
+          "1971 第一館",
+          "Shangri-La Singapore"
+        ]
+      ],
+      "facts": [
+        [
+          "1930 年代",
+          "據香格里拉官方飯店資料，品牌名稱來自英國作家 James Hilton 的小說 Lost Horizon，書中描繪的理想境地成為命名靈感。",
+          1
+        ],
+        [
+          "1971",
+          "第一家香格里拉在新加坡開業，以亞洲款待為品牌基礎；集團官方同樣確認新加坡為第一家。",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "目前",
+          "獅城旗艦保有大面積花園空間，呼應品牌的城市度假氛圍。",
+          3
+        ]
+      ],
+      "takeaway": "James Hilton 是小說作者，不是 Conrad Hilton 家族或希爾頓酒店創辦人；同姓不能作為集團的關係證明。",
+      "sources": [
+        [
+          "香格里拉官方品牌手冊（第 2 頁）",
+          "https://sitecore-cd.shangri-la.com/-/media/Shangri-La/london_shangrila/about/SLLN-Hotel-Brochure-2023.pdf#page=2"
+        ],
+        [
+          "香格里拉集團官方事業沿革",
+          "https://www.shangri-la.com/group/our-businesses/"
+        ],
+        [
+          "新加坡香格里拉官方頁",
+          "https://www.shangri-la.com/singapore/shangrila/"
+        ]
+      ],
+      "narrative": [
+        [
+          "小說《Lost Horizon》中的香格里拉，是作者 James Hilton 描繪的理想境地。香格里拉官方說明，飯店品牌選擇這個名稱，正是受到小說中與世隔絕的美好環境啟發。這個名稱先是文學想像，並非某個創辦人的姓氏。",
+          [
+            1
+          ]
+        ],
+        [
+          "1971 年第一家香格里拉在新加坡開業，將世外桃源的意象轉化為亞洲飯店的款待。今日獅城旗艦仍以茂密花園營造城市中的度假感。小說的 James Hilton 與創辦希爾頓飯店的 Conrad Hilton 沒有集團從屬關係；相近的名字只是另一個容易讓人混淆的地方。",
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "raffles-singapore-sling",
+      "kind": "經典服務",
+      "title": "新加坡司令，為什麼誕生在萊佛士的酒吧？",
+      "summary": "一杯粉紅色調酒的故事，與 20 世紀初的飲酒文化息息相關。",
+      "groups": [
+        [
+          "LHI-GRP-00001",
+          "Accor 雅高"
+        ]
+      ],
+      "relations": [
+        [
+          "Raffles Singapore",
+          "Long Bar",
+          "調酒師 Ngiam Tong Boon"
+        ],
+        [
+          "舊時社會飲酒習俗",
+          "1915 經典調酒的靈感",
+          "Singapore Sling"
+        ],
+        [
+          "Raffles Singapore",
+          "2015 百年紀念",
+          "Singapore Sling"
+        ]
+      ],
+      "facts": [
+        [
+          "1915",
+          "依萊佛士與新加坡國家圖書館的記錄，海南裔調酒師 Ngiam Tong Boon 於 Long Bar 創作 Singapore Sling。在當時女性公開飲酒受到社會規範限制，粉紅色的飲品外觀有如果汁。",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "2015",
+          "萊佛士官方紀念 Singapore Sling 百年，推出紀念活動。",
+          1
+        ],
+        [
+          "傳承",
+          "萊佛士自己的歷史文章也說明，今日版本與早期配方並不完全相同。",
+          3
+        ]
+      ],
+      "takeaway": "1915 年是飯店及新加坡國家圖書館所記載的傳統起源；今日喝到的配方並非可證實完全還原 1915 年的版本。",
+      "sources": [
+        [
+          "新加坡萊佛士官方沿革",
+          "https://www.raffles.com/singapore/about/"
+        ],
+        [
+          "新加坡國家圖書館：Bras Basah 飲食歷史",
+          "https://curiocity.nlb.gov.sg/digital-stories/bras-basah/bb-food/"
+        ],
+        [
+          "Raffles 官方 Singapore Sling 故事",
+          "https://www.raffles.com/magazine/singapore/How-the-Singapore-Sling-conquered-the-world-"
+        ]
+      ],
+      "narrative": [
+        [
+          "萊佛士的 Long Bar 在早期新加坡是社交場所，但當時女性公開飲酒受到社會習俗限制。依飯店及新加坡國家圖書館的傳統記載，海南裔調酒師 Ngiam Tong Boon 在 1915 年做出一杯粉紅色、外觀像果汁的含酒精調酒，讓女性也能較自在地在公開場所點用。",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "這杯 Singapore Sling 後來成為當地飲食文化的代表，萊佛士在 2015 年舉行百年紀念。即使各地酒吧如今都能調製它，Long Bar 仍因那段在地社交文化故事而特別有意義。飯店官方也承認今日版本與早期配方並不完全一致，因此真正傳承的是故事及飲酒文化，而不一定是原封不動的配方。",
+          [
+            1,
+            3
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "langham-afternoon-tea",
+      "kind": "經典服務",
+      "title": "朗廷如何把貴族的下午茶帶進飯店",
+      "summary": "1865 年倫敦朗廷以 Palm Court 款待茶客，將英國家宅中的午後茶習慣變成飯店體驗。",
+      "groups": [
+        [
+          "LHI-GRP-00015",
+          "Langham 朗廷"
+        ]
+      ],
+      "relations": [
+        [
+          "維多利亞時期家宅",
+          "午後茶習慣",
+          "英式下午茶"
+        ],
+        [
+          "倫敦 The Langham",
+          "1865 開幕",
+          "Palm Court"
+        ],
+        [
+          "Palm Court",
+          "現代傳承",
+          "朗廷下午茶"
+        ]
+      ],
+      "facts": [
+        [
+          "1865.06.10",
+          "倫敦朗廷開幕，Historic England 的照片檔案亦確認開幕年份，當時深受上流社會歡迎。",
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          "1865 起",
+          "依飯店官方記錄，朗廷將原屬貴族宅邸的午後茶習慣帶入豪華飯店公共空間，視 Palm Court 為其下午茶傳統的起點。",
+          2
+        ],
+        [
+          "2025",
+          "飯店周年以維多利亞時代文化為靈感，推出紀念體驗，延續其特色。",
+          1
+        ]
+      ],
+      "takeaway": "朗廷所稱的「第一」是其品牌歷史敘事，指飯店下午茶服務，不是發明英國下午茶習俗本身；沒有把全球第一當成已獨立證實的史實。",
+      "sources": [
+        [
+          "朗廷倫敦官方沿革",
+          "https://www.langhamhotels.com/en/the-langham/london/our-story/"
+        ],
+        [
+          "朗廷 Palm Court 官方傳統",
+          "https://www.langhamhotels.com/en/the-langham/london/dine/palm-court/"
+        ],
+        [
+          "Historic England 舊照片檔案",
+          "https://historicengland.org.uk/images-books/photos/item/DD97/00321"
+        ]
+      ],
+      "narrative": [
+        [
+          "英國傳統下午茶原本與維多利亞時期上流社會的家宅社交習慣密切相關。1865 年朗廷倫敦開幕時，希望將飯店變成旅客與城市社交的場所，不只是提供過夜房間。官方沿革把 Palm Court 的下午茶視為這項體驗的重要起點：原本在私人客廳進行的午後茶，被帶入豪華飯店的公共空間。",
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        [
+          "經過時代變化與整修，朗廷仍將 Palm Court 和下午茶作為品牌傳統，2025 年的 160 周年也以維多利亞文化致敬。必須分清楚，朗廷聲稱率先提供飯店下午茶，不代表它發明整個英國下午茶習俗；這個區別反而讓真實歷史更有意思。",
+          [
+            1,
+            2
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "okura-lobby-father-son",
+      "kind": "經典服務",
+      "title": "大倉東京的大堂，是一對父子跨越半世紀的接力",
+      "summary": "父親創造了 1962 年的大堂；兒子在重建後保留了它的日本美學。",
+      "groups": [
+        [
+          "LHI-GRP-00021",
+          "Hotel Okura Group 大倉"
+        ]
+      ],
+      "relations": [
+        [
+          "谷口吉郎",
+          "1962 大堂設計",
+          "Hotel Okura Tokyo"
+        ],
+        [
+          "2014 重建決策",
+          "谷口吉生接續設計",
+          "2019 The Okura Tokyo"
+        ],
+        [
+          "梅花五瓣／組子細工",
+          "原有設計重現",
+          "大倉新頤館大堂"
+        ]
+      ],
+      "facts": [
+        [
+          "1962",
+          "原東京大倉飯店開幕，建築師谷口吉郎設計的大堂以日本美學與寧靜氛圍為特色；櫃台和電梯安排於側邊。",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "2014–2019",
+          "飯店決定重建；其子谷口吉生重新詮釋父親設計。2019 年新大堂開放，重現麻葉紋組子、標誌性的吊燈與梅花五瓣般的座椅排列。",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "現在",
+          "官方導賞介紹大堂桌椅、地球圖時鐘和燈具的象徵，讓值得留存的設計成為旅客可以認識的文化。",
+          1
+        ]
+      ],
+      "takeaway": "2019 年的大堂是重建後重現與延續原有設計，而不是整座 1962 年的舊飯店建築原封不動保留。",
+      "sources": [
+        [
+          "大倉東京官方大堂設計導賞",
+          "https://theokuratokyo.jp/zh-hant/experiences-and-activities/design-tour/"
+        ],
+        [
+          "大倉東京 2019 官方設計新聞簡報（第 1 頁）",
+          "https://theokuratokyo.jp/files/document/20190612_en.pdf#page=1"
+        ]
+      ],
+      "narrative": [
+        [
+          "1962 年東京大倉開幕時，建築師谷口吉郎不把大堂設計成繁忙的商務動線，而是把櫃台及電梯放到側邊，讓經過的客人感到安靜。組子細工、燈具和梅花般排列的椅子，使這個接待空間成了日本美學的具體呈現。",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "飯店在 2014 年決定重建，如何讓新建築延續原館精神成為一項設計挑戰。谷口吉郎的兒子谷口吉生接手設計，在 2019 年重現原有大堂的配置與象徵元素。今日旅客看到的是跨世代重新詮釋的空間，而不是 1962 年舊大樓整棟原封不動保存。",
+          [
+            1,
+            2
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "hotel-royal-name-mauritius",
+      "kind": "創辦故事",
+      "title": "老爺不只是中文名字，Royal 還有一段台灣創業故事",
+      "summary": "從台北南西商圈起家，後來走到相隔萬里的印度洋海島。",
+      "groups": [
+        [
+          "LHI-GRP-00082",
+          "Hotel Royal 老爺酒店集團"
+        ]
+      ],
+      "relations": [
+        [
+          "林清波",
+          "1977 創立",
+          "Royal 老爺"
+        ],
+        [
+          "台北老爺酒店",
+          "1984 開幕",
+          "城市五星旅宿"
+        ],
+        [
+          "老爺酒店集團",
+          "1991 首個海外據點",
+          "模里西斯帝王酒店"
+        ]
+      ],
+      "facts": [
+        [
+          "1977",
+          "依老爺集團官方沿革，創辦人林清波選擇 Royal 為名，因中文字音近老爺，也希望款待旅客如貴族。集團在台灣起步。",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "1984.01.10",
+          "台北老爺酒店開幕；官方說明該間飯店委由大倉日航酒店集團經營管理。",
+          1
+        ],
+        [
+          "1989–1991",
+          "老爺在模里西斯推動飯店建設，模里西斯帝王酒店於 1991 年 10 月 27 日開幕，成為官方沿革所述的首次海外拓展。",
+          1
+        ]
+      ],
+      "takeaway": "集團是台灣起家的飯店事業；台北老爺委託日系管理公司的事實，不等於整個老爺酒店集團隸屬日本。海外投資飯店也不一定使用 Royal 名稱。",
+      "sources": [
+        [
+          "老爺官方集團介紹與歷史",
+          "https://www.hotelroyal.com.tw/zh-tw/about/Intro"
+        ],
+        [
+          "老爺官方創辦人及命名說明",
+          "https://www.hotelroyal.com.tw/zh-tw/About/Joinus"
+        ]
+      ],
+      "narrative": [
+        [
+          "1977 年，台灣企業家林清波以 Royal 為旅宿事業命名，利用與「老爺」相近的中文發音，讓旅客聯想到尊貴的款待。1984 年台北老爺酒店開幕，委由日本大倉日航酒店集團經營管理。這是台灣業主結合國際酒店專業的合作方式，而不是日系集團買下整個老爺。",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "集團此後不只在台灣投資飯店。1989 年展開模里西斯的開發案，1991 年第一間海外投資飯店帝王酒店開幕。從台灣的都市旅宿到印度洋度假地，老爺將投資與經營事業向海外延伸；但各個海外據點並不必然掛上「老爺」品牌，仍需依管理安排辨識。",
+          [
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "waldorf-astor-family",
+      "kind": "家族淵源",
+      "title": "兩位 Astor 堂兄弟的競爭，如何變成華爾道夫？",
+      "summary": "兩座相鄰的飯店，從家族不和走向合併，最後成為紐約社交象徵。",
+      "groups": [
+        [
+          "LHI-GRP-00010",
+          "Hilton 希爾頓"
+        ]
+      ],
+      "relations": [
+        [
+          "William Waldorf Astor",
+          "1893 建立",
+          "Waldorf Hotel"
+        ],
+        [
+          "John Jacob Astor IV",
+          "1897 建立",
+          "Astoria Hotel"
+        ],
+        [
+          "Waldorf＋Astoria",
+          "Peacock Alley 相連",
+          "Waldorf-Astoria"
+        ]
+      ],
+      "facts": [
+        [
+          "1893",
+          "William Waldorf Astor 在其家族宅邸舊址開設 Waldorf Hotel。",
+          3
+        ],
+        [
+          "1897",
+          "堂兄弟 John Jacob Astor IV 在相鄰土地建立 Astoria Hotel，之後兩館合併。",
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        [
+          "1897",
+          "Peacock Alley 成為兩館間的連接廊道及上流社會聚會空間。",
+          4
+        ]
+      ],
+      "takeaway": "兩位 Astor 是堂兄弟而非親兄弟；家族不和有史料根據，但不能斷言建飯店完全只為報復。今日紐約華爾道夫是後來的 Park Avenue 飯店，不是原第五大道兩館建物。",
+      "sources": [
+        [
+          "紐約歷史學會：Mary Paul Astor 人物檔案",
+          "https://emuseum.nyhistory.org/people/2583/mary-paul-astor"
+        ],
+        [
+          "紐約市地標委員會 1984 報告（第 2 頁）",
+          "https://s-media.nyc.gov/agencies/lpc/lp/1254.pdf#page=2"
+        ],
+        [
+          "紐約公共圖書館 Waldorf-Astoria 檔案",
+          "https://archives.nypl.org/mss/3203"
+        ],
+        [
+          "Hilton 官方 Peacock Alley 歷史",
+          "https://stories.hilton.com/food-beverage/peacock-alley-fact-sheet"
+        ],
+        [
+          "Waldorf Astoria New York 官方沿革",
+          "https://www.waldorfastorianewyork.com/about/"
+        ]
+      ],
+      "narrative": [
+        [
+          "19 世紀末的紐約，Astor 家族握有大量財富及社交聲望。William 的妻子 Mary 與他的嬸母 Caroline 同用 Astor 夫人的稱謂，歷史學會資料記載兩人之間的社交競爭。William 於 1893 年把家族宅邸舊址建成 Waldorf Hotel，之後 John Jacob Astor IV 在隔壁蓋 Astoria。紐約市地標委員會的報告將家族長期不和列為背景，但不應把所有投資決定都解釋為報復。",
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        [
+          "真正有趣的是，兩座原本各自發展的飯店最後並沒有一直競爭下去。1897 年它們連結成 Waldorf-Astoria，以 John 構想的 Peacock Alley 長廊串起兩館。這條走廊成為名流來往、展示時尚與社交的地方，也留下今日華爾道夫品牌的代表性名稱。家族的分歧，最後反而留下了一個經典的飯店品牌。",
+          [
+            3,
+            4,
+            5
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "sacher-demel-cake",
+      "kind": "家族淵源",
+      "title": "兩家維也納名店，為了一塊巧克力蛋糕打起官司",
+      "summary": "Sacher 蛋糕的配方傳承、飯店破產和商標權，造就兩個不同的正宗故事。",
+      "groups": [
+        [
+          "LHI-GRP-00046",
+          "Sacher 薩赫"
+        ]
+      ],
+      "relations": [
+        [
+          "Franz Sacher",
+          "1832 研製蛋糕",
+          "Sachertorte"
+        ],
+        [
+          "兒子 Eduard",
+          "曾在 Demel 學藝；1876 創立",
+          "Hotel Sacher"
+        ],
+        [
+          "Hotel Sacher ↔ Demel",
+          "20 世紀商標爭議",
+          "1960 年代和解"
+        ]
+      ],
+      "facts": [
+        [
+          "1832",
+          "依奧地利政府食品史，Franz Sacher 為 Metternich 的宴席創作巧克力蛋糕。",
+          1
+        ],
+        [
+          "1876",
+          "Eduard Sacher 開設 Hotel Sacher，與妻 Anna 推廣蛋糕；Eduard 曾在 Demel 學藝。",
+          1
+        ],
+        [
+          "1934–1938",
+          "飯店破產易手後，家族後代向 Demel 提供配方，後續出現名稱及售賣爭議。",
+          1
+        ],
+        [
+          "1962–1963",
+          "Sacher 官方稱 1962 年法院裁決，奧地利政府史料記載 1963 年和解：飯店可用 Original Sacher-Torte，Demel 有自己的名稱。",
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "takeaway": "判決或和解處理的是名稱、商標與販售權利，不足以證明哪一份食譜才是 1832 年唯一的原始配方；1962／1963 年份依來源分別記載。",
+      "sources": [
+        [
+          "奧地利政府傳統食品史：Sachertorte",
+          "https://www.bmluk.gv.at/themen/lebensmittel/trad-lebensmittel/backerzeugnisse/sachertorte.html"
+        ],
+        [
+          "Hotel Sacher 官方蛋糕史（第 1 頁）",
+          "https://www.sacher.com/en/wp-content/uploads/sites/4/2026/03/media-information_original-sacher-torte.pdf#page=1"
+        ]
+      ],
+      "narrative": [
+        [
+          "1832 年十六歲的 Franz Sacher 臨時替奧地利高官 Metternich 的宴席製作巧克力蛋糕。兒子 Eduard 曾在維也納甜點店 Demel 學藝，後來與妻子 Anna 於 Hotel Sacher 把蛋糕發展為飯店名物。這使蛋糕同時具有飯店家族與甜點店的歷史淵源。",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "Anna 去世後，飯店在 1934 年破產易手，家族後代又把配方交給 Demel。一個共同傳承的甜點，於是變成兩家經營者都想守住的商業資產，甚至為名稱及蛋糕夾層等問題打官司。政府史料記載 1963 年達成和解，讓 Hotel Sacher 使用 Original Sacher-Torte，Demel 則以其他名稱販售。今天在維也納仍能吃到各自版本，商標權不等於所有口味都由其中一家發明。",
+          [
+            1,
+            2
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "hyatt-pritzker-family",
+      "kind": "家族淵源",
+      "title": "凱悅上市前，Pritzker 家族如何處理不同意見？",
+      "summary": "從兄弟經營飯店到家族信託與治理安排，公開申報資料記錄了上市前的股權分歧。",
+      "groups": [
+        [
+          "LHI-GRP-00011",
+          "Hyatt 凱悅"
+        ]
+      ],
+      "relations": [
+        [
+          "Jay Pritzker＋Donald",
+          "1957 起拓展",
+          "Hyatt"
+        ],
+        [
+          "Hyatt International",
+          "1968 分立；2004 整合",
+          "Hyatt 集團"
+        ],
+        [
+          "家族信託受益人",
+          "2009 上市前治理安排",
+          "A 股／B 股"
+        ]
+      ],
+      "facts": [
+        [
+          "1957",
+          "Jay Pritzker 買下洛杉磯機場附近的 Hyatt House，與弟弟 Donald 發展集團。",
+          1
+        ],
+        [
+          "1968–2004",
+          "國際公司分立後與美國事業先後私有化，2004 年重新整合。",
+          1
+        ],
+        [
+          "2009",
+          "IPO 說明書揭露家族信託爭議及治理安排，相關舊爭議已解決且無承認或認定不法；雙層股權投票安排。",
+          [
+            2,
+            3
+          ]
+        ]
+      ],
+      "takeaway": "家族信託及股權爭議有文件可查，但不能推稱家族成員全部失和，也不是 Jay 與 Donald 兄弟拆夥。股份和投票權為上市時制度。",
+      "sources": [
+        [
+          "Hyatt 官方歷史",
+          "https://world.hyatt.com/content/hyatt-about/en/hyatthistory.html"
+        ],
+        [
+          "Hyatt 2009 IPO 說明書／SEC",
+          "https://www.sec.gov/Archives/edgar/data/1468174/000119312509202089/ds1a.htm"
+        ],
+        [
+          "凱悅家族股東協議／SEC",
+          "https://www.sec.gov/Archives/edgar/data/1468174/000146817419000009/a123118exhibit992.htm"
+        ]
+      ],
+      "narrative": [
+        [
+          "1957 年 Jay Pritzker 買下洛杉磯機場附近的 Hyatt House，弟弟 Donald 也投入飯店事業。隨著國內與海外市場的發展，Hyatt International 曾另行成立，兩個體系在先後私有化後於 2004 年重新整合。集團的成長長期與 Pritzker 家族所持有的私人資本有關。",
+          [
+            1
+          ]
+        ],
+        [
+          "當家族成員及信託受益人愈來愈多，資產流動性與公司控制權也需要重新安排。2009 年上市前的 SEC 文件披露舊有家族治理、信託爭議與其解決，股東協議說明上市為私人股權提供流動性的目標，並安排不同表決權股份。因此凱悅上市不只是為開飯店募資，也是家族持股如何進入公開市場的故事。",
+          [
+            2,
+            3
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "aman-control-dispute",
+      "kind": "商業競爭",
+      "title": "安縵背後一場不安靜的控制權之爭",
+      "summary": "一場共同收購因投資安排與控制問題演變成跨國訴訟。",
+      "groups": [
+        [
+          "LHI-GRP-00002",
+          "Aman 安縵"
+        ],
+        [
+          "LHI-GRP-00059",
+          "Chedi Hospitality"
+        ]
+      ],
+      "relations": [
+        [
+          "Adrian Zecha",
+          "品牌售出控制權",
+          "DLF"
+        ],
+        [
+          "Doronin＋Amanat",
+          "2014 合資收購",
+          "Aman"
+        ],
+        [
+          "共同投資平台",
+          "2016 清算及主訴和解",
+          "控制權爭議"
+        ]
+      ],
+      "facts": [
+        [
+          "2014",
+          "Doronin 與 Amanat 透過合資收購 Aman，交易約 3.58 億美元。",
+          1
+        ],
+        [
+          "2014–2015",
+          "共同投資後出現籌資和控制權訴訟；Zecha 提供的擔保亦涉及 GHM 的持股。",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "2016",
+          "Peak 進入清算，倫敦主訴訟庭前和解。",
+          2
+        ],
+        [
+          "目前",
+          "Aman 官方列 Doronin 為業主、董事長兼 CEO。",
+          3
+        ]
+      ],
+      "takeaway": "法院文件所述各方指控不是已判定的全部事實；GHM 擔保涉股權不等於可證明現今 GHM 所有權。官方職稱也不提供個人持股百分比。",
+      "sources": [
+        [
+          "東加勒比法院 2018 判決（第 3 頁）",
+          "https://www.eccourts.org/wp-content/uploads/2018/12/Final-Judgment-47-of-2015-Jingpeng-Group-Limited-FINAL-17th-December.pdf#page=3"
+        ],
+        [
+          "英國最高法院裁決（第 6 頁）",
+          "https://supremecourt.uk/uploads/uksc_2020_0039_judgment_edb9e8721b.pdf#page=6"
+        ],
+        [
+          "Aman 官方領導團隊",
+          "https://www.aman.com/leadership"
+        ]
+      ],
+      "narrative": [
+        [
+          "安縵以寧靜度假風格成名，背後的股權交易卻曾十分複雜。創辦人 Adrian Zecha 把控制權售予 DLF 後，2014 年 Doronin 與 Amanat 透過合資收購這個奢華品牌。交易涉及籌資安排，雙方不到半年便對控制權等問題展開訴訟。Zecha 曾為收購借款提供擔保，另一個酒店事業 GHM 的持股也因此被牽連。",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "後來共同投資平台 Peak 在 2016 年進入清算，倫敦的主訴訟庭前和解。有些指控並沒有留下可用來認定全部責任的實體判決，不能把訴訟中的說法當成事實。今日安縵官方列 Doronin 為業主兼董事長及 CEO，品牌依舊延續，而早期共同投資人的爭議則是其企業歷史的一段插曲。",
+          [
+            2,
+            3
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "maybourne-ownership-battle",
+      "kind": "商業競爭",
+      "title": "三間倫敦傳奇飯店，背後曾經打過控制權官司",
+      "summary": "Claridge’s、The Connaught 和 The Berkeley 都有獨特歷史，也共享過同一場股權爭議。",
+      "groups": [
+        [
+          "LHI-GRP-00033",
+          "Maybourne"
+        ]
+      ],
+      "relations": [
+        [
+          "Coroin 投資平台",
+          "2004 收購",
+          "Claridge’s 等三館"
+        ],
+        [
+          "Barclay 兄弟關聯企業",
+          "2011 股權及債權交易",
+          "Coroin"
+        ],
+        [
+          "Séléné",
+          "2015 收購全部公司股本",
+          "Coroin／Maybourne"
+        ]
+      ],
+      "facts": [
+        [
+          "2004",
+          "投資人以 Coroin 取得三間倫敦飯店。",
+          1
+        ],
+        [
+          "2008–2012",
+          "金融危機後個別投資人及融資承受壓力，Barclay 兄弟相關交易引發優先承購權爭議；2012 高院判定相關安排未觸發。",
+          1
+        ],
+        [
+          "2015–2016",
+          "Coroin 財報記載公司股本由 Séléné 收購；其最終控制方為 Constellation Hotels Holding。",
+          [
+            2,
+            3
+          ]
+        ]
+      ],
+      "takeaway": "判決只針對當時呈堂交易與權利問題；沒有說所有未來爭議都終結。飯店本身仍以 Maybourne 經營，不等於品牌換牌。",
+      "sources": [
+        [
+          "英國高院 McKillen 判決（第 6、76 頁）",
+          "https://www.judiciary.uk/wp-content/uploads/JCO/Documents/Judgments/mckillen-judgment.pdf#page=6"
+        ],
+        [
+          "Coroin 2015 法定財報（第 44 頁）",
+          "https://find-and-update.company-information.service.gov.uk/company/05091711/filing-history/MzE1OTg5NTc4NmFkaXF6a2N4/document#page=44"
+        ],
+        [
+          "Coroin 2016 法定財報（第 60 頁）",
+          "https://find-and-update.company-information.service.gov.uk/company/05091711/filing-history/MzE4Njk2NDAzOGFkaXF6a2N4/document#page=60"
+        ],
+        [
+          "Maybourne 官網",
+          "https://www.maybourne.com/en/about-us"
+        ]
+      ],
+      "narrative": [
+        [
+          "2004 年一群投資者透過 Coroin 買下倫敦三間歷史飯店。2008 年金融危機發生後，即使飯店仍獲利，個別股東的資金與銀行融資也受到壓力。這創造了重新交易股權及債權的機會；Barclay 兄弟的關聯企業因收購安排進入爭議，另一股東 McKillen 主張應享有優先承購權。",
+          [
+            1
+          ]
+        ],
+        [
+          "2012 年英國高院判決當時的相關安排並未觸發主張的承購權。到 2015、2016 年，Coroin 財報記載公司股份已由另一投資平台收購並揭露最終控制方。三間飯店仍以 Maybourne 體系經營，維持自己的歷史名稱；改變的是持有它們的企業，而不是倫敦人熟悉的飯店招牌。",
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "kempinski-family-dispossession",
+      "kind": "家族淵源",
+      "title": "凱賓斯基家族：從半份餐點到遭奪走的家業",
+      "summary": "在柏林發展起來的家族事業，曾因反猶迫害被強制奪走，後代戰後重建。",
+      "groups": [
+        [
+          "LHI-GRP-00013",
+          "Kempinski 凱賓斯基"
+        ]
+      ],
+      "relations": [
+        [
+          "Berthold Kempinski",
+          "1872 柏林酒餐館",
+          "Kempinski 家族事業"
+        ],
+        [
+          "納粹迫害",
+          "1937 強制排除猶太人",
+          "家族失去事業"
+        ],
+        [
+          "Friedrich Unger",
+          "1952 原址重建飯店",
+          "Hotel Kempinski"
+        ]
+      ],
+      "facts": [
+        [
+          "1872",
+          "Berthold 在柏林發展葡萄酒與餐飲事業，提供杯裝酒、半份餐點。",
+          1
+        ],
+        [
+          "1937",
+          "猶太家族在納粹所謂的雅利安化過程中遭強制排除，家族後裔流亡。",
+          [
+            2,
+            3,
+            4
+          ]
+        ],
+        [
+          "1952",
+          "後裔 Friedrich Unger 戰後於原址興建飯店並開業。",
+          2
+        ],
+        [
+          "1994",
+          "紀念牌史料記載後裔長期爭取將這段歷史留下。",
+          3
+        ]
+      ],
+      "takeaway": "這不是一般商業競爭或自願出售，而是反猶迫害與強制剝奪。後代重建的事實不表示今日全球 Kempinski 全由該家族持有。",
+      "sources": [
+        [
+          "Kempinski 官方創辦人故事",
+          "https://www.kempinski.com/en/sindhorn-hotel/press-room/berthold-kempinski-still-inspiring-us-181-years-after-his-birth"
+        ],
+        [
+          "柏林區政府歷史導覽",
+          "https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/spazieren-und-wandern/kiezspaziergaenge/artikel.459296.php"
+        ],
+        [
+          "柏林區政府紀念牌記錄",
+          "https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/persoenlichkeiten-und-gedenktafeln/artikel.125547.php"
+        ],
+        [
+          "1937 年當時之 JTA 報導",
+          "https://www.jta.org/archive/berlin-restaurants-retain-kempinskis-name"
+        ]
+      ],
+      "narrative": [
+        [
+          "Berthold Kempinski 於 1872 年在柏林開展葡萄酒與餐飲生意，推出半份餐點與杯裝酒，讓不想花一大筆錢的客人也能享用。家族餐飲事業持續發展，但在納粹掌權後，作為猶太企業的他們遭遇制度性迫害。1937 年在強制所謂「雅利安化」的過程中，家業被奪走，後裔被迫流亡。",
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        [
+          "戰後，家族後裔 Friedrich Unger 在原址重建，1952 年飯店開業。幾十年後後裔持續促請記錄被迫奪走家業的歷史，並留下紀念牌。今日認識凱賓斯基的源頭，不只是要知道它如何從餐廳變飯店，也應理解這段企業史受到政治迫害的劇烈中斷。",
+          [
+            2,
+            3
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "hilton-international-split",
+      "kind": "品牌身世",
+      "title": "曾經有兩個希爾頓，為什麼又合而為一？",
+      "summary": "美國與海外飯店事業曾由不同所有人控制，仍靠共同訂房、會員和品牌合作延續。",
+      "groups": [
+        [
+          "LHI-GRP-00010",
+          "Hilton 希爾頓"
+        ]
+      ],
+      "relations": [
+        [
+          "Hilton Hotels Corp",
+          "1964 分拆",
+          "Hilton International"
+        ],
+        [
+          "Hilton International",
+          "1967 收購",
+          "TWA"
+        ],
+        [
+          "美國公司＋海外公司",
+          "共同訂房／HHonors",
+          "全球 Hilton"
+        ],
+        [
+          "Hilton Hotels Corp",
+          "2006 收購海外飯店事業",
+          "全球重新整合"
+        ]
+      ],
+      "facts": [
+        [
+          "1964–1967",
+          "國際公司與美國公司分開，Conrad Hilton 擔任國際公司總裁；Barron Hilton 接掌美國公司，國際公司後由 TWA 收購。",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "1990–2000 年代",
+          "雙方共同維持訂房、HHonors 並合作營運 Conrad 品牌。",
+          4
+        ],
+        [
+          "2005.12–2006.02",
+          "美國公司宣布收購 Hilton Group plc 飯店業務，2006 年完成交易。",
+          [
+            3,
+            4
+          ]
+        ]
+      ],
+      "takeaway": "分拆時由父子在不同企業任職，但沒有證據把它寫成父子不和。分拆、商標合作與最終合併是不同階段。",
+      "sources": [
+        [
+          "Hilton 官方歷史",
+          "https://stories.hilton.com/history"
+        ],
+        [
+          "Hilton 企業里程碑（PDF 第 1 頁）",
+          "https://media.corporate-ir.net/media_files/NYS/HLT/milestones5_03.pdf#page=1"
+        ],
+        [
+          "Hilton 2005 收購公告／SEC",
+          "https://www.sec.gov/Archives/edgar/data/47580/000110465905063009/a05-22527_1ex99d1.htm"
+        ],
+        [
+          "Hilton 2006 年報／SEC",
+          "https://www.sec.gov/Archives/edgar/data/47580/000110465907014553/a07-4941_110k.htm"
+        ]
+      ],
+      "narrative": [
+        [
+          "1964 年，Hilton International 自美國 Hilton Hotels Corp 分拆，創辦人 Conrad Hilton 掌舵國際公司；他的兒子 Barron 則在 1966 年接任美國公司。1967 年國際公司被 TWA 收購，兩套希爾頓企業在股權上分開。公開沿革並未揭露父子爭吵，不能把企業分拆寫成家庭恩怨。",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "即使領域不同，兩家公司仍有共同利益：全球旅客希望在美國及海外看到相同品牌、可以用同一預訂及會員系統。雙方合作經營全球訂房、HHonors，亦合作發展 Conrad。美國公司在 2005 年宣布收購海外飯店事業，2006 年完成，全球飯店網路重新整合。這解釋了為什麼同一希爾頓名稱曾屬不同企業，也說明最後整合如何擴大統一版圖。",
+          [
+            3,
+            4
+          ]
+        ]
+      ]
+    }
+  ]
+}

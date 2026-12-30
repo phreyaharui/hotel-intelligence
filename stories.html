@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'; form-action 'none'; worker-src 'none'; script-src 'self'; script-src-attr 'none'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>飯店拾光｜品牌沿革與小故事</title>
+<link rel="stylesheet" href="style.css?v=9f23b21b3ce3">
+<link rel="stylesheet" href="brands-guide.css?v=20261230-stories1">
+<link rel="stylesheet" href="stories.css?v=20261230-stories2">
+</head><body class="hotel-site brands stories">
+<header><div class="mast">
+<div class="kicker">HOTEL INTELLIGENCE <span>THE STORIES</span></div>
+<h1>飯店拾光</h1>
+<div class="byline">品牌沿革與小故事 <span class="last-updated" id="storyUpdated">Last updated · 2026.12.30</span></div>
+<svg class="facade" viewBox="0 0 360 172" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.15">
+<path d="M20 164h320M55 164V72h66v92M239 164V72h66v92M121 164V45h118v119M116 45l64-30 64 30M52 72l36-23 36 23M236 72l36-23 36 23M140 164v-42h80v42M180 122v42M140 64h14v22h-14zM173 64h14v22h-14zM206 64h14v22h-14zM70 88h14v22H70zM94 88h14v22H94zM70 121h14v22H70zM94 121h14v22H94zM254 88h14v22h-14zM278 88h14v22h-14zM254 121h14v22h-14zM278 121h14v22h-14z"/>
+<circle cx="180" cy="102" r="5"/><path d="M180 15V3M168 9h24"/>
+</svg>
+</div></header>
+<main>
+<nav class="primary-nav" aria-label="主要導覽">
+<a href="index.html">開幕與訂房</a><a class="active" href="brands.html">集團及品牌指南</a><a href="memberships.html">會員制度</a>
+</nav>
+<div class="story-back"><a href="brands.html">返回集團及品牌指南</a><span>HOTEL STORIES</span></div>
+<section class="story-intro"><p class="story-eyebrow">BEHIND THE BRANDS</p><h2>每個飯店品牌，都藏著值得閱讀的故事。</h2><p>從集團併購、換牌、合作與競爭，到創辦起源、品牌符號和經典服務，先讀前因後果，再查時間軸及原始資料。</p></section>
+<div class="story-filters">
+<label for="storyQuery">搜尋故事<input id="storyQuery" type="search" placeholder="例如：喜達屋、扇子、下午茶"></label>
+<label for="storyGroup">相關集團<select id="storyGroup"><option value="">所有集團</option></select></label>
+<label for="storyKind">故事類型<select id="storyKind"><option value="">所有類型</option></select></label>
+</div>
+<p id="storyCount" role="status" aria-live="polite">載入中…</p>
+<div id="storyResults" class="story-grid"></div>
+<footer>故事根據公開企業資料、財務報告及官方公告整理。內容所述關係以事件當時及明示日期為準。<div class="site-version">V1.03 · Created by Raven Teng</div></footer>
+</main>
+<dialog id="storyDialog" class="guide-dialog story-dialog" aria-labelledby="storyTitle">
+<div class="guide-dialog-shell"><div class="guide-dialog-header"><span id="storyDialogLabel">飯店拾光 · 小故事</span><button type="button" id="storyClose" aria-label="關閉故事" autofocus>×</button></div><div id="storyDetail" class="guide-dialog-content"><h2 id="storyTitle"></h2></div></div>
+</dialog>
+<script src="source-links.js?v=sec1" defer></script><script src="stories.js?v=20261230-stories2" defer></script>
+</body></html>
