@@ -183,13 +183,50 @@ for(const g of data.groups)for(const b of g.brands){
   if(b.countryBasis==='pending')assert(!b.countryCode&&!g.countryCode,'Pending group country '+b.name);
   if(b.countrySource)assert(validUrl(b.countrySource),'Brand country source '+b.name);
 }
-for(const [name,code,debut] of [['Aman','HK','TH'],['Janu','HK','JP'],['Conrad','US','AU'],['Canopy Hotels','US','IS'],['Moxy Hotels','US','IT'],['Banyan Tree','SG','TH'],['HUALUXE','GB','CN'],['Patina','SG','MV'],['The Prince Akatoki','JP','GB'],['Shangri-La','HK','SG']]){
+for(const [name,code,debut] of [['Aman','HK','TH'],['Janu','HK','JP'],['Conrad','US','AU'],['Canopy Hotels','US','IS'],['Moxy Hotels','US','IT'],['Banyan Tree','SG','TH'],['HUALUXE','GB','CN'],['Patina','US','MV'],['The Prince Akatoki','JP','GB'],['Shangri-La','SG','SG']]){
   const b=byName(name);assert.equal(b.countryCode,code,name+' affiliation');assert.equal(b.debutCode,debut,name+' debut retained');
 }
 const countryAudit=JSON.parse(read('audit/2026-12-30/brand-country-audit.json'));
 assert.equal(countryAudit.brands,brands.length);assert.equal(countryAudit.groups,data.groups.length);
 assert.deepEqual(countryAudit.rows.map(r=>r.brandId).sort(),brands.map(b=>b.id).sort());
 console.log('Brand country inheritance and historical exception audit passed');
+// Validate actual group headquarters separately from the historic affiliation.
+for(const g of data.groups){
+  assert(g.countryNote&&validUrl(g.countrySource),'Historical origin evidence '+g.name);
+  const h=g.headquarters;assert(h,'Missing headquarters review '+g.name);
+  assert(['confirmed','unverified','none'].includes(h.status),'Headquarters status '+g.name);
+  assert(/^\d{4}-\d{2}-\d{2}$/.test(h.checked),'Headquarters check date '+g.name);
+  if(h.status==='confirmed'){
+    assert(h.country&&/^[A-Z]{2}$/.test(h.countryCode)&&validUrl(h.source),'Headquarters evidence '+g.name);
+    assert.equal(locations.get(h.countryCode)||h.country,h.country,'Consistent headquarters country label '+g.name);
+  }else assert(!h.countryCode&&!h.country&&!h.city,'Unverified headquarters must not appear confirmed '+g.name);
+  if(h.status==='none')assert(h.note&&validUrl(h.source),'No traditional headquarters source '+g.name);
+  if(h.source)assert(validUrl(h.source),'Headquarters source '+g.name);
+}
+const originHqAudit=JSON.parse(read('audit/2026-12-31/group-origin-headquarters.json'));
+assert.equal(originHqAudit.groups,data.groups.length);
+assert.equal(originHqAudit.brands,brands.length);
+assert.deepEqual(originHqAudit.groupRows.map(r=>r.groupId).sort(),data.groups.map(g=>g.id).sort());
+assert.deepEqual(originHqAudit.brandRows.map(r=>r.brandId).sort(),brands.map(b=>b.id).sort());
+for(const g of data.groups){
+  const r=originHqAudit.groupRows.find(r=>r.groupId===g.id);
+  assert.equal(r.countryCode,g.countryCode);
+  assert.equal(r.originSource,g.countrySource);
+  assert.deepEqual(r.headquarters,g.headquarters);
+  for(const b of g.brands){
+    const br=originHqAudit.brandRows.find(r=>r.brandId===b.id);
+    assert.equal(br.countryCode,b.countryCode);assert.equal(br.countryBasis,b.countryBasis);
+    assert.equal(br.debutCode??null,b.debutCode??null);assert.equal(br.debutCountry??null,b.debutCountry??null);
+  }
+}
+assert.equal(data.groups.find(g=>g.id==='LHI-GRP-00026').headquarters.status,'none');
+assert.equal(data.groups.find(g=>g.name==='Wilderness').countryCode,'BW');
+assert.equal(data.groups.find(g=>g.name==='Wilderness').headquarters.countryCode,'ZA');
+const amanGroup=data.groups.find(g=>g.name==='Aman Group');
+assert.equal(amanGroup.countryCode,'HK');assert.equal(amanGroup.headquarters?.countryCode,'CH');
+for(const [name,origin,hq] of [['Chedi Hospitality','SG','AE'],['Soneva','MV','AE'],['Capella Hotel Group','US','SG'],['Radisson Hotel Group','DK','BE'],['Shangri-La Group','SG','HK']]){const g=data.groups.find(x=>x.name===name);assert.equal(g.countryCode,origin,name+' historical origin');assert.equal(g.headquarters.countryCode,hq,name+' present HQ');}
+assert.equal(byName('Park Inn by Radisson').countryCode,'US');
+
 const meliaGroup=data.groups.find(g=>g.id==='LHI-GRP-00098');
 assert.equal(meliaGroup.brands.length,9);
 assert.deepEqual(meliaGroup.brands.map(b=>b.officialDevelopmentSegment),['Luxury','Luxury','Luxury','Luxury','Premium','Premium','Premium','Essential','Essential']);

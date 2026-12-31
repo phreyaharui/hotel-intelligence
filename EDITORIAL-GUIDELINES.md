@@ -5,6 +5,10 @@ Approved 2026-12-14. Apply to future edits and incremental reviews; no blanket r
 ## Group
 Corporate foundation, ownership, acquisitions, alliances, management and franchise strategy, relationship between brands. Maintain dated sourced history entries. Distinguish asset ownership, corporate equity and brand management.
 
+### Historical origin and current headquarters
+
+The group country represents the documented historical origin of the hospitality business or its continuous corporate predecessor. It does not automatically follow a later acquisition, shareholder nationality, current domicile, or the first property. Record the present global corporate headquarters separately using operator statements or principal executive-office evidence; a regional office or legal registration alone is insufficient. Preserve uncertain facts and conflicting histories rather than guessing. A brand defaults to the historical group country unless documented independent origin or distinct historical joint-venture lineage warrants an exception. Keep the first property location independently recorded.
+
 ## Brand
 Brand origins, positioning, service philosophy, design approach, development direction and industry influence. Include representative properties only when necessary to explain a brand milestone or characteristic. Maintain the existing minimum description length of 50 Chinese characters; prefer focused depth over a fixed long length. Avoid property-specific renovation chronologies, architect biographies, anecdotes, precise property ownership, detailed amenity inventories or duplicated group history. Preserve the distinction between a brand's origin and its current parent.
 

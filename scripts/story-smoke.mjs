@@ -19,19 +19,24 @@ for(const [name,engine,opts] of [
   await page.locator('#startPrompt').waitFor({state:'visible'});
   const updateLink=page.locator('.latest-update-link');
   const updateHref=await updateLink.getAttribute('href');
-  // The homepage update changes from release to release. Verify its actual
-  // target is a valid hotel region and the displayed results match that region.
+  // The editorial release may point to a region or the updated brand guide.
   const updateUrl=new URL(updateHref,base);
-  const region=updateUrl.searchParams.get('region');
-  assert.equal(updateUrl.pathname,new URL('index.html',base).pathname);
   assert.equal(updateUrl.origin,new URL(base).origin);
-  assert(/^[a-z]+$/.test(region||'')&&(await page.locator('#region option').evaluateAll(opts=>opts.map(o=>o.value))).includes(region));
-  const expected=JSON.parse(readFileSync('data/'+region+'.json','utf8')).filter(h=>!h.outOfScope).length;
-  assert(expected>0);
-  await updateLink.click();
-  await page.locator('#results .hotel-card').first().waitFor({state:'visible'});
-  assert.equal(await page.locator('#region').inputValue(),region);
-  await page.waitForFunction(n=>document.querySelector('#count')?.textContent.includes('符合 '+n+' 間'),expected);
+  if(updateUrl.pathname===new URL('brands.html',base).pathname){
+   await updateLink.click();
+   await page.locator('.group-expand').first().waitFor({state:'visible'});
+   assert.equal(new URL(page.url()).pathname,updateUrl.pathname);
+  }else{
+   const region=updateUrl.searchParams.get('region');
+   assert.equal(updateUrl.pathname,new URL('index.html',base).pathname);
+   assert(/^[a-z]+$/.test(region||'')&&(await page.locator('#region option').evaluateAll(opts=>opts.map(o=>o.value))).includes(region));
+   const expected=JSON.parse(readFileSync('data/'+region+'.json','utf8')).filter(h=>!h.outOfScope).length;
+   assert(expected>0);
+   await updateLink.click();
+   await page.locator('#results .hotel-card').first().waitFor({state:'visible'});
+   assert.equal(await page.locator('#region').inputValue(),region);
+   await page.waitForFunction(n=>document.querySelector('#count')?.textContent.includes('符合 '+n+' 間'),expected);
+  }
   await page.goto(base+'brands.html',{waitUntil:'domcontentloaded'});
   await page.locator('.group-stories-entry').click();await waitCount(stories.length);
   assert.equal(await page.title(),'飯店拾光｜品牌沿革與小故事');await overflow();

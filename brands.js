@@ -63,7 +63,7 @@ function brandDetails(b,groupId){
   const line=(label,value,cls='',icon='')=>value?'<div class="brand-fact'+(cls?' '+cls:'')+'"><strong>'+esc(label)+'</strong><span>'+icon+esc(value)+'</span></div>':'';
   const primary='<div class="brand-key-grid">'+
     line('集團／收錄關係',ownerLabel,'brand-key-owner')+
-    line('品牌歸屬地',b.countryCode?b.country:'待確認','brand-key-origin',flag(b.countryCode))+
+    line('品牌國別',b.countryCode?b.country:'待確認','brand-key-origin',flag(b.countryCode))+
     line('官方品牌定位',official,'brand-key-position')+
     line('STR 房價級距',str,'brand-key-str')+'</div>';
   const secondary='<div class="brand-secondary-facts">'+
@@ -218,6 +218,15 @@ function setDirectoryView(view){
 }
 $('groupView').addEventListener('click',()=>setDirectoryView('group'));
 $('brandView').addEventListener('click',()=>setDirectoryView('brand'));
+function groupLocations(g){
+  const h=g.headquarters||{};
+  const confirmed=h.status==='confirmed'&&h.countryCode&&h.country;
+  const location=confirmed?[h.country,h.city].filter(Boolean).join('・'):h.status==='none'?'無傳統總部':'待確認';
+  return '<dl class="group-location-facts" aria-label="集團起源及現行總部">'+
+    '<div class="group-location group-origin-fact"><dt>集團起源</dt><dd>'+flag(g.countryCode)+esc(g.country||'待確認')+'</dd></div>'+
+    '<div class="group-location group-hq-fact"><dt>現行總部</dt><dd>'+flag(confirmed?h.countryCode:'')+esc(location)+'</dd>'+
+    (h.note?'<dd class="group-location-note">'+esc(h.note)+'</dd>':'')+'</div></dl>';
+}
 function groupContent(g){
   const full=groups.find(x=>x.id===g.id)||g;
   const brands=showAllBrands?full.brands:g.brands;
@@ -230,7 +239,7 @@ function groupContent(g){
   return '<div class="guide-group-intro"><div class="guide-group-cover"><div class="group-country">'+flag(g.countryCode)+esc(g.country)+'</div><h2>'+esc(g.name)+'</h2>'+(g.zh&&g.zh!==g.name?'<p class="group-zh">'+esc(g.zh)+'</p>':'')+'<div class="guide-group-stats"><span><strong>'+full.brands.length+'</strong> 筆紀錄</span><span><strong>'+(full.history||[]).length+'</strong> 筆沿革</span></div></div><div class="guide-group-plans" data-plan-key="'+esc(g.id)+'">'+membershipLinks(g.id)+'</div>'+storyLink+'</div>'+
     '<div class="guide-group-tabs" role="group" aria-label="集團介紹分頁">'+buttons+'</div>'+
     panel('brands','<div class="guide-section-heading"><h3>旗下品牌分類</h3><span>'+brands.length+' 筆紀錄</span></div>'+more+'<div class="brand-list">'+brandSections(brands,true,g.id)+'</div>')+
-    panel('about','<section class="group-story"><div class="group-section-kicker" aria-hidden="true">THE GROUP</div><h3>集團故事</h3><p class="guide-group-description">'+esc(g.description)+'</p>'+(g.countryNote?'<p class="guide-group-description brand-country-note">國別依據：'+esc(g.countryNote)+'</p>':'')+'</section><section class="group-source"><h3>官方資料</h3><div class="brand-evidence">'+sourceLink(g.source,g.countryCode==='TW'?'集團官方資料':'集團官方品牌目錄')+' '+sourceLink(g.heritageSource,'集團沿革來源')+(g.countrySource?' '+sourceLink(g.countrySource,'集團國別依據'):'')+'</div></section>'+subgroupSection(full))+
+    panel('about',groupLocations(full)+'<section class="group-story"><div class="group-section-kicker" aria-hidden="true">THE GROUP</div><h3>集團故事</h3><p class="guide-group-description">'+esc(g.description)+'</p>'+(g.countryNote?'<p class="guide-group-description brand-country-note">歷史起源依據：'+esc(g.countryNote)+'</p>':'')+'</section><section class="group-source"><h3>官方資料</h3><div class="brand-evidence">'+sourceLink(g.source,g.countryCode==='TW'?'集團官方資料':'集團官方品牌目錄')+' '+sourceLink(g.heritageSource,'集團沿革來源')+(g.countrySource?' '+sourceLink(g.countrySource,'集團起源依據'):'')+(full.headquarters?.source?' '+sourceLink(full.headquarters.source,'現行總部依據'):'')+'</div></section>'+subgroupSection(full))+
     panel('history',historySection(full)||'<p class="guide-group-description">目前沒有已查證的集團沿革紀錄。</p>');
 }
 function setGroupTab(tab){

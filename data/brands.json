@@ -1555,7 +1555,17 @@
           ],
           "source": "https://www.hospitalitynet.org/news/4073794/frhi-hotels-resorts-introduces-neqta-hotels-a-new-lifestyle-hotel-brand-for-todays-chinese-traveler"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "FR",
+        "country": "法國",
+        "city": "伊西萊穆利諾（巴黎近郊）",
+        "source": "https://group.accor.com/en/legal-terms",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://group.accor.com/en/group/our-history",
+      "countryNote": "Paul Dubrule 與 Gérard Pélisson 1967 年於法國發展 Novotel 連鎖企業，後合併拓展成雅高集團；各收購品牌保留其獨立歷史。"
     },
     {
       "id": "LHI-GRP-00002",
@@ -1703,8 +1713,17 @@
         }
       ],
       "heritageSource": "https://ttgasia.2017.ttgasia.com/wp-content/uploads/sites/2/2018/05/ASEAN50TH_TTGAsia.pdf#page=27",
-      "countryNote": "早期 Amanresorts Ltd 於 1981 年在香港成立，1999 年總部由香港遷至新加坡；1988 年普吉島是首間飯店，現行集團另有瑞士企業辦公室。",
-      "countrySource": "https://www.elitigation.sg/gdviewer/s/2009_SGCA_13"
+      "countryNote": "早期 Amanresorts Ltd 於 1981 年在香港成立，集團原企業總部設於香港，1999 年遷往新加坡；1988 年普吉島為首間飯店。現行集團企業辦公室位於瑞士 Baar，與歷史起源分開記錄。",
+      "countrySource": "https://www.elitigation.sg/gdviewer/s/2009_SGCA_13",
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "CH",
+        "country": "瑞士",
+        "city": "Baar（巴爾）",
+        "source": "https://www.aman.com/contact-us?f=corporate",
+        "checked": "2026-12-31",
+        "note": "1999 年總部由香港遷至新加坡，現行集團企業辦公室位於瑞士。"
+      }
     },
     {
       "id": "LHI-GRP-00003",
@@ -1782,7 +1801,17 @@
           "description": "Auberge Resorts Collection 更名為 Auberge Collection，反映城市及文化目的地的拓展。",
           "source": "https://auberge.com/press/introducing-auberge-collection/"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "US",
+        "country": "美國",
+        "city": "貝塞斯達",
+        "source": "https://auberge.com/corporate-offices/",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.prnewswire.com/news-releases/auberge-resorts-announces-strategic-investment-from-friedkin-capital-partners-235215031.html",
+      "countryNote": "Harmon 家族在美國加州發展 Auberge du Soleil 餐飲及度假旅宿，1998 年創立 Auberge Resorts，後由 Friedkin 投資。"
     },
     {
       "id": "LHI-GRP-00004",
@@ -1863,15 +1892,23 @@
           "source": "https://www.lvmh.com/en/publications/lvmh-completes-the-agreement-with-belmond/"
         }
       ],
-      "countryNote": "Belmond 企業總部及管理公司位於倫敦；威尼斯是旅宿事業的起點，2019 年起隸屬法國 LVMH，百慕達是歷史登記地。",
-      "countrySource": "https://www.sec.gov/Archives/edgar/data/1115836/000104746919000061/a2237473zex-99_1.htm"
+      "countryNote": "Belmond 源於 Sea Containers 1976 年成立的旅遊休閒部門；英國 Companies House 保存 1969 年 Sea Containers Services Limited 到今 Belmond (UK) Limited 的企業承續。威尼斯 Hotel Cipriani 為首批旅宿事業，百慕達為其後控股公司註冊地，現由法國 LVMH 持有。",
+      "countrySource": "https://www.sec.gov/Archives/edgar/data/1115836/000104746905012559/a2157007zex-99.htm",
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "GB",
+        "country": "英國",
+        "city": "倫敦",
+        "source": "https://www.belmond.com/en/contact-us",
+        "checked": "2026-12-31"
+      }
     },
     {
       "id": "LHI-GRP-00005",
       "name": "Capella Hotel Group",
       "zh": "",
-      "country": "新加坡",
-      "countryCode": "SG",
+      "country": "美國",
+      "countryCode": "US",
       "description": "嘉佩樂的品牌和管理公司分兩個階段成形。2005 年，飯店經營者 Horst Schulze 旗下的 West Paces Hotel Group 發表 Capella Hotels & Resorts。隔年，新加坡地產開發商 Pontiac Land 參與創立嘉佩樂在亞洲的管理事業，並於 2017 年取得集團全部股權。今日嘉佩樂透過 Capella 與 Patina 等品牌和各地業主合作。",
       "source": "https://capellahotelgroup.com/about/",
       "brands": [
@@ -1911,9 +1948,9 @@
           "officialDevelopmentSegment": "Bespoke luxury",
           "officialDevelopmentSegmentSource": "https://capellahotels.com/en",
           "heritageSource": "https://www.pontiacland.com/wp-content/uploads/2025/05/Pontiac-Land-Group-Unveils-The-Lands-by-Capella_Press-Release_22May2025.pdf#page=4",
-          "countryNote": "美國 West Paces Hotel Group 旗下創立 Capella 品牌，後由新加坡 Pontiac Land 取得管理集團。",
+          "countryNote": "源於美國 West Paces Hotel Group 所成立品牌，與集團歷史起源一致。",
           "countrySource": "https://www.pontiacland.com/2025/05/23/pontiac-land-group-unveils-the-lands-by-capella/",
-          "countryBasis": "independent"
+          "countryBasis": "group"
         },
         {
           "id": "LHI-BRD-00060",
@@ -1924,9 +1961,9 @@
           "description": "嘉佩樂酒店集團於 2020 年發表柏典，首間飯店 Patina Maldives, Fari Islands 於 2021 年在馬爾地夫開幕。柏典以當代藝術與設計串起住宿體驗，透過公共藝術、餐飲和創作活動，讓旅客從不同角度認識所在地的自然環境和社群。",
           "source": "https://patinahotels.com/",
           "aliases": [],
-          "countryCode": "SG",
+          "countryCode": "US",
           "categoryBasis": "官方品牌／住宿產品定位資料已核對；獨立STR級距本輪未確認，依官方定位或保留原編輯分類，不推定價格帶或星級。",
-          "country": "新加坡",
+          "country": "美國",
           "marketPosition": "Luxury",
           "accommodationType": "當代設計及文化導向奢華飯店與度假村",
           "chainScale": null,
@@ -1951,6 +1988,12 @@
       ],
       "history": [
         {
+          "year": 2002,
+          "type": "founding",
+          "description": "Horst Schulze 創立 West Paces Hotel Group。",
+          "source": "https://leadersmag.com/issues/2015.1_Jan/Hospitality/LEADERS-Horst-Schulze-Capella-Hotel-Group.html"
+        },
+        {
           "year": 2005,
           "type": "brand_launch",
           "description": "Horst Schulze 旗下 West Paces Hotel Group 發表 Capella Hotels & Resorts 奢華品牌。",
@@ -1963,14 +2006,28 @@
           "source": "https://www.pontiacland.com/2025/05/23/pontiac-land-group-unveils-the-lands-by-capella/"
         },
         {
+          "year": 2011,
+          "type": "rebranding",
+          "description": "West Paces Hotel Group 宣布更名為 Capella Hotel Group。",
+          "source": "https://www.costar.com/article/2083367898/schulzes-west-paces-partners-with-investor"
+        },
+        {
           "year": 2017,
           "type": "acquisition",
           "description": "Pontiac Land 收購嘉佩樂酒店集團，使其成為全資子公司。",
           "source": "https://www.pontiacland.com/2025/05/23/pontiac-land-group-unveils-the-lands-by-capella/"
         }
       ],
-      "countryNote": "現行酒店管理集團為新加坡 Capella Hotel Group Pte Ltd，由新加坡 Pontiac Land 持有；Capella 品牌本身保留美國 West Paces 的獨立創立歷史。",
-      "countrySource": "https://capellahotelgroup.com/privacy-policy/"
+      "countryNote": "2002年 Horst Schulze 在美國創立 West Paces Hotel Group，2011年更名為 Capella Hotel Group；2006年 Pontiac Land 參與亞洲合資，2017年收購集團。企業歷史承續美國，現行總部新加坡。Patina 為現行集團所創品牌，依集團起源分類。",
+      "countrySource": "https://www.costar.com/article/2083367898/schulzes-west-paces-partners-with-investor",
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "SG",
+        "country": "新加坡",
+        "city": "",
+        "source": "https://www.pontiacland.com/wp-content/uploads/2025/05/Pontiac-Land-Group-Unveils-The-Lands-by-Capella_Press-Release_22May2025.pdf#page=4",
+        "checked": "2026-12-31"
+      }
     },
     {
       "id": "LHI-GRP-00007",
@@ -2033,7 +2090,18 @@
           "description": "杜拜 The Lana 迎來首批住客，成為集團第十間飯店。",
           "source": "https://media.dorchestercollection.com/dorchester-collection-opens-first-hotel-in-the-middle-east/?lang=eng"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "GB",
+        "country": "英國",
+        "city": "倫敦",
+        "source": "https://www.dorchestercollection.com/media/e2elgxga/the-dorchester-groups-brochure.pdf#page=21",
+        "note": "企業辦公室在 Knightsbridge；法定登記地址另列。",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.dorchestercollection.com/about-us",
+      "countryNote": "集團於2007年成立，承襲倫敦 Dorchester 酒店管理體系，旗下法國、美國既有飯店並非集團創立地。"
     },
     {
       "id": "LHI-GRP-00008",
@@ -2132,7 +2200,17 @@
             "https://www.ft.com/content/20e9977d-65ca-4691-962a-cb6efdfae8c1"
           ]
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "CA",
+        "country": "加拿大",
+        "city": "多倫多",
+        "source": "https://careers.fourseasons.com/us/en/job/REQ10400961/Executive-Assistant",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.fourseasons.com/about_four_seasons/four_seasons_history/",
+      "countryNote": "Isadore Sharp 在加拿大以建築營造經驗發展飯店事業，1961 年首館在多倫多開幕，後形成加拿大四季企業。"
     },
     {
       "id": "LHI-GRP-00009",
@@ -2210,7 +2288,18 @@
           "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/the-hari-london-vignette-collection-brings-contemporary-luxury-and-artistic-spirit-to-belgravia-with-ihg-hotels-and-resorts",
           "date": "2026-11-12"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "HK",
+        "country": "香港",
+        "city": "",
+        "source": "https://www.harilela.com/about-us/company-information/",
+        "note": "家族企業明示以香港為基地；集團公司辦公室位於九龍尖沙咀。",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.harilela.com/about-us/company-information/",
+      "countryNote": "1959年在香港發展家族企業，1961年收購香港 Imperial Hotel。"
     },
     {
       "id": "LHI-GRP-00010",
@@ -3104,7 +3193,17 @@
           ],
           "source": "https://www.sec.gov/Archives/edgar/data/1674168/000167416826000017/exhibit102bfirstamendmentt.htm"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "US",
+        "country": "美國",
+        "city": "麥克萊恩",
+        "source": "https://stories-editor.hilton.com/wp-content/uploads/2026/03/Hilton-2025-Annual-Report-SEC-Form-10-K.pdf#page=1",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://stories.hilton.com/history",
+      "countryNote": "Conrad Hilton 1919 年在美國德州買下 Mobley Hotel 開始飯店企業，1925 年推出 Hilton 品牌。1964 年分拆國際業務，2006 年重聚，集團美國根源不變。"
     },
     {
       "id": "LHI-GRP-00011",
@@ -4344,7 +4443,17 @@
           ],
           "source": "https://www.sec.gov/Archives/edgar/data/1468174/000146817426000007/h-20251231.htm"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "US",
+        "country": "美國",
+        "city": "芝加哥",
+        "source": "https://newsroom.hyatt.com/contacts",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://world.hyatt.com/content/hyatt-about/en/hyatthistory.html",
+      "countryNote": "Jay Pritzker 1957 年於美國收購洛杉磯機場附近 Hyatt House，與 Donald Pritzker 發展北美業務；2004 年結合北美及國際事業。"
     },
     {
       "id": "LHI-GRP-00012",
@@ -5011,7 +5120,17 @@
           ],
           "source": "https://www.ihgplc.com/en/news-and-media/news-releases/2019/ihg-and-orange-lake-resorts-extend-holiday-inn-club-vacations-brand-strategic-alliance"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "GB",
+        "country": "英國",
+        "city": "溫莎",
+        "source": "https://www.ihgplc.com/en/contact-us/regional-headquarters?trk=public_post_comment-text",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.ihgplc.com/en/about-us/our-history",
+      "countryNote": "英國 Bass 釀酒企業歷史始於 1777 年，後拓展飯店投資，1998 年收購 InterContinental，2003 年由 Six Continents 分拆成立 IHG。InterContinental 品牌的美國 Pan Am 歷史獨立保留。"
     },
     {
       "id": "LHI-GRP-00013",
@@ -5115,8 +5234,16 @@
           "source": "https://www.keyhotels.com.cn/about/joint-venture/"
         }
       ],
-      "countryNote": "集團官方確認創立於柏林，保留德國企業淵源；現行 Kempinski Hotels SA 的管理總部位於瑞士日內瓦。",
-      "countrySource": "https://www.kempinski.com/en/about-us/about-us"
+      "countryNote": "1897年的柏林葡萄酒及餐飲事業為集團歷史根源，現行管理總部在瑞士日內瓦。",
+      "countrySource": "https://www.kempinski.com/en/about-us/about-us",
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "CH",
+        "country": "瑞士",
+        "city": "日內瓦",
+        "source": "https://www.kempinski.com/en/content/download/102826/file/Kempinski%20ESG%20-%20GRI%20Content%20Index%202024.pdf?inline=1&version=2#page=1",
+        "checked": "2026-12-31"
+      }
     },
     {
       "id": "LHI-GRP-00014",
@@ -5294,8 +5421,16 @@
         }
       ],
       "heritageSource": "https://www.thebahamasinvestor.com/wp-content/uploads/2020/03/Statement-PM-on-the-Passing-of-Sol-Kerzner.pdf#page=1",
-      "countryNote": "SEC 申報確認企業前身 1993 年在巴哈馬成立，並非依首館判斷；現行全球企業辦公室位於杜拜。",
-      "countrySource": "https://www.sec.gov/Archives/edgar/data/914444/000110465906021302/a06-7248_120f.htm"
+      "countryNote": "企業前身 1993 年在巴哈馬創立，1994 年收購 Paradise Island Resort and Casino，2005 年 SEC 報告指出行政總部位於天堂島。Sol Kerzner 早先在南非創辦的飯店企業不屬該公司既有南非物業。現行集團總部杜拜。",
+      "countrySource": "https://www.sec.gov/Archives/edgar/data/914444/000110465905013938/a05-5818_120f.htm",
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "AE",
+        "country": "阿聯酋",
+        "city": "杜拜",
+        "source": "https://www.kerzner.com/contact-us",
+        "checked": "2026-12-31"
+      }
     },
     {
       "id": "LHI-GRP-00015",
@@ -5482,7 +5617,17 @@
           "source": "https://www.greateagle.com.hk/hotels-and-hospitality"
         }
       ],
-      "heritageSource": "https://www.greateagle.com.hk/storage/photos/shares/regular-disclosure/20140128-announcement-connected-transaction-en.pdf#page=6"
+      "heritageSource": "https://www.greateagle.com.hk/storage/photos/shares/regular-disclosure/20140128-announcement-connected-transaction-en.pdf#page=6",
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "HK",
+        "country": "香港",
+        "city": "",
+        "source": "https://www.langhamhospitalitygroup.com/en/about-us/contact-us/",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.greateagle.com.hk/storage/photos/shares/regular-disclosure/20030327-2002-annual-report-en.pdf#page=10",
+      "countryNote": "香港鷹君集團旗下 Great Eagle Hotels International 於 2003 年更名 Langham Hotels International；倫敦 The Langham 的 1865 年獨立品牌淵源保留，不等同香港管理集團起源。"
     },
     {
       "id": "LHI-GRP-00016",
@@ -5560,7 +5705,18 @@
           "description": "怡和旗下 Jardine Strategic 完成剩餘11.96%股權收購，文華東方成為其全資持有企業。",
           "source": "https://www.investegate.co.uk/announcement/rns/mandarin-oriental-international-bermuda---mdob/completion-of-acquisition-by-jardine-strategic/9366095"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "HK",
+        "country": "香港",
+        "city": "",
+        "source": "https://www.mandarinoriental.com/en/our-company/senior-management",
+        "note": "官方高階主管履歷明示集團總部在香港；紐約及倫敦另有企業辦公室。",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.mandarinoriental.com/en/our-company/our-history",
+      "countryNote": "香港 The Mandarin 1963年開幕並形成營運基礎，1974年集團取得曼谷 The Oriental 部分股權；保留香港企業起源及泰國雙旗艦文化淵源。"
     },
     {
       "id": "LHI-GRP-00017",
@@ -7065,7 +7221,17 @@
           ],
           "source": "https://www.sec.gov/Archives/edgar/data/1524358/000152435826000010/vac-20251231.htm"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "US",
+        "country": "美國",
+        "city": "貝塞斯達",
+        "source": "https://www.hotel-development.marriott.com/ResourceFiles/2026-fdd-document/2026-marriott-and-jw-marriott-fdd-3-31-2026.pdf#page=9",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.marriott.com/about/culture-and-values/history.mi",
+      "countryNote": "1927 年美國華盛頓特區沙士店發展為 Hot Shoppes，後拓展餐飲與航空餐食、1957 年開設第一間飯店，延續為今日萬豪集團。"
     },
     {
       "id": "LHI-GRP-00018",
@@ -7133,7 +7299,18 @@
           "description": "5月17日 Maxx Royal Bodrum Resort 開幕。",
           "source": "https://www.maxxroyal.com/media/3etejys0/sustanability-report-140126-en.pdf#page=38"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "TR",
+        "country": "土耳其",
+        "city": "安塔利亞",
+        "source": "https://www.linkedin.com/company/maxxroyalresorts",
+        "note": "集團官方企業帳號及總部招募指定安塔利亞；Maxx Royal 與 Voyage 共同銷售總部亦在安塔利亞。",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.etsgroup.com.tr/hakkimizda/",
+      "countryNote": "1991年土耳其 Etsgroup 旅遊事業起家，住宿品牌延伸自其土耳其事業。"
     },
     {
       "id": "LHI-GRP-00019",
@@ -7615,7 +7792,17 @@
           "description": "NH Hotel Group 公司更名為 Minor Hotels Europe & Americas；NH 住宿品牌仍保留。",
           "source": "https://corporate.minor-hotels.com/en/about-minor-hotels/history"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "TH",
+        "country": "泰國",
+        "city": "曼谷",
+        "source": "https://www.minorhotels.com/en/terms-and-conditions",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.minor.com/en/about-us/minors-story",
+      "countryNote": "William Heinecke 1967 年在泰國發展廣告及清潔服務，1978 年成立 Royal Garden Resort Co., Ltd. 並進入旅宿業，發展成 Minor International 與 Minor Hotels。"
     },
     {
       "id": "LHI-GRP-00020",
@@ -7674,7 +7861,18 @@
           "description": "與 Caesars Entertainment 合作開設首間 Nobu Hotel at Caesars Palace。",
           "source": "https://www.nobuhotels.com/10th-anniversary/"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "US",
+        "country": "美國",
+        "city": "",
+        "source": "https://search.sunbiz.org/Inquiry/corporationsearch/SearchResultDetail?aggregateId=forl-m23000000333-fb730e99-f1ba-46f4-8007-67498b46eb39&directionType=ForwardList&inquirytype=EntityName&listNameOrder=NOBUGS+P930000146890&searchNameOrder=NOBUHOSPITALITY+M230000003330&searchTerm=NOBU+BABY+LLC",
+        "note": "Nobu Hospitality LLC 申報主要營業地址在紐約；集團企業帳號列邁阿密海灘為總部，城市資料不一致，僅確認美國。",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.nobuhotels.com/10th-anniversary/",
+      "countryNote": "Nobu 由美國餐飲事業及三位創辦人合作延伸至飯店，料理及設計日本淵源不能直接等同公司國別。"
     },
     {
       "id": "LHI-GRP-00021",
@@ -7976,7 +8174,17 @@
           ],
           "source": "https://okura.com/zh-hant/about-us/corporate-overview/"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "JP",
+        "country": "日本",
+        "city": "東京",
+        "source": "https://okura.com/ja/about-us/corporate-overview/",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://okura.com/corporate/history/",
+      "countryNote": "日本大成觀光株式會社1958年成立，後更名為 Hotel Okura，2015年整合飯店運營部門與 JAL Hotels。"
     },
     {
       "id": "LHI-GRP-00024",
@@ -8089,7 +8297,17 @@
           "source": "https://www.rosewoodhotels.com/tc/hong-kong/media/press/2019/rosewood-hong-kong-opening-release"
         }
       ],
-      "heritageSource": "https://www.rosewoodhotels.com/en/mansion-on-turtle-creek-dallas/overview/our-story"
+      "heritageSource": "https://www.rosewoodhotels.com/en/mansion-on-turtle-creek-dallas/overview/our-story",
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "HK",
+        "country": "香港",
+        "city": "",
+        "source": "https://rosewoodhotelgroup.com/en-us/news-and-media/rosewood-hotel-group-strengthens-global-commercial-leadership-with-appointment-of-kenny-toy",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://webmedia.nwd.com.hk/drupal/sites/default/files/2013%2009%2026E1.pdf#page=21",
+      "countryNote": "香港 New World Hotel Group 2011 年收購美國 Rosewood Hotels & Resorts、2013 年 5 月 29 日更名 Rosewood Hotel Group；集團起源香港，Rosewood 飯店品牌亦保留美國獨立歷史。"
     },
     {
       "id": "LHI-GRP-00025",
@@ -8197,7 +8415,18 @@
           "description": "太古酒店宣布以 Upper House 統一 The House Collective 旗下飯店的品牌名稱，首批涵蓋香港、成都與上海。",
           "source": "https://www.swirehotels.com/tc/our-story/media/press-release/sh/2025/uh-rebrand/"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "HK",
+        "country": "香港",
+        "city": "",
+        "source": "https://www.swirehotels.com/en/contact-us/",
+        "note": "官方列香港 Central Support Office。",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.swireproperties.com/en/media/press-releases/2008/20080228/",
+      "countryNote": "香港太古地產於2008年宣布成立太古酒店，營運涵蓋香港、中國大陸、英國；非依北京首館或英國母系判斷。"
     },
     {
       "id": "LHI-GRP-00026",
@@ -8445,14 +8674,22 @@
           "description": "正式推出溫泉旅館品牌「界」及度假飯店品牌 RISONARE。",
           "source": "https://hoshinoresorts.com/en/aboutus/history/"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "none",
+        "source": "https://hoshinoresorts.com/jp/recruit/career_path_system/",
+        "note": "官方說明不設傳統總部，以跨設施支援部門運作；公司登記／公開所在地為日本長野縣輕井澤。",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://hoshinoresorts.com/en/aboutus/history/",
+      "countryNote": "星野家族從輕井澤地區發展旅館事業，1951年改組星野溫泉株式會社。"
     },
     {
       "id": "LHI-GRP-00027",
       "name": "Radisson Hotel Group",
       "zh": "",
-      "country": "比利時",
-      "countryCode": "BE",
+      "country": "丹麥",
+      "countryCode": "DK",
       "description": "麗笙的企業沿革有兩條源流。一條始於丹麥哥本哈根的 SAS Royal Hotel，另一條來自美國明尼阿波利斯的 Radisson。Carlson 與 SAS 於 1986 年合作，1994 年再簽署區域特許經營協議。後來的 Carlson Rezidor 在 2018 年更名為 Radisson Hotel Group。2022 年，Choice Hotels 買下麗笙美洲業務，美洲以外的業務則由 Radisson Hotel Group 經營。",
       "source": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
       "brands": [
@@ -8499,9 +8736,9 @@
           "description": "2010 年，麗笙將原本的 Park Inn 改用 Park Inn by Radisson 名稱。麗笙體系中著重實用住宿及旅行便利性的品牌，以色彩活潑的設計、基本客房品質及餐飲服務提供住宿選擇。主要面向商務短住與一般休閒旅客，在服務配置及住宿成本方面與高端完整服務型品牌有所區隔。",
           "source": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
           "aliases": [],
-          "countryCode": "BE",
+          "countryCode": "US",
           "categoryBasis": "CoStar STR 2026年2月品牌基準（依品牌平均房價分類），非官方星級或每間飯店評等；網站按級距與住宿型態編輯分類。",
-          "country": "比利時",
+          "country": "美國",
           "marketPosition": "Midscale–Upper Midscale",
           "accommodationType": "實用型商務／觀光酒店",
           "chainScale": "Upper Midscale",
@@ -8518,7 +8755,9 @@
           "officialSegmentSource": "https://www.radissonhotels.com/en-us/corporate/development-opportunities/our-brands/park-inn",
           "officialSegmentCheckedAt": "2026-12-14",
           "heritageSource": "https://www.radissonhotels.com/en-us/corporate/about-us/our-company",
-          "countryBasis": "group"
+          "countryBasis": "independent",
+          "countryNote": "1986年 Park Inn 已在美國經營；商標原始登記持有人 Park Inns International 為美國公司，2000年進入 Carlson 與 Olympus 合資，2003年 Carlson 取得全部品牌權。歐洲品牌營運於2003年由 Rezidor 推動。",
+          "countrySource": "https://ttabvue.uspto.gov/ttabvue/ttabvue-91120549-OPP-52.pdf#page=64"
         },
         {
           "id": "LHI-BRD-00240",
@@ -8646,9 +8885,9 @@
           "officialSegmentSource": "https://www.radissonhotels.com/en-us/corporate/development-opportunities/our-brands/radisson-blu",
           "officialSegmentCheckedAt": "2026-12-14",
           "heritageSource": "https://www.radissonhotels.com/en-us/corporate/about-us/our-company",
-          "countryNote": "源自北歐 SAS 飯店與 Carlson 合作的 Radisson SAS 品牌，保留丹麥 SAS 飯店歷史背景。",
+          "countryNote": "出自北歐 SAS 飯店與 Carlson 合作的 Radisson SAS 品牌，與集團丹麥歷史起源一致。",
           "countrySource": "https://www.radissonhotels.com/en-us/corporate/about-us/our-company",
-          "countryBasis": "independent"
+          "countryBasis": "group"
         },
         {
           "id": "LHI-BRD-00235",
@@ -8659,9 +8898,9 @@
           "description": "2018 年，麗笙推出 Radisson Collection，以丹麥哥本哈根的皇家飯店為首館，延續北歐現代設計的傳統。各館保留原有建築與藝術特色，從客房陳設到餐廳選材，讓旅客認識所在城市的設計文化。",
           "source": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
           "aliases": [],
-          "countryCode": "BE",
+          "countryCode": "DK",
           "categoryBasis": "CoStar STR 2026年2月品牌基準（依品牌平均房價分類），非官方星級或每間飯店評等；網站按級距與住宿型態編輯分類。",
-          "country": "比利時",
+          "country": "丹麥",
           "marketPosition": "Luxury",
           "accommodationType": "生活風格奢華飯店精選系列",
           "chainScale": "Luxury",
@@ -8690,11 +8929,11 @@
           "description": "麗笙於 2020 年推出 Radisson Individuals，讓原本獨立經營的飯店加入集團的訂房和會員網絡。成員可以沿用自己的館名、設計和經營特色，從山區度假旅宿到都會飯店，各自呈現所在地的生活方式。",
           "source": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
           "aliases": [],
-          "countryCode": "BE",
+          "countryCode": "DK",
           "categorySource": "https://www.costar.com/products/str-benchmark/resources/guidelines/str-chain-scales",
           "categoryBasis": "CoStar STR 2026年2月品牌基準（依品牌平均房價分類），非官方星級或每間飯店評等；網站按級距與住宿型態編輯分類。",
           "categoryCheckedAt": "2026-12-14",
-          "country": "比利時",
+          "country": "丹麥",
           "marketPosition": "Upper Midscale–Upper Upscale",
           "accommodationType": "獨立飯店精選系列",
           "chainScale": "Upscale",
@@ -8721,9 +8960,9 @@
           "description": "2016 年，比利時布魯塞爾迎來全球首間 Radisson RED。以都市文化、當代藝術及生活風格為重點的麗笙住宿品牌，透過鮮明設計與公共交流空間提供不同於傳統商務飯店的體驗。客房及餐飲設施著重實用性，面向偏好自由旅行節奏及創意環境的商務與休閒客群。",
           "source": "https://www.radissonhotels.com/en-us/corporate/about-us/our-brands",
           "aliases": [],
-          "countryCode": "BE",
+          "countryCode": "DK",
           "categoryBasis": "CoStar STR 2026年2月品牌基準（依品牌平均房價分類），非官方星級或每間飯店評等；網站按級距與住宿型態編輯分類。",
-          "country": "比利時",
+          "country": "丹麥",
           "marketPosition": "Upscale–Upper Upscale",
           "accommodationType": "生活風格酒店",
           "chainScale": "Upper Upscale",
@@ -8810,8 +9049,16 @@
         }
       ],
       "heritageSource": "https://www.radissonhotels.com/en-us/corporate/about-us/our-company",
-      "countryNote": "現行集團官方總部在布魯塞爾；北歐 SAS 與美國 Carlson 是歷史源流，錦江為現時母集團，美洲權利另由 Choice 營運。",
-      "countrySource": "https://www.radissonhotels.com/en-us/corporate/about-us/our-team/federico-j-gonzalez"
+      "countryNote": "官方企業沿革明示公司發源於丹麥哥本哈根的 SAS 酒店事業，後與美國 Carlson 合作，形成 Carlson Rezidor；總部現設比利時布魯塞爾。源自美國 Carlson／Park Hospitality 的獨立品牌保留歷史。",
+      "countrySource": "https://www.radissonhotels.com/en-us/corporate/about-us/our-company",
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "BE",
+        "country": "比利時",
+        "city": "布魯塞爾",
+        "source": "https://www.radissonhotels.com/en-us/corporate/about-us/our-team/federico-j-gonzalez",
+        "checked": "2026-12-31"
+      }
     },
     {
       "id": "LHI-GRP-00028",
@@ -8878,7 +9125,18 @@
           "description": "營運北京環球度假區兩間飯店，包括 NUO Resort Hotel。",
           "source": "https://www.kempinski.com/en/press-room/kempinski-hotels-and-universal-beijing-resort-embark-on-a-new-venture"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "CN",
+        "country": "中國大陸",
+        "city": "北京",
+        "source": "https://www.keyhotels.com.cn/contact-us/",
+        "note": "集團企業聯絡、總經理及發展部門的辦公室在北京。",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.keyhotels.com.cn/about/joint-venture/",
+      "countryNote": "2001年北京首旅集團與 Kempinski 在中國合作成立專責管理營運之合資集團。"
     },
     {
       "id": "LHI-GRP-00029",
@@ -9030,7 +9288,18 @@
           "description": "Lux Island Resorts 自 12 月 1 日起不再將 The Lux Collective 納入合併報表，並於月底把所持股份全數分配給股東。",
           "source": "https://www.luxislandresorts.com/media/7050/lir-annual-report-june-2019.pdf#page=89"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "SG",
+        "country": "新加坡",
+        "city": "",
+        "source": "https://www.theluxcollective.com/about-us",
+        "note": "官方全球總部為新加坡，模里西斯仍設企業及中央訂房辦公室。",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.luxislandresorts.com/media/6146/annualreport2018.pdf#page=107",
+      "countryNote": "起源於模里西斯 Lux Hospitality，2018年改名及自 Lux Island Resorts 分拆；新加坡是現行全球總部，不取代歷史起源。"
     },
     {
       "id": "LHI-GRP-00030",
@@ -9123,7 +9392,17 @@
           "description": "子公司 TRUNK 在東京神宮前開設首間 TRUNK(HOTEL)，將婚禮服務延伸至飯店經營。",
           "source": "https://catstreet.trunk-hotel.com/topics/article.html?id=43"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "JP",
+        "country": "日本",
+        "city": "東京",
+        "source": "https://www.tgn.co.jp/p_party/",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.tgn.co.jp/en/company/",
+      "countryNote": "1998年日本婚禮企業成立，2016年成立 TRUNK 子公司並跨入飯店業。"
     },
     {
       "id": "LHI-GRP-00031",
@@ -9209,7 +9488,17 @@
           "description": "倫敦及伊斯坦堡半島酒店開業，擴充歐洲據點。",
           "source": "https://www.hshgroup.com/en/about/corporate-profile"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "HK",
+        "country": "香港",
+        "city": "",
+        "source": "https://www.hshgroup.com/en/privacy-policy",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.hshgroup.com/en/about/our-history",
+      "countryNote": "官方明示香港為發源城市，1866年成立香港大酒店公司，1923年收購上海酒店公司。"
     },
     {
       "id": "LHI-GRP-00032",
@@ -9274,8 +9563,25 @@
           "type": "founding",
           "description": "成立酒店營運體系，管理 Oetker 家族既有四間飯店並拓展其他物業。",
           "source": "https://www.oetkerhotels.com/about/history/"
+        },
+        {
+          "year": 2026,
+          "type": "restructuring",
+          "description": "原 Oetker Hotel Management Company GmbH 併入 Oetker Hotel Holding Company GmbH；現行企業管理法人的 LEI 總部地址為比勒費爾德。",
+          "source": "https://api.gleif.org/api/v1/lei-records/5299008MO2F2CQJ97388"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "DE",
+        "country": "德國",
+        "city": "比勒費爾德",
+        "source": "https://api.gleif.org/api/v1/lei-records/529900N7MO0S8VNY5R95",
+        "note": "原管理公司位於巴登巴登，2026年併入 Oetker Hotel Holding Company；現行管理法人 LEI 明載比勒費爾德為總部。",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.oetkerhotels.com/about/history/",
+      "countryNote": "德國 Oetker 家族從巴登巴登飯店投資發展管理事業，2008年成立集團；維持德國起源。"
     },
     {
       "id": "LHI-GRP-00033",
@@ -9353,7 +9659,17 @@
           "description": "股東調整營運公司與飯店管理架構，Regis Maybourne (UK) Ltd 成為 Maybourne 唯一股東。原有飯店資產所有權維持不變，Constellation 持有的 The Connaught、The Emory、The Berkeley 及巴黎、馬拉喀什開發案仍依約由 Maybourne 管理一段期間。公告於2026年8月21日發布，協議於7月9日生效。",
           "source": "https://www.prnewswire.co.uk/news-releases/maybourne-owners-agree-new-ownership-structure-for-ultra-luxury-hospitality-group-302856767.html"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "GB",
+        "country": "英國",
+        "city": "倫敦",
+        "source": "https://www.maybourne.com/en/modern-slavery-and-human-trafficking-statement",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.maybourne.com/en/about-us/history",
+      "countryNote": "2005年從倫敦三間經典酒店整合集團；品牌後來拓展法國及美國。"
     },
     {
       "id": "LHI-GRP-00034",
@@ -9420,7 +9736,17 @@
           "description": "1 月完成 PIF 少數股權交易。義大利投資者 CDPE Investimenti 全數出售持股，Forte 家族保留多數股權與控制權。",
           "source": "https://find-and-update.company-information.service.gov.uk/company/03277921/filing-history/MzQzMjU1ODQ3NGFkaXF6a2N4/document#page=5"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "GB",
+        "country": "英國",
+        "city": "倫敦",
+        "source": "https://careers.roccofortehotels.com/locations/corporate-office-london",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.roccofortehotels.com/forte-family/development/",
+      "countryNote": "英國 Forte 家族事業延續、1996年新企業成立並買下愛丁堡 Balmoral；不因家族義大利血緣或後續股權而改變起源。"
     },
     {
       "id": "LHI-GRP-00035",
@@ -9523,8 +9849,16 @@
           "source": "https://www.comogroup.com/about-us/"
         }
       ],
-      "countryNote": "COMO 母集團以新加坡為總部及家鄉，倫敦是酒店事業首館所在地，不是母集團國籍。",
-      "countrySource": "https://www.comogroup.com/about-us/"
+      "countryNote": "Christina Ong 1972年新加坡 Club21 建立母集團事業基礎，倫敦首館不等於集團起源。",
+      "countrySource": "https://www.comogroup.com/about-us/",
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "SG",
+        "country": "新加坡",
+        "city": "",
+        "source": "https://www.comogroup.com/about-us/",
+        "checked": "2026-12-31"
+      }
     },
     {
       "id": "LHI-GRP-00036",
@@ -9620,7 +9954,18 @@
           "description": "簽下加爾各答 Grand Hotel 的租約，接手這間擁有 500 間客房的飯店。",
           "source": "https://www.oberoigroup.com/aboutus/founder"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "IN",
+        "country": "印度",
+        "city": "德里",
+        "source": "https://www.eihltd.com/-/media/assets/eihltd/pdf-files/annual-reports/eih-annual-report-doc-2024-25.pdf#page=60",
+        "note": "EIH 年報區分德里企業辦公室及加爾各答註冊地址。",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.oberoigroup.com/aboutus/founder",
+      "countryNote": "1934年創辦人自印度西姆拉旅館事業起步，1938年擴至加爾各答。"
     },
     {
       "id": "LHI-GRP-00037",
@@ -9714,7 +10059,18 @@
           ],
           "source": "https://www.lvmh.com/en/publications/appointments-at-the-helm-of-lvmh-watches--jewelry-division/"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "FR",
+        "country": "法國",
+        "city": "巴黎",
+        "source": "https://www.lvmh.com/en/contact",
+        "note": "LVMH 母集團企業總部；酒店事業非另設單一獨立總部。",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.lvmh.com/en/our-group/history",
+      "countryNote": "法國 Moët Hennessy 與 Louis Vuitton 1987 年合併成立 LVMH；其酒店事業延續母集團歷史，旗下收購品牌可保留獨立源流。"
     },
     {
       "id": "LHI-GRP-00038",
@@ -9777,14 +10133,24 @@
           "description": "加入 Dubai Holding。",
           "source": "https://www.dubaiholding.com/en/media-hub/press-releases/285-luxury-hospitality-group-jumeirah-international-joins-dubai-holding"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "AE",
+        "country": "阿聯酋",
+        "city": "杜拜",
+        "source": "https://www.jumeirah.com/en/jumeirah-group/contact-us",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.jumeirah.com/pt/jumeirah-group/about-jumeirah/our-brand-story",
+      "countryNote": "官方明示1997年成立、發源於杜拜，2004年加入 Dubai Holding。"
     },
     {
       "id": "LHI-GRP-00039",
       "name": "Shangri-La Group",
       "zh": "",
-      "country": "香港",
-      "countryCode": "HK",
+      "country": "新加坡",
+      "countryCode": "SG",
       "description": "郭鶴年（Robert Kuok）於 1971 年在新加坡開設首間香格里拉飯店。集團後來以香港為總部，從亞洲的城市飯店與海濱度假村發展到歐洲歷史建築的修復。2010 年，巴黎香格里拉迎來首批住客，隔年又在上海浦東開設嘉里大酒店，呈現兩種不同的城市旅宿風格。",
       "source": "https://www.shangri-la.com/group/cn/our-story/about-shangri-la",
       "brands": [
@@ -9799,8 +10165,8 @@
           "aliases": [
             "JEN by Shangri-La"
           ],
-          "countryCode": "HK",
-          "country": "香港",
+          "countryCode": "SG",
+          "country": "新加坡",
           "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
           "marketPosition": "Lifestyle",
           "accommodationType": "科技及設計導向都市飯店",
@@ -9835,8 +10201,8 @@
           "aliases": [
             "嘉里酒店"
           ],
-          "countryCode": "HK",
-          "country": "香港",
+          "countryCode": "SG",
+          "country": "新加坡",
           "categoryBasis": "官方品牌／住宿產品資料已核對；本輪未建立獨立STR級距，依官方定位或保留原編輯分類，不推定價格帶。",
           "marketPosition": "Five-star lifestyle positioning",
           "accommodationType": "社區導向完整服務型飯店",
@@ -9875,8 +10241,8 @@
           "aliases": [
             "香格里拉"
           ],
-          "countryCode": "HK",
-          "country": "香港",
+          "countryCode": "SG",
+          "country": "新加坡",
           "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
           "marketPosition": "Luxury",
           "accommodationType": "完整服務型飯店及度假村",
@@ -9913,8 +10279,8 @@
           "description": "香格里拉於二〇二五年推出的頂級奢華住宿品牌，首間酒店為杭州西湖畔的水知心居。品牌著重亞洲待客文化與地方傳統，透過個人專屬管家安排文化體驗，並以細緻且個人化的服務呈現目的地特色。",
           "source": "https://www.shangri-la.com/group/cn/our-story/about-shangri-la",
           "aliases": [],
-          "countryCode": "HK",
-          "country": "香港",
+          "countryCode": "SG",
+          "country": "新加坡",
           "categoryBasis": "官方品牌／住宿產品資料已核對；本輪未建立獨立STR級距，依官方定位或保留原編輯分類，不推定價格帶。",
           "marketPosition": "Ultra-luxury",
           "accommodationType": "住宅氛圍的小型奢華精品飯店",
@@ -9953,9 +10319,9 @@
           "aliases": [
             "Traders Hotels"
           ],
-          "countryCode": "HK",
+          "countryCode": "SG",
           "categoryBasis": "CoStar STR 2026年2月品牌級距主要依全球平均每日房價；官方市場定位及住宿型態獨立記錄，非個別飯店星級或服務評等。",
-          "country": "香港",
+          "country": "新加坡",
           "marketPosition": "Practical / functional",
           "accommodationType": "商務及觀光飯店",
           "chainScale": "Upscale",
@@ -9981,10 +10347,23 @@
       ],
       "history": [
         {
+          "year": 1962,
+          "date": "1962-03-03",
+          "type": "founding",
+          "description": "日後成為 Shangri-La Hotel Limited 的新加坡旅宿公司成立；與1971年酒店正式開幕分開。",
+          "source": "https://links.sgx.com/FileOpen/Shangri-La%20Hotel%20Limited%20and%20Howes%20Capital%20Limited%20-%20EMTN%20Programme%20OC%2022102018.ashx?App=Prospectus&FileID=36319#page=117"
+        },
+        {
           "year": 1971,
           "type": "founding",
           "description": "首間香格里拉飯店於新加坡開幕，為集團旅宿事業起點。",
           "source": "https://www.kuokgroup.com/businesses/shangri-la"
+        },
+        {
+          "year": 1979,
+          "type": "founding",
+          "description": "郭氏集團成立香格里拉國際飯店管理公司，以管理持續擴張的飯店組合。",
+          "source": "https://www.kuokgroup.com/zh/about"
         },
         {
           "year": 2010,
@@ -10001,15 +10380,24 @@
           "source": "https://sitecore-cd.shangri-la.com/-/media/Project/Shangri-La-Group/Investor/Files/Public-Disclosures/Financial-Information/Results-Announcements/2010-Final-Results-Announcement.pdf#page=26"
         }
       ],
-      "countryNote": "集團官方明示總部位於香港，酒店管理公司亦在香港成立；新加坡為 1971 年首間酒店所在地。",
-      "countrySource": "https://www.shangri-la.com/group/"
+      "countryNote": "郭氏集團明示香格里拉集團創立於1971年新加坡旅宿事業；該酒店公司早於1962年在新加坡設立，1979年再成立酒店管理公司，後由香港營運總部統籌。新加坡為企業事業起源，並非僅依首館所在地。",
+      "countrySource": "https://www.kuokgroup.com/businesses/shangri-la",
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "HK",
+        "country": "香港",
+        "city": "",
+        "source": "https://www.shangri-la.com/group/",
+        "note": "現行香港總部與1979年成立的酒店管理公司另列，並非事業原始發源地。",
+        "checked": "2026-12-31"
+      }
     },
     {
       "id": "LHI-GRP-00040",
       "name": "Soneva",
       "zh": "",
-      "country": "阿聯酋",
-      "countryCode": "AE",
+      "country": "馬爾地夫",
+      "countryCode": "MV",
       "description": "Sonu 和 Eva Shivdasani 於 1995 年在馬爾地夫開設 Soneva Fushi，把赤足走在沙灘上的自在感帶進奢華度假村。兩人也曾發展 Six Senses 與 Evason，2012 年出售這兩個品牌的管理合約後，將心力集中在 Soneva。2025 年，KSL Capital Partners 旗下公司取得 Soneva 多數股權。2026 年，品牌以 Bare Luxury 重新詮釋親近自然的度假理念。",
       "source": "https://soneva.com/press-release/sonevas-new-chapter-introducing-bare-luxury/",
       "brands": [
@@ -10050,9 +10438,9 @@
           "debutCode": "MV",
           "debutCountry": "馬爾地夫",
           "heritageSource": "https://soneva.com/wp-content/uploads/2023/02/37647_Soneva-Founder-and-CEO-Sonu-Shivdasani-awarded-OBE.pdf#page=2",
-          "countryNote": "Soneva 創辦人以馬爾地夫 Soneva Fushi 開創赤足奢華獨立品牌；集團後設杜拜全球總部，品牌保留創立歷史。",
+          "countryNote": "創辦人在馬爾地夫建立度假事業及赤足奢華理念，與集團歷史起源一致。",
           "countrySource": "https://soneva.com/about-soneva/",
-          "countryBasis": "independent"
+          "countryBasis": "group"
         }
       ],
       "history": [
@@ -10076,8 +10464,16 @@
           "source": "https://www.kslcapital.com/news/ksl-capital-partners-has-taken-a-majority-stake-in-soneva"
         }
       ],
-      "countryNote": "集團官方公布於杜拜設立全球總部，原有馬爾地夫度假品牌的歷史保留於品牌介紹。",
-      "countrySource": "https://soneva.com/press-release/new-global-headquarters/"
+      "countryNote": "創辦人訪談說明1988年在馬爾地夫向旅遊主管部門接洽、取得 Kunfunadhoo 島並發展原始旅宿事業，1995年 Soneva Fushi 開幕。以馬爾地夫事業發源為準而非推定法律註冊地；杜拜於2025年設立全球總部。",
+      "countrySource": "https://edition.mv/features/14322",
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "AE",
+        "country": "阿聯酋",
+        "city": "杜拜",
+        "source": "https://soneva.com/press-release/new-global-headquarters/",
+        "checked": "2026-12-31"
+      }
     },
     {
       "id": "LHI-GRP-00041",
@@ -10180,7 +10576,17 @@
           "description": "Pendry San Diego 於 2 月開幕，Sagamore Pendry Baltimore 於 3 月接著迎賓。",
           "source": "https://uploads.pendry.com/wp-content/uploads/2018/03/13160651/Pendry-Hotels-First-Birthday-Press-Release.pdf#page=2"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "US",
+        "country": "美國",
+        "city": "爾灣",
+        "source": "https://www.montageinternational.com/privacy-policy/aviso-de-privacidad/",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.montageinternational.com/our-company/",
+      "countryNote": "2002年 Alan Fuerstman 建立美國管理事業，2003年加州 Laguna Beach 首館。"
     },
     {
       "id": "LHI-GRP-00042",
@@ -10188,7 +10594,7 @@
       "zh": "",
       "country": "印度",
       "countryCode": "IN",
-      "description": "塔塔集團創辦人 Jamsetji Tata 在 1899 年成立印度酒店公司（IHCL），四年後在孟買開設 Taj Mahal Palace。公司後來接手烏代浦與齋浦爾的王宮飯店，將湖畔宮殿與王室宅邸帶入 Taj 的住宿體驗。1970 年代起，IHCL 從果阿海岸一路拓展到非洲與倫敦。",
+      "description": "塔塔集團創辦人 Jamsetji Tata 在 1902 年成立印度酒店公司（IHCL），翌年在孟買開設 Taj Mahal Palace。公司後來接手烏代浦與齋浦爾的王宮飯店，將湖畔宮殿與王室宅邸帶入 Taj 的住宿體驗。1970 年代起，IHCL 從果阿海岸一路拓展到非洲與倫敦。",
       "source": "https://ir.ihcltata.com/news/ihcl-announces-financial-results-for-q4-and-full-year-fy-2025-26/",
       "brands": [
         {
@@ -10567,10 +10973,11 @@
       ],
       "history": [
         {
-          "year": 1899,
+          "year": 1902,
           "type": "founding",
-          "description": "印度酒店公司（The Indian Hotels Company Limited）正式成立。",
-          "source": "https://www.ihcltata.com/ihcltata/IHCL_Development_Brochure_July-2024.pdf#page=9"
+          "description": "印度酒店公司（IHCL）正式成立；母集團與最新年報確認1902年，開發簡介曾列1899年。",
+          "source": "https://www.tata.com/newsroom/heritage/ihcl-taj-timeline",
+          "date": "1902-04-01"
         },
         {
           "year": 1903,
@@ -10621,7 +11028,17 @@
           ],
           "source": "https://www.ihcltata.com/press-room/ihcl-enters-into-sales-marketing-and-distribution-agreement-for-the-storied-clarks-brand"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "IN",
+        "country": "印度",
+        "city": "孟買",
+        "source": "https://www.ihcltata.com/contact-us",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://ir.ihcltata.com/ihcl-annual-report-2025-26.pdf#page=173",
+      "countryNote": "IHCL 最新年報確認1902年在印度成立；塔塔創辦人先籌建孟買飯店，1903年 Taj Mahal Palace 開幕。開發簡介曾列1899年，不採作公司正式成立日。"
     },
     {
       "id": "LHI-GRP-00043",
@@ -10685,7 +11102,18 @@
           "description": "Brookfield 官方確認 The Leela 於6月完成首次公開募股。",
           "source": "https://www.brookfield.com/zh-hant/node/307"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "IN",
+        "country": "印度",
+        "city": "孟買",
+        "source": "https://www.theleela.com/contact-us",
+        "note": "官方區分孟買企業辦公室與新德里註冊地址。",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.theleela.com/about-us",
+      "countryNote": "C. P. Krishnan Nair 在印度建立奢華旅宿事業；1986年孟買據點啟動，2019年 Brookfield 收購營運事業不改變印度源流。"
     },
     {
       "id": "LHI-GRP-00044",
@@ -10821,7 +11249,17 @@
           "source": "https://www.shillahotels.com/en/theshilla/seoul/introduction/about.do"
         }
       ],
-      "heritageSource": "https://www.shillahotels.com/ko/shillahotels/hub/about/shilla.do"
+      "heritageSource": "https://www.shillahotels.com/ko/shillahotels/hub/about/shilla.do",
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "KR",
+        "country": "南韓",
+        "city": "首爾",
+        "source": "https://kind.krx.co.kr/external/2026/11/16/001168/20261116002783/11013.htm",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://kind.krx.co.kr/external/2026/03/11/002193/20260311004958/11011.htm",
+      "countryNote": "1973年韓國酒店新羅股份有限公司成立，1979年首爾新羅酒店開幕；維持南韓。"
     },
     {
       "id": "LHI-GRP-00045",
@@ -11091,7 +11529,18 @@
           "description": "莫斯科樂天酒店開幕，飯店事業由韓國延伸至海外。",
           "source": "https://www.lottehotel.com/moscow-hotel/en/about/information"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "KR",
+        "country": "南韓",
+        "city": "首爾",
+        "source": "https://ert.korcham.net/post_file_download.cm?c=YTo1OntzOjEwOiJib2FyZF9jb2RlIjtzOjIyOiJiMjAyMzA4MjRhNmEyNjdjMWQ3Y2Y4IjtzOjk6InBvc3RfY29kZSI7czoyMjoicDIwMjUwOTAzZDc5ZjllMzc4NzdiYyI7czo5OiJmaWxlX2NvZGUiO3M6MjI6InAyMDI1MDkwM2QyMmY2NmIzMGZhNzYiO3M6MTk6InBvc3RfZG93bmxvYWRfdG9rZW4iO3M6MTM6IjY5ODJkOTAwYzM4ZTciO3M6MTE6Im1lbWJlcl9jb2RlIjtOO30%3D#page=6",
+        "note": "Hotel Lotte 2024永續報告列首爾為本社，與現行官網公司聯絡地址一致。",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.lottehotel.com/global/en/about-lottehotel/history",
+      "countryNote": "1973年在韓國成立旅宿公司、發展韓國飯店文化，獨立於母集團在日本的早期事業。"
     },
     {
       "id": "LHI-GRP-00046",
@@ -11175,7 +11624,17 @@
           "description": "兩間薩赫酒店加入 The Leading Hotels of the World。",
           "source": "https://www.sacher.com/en/world-of-sacher/sacher-history/"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "AT",
+        "country": "奧地利",
+        "city": "維也納",
+        "source": "https://www.sacher.com/en/",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.sacher.com/en/world-of-sacher/sacher-family/",
+      "countryNote": "1865年 Eduard Sacher 在維也納經營食品商店，1876年成立飯店事業，保留奧地利起源。"
     },
     {
       "id": "LHI-GRP-00047",
@@ -11274,7 +11733,18 @@
           "description": "宣布投資倫敦 The Savoy，飯店由 Fairmont 管理。",
           "source": "https://www.katarahospitality.com/news/katara-hospitality-adds-london-landmark-to-portfolio-with-investment-in-the-savoy/"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "QA",
+        "country": "卡達",
+        "city": "盧賽爾",
+        "source": "https://www.katarahospitality.com/location/head-quarters/",
+        "note": "實體辦公室位於 Lusail City；Doha 為郵政信箱地。",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.katarahospitality.com/about/",
+      "countryNote": "1970年卡達政府成立 Qatar National Hotels Limited，2012年更名 Katara Hospitality。"
     },
     {
       "id": "LHI-GRP-00048",
@@ -11338,7 +11808,18 @@
           "description": "The Whitby Hotel 在紐約曼哈頓中城開幕。",
           "source": "https://www.designhotels.com/directions/originals/kit-kemp/"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "GB",
+        "country": "英國",
+        "city": "大倫敦",
+        "source": "https://www.firmdalehotels.com/contact-us",
+        "note": "官方 head offices 包括倫敦市區及 Brentford；不將單一部門地址當全體總部。",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.firmdalehotels.com/the-firmdale-journal/celebrating-40-years-of-firmdale",
+      "countryNote": "Tim 與 Kit Kemp 1985年於倫敦創立飯店事業，後拓展紐約。"
     },
     {
       "id": "LHI-GRP-00049",
@@ -11396,7 +11877,18 @@
           "description": "Tollman 家族買下南非 The Oyster Box，展開為期兩年的重建。",
           "source": "https://redcarnationhotels.com/our-hotels/south-africa/the-oyster-box"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "GB",
+        "country": "英國",
+        "city": "倫敦",
+        "source": "https://careers.redcarnationhotels.com/",
+        "note": "公司公開招聘列 Knightsbridge London Head Office；Guernsey 為登記地址。",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://redcarnationhotels.com/our-hotels",
+      "countryNote": "Tollman 家族早在南非經營飯店，後遷往英國並曾經營美國不同品牌；現行 Red Carnation 獨立酒店收藏事業從1984年倫敦 Chesterfield Mayfair 開始，保留英國企業起源並註記南非家族淵源。"
     },
     {
       "id": "LHI-GRP-00050",
@@ -11470,7 +11962,17 @@
           "description": "Airelles 在凡爾賽宮園區開設 Le Grand Contrôle。",
           "source": "https://airelles.com/en/destination/chateau-de-versailles-hotel/le-grand-controle-luxury-hotel-story"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "FR",
+        "country": "法國",
+        "city": "巴黎",
+        "source": "https://airelles.com/en/legal-information-and-credits",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://lovgroup.com/en/",
+      "countryNote": "Airelles 1988年於法國阿爾卑斯山展開其事業，2007年 Stéphane Courbit 延伸酒店產品。"
     },
     {
       "id": "LHI-GRP-00051",
@@ -11584,7 +12086,18 @@
           "description": "Brach Madrid 在西班牙首都開幕。",
           "source": "https://recrutement.evokcollection.com/"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "FR",
+        "country": "法國",
+        "city": "巴黎",
+        "source": "https://www.linkedin.com/company/evokcollection",
+        "note": "企業官方帳號列巴黎總部、集團聯絡及法國 SNC EVOK 公司地址在巴黎；Evok Collection L 法定登記地位於盧森堡。",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://evokcollection.com/wp-content/uploads/2024/05/cp-terrasses-ec-2024-eng.pdf#page=9",
+      "countryNote": "2014年三位創辦人建立集團，其官方新聞稿明示法國為集團本土；盧森堡法人註冊不改變法國起源。"
     },
     {
       "id": "LHI-GRP-00052",
@@ -11646,7 +12159,17 @@
           "description": "在巴黎開設 Le Grand Mazarin。",
           "source": "https://www.maisonspariente.com/pariente-family-luxury-hotels-maisons-pariente/"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "FR",
+        "country": "法國",
+        "city": "巴黎",
+        "source": "https://www.maisonspariente.com/legal-information/",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.maisonspariente.com/pariente-family-luxury-hotels-maisons-pariente/",
+      "countryNote": "Pariente 家族於法國建立飯店收藏事業，2018年起於普羅旺斯等地開展，巴黎公司為法國法人。"
     },
     {
       "id": "LHI-GRP-00053",
@@ -11824,7 +12347,18 @@
           "description": "1月9日宣布 Palace Resorts 集團架構轉型為 The Palace Company，保留 Palace Resorts 住宿品牌。",
           "source": "https://www.thepalacecompany.com/press-room/the-palace-company"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "MX",
+        "country": "墨西哥",
+        "city": "梅里達",
+        "source": "https://careers.thepalacecompany.com/apply/ejecutivo-a-de-atracci-n-de-talento-sr-xrm011",
+        "note": "官方招募明載尤卡坦州梅里達的企業辦公室；美國邁阿密為網站營運辦公室，非集團總部。",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.thepalacecompany.com/es/nosotros/nuestra-historia",
+      "countryNote": "José Chapur 在墨西哥推進旅遊與旅宿事業，1984年坎昆首館成為集團起點；官方定義為墨西哥飯店集團。"
     },
     {
       "id": "LHI-GRP-00054",
@@ -11884,7 +12418,18 @@
           "source": "https://www.hospitalitynet.org/announcement/41012024/hotel-romeo-roma-a-new-era-of-luxury-in-the-eternal-city"
         }
       ],
-      "heritageSource": "https://theromeocollection.com/en/romeo-roma/"
+      "heritageSource": "https://theromeocollection.com/en/romeo-roma/",
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "IT",
+        "country": "義大利",
+        "city": "那不勒斯",
+        "source": "https://theromeocollection.com/en/privacy-policy/",
+        "note": "官方明載營運公司 Romeo Alberghi Srl 企業總部地址，羅馬市政府文件亦確認公司法定地。",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://theromeocollection.com/media/dryaue4p/romeo-collection_presentation.pdf#page=9",
+      "countryNote": "義大利 Romeo 酒店經營事業始於那不勒斯2008年據點，後由同一企業在羅馬發展第二間飯店。"
     },
     {
       "id": "LHI-GRP-00055",
@@ -11946,8 +12491,17 @@
           "source": "https://www.lareserve-paris.com/en/actualites/10th-anniversary/"
         }
       ],
-      "countryNote": "集團官方法律資訊列 Hotel Management Corporation SA 位於瑞士日內瓦 Bellevue；依管理法人歸類，並非僅因 La Réserve 首館在日內瓦。",
-      "countrySource": "https://sales.michelreybier.com/en/legal-mention/"
+      "countryNote": "2003年 La Réserve 在日內瓦展開旅宿事業；2014年瑞士 AEVIS 取得 Victoria-Jungfrau 事業、逐步形成 Michel Reybier Hospitality 管理組合。依瑞士營運事業脈絡，非創辦人國籍或首館推定。",
+      "countrySource": "https://www.aevis.com/en/investments/hospitality-lifestyle",
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "CH",
+        "country": "瑞士",
+        "city": "Chavannes-de-Bogis",
+        "source": "https://www.michelreybier.com/privacy-policy/",
+        "note": "MR Hospitality – Gestion SA 企業地址與集團自報總部一致；Bellevue 的 Hotel Management Corporation SA 為另一管理法人。",
+        "checked": "2026-12-31"
+      }
     },
     {
       "id": "LHI-GRP-00056",
@@ -12120,8 +12674,17 @@
         }
       ],
       "heritageSource": "https://www.starwoodhotels.com/press-release/sh-hotels-resorts-becomes-starwood-hotels-marking-decade-transformation-and-growth",
-      "countryNote": "現行 Starwood Hotels（原 SH Hotels & Resorts）企業總部位於美國佛羅里達州；與 2016 年併入萬豪的原 Starwood 不同。",
-      "countrySource": "https://www.starwoodhotels.com/contact-us"
+      "countryNote": "2015年美國 Starwood Capital 旗下 SH Hotels & Resorts 事業起步，2025年改名 Starwood Hotels；與2016年併入萬豪的原 Starwood 法人不同。",
+      "countrySource": "https://www.starwoodhotels.com/press-release/sh-hotels-resorts-becomes-starwood-hotels-marking-decade-transformation-and-growth",
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "US",
+        "country": "美國",
+        "city": "邁阿密",
+        "source": "https://www.starwoodhotels.com/contact-us",
+        "note": "Corporate Headquarters 位於 Miami Coconut Grove。",
+        "checked": "2026-12-31"
+      }
     },
     {
       "id": "LHI-GRP-00057",
@@ -12184,7 +12747,17 @@
           "description": "澀澤榮一出任首任董事長。",
           "source": "https://www.imperialhotel.co.jp/about/history"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "JP",
+        "country": "日本",
+        "city": "東京",
+        "source": "https://www.imperialhotel.co.jp/company/overview",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.imperialhotel.co.jp/about/history",
+      "countryNote": "1887年東京成立有限責任東京ホテル，1890年帝國酒店開幕；維持日本。"
     },
     {
       "id": "LHI-GRP-00058",
@@ -12294,14 +12867,24 @@
           "description": "與國賓大飯店簽訂台北國賓重建案的飯店管理合約。",
           "source": "https://www.palacehotel.co.jp/company/history/"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "JP",
+        "country": "日本",
+        "city": "東京",
+        "source": "https://www.palacehotel.co.jp/company/",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.palacehotel.co.jp/english/company/",
+      "countryNote": "1960年東京成立 Palace Hotel 株式會社、1961年開始飯店營運。"
     },
     {
       "id": "LHI-GRP-00059",
       "name": "Chedi Hospitality",
       "zh": "澈笛酒店集團",
-      "country": "阿聯酋",
-      "countryCode": "AE",
+      "country": "新加坡",
+      "countryCode": "SG",
       "description": "Adrian Zecha 與 Hans R. Jenni 於 1992 年共同創立 General Hotel Management（GHM）。1993 年，集團從馬來西亞蘭卡威的 The Datai 展開飯店營運，兩年後在普吉島推出 The Chedi。2025 年，集團改以 Chedi Hospitality 對外營運，並公布 Serai 的發展計畫。2026 年再推出小型精品飯店品牌 Chedi Origins，首館選在摩洛哥索維拉。",
       "source": "https://chedihospitality.com/",
       "brands": [
@@ -12339,9 +12922,9 @@
           "debutCode": "TH",
           "debutCountry": "泰國",
           "heritageSource": "https://chedihospitality.com/about/",
-          "countryNote": "原 GHM 為 1992 年新加坡管理公司，澈笛品牌在其旗下於 1995 年推出；現集團總部位於杜拜，首店在泰國。",
+          "countryNote": "1995年 GHM 旗下推出 Chedi，承襲新加坡酒店管理歷史，首館在泰國。",
           "countrySource": "https://www.ghmhotels.com/wp-content/uploads/ghm_no11.pdf#page=3",
-          "countryBasis": "independent"
+          "countryBasis": "group"
         },
         {
           "id": "LHI-BRD-00415",
@@ -12352,8 +12935,8 @@
           "description": "澈笛酒店集團在 2026 年公布的精品品牌，選址看重自然景觀與地方文化。飯店規模小，強調像私人宅邸一樣的住宿氛圍，讓服務團隊有時間了解每位旅客的喜好。首個計畫位於摩洛哥索維拉。",
           "source": "https://chedihospitality.com/chedi-hospitality-debuts-in-morocco-with-signing-of-two-hotels-in-essaouira-on-the-atlantic-coast/",
           "aliases": [],
-          "countryCode": "AE",
-          "country": "阿聯酋",
+          "countryCode": "SG",
+          "country": "新加坡",
           "marketPosition": "Luxury",
           "accommodationType": "精品飯店",
           "positioningSource": "https://chedihospitality.com/chedi-hospitality-debuts-in-morocco-with-signing-of-two-hotels-in-essaouira-on-the-atlantic-coast/",
@@ -12378,8 +12961,8 @@
             "The Serai",
             "獅籟"
           ],
-          "countryCode": "AE",
-          "country": "阿聯酋",
+          "countryCode": "SG",
+          "country": "新加坡",
           "marketPosition": "Luxury",
           "accommodationType": "生活風格度假旅宿",
           "positioningSource": "https://chedihospitality.com/",
@@ -12437,8 +13020,16 @@
         "General Hotel Management",
         "吉合睦"
       ],
-      "countryNote": "現行澈笛酒店集團官方明示總部位於杜拜，承襲 1992 年 GHM 新加坡管理公司歷史；首館 The Datai 位於馬來西亞，首間 Chedi 在泰國。",
-      "countrySource": "https://chedihospitality.com/"
+      "countryNote": "GHM 1992年起以新加坡為酒店管理事業基地，法院判決亦記載 BVI 公司實際主要營業地在新加坡。2025年營運品牌延續為 Chedi Hospitality，現行總部杜拜；不等同法律合併。",
+      "countrySource": "https://www.ghmhotels.com/wp-content/uploads/ghm_no11.pdf#page=3",
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "AE",
+        "country": "阿聯酋",
+        "city": "杜拜",
+        "source": "https://chedihospitality.com/",
+        "checked": "2026-12-31"
+      }
     },
     {
       "id": "LHI-GRP-00060",
@@ -12506,7 +13097,18 @@
           "description": "The Sukhothai Bangkok 正式開幕。",
           "source": "https://scadmin.hkri.com/en/About-HKRI/History-and-Milestones"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "HK",
+        "country": "香港",
+        "city": "",
+        "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0119/2026011900660.pdf#page=8",
+        "note": "港交所申報區分開曼群島註冊地址和香港主要營業地址。",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://scadmin.hkri.com/zh-TW/About-HKRI",
+      "countryNote": "1977年收購香港興業發展愉景灣，1989年重組成香港興業國際上市控股公司；香港為歷史事業起源。"
     },
     {
       "id": "LHI-GRP-00061",
@@ -12734,7 +13336,18 @@
           ],
           "source": "https://ma.emaar.com/en/press-release-listing/emaar-hospitality-group-marks-historic-milestone-of-50-operational-and-upcoming-hotel-projects/"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "AE",
+        "country": "阿聯酋",
+        "city": "杜拜",
+        "source": "https://www.dfm.ae/the-exchange/market-information/company/emaar/profile",
+        "checked": "2026-12-31",
+        "note": "Emaar 母集團總部位於杜拜，旗下 Emaar Hospitality Group 企業部門同在杜拜。"
+      },
+      "countrySource": "https://www.dfm.ae/the-exchange/market-information/company/emaar/profile",
+      "countryNote": "Emaar Properties 於 1997 年由阿聯酋部長令設立，住宿及休閒事業為旗下企業；起源屬阿聯酋。"
     },
     {
       "id": "LHI-GRP-00062",
@@ -12797,7 +13410,18 @@
           "description": "Luke Bailes 與 Paul Tudor Jones 在坦尚尼亞 Grumeti 合作，由 Singita 透過旅宿營運籌措保育經費。",
           "source": "https://singita.com/wp-content/uploads/2018/09/SingitaConservationBrochure.pdf#page=4"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "ZA",
+        "country": "南非",
+        "city": "開普敦",
+        "source": "https://assets.ctfassets.net/wds1hqrprqxb/76VUnUD25Uf9OA2d1zfM1I/82ed3e2d5cb762b6db52718efd558c5c/Job_Profile_-_Chief_of_staff_to_the_CEO.pdf#page=2",
+        "checked": "2026-12-31",
+        "note": "官方 CEO 幕僚招募確認開普敦管理公司與總部。"
+      },
+      "countrySource": "https://singita.com/about/",
+      "countryNote": "Bailes 家族由南非 Lowveld 土地及保育事業發展為 1993 年的 Singita 旅宿。"
     },
     {
       "id": "LHI-GRP-00063",
@@ -12859,7 +13483,17 @@
           "description": "在南非發源地開設 Phinda Homestead，拓展私人野外旅宿。",
           "source": "https://www.andbeyond.com/our-dream/history/"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "ZA",
+        "country": "南非",
+        "city": "約翰尼斯堡",
+        "source": "https://www.andbeyond.com/contact-us/",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.andbeyond.com/our-dream/",
+      "countryNote": "1991 年從南非 Phinda 私人保護區創辦保育旅遊事業，後由 CC Africa 發展成 &Beyond。"
     },
     {
       "id": "LHI-GRP-00064",
@@ -12926,7 +13560,18 @@
           "description": "將業務拓展至納米比亞及南非。",
           "source": "https://www.wildernessdestinations.com/media/3wll5f5t/wilderness-botswana-impact-report-2023-1.pdf#page=10"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "ZA",
+        "country": "南非",
+        "city": "約翰尼斯堡",
+        "source": "https://za.linkedin.com/company/wildernessdestinations",
+        "checked": "2026-12-31",
+        "note": "企業官方 LinkedIn 標示約翰尼斯堡；官網同列該企業辦公室及 Maun、Gaborone 等地。"
+      },
+      "countrySource": "https://images.wilderness.co.za/2024/Impact/Wilderness-Botswana-Impact-Report-2023.pdf#page=14",
+      "countryNote": "2023 波札那影響報告確認 1983 年兩名當地自然旅遊嚮導在波札那開創企業；現營運總部南非不改歷史。"
     },
     {
       "id": "LHI-GRP-00065",
@@ -12996,7 +13641,18 @@
           "description": "Corinthia Hotels 宣布策略投資 Global Hotel Alliance，並非收購聯盟。",
           "source": "https://corinthiagroup.com/corinthia-hotels-takes-a-shareholding-in-global-hotel-alliance/"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "MT",
+        "country": "馬爾他",
+        "city": "弗洛里亞納",
+        "source": "https://corinthiagroup.com/wp-content/uploads/2023/06/37547-CORINTHIA-ANNUAL-REPORT-2022_WEB-min.pdf#page=23",
+        "checked": "2026-12-31",
+        "note": "馬爾他總部；倫敦另有平行企業辦公室。現行 IHI 集團聯絡地址在 Floriana。"
+      },
+      "countrySource": "https://cphcl.com/about-us/",
+      "countryNote": "Pisani 家族 1962 年於馬爾他 Attard 創立餐飲事業，1966 年法人設立，1968 年發展飯店，2000 年成立 IHI。"
     },
     {
       "id": "LHI-GRP-00066",
@@ -13054,8 +13710,17 @@
           "source": "https://www.limestone-capital.com/news/2022/10/25/aethos-ericeira-opens-its-doors"
         }
       ],
-      "countryNote": "官方條款確認品牌智慧財產由瑞士 Zug 的 Aethos AG 持有；義大利是旅宿首館地，非集團國別依據。",
-      "countrySource": "https://www.aethos.com/legal/terms-and-conditions"
+      "countryNote": "Habbel 與 Coe 於 2018 年創辦企業，瑞士楚格的 Original Hospitality AG 同年登記（商業公報 1004455644，後更名 Aethos AG）。義大利、葡萄牙首批旅宿不是企業起源。",
+      "countrySource": "https://www.linkedin.com/company/originalhospitality",
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "CH",
+        "country": "瑞士",
+        "city": "楚格",
+        "source": "https://www.linkedin.com/company/originalhospitality",
+        "checked": "2026-12-31",
+        "note": "集團公司檔案指明楚格總部；官方條款的 Aethos AG 亦在楚格。"
+      }
     },
     {
       "id": "LHI-GRP-00067",
@@ -13119,8 +13784,17 @@
           "source": "https://www.travelweekly.com/Travel-News/Hotel-News/Ani-Villas-open-in-Dominican-Republic"
         }
       ],
-      "countryNote": "官方條款指出 ÀNI Private Resorts 是依安圭拉法律設立的公司，不僅是首館所在地。",
-      "countrySource": "https://aniprivateresorts.com/wp-content/uploads/2022/06/ANI-Villas-Marketing-Services-Direct-Bookings-Terms-Conditions.pdf#page=1"
+      "countryNote": "2010 年創立 ÀNI 旅宿及藝術教育事業，從安圭拉發展，管理公司 ANI Villas Marketing Services 亦依當地法律設立與營運，不單憑首館判定。",
+      "countrySource": "https://aniprivateresorts.com/legal-notice/",
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "AI",
+        "country": "安圭拉",
+        "city": "Crocus Hill",
+        "source": "https://www.linkedin.com/company/aniprivateresorts",
+        "checked": "2026-12-31",
+        "note": "企業官方 LinkedIn 標示 Crocus Hill，與官網營運公司地址吻合。"
+      }
     },
     {
       "id": "LHI-GRP-00068",
@@ -13178,7 +13852,18 @@
           "description": "JHSF 取得 Fasano 飯店事業的多數股權。",
           "source": "https://ri.jhsf.com.br/a-companhia/historico/"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "BR",
+        "country": "巴西",
+        "city": "聖保羅",
+        "source": "https://jhsf.com.br/politica-de-privacidade",
+        "checked": "2026-12-31",
+        "note": "集團公司隱私政策明列 JHSF Participações 的所在地與企業辦公地址。"
+      },
+      "countrySource": "https://ri.jhsf.com.br/en/the-company/history/",
+      "countryNote": "1972 年發展巴西不動產企業，後拓展 Fasano 飯店與餐飲事業。"
     },
     {
       "id": "LHI-GRP-00069",
@@ -13234,7 +13919,18 @@
           "description": "首間精品飯店 Son Vell 於西班牙 Menorca 開幕。",
           "source": "https://www.faustconcept.com/en-vestige-collection"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "ES",
+        "country": "西班牙",
+        "city": "馬德里",
+        "source": "https://vestigecollection.com/contact/",
+        "checked": "2026-12-31",
+        "note": "集團官網明列辦公室在馬德里。"
+      },
+      "countrySource": "https://vestigecollection.com/about-us-vestige-collection/",
+      "countryNote": "西班牙家族事業從修復西班牙北部宮殿發展為旅宿集團，不是因首間飯店地點推斷。"
     },
     {
       "id": "LHI-GRP-00070",
@@ -13295,7 +13991,18 @@
           "description": "Les Sources de Cheverny 在羅亞爾河谷開幕，49 間客房及套房分布於六棟建築。",
           "source": "https://www.industrie-hoteliere.com/2020/10/27/les-sources-de-cheverny-2e-chapitre-dune-collection-dhotels-du-vignoble/"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "FR",
+        "country": "法國",
+        "city": "巴黎",
+        "source": "https://www.linkedin.com/company/sources-hotels",
+        "checked": "2026-12-31",
+        "note": "巴黎為集團行政管理辦公室，官網營運公司亦在巴黎。"
+      },
+      "countrySource": "https://www.sources-hotels.com/en/history/",
+      "countryNote": "Tourbier 夫婦於 1999 年在法國發展葡萄酒莊旅宿，延續為法國家族集團。"
     },
     {
       "id": "LHI-GRP-00071",
@@ -13392,7 +14099,18 @@
           "description": "宣布由 Aspen One 統籌 Aspen Skiing Company、Aspen Hospitality 和當時的 ASPENX 三項事業。",
           "source": "https://aspen.com/wp-content/uploads/2023/08/ASPEN-ONE-RELEASE-FINAL_7.17.23.pdf#page=1"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "US",
+        "country": "美國",
+        "city": "阿斯彭",
+        "source": "https://aspen.com/privacy-policy/",
+        "checked": "2026-12-31",
+        "note": "官方集團辦公室在 Aspen；公司官方 LinkedIn 亦列為總部。"
+      },
+      "countrySource": "https://www.aspensnowmass.com/discover/who-we-are",
+      "countryNote": "美國科羅拉多 Aspen Mountain 於 1946 年開始滑雪事業，後延伸旅宿，2023 年成立 Aspen One 統籌品牌。"
     },
     {
       "id": "LHI-GRP-00072",
@@ -13635,7 +14353,17 @@
           "description": "推出 sequence 生活風格飯店品牌。",
           "source": "https://www.mitsuifudosan.co.jp/english/business/organization/hotelresort/"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "JP",
+        "country": "日本",
+        "city": "東京",
+        "source": "https://www.mitsuifudosan.co.jp/english/corporate/about_us/",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.mitsuifudosan.co.jp/english/corporate/history/",
+      "countryNote": "日本三井合名公司的不動產部門 1914 年成立，1941 年獨立為三井不動產；1984 年進入飯店事業。"
     },
     {
       "id": "LHI-GRP-00073",
@@ -14111,7 +14839,18 @@
           "brandIds": [],
           "source": "https://www.banyangroupresidences.com/brands"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "SG",
+        "country": "新加坡",
+        "city": "",
+        "source": "https://links.sgx.com/1.0.0/corporate-information/2019",
+        "checked": "2026-12-31",
+        "note": "SGX 企業名錄明載新加坡總部，2025 年年報亦確認公司在新加坡。"
+      },
+      "countrySource": "https://links.sgx.com/1.0.0/ipo-prospectus/2765",
+      "countryNote": "集團 1994 年從度假旅宿發展，控股及管理企業 Banyan Tree Holdings 於 2000 年在新加坡成立；泰國普吉島為早期度假區與品牌地點，兩者不是同一概念。"
     },
     {
       "id": "LHI-GRP-00074",
@@ -14289,7 +15028,16 @@
         }
       ],
       "countryNote": "企業起源與主要企業辦公室均在荷蘭；另有倫敦辦公室，上市地及 Guernsey 登記地不直接決定國籍。",
-      "countrySource": "https://www.pphe.com/contact-us"
+      "countrySource": "https://www.pphe.com/contact-us",
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "NL",
+        "country": "荷蘭",
+        "city": "阿姆斯特丹",
+        "source": "https://www.pphe.com/contact-us",
+        "checked": "2026-12-31",
+        "note": "官方聯絡資料列阿姆斯特丹為企業辦公室，倫敦亦設企業／區域辦公室。"
+      }
     },
     {
       "id": "LHI-GRP-00075",
@@ -14760,7 +15508,17 @@
           "source": "https://www.princehotels.com/brand/the-prince/",
           "countryCode": "US"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "JP",
+        "country": "日本",
+        "city": "東京",
+        "source": "https://www.seibuprince.com/company/outline",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.seibuprince.com/company/history",
+      "countryNote": "日本西武事業發展王子飯店，1956 年成立王子飯店公司，後改組為現行營運公司。"
     },
     {
       "id": "LHI-GRP-00076",
@@ -15060,7 +15818,17 @@
           "source": "https://www.tokyuhotels.co.jp/information/139092/index.html",
           "countryCode": "SG"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "JP",
+        "country": "日本",
+        "city": "東京",
+        "source": "https://www.tokyuhotels.co.jp/en/company/profile/",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.tokyuhotels.co.jp/company/corporate/index.html",
+      "countryNote": "日本東急集團 1959 年設立東急國際飯店公司、1960 年開幕銀座東急酒店；現行營運公司 2022 年成立。"
     },
     {
       "id": "LHI-GRP-00077",
@@ -15195,7 +15963,17 @@
           "source": "https://www.mori-trust.co.jp/business/hotel/list/",
           "countryCode": "JP"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "JP",
+        "country": "日本",
+        "city": "東京",
+        "source": "https://mori-trust.co.jp/english/corporate/data/",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.mori-trust.co.jp/corporate/chronicle/",
+      "countryNote": "1970 年日本森大樓開發公司成立，1973 年成立酒店事業，沿革延續至 Mori Trust。"
     },
     {
       "id": "LHI-GRP-00078",
@@ -15445,7 +16223,17 @@
           "countryCode": null
         }
       ],
-      "heritageSource": "https://www.silkshotelgroup.com/backstage/upload/report/20191004-26caadcebc06f99f600a2dbdaf1603dc.pdf#page=4"
+      "heritageSource": "https://www.silkshotelgroup.com/backstage/upload/report/20191004-26caadcebc06f99f600a2dbdaf1603dc.pdf#page=4",
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "TW",
+        "country": "台灣",
+        "city": "台北",
+        "source": "https://www.silkshotelgroup.com/images/ESG/2025_Sustainability_Report.pdf#page=8",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.silkshotelgroup.com/tw/about",
+      "countryNote": "1976 年台灣中安觀光企業成立籌建旅館，1990 年台北麗晶開幕，後更名晶華，集團延續台灣企業歷史。"
     },
     {
       "id": "LHI-GRP-00079",
@@ -15531,7 +16319,17 @@
         "涵碧樓酒店集團",
         "The Lalu Hotels and Resorts"
       ],
-      "heritageSource": "https://www.thelalu.com.tw/zh-tw/About/%E7%B4%B0%E8%AA%AA%E6%B6%B5%E7%A2%A7%E6%A8%93"
+      "heritageSource": "https://www.thelalu.com.tw/zh-tw/About/%E7%B4%B0%E8%AA%AA%E6%B6%B5%E7%A2%A7%E6%A8%93",
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "TW",
+        "country": "台灣",
+        "city": "台中",
+        "source": "https://shininggroup.com/company_information",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://shininggroup.com/wp-content/uploads/2024/08/Shining-Sustainability_Report-TC-2023.pdf#page=6",
+      "countryNote": "台灣鄉林建設 1990 年成立，由住宅、不動產開發延伸至涵碧樓旅宿事業。"
     },
     {
       "id": "LHI-GRP-00080",
@@ -15728,7 +16526,18 @@
         "承億文旅集團",
         "Chanyee Group",
         "Hotelday Group"
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "TW",
+        "country": "台灣",
+        "city": "嘉義",
+        "source": "https://findbiz.nat.gov.tw/fts/company/27597690",
+        "checked": "2026-12-31",
+        "note": "經濟部登記嘉義啟明路；集團品牌長訪談指明嘉義在地企業及總部直營，同一地址亦由公司電商官網列示，2025 年聯合報確認嘉義市總部。"
+      },
+      "countrySource": "https://hotelday.com.tw/202302techbang_tracy/",
+      "countryNote": "承億文旅從台灣嘉義在地事業發展，2011 年創立文旅品牌，後拓展台灣各地旅宿。"
     },
     {
       "id": "LHI-GRP-00081",
@@ -15984,7 +16793,18 @@
           "source": "https://www.fdc-i.com/wp-content/uploads/2020/07/%E9%9B%B2%E5%93%81%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-2018.pdf#page=6",
           "countryCode": "TW"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "TW",
+        "country": "台灣",
+        "city": "台北",
+        "source": "https://www.ldchotels.com/ldc_tw/pages/30",
+        "checked": "2026-12-31",
+        "note": "集團簡介列台北中山北路公司地址，雲品國際永續報告明列同址總部。"
+      },
+      "countrySource": "https://findbiz.nat.gov.tw/fts/company/62021700",
+      "countryNote": "台灣中信觀光開發後於 2008 年更名雲朗觀光，2013 年開始拓展義大利；海外旅宿不改變企業歷史。"
     },
     {
       "id": "LHI-GRP-00082",
@@ -16157,7 +16977,18 @@
           "source": "https://www.royal-taipei.com.tw/about/Introduceus/",
           "countryCode": "JP"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "TW",
+        "country": "台灣",
+        "city": "台北",
+        "source": "https://www.hotelroyal.com.tw/Management",
+        "checked": "2026-12-31",
+        "note": "集團專業旅館管理與開發公司辦公室位於台北中山區。"
+      },
+      "countrySource": "https://www.hotelroyal.com.tw/zh-tw/about/intro",
+      "countryNote": "集團自述 1977 年林清波由台灣創立，後拓展國際飯店。"
     },
     {
       "id": "LHI-GRP-00083",
@@ -16310,7 +17141,17 @@
           "countryCode": null
         }
       ],
-      "heritageSource": "https://www.humblehousehotels.com/files/annc_1396977250upctr2.pdf#page=2"
+      "heritageSource": "https://www.humblehousehotels.com/files/annc_1396977250upctr2.pdf#page=2",
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "TW",
+        "country": "台灣",
+        "city": "台北",
+        "source": "https://www.mhh-group.com/files/pages_175611765814m4cva31.pdf#page=10",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.mhh-group.com/files/pages_175611765814m4cva31.pdf#page=10",
+      "countryNote": "寒舍 1986 年藝術事業起家，2000 年在台灣成立寒舍餐旅管理顧問，後接手飯店事業。"
     },
     {
       "id": "LHI-GRP-00084",
@@ -16465,7 +17306,18 @@
           "source": "https://www.marriott.com/en-us/hotels/khhgm-gloria-manor-a-member-of-design-hotels/overview/",
           "countryCode": null
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "TW",
+        "country": "台灣",
+        "city": "台北",
+        "source": "https://www.104.com.tw/company/5csyc2w?page=4",
+        "checked": "2026-12-31",
+        "note": "公司在 104 公開的集團人資與企業管理辦公職缺在台北市中山區；公司登記亦在台北。舊華泰王子飯店曾停業重建，不將其舊址當作現行地址。"
+      },
+      "countrySource": "https://www.ghg.com.tw/",
+      "countryNote": "華泰企業源自台灣家族鐵工廠，1972 年由台北華泰大飯店開展旅宿事業。"
     },
     {
       "id": "LHI-GRP-00085",
@@ -16601,7 +17453,18 @@
         "Hilai Hotel Group",
         "Grand Hilai Sun Moon Lake"
       ],
-      "heritageSource": "https://www.kycc.com.tw/tw/about/related"
+      "heritageSource": "https://www.kycc.com.tw/tw/about/related",
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "TW",
+        "country": "台灣",
+        "city": "高雄",
+        "source": "https://visit.csu.edu.tw/var/file/72/1072/img/324/832628784.pdf#page=37",
+        "checked": "2026-12-31",
+        "note": "正修科技大學 115 年產學合作專班企業簡介明列漢來總公司高雄地址；政府公司登記亦相符。"
+      },
+      "countrySource": "https://www.grand-hilai.com/?to=pc",
+      "countryNote": "台灣高雄漢來大飯店 1995 年正式營運，漢來飯店事業延伸至台北、南投。"
     },
     {
       "id": "LHI-GRP-00086",
@@ -16661,7 +17524,18 @@
       ],
       "aliases": [
         "Almaé Collection"
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "FR",
+        "country": "法國",
+        "city": "Saint-Gervais-les-Bains",
+        "source": "https://almae-collection.com/en/legal-notices/",
+        "checked": "2026-12-31",
+        "note": "集團官網法律公告指明總部所在地，與企業自行發布的 LinkedIn 一致。"
+      },
+      "countrySource": "https://almae-collection.com/en/about-us/",
+      "countryNote": "Gombault 夫婦 2021 年以法國阿爾卑斯山區 Armancette 旅宿經營事業為基礎成立集團。"
     },
     {
       "id": "LHI-GRP-00087",
@@ -16725,7 +17599,18 @@
       ],
       "aliases": [
         "Les Hotels Baverez"
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "FR",
+        "country": "法國",
+        "city": "巴黎",
+        "source": "https://www.linkedin.com/company/les-hotels-baverez",
+        "checked": "2026-12-31",
+        "note": "集團自行發布公司檔案明列巴黎總部，Euronext 2025 年度報告亦列巴黎地址。"
+      },
+      "countrySource": "https://www.leshotelsbaverez.com/",
+      "countryNote": "Tauber 與 Baverez 家族在巴黎經營 Regina、Raphael、Majestic 等飯店，發展法國家族飯店企業。"
     },
     {
       "id": "LHI-GRP-00088",
@@ -16793,7 +17678,18 @@
       "aliases": [
         "Pellicano Hotels",
         "佩利卡諾"
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "IT",
+        "country": "義大利",
+        "city": "羅馬",
+        "source": "https://www.linkedin.com/company/pellicano-hotels",
+        "checked": "2026-12-31",
+        "note": "集團公司檔案列羅馬總部，總經理在 TrustYou 訪談確認中央辦公室在羅馬；Porto Ercole 為飯店/公司聯絡地址。"
+      },
+      "countrySource": "https://www.pellicanohotels.com/en/hotels/hotel-il-pellicano/story-of-a-tuscan-home.html",
+      "countryNote": "義大利 Il Pellicano 1965 年由度假屋轉為飯店，1979 年 Sciò 家族收購並經營，發展現行義大利飯店企業。"
     },
     {
       "id": "LHI-GRP-00089",
@@ -16898,7 +17794,18 @@
       "aliases": [
         "Sani Ikos",
         "Sani / Ikos"
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "GR",
+        "country": "希臘",
+        "city": "塞薩洛尼基（Pylaia）",
+        "source": "https://www.linkedin.com/company/sani-ikos-group/",
+        "checked": "2026-12-31",
+        "note": "2026 年招募網站法律公告確認 Ikos 管理公司位在塞薩洛尼基 Pylaia，與集團總部檔案相符。"
+      },
+      "countrySource": "https://careers.saniikosgroup.com/about-us/",
+      "countryNote": "Sani 1971 年起在希臘發展海濱度假事業，2015 年推出 Ikos；現行集團延續希臘度假企業。"
     },
     {
       "id": "LHI-GRP-00090",
@@ -17029,7 +17936,17 @@
           "description": "在科隆推出都市生活風格品牌 URBAN LOFT。",
           "source": "https://www.althoffhotels.com/en/40-years-althoff-hotels"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "DE",
+        "country": "德國",
+        "city": "科隆",
+        "source": "https://www.althoffhotels.com/en/career/faqs",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.althoffhotels.com/en/about-althoff-hotels",
+      "countryNote": "Thomas Althoff 與 Elke Diefenbach-Althoff 1984 年在德國科隆創業，逐步發展高級飯店品牌。"
     },
     {
       "id": "LHI-GRP-00091",
@@ -17102,7 +18019,18 @@
       "aliases": [
         "冰島藍湖",
         "Bláa Lónið"
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "IS",
+        "country": "冰島",
+        "city": "Grindavík",
+        "source": "https://assets.ctfassets.net/w65k7w0nsb8q/41AbTzvCI5MQgeE8QqVmrw/14b6eee9c614613b65bb20ebf07edcfa/Annual_Financial_statement_Blue_Lagoon_2024_translated__Final__2_.pdf#page=12",
+        "checked": "2026-12-31",
+        "note": "2024 集團合併年報明列 Grindavík 總部，2025 年報網站及現行公司官網同址。"
+      },
+      "countrySource": "https://www.bluelagoon.com/about/our-story",
+      "countryNote": "1992 年冰島藍湖企業成立，由當地地熱水療、研究發展為健康與旅宿事業。"
     },
     {
       "id": "LHI-GRP-00092",
@@ -17171,7 +18099,17 @@
         "Monte Carlo SBM",
         "蒙地卡羅"
       ],
-      "heritageSource": "https://www.montecarlosbm.com/en/inspiration/monte-carlo-legends"
+      "heritageSource": "https://www.montecarlosbm.com/en/inspiration/monte-carlo-legends",
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "MC",
+        "country": "摩納哥",
+        "city": "",
+        "source": "https://meetings.montecarlosbm.com/en/legal-information",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://fr.montecarlosbm-corporate.com/wp-content/uploads/2023/07/sbm2022_urd_fr_mel_23_06_27.pdf#page=12",
+      "countryNote": "1863 年摩納哥親王以法令許可 Société des Bains de Mer 成立，後發展飯店、娛樂與度假事業。"
     },
     {
       "id": "LHI-GRP-00093",
@@ -17240,7 +18178,18 @@
           "description": "集團在德國敘爾特島開設首座海濱度假村。",
           "source": "https://lanserhof.com/en/press-releases/europes-most-expensive/"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "AT",
+        "country": "奧地利",
+        "city": "Lans（蒂羅爾）",
+        "source": "https://www.linkedin.com/company/lanserhof-gmbh",
+        "checked": "2026-12-31",
+        "note": "集團官方自述總部在 Lans；德國 Lanserhof Management GmbH 另在 Hamburg 辦公室統籌多項集團管理職能，法人登記在 Waakirchen。"
+      },
+      "countrySource": "https://lanserhof.com/en/history",
+      "countryNote": "1984 年奧地利 Lans 母公司成立，後拓展德國及其他國家。"
     },
     {
       "id": "LHI-GRP-00094",
@@ -17311,7 +18260,18 @@
       ],
       "aliases": [
         "AG Group"
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "IT",
+        "country": "義大利",
+        "city": "羅馬",
+        "source": "https://www.aggroupitaly.it/en/contact",
+        "checked": "2026-12-31",
+        "note": "官網明示 AG Group 企業辦公室在羅馬。"
+      },
+      "countrySource": "https://www.aggroupitaly.it/en/the-group/history",
+      "countryNote": "2000 年 Andrea Girolami 創立 RSI，開展義大利入境旅遊；2011 年延伸飯店業務。"
     },
     {
       "id": "LHI-GRP-00095",
@@ -17401,7 +18361,17 @@
           "description": "Kaya Palazzo Golf Resort 在安塔利亞的貝萊克開幕。",
           "source": "https://www.kayahotels.com/images/kaya-management.pdf#page=7"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "TR",
+        "country": "土耳其",
+        "city": "伊斯坦堡",
+        "source": "https://www.kayahotels.com/en/contact",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://kayahotels.com/en/kurumsal?AspxAutoDetectCookieSupport=1",
+      "countryNote": "1974 年 Burhanettin Kaya 創立土耳其 Kaya Holding，後以 Kaya Side 等拓展飯店事業。"
     },
     {
       "id": "LHI-GRP-00096",
@@ -17459,7 +18429,17 @@
       ],
       "aliases": [
         "Win Hotels"
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "NL",
+        "country": "荷蘭",
+        "city": "阿姆斯特丹",
+        "source": "https://www.winhotels.com/contact-us/",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.winhotels.com/",
+      "countryNote": "1997 年從荷蘭阿姆斯特丹市中心的飯店事業開始，發展為當地營運集團。"
     },
     {
       "id": "LHI-GRP-00097",
@@ -17840,7 +18820,18 @@
         "雀客國際酒店股份有限公司",
         "雀客國際",
         "雀客集團"
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "TW",
+        "country": "台灣",
+        "city": "台北",
+        "source": "https://www.checkhotels.com/zh_tw/contactus/",
+        "checked": "2026-12-31",
+        "note": "台北為總公司；台中、高雄另設辦公室。"
+      },
+      "countrySource": "https://www.checkhotels.com/zh_tw/about/overview/",
+      "countryNote": "2013 年於台灣成立雀客國際酒店，從台北松江創始店拓展多品牌。"
     },
     {
       "id": "LHI-GRP-00098",
@@ -18242,7 +19233,18 @@
           "description": "與 Rafael Nadal 合作推出 ZEL。",
           "source": "https://sites.melia.com/en/development-melia"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "ES",
+        "country": "西班牙",
+        "city": "帕爾馬（馬略卡島）",
+        "source": "https://www.meliahotelsinternational.com/en/ourCompany/Documents/Hist%C3%B3ricoInforme/2019%20Management%20report%20MHI_en.PDF#page=159",
+        "checked": "2026-12-31",
+        "note": "年度整合報告明列帕爾馬中央總部，最新官網法律公告仍列同一地址。"
+      },
+      "countrySource": "https://www.meliahotelsinternational.com/en/shareholdersAndInvestors/AnnualReportDocs/2003/Annual%20Report%202003.pdf#page=14",
+      "countryNote": "Gabriel Escarrer Juliá 1956 年起在西班牙馬略卡島營運旅館，後透過合併與拓展成立現行 Meliá。"
     },
     {
       "id": "LHI-GRP-00099",
@@ -18350,7 +19352,18 @@
           "description": "AYANA Rewards 公告會員制度更新。",
           "source": "https://www.ayana.com/media-center/press-release/ayana-rewards-update/"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "ID",
+        "country": "印尼",
+        "city": "Jimbaran（峇里島）",
+        "source": "https://www.linkedin.com/company/ayana-resort-and-spa-bali",
+        "checked": "2026-12-31",
+        "note": "集團自行公開資料列 Jimbaran 總部；2026 年亦於峇里島與中央雅加達招募 Corporate Office 人員。"
+      },
+      "countrySource": "https://www.ayana.com/media-center/press-release/ayana-hospitality-philosophy-driven-luxury/",
+      "countryNote": "早期印尼度假旅宿事業發展為 2009 年成立的 AYANA Hospitality 自有營運集團，橫跨峇里島、雅加達及其他印尼地區。"
     },
     {
       "id": "LHI-GRP-00100",
@@ -18406,7 +19419,18 @@
           "description": "家族在帕岸島展開以泰式柚木工藝為核心的度假村事業，逐步拓展其他海岸目的地。",
           "source": "https://www.santhiya.com/"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "TH",
+        "country": "泰國",
+        "city": "Nonthaburi（暖武里）",
+        "source": "https://www.santhiya.com/contact",
+        "checked": "2026-12-31",
+        "note": "泰國暖武里府 Bang Kruai 企業辦公室，非曼谷市。"
+      },
+      "countrySource": "https://www.santhiya.com/",
+      "countryNote": "泰國家族自 2006 年在帕岸島開展自然與傳統柚木工藝的度假村業務。"
     },
     {
       "id": "LHI-GRP-00101",
@@ -18541,7 +19565,17 @@
           "description": "新增羅德里格斯與模里西斯多處住宿據點。",
           "source": "https://www.constancehospitality.com/en/about/our-story/"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "MU",
+        "country": "模里西斯",
+        "city": "Centre de Flacq",
+        "source": "https://www.constancehospitality.com/en/contact-us/",
+        "checked": "2026-12-31"
+      },
+      "countrySource": "https://www.constancehospitality.com/en/about/our-story/",
+      "countryNote": "模里西斯 Constance 集團以 1975 年 Belle Mare Plage 的旅宿業務為起點，後向印度洋諸島拓展。"
     },
     {
       "id": "LHI-GRP-00102",
@@ -18868,7 +19902,18 @@
           "description": "更名 H World International，國際組合加入 Ji Hotel。",
           "source": "https://int.hworld.com/press/2024/rebranding-h-world-international"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "DE",
+        "country": "德國",
+        "city": "法蘭克福",
+        "source": "https://int.hworld.com/imprint",
+        "checked": "2026-12-31",
+        "note": "H World International 營運主體 Steigenberger Hotels GmbH 德國法蘭克福總部，非中國母集團總部。"
+      },
+      "countrySource": "https://int.hworld.com/about-us/heritage",
+      "countryNote": "Albert Steigenberger 1930 年在德國發展家族飯店事業，經 Deutsche Hospitality 延續至 H World International；中國華住 2020 年收購不改歷史起源。"
     },
     {
       "id": "LHI-GRP-00103",
@@ -18939,7 +19984,18 @@
           "description": "凱恩斯 Bailey 開幕並拓展拜倫灣住宿據點。",
           "source": "https://www.crystalbrookcollection.com/media-2019"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "AU",
+        "country": "澳洲",
+        "city": "雪梨（Surry Hills）",
+        "source": "https://au.linkedin.com/company/crystalbrookcollection/",
+        "checked": "2026-12-31",
+        "note": "公司公開總部資料為 Surry Hills，承建商亦確認新集團辦公室在該地。"
+      },
+      "countrySource": "https://www.crystalbrookcollection.com/media-2016",
+      "countryNote": "Crystalbrook Collection 在澳洲昆士蘭北部於 2016 年籌備飯店開發與經營企業，在澳洲設立營運品牌；出資人國籍不決定其企業起源。"
     },
     {
       "id": "LHI-GRP-00104",
@@ -19000,7 +20056,18 @@
           "description": "Bergliot 與 Hans Brøchner-Mortensen 創立家族飯店品牌。",
           "source": "https://brochner-hotels.com/about-us"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "DK",
+        "country": "丹麥",
+        "city": "哥本哈根",
+        "source": "https://www.linkedin.com/company/brochner-hotels",
+        "checked": "2026-12-31",
+        "note": "集團公司公開總部地址與品牌官網聯絡資料吻合。"
+      },
+      "countrySource": "https://brochner-hotels.com/about-us",
+      "countryNote": "1982 年由丹麥家族 Bergliot 與 Hans Brøchner-Mortensen 創辦，持續於哥本哈根發展旅宿企業。"
     },
     {
       "id": "LHI-GRP-00105",
@@ -19060,7 +20127,18 @@
           "description": "Hotel Mulia Senayan 雅加達自 1997 年接待住客。",
           "source": "https://www.themulia.com/jakarta"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "ID",
+        "country": "印尼",
+        "city": "雅加達",
+        "source": "https://www.mulialand.com/",
+        "checked": "2026-12-31",
+        "note": "Mulia Group 旗下物業開發與管理企業總部在雅加達；官網將 Jakarta 與 Bali 館列入其飯店物業。未另聲稱 Mulia Hotels 有獨立總部。"
+      },
+      "countrySource": "https://www.mulialand.com/about-us",
+      "countryNote": "印尼 Mulia 商業不動產事業自 1982 年成立 PT Mulialand 後拓展飯店資產；1997 年 Hotel Mulia Senayan 開幕，後發展峇里島旅宿。"
     },
     {
       "id": "LHI-GRP-00106",
@@ -19068,8 +20146,8 @@
       "zh": "Club Med 地中海俱樂部",
       "country": "法國",
       "countryCode": "FR",
-      "countryNote": "以法國 Club Med SAS 實際營運公司及品牌歷史判斷；比利時籍創辦人、首座西班牙度假村及現由復星控股是不同概念。",
-      "countrySource": "https://corporate.clubmed/terms-amp-conditions/",
+      "countryNote": "1950 年 Club Méditerranée 以非營利協會形式創立，當年在巴黎設會址，西班牙馬約卡是首座度假村；創辦人比利時國籍、現股東復星不改法國歷史企業源流。",
+      "countrySource": "https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/8888/01/FCBWR047469_20090203.pdf#page=4",
       "description": "1950 年，比利時籍水球選手 Gérard Blitz 發起以共同生活、運動及休閒為核心的全包式假期，在西班牙馬約卡島創設帳篷度假村；法國商人 Gilbert Trigano 隨後加入，逐步拓展海濱、滑雪及家庭度假。Club Med 以 G.O.（度假村活動與服務團隊）及兒童俱樂部為主要特色，後因旅客對舒適與私密性需求提升而轉向高端全包式度假。2007 年推出 Exclusive Collection 謐境探索系列。復星於 2010 年投資、2015 年成為主要股東；法國 Club Med SAS 仍是營運公司，2026 年復星公布 ClubMed Lifestyle Group 擬分拆上市的申請，不代表已完成上市。",
       "source": "https://corporate.clubmed/about-club-med/?lang=eng",
       "heritageSource": "https://corporate.clubmed/our-story/?lang=eng",
@@ -19180,7 +20258,16 @@
           "description": "復星宣布 ClubMed Lifestyle Group 向香港交易所提交擬分拆上市申請；不代表上市已完成。",
           "source": "https://en.fosun.com/content/details46_5603.html"
         }
-      ]
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "FR",
+        "country": "法國",
+        "city": "巴黎",
+        "source": "https://www.clubmed.fr/l/informations-legales",
+        "checked": "2026-12-31",
+        "note": "Club Med 公司公開資料也確認巴黎為主要總部，保留各區域辦公室但不以股東所在地歸類。"
+      }
     }
   ],
   "alliances": [
@@ -19260,6 +20347,6 @@
       "country": "創立國家待確認"
     }
   ],
-  "heritageUpdated": "2026-12-24",
-  "countryUpdated": "2026-12-30"
+  "heritageUpdated": "2026-12-31",
+  "countryUpdated": "2026-12-31"
 }
