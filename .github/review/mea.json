@@ -317,14 +317,17 @@
     "hash": "11ad0fdbf9bb522dafa21524421832d4f99144e836cf17e73ec5ee4eef976f18"
   },
   "91204a4e0a95a19a": {
-    "state": "done",
-    "date": "2026-12-22",
-    "note": "營運方列 7 月開幕，首期 5 間套房，7 月 13 至 31 日半價專案可訂。",
+    "state": "issue",
+    "lastDone": "2026-12-22",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方優惠 7/13 起與價目表 7/15 開幕衝突，首住及別墅日期待查。",
     "sources": [
       "https://naturalselection.travel/camps/mokolwane-plains/",
-      "https://naturalselection.travel/special-offer/mokolwane-plains-opening-offer/"
+      "https://naturalselection.travel/special-offer/mokolwane-plains-opening-offer/",
+      "https://naturalselection.travel/wp-content/uploads/2026/09/2027-NS-Rack-Botswana.pdf#page=2"
     ],
-    "hash": "2f2725e73bdf6a6639c4585eaede4bf49658722661db029237398d2c320ae31d"
+    "hash": "da8ad6973ebca28158497eca5a4e4941143d04271340228ef7ad0076c89486cc"
   },
   "01726c91da851b04": {
     "state": "issue",

@@ -586,5 +586,29 @@
       "https://www.booking.com/hotel/us/elysee.html"
     ],
     "hash": "e09c7e02b962ab360725677bec7c5ecfc675e7754a3a88f5086c4bb838d481c6"
+  },
+  "17eed3940f4688da": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方公告未核實指定日期可售房源。",
+    "sources": [
+      "https://akenhotels.com/en/properties/aken-spirit-vina-eden-resort/",
+      "https://www.vinaeden.com/en/inversiones/hotel",
+      "https://akenhotels.com/en/brands/"
+    ],
+    "hash": "3409c4b3f979063694e81de02b481e68f550a9b337aea5e9c8740a04ea308d52"
+  },
+  "5c89ee9b4e37b91a": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "官方頁明示開賣通知登記。",
+    "sources": [
+      "https://ailaresorts.com/resorts/a-ila-cove-resort/",
+      "https://opm.govt.lc/news/aila-resorts-unveils-us-1-3-billion-development-at-investment-summit",
+      "https://www.costar.com/article/14933871/what-a-1-billion-three-resort-development-means-for-st-lucia",
+      "https://ailaresorts.com/"
+    ],
+    "hash": "0a79f48a4dde8023d8b961a1553f8c56c6345fd77d531a71714e41953304ef0e"
   }
 }

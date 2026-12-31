@@ -5768,5 +5768,168 @@
       "action": "查看開幕公告"
     },
     "bookingStatus": "訂房狀態待確認"
+  },
+  {
+    "row": [
+      "AKEN SPIRIT Viña Edén Resort",
+      "烏拉圭",
+      "Pueblo Edén",
+      "AKEN SPIRIT",
+      "2027",
+      "12 月 · 40 間套房",
+      "https://akenhotels.com/en/properties/aken-spirit-vina-eden-resort/",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "酒莊飯店項目",
+        "https://www.vinaeden.com/en/inversiones/hotel"
+      ],
+      [
+        "品牌奢華定位",
+        "https://akenhotels.com/en/brands/"
+      ]
+    ],
+    "progress": "AKEN SPIRIT 官網列 2027 年 12 月、40 間住宿；酒莊項目規劃 25 間初級、12 間主套房及 3 間總統套房。飯店與酒莊既有住宿及私人葡萄園出售分開；未查得指定日期房價。",
+    "risk": "",
+    "checked": "2026-12-31",
+    "adminDivision1": "馬爾多納多省",
+    "searchAliases": [
+      "Viña Edén 葡萄酒莊度假村",
+      "Vina Eden",
+      "Punta del Este"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://akenhotels.com/en/brands/",
+      "checked": "2026-12-31"
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-31",
+      "localName": "Viña Edén 葡萄酒莊度假村",
+      "openingLabel": "預計開幕",
+      "note": "正式可售日期及房價待確認，未取得指定日期的房價樣本。",
+      "url": "https://akenhotels.com/en/properties/aken-spirit-vina-eden-resort/",
+      "action": "查看開幕資訊"
+    },
+    "bookingStatus": "訂房狀態待確認"
+  },
+  {
+    "row": [
+      "AKEN SPIRIT Mandarina Resort & Residences",
+      "墨西哥",
+      "Riviera Nayarit",
+      "AKEN SPIRIT",
+      "2028",
+      "7 月 · 150 間",
+      "https://akenhotels.com/en/properties/aken-spirit-mandarina-resort-residences/",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "品牌奢華定位",
+        "https://akenhotels.com/en/brands/"
+      ]
+    ],
+    "progress": "營運方官網預告 2028 年 7 月開幕。規劃 150 間奢華飯店客房，另含品牌住宅；住宅不另計飯店房數。 品牌明列 AKEN SPIRIT 為旗下奢華級距。",
+    "risk": "",
+    "checked": "2026-12-31",
+    "adminDivision1": "納亞里特州",
+    "searchAliases": [
+      "AKEN SPIRIT Mandarina 奢華度假村"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://akenhotels.com/en/brands/",
+      "checked": "2026-12-31"
+    }
+  },
+  {
+    "row": [
+      "AKEN SPIRIT Uco Resort & Residences",
+      "阿根廷",
+      "Valle de Uco",
+      "AKEN SPIRIT",
+      "2028",
+      "12 月 · 房數待公布",
+      "https://akenhotels.com/en/properties/aken-spirit-uco-resort-residences/",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "品牌奢華定位",
+        "https://akenhotels.com/en/brands/"
+      ]
+    ],
+    "progress": "營運方官網預告 2028 年 12 月開幕。烏科谷葡萄酒產區，規劃飯店住宿及水療設施，另有住宅，正式房數尚未公布。 品牌明列 AKEN SPIRIT 為旗下奢華級距。",
+    "risk": "營運方尚未公布確切地址及開發業主，與同區其他品牌項目辨識仍需持續確認。",
+    "checked": "2026-12-31",
+    "adminDivision1": "門多薩省",
+    "searchAliases": [
+      "AKEN SPIRIT Uco 奢華度假村"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://akenhotels.com/en/brands/",
+      "checked": "2026-12-31"
+    }
+  },
+  {
+    "row": [
+      "A’ILA Cove Resort",
+      "聖露西亞",
+      "Rodney Bay",
+      "A’ILA Resorts",
+      "2027",
+      "月份待公布 · 早期規劃 320 間",
+      "https://ailaresorts.com/resorts/a-ila-cove-resort/",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "政府發布的開發方資料",
+        "https://opm.govt.lc/news/aila-resorts-unveils-us-1-3-billion-development-at-investment-summit"
+      ],
+      [
+        "開發者受訪與定位",
+        "https://www.costar.com/article/14933871/what-a-1-billion-three-resort-development-means-for-st-lucia"
+      ],
+      [
+        "集團開幕資訊",
+        "https://ailaresorts.com/"
+      ]
+    ],
+    "progress": "開發方透過聖露西亞總理辦公室發布 2027 年、320 間成人限定飯店；單館官網確認獨立套房、個人化服務與餐飲水療，開發方受訪報導明列奢華成人度假定位。現行集團首頁仍以 2027 年為目標、開賣通知登記，最終房數未再確認。與 Palm、Blue Zone、TheLifeCo 及住宅分開。",
+    "risk": "",
+    "checked": "2026-12-31",
+    "adminDivision1": "Gros Islet 區",
+    "searchAliases": [
+      "A’ILA Cove 成人限定度假村",
+      "Aila Cove"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.costar.com/article/14933871/what-a-1-billion-three-resort-development-means-for-st-lucia",
+      "checked": "2026-12-31"
+    },
+    "booking": {
+      "status": "closed",
+      "checked": "2026-12-31",
+      "localName": "A’ILA Cove 成人限定度假村",
+      "openingLabel": "預計開幕",
+      "note": "官網明示 Coming Soon、開放預訂時通知，未核實可售日期或房價。",
+      "url": "https://ailaresorts.com/resorts/a-ila-cove-resort/",
+      "action": "查看飯店公告"
+    },
+    "bookingStatus": "尚未開放訂房"
   }
 ]

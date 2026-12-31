@@ -1854,5 +1854,48 @@
       "source": "https://www.businessevents.australia.com/en/news/infrastructure-developments-2026-and-beyond",
       "checked": "2026-12-30"
     }
+  },
+  {
+    "row": [
+      "Levantine Hill Hotel",
+      "澳洲",
+      "Coldstream · Yarra Valley",
+      "Independent",
+      "2027",
+      "年初 · 33 間套房",
+      "https://www.levantinehill.com.au/pages/hotel",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "營運管理公告",
+        "https://gatehousehospitality.com/news/gatehouse-hospitality-appointed-to-manage-new-luxury-hotel-at-levantine-hill-estate-yarra-valley/"
+      ]
+    ],
+    "progress": "酒莊官網預告 2027 年初開幕，33 間套房由 Fender Katsalidis 設計。Gatehouse 受託管理 Jreissati Group 的奢華飯店；官網提供開幕消息登記，未核實實際房價。",
+    "risk": "",
+    "checked": "2026-12-31",
+    "adminDivision1": "維多利亞州",
+    "searchAliases": [
+      "Levantine Hill 葡萄酒莊飯店",
+      "雅拉谷奢華飯店"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://gatehousehospitality.com/news/gatehouse-hospitality-appointed-to-manage-new-luxury-hotel-at-levantine-hill-estate-yarra-valley/",
+      "checked": "2026-12-31"
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-31",
+      "localName": "Levantine Hill 葡萄酒莊飯店",
+      "openingLabel": "預計開幕",
+      "note": "正式可售日期及房價待確認，未取得指定日期的房價樣本。",
+      "url": "https://www.levantinehill.com.au/pages/hotel",
+      "action": "查看開幕資訊"
+    },
+    "bookingStatus": "訂房狀態待確認"
   }
 ]

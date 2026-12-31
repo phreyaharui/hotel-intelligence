@@ -1256,5 +1256,50 @@
       "https://maraey.com/hoteis/"
     ],
     "hash": "abd61772cdb76b48b301f64296dd614263b7232e6b8a18f98c2e9c5e85ce4c15"
+  },
+  "17eed3940f4688da": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "已核對單館或品牌開幕公告與奢華定位；時程非確認營運日。",
+    "sources": [
+      "https://akenhotels.com/en/properties/aken-spirit-vina-eden-resort/",
+      "https://www.vinaeden.com/en/inversiones/hotel",
+      "https://akenhotels.com/en/brands/"
+    ],
+    "hash": "2b7217ad70fe0f707e68da0c2c17ad3375d8acf5b6c522df6378101c99b256bd"
+  },
+  "30dfc77f7456c2bb": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "已核對單館或品牌開幕公告與奢華定位；時程非確認營運日。",
+    "sources": [
+      "https://akenhotels.com/en/properties/aken-spirit-mandarina-resort-residences/",
+      "https://akenhotels.com/en/brands/"
+    ],
+    "hash": "9f78810b5d57f9ec017454dfa71a286b767e578b06f3f705d20b9704f65fe774"
+  },
+  "28bb2c0f7ff1965a": {
+    "state": "issue",
+    "lastDone": "2026-12-31",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "營運方列 2028 年 12 月；確切地址及開發業主尚未公開，需要釐清同區其他項目。",
+    "sources": [
+      "https://akenhotels.com/en/properties/aken-spirit-uco-resort-residences/",
+      "https://akenhotels.com/en/brands/"
+    ],
+    "hash": "7657732f31848f8011db84b25bbaa97cb850eaf9e473593a1b513585ce9f1f22"
+  },
+  "5c89ee9b4e37b91a": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "已核對單館或品牌開幕公告與奢華定位；時程非確認營運日。",
+    "sources": [
+      "https://ailaresorts.com/resorts/a-ila-cove-resort/",
+      "https://opm.govt.lc/news/aila-resorts-unveils-us-1-3-billion-development-at-investment-summit",
+      "https://www.costar.com/article/14933871/what-a-1-billion-three-resort-development-means-for-st-lucia",
+      "https://ailaresorts.com/"
+    ],
+    "hash": "8b259196cb448848238d95396ab36b218892380185e4a9aa8b894ed46790a23c"
   }
 }

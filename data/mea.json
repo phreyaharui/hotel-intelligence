@@ -2341,29 +2341,33 @@
     ],
     "adminDivision1": "西北區",
     "official": true,
-    "progress": "營運方預計 2027 年 7 月開放首批 5 間套房，2028 年增至 9 間。Mokolwane Plains 與原有的 Mokolwane 營地同處一個特許區，分別營運。",
-    "risk": "",
+    "progress": "營運方預計 2027 年 7 月開放首批 5 間套房，2028 年增至 9 間。Mokolwane Plains 與原有的 Mokolwane 營地同處一個特許區，分別營運。 官網開幕仍列 7 月；營運方 2027 價目表列 7 月 15 日開幕、Villa 12 月 20 日開放，與單館 2028 年擴建說明有差異，待確認。",
+    "risk": "公開優惠自 7 月 13 日起，價目表卻列 7 月 15 日開幕；7 月 13–14 日能否入住及別墅時程待確認。",
     "profile": "",
     "links": [
       [
         "營運方開幕方案",
         "https://naturalselection.travel/special-offer/mokolwane-plains-opening-offer/"
+      ],
+      [
+        "營運方 2027 價目表",
+        "https://naturalselection.travel/wp-content/uploads/2026/09/2027-NS-Rack-Botswana.pdf#page=2"
       ]
     ],
-    "checked": "2026-12-22",
+    "checked": "2026-12-31",
     "booking": {
       "status": "open",
-      "checked": "2026-12-22",
+      "checked": "2026-12-31",
       "localName": "莫科爾瓦內平原營地",
       "openingLabel": "預計開幕",
-      "note": "指定期間入住享半價，限新訂單。預訂時請選 Mokolwane Plains，同區另有名稱相近的 Mokolwane 營地。",
+      "note": "兩份營運方資料均列開幕優惠，公開頁自 7 月 13 日起，價目表自 7 月 15 日起；早期兩天是否可入住須確認。未核實指定日期可售房源。",
       "url": "https://naturalselection.travel/special-offer/mokolwane-plains-opening-offer/",
       "action": "查看半價專案",
       "channel": "開幕專案",
-      "firstStay": "2027-07-13",
       "stayThrough": "2027-07-31",
-      "stayLabel": "專案入住起日",
-      "terms": "可用專案頁的表單或洽 reservations@naturalselection.travel 詢問房況。7 月 31 日為專案適用的最後一天，官網未列訂房截止日。"
+      "terms": "可透過官網開幕專案表單詢問房況。7 月 31 日為專案適用末日，並非訂房截止日。",
+      "stayNote": "優惠頁 7 月 13–31 日，價目表 7 月 15–31 日",
+      "stayLabel": "專案日期差異"
     },
     "bookingStatus": "已開放訂房",
     "searchAliases": [

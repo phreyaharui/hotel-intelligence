@@ -1141,5 +1141,264 @@
     "searchAliases": [
       "舟山康萊德酒店"
     ]
+  },
+  {
+    "row": [
+      "The Ritz-Carlton Beijing, North",
+      "中國大陸",
+      "北京朝陽區",
+      "Ritz-Carlton",
+      "2027",
+      "1 月 · 282 間",
+      "https://www.ritzcarlton.com/en/hotels/bjszn-the-ritz-carlton-beijing-north/overview/",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "萬豪開幕清單",
+        "https://www.prnasia.com/story/559514-1.shtml"
+      ],
+      [
+        "品牌開幕優惠",
+        "https://www.marriott.com/offers/bonus-points-on-stay-off-267666/bjszn-the-ritz-carlton-beijing-north"
+      ],
+      [
+        "早期開幕目標",
+        "https://xinwen.bjd.com.cn/content/s6b07038ae4b039a8e2f40aef.html"
+      ]
+    ],
+    "progress": "萬豪 2026 年 12 月 7 日開幕清單列 2027 年 1 月。單館官網列 254 間客房、28 間套房，位於北京奧林匹克公園附近、國家會議中心二期。12 月 31 日官網開幕專案列 1 月 1 日起，並查得元旦實際房價；正式營業日仍待確認。",
+    "risk": "",
+    "checked": "2026-12-31",
+    "adminDivision1": "北京市",
+    "searchAliases": [
+      "北京北辰麗思卡爾頓酒店",
+      "BJSZN",
+      "北京北辰麗思卡爾頓"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.ritzcarlton.com/en/hotels/bjszn-the-ritz-carlton-beijing-north/overview/",
+      "checked": "2026-12-31"
+    },
+    "booking": {
+      "status": "open",
+      "checked": "2026-12-31",
+      "localName": "北京北辰麗思卡爾頓酒店",
+      "openingLabel": "預計開幕",
+      "note": "12 月 31 日查詢萬豪官網 2027 年 1 月 1–2 日，1 房 2 成人：Deluxe Room（1 King，Park view）每晚 CNY 2,043 未稅費、CNY 2,382 含稅及所有費用；Club Executive Suite 亦顯示 CNY 4,605 含稅費。房價會變動，指定日期可售不等於確認首日營業。",
+      "url": "https://www.ritzcarlton.com/en/hotels/bjszn-the-ritz-carlton-beijing-north/overview/",
+      "action": "查詢客房與房價",
+      "channel": "飯店直訂",
+      "sampleStay": "2027-01-01"
+    },
+    "bookingStatus": "已開放訂房 · 飯店直訂"
+  },
+  {
+    "row": [
+      "The Ritz-Carlton, Ningbo",
+      "中國大陸",
+      "寧波",
+      "Ritz-Carlton",
+      "2027",
+      "254 間 · 月份待公布",
+      "https://www.prnasia.com/story/559514-1.shtml",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "萬豪 2026 年 12 月 7 日公告列 2027 年開幕，規劃 254 間客房及套房。寧波中心，為品牌在浙江的首館；409 公尺為大樓高度，非飯店所在樓層高度。 官網實際可售日期及房價尚未核實。",
+    "risk": "",
+    "checked": "2026-12-31",
+    "adminDivision1": "浙江省",
+    "searchAliases": [
+      "寧波麗思卡爾頓酒店"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.prnasia.com/story/559514-1.shtml",
+      "checked": "2026-12-31"
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-31",
+      "localName": "寧波麗思卡爾頓酒店",
+      "openingLabel": "預計開幕",
+      "note": "正式可售日期及房價待確認，未取得指定日期的房價樣本。",
+      "url": "https://www.prnasia.com/story/559514-1.shtml",
+      "action": "查看開幕資訊"
+    },
+    "bookingStatus": "訂房狀態待確認"
+  },
+  {
+    "row": [
+      "W Chongqing",
+      "中國大陸",
+      "重慶",
+      "W",
+      "2027",
+      "257 間 · 月份待公布",
+      "https://www.prnasia.com/story/559514-1.shtml",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "萬豪 2026 年 12 月 7 日公告列 2027 年開幕，規劃 257 間客房及套房。江北嘴中央商務區東側，鄰近三洞橋。 官網實際可售日期及房價尚未核實。",
+    "risk": "",
+    "checked": "2026-12-31",
+    "adminDivision1": "重慶市",
+    "searchAliases": [
+      "重慶 W 酒店"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.prnasia.com/story/559514-1.shtml",
+      "checked": "2026-12-31"
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-31",
+      "localName": "重慶 W 酒店",
+      "openingLabel": "預計開幕",
+      "note": "正式可售日期及房價待確認，未取得指定日期的房價樣本。",
+      "url": "https://www.prnasia.com/story/559514-1.shtml",
+      "action": "查看開幕資訊"
+    },
+    "bookingStatus": "訂房狀態待確認"
+  },
+  {
+    "row": [
+      "JW Marriott Hotel Guangzhou JY Center（暫名）",
+      "中國大陸",
+      "廣州天河區",
+      "JW Marriott",
+      "2027",
+      "436 間 · 月份待公布",
+      "https://www.prnasia.com/story/559514-1.shtml",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "萬豪 2026 年 12 月 7 日公告列 2027 年開幕，規劃 436 間客房及套房。珠江新城嘉裕中心；英文館名待官方單館公告。 官網實際可售日期及房價尚未核實。",
+    "risk": "",
+    "checked": "2026-12-31",
+    "adminDivision1": "廣東省",
+    "searchAliases": [
+      "廣州嘉裕中心 JW 萬豪酒店"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.prnasia.com/story/559514-1.shtml",
+      "checked": "2026-12-31"
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-31",
+      "localName": "廣州嘉裕中心 JW 萬豪酒店",
+      "openingLabel": "預計開幕",
+      "note": "正式可售日期及房價待確認，未取得指定日期的房價樣本。",
+      "url": "https://www.prnasia.com/story/559514-1.shtml",
+      "action": "查看開幕資訊"
+    },
+    "bookingStatus": "訂房狀態待確認"
+  },
+  {
+    "row": [
+      "LXR Hotels & Resorts Nanjing（暫名）",
+      "中國大陸",
+      "南京秦淮區",
+      "LXR Hotels & Resorts",
+      "2028",
+      "125 間 · 月份待公布",
+      "https://news.hilton.com.cn/news/s/1cT6JmpBjabSzxjgj",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [],
+    "progress": "希爾頓 2026 年 12 月 15 日公告南京秦淮區 LXR 奢華飯店，規劃 125 間客房及套房、2028 年開幕，正式館名與日期待公布。",
+    "risk": "",
+    "checked": "2026-12-31",
+    "adminDivision1": "江蘇省",
+    "searchAliases": [
+      "南京秦淮 LXR 酒店",
+      "南京LXR酒店及度假村"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://news.hilton.com.cn/news/s/1cT6JmpBjabSzxjgj",
+      "checked": "2026-12-31"
+    }
+  },
+  {
+    "row": [
+      "The Chengdu EDITION（暫名）",
+      "中國大陸",
+      "成都金融城",
+      "EDITION",
+      "2029",
+      "約 200 間",
+      "https://www.prnasia.com/story/551283-1.shtml",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "設計方項目資料",
+        "https://www.ccd.com.hk/eventinfo/2950-edition-arrives-in-chengdu-ccd-crafts-financial-city-once-again"
+      ]
+    ],
+    "progress": "萬豪 2026 年 10 月 12 日宣布簽約成都艾迪遜，位於交子大道金融城，預計 2029 年開幕，約 200 間客房及套房，另有住宅規劃；此處僅計飯店客房。",
+    "risk": "",
+    "checked": "2026-12-31",
+    "adminDivision1": "四川省",
+    "searchAliases": [
+      "成都艾迪遜酒店",
+      "成都艾迪逊酒店"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://www.prnasia.com/story/551283-1.shtml",
+      "checked": "2026-12-31"
+    }
+  },
+  {
+    "row": [
+      "Waldorf Astoria Guangzhou（暫名）",
+      "中國大陸",
+      "廣州天河區",
+      "Waldorf Astoria",
+      "TBA",
+      "330 間 · 開幕年待公布",
+      "https://news.hilton.com.cn/news/s/1cT6JmpBjabSzxjgj",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "廣州市國資委開發項目公告",
+        "https://gzw.gz.gov.cn/qy/qydt/content/post_10763626.html"
+      ]
+    ],
+    "progress": "希爾頓 2026 年 12 月 15 日確認越秀集團簽約廣州首間華爾道夫，位於天河馬場片區，規劃 330 間客房及套房。工程啟動不等於飯店開幕；正式開幕年份未公布。",
+    "risk": "",
+    "checked": "2026-12-31",
+    "adminDivision1": "廣東省",
+    "searchAliases": [
+      "廣州華爾道夫酒店",
+      "天河馬場華爾道夫"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://news.hilton.com.cn/news/s/1cT6JmpBjabSzxjgj",
+      "checked": "2026-12-31"
+    }
   }
 ]

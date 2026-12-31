@@ -9009,7 +9009,7 @@
     ]
   },
   "Mokolwane Plains": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-31",
     "events": [
       {
         "date": "2026-09-11",
@@ -9023,6 +9023,13 @@
         "summary": "營運方公布 2027 年 7 月 13 至 31 日新訂房 5 折開幕優惠，非指定日期庫存。",
         "source": "https://naturalselection.travel/special-offer/mokolwane-plains-opening-offer/",
         "observed": "2026-12-23"
+      },
+      {
+        "date": null,
+        "type": "開幕時程差異",
+        "summary": "2027 價目表列 7 月 15 日開幕、Villa 12 月 20 日；公開優惠自 7 月 13 日起，單館另有 2028 年擴建說明，未確認實際可入住房晚。",
+        "source": "https://naturalselection.travel/wp-content/uploads/2026/09/2027-NS-Rack-Botswana.pdf#page=2",
+        "observed": "2026-12-31"
       }
     ]
   },
@@ -14452,6 +14459,188 @@
         "type": "現行開幕目標",
         "summary": "品牌公關代表重申 2027 年 6 月，最多接待 16 名賓客。",
         "source": "https://perowne.global/article/casana-expands-to-ilha-do-caju"
+      }
+    ]
+  },
+  "The Ritz-Carlton Beijing, North": {
+    "checked": "2026-12-31",
+    "events": [
+      {
+        "date": null,
+        "type": "早期開幕目標",
+        "summary": "北京日報刊載飯店受訪原目標 2026 年底，非確認開幕日。",
+        "source": "https://xinwen.bjd.com.cn/content/s6b07038ae4b039a8e2f40aef.html",
+        "observed": "2026-12-31"
+      },
+      {
+        "date": "2026-12-07",
+        "type": "開幕目標更新",
+        "summary": "萬豪公布 2027 年 1 月、282 間客房及套房。",
+        "source": "https://www.prnasia.com/story/559514-1.shtml"
+      },
+      {
+        "date": null,
+        "type": "訂房查核",
+        "summary": "2027 年 1 月 1–2 日雙人一房查得 Deluxe Room Park View 每晚 CNY 2,043 未稅、2,382 含稅費；不代表正式開幕日。",
+        "source": "https://www.ritzcarlton.com/en/hotels/bjszn-the-ritz-carlton-beijing-north/overview/",
+        "observed": "2026-12-31"
+      }
+    ]
+  },
+  "The Ritz-Carlton, Ningbo": {
+    "checked": "2026-12-31",
+    "events": [
+      {
+        "date": "2026-12-07",
+        "type": "開幕目標",
+        "summary": "萬豪公布預計 2027 年開幕、254 間客房及套房，未列月份。",
+        "source": "https://www.prnasia.com/story/559514-1.shtml"
+      }
+    ]
+  },
+  "W Chongqing": {
+    "checked": "2026-12-31",
+    "events": [
+      {
+        "date": "2026-12-07",
+        "type": "開幕目標",
+        "summary": "萬豪公布預計 2027 年開幕、257 間客房及套房，未列月份。",
+        "source": "https://www.prnasia.com/story/559514-1.shtml"
+      }
+    ]
+  },
+  "JW Marriott Hotel Guangzhou JY Center（暫名）": {
+    "checked": "2026-12-31",
+    "events": [
+      {
+        "date": "2026-12-07",
+        "type": "開幕目標",
+        "summary": "萬豪公布預計 2027 年開幕、436 間客房及套房，未列月份。",
+        "source": "https://www.prnasia.com/story/559514-1.shtml"
+      }
+    ]
+  },
+  "LXR Hotels & Resorts Nanjing（暫名）": {
+    "checked": "2026-12-31",
+    "events": [
+      {
+        "date": "2026-12-15",
+        "type": "簽約／開幕目標",
+        "summary": "希爾頓公布南京秦淮區 LXR、2028 年及 125 間。",
+        "source": "https://news.hilton.com.cn/news/s/1cT6JmpBjabSzxjgj"
+      }
+    ]
+  },
+  "The Chengdu EDITION（暫名）": {
+    "checked": "2026-12-31",
+    "events": [
+      {
+        "date": "2026-10-12",
+        "type": "簽約／開幕目標",
+        "summary": "萬豪宣布簽約成都艾迪遜，2029 年、約 200 間客房及套房。",
+        "source": "https://www.prnasia.com/story/551283-1.shtml"
+      }
+    ]
+  },
+  "Waldorf Astoria Guangzhou（暫名）": {
+    "checked": "2026-12-31",
+    "events": [
+      {
+        "date": "2026-04-08",
+        "type": "開發項目",
+        "summary": "天河馬場片區綜合開發項目啟動；未公布飯店開幕日。",
+        "source": "https://gzw.gz.gov.cn/qy/qydt/content/post_10763626.html"
+      },
+      {
+        "date": "2026-12-15",
+        "type": "品牌簽約",
+        "summary": "希爾頓宣布廣州首間華爾道夫，規劃 330 間客房及套房，未列開幕年份。",
+        "source": "https://news.hilton.com.cn/news/s/1cT6JmpBjabSzxjgj"
+      }
+    ]
+  },
+  "Levantine Hill Hotel": {
+    "checked": "2026-12-31",
+    "events": [
+      {
+        "date": null,
+        "type": "早期開幕目標",
+        "summary": "酒莊舊企業活動頁曾列 2025 年底，非實際飯店開幕日。",
+        "source": "https://www.levantinehill.com.au/pages/corporate-events/",
+        "observed": "2026-12-31"
+      },
+      {
+        "date": null,
+        "type": "現行開幕目標",
+        "summary": "飯店官網列 2027 年初、33 間套房。",
+        "source": "https://www.levantinehill.com.au/pages/hotel",
+        "observed": "2026-12-31"
+      }
+    ]
+  },
+  "AKEN SPIRIT Viña Edén Resort": {
+    "checked": "2026-12-31",
+    "events": [
+      {
+        "date": null,
+        "type": "現行開幕目標",
+        "summary": "營運方列 2027 年 12 月及 40 間住宿單位，酒莊規劃套房。",
+        "source": "https://akenhotels.com/en/properties/aken-spirit-vina-eden-resort/",
+        "observed": "2026-12-31"
+      }
+    ]
+  },
+  "AKEN SPIRIT Mandarina Resort & Residences": {
+    "checked": "2026-12-31",
+    "events": [
+      {
+        "date": null,
+        "type": "現行開幕目標",
+        "summary": "營運方官網預告 2028 年 7 月開幕。規劃 150 間奢華飯店客房，另含品牌住宅；住宅不另計飯店房數。 品牌明列 AKEN SPIRIT 為旗下奢華級距。",
+        "source": "https://akenhotels.com/en/properties/aken-spirit-mandarina-resort-residences/",
+        "observed": "2026-12-31"
+      }
+    ]
+  },
+  "AKEN SPIRIT Uco Resort & Residences": {
+    "checked": "2026-12-31",
+    "events": [
+      {
+        "date": null,
+        "type": "現行開幕目標",
+        "summary": "營運方官網預告 2028 年 12 月開幕。烏科谷葡萄酒產區，規劃飯店住宿及水療設施，另有住宅，正式房數尚未公布。 品牌明列 AKEN SPIRIT 為旗下奢華級距。",
+        "source": "https://akenhotels.com/en/properties/aken-spirit-uco-resort-residences/",
+        "observed": "2026-12-31"
+      }
+    ]
+  },
+  "Ave Nea Chora Chania – MGallery Collection": {
+    "checked": "2026-12-31",
+    "events": [
+      {
+        "date": null,
+        "type": "現行開幕目標",
+        "summary": "雅高最新開幕清單明列 2027 年與單館名稱。",
+        "source": "https://press.accor.com/the-world-awaits-accor-unveils-some-of-its-most-notable-2027-hotel-openings/?lang=eng",
+        "observed": "2026-12-31"
+      }
+    ]
+  },
+  "A’ILA Cove Resort": {
+    "checked": "2026-12-31",
+    "events": [
+      {
+        "date": "2025-04-30",
+        "type": "開發／開幕目標",
+        "summary": "開發方經總理辦公室發布 2027 年開幕及 320 間規劃。",
+        "source": "https://opm.govt.lc/news/aila-resorts-unveils-us-1-3-billion-development-at-investment-summit"
+      },
+      {
+        "date": null,
+        "type": "現行開幕目標",
+        "summary": "集團首頁仍列 2027 年，單館開賣通知登記，現行房數待重申。",
+        "source": "https://ailaresorts.com/",
+        "observed": "2026-12-31"
       }
     ]
   }

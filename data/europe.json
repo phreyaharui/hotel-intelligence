@@ -5787,5 +5787,48 @@
       "url": "https://press.accor.com/sofitel-announces-sofitel-berlin-das-stue-bringing-french-luxury-to-one-of-berlins-most-iconic-hotels/?lang=eng",
       "action": "查看官方資訊"
     }
+  },
+  {
+    "row": [
+      "Ave Nea Chora Chania – MGallery Collection",
+      "希臘",
+      "Chania · Nea Chora",
+      "MGallery",
+      "2027",
+      "月份及房數待公布",
+      "https://press.accor.com/the-world-awaits-accor-unveils-some-of-its-most-notable-2027-hotel-openings/?lang=eng",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "開發者受訪報導",
+        "https://thevoyage.gr/en/a/historic-abea-factory-in-chania-to-become-5-star-hotel-in-45m-project"
+      ]
+    ],
+    "progress": "雅高將單館列入 2027 年奢華開幕清單。當地開發者受訪提及原 ABEA 工廠改造五星級飯店、2027 下半年目標；仍待單館官網確認房數、詳細開幕及訂房資訊，不與其他 Nea Chora 建案混計。",
+    "risk": "",
+    "checked": "2026-12-31",
+    "adminDivision1": "克里特大區",
+    "searchAliases": [
+      "卡尼亞 Ave Nea Chora 美憬閣酒店",
+      "Chania MGallery"
+    ],
+    "scopeReview": {
+      "basis": "luxury",
+      "source": "https://press.accor.com/the-world-awaits-accor-unveils-some-of-its-most-notable-2027-hotel-openings/?lang=eng",
+      "checked": "2026-12-31"
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2026-12-31",
+      "localName": "卡尼亞 Ave Nea Chora 美憬閣酒店",
+      "openingLabel": "預計開幕",
+      "note": "正式可售日期及房價待確認，未取得指定日期的房價樣本。",
+      "url": "https://press.accor.com/the-world-awaits-accor-unveils-some-of-its-most-notable-2027-hotel-openings/?lang=eng",
+      "action": "查看開幕資訊"
+    },
+    "bookingStatus": "訂房狀態待確認"
   }
 ]

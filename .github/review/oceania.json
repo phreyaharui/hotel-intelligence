@@ -361,5 +361,15 @@
       "https://trade.southaustralia.com/special-interest/luxury-experiences/coming-soon"
     ],
     "hash": "1a3688866be5311fbd6278176719abfa9aa4c787fec79911a3565f3008ccbc01"
+  },
+  "5cd0cc1c59ffacfd": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "已核對單館或品牌開幕公告與奢華定位；時程非確認營運日。",
+    "sources": [
+      "https://www.levantinehill.com.au/pages/hotel",
+      "https://gatehousehospitality.com/news/gatehouse-hospitality-appointed-to-manage-new-luxury-hotel-at-levantine-hill-estate-yarra-valley/"
+    ],
+    "hash": "ce91d661260edb6571f3b63dcd031936663ab96157819ba81c70aeb43af284c1"
   }
 }

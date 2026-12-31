@@ -684,5 +684,16 @@
       "https://www.andronis.com/hotels/andronis-villa-del-monte"
     ],
     "hash": "db8be51b812124ba5762e8711804fc7edbd3fffb60345bdeaa6ae07582c8eb53"
+  },
+  "e373273541351663": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方公告未核實指定日期可售房源。",
+    "sources": [
+      "https://press.accor.com/the-world-awaits-accor-unveils-some-of-its-most-notable-2027-hotel-openings/?lang=eng",
+      "https://thevoyage.gr/en/a/historic-abea-factory-in-chania-to-become-5-star-hotel-in-45m-project"
+    ],
+    "hash": "918c85b871c6106a273ded987d9a629065a15d5fcd949f5d8888443139b41900"
   }
 }

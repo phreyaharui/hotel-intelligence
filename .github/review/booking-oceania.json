@@ -213,5 +213,16 @@
       "https://lancemore.com.au/about-us/"
     ],
     "hash": "12c7f25c852b8825893b893e279a57c3713773fe9638e6c1d350e445327c2069"
+  },
+  "5cd0cc1c59ffacfd": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方公告未核實指定日期可售房源。",
+    "sources": [
+      "https://www.levantinehill.com.au/pages/hotel",
+      "https://gatehousehospitality.com/news/gatehouse-hospitality-appointed-to-manage-new-luxury-hotel-at-levantine-hill-estate-yarra-valley/"
+    ],
+    "hash": "90df850b0d1b46a10ddd0249bbb65aff19b9395868204c81ea2f6c7ff375b3a3"
   }
 }

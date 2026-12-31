@@ -102,5 +102,47 @@
       "https://www.anantara.com/en/xiling-snow-mountain-chengdu"
     ],
     "hash": "bd1b2d19f51f8d1129a61423d21319a5262f867655b5ed82ec040332e522a091"
+  },
+  "de596c424865605c": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "已核對官方訂房頁；具體日期及條件見館別欄位。",
+    "sources": [
+      "https://www.ritzcarlton.com/en/hotels/bjszn-the-ritz-carlton-beijing-north/overview/",
+      "https://www.prnasia.com/story/559514-1.shtml",
+      "https://www.marriott.com/offers/bonus-points-on-stay-off-267666/bjszn-the-ritz-carlton-beijing-north",
+      "https://xinwen.bjd.com.cn/content/s6b07038ae4b039a8e2f40aef.html"
+    ],
+    "hash": "d551a901259c214b5ae84bb6e60283678656237673081b079c5fa55a12813535"
+  },
+  "4530614fc91c50ed": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方公告未核實指定日期可售房源。",
+    "sources": [
+      "https://www.prnasia.com/story/559514-1.shtml"
+    ],
+    "hash": "9c3fba128652026f5f7601dd53c86f0afeb45c10d6f8ec90fdf03105cd8fa7a8"
+  },
+  "0d26bdfe7fd11864": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方公告未核實指定日期可售房源。",
+    "sources": [
+      "https://www.prnasia.com/story/559514-1.shtml"
+    ],
+    "hash": "2f816a964ee710c56008699dfc8bb62615fd2778a14f3c761e05078cf0b5676d"
+  },
+  "a9ef1c26a393d71c": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方公告未核實指定日期可售房源。",
+    "sources": [
+      "https://www.prnasia.com/story/559514-1.shtml"
+    ],
+    "hash": "b52c91ef3dd51af245d2b5da77432b33639d1c1c3313e451429bbd52b1d2d418"
   }
 }

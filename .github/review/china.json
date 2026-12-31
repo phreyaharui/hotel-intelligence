@@ -332,5 +332,74 @@
       "https://www.anantara.com/en/xiling-snow-mountain-chengdu"
     ],
     "hash": "c01ac33ed8996de9ebaf017b34567cca60a9deaed737aab8e390f61f8e38bc2e"
+  },
+  "de596c424865605c": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "已核對單館或品牌開幕公告與奢華定位；時程非確認營運日。",
+    "sources": [
+      "https://www.ritzcarlton.com/en/hotels/bjszn-the-ritz-carlton-beijing-north/overview/",
+      "https://www.prnasia.com/story/559514-1.shtml",
+      "https://www.marriott.com/offers/bonus-points-on-stay-off-267666/bjszn-the-ritz-carlton-beijing-north",
+      "https://xinwen.bjd.com.cn/content/s6b07038ae4b039a8e2f40aef.html"
+    ],
+    "hash": "b5ec24e1a5223ad7f3db4c7dbf72321a5636bfbb368a6ba28f506a0c42581fc1"
+  },
+  "4530614fc91c50ed": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "已核對單館或品牌開幕公告與奢華定位；時程非確認營運日。",
+    "sources": [
+      "https://www.prnasia.com/story/559514-1.shtml"
+    ],
+    "hash": "596775151e851fb307adfc069d145e5619b4873ea76456c737894d7ae339036a"
+  },
+  "0d26bdfe7fd11864": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "已核對單館或品牌開幕公告與奢華定位；時程非確認營運日。",
+    "sources": [
+      "https://www.prnasia.com/story/559514-1.shtml"
+    ],
+    "hash": "7b2bfdd0ff72768b51962be1664899cb2a580d15efee74e96c3d101758f6a382"
+  },
+  "a9ef1c26a393d71c": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "已核對單館或品牌開幕公告與奢華定位；時程非確認營運日。",
+    "sources": [
+      "https://www.prnasia.com/story/559514-1.shtml"
+    ],
+    "hash": "016db9521c0520fe34b6bcf8a6b773edd6aaa89fea88436857cade318fad4c0b"
+  },
+  "ec80fcba212825bc": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "已核對單館或品牌開幕公告與奢華定位；時程非確認營運日。",
+    "sources": [
+      "https://news.hilton.com.cn/news/s/1cT6JmpBjabSzxjgj"
+    ],
+    "hash": "2d8ab6f85056f1d36764f4f112d5676d8c8c3544020f67f2efb8fe4904c82c3b"
+  },
+  "8c212628d40338d3": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "已核對單館或品牌開幕公告與奢華定位；時程非確認營運日。",
+    "sources": [
+      "https://www.prnasia.com/story/551283-1.shtml",
+      "https://www.ccd.com.hk/eventinfo/2950-edition-arrives-in-chengdu-ccd-crafts-financial-city-once-again"
+    ],
+    "hash": "005e981f65f59c7754afe40e2d3a1b943effaeb536311e32baa4d702c7ec5610"
+  },
+  "57968cc906ca967a": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方簽約確認 330 間，尚未公布開幕年份。",
+    "sources": [
+      "https://news.hilton.com.cn/news/s/1cT6JmpBjabSzxjgj",
+      "https://gzw.gz.gov.cn/qy/qydt/content/post_10763626.html"
+    ],
+    "hash": "d9b9c7a4109a72946f748f52c3a6ebafb7c8369da7833e89aae61b112eae32b7"
   }
 }
