@@ -1141,7 +1141,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
        assert.equal(await storyBlock.evaluate(e=>e.open),false);
      }
 
-     assert.deepEqual(await loyalty.locator('.conditions dd').allTextContents(),[plan.booking,plan.rooms,plan.renewal].filter(Boolean));
+     assert.deepEqual(await loyalty.locator('.detail > .conditions dd').allTextContents(),[plan.booking,plan.rooms,plan.renewal].filter(Boolean));
      assert.deepEqual(await loyalty.locator('.plan-changes p').allTextContents(),plan.changes||[]);
      assert.deepEqual(await loyalty.locator('.art-story a').evaluateAll(links=>links.map(a=>a.getAttribute('href'))),plan.artwork.urls);
      assert.equal(await loyalty.locator('.tier-choice[aria-pressed=true]').getAttribute('data-index'),'0');
