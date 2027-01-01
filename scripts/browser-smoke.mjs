@@ -955,7 +955,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    const closePlan=async()=>{await loyalty.locator('#loyaltyDialogClose').click();await loyalty.waitFor({state:'hidden'});};
    assert(!await loyalty.isVisible());
    assert.equal(await page.locator('#list.gallery .pass svg').count(),plans.length);
-   for(const [id,pattern] of [['bonvoy',/12 歲.*2 名/],['hyatt',/2 成人＋2 兒童/],['lotte',/13 歲/],['centara-the1',/未滿 6 歲/],['one-harmony',/同床/],['emaar',/未滿 6 歲/],['melia-rewards',/第二房/],['shilla',/13 歲/],['fans',/Silk/],['jr-hotel',/大阪格蘭比亞/],['wyndham-rewards',/每次合格入住.*兩份/],['ascott-star',/中國.*日本/],['walkerhill-rewards',/13:00–17:00/],['new-otani',/未滿 12 歲/],['mulia-privilege',/Living Room/]]){
+   for(const [id,pattern] of [['bonvoy',/12 歲.*2 名/],['hyatt',/2 成人＋2 兒童/],['lotte',/13 歲/],['centara-the1',/未滿 6 歲/],['one-harmony',/同床/],['emaar',/未滿 6 歲/],['melia-rewards',/第二房/],['shilla',/指定.*參與館/],['fans',/Silk/],['jr-hotel',/指定參與館/],['wyndham-rewards',/每次合格入住.*兩份/],['ascott-star',/中國.*日本/],['walkerhill-rewards',/未公布固定行政酒廊/] ,['new-otani',/未滿 12 歲/],['mulia-privilege',/指定會員直訂價/],['honors',/Premium Club/]]){
      await openPlan(page.locator('#list #'+id));
      const family=loyalty.locator('.family-terms');
      const breakfast=family.locator('.family-breakfast'),lounge=family.locator('.family-lounge'),evidence=family.locator('.family-evidence');
@@ -968,8 +968,13 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
      await lounge.locator('summary').click();
      assert.equal(await lounge.locator('thead th').count(),5);
      assert((await lounge.locator('tbody tr').count())>0);
+     assert.equal(await lounge.locator('.family-lounge-note').innerText(),'詳細使用規定請以各館別公告為準');
+     assert(await lounge.locator('.family-lounge-note').isVisible());
      await evidence.locator('summary').click();
      assert.match(await family.innerText(),pattern,id+' family rights');
+     assert(!/台北喜來登|東京麗思|新加坡濱海灣康萊德|華盛頓國會山莊|下龍灣|首爾新羅|杜拜 Dusit Thani|關島 Dusit Beach|大阪格蘭比亞|東京 ZEN|新潟 Italia-Ken|Grand Walkerhill|Living Room|礁溪寒沐 MU TOP/.test(await family.innerText()),id+' property examples excluded from family terms');
+     if(id==='bonvoy')assert((await breakfast.locator('tbody tr').allTextContents()).every(s=>s.includes('另房')), 'Bonvoy separate room rule applies to both tier rows');
+     if(id==='honors')assert.equal(await lounge.locator('tbody tr').count(),4,'Hilton Gold Diamond Reserve standard and Premium Club separate');
      assert(await family.locator('.sources a').count()>0);
      await breakfast.locator('summary').click();assert(!await breakfast.evaluate(e=>e.open));
      assert(await loyalty.locator('#loyaltyDialogContent').evaluate(e=>e.scrollWidth<=e.clientWidth+2),id+' family overflow');

@@ -407,3 +407,5 @@ footer{line-height:1.7}
  .family-table td:nth-child(4){border-top:1px solid #edf0eb}
  .family-table td:nth-child(5){background:#fafbf8}
 }
+
+.family-lounge-note{margin:0;padding:9px 12px;background:#f8faf5;color:var(--muted);font-size:13px;line-height:1.6;border-top:1px solid #e0e5db;overflow-wrap:anywhere}

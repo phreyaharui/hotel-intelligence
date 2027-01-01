@@ -71,6 +71,7 @@
     table.append(body);
     const wrapper=box('div','family-table-wrap');wrapper.append(table);
     details.append(summary,wrapper);
+    if(kind==='lounge')details.append(box('p','family-lounge-note','詳細使用規定請以各館別公告為準'));
     return details;
   }
   function familyTerms(p) {
@@ -82,8 +83,8 @@
       return section;
     }
     section.append(
-      familyTable('兒童早餐與收費',data.breakfastRows||[['公開會籍','未公布','待確認','依館別','詳見完整規則']],['適用卡別／方案','兒童年齡','免費名額／權益','是否額外付費','適用條件'],'breakfast'),
-      familyTable('行政酒廊與攜伴',data.loungeRows||[['公開會籍','未公布','待確認','依館別','詳見完整規則']],['適用卡別／房型','兒童年齡／時段','免費同行名額','是否額外付費','適用條件'],'lounge')
+      familyTable('兒童早餐與收費',data.breakfastRows||[['公開會籍','未公布','待確認','依館別','詳見完整規則']],['適用卡別／權益','兒童年齡','免費名額／權益','是否額外付費','適用條件'],'breakfast'),
+      familyTable('行政酒廊與攜伴',data.loungeRows||[['公開會籍','未公布','待確認','依館別','詳見完整規則']],['適用卡別／權益','兒童年齡／時段','免費同行名額','是否額外付費','適用條件'],'lounge')
     );
     const evidence=box('details','family-evidence');
     evidence.append(box('summary',null,'完整規則與官方來源'));

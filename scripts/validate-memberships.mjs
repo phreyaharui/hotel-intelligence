@@ -154,3 +154,10 @@ for(const row of family){
   }
 }
 console.log('Family benefit audit: '+familyIds.size+'/'+plans.length+' plans with evidence');
+
+// Property-specific observations are preserved in prior audit history, not the public membership tables.
+const familyById=new Map(family.map(r=>[r.id,r]));
+const notPublished=/台北喜來登|東京麗思|新加坡濱海灣康萊德|華盛頓國會山莊|下龍灣|首爾新羅|杜拜 Dusit Thani|關島 Dusit Beach|大阪格蘭比亞|東京 ZEN|新潟 Italia-Ken|Grand Walkerhill|Living Room|礁溪寒沐 MU TOP|阿布達比館|深圳朗廷|Jardines del Teide|Brooklyn Bridge|板橋凱撒|台北晶華雲天/;
+for(const row of family){assert(!notPublished.test(JSON.stringify(row)),row.id+' property-only example must remain in audit history');}
+assert(familyById.get('bonvoy').breakfastRows.every(row=>row[4].includes('另房')));
+assert.equal(familyById.get('honors').loungeRows.length,4);
