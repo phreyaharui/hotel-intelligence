@@ -239,3 +239,15 @@ const coverage=JSON.parse(read('audit/2026-12-24/membership-group-coverage.json'
 assert.deepEqual(coverage.rows.map(r=>r.groupId).sort(),data.groups.map(g=>g.id).sort());
 assert(coverage.rows.every(r=>r.detail&&r.evidence.length&&Object.hasOwn(coverage.counts,r.status)));
 console.log('Brand history, introduction length and country consistency passed');
+
+// Jan 1 source-backed openings: preserve the existing hotel's identity and separate evidence.
+const beijing=active.find(h=>h.row[0]==='The Ritz-Carlton Beijing, North');
+assert(beijing.row[5].includes('1 月 1 日正式開幕')&&beijing.booking.checked==='2026-12-31');
+assert(beijing.links.some(([,u])=>u==='https://www.prnasia.com/story/562270-1.shtml'));
+const newTaipeiSheraton=active.find(h=>h.row[0]==='Sheraton New Taipei Xinzhuang');
+assert(newTaipeiSheraton.scopeReview.basis==='five-star'&&newTaipeiSheraton.risk.includes('非 Luxury'));
+assert.equal(newTaipeiSheraton.booking.status,'pending');
+for(const [name,basis] of [['Karuizawa Retreat muro by Onko Chishin','luxury'],['Mövenpick Singapore','five-star'],['Mövenpick Resort Phuket Kamala Beach','five-star']]){
+ const h=active.find(o=>o.row[0]===name);assert.equal(h.scopeReview.basis,basis);assert.equal(h.booking.status,'pending');
+}
+assert(!active.some(h=>h.row[0]==='Mövenpick Living Singapore'));

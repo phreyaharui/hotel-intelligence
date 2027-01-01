@@ -2,15 +2,15 @@
   "checked": "2026-12-31",
   "baseline": "840705d71f40da13f73577625b6aaf6a8a09d2dd",
   "scope": "歷史企業起源、現行總部及品牌國別承繼；首館地不變。",
-  "groups": 103,
-  "brands": 429,
+  "groups": 104,
+  "brands": 430,
   "hqStatuses": {
-    "confirmed": 102,
+    "confirmed": 103,
     "none": 1
   },
   "brandBasis": {
     "independent": 74,
-    "group": 355
+    "group": 356
   },
   "groupCountryChanges": 5,
   "brandCountryChanges": 12,
@@ -1821,6 +1821,25 @@
         "checked": "2026-12-31",
         "note": "Club Med 公司公開資料也確認巴黎為主要總部，保留各區域辦公室但不以股東所在地歸類。"
       }
+    },
+    {
+      "groupId": "LHI-GRP-00107",
+      "name": "Onko Chishin",
+      "oldCountryCode": null,
+      "countryCode": "JP",
+      "country": "日本",
+      "originSource": "https://by-onko-chishin.com/company/history",
+      "originNote": "2011 年松山知樹於日本創業，2015 年啟動瀨戶內 Retreat 青凪的旅宿營運。日本為企業歷史源流，非以現行所在地推定。",
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "JP",
+        "country": "日本",
+        "city": "東京",
+        "source": "https://by-onko-chishin.com/company",
+        "checked": "2027-01-01",
+        "note": "公司官方事業所列東京都新宿區。"
+      },
+      "addedOn": "2027-01-01"
     }
   ],
   "brandRows": [
@@ -6625,6 +6644,19 @@
       "debutCode": "ES",
       "debutCountry": "西班牙",
       "countrySource": "https://corporate.clubmed/terms-amp-conditions/"
+    },
+    {
+      "brandId": "LHI-BRD-00452",
+      "groupId": "LHI-GRP-00107",
+      "name": "Onko Chishin",
+      "oldCountryCode": null,
+      "countryCode": "JP",
+      "oldCountryBasis": null,
+      "countryBasis": "group",
+      "debutCode": "JP",
+      "debutCountry": "日本",
+      "countrySource": "https://by-onko-chishin.com/company/history",
+      "addedOn": "2027-01-01"
     }
   ]
 }

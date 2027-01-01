@@ -1,10 +1,10 @@
 {
   "checked": "2026-12-24",
   "baselineGroups": 97,
-  "addedGroups": 6,
+  "addedGroups": 7,
   "scope": "現有 100 集團住宿會籍公開來源索引；既有會員正式來源及未連結集團官方域名檢索。非旗下每一物業全面查核。 第五批對原 32 個無公開證據集團另查官方集團及品牌頁，核對明示的非住宿、地區或合作類型。",
   "counts": {
-    "linked_program": 45,
+    "linked_program": 46,
     "excluded_named_scheme": 14,
     "no_public_evidence": 16,
     "linked_alliance": 7,
@@ -1238,6 +1238,20 @@
         "https://www.clubmed.com.tw/great-members"
       ],
       "checked": "2026-12-30"
+    },
+    {
+      "groupId": "LHI-GRP-00107",
+      "name": "Onko Chishin",
+      "status": "linked_program",
+      "planIds": [
+        "onko-chishin"
+      ],
+      "detail": "2027/1/1 新增集團及正式住宿會員；官方會籍、累積及直訂優惠可查，保級恰為一百萬點仍有頁面與條款差異。",
+      "evidence": [
+        "https://by-onko-chishin.com/destination-club",
+        "https://by-onko-chishin.com/destination-club/terms-and-conditions"
+      ],
+      "checked": "2027-01-01"
     }
   ]
 }

@@ -105,5 +105,16 @@
       "https://maritimehotel.jp/en/topics/1543/"
     ],
     "hash": "a897348ada41263ac56919b5190976fc4e2c93d45ea8d350a9345030c76d75d0"
+  },
+  "2590891183e8a200": {
+    "state": "issue",
+    "date": "2027-01-01",
+    "due": "2027-01-04",
+    "note": "公開房價未核實；住宅銷售不視為飯店訂房。",
+    "sources": [
+      "https://by-onko-chishin.com/pressrelease/30288",
+      "https://listdevelopment.jp/project-sales/muro-karuizawa/hotel.html"
+    ],
+    "hash": "38336d6e22be1d819be836455569148c7728c9dd1913ade3f8c7fad9f6512500"
   }
 }

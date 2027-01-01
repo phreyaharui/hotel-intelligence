@@ -462,12 +462,15 @@
       "多數飯店合格消費每 US$1 累積 5 點基本點數，Hyatt Studios 為 2.5 點。只有基本點數計入會籍，額外加贈點數不列入。",
       "環球客在提供早餐的指定酒廊用餐。適用飯店沒有酒廊或酒廊關閉時，改在指定餐廳享每日全套早餐，限登記同房者，最多兩位成人及兩位兒童。",
       "退房當天提出延遲退房。度假村、設有賭場的飯店與 Destination Residences 視房況，Hyatt Vacation Club 度假村不適用。終身環球客另需累積 100 萬基本點數。",
-      "2026 年的里程碑獎勵從 20 晚或 35,000 基本點數起，各門檻提供的獎勵不同。Hyatt Studios 環球客另有指定市集抵用額或獎勵點數選項。",
+      "2027 年首個里程碑自 10 晚或 20,000 基本點數起，獨立於 Discoverist 會籍。不同門檻的獎勵各異。Hyatt Studios 環球客另有指定市集抵用額或獎勵點數選項。",
       "適用館的免房獎勵可免度假村費，環球客另適用合格付費房價。Mr & Mrs Smith 合作館不適用這項豁免，也不含一般凱悅早餐、酒廊及延退權益，環球客可視房況獲升等。",
       "The Standard、The StandardX、Bunkhouse Hotels 等須為已正式參與 World of Hyatt 的館別；部分房型與兌換權益另依各館條款。",
       "2026/12/10 起，已連結帳戶的 Etihad Guest 銀卡以上可於參與凱悅飯店每 US$1 合格消費加得 1 哩；凱悅探索者以上搭乘合格阿提哈德航班每 US$1 加得 1 點，均可同時累積原計畫獎勵。Etihad 哩程亦可按 2.5:1 轉入凱悅，最低 5,000 哩；適用條款另查。",
       "Bahia Principe 自 2026/3/25 起由指定飯店開始參與，實際回饋依參與館。",
-      "拉斯維加斯 The Venetian 與 The Palazzo 為獨立合作飯店，不是凱悅子品牌。透過凱悅合格管道預訂，每 US$1 合格房費及指定房帳消費得 5 基本點數及會籍加成，並計合格晚數。Discoverist 以上有視房況套房升等、提早入住及最晚 14:00 退房，但不套用一般凱悅禮遇。飯店直訂、旅行顧問或 Hyatt Privé 不適用，不能同時累積 Venetian Rewards。"
+      "拉斯維加斯 The Venetian 與 The Palazzo 為獨立合作飯店，不是凱悅子品牌。透過凱悅合格管道預訂，每 US$1 合格房費及指定房帳消費得 5 基本點數及會籍加成，並計合格晚數。Discoverist 以上有視房況套房升等、提早入住及最晚 14:00 退房，但不套用一般凱悅禮遇。飯店直訂、旅行顧問或 Hyatt Privé 不適用，不能同時累積 Venetian Rewards。",
+      "旅行顧問本人額外會籍房晚為獨立制度：須由合格 IATA 旅行社的顧問依條款於入住前提供有效 IATA／TIDS／CLIA 識別與顧問本人會員號碼，每 US$5,000 合格客戶房費累積 2 個顧問本人合格晚，按退房年度每年最多 60 晚。指定直訂管道及參與館限制適用；一般 GDS 不計，合格 Privé 另依條款。The Standard、StandardX、Bunkhouse 及指定 Legacy AMR 館的顧問訂房僅限指定中央管道，飯店直訂不適用該特殊顧問獎勵。不得補登或重複累積；此獎勵不取代客戶本人的會員累積。",
+      "2026/6/30 起 Explorist、Globalist、終身 Globalist 與符合資格的凱悅聯名卡主卡持有人可提早取得指定免房或點數加現金獎勵的預訂機會，未保證客房或固定提前天數；依官方公告。",
+      "官方 2026 年 5 月更新兌換表，8 個類別各具 5 個點數級距，並非即時浮動無固定級距。"
     ],
     "tiers": [
       {
@@ -563,11 +566,31 @@
       {
         "label": "拉斯維加斯威尼斯人合作細則",
         "url": "https://world.hyatt.com/content/gp/en/landing/the-venetian-resort.html"
+      },
+      {
+        "label": "會員及顧問合格預訂",
+        "url": "https://world.hyatt.com/content/gp/en/landing/travel-advisors.html"
+      },
+      {
+        "label": "旅行顧問本人會籍晚數條款",
+        "url": "https://world.hyatt.com/content/gp/en/landing/travel-advisor-terms.html"
+      },
+      {
+        "label": "Hyatt Privé 顧問指南（第 29 頁）",
+        "url": "https://assets.hyatt.com/content/dam/hyatt/hyattdam/documents/2018/02/09/0934/HYCOM-TAP-Prive-User-Guide.pdf#page=29"
+      },
+      {
+        "label": "獎勵房兌換表公告",
+        "url": "https://newsroom.hyatt.com/awardchartupdates"
+      },
+      {
+        "label": "會員制度異動",
+        "url": "https://www.hyatt.com/help/terms/world-of-hyatt-updates"
       }
     ],
     "featured": 0,
     "kind": "集團會員",
-    "checked": "2026-12-24",
+    "checked": "2027-01-01",
     "artwork": {
       "title": "仰望亞特蘭大的中庭",
       "story": "1967 年，第一家 Hyatt Regency 在亞特蘭大開幕。從挑高 22 層的中庭仰望，玻璃電梯穿過層層迴廊，視線一路延伸到天窗。",
@@ -575,8 +598,8 @@
         "https://world.hyatt.com/content/hyatt-about/en/hyatthistory.html"
       ]
     },
-    "booking": "合格付費房價或符合規定的免房住宿可累積會籍晚數。線上旅行社及傳統批發房價排除。Mr & Mrs Smith 合作館須走凱悅指定管道。",
-    "renewal": "每年按合格晚數或基本點數重新認定。獎勵住宿可以累積合格晚數，但兌換的房費不賺基本點數。終身環球客另計。連續 24 個月無合格活動，帳戶中的點數會失效。 2026 年達標者會籍有效至 2028 年 2 月底；合格房晚與點數原則上歸入退房年度。",
+    "booking": "合格付費房價、合格 GDS 及 Hyatt Privé 房價可依條款累積住客的點數和會籍晚數；規定的免房獎勵可計房晚，但兌換房費不累積基本點數；一般線上旅行社、傳統批發及套裝房價排除。非合格房價的合格附加消費另依會員條款。Mr & Mrs Smith 及威尼斯人等合作館須走指定管道。Privé 與會籍重疊禮遇擇較佳者，並非雙重給予。",
+    "renewal": "每年按合格晚數或基本點數重新認定。獎勵住宿可以累積合格晚數，但兌換的房費不賺基本點數。終身環球客另計。連續 24 個月無合格活動，帳戶中的點數會失效。 2027 年達標者會籍有效至 2029 年 2 月底；合格房晚與點數原則上歸入退房年度。",
     "changes": [
       "2027/1/1 起，首個里程碑改為 10 晚或 20,000 基本點數。之後每 10 晚一個里程碑，最高 150 晚。新制里程碑獎勵自發放日起有效 365 天。這裡的 20,000 點只適用里程碑，與 Discoverist 的 25,000 點門檻不同。 達 10、20、30、40 晚（或相應基本點數）時可選擇加計 1、2、2、5 個合格房晚。另有達美航空、飯店抵用額及其他獎勵，部分獎勵可按規則併用。",
       "2027/1/1 起，免費停車改列里程碑選項，首個門檻為 60 個合格晚或 100,000 基本點數，一張券可用於單次合格付費或獎勵住宿，最多 7 晚。2026 年底既有環球客的免房夜停車禮遇，保留至會籍到期或 2028/2/29，以較早者為準。以退房日判斷，Guest of Honor 使用免房獎勵的停車過渡期也到 2028/2/29。",
@@ -7098,5 +7121,98 @@
     "booking": "合格住宿及會員官網直訂房價可積點；第三方通路、合格款項及多房細則未公開確認。",
     "renewal": "基本 Silver 入會已確認；高階門檻、有效期與點數失效仍待正式條款。",
     "rooms": "公開會員頁未完整提供多房及同行賓客積點規則。"
+  },
+  {
+    "id": "onko-chishin",
+    "name": "Onko Chishin Destination Club",
+    "owner": "溫故知新",
+    "groups": [
+      "LHI-GRP-00107"
+    ],
+    "brands": [
+      "Onko Chishin"
+    ],
+    "aliases": [
+      "温故知新",
+      "溫故知新",
+      "Destination Club",
+      "Travel Points",
+      "瀨戶內青凪"
+    ],
+    "summary": "日本溫故知新住宿會員，累積 Travel Points 升級；積分不是可兌換住宿的點數。",
+    "period": "累積積分認定等級；年度高階保級另計",
+    "notes": [
+      "年滿 18 歲可免費入會。Travel Points 依累積額判定四級，不可轉讓或用來支付、折抵或兌換住宿；除會籍喪失外沒有一般點數效期。",
+      "合格直接預訂房費按 ¥1 得 1 點；其他網路平台及旅行社住宿房費按 30% 累積，外部住宿加交通套裝每筆 5,000 點，旅行社團體行程不計。參與館指定餐飲與店舖消費按 100% 累積；折抵、取消及其他計畫累積等排除依條款。",
+      "合格會員直訂房價各級通常提供 3% 折扣，maison owl 除外，Goto ray 有指定優惠。探索者以上有禮賓服務及館內商店 5% 折扣、視房況升等與晚退。Storyteller、Ambassador 的適用升等可及套房；年度分別有 ¥50,000、¥100,000 禮券及指定特別禮遇。",
+      "各館另有專屬體驗，例如瀨戶內青凪泳池私用一小時及氣泡酒、壹岐館私人溫泉；視各館與指定條件。官方未列一般保證免費早餐及酒廊待遇。",
+      "正式條款與公開權益頁對高階年度降級的正好 100 萬點門檻文字不一致；正式條款及個別條件須向營運方確認。"
+    ],
+    "tiers": [
+      {
+        "name": "Traveler",
+        "requirement": "免費加入；未滿 50 萬 Travel Points",
+        "earn": "直訂合格房費每 ¥1 得 1 Travel Point",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "",
+        "checkout": ""
+      },
+      {
+        "name": "Explorer",
+        "requirement": "50 萬 Travel Points",
+        "earn": "直訂合格房費每 ¥1 得 1 Travel Point",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "視房況，適用客房",
+        "checkout": "視房況"
+      },
+      {
+        "name": "Storyteller",
+        "requirement": "300 萬 Travel Points",
+        "earn": "直訂合格房費每 ¥1 得 1 Travel Point",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "視房況，含適用套房",
+        "checkout": "視房況"
+      },
+      {
+        "name": "Ambassador",
+        "requirement": "2,000 萬 Travel Points",
+        "earn": "直訂合格房費每 ¥1 得 1 Travel Point",
+        "breakfast": "",
+        "lounge": "",
+        "upgrade": "視房況，含適用套房",
+        "checkout": "視房況"
+      }
+    ],
+    "sources": [
+      {
+        "label": "會籍等級與官方權益表",
+        "url": "https://by-onko-chishin.com/destination-club"
+      },
+      {
+        "label": "正式會員條款",
+        "url": "https://by-onko-chishin.com/destination-club/terms-and-conditions"
+      },
+      {
+        "label": "會員制度推出公告",
+        "url": "https://by-onko-chishin.com/en/corporate/26907/page/45"
+      }
+    ],
+    "featured": 0,
+    "kind": "集團會員",
+    "checked": "2027-01-01",
+    "artwork": {
+      "title": "瀨戶內青凪的建築與水面",
+      "story": "集團早期旅宿瀨戶內 Retreat 青凪由安藤忠雄設計的原美術館轉為飯店。卡面以清水混凝土牆及池水的透視線條呈現此建築旅宿起點。",
+      "urls": [
+        "https://by-onko-chishin.com/company/history",
+        "https://by-onko-chishin.com/destination-club"
+      ]
+    },
+    "booking": "直訂官網、電話或前台的合格房價累積全額點數並適用會員旅宿禮遇；第三方按適用的折減方式累積，非等同直訂待遇。會員須為登記住宿代表。",
+    "renewal": "一般 Travel Points 累積不設期限；Storyteller、Ambassador 高階年度保級規定涉及 100 萬分門檻，正式條款為未超過 100 萬、宣傳頁為未滿 100 萬；正好門檻待確認。降級一階後於規定一年期間取得 100 萬分可恢復，依條款。",
+    "rooms": "積分歸實際登記的會員住宿代表；同一次消費不能重複計點。多房合併和同行禮遇依各館、實際訂單及正式條款。"
   }
 ]

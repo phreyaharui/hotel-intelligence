@@ -61,5 +61,16 @@
       "https://www.etgroup.com.tw/?p=19821"
     ],
     "hash": "efc871ea93a00b92dcea2da4059133feafc5eb2475a3470a3b90fee8db873db6"
+  },
+  "bf605e8dfc4ba053": {
+    "state": "issue",
+    "date": "2027-01-01",
+    "due": "2027-01-04",
+    "note": "1/25–26 雙人無可售房；1、2月日曆皆未可選入住。不代表售罄或延期。",
+    "sources": [
+      "https://www.marriott.com/en-us/hotels/tpesx-sheraton-new-taipei-xinzhuang/overview/",
+      "https://www.marriott.com/search/availabilityCalendar.mi?isRateCalendar=true&propertyCode=TPESX&isSearch=true"
+    ],
+    "hash": "aab0b307151d5772c9a499a8afec3d0af2af27b37ff0633a7c3a9a7b949720ca"
   }
 }

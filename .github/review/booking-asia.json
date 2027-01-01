@@ -491,5 +491,25 @@
       "https://www.ihg.com/intercontinental/hotels/us/en/pulau-pinang/penpa/hoteldetail"
     ],
     "hash": "234845ab0df00d2b1a76aa77cc0e3ab3120429b718bed67077c0279ec1ef29fa"
+  },
+  "7413bc58e3ebf371": {
+    "state": "issue",
+    "date": "2027-01-01",
+    "due": "2027-01-04",
+    "note": "未核實指定日期房價。",
+    "sources": [
+      "https://all.accor.com/hotel/C3R0/index.en.shtml"
+    ],
+    "hash": "3e255619016f74a9334e7e86cf1ccb0ac205887109b1165d380b3a8520ef6f66"
+  },
+  "3df3da0e9371b71a": {
+    "state": "issue",
+    "date": "2027-01-01",
+    "due": "2027-01-04",
+    "note": "未核實指定日期房價。",
+    "sources": [
+      "https://all.accor.com/hotel/C541/index.en.shtml"
+    ],
+    "hash": "d040d0d019b201ddda7a4b16260739946c289aef5575c8cfa3fca05daeeca198"
   }
 }

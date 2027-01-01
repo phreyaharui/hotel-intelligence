@@ -335,15 +335,12 @@
   },
   "de596c424865605c": {
     "state": "done",
-    "date": "2026-12-31",
-    "note": "已核對單館或品牌開幕公告與奢華定位；時程非確認營運日。",
+    "date": "2027-01-01",
+    "note": "萬豪元旦正式開幕公告；已存在單館，不重複計數。",
     "sources": [
-      "https://www.ritzcarlton.com/en/hotels/bjszn-the-ritz-carlton-beijing-north/overview/",
-      "https://www.prnasia.com/story/559514-1.shtml",
-      "https://www.marriott.com/offers/bonus-points-on-stay-off-267666/bjszn-the-ritz-carlton-beijing-north",
-      "https://xinwen.bjd.com.cn/content/s6b07038ae4b039a8e2f40aef.html"
+      "https://www.prnasia.com/story/562270-1.shtml"
     ],
-    "hash": "b5ec24e1a5223ad7f3db4c7dbf72321a5636bfbb368a6ba28f506a0c42581fc1"
+    "hash": "d98b686c6ad249557017481a7a143e524cde191383589c0f7d6e2dc2c69837d4"
   },
   "4530614fc91c50ed": {
     "state": "done",

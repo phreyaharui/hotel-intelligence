@@ -1004,5 +1004,30 @@
       "https://www.marriott.com/marriott-brands/portfolio/openings"
     ],
     "hash": "1f0417549ad7119ee902f434dbdacc43f215a1692ebd619fbf5912702a809685"
+  },
+  "7413bc58e3ebf371": {
+    "state": "issue",
+    "date": "2027-01-01",
+    "due": "2027-01-04",
+    "note": "官方五星館名錄、808客房及一月開幕預告確認；尚未確認正式開幕。",
+    "sources": [
+      "https://all.accor.com/hotel/C3R0/index.en.shtml",
+      "https://all.accor.com/a/en/destination/city/hotels-singapore-v5579/5-stars.html",
+      "https://www.gphl.com.sg/singapore"
+    ],
+    "hash": "ee7879052e946bc2f70819f85005c116ddff75b7facc6484fbca589b7c620296"
+  },
+  "3df3da0e9371b71a": {
+    "state": "issue",
+    "date": "2027-01-01",
+    "due": "2027-01-04",
+    "note": "官方五星單館名錄及197房，一月一日為預定開幕；實際營業未核實。",
+    "sources": [
+      "https://all.accor.com/hotel/C541/index.en.shtml",
+      "https://all.accor.com/a/en/destination/city/hotels-phuket-v7424/5-stars.html",
+      "https://www.boutiquecorporation.com/en/updates/press-room/183/boutique-corporation-advances-two-flagship-hospitality-projects-jw-marriott-hotel-bangkok-sukhumvit-24-nears-eia-submission-and-movenpick-resort-kamala-beach-phuket-targets-late-2026-opening",
+      "https://all.accor.com/hotel/C541/index.fr.shtml"
+    ],
+    "hash": "90129daae8e530d6020c4ce1ea60a777800ebb85c520b726a5575533610229c9"
   }
 }

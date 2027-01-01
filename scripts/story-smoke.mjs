@@ -19,12 +19,16 @@ for(const [name,engine,opts] of [
   await page.locator('#startPrompt').waitFor({state:'visible'});
   const updateLink=page.locator('.latest-update-link');
   const updateHref=await updateLink.getAttribute('href');
-  // The editorial release may point to a region or the updated brand guide.
+  // The editorial release may point to a region, updated brand guide or memberships.
   const updateUrl=new URL(updateHref,base);
   assert.equal(updateUrl.origin,new URL(base).origin);
   if(updateUrl.pathname===new URL('brands.html',base).pathname){
    await updateLink.click();
    await page.locator('.group-expand').first().waitFor({state:'visible'});
+   assert.equal(new URL(page.url()).pathname,updateUrl.pathname);
+  }else if(updateUrl.pathname===new URL('memberships.html',base).pathname){
+   await updateLink.click();
+   await page.locator('#list .pass').first().waitFor({state:'visible'});
    assert.equal(new URL(page.url()).pathname,updateUrl.pathname);
   }else{
    const region=updateUrl.searchParams.get('region');

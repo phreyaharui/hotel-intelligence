@@ -4198,5 +4198,107 @@
       "url": "https://mgallery.accor.com/en/hotels/C2K2.html",
       "action": "查看官方資訊"
     }
+  },
+  {
+    "row": [
+      "Mövenpick Singapore",
+      "新加坡",
+      "新加坡",
+      "Mövenpick",
+      "2027",
+      "1 月 · 808 間",
+      "https://all.accor.com/hotel/C3R0/index.en.shtml",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "雅高新加坡五星館名錄",
+        "https://all.accor.com/a/en/destination/city/hotels-singapore-v5579/5-stars.html"
+      ],
+      [
+        "營運集團飯店名錄",
+        "https://www.gphl.com.sg/singapore"
+      ]
+    ],
+    "progress": "雅高飯店頁預告 2027 年 1 月開幕；營運集團列 808 間客房，位於 15 Hoe Chiang Road。雅高將單館列入新加坡五星飯店清單。",
+    "risk": "五星為官方訂房目錄的單館定位，不等於獨立評鑑；相鄰 Mövenpick Living Singapore 為服務式公寓，不另納入。",
+    "checked": "2027-01-01",
+    "adminDivision1": "新加坡",
+    "searchAliases": [
+      "新加坡瑞享酒店",
+      "Movenpick Singapore",
+      "Hoe Chiang Road",
+      "C3R0"
+    ],
+    "scopeReview": {
+      "basis": "five-star",
+      "source": "https://all.accor.com/a/en/destination/city/hotels-singapore-v5579/5-stars.html",
+      "checked": "2027-01-01"
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2027-01-01",
+      "localName": "新加坡瑞享酒店",
+      "openingLabel": "預計開幕",
+      "note": "尚未核實指定日期實際房價及正式開幕日。",
+      "url": "https://all.accor.com/hotel/C3R0/index.en.shtml",
+      "action": "查看官方資訊"
+    },
+    "bookingStatus": "訂房狀態待確認"
+  },
+  {
+    "row": [
+      "Mövenpick Resort Phuket Kamala Beach",
+      "泰國",
+      "普吉島卡馬拉",
+      "Mövenpick",
+      "2027",
+      "1 月 1 日（預計） · 197 間",
+      "https://all.accor.com/hotel/C541/index.en.shtml",
+      ""
+    ],
+    "official": true,
+    "profile": "",
+    "links": [
+      [
+        "雅高普吉島五星館名錄",
+        "https://all.accor.com/a/en/destination/city/hotels-phuket-v7424/5-stars.html"
+      ],
+      [
+        "開發商原開幕目標",
+        "https://www.boutiquecorporation.com/en/updates/press-room/183/boutique-corporation-advances-two-flagship-hospitality-projects-jw-marriott-hotel-bangkok-sukhumvit-24-nears-eia-submission-and-movenpick-resort-kamala-beach-phuket-targets-late-2026-opening"
+      ],
+      [
+        "雅高法文單館五星定位",
+        "https://all.accor.com/hotel/C541/index.fr.shtml"
+      ]
+    ],
+    "progress": "雅高單館頁列 2027 年 1 月 1 日為開幕目標，設 197 間客房，位於 7 Moo 3, Kamala, Kathu（距卡馬拉海灘約 300 公尺）；業主較早公告曾預期 2026 年底。",
+    "risk": "雅高五星目錄及法文單館頁明列五星；業主將其定位為 upscale。未核實正式開幕或獨立五星評鑑。",
+    "checked": "2027-01-01",
+    "adminDivision1": "普吉府",
+    "searchAliases": [
+      "普吉島卡馬拉瑞享度假村",
+      "Movenpick Kamala Beach",
+      "C541",
+      "Kamala Beach"
+    ],
+    "scopeReview": {
+      "basis": "five-star",
+      "source": "https://all.accor.com/a/en/destination/city/hotels-phuket-v7424/5-stars.html",
+      "checked": "2027-01-01"
+    },
+    "booking": {
+      "status": "pending",
+      "checked": "2027-01-01",
+      "localName": "普吉島卡馬拉瑞享度假村",
+      "openingLabel": "預計開幕",
+      "note": "官網列明開幕預計日，不代表已正式迎賓；指定日期實際房價未核實。",
+      "url": "https://all.accor.com/hotel/C541/index.en.shtml",
+      "action": "查看官方資訊"
+    },
+    "bookingStatus": "訂房狀態待確認"
   }
 ]

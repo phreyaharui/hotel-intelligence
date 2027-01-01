@@ -351,5 +351,16 @@
       "https://www.themulia.com/bali?dest=bali"
     ],
     "hash": "73aee9b67ef8db4377e742f766d1646bf965cff1589727b29abb68a2ec70c87f"
+  },
+  "LHI-BRD-00452": {
+    "state": "done",
+    "date": "2027-01-01",
+    "note": "官方旅宿選擇分類，不推定獨立品牌或普遍五星。",
+    "sources": [
+      "https://by-onko-chishin.com/corporate/27077/page/40",
+      "https://by-onko-chishin.com/company",
+      "https://by-onko-chishin.com/company/history"
+    ],
+    "hash": "42ed8306f3f342fb87c9486e3937788d95c53e3cce36920b211d563b1103e3c9"
   }
 }

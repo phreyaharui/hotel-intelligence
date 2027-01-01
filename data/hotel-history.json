@@ -13807,7 +13807,7 @@
     ]
   },
   "Sheraton New Taipei Xinzhuang": {
-    "checked": "2026-12-30",
+    "checked": "2027-01-01",
     "events": [
       {
         "date": null,
@@ -13822,6 +13822,13 @@
         "summary": "萬豪開幕名單列 2027 年 1 月，官網公布 146 間。",
         "source": "https://www.marriott.com/en-us/destinations/china/taiwan/new-hotels.mi",
         "observed": "2026-12-30"
+      },
+      {
+        "date": null,
+        "type": "訂房查核",
+        "summary": "萬豪仍列 2027 年 1 月預計開幕；1、2 月一般房價日曆未顯示可選入住日期，不構成延期或售罄證據。",
+        "source": "https://www.marriott.com/search/availabilityCalendar.mi?isRateCalendar=true&propertyCode=TPESX&isSearch=true",
+        "observed": "2027-01-01"
       }
     ]
   },
@@ -14463,7 +14470,7 @@
     ]
   },
   "The Ritz-Carlton Beijing, North": {
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "events": [
       {
         "date": null,
@@ -14484,6 +14491,12 @@
         "summary": "2027 年 1 月 1–2 日雙人一房查得 Deluxe Room Park View 每晚 CNY 2,043 未稅、2,382 含稅費；不代表正式開幕日。",
         "source": "https://www.ritzcarlton.com/en/hotels/bjszn-the-ritz-carlton-beijing-north/overview/",
         "observed": "2026-12-31"
+      },
+      {
+        "date": "2027-01-01",
+        "type": "正式開幕",
+        "summary": "萬豪正式宣布 2027 年 1 月 1 日開幕，共 282 間客房及套房。",
+        "source": "https://www.prnasia.com/story/562270-1.shtml"
       }
     ]
   },
@@ -14641,6 +14654,41 @@
         "summary": "集團首頁仍列 2027 年，單館開賣通知登記，現行房數待重申。",
         "source": "https://ailaresorts.com/",
         "observed": "2026-12-31"
+      }
+    ]
+  },
+  "Karuizawa Retreat muro by Onko Chishin": {
+    "checked": "2027-01-01",
+    "events": [
+      {
+        "date": "2026-05-12",
+        "type": "開發及開幕目標",
+        "summary": "官方公布 17 個住宿單位的奢華飯店型公寓，預計 2027 年冬季。",
+        "source": "https://by-onko-chishin.com/pressrelease/30288"
+      }
+    ]
+  },
+  "Mövenpick Singapore": {
+    "checked": "2027-01-01",
+    "events": [
+      {
+        "date": null,
+        "type": "現行開幕目標",
+        "summary": "雅高單館頁列 2027 年 1 月，營運集團名錄列 808 間房。",
+        "source": "https://all.accor.com/hotel/C3R0/index.en.shtml",
+        "observed": "2027-01-01"
+      }
+    ]
+  },
+  "Mövenpick Resort Phuket Kamala Beach": {
+    "checked": "2027-01-01",
+    "events": [
+      {
+        "date": null,
+        "type": "現行開幕目標",
+        "summary": "雅高單館頁列 2027 年 1 月 1 日為預計開幕日，實際迎賓仍待核實。",
+        "source": "https://all.accor.com/hotel/C541/index.en.shtml",
+        "observed": "2027-01-01"
       }
     ]
   }

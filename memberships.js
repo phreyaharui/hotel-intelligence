@@ -62,6 +62,7 @@
   }
   // Original linework for the guide. There are no account or authentication fields.
   const editions={
+    'onko-chishin':['ONKO CHISHIN','DESTINATION CLUB','625e55','2c2d29','aonagi-concrete-pool',2],
     'maxx-royalty':['MAXX ROYAL','ROYALTY','536f4d','203627','belek-golf-course',2],
     'walkerhill-rewards':['WALKERHILL','R E W A R D S','774d39','30271b','kimchi-pottery',2],
     'peninsula-companion':['半島·臻伴','PERFECT COMPANION','375b50','162c24','peninsula-green-car',2],
@@ -812,6 +813,11 @@
         });palms(65,51);palms(160,59);
         fine('M48 180Q76 171 104 179M122 181Q153 172 177 180');star(111,16,5);break;
       }
+      case 'aonagi-concrete-pool': { // Aonagi: concrete planes and an infinity-pool perspective.
+        path('M25 26H196V154H25ZM25 89H196M95 26V154M146 26V89',2.1,1,dark);
+        path('M25 154L5 221H219L196 154M95 154L63 221M146 154L163 221',2.1);
+        fine('M22 183H204','M15 202H211','M25 166H196','M49 58H74M168 58H183','M49 120H74M168 120H183');break;
+      }
       case 'ribbon': { // An oblique gift box and structured silk bow.
         path('M27 93L108 57L188 91L108 133Z',2.2,1,dark);
         path('M27 93V180L108 222L188 180V91',2.2,1,dark);P('M108 133V222','M26 113L108 155L189 113','M71 113V201M145 114V201','M68 75L149 107M67 114L147 76');
@@ -849,6 +855,7 @@
     jadeite:['71a28a','315c49'],
   };
   const tierEditions={
+    "onko-chishin":{"Explorer":"bronze","Storyteller":"steel","Ambassador":"champagne"},
     "check-hotels":{"銀卡":"steel","金卡":"champagne","白金卡":"platinum","鑽石卡":"diamond"},
     "maxx-royalty":{"Silver":"steel","Gold":"champagne","Platinum":"platinum","Black":"obsidian"},
     "ayana-rewards":{"Silver":"steel","Gold":"champagne","Platinum":"platinum"},

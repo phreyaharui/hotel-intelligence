@@ -1,6 +1,6 @@
 {
-  "groups": 103,
-  "brands": 429,
+  "groups": 104,
+  "brands": 430,
   "groupChanges": [
     [
       "Aman Group",
@@ -61,7 +61,7 @@
   "brandCountryChanges": 135,
   "basis": {
     "independent": 77,
-    "group": 352
+    "group": 353
   },
   "rows": [
     {
@@ -5212,6 +5212,19 @@
       "debut": "ES",
       "evidence": "https://corporate.clubmed/terms-amp-conditions/",
       "addedOn": "2026-12-30"
+    },
+    {
+      "groupId": "LHI-GRP-00107",
+      "group": "Onko Chishin",
+      "brandId": "LHI-BRD-00452",
+      "brand": "Onko Chishin",
+      "previous": null,
+      "country": "JP",
+      "groupCountry": "JP",
+      "basis": "group",
+      "debut": "JP",
+      "evidence": "https://by-onko-chishin.com/company/history",
+      "addedOn": "2027-01-01"
     }
   ]
 }

@@ -768,16 +768,24 @@
       [
         "飯店開幕規劃報導",
         "https://travel.udn.com/travel/story/7934/9712414"
+      ],
+      [
+        "業主五星級開發定位",
+        "https://www.ycgroup.tw/upload/csr/2025ESG%200512.pdf#page=12"
+      ],
+      [
+        "萬豪訂房日曆",
+        "https://www.marriott.com/search/availabilityCalendar.mi?isRateCalendar=true&propertyCode=TPESX&isSearch=true"
       ]
     ],
-    "progress": "萬豪名單列 2027 年 1 月開幕，飯店官網公布 146 間客房與套房、餐廳及泳池；先前報導目標 2026 年第 4 季。",
-    "risk": "五星為該館開發定位報導，非觀光署已取得五星評鑑證明。官方房價及正式開幕日待確認。",
-    "checked": "2026-12-30",
+    "progress": "2027 年 1 月 1 日萬豪官方名錄仍列 Opening Soon Jan 2027，飯店官網公布 146 間客房及套房、餐廳及泳池；早期報導曾預計 2026 年第 4 季，正式開幕日仍待確認。",
+    "risk": "喜來登為萬豪 Premium 高端品牌，非 Luxury 奢華品牌；本館僅因業主明示五星級開發定位而列入，尚未確認取得觀光署五星評鑑。訂房日曆目前未查到房價，不代表已售罄或延期。",
+    "checked": "2027-01-01",
     "adminDivision1": "新北市",
     "scopeReview": {
       "basis": "five-star",
-      "source": "https://travel.udn.com/travel/story/7934/9712414",
-      "checked": "2026-12-30"
+      "source": "https://www.ycgroup.tw/upload/csr/2025ESG%200512.pdf#page=12",
+      "checked": "2027-01-01"
     },
     "searchAliases": [
       "新北炎洲喜來登酒店",
@@ -787,9 +795,9 @@
     "bookingStatus": "訂房狀態待確認",
     "booking": {
       "status": "pending",
-      "checked": "2026-12-30",
+      "checked": "2027-01-01",
       "openingLabel": "預計開幕",
-      "note": "尚無已核實的指定日期、房型及房價；開賣日期待確認。",
+      "note": "1 月 1 日查詢官網 1 月 25–26 日、1 房 2 成人一般最低房價，回覆無可用客房；同一條件的 1、2 月日曆各日均不可選入住。未核實任何指定日期房價，不代表售罄、停止營業或延期；開賣日仍待確認。",
       "url": "https://www.marriott.com/en-us/hotels/tpesx-sheraton-new-taipei-xinzhuang/overview/",
       "action": "查看官方資訊"
     }

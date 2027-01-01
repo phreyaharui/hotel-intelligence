@@ -20268,6 +20268,100 @@
         "checked": "2026-12-31",
         "note": "Club Med 公司公開資料也確認巴黎為主要總部，保留各區域辦公室但不以股東所在地歸類。"
       }
+    },
+    {
+      "id": "LHI-GRP-00107",
+      "name": "Onko Chishin",
+      "zh": "溫故知新",
+      "country": "日本",
+      "countryCode": "JP",
+      "countryNote": "2011 年松山知樹於日本創業，2015 年啟動瀨戶內 Retreat 青凪的旅宿營運。日本為企業歷史源流，非以現行所在地推定。",
+      "countrySource": "https://by-onko-chishin.com/company/history",
+      "description": "松山知樹於 2011 年創業，由旅宿及度假設施營運發展。2015 年，日本愛媛縣由安藤忠雄設計的原美術館成為瀨戶內 Retreat 青凪，開啟集團的旅宿營運；後陸續拓展各地，以地方文化和建築體驗創造旅行目的。官方以 RETREAT、CRAFT、GATEWAY 等旅宿選擇呈現不同體驗，2025 年推出獨立住宿會員制度 Destination Club。",
+      "source": "https://by-onko-chishin.com/company",
+      "heritageSource": "https://by-onko-chishin.com/company/history",
+      "aliases": [
+        "温故知新",
+        "溫故知新",
+        "by Onko Chishin"
+      ],
+      "brands": [
+        {
+          "id": "LHI-BRD-00452",
+          "name": "Onko Chishin",
+          "tier": "特色高端旅宿營運",
+          "category": "premium",
+          "originalSegment": "Destination hotels / selected properties",
+          "description": "溫故知新以旅宿作為旅遊目的地，結合當地建築、自然、料理及文化。官方旅宿選擇分為重視休憩的 RETREAT、呈現地方工藝或特色的 CRAFT、作為探索地域據點的 GATEWAY。這些是旅宿選擇分類，並非每個分類都是獨立連鎖品牌；各館規模與服務不盡相同，不能一律視為五星或奢華。",
+          "source": "https://by-onko-chishin.com/corporate/27077/page/40",
+          "aliases": [
+            "温故知新",
+            "溫故知新",
+            "by Onko Chishin",
+            "ONKO CHISHIN"
+          ],
+          "countryCode": "JP",
+          "country": "日本",
+          "marketPosition": "Premium",
+          "accommodationType": "特色度假飯店、精品旅宿及地方體驗據點",
+          "chainScale": null,
+          "chainScaleSource": null,
+          "chainScaleAsOf": null,
+          "chainScaleScope": null,
+          "positioningSource": "https://by-onko-chishin.com/corporate/27077/page/40",
+          "positioningSupportingSources": [
+            "https://by-onko-chishin.com/company",
+            "https://by-onko-chishin.com/corporate/27077/page/40",
+            "https://by-onko-chishin.com/pressrelease/30288"
+          ],
+          "categorySource": "https://by-onko-chishin.com/corporate/27077/page/40",
+          "categoryCheckedAt": "2027-01-01",
+          "categoryBasis": "官方依旅宿體驗分類，本站編輯歸類特色高端旅宿；單館奢華資格獨立判斷。",
+          "editorialMarketTier": "Upscale",
+          "editorialMarketEvidence": "官方特色旅宿定位，非統一 STR 級距",
+          "officialSegmentSource": "https://by-onko-chishin.com/corporate/27077/page/40",
+          "officialSegmentCheckedAt": "2027-01-01",
+          "officialDevelopmentSegment": "Destination hotels / selected properties",
+          "officialDevelopmentSegmentSource": "https://by-onko-chishin.com/corporate/27077/page/40",
+          "officialStarPositioning": "未統一公布星級",
+          "positioningNote": "RETREAT、CRAFT、GATEWAY 為選擇分類，非全部單館具奢華資格。",
+          "debutCode": "JP",
+          "debutCountry": "日本",
+          "heritageSource": "https://by-onko-chishin.com/company/history",
+          "countryBasis": "group",
+          "countrySource": "https://by-onko-chishin.com/company/history",
+          "countryNote": "沿用日本集團歷史起源；首間營運旅宿位於日本。"
+        }
+      ],
+      "history": [
+        {
+          "year": 2011,
+          "type": "founding",
+          "description": "松山知樹創業。",
+          "source": "https://by-onko-chishin.com/company/history"
+        },
+        {
+          "year": 2015,
+          "type": "expansion",
+          "description": "啟動瀨戶內 Retreat 青凪飯店營運。",
+          "source": "https://by-onko-chishin.com/company/history"
+        },
+        {
+          "year": 2025,
+          "type": "brand_launch",
+          "description": "推出 Destination Club 會員制度，依積分升等並提供直訂禮遇。",
+          "source": "https://by-onko-chishin.com/en/corporate/26907/page/45"
+        }
+      ],
+      "headquarters": {
+        "status": "confirmed",
+        "countryCode": "JP",
+        "country": "日本",
+        "city": "東京",
+        "source": "https://by-onko-chishin.com/company",
+        "checked": "2027-01-01",
+        "note": "公司官方事業所列東京都新宿區。"
+      }
     }
   ],
   "alliances": [
@@ -20347,6 +20441,6 @@
       "country": "創立國家待確認"
     }
   ],
-  "heritageUpdated": "2026-12-31",
-  "countryUpdated": "2026-12-31"
+  "heritageUpdated": "2027-01-01",
+  "countryUpdated": "2027-01-01"
 }

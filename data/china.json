@@ -1149,13 +1149,17 @@
       "北京朝陽區",
       "Ritz-Carlton",
       "2027",
-      "1 月 · 282 間",
+      "1 月 1 日正式開幕 · 282 間",
       "https://www.ritzcarlton.com/en/hotels/bjszn-the-ritz-carlton-beijing-north/overview/",
       ""
     ],
     "official": true,
     "profile": "",
     "links": [
+      [
+        "萬豪正式開幕公告",
+        "https://www.prnasia.com/story/562270-1.shtml"
+      ],
       [
         "萬豪開幕清單",
         "https://www.prnasia.com/story/559514-1.shtml"
@@ -1169,9 +1173,9 @@
         "https://xinwen.bjd.com.cn/content/s6b07038ae4b039a8e2f40aef.html"
       ]
     ],
-    "progress": "萬豪 2026 年 12 月 7 日開幕清單列 2027 年 1 月。單館官網列 254 間客房、28 間套房，位於北京奧林匹克公園附近、國家會議中心二期。12 月 31 日官網開幕專案列 1 月 1 日起，並查得元旦實際房價；正式營業日仍待確認。",
+    "progress": "萬豪 2027 年 1 月 1 日正式公告北京北辰麗思卡爾頓酒店開幕，設 254 間客房及 28 間套房，位於北京奧林匹克公園附近、國家會議中心二期。前一日官方訂房已查得元旦房價；實際開幕由本日公告另行確認。",
     "risk": "",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "adminDivision1": "北京市",
     "searchAliases": [
       "北京北辰麗思卡爾頓酒店",
@@ -1187,7 +1191,7 @@
       "status": "open",
       "checked": "2026-12-31",
       "localName": "北京北辰麗思卡爾頓酒店",
-      "openingLabel": "預計開幕",
+      "openingLabel": "正式開幕",
       "note": "12 月 31 日查詢萬豪官網 2027 年 1 月 1–2 日，1 房 2 成人：Deluxe Room（1 King，Park view）每晚 CNY 2,043 未稅費、CNY 2,382 含稅及所有費用；Club Executive Suite 亦顯示 CNY 4,605 含稅費。房價會變動，指定日期可售不等於確認首日營業。",
       "url": "https://www.ritzcarlton.com/en/hotels/bjszn-the-ritz-carlton-beijing-north/overview/",
       "action": "查詢客房與房價",

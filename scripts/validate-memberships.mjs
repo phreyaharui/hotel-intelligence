@@ -125,3 +125,12 @@ for (const name of ['index.html','brands.html','memberships.html']) {
   assert(nav.includes('brands.html') && (nav.includes('index.html')||nav.includes('./?v=')),name);
 }
 console.log({plans:plans.length,designs:designs.size,tiers,linkedGroups:uniqueGroups.size,references});
+
+const onko=plans.find(p=>p.id==='onko-chishin');
+assert.deepEqual(onko.tiers.map(t=>t.name),['Traveler','Explorer','Storyteller','Ambassador']);
+assert(onko.tiers[1].requirement.includes('50 萬')&&onko.tiers[2].requirement.includes('300 萬')&&onko.tiers[3].requirement.includes('2,000 萬'));
+assert(onko.tiers.every(t=>!t.breakfast&&!t.lounge));
+assert(onko.renewal.includes('正好門檻待確認')&&onko.booking.includes('第三方'));
+const hyattJan1=plans.find(p=>p.id==='hyatt');
+assert(hyattJan1.notes.some(n=>n.includes('2027 年首個里程碑')&&n.includes('20,000')));
+assert(hyattJan1.notes.some(n=>n.includes('顧問本人')&&n.includes('最多 60 晚')&&n.includes('不取代客戶本人的會員累積')));
