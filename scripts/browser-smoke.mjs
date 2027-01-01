@@ -955,7 +955,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    const closePlan=async()=>{await loyalty.locator('#loyaltyDialogClose').click();await loyalty.waitFor({state:'hidden'});};
    assert(!await loyalty.isVisible());
    assert.equal(await page.locator('#list.gallery .pass svg').count(),plans.length);
-   for(const [id,pattern] of [['bonvoy',/12 歲.*2 名/],['hyatt',/2 成人＋2 兒童/],['lotte',/13 歲/],['centara-the1',/未滿 6 歲/],['one-harmony',/同床/]]){
+   for(const [id,pattern] of [['bonvoy',/12 歲.*2 名/],['hyatt',/2 成人＋2 兒童/],['lotte',/13 歲/],['centara-the1',/未滿 6 歲/],['one-harmony',/同床/],['emaar',/未滿 6 歲/],['melia-rewards',/第二房/],['shilla',/13 歲/],['fans',/Silk/],['jr-hotel',/大阪格蘭比亞/]]){
      await openPlan(page.locator('#list #'+id));
      const family=loyalty.locator('.family-terms');
      assert.match(await family.innerText(),pattern,id+' family rights');
