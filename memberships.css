@@ -409,3 +409,7 @@ footer{line-height:1.7}
 }
 
 .family-lounge-note{margin:0;padding:9px 12px;background:#f8faf5;color:var(--muted);font-size:13px;line-height:1.6;border-top:1px solid #e0e5db;overflow-wrap:anywhere}
+
+/* Short, separate sentences in the optional detailed rules. */
+.family-detail-text p{margin:0 0 .45em;line-height:1.65}
+.family-detail-text p:last-child{margin-bottom:0}

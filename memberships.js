@@ -50,7 +50,7 @@
   function familyTable(title,rows,labels,kind) {
     const details=box('details','family-fold family-'+kind);
     const summary=box('summary','family-summary');
-    summary.append(box('strong',null,title),box('span','family-summary-hint','查看條件'),box('span','family-toggle'));
+    summary.append(box('strong',null,title),box('span','family-summary-hint','查看規定'),box('span','family-toggle'));
     summary.lastChild.setAttribute('aria-hidden','true');
     const table=box('table','family-table');
     table.setAttribute('aria-label',title);
@@ -83,17 +83,19 @@
       return section;
     }
     section.append(
-      familyTable('兒童早餐與收費',data.breakfastRows||[['公開會籍','未公布','待確認','依館別','詳見完整規則']],['適用卡別／權益','兒童年齡','免費名額／權益','是否額外付費','適用條件'],'breakfast'),
-      familyTable('行政酒廊與攜伴',data.loungeRows||[['公開會籍','未公布','待確認','依館別','詳見完整規則']],['適用卡別／權益','兒童年齡／時段','免費同行名額','是否額外付費','適用條件'],'lounge')
+      familyTable('兒童早餐與收費',data.breakfastRows||[['公開會籍','未公布','待確認','依館別','詳見完整規則']],['適用會籍','兒童年齡','早餐名額','費用','使用條件'],'breakfast'),
+      familyTable('行政酒廊與攜伴',data.loungeRows||[['公開會籍','未公布','待確認','依館別','詳見完整規則']],['適用會籍','兒童年齡','免費攜伴','費用','使用條件'],'lounge')
     );
     const evidence=box('details','family-evidence');
-    evidence.append(box('summary',null,'完整規則與官方來源'));
+    evidence.append(box('summary',null,'詳細說明與官方來源'));
     const facts=box('dl','conditions');
     for(const [key,label] of Object.entries({breakfast:'兒童早餐',lounge:'酒廊攜伴',age:'年齡與館別限制'})){
-      facts.append(box('dt',null,label),box('dd',null,data[key]));
+      const dd=box('dd','family-detail-text');
+      for(const sentence of data[key].match(/[^。]+。?|。/g)||[data[key]]){if(sentence.trim())dd.append(box('p',null,sentence.trim()));}
+      facts.append(box('dt',null,label),dd);
     }
     evidence.append(facts,reference({checked:data.checked,sources:data.sources}));
-    section.append(evidence,box('p','family-pending','「未公布」不等於免費或禁止；兒童早餐與酒廊資格分開計算。'));
+    section.append(evidence,box('p','family-pending','「未公布」表示官方沒有公開統一規定，不代表免費或禁止。早餐與酒廊權益分開計算。'));
     return section;
   }
   function changes(p) {
