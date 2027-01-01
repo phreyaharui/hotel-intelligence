@@ -582,5 +582,736 @@
         "url": "https://www.omnihotels.com/media-center/recent-news/2026/05/14/16/19/omni-hotels-resorts-announces-new-and-returning-summer-favorites-and-exclusive-offers"
       }
     ]
+  },
+  {
+    "id": "new-otani",
+    "checked": "2027-01-01",
+    "breakfast": "指定館會員早餐折扣可延伸家人及同房同行者；新潟 The Italia-Ken 合格會員價可享同住家人早餐，但免費同床兒童排除。東京 EXECUTIVE HOUSE ZEN 是房型產品；4–12歲同床兒童加價 ¥9,000（會員¥6,000），3歲以下免費，含 ZEN Lounge 餐飲。",
+    "lounge": "New Otani Club Lounge 指定館對會員免費，可邀最多 2 名非會員同行，部分館僅限住店會員或有限時段。ZEN Lounge 是另一房型酒廊，不能和 NOC Lounge 混淆。",
+    "age": "NOC Lounge 官方請勿攜未滿 12 歲兒童；東京 ZEN Lounge 未滿 15 歲於 17:30 後請勿進入。",
+    "sources": [
+      {
+        "label": "會員住宿禮遇",
+        "url": "https://www.newotani.co.jp/en/group/noc/privilege/stay/"
+      },
+      {
+        "label": "NOC Lounge 年齡及訪客",
+        "url": "https://www.newotani.co.jp/en/group/noc/privilege/lounge/"
+      },
+      {
+        "label": "東京 ZEN 兒童及酒廊規則",
+        "url": "https://www.newotani.co.jp/en/tokyo/stay/exe/info/for-children/"
+      }
+    ]
+  },
+  {
+    "id": "with-banyan",
+    "checked": "2027-01-01",
+    "breakfast": "Wanderer 至 Luminary 公開禮遇表未列額外兒童免費早餐；房價、館別及度假村專案另計。",
+    "lounge": "官方禮遇表未列行政酒廊會籍權益。",
+    "age": "沒有統一兒童年齡及酒廊攜伴名額；依各館。",
+    "sources": [
+      {
+        "label": "withBanyan 四級會員禮遇",
+        "url": "https://www.withbanyan.com/member-benefits"
+      },
+      {
+        "label": "會員條款",
+        "url": "https://www.withbanyan.com/terms-conditions"
+      }
+    ]
+  },
+  {
+    "id": "rocco-forte-friends",
+    "checked": "2027-01-01",
+    "breakfast": "Friends 常態禮遇餐飲折扣 15% 明文排除早餐。未列免費兒童早餐；Forte Family、指定住房方案、其他豪華旅遊通路另有條款且不可自動疊加。",
+    "lounge": "公開 Friends 計畫未列固定行政酒廊。",
+    "age": "無全計畫酒廊兒童或攜伴規定；依館別。",
+    "sources": [
+      {
+        "label": "Rocco Forte Friends 禮遇說明",
+        "url": "https://www.roccofortehotels.com/the-finer-details/rocco-forte-friends-benefits-how-it-works/"
+      },
+      {
+        "label": "計畫條款",
+        "url": "https://www.roccofortehotels.com/the-finer-details/rocco-forte-friends-terms-conditions/"
+      }
+    ]
+  },
+  {
+    "id": "como-club",
+    "checked": "2027-01-01",
+    "breakfast": "C4 起指定 COMO 飯店雙人免費早餐，需本人登記入住合格房價。未見額外兒童早餐名額或統一兒童年齡。",
+    "lounge": "公開飯店禮遇未列通用行政酒廊；COMO 生活品牌會員 Club Floor 等不同於酒店酒廊。",
+    "age": "依館別、房型及設施。",
+    "sources": [
+      {
+        "label": "COMO Club C4 全球條款",
+        "url": "https://www.comoclub.com/web-terms-and-conditions/ww/C4"
+      },
+      {
+        "label": "COMO Club C4 新加坡條款",
+        "url": "https://www.comoclub.com/web-terms-and-conditions/sg/C4"
+      }
+    ]
+  },
+  {
+    "id": "ayana-rewards",
+    "checked": "2027-01-01",
+    "breakfast": "Platinum 合格通路訂不含早餐房價，會員本人＋1 名同行者（成人或兒童均可）一次早餐，須出示飯店券。AYANA Bali、AYANA Komodo Waecicu Beach 排除；住宅及連住30晚以上不適用住宿禮遇。非每日或額外兩名孩子。",
+    "lounge": "公開會員等級表沒有固定行政酒廊權益；各館 Club 房另計。",
+    "age": "無集團統一酒廊最低年齡或同行名額。",
+    "sources": [
+      {
+        "label": "AYANA 會員條款 §4.2",
+        "url": "https://www.ayana.com/rewards/terms-and-conditions/"
+      },
+      {
+        "label": "AYANA 會員權益",
+        "url": "https://www.ayana.com/rewards/member-benefits/"
+      }
+    ]
+  },
+  {
+    "id": "imperial",
+    "checked": "2027-01-01",
+    "breakfast": "Imperial Club International 公開會員權益未列免費兒童早餐；10% 餐飲折扣、房價方案另計。",
+    "lounge": "東京本館 14–16 樓 Imperial Floors 入住之 Imperial Club International 會員享 Imperial Club Lounge（09:00–17:00），大阪無此禮遇；The Club Room 為另一付費訪客服務。",
+    "age": "未公布酒廊兒童最低年齡及免費攜伴；會員申請20歲以上不代表酒廊年齡。",
+    "sources": [
+      {
+        "label": "帝國飯店 Imperial Club International",
+        "url": "https://www.imperialhotel.co.jp/en/iclub"
+      }
+    ]
+  },
+  {
+    "id": "palace",
+    "checked": "2027-01-01",
+    "breakfast": "The Palace Club 主要提供點數及折抵；公開規約未列額外免費兒童早餐。",
+    "lounge": "未見會員共通行政酒廊資格，東京 Palace Hotel 的 Club 房型及 Zentis 個別待遇另計。",
+    "age": "各房型和館別規則為準；入會18歲不作酒廊最低年齡。",
+    "sources": [
+      {
+        "label": "THE PALACE CLUB 官方規約",
+        "url": "https://www.palacehotel.co.jp/thepalaceclub/"
+      }
+    ]
+  },
+  {
+    "id": "lux-private",
+    "checked": "2027-01-01",
+    "breakfast": "公開 Private Club 條款未列通用兒童免費早餐；模里西斯指定館內餐飲／SPA 額外費用折扣可及兒童或青少年自己的房，須訂房與券明示，非保證贈早餐。",
+    "lounge": "未見通用會員行政酒廊權益。",
+    "age": "各館房型、用餐方案及年齡條款不同。",
+    "sources": [
+      {
+        "label": "LUX* Private Club 條款及附錄 Article 9",
+        "url": "https://www.luxresorts.com/en/membership-terms-conditions"
+      },
+      {
+        "label": "會員優惠",
+        "url": "https://www.luxresorts.com/en/membership-program"
+      }
+    ]
+  },
+  {
+    "id": "explorer",
+    "checked": "2027-01-01",
+    "breakfast": "ALL Accor+ Explorer 的 Stay Plus 免房晚為純住房不含早餐。亞太與阿聯酋指定餐廳成人標準菜單餐費7折（通常自助早餐適用）；兒童菜單不折扣，若點成人標準菜單可適用。無固定免費兒童早餐；個別含早方案及 ALL 菁英等級權益獨立。",
+    "lounge": "Explorer 直接附 ALL Gold，不因此獲行政酒廊；Platinum以上依ALL原有館別與房間規則。",
+    "age": "Explorer無獨立酒廊兒童年齡或攜伴名額。",
+    "sources": [
+      {
+        "label": "Explorer 會員資格",
+        "url": "https://www.accorplus.com/explorer-membership/"
+      },
+      {
+        "label": "餐飲與早餐自助餐",
+        "url": "https://www.accorplus.com/restaurant-benefits/"
+      },
+      {
+        "label": "兒童餐折扣 FAQ",
+        "url": "https://help.accorplus.com/hc/en-au/articles/48417311524121-Would-the-ALL-Accor-Explorer-dining-discount-be-applicable-for-children"
+      }
+    ]
+  },
+  {
+    "id": "h-rewards",
+    "checked": "2027-01-01",
+    "breakfast": "Platinum 每個合格房晚單人或雙人入住最多兩份早餐；房價已含早餐不另贈。官方不同版本條款的適用參與館範圍有差異，需以訂房時實際參與品牌及現行條款為準；未承諾額外兒童名額。Gold以上10%餐飲折扣明文排除早餐。",
+    "lounge": "一般會籍無固定行政酒廊權益。",
+    "age": "未見統一酒廊兒童或同行名額。",
+    "sources": [
+      {
+        "label": "H Rewards 項目與等級",
+        "url": "https://hrewards.com/en/loyalty"
+      },
+      {
+        "label": "H Rewards 條款 §4.2.3",
+        "url": "https://hrewards.com/en/legal/terms-of-participation"
+      }
+    ]
+  },
+  {
+    "id": "brochner-a-list",
+    "checked": "2027-01-01",
+    "breakfast": "A-LIST會員自身早餐已含或另購時，每日可帶1位同行者免費早餐；年度贈住宿方案會員＋最多3名同行者含早餐（依房量及可用性）。未另定兒童年齡或名額。",
+    "lounge": "無通用行政酒廊；17:00–18:00 Wine Hour 可帶最多4名同行者，是飯店酒吧禮遇而非酒廊權。",
+    "age": "未公布酒廊年齡；AIRE體驗滿18歲與酒廊無關。",
+    "sources": [
+      {
+        "label": "Brøchner THE A-LIST 會員條款",
+        "url": "https://brochner-hotels.com/terms-conditions-loyalty-programs"
+      },
+      {
+        "label": "THE A-LIST 會員介紹",
+        "url": "https://brochner-hotels.com/the-a-list"
+      }
+    ]
+  },
+  {
+    "id": "amazzing-club",
+    "checked": "2027-01-01",
+    "breakfast": "現行滿意客計畫公開會員禮遇未列通用免費兒童早餐，會員房價及餐飲優惠依方案；兒童需依個別館含早餐／兒童收費條款。",
+    "lounge": "公開會籍禮遇未列固定行政酒廊權益。",
+    "age": "未公布通用酒廊年齡與攜伴名額。",
+    "sources": [
+      {
+        "label": "國泰滿意客會籍禮遇",
+        "url": "https://amazzingclub.cathayhotel.com.tw/member-benefits?lang=tcn"
+      },
+      {
+        "label": "會員規則",
+        "url": "https://amazzingclub.cathayhotel.com.tw/terms-of-member"
+      }
+    ]
+  },
+  {
+    "id": "fullon",
+    "checked": "2027-01-01",
+    "breakfast": "2027 福容家各級會員禮遇未列免費兒童早餐；住房折扣明文不適用加人與加床收費。嘉義福容voco不適用福容家住房禮遇，另依 IHG 及館別。",
+    "lounge": "2027 公開會員禮遇未列統一行政酒廊；館別及房價另計。",
+    "age": "無會員通用酒廊年齡與同行政策；SPA 16歲門檻非酒廊。",
+    "sources": [
+      {
+        "label": "2027 福容家會員禮遇",
+        "url": "https://www.fullon-hotels.com.tw/tw/news-detail/3517/"
+      }
+    ]
+  },
+  {
+    "id": "check-hotels",
+    "checked": "2027-01-01",
+    "breakfast": "雀客會員普卡到鑽石公開等級表為房價、點數回饋及延遲退房券等；未列固定兒童免費早餐，依各館房價與入住條款。",
+    "lounge": "未列通用會員行政酒廊。",
+    "age": "無共同酒廊兒童資格或攜伴名額。",
+    "sources": [
+      {
+        "label": "雀客會員權益表",
+        "url": "https://www.checkhotels.com/zh_tw/menber-benefits/"
+      },
+      {
+        "label": "會員服務條款",
+        "url": "https://www.checkhotels.com/zh_tw/terms-of-service/"
+      }
+    ]
+  },
+  {
+    "id": "wyndham-rewards",
+    "checked": "2027-01-01",
+    "breakfast": "亞太區 Elite Welcome 參與館：鑽石會員每次合格入住可選最多兩份免費早餐或500點，非每日；本人可獨享或與同房登記住客分享。額外住客、客房送餐、原房價已含早餐均無額外禮遇。限官網／App／官方微信／現場合格訂房；OTA及點數免費晚排除。",
+    "lounge": "全球會籍表及亞太 Elite Welcome 未列固定行政酒廊。",
+    "age": "早餐同行者未另列兒童年齡，但總數仍限每次入住兩份；不代表增加兒童免費名額。各館酒廊限制另確認。",
+    "sources": [
+      {
+        "label": "亞太精英會員歡迎禮",
+        "url": "https://www.wyndhamhotels.com/zh-cn/hotel-deals/Elite-Welcome"
+      },
+      {
+        "label": "Elite Welcome 條款 §2、4.2、5.3、6",
+        "url": "https://www.wyndhamhotels.com/legal/wyndham-rewards-elite-welcome-program-terms-and-conditions"
+      },
+      {
+        "label": "全球會籍表",
+        "url": "https://www.wyndhamhotels.com/wyndham-rewards/member-levels"
+      }
+    ]
+  },
+  {
+    "id": "worldhotels-rewards",
+    "checked": "2027-01-01",
+    "breakfast": "官方公布2027/1/5起與 Best Western Rewards 合併、採 Bronze／Silver／Gold，新會籍表未列統一免費早餐。舊制義大利指定 Smart Rewards 住宿方案曾列 Gold 至 Diamond Select 免費早餐，非全世界亦非額外兒童早餐；新制開始後應重新確認房價。",
+    "lounge": "新制會員禮遇表未列固定行政酒廊。",
+    "age": "新舊制公開資料未列統一兒童額外早餐、酒廊年齡或攜伴；以實際館別/方案為準。",
+    "sources": [
+      {
+        "label": "新制生效公告",
+        "url": "https://www.worldhotels.com/ja-jp/about/press/releases/2026/new-worldhotels-rewards-program"
+      },
+      {
+        "label": "新制會員禮遇",
+        "url": "https://www.worldhotels.com/en-us/rewards/benefits"
+      },
+      {
+        "label": "義大利會員住房方案",
+        "url": "https://www.worldhotels.com/content/luxury-hotels/en_US/offers/smart-rewards.html"
+      }
+    ]
+  },
+  {
+    "id": "mission",
+    "checked": "2027-01-01",
+    "breakfast": "現行 Mission 會員主要享會員價、特別優惠與體驗，未承諾全館免費兒童早餐。東京「Breakfast on Us」為指定會員房價含每日餐廳早餐，視空房並排除送餐及合併優惠；Brooklyn Bridge 同名方案為每次入住最高 US$50 餐飲額度，非全館每日免費早餐。",
+    "lounge": "現行會員禮遇未列固定行政酒廊。",
+    "age": "公開計畫未列兒童額外免費早餐或酒廊入場/攜伴；按實際房價與館別條款。",
+    "sources": [
+      {
+        "label": "現行會員及權益",
+        "url": "https://www.1hotels.com/member"
+      },
+      {
+        "label": "會員條款（2025/7/1起）",
+        "url": "https://www.1hotels.com/mission/terms-conditions"
+      },
+      {
+        "label": "東京早餐住房專案",
+        "url": "https://www.1hotels.com/tokyo/offers/breakfast-on-us-for-mission-members"
+      },
+      {
+        "label": "Brooklyn Bridge 早餐額度方案",
+        "url": "https://www.1hotels.com/index.php/brooklyn-bridge/offers/breakfast-on-us-for-mission-members"
+      }
+    ]
+  },
+  {
+    "id": "peninsula-companion",
+    "checked": "2027-01-01",
+    "breakfast": "北京、上海、香港三館的半島臻伴悅享臻友，經微信小程序直接預訂可享早餐；官網FAQ未列早餐含幾人、兒童年齡或額外名額，需以小程序及館別條款確認，並非全球半島通例。",
+    "lounge": "公開臻伴FAQ未列行政酒廊會員固定權益。",
+    "age": "未公布統一兒童額外早餐或酒廊年齡、攜伴。",
+    "sources": [
+      {
+        "label": "臻伴中文FAQ第4、7、10、15題",
+        "url": "https://www.peninsula.com/zh/global-pages/china-crm-programme/faq"
+      },
+      {
+        "label": "臻伴服務介紹",
+        "url": "https://www.peninsula.com/en/global-pages/china-crm-programme"
+      }
+    ]
+  },
+  {
+    "id": "humble-life",
+    "checked": "2027-01-01",
+    "breakfast": "寒舍生活App 常客回饋計畫提供點數及各級活動票券，公開App介紹未列一致的額外免費兒童早餐；2026專案到期，不將舊年度票券當2027常態。喜來登與艾美的萬豪禮遇另依 Bonvoy。",
+    "lounge": "礁溪寒沐 MU TOP 是限定住房專案／房型酒廊，不是寒舍生活所有會員自動免費進入；指定合格房客可依館別規定另購，成人NT$1,200、兒童NT$600。",
+    "age": "MU TOP 公開頁列兒童收費未列年齡界線；威士忌品酩體驗限18歲以上，不能當作整館酒廊最低年齡。",
+    "sources": [
+      {
+        "label": "寒舍生活官方App",
+        "url": "https://www.muhotels.com/zh-tw/pages/364"
+      },
+      {
+        "label": "MU TOP 館別規則",
+        "url": "https://www.muhotels.com/p/zh-tw/news/MU-TOP"
+      },
+      {
+        "label": "2026年度會員禮遇（已到期）",
+        "url": "https://www.muhotels.com/zh-tw/news/899"
+      }
+    ]
+  },
+  {
+    "id": "tokyu",
+    "checked": "2027-01-01",
+    "breakfast": "現行 Comfort Members 未列全館免費早餐；Diamond／Black 有館別餐廳優惠。新 TOKYU HOTELS DISCOVERY 預告 Titanium 免費早餐，2027/4部分館先行、9月全面開始，細則將於3月公布，不提前套用。",
+    "lounge": "Platinum／Diamond／Black 指定迎賓飲品券最多本人加1名同行者，非行政酒廊通行權；現行及新制公告未列固定行政酒廊。",
+    "age": "未公布統一兒童額外早餐或酒廊年齡／攜伴。新制早餐人數及兒童細節待正式條款。",
+    "sources": [
+      {
+        "label": "現行 Comfort Members 禮遇",
+        "url": "https://www.tokyuhotels.co.jp/tcm/index.html"
+      },
+      {
+        "label": "新制及轉換公告",
+        "url": "https://www.tokyuhotels.co.jp/loyalty/index.html"
+      }
+    ]
+  },
+  {
+    "id": "oberoi",
+    "checked": "2027-01-01",
+    "breakfast": "Oberoi One 公開會員禮遇含餐飲9折，未列統一額外免費兒童早餐。另 O&MO 聯盟給 Fans of M.O. 的特定官網專案含每日早餐，最多訂兩房且會員住其中一房；不代表兒童早餐人數或 Oberoi One 常態。",
+    "lounge": "Oberoi One 公開禮遇未列固定行政酒廊；新德里 Oberoi 指定 Suite Experiences 方案含 Residents’ Lounge，為房價專案。",
+    "age": "上述聯盟及會員方案未公開兒童額外名額及酒廊年齡／攜伴，依館別及預訂條款。",
+    "sources": [
+      {
+        "label": "Oberoi One 公開禮遇",
+        "url": "https://www.oberoihotels.com/oberoi-one/login-new-2/"
+      },
+      {
+        "label": "O&MO 聯盟方案",
+        "url": "https://www.oberoihotels.com/omo-alliance-offer/"
+      },
+      {
+        "label": "新德里套房專案",
+        "url": "https://www.oberoihotels.com/hotels-in-delhi/offers/suite-experiences/"
+      }
+    ]
+  },
+  {
+    "id": "monte-carlo",
+    "checked": "2027-01-01",
+    "breakfast": "My Monte-Carlo Platinum 官方確認餐廳早餐在住宿期間免費，Gold 公開禮遇未列相同項目。Platinum 公開頁未說明同行者、額外兒童名額及歲數，不推定涵蓋全房。",
+    "lounge": "酒店行政酒廊未列會籍通行權；另列的賭場私人區域及 Terrasse Platinum 屬不同設施，並非酒店行政酒廊。",
+    "age": "未公布早餐額外兒童或酒店酒廊統一年齡及攜伴。",
+    "sources": [
+      {
+        "label": "Platinum 住宿禮遇",
+        "url": "https://www.montecarlosbm.com/en/my-monte-carlo/benefits-platinum-status"
+      },
+      {
+        "label": "Gold 住宿禮遇",
+        "url": "https://www.montecarlosbm.com/en/my-monte-carlo/benefits-gold-status"
+      },
+      {
+        "label": "計畫條款",
+        "url": "https://www.montecarlosbm.com/en/general-conditions-my-monte-carlo"
+      }
+    ]
+  },
+  {
+    "id": "fujita",
+    "checked": "2027-01-01",
+    "breakfast": "藤田觀光官方依館別列會員權益，未列集團統一免費兒童早餐。東京椿山莊、WHG、箱根小涌園各有住宿與餐廳促銷；生日餐飲飲品券非早餐。",
+    "lounge": "各館會員權益表未列固定行政酒廊，房型方案及館別服務另計。",
+    "age": "未公布集團一致兒童早餐、酒廊年齡／攜伴。",
+    "sources": [
+      {
+        "label": "各館會員優惠表",
+        "url": "https://the-fujita-members.fujita-kanko.co.jp/en/about/bonus"
+      },
+      {
+        "label": "會籍制度",
+        "url": "https://the-fujita-members.fujita-kanko.co.jp/en/about/members-stage"
+      }
+    ]
+  },
+  {
+    "id": "omo",
+    "checked": "2027-01-01",
+    "breakfast": "OMO Points 為指定住宿累點、兌換住宿券計畫，條款未列會員額外兒童早餐；星野各品牌含餐方案、住宿兒童價依館別。",
+    "lounge": "OMO Points 條款未列行政酒廊禮遇。",
+    "age": "未列統一兒童早餐與酒廊攜伴或年齡，不能將點數申請年齡當酒廊政策。",
+    "sources": [
+      {
+        "label": "OMO Points 英文條款",
+        "url": "https://hoshinoresorts.com/en/sp/omopointstermsandconditions/"
+      },
+      {
+        "label": "OMO Points FAQ",
+        "url": "https://hoshinoresorts.com/ja/sp/faq/omopoints/about/"
+      }
+    ]
+  },
+  {
+    "id": "constance-echo",
+    "checked": "2027-01-01",
+    "breakfast": "Echo 各級官方禮遇表未列免費額外兒童早餐；半食宿／全包房價及各館兒童優惠另計。",
+    "lounge": "公開禮遇含每週雞尾酒交流，不等於固定行政酒廊。權益原則限主要帳戶持有人，個別優惠可延伸同行者。",
+    "age": "計畫加入需18歲；時差按摩限13歲以上，皆非酒廊年齡限制。未公布統一早餐兒童或酒廊規則。",
+    "sources": [
+      {
+        "label": "四級會員禮遇與FAQ",
+        "url": "https://www.constancehotels.com/en/loyalty-program/"
+      }
+    ]
+  },
+  {
+    "id": "crystalbrook-crowd",
+    "checked": "2027-01-01",
+    "breakfast": "會員指定餐飲9折（每筆最高折抵A$80，國定假日及促銷菜單等排除）非免費兒童早餐；住房折扣需合格直接訂房的Crowd房價。",
+    "lounge": "公開Crowd計畫未列固定行政酒廊；餐飲權益不適用客房送餐、宴會、Mini Bar及Albion Honour Bar。",
+    "age": "公開條款未列兒童額外免費早餐或統一酒廊攜伴/年齡。",
+    "sources": [
+      {
+        "label": "會員權益",
+        "url": "https://www.crystalbrookcollection.com/crowd"
+      },
+      {
+        "label": "餐飲及房價條款",
+        "url": "https://www.crystalbrookcollection.com/crowd-tcs"
+      }
+    ]
+  },
+  {
+    "id": "santhiya-loyalty",
+    "checked": "2027-01-01",
+    "breakfast": "四級計畫為5%–20%直接付款回饋及較高級別延遲退房；回饋可用於符合條款的餐飲及加床等消費，但非固定免費兒童早餐。",
+    "lounge": "官方權益表未列固定行政酒廊。",
+    "age": "未列統一兒童額外早餐／酒廊年齡及攜伴規定，依館別房價及條款。",
+    "sources": [
+      {
+        "label": "Santhiya 會員及回饋條款",
+        "url": "https://www.santhiya.com/privilege"
+      }
+    ]
+  },
+  {
+    "id": "walkerhill-rewards",
+    "checked": "2027-01-01",
+    "breakfast": "Walkerhill Rewards 以合格房費及餐飲積點、住宿集章；未列固定兒童免費早餐。Grand Club 房型含早餐，平日 The Buffet、週末/假日 Club Lounge，地點可能變動。",
+    "lounge": "Grand Walkerhill 16樓 Club Lounge 限 Grand Club 房型，Club Suite 房型頁列最多2人；100枚集章可換 Club Suite 一晚券，非本人會籍自動免費通行。Martina 機場酒廊可積/用點，和飯店行政酒廊不同。",
+    "age": "Grand Club 官方兒童可13:00–17:00進入，未滿13歲17:00後不得進酒廊及Happy Hour；實際適用房型／額外費用依館別。",
+    "sources": [
+      {
+        "label": "集章及積點計畫",
+        "url": "https://www.walkerhill.com/en/membership/Rewards"
+      },
+      {
+        "label": "Grand Club 館別酒廊",
+        "url": "https://www.walkerhill.com/grandwalkerhillseoul/en/room/GrandClub-by-Walkerhill"
+      },
+      {
+        "label": "Club Suite 人數",
+        "url": "https://app.walkerhill.com/grandwalkerhillseoul/m/en/room/Club-Suite"
+      },
+      {
+        "label": "館別兒童限制",
+        "url": "https://www.walkerhill.com/grandwalkerhillseoul/en/Package/8625"
+      }
+    ]
+  },
+  {
+    "id": "kaya-club",
+    "checked": "2027-01-01",
+    "breakfast": "Kaya Club Rewards 餐飲優惠為指定單點餐廳折扣最高20%、會員房價及住宿回饋，不等於額外免費兒童早餐；全包／含餐方案另計。",
+    "lounge": "官方四級會員表未列行政酒廊。",
+    "age": "未公布統一兒童早餐或酒廊年齡／攜伴規定。",
+    "sources": [
+      {
+        "label": "Kaya Club Rewards 會籍及權益",
+        "url": "https://www.kayahotels.com/en/kaya-club"
+      }
+    ]
+  },
+  {
+    "id": "maxx-royalty",
+    "checked": "2027-01-01",
+    "breakfast": "2026官方權益手冊列指定餐廳、送餐等5%–15%折扣，無額外免費兒童早餐會籍通例；全包及含餐住宿另依館別。",
+    "lounge": "手冊 CIP Terminal 指機場服務折扣，不是飯店行政酒廊；Bodrum 的 CIP Terminal 折扣不適用。公開手冊無固定酒店酒廊通行權。",
+    "age": "會員卡達標計算限18歲以上，不等於酒廊年齡；未公布統一額外兒童免費早餐、酒店酒廊年齡或攜伴。",
+    "sources": [
+      {
+        "label": "官方會員介紹",
+        "url": "https://www.maxxroyal.com/royalty"
+      },
+      {
+        "label": "2026會員權益手冊",
+        "url": "https://www.maxxroyal.com/media/5nqpytem/mr_royalty_en_2026.pdf"
+      },
+      {
+        "label": "2026使用條款",
+        "url": "https://www.maxxroyal.com/media/jd2jgkwv/maxxroyaltycard_kullanim_kosullari_en_2026.pdf"
+      }
+    ]
+  },
+  {
+    "id": "sani-rewards",
+    "checked": "2027-01-01",
+    "breakfast": "Sani Rewards 的 Silver／Gold／Black 為指定餐飲折扣，Black另有合格住宿一次晚餐等權益，未列額外兒童早餐。另非會籍限定 Children Stay Free 住房政策：Sani Beach 未滿12歲免費住宿，Sani Dunes首兩名未滿12歲住宿費折減85%；Porto Sani 另有兒童免費住宿，餐食需按實際預訂確認。",
+    "lounge": "會員 VIP 入住及套房入住並非行政酒廊；官方權益未列固定行政酒廊。",
+    "age": "計畫加入限18歲，非酒廊年齡；未公布統一兒童早餐或行政酒廊攜伴。",
+    "sources": [
+      {
+        "label": "Rewards 權益",
+        "url": "https://sani-resort.com/sani-rewards"
+      },
+      {
+        "label": "2026會員條款",
+        "url": "https://cms.sani-resort.com/media/2leln10z/sani-loyalty-terms-conditions-2026.pdf"
+      },
+      {
+        "label": "兒童住房政策（非會籍）",
+        "url": "https://sani-resort.com/families/children-stay-free"
+      }
+    ]
+  },
+  {
+    "id": "ascott-star",
+    "checked": "2027-01-01",
+    "breakfast": "Platinum 參與館設早餐：歐洲1–29晚每日2份、30晚以上每日1份（FAQ亦確認）；中國自2026/6/1起1–29晚每日最多2份「額外」早餐、日本自2026/4/16起每日1份「額外」早餐。官方條款另列超過30晚不含早餐，與歐洲特例有文義落差，歐洲長住需再次確認。短租度假及私人住宿除外；限本人合格訂房入住。",
+    "lounge": "會員里程碑 Airport Lounge 是機場貴賓室權益，不等於酒店行政酒廊。官方會籍表未列固定酒店酒廊。",
+    "age": "中國／日本條款列額外早餐份數，但未規定必須是兒童或年齡；不推定可額外再帶兒童。酒店酒廊依館別。",
+    "sources": [
+      {
+        "label": "會員條款 §8 及早餐細則",
+        "url": "https://www.discoverasr.com/en/member/benefits/terms"
+      },
+      {
+        "label": "歐洲長住 FAQ",
+        "url": "https://www.discoverasr.com/en/member/support"
+      },
+      {
+        "label": "會員禮遇",
+        "url": "https://www.discoverasr.com/en/member/benefits"
+      }
+    ]
+  },
+  {
+    "id": "silks",
+    "checked": "2027-01-01",
+    "breakfast": "晶華會整合各館常客計畫，未列全館額外兒童早餐。礁溪晶泉丰旅24個月累積6晚兌換平日含早餐一晚、太魯閣晶英4晚兌換含雙人早餐一晚，同房第3、4人依館別加價，非每次入住免費早餐。",
+    "lounge": "晶華會未列全館固定酒廊。台北晶華雲天親子假期指定房型／住房專案含2成人及2名12歲以下兒童雲天廊（15:00–21:00），非一般會籍或IHG禮遇。",
+    "age": "雲天廊兒童適用限指定專案，其他館或房價的額外兒童早餐、酒廊年齡及攜伴依各館。",
+    "sources": [
+      {
+        "label": "晶華會各館常客計畫",
+        "url": "https://event.silkshotelgroup.com/Home/Loyalty"
+      },
+      {
+        "label": "礁溪晶泉丰旅",
+        "url": "https://member.silkshotelgroup.com/Campaign/Index/SPYJ"
+      },
+      {
+        "label": "太魯閣晶英",
+        "url": "https://member.silkshotelgroup.com/Campaign/Index/SPTK"
+      },
+      {
+        "label": "台北晶華親子方案",
+        "url": "https://member.silkshotelgroup.com/RT/Package/Search?arrivalDate=2027-3-19&roomNight=1&roomTypes=RT-RBP"
+      }
+    ]
+  },
+  {
+    "id": "caesar-tw",
+    "checked": "2027-01-01",
+    "breakfast": "2026/12/21修訂規範自2027/1/1適用七館住宿積點與折價券，非純餐飲卡；未列統一免費兒童早餐。板橋凱撒餐廳官方早餐成人NT$650+10%、兒童NT$325+10%，一般館別餐價，未公布兒童年齡。台北凱撒2027環保住房連2晚含一次早餐，非固定會員禮遇。",
+    "lounge": "公開會籍條款未列固定行政酒廊。",
+    "age": "各館早餐年齡及酒廊攜伴須另查；不將台北凱撒的新CAESAR PLUS+推廣或Hilton會籍自動套到全連鎖。",
+    "sources": [
+      {
+        "label": "凱撒會員規範",
+        "url": "https://www.caesarpark.com.tw/download/42/"
+      },
+      {
+        "label": "凱撒官方會員頁",
+        "url": "https://www.caesarpark.com.tw/member/VIP/"
+      },
+      {
+        "label": "板橋凱撒餐廳",
+        "url": "https://banqiao.caesarpark.com.tw/dining-detail/lotus-restaurant/"
+      },
+      {
+        "label": "台北凱撒2027住房專案",
+        "url": "https://taipei.caesarpark.com.tw/news-detail/2027-ECO-Special-Promotion/"
+      }
+    ]
+  },
+  {
+    "id": "smith",
+    "checked": "2027-01-01",
+    "breakfast": "Mr & Mrs Smith 會員經其通路訂房可享館別 Smith Extra，可能是不同迎賓禮或餐食，非統一免費早餐，也未列額外兒童名額；部分促銷排除。",
+    "lounge": "SilverSmith／GoldSmith 包含 Priority Pass 機場貴賓室優惠（非酒店酒廊）；旅宿行政酒廊未列通用權益。",
+    "age": "兒童早餐、酒店酒廊年齡及攜伴依實際館別房價，Hyatt會籍預訂另計。",
+    "sources": [
+      {
+        "label": "官方會員FAQ",
+        "url": "https://www.mrandmrssmith.com/faqs"
+      },
+      {
+        "label": "GoldSmith 禮遇",
+        "url": "https://www.mrandmrssmith.com/shop/membership/goldsmith"
+      },
+      {
+        "label": "SilverSmith 禮遇",
+        "url": "https://www.mrandmrssmith.com/shop/membership/silversmith"
+      }
+    ]
+  },
+  {
+    "id": "aethos-members",
+    "checked": "2027-01-01",
+    "breakfast": "Aethos Member 公開餐飲8折（指定公眾餐廳最多四人桌），未列額外免費兒童早餐；Explorer 主要為房價及活動優惠。",
+    "lounge": "Explorer 入住期間及邀請才可使用會員區域；Member 可不受次數限制使用各 Aethos 會員區域；Team 按方案。為生活／社交工作俱樂部空間，非傳統行政酒廊。",
+    "age": "Member 的SPA/泳池一名同行者優惠與Aethos Retreats本人+1折扣不代表會員區域可攜伴同數；會員區域年齡與攜伴依各會所規則。",
+    "sources": [
+      {
+        "label": "Aethos 會員各級權益",
+        "url": "https://www.aethos.com/club"
+      },
+      {
+        "label": "Lisbon 會所",
+        "url": "https://www.aethos.com/clubs/lisbon-villa-helena"
+      }
+    ]
+  },
+  {
+    "id": "swire-membership",
+    "checked": "2027-01-01",
+    "breakfast": "Upper House 與 EAST 共通會員有專屬 Breakfast Club 含早餐住房方案、至少95折房價及入住迎賓飲品；不同於所有會員房價均含早餐，未公布額外兒童早餐名額。",
+    "lounge": "公開共通會員權益未列固定行政酒廊。",
+    "age": "未公布全品牌適用兒童早餐年齡、酒店酒廊年齡及攜伴，依各館及方案。",
+    "sources": [
+      {
+        "label": "Upper House 中文會員介紹",
+        "url": "https://www.upperhouse.com/tc/registration/"
+      },
+      {
+        "label": "EAST 會員介紹",
+        "url": "https://www.easthotels.com/en/registration/"
+      }
+    ]
+  },
+  {
+    "id": "mulia-privilege",
+    "checked": "2027-01-01",
+    "breakfast": "Mulia Privilege 的 Bali 指定會員直訂價含每日早餐（Mulia Resort The Cafe；The Mulia／Mulia Villas The Lounge／Living Room），未明列免費兒童或額外份數；一般直訂早餐房價明列2人，不能等同每人。",
+    "lounge": "The Mulia 的 The Lounge 與 Mulia Villas 的 Living Room 屬各住宿產品住客專用餐飲／休憩空間，非會員自動通行。指定會員價替這兩類住客含下午茶，不代表其它房型。",
+    "age": "官方總則未滿12歲為兒童，12歲以上成人；這是住宿年齡分類，非酒廊最低入場年齡。額外餐費及酒廊訪客須依實際房型確認。",
+    "sources": [
+      {
+        "label": "會員房價與早餐",
+        "url": "https://www.themulia.com/bali/themulia/offer/exclusive-member-rates"
+      },
+      {
+        "label": "一般雙人早餐房價",
+        "url": "https://www.themulia.com/bali/themulia/offer/best-flexible-rate"
+      },
+      {
+        "label": "The Lounge",
+        "url": "https://www.themulia.com/bali/bali-outlets/the-lounge"
+      },
+      {
+        "label": "Living Room",
+        "url": "https://www.themulia.com/bali/bali-outlets/living-room"
+      },
+      {
+        "label": "2026/12/29住宿總則",
+        "url": "https://www.themulia.com/general-policy"
+      }
+    ]
+  },
+  {
+    "id": "onko-chishin",
+    "checked": "2027-01-01",
+    "breakfast": "溫故知新 Destination Club 的公開文字會員權益與規約未明列統一免費兒童早餐；館別特殊體驗、全包住宿與含餐方案另計。",
+    "lounge": "公開文字未列全館固定行政酒廊通行；各級特殊款待依館別、官方直訂及提供條件。",
+    "age": "會籍註冊滿18歲非酒廊最低年齡；未公開確認額外兒童早餐或酒廊年齡及攜伴，館別條件仍需個別確認。",
+    "sources": [
+      {
+        "label": "官方會員計畫",
+        "url": "https://by-onko-chishin.com/destination-club"
+      },
+      {
+        "label": "會員規約第4、8條",
+        "url": "https://by-onko-chishin.com/destination-club/terms-and-conditions"
+      },
+      {
+        "label": "發布公告",
+        "url": "https://by-onko-chishin.com/en/corporate/26907/page/55"
+      }
+    ]
   }
 ]

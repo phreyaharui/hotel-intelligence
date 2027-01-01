@@ -955,7 +955,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    const closePlan=async()=>{await loyalty.locator('#loyaltyDialogClose').click();await loyalty.waitFor({state:'hidden'});};
    assert(!await loyalty.isVisible());
    assert.equal(await page.locator('#list.gallery .pass svg').count(),plans.length);
-   for(const [id,pattern] of [['bonvoy',/12 歲.*2 名/],['hyatt',/2 成人＋2 兒童/],['lotte',/13 歲/],['centara-the1',/未滿 6 歲/],['one-harmony',/同床/],['emaar',/未滿 6 歲/],['melia-rewards',/第二房/],['shilla',/13 歲/],['fans',/Silk/],['jr-hotel',/大阪格蘭比亞/]]){
+   for(const [id,pattern] of [['bonvoy',/12 歲.*2 名/],['hyatt',/2 成人＋2 兒童/],['lotte',/13 歲/],['centara-the1',/未滿 6 歲/],['one-harmony',/同床/],['emaar',/未滿 6 歲/],['melia-rewards',/第二房/],['shilla',/13 歲/],['fans',/Silk/],['jr-hotel',/大阪格蘭比亞/],['wyndham-rewards',/每次合格入住.*兩份/],['ascott-star',/中國.*日本/],['walkerhill-rewards',/13:00–17:00/],['new-otani',/未滿 12 歲/],['mulia-privilege',/Living Room/]]){
      await openPlan(page.locator('#list #'+id));
      const family=loyalty.locator('.family-terms');
      assert.match(await family.innerText(),pattern,id+' family rights');
@@ -964,6 +964,7 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
      await closePlan();
    }
    const familyIds=new Set(JSON.parse(readFileSync('data/family-benefits.json','utf8')).map(p=>p.id));
+   assert(plans.every(p=>familyIds.has(p.id)),'all current memberships have a family-benefits evidence record');
    const pendingFamily=plans.find(p=>!familyIds.has(p.id));
    if(pendingFamily){
      await openPlan(page.locator('#list #'+pendingFamily.id));
