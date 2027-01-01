@@ -354,3 +354,10 @@ footer{line-height:1.7}
  #picks .selected-text{font-size:15px;padding-inline:6px}
  .membership .presentation p{overflow-wrap:anywhere}
 }
+
+.family-terms{margin:20px 0 0;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:#fff;min-width:0}
+.family-terms h3{margin:0;color:var(--pine);font-size:17px;font-family:var(--sans)}
+.family-terms .conditions{margin-top:8px}
+.family-terms .family-pending{font-size:14px;line-height:1.65;margin:8px 0;color:var(--muted);overflow-wrap:anywhere}
+.family-terms .sources{flex-wrap:wrap;overflow-wrap:anywhere}
+@media(max-width:600px){.family-terms{padding:12px 14px}}

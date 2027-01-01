@@ -955,6 +955,22 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    const closePlan=async()=>{await loyalty.locator('#loyaltyDialogClose').click();await loyalty.waitFor({state:'hidden'});};
    assert(!await loyalty.isVisible());
    assert.equal(await page.locator('#list.gallery .pass svg').count(),plans.length);
+   for(const [id,pattern] of [['bonvoy',/12 歲.*2 名/],['hyatt',/2 成人＋2 兒童/],['lotte',/13 歲/],['centara-the1',/未滿 6 歲/],['one-harmony',/同床/]]){
+     await openPlan(page.locator('#list #'+id));
+     const family=loyalty.locator('.family-terms');
+     assert.match(await family.innerText(),pattern,id+' family rights');
+     assert(await family.locator('.sources a').count()>0);
+     assert(await loyalty.locator('#loyaltyDialogContent').evaluate(e=>e.scrollWidth<=e.clientWidth+2),id+' family overflow');
+     await closePlan();
+   }
+   const familyIds=new Set(JSON.parse(readFileSync('data/family-benefits.json','utf8')).map(p=>p.id));
+   const pendingFamily=plans.find(p=>!familyIds.has(p.id));
+   if(pendingFamily){
+     await openPlan(page.locator('#list #'+pendingFamily.id));
+     assert.match(await loyalty.locator('.family-terms').innerText(),/尚未完成專項核對/);
+     await closePlan();
+   }
+
    const fontInspector=engine===chromium?await ctx.newCDPSession(page):null;
    if(fontInspector){await fontInspector.send('DOM.enable');await fontInspector.send('CSS.enable')}
    let fontProbe=0;

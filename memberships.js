@@ -20,7 +20,7 @@
     return b;
   }
   let plans = [], category = '', lastTrigger, selected = [], activeCard=null, compareReturn=null;
-  let programStories = new Map();
+  let programStories = new Map(), familyBenefits = new Map();
   const modal=$('loyaltyDialog'), modalContent=$('loyaltyDialogContent'), modalClose=$('loyaltyDialogClose');
   const cards = new Map();
   const byId = id => plans.find(p => p.id === id);
@@ -45,6 +45,22 @@
     for(const [key,label] of Object.entries(practical)){
       if(p[key])section.append(box('dt',null,label),box('dd',key,p[key]));
     }
+    return section;
+  }
+  function familyTerms(p) {
+    const data=familyBenefits.get(p.id);
+    const section=box('section','family-terms');
+    section.append(box('h3',null,'兒童早餐與行政酒廊'));
+    if(!data){
+      section.append(box('p','family-pending','兒童及攜伴條件以個別飯店及會員條款為準；本計畫尚未完成專項核對。'));
+      return section;
+    }
+    const facts=box('dl','conditions');
+    for(const [key,label] of Object.entries({breakfast:'兒童早餐',lounge:'酒廊攜伴',age:'年齡與館別限制'})){
+      facts.append(box('dt',null,label),box('dd',null,data[key]));
+    }
+    section.append(facts,box('p','family-pending','兒童早餐與酒廊資格分別計算，並以實際登記人數及館別政策為準。'));
+    section.append(reference({checked:data.checked,sources:data.sources}));
     return section;
   }
   function changes(p) {
@@ -1242,7 +1258,7 @@
     if(history)body.append(history);
     body.append(matrix,single,help);
     if(p.changes?.length)body.append(changes(p));
-    body.append(conditions(p),terms(p),foot);
+    body.append(familyTerms(p),conditions(p),terms(p),foot);
     choose(initialTier);
     return {body,choose,compare};
   }
@@ -1434,11 +1450,13 @@
   async function load() {
     $('status').textContent='載入會員資料中…';
     try {
-      const [r,stories]=await Promise.all([
+      const [r,stories,family]=await Promise.all([
         fetch('data/memberships.json',{cache:'no-cache'}),
-        fetch('data/loyalty-stories.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[])
+        fetch('data/loyalty-stories.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[]),
+        fetch('data/family-benefits.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[])
       ]);
       programStories=new Map(Array.isArray(stories)?stories.map(s=>[s.id,s]):[]);
+      familyBenefits=new Map(Array.isArray(family)?family.map(s=>[s.id,s]):[]);
       if(!r.ok)throw Error('membership data');
       plans=currentPlans(await r.json());
       if(!Array.isArray(plans)||!plans.length)throw Error('membership format');

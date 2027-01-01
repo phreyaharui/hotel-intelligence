@@ -134,3 +134,19 @@ assert(onko.renewal.includes('正好門檻待確認')&&onko.booking.includes('�
 const hyattJan1=plans.find(p=>p.id==='hyatt');
 assert(hyattJan1.notes.some(n=>n.includes('2027 年首個里程碑')&&n.includes('20,000')));
 assert(hyattJan1.notes.some(n=>n.includes('顧問本人')&&n.includes('最多 60 晚')&&n.includes('不取代客戶本人的會員累積')));
+
+// Family-benefit audit is independent from general membership verification dates.
+const family=JSON.parse(read('data/family-benefits.json'));
+assert(Array.isArray(family));
+const familyIds=new Set();
+for(const row of family){
+  assert(ids.has(row.id)&&!familyIds.has(row.id),'Unknown or duplicate family audit '+row.id);
+  familyIds.add(row.id);
+  assert(validDay(row.checked)&&[row.breakfast,row.lounge,row.age].every(text),row.id+' family fields');
+  assert(row.sources?.length, row.id+' family sources');
+  for(const source of row.sources){
+    const url=new URL(source.url);
+    assert(text(source.label)&&url.protocol==='https:'&&!url.username&&!url.password&&!url.port,row.id+' family source');
+  }
+}
+console.log('Family benefit audit: '+familyIds.size+'/'+plans.length+' plans with evidence');

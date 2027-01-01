@@ -1,0 +1,252 @@
+[
+  {
+    "id": "bonvoy",
+    "checked": "2027-01-01",
+    "breakfast": "亞太指定參與館：所有等級會員的 12 歲（含）以下子女，每房最多 2 名；會員須為父母或法定監護人並同時用餐。普通至金卡須購成人原價自助早餐或房價已含；白金、鈦金、大使可隨本人享用會籍早餐，無會籍早餐時依前述購買條件。",
+    "lounge": "白金／鈦金／大使於指定品牌及館別：會員＋1 名同房旅伴；超出人數（含兒童）可能收費。Ritz-Carlton 等不因會籍自動獲酒廊。",
+    "age": "集團條款未統一年齡；兒童免費早餐不等於酒廊免費入場。台北喜來登行政酒廊限 12 歲（含）以上。",
+    "sources": [
+      {
+        "label": "亞太兒童早餐",
+        "url": "https://www.marriott.com/marriott-brands/portfolio/kids"
+      },
+      {
+        "label": "會員條款",
+        "url": "https://www.marriott.com/en-us/loyalty/terms/default.mi"
+      },
+      {
+        "label": "台北喜來登館別規定",
+        "url": "https://www.marriott.com/en-us/hotels/tpest-sheraton-grand-taipei-hotel/rooms/"
+      }
+    ]
+  },
+  {
+    "id": "honors",
+    "checked": "2027-01-01",
+    "breakfast": "Gold、Diamond、Diamond Reserve 在適用品牌的非美國地區通常為歐陸早餐；美國多為餐飲額度。會員及 1 名同房登記旅伴，未承諾額外兒童早餐；各館兒童餐規則另計。",
+    "lounge": "Gold 需升等至含行政酒廊的房型；Diamond／Diamond Reserve 本人＋1 名登記旅伴。Reserve 含適用 Premium Club，度假村特殊區域等有例外。",
+    "age": "集團未統一兒童年齡或額外名額。新加坡濱海灣康萊德：未滿 12 歲可於 06:30–18:00、20:00–22:00 進入；雞尾酒時段除外。",
+    "sources": [
+      {
+        "label": "Hilton Honors 條款",
+        "url": "https://www.hilton.com/en/hilton-honors/terms/"
+      },
+      {
+        "label": "會員禮遇",
+        "url": "https://www.hilton.com/en/hilton-honors/member-benefits/"
+      },
+      {
+        "label": "新加坡濱海灣康萊德",
+        "url": "https://www.hilton.com/en/hotels/sincici-conrad-singapore-marina-bay/amenities/"
+      }
+    ]
+  },
+  {
+    "id": "hyatt",
+    "checked": "2027-01-01",
+    "breakfast": "Globalist 在適用館無酒廊或關閉時，同房登記最多 2 成人＋2 兒童享每日早餐；兒童年齡由各館自行定義。特殊品牌可能改提供輕食、早餐額度或既有免費早餐；含早房價不另加贈。",
+    "lounge": "Globalist 於具酒廊的適用館可使用；有酒廊時不能把無酒廊的兩大兩小早餐規則直接當成酒廊攜伴承諾。Club Lounge Access Award 另依券規，無可使用酒廊不給替代早餐。",
+    "age": "館別自行規範；例如華盛頓國會山莊凱悅酒店 Regency Club 官方列環球客本人＋1 名登記住客，額外入場可詢櫃台付費。",
+    "sources": [
+      {
+        "label": "2027 凱悅天地條款",
+        "url": "https://www.hyatt.com/help/terms/world-of-hyatt-updates"
+      },
+      {
+        "label": "環球客早餐",
+        "url": "https://world.hyatt.com/content/gp/en/my-account/badges/club-access-or-breakfast.html"
+      },
+      {
+        "label": "華盛頓國會山莊凱悅",
+        "url": "https://www.hyatt.com/hyatt-regency/en-US/wasrw-hyatt-regency-washington-on-capitol-hill/regency-club"
+      }
+    ]
+  },
+  {
+    "id": "ihg",
+    "checked": "2027-01-01",
+    "breakfast": "Diamond 指定品牌迎賓禮可選本人＋1 名同房登記住客早餐，無額外兒童名額保證。Holiday Inn Kids Eat Free 為品牌規則、非菁英專屬：美洲 11 歲以下（含），其餘適用區域 12 歲以下（含）；一般兒童菜單與付費成人主餐同行，最多每位家長 2 名／每家庭 4 名。台灣等大中華地區另限指定含早餐房價與同住，早餐自助餐每位原價成人最多帶 2 名，年齡證明不足時限身高 140 公分。",
+    "lounge": "40 或 70 晚里程碑選 Annual Lounge Membership 才享會員＋1 名同行賓客；不等於所有鑽石會員或升至 Club 房皆有權。Iberostar 同行者需為該館住客。",
+    "age": "集團未統一年齡；下龍灣洲際度假酒店 Club InterContinental 限 12 歲（含）以上。",
+    "sources": [
+      {
+        "label": "IHG 會員權益及里程碑",
+        "url": "https://www.ihg.com/content/us/en/customer-care/member-tc/2nd-page"
+      },
+      {
+        "label": "Holiday Inn 兒童規則",
+        "url": "https://www.ihg.com/holidayinn/content/us/en/offers/kids-free/terms-and-conditions"
+      },
+      {
+        "label": "下龍灣洲際",
+        "url": "https://www.ihg.com/intercontinental/hotels/tw/zh/ha-long-bay/hphhl/hoteldetail/amenities"
+      }
+    ]
+  },
+  {
+    "id": "accor",
+    "checked": "2027-01-01",
+    "breakfast": "Platinum 以上亞太適用館（條款所列排除國家除外）每日早餐；Diamond 以上其他地區指定週末早餐，均限會員房內登記住客。兒童若為登記住客依適用館規則；未設統一兒童年齡。",
+    "lounge": "Platinum 以上適用館：本人及同房登記住客；Fairmont Gold Lounge 須 Diamond 或以上，最多 2 成人＋2 兒童。",
+    "age": "Fairmont 兒童年齡未在集團條款定義；酒廊時段與訪客規則依館別，不能視為無年齡限制或可攜外來賓客。",
+    "sources": [
+      {
+        "label": "ALL 條款 §9.5、9.9",
+        "url": "https://all.accor.com/a/en/loyalty-program/legal/terms-and-conditions.html"
+      },
+      {
+        "label": "ALL 會籍禮遇",
+        "url": "https://all.accor.com/loyalty-program/cards-status-benefits-details/index.en.shtml"
+      }
+    ]
+  },
+  {
+    "id": "shangri-la",
+    "checked": "2027-01-01",
+    "breakfast": "所有等級：入住登記賓客隨成人於全日餐廳享自助餐，6 歲（含）以下最多 2 名免費；額外 6 歲以下及 7–11 歲（未滿 12 歲）為成人價半價。Jade 以上另有本人及一位同房旅伴早餐。",
+    "lounge": "Diamond／Polaris：本人＋1 名同房旅伴＋1 名額外賓客（可非住客）；超額可能加收費用。",
+    "age": "館別例：新加坡香格里拉 Horizon Club 週一至五限 12 歲（含）以上，週六日開放各年齡；雅加達香格里拉 18:00 後限 18 歲以上。台北全日餐廳另列兒童用餐規則，非酒廊規則。",
+    "sources": [
+      {
+        "label": "香格里拉會員條款",
+        "url": "https://www.shangri-la.com/corporate/shangrilacircle/terms-conditions/"
+      },
+      {
+        "label": "新加坡館",
+        "url": "https://www.shangri-la.com/en/singapore/shangrila/rooms-suites/horizon-club/tower-wing/horizon-club-deluxe-room/"
+      },
+      {
+        "label": "雅加達館",
+        "url": "https://www.shangri-la.com/en/jakarta/shangrila/rooms-suites/horizon-club/horizon-club-room/"
+      }
+    ]
+  },
+  {
+    "id": "ambassador",
+    "checked": "2027-01-01",
+    "breakfast": "Ambassador 僅中國大陸適用洲際館本人早餐；Royal Ambassador 無專屬 Club 酒廊時，會員＋1 名同房登記住客享早餐，與 IHG Diamond 迎賓早餐不疊加。未承諾額外兒童早餐。",
+    "lounge": "Royal Ambassador：專屬 Club InterContinental 酒廊限本人及同房 1 人。",
+    "age": "館別各異；下龍灣洲際度假酒店限 12 歲（含）以上，不可把雙人權益解讀為可帶孩子。",
+    "sources": [
+      {
+        "label": "洲際大使條款",
+        "url": "https://www.ihg.com/intercontinental/content/us/en/ambassador/terms-conditions.html"
+      },
+      {
+        "label": "下龍灣洲際",
+        "url": "https://www.ihg.com/intercontinental/hotels/tw/zh/ha-long-bay/hphhl/hoteldetail/amenities"
+      }
+    ]
+  },
+  {
+    "id": "one-harmony",
+    "checked": "2027-01-01",
+    "breakfast": "Exclusive Plus 指定直訂房價每日本人＋最多 2 名同房旅伴；日文正式早餐規則排除與成人同床的兒童。個別館英文頁有包含兒童說法，不能推論同床兒童必然免費，須依館別確認。",
+    "lounge": "沒有全計畫固定行政酒廊禮遇；個別飯店 Plus One／Premium Selection 可能含 VIP Lounge。",
+    "age": "無統一兒童年齡與攜伴上限；館別如老爺大酒店的 VIP Lounge 為個別附加權益，須核對其適用等級。",
+    "sources": [
+      {
+        "label": "日文早餐條款",
+        "url": "https://oneharmony.okura.com/ja/benefits/complimentary-breakfast/"
+      },
+      {
+        "label": "高雄日航館別說明",
+        "url": "https://oneharmony.okura.com/asia-pacific/taiwan/hotel-nikko-kaohsiung/"
+      },
+      {
+        "label": "台北老爺館別禮遇",
+        "url": "https://oneharmony.okura.com/asia-pacific/taiwan/hotel-royal-nikko-taipei/"
+      }
+    ]
+  },
+  {
+    "id": "seibu",
+    "checked": "2027-01-01",
+    "breakfast": "Platinum／Diamond 的指定館早餐適用本人及同房旅伴，但明文排除與家長免費同住兒童。付費登記兒童依館別餐廳條件。",
+    "lounge": "Diamond 指定館酒廊：會員及同房同行者；滿座可能無法入場，日間使用不適用。",
+    "age": "集團酒廊專頁未列共同年齡門檻；依各館酒廊與時段限制。",
+    "sources": [
+      {
+        "label": "免費早餐規則",
+        "url": "https://www.seibuprince.com/loyalty/benefits/complimentary-breakfast"
+      },
+      {
+        "label": "Diamond 酒廊",
+        "url": "https://www.seibuprince.com/loyalty/benefits/access-to-club-lounge"
+      },
+      {
+        "label": "Diamond 會籍",
+        "url": "https://www.seibuprince.com/loyalty/tier-status/diamond"
+      }
+    ]
+  },
+  {
+    "id": "lotte",
+    "checked": "2027-01-01",
+    "breakfast": "Silver 達里程碑或 Gold 以上提供單人早餐券（韓國 LOTTE HOTELS 每次住宿可用一次）；非額外免費兒童早餐，未見統一年齡或加贈名額。",
+    "lounge": "Gold／Platinum／Diamond 入住含 Club Lounge 權益的房型，1 名住客＋1 名同行者；單人酒廊券不能再享免費同行者，券限韓國適用館且最多 2 晚。",
+    "age": "正式會員條款的 Club Lounge 攜伴禮遇限 13 歲（含）以上；另有館別或房價專案，不能直接套用於全會籍。",
+    "sources": [
+      {
+        "label": "LOTTE REWARDS 條款",
+        "url": "https://app.lottehotel.com/global/en/terms/privilege-rewards-terms"
+      },
+      {
+        "label": "會員等級禮遇",
+        "url": "https://www.lottehotel.com/global/en/membership/rewards"
+      }
+    ]
+  },
+  {
+    "id": "centara-the1",
+    "checked": "2027-01-01",
+    "breakfast": "未見固定兒童免費早餐會籍承諾；含早餐房價、館別及酒廊提供餐飲各自判斷。",
+    "lounge": "Platinum Elite 適用有 Club 之館，同一房每次住宿最多 2 成人＋1 位未滿 6 歲兒童。",
+    "age": "未滿 6 歲是免費同行名額的定義，並非宣稱所有 6 歲以上兒童禁止進入；其收費及時段須依館別。",
+    "sources": [
+      {
+        "label": "CentaraThe1 等級禮遇",
+        "url": "https://centarathe1.centarahotelsresorts.com/about/benefit.html/?lang=en"
+      }
+    ]
+  },
+  {
+    "id": "my-millennium",
+    "checked": "2027-01-01",
+    "breakfast": "Silver／Prestige 享 Kids Eat Free：參與餐廳有至少 2 名付費住店賓客時，最多 2 名 6 歲（含）以下兒童免費用餐；不等於任何早餐皆免費，早餐適用菜單與館別須確認。Prestige 酒廊不可用時替代早餐只限本人、最多 3 日。",
+    "lounge": "Prestige 住參與且營運酒廊的飯店時，會員可攜 1 名成人。",
+    "age": "成人同行者為條款明文；未公布兒童額外名額或集團統一年齡門檻。",
+    "sources": [
+      {
+        "label": "MyMillennium 會員條款 §7.1.2、7.1.4",
+        "url": "https://www.millenniumhotels.com/en/my-millennium/terms-and-conditions/"
+      }
+    ]
+  },
+  {
+    "id": "jumeirah",
+    "checked": "2027-01-01",
+    "breakfast": "Silver／Gold／Platinum 本人＋1 名旅伴每日早餐。Platinum 額外兒童餐禮：12 歲（含）以下，每位購買主餐的成人最多 2 名兒童享指定 Kids' Menu，需於參與餐廳出示資格；非保證自助早餐、客房送餐或宴會。",
+    "lounge": "集團會員條款未見固定行政酒廊權益；含酒廊房型與個別訂房方案另計。",
+    "age": "無通用酒廊年齡及攜伴規則，依房型與館別。",
+    "sources": [
+      {
+        "label": "Jumeirah One 條款",
+        "url": "https://mediastream.jumeirah.com/en/loyalty/help-and-support/terms-and-conditions/programme-rules"
+      }
+    ]
+  },
+  {
+    "id": "radisson",
+    "checked": "2027-01-01",
+    "breakfast": "VIP 指定館：本人＋1 名登記住客，僅會員本人房，亞洲太平洋限自助早餐、長住房價排除；無額外兒童早餐保證。",
+    "lounge": "指定 VIP 專屬區域僅限 VIP 會員本人，特別房型或館別酒廊另計；不是普遍免費行政酒廊。",
+    "age": "官方條款未統一兒童年齡；VIP 區域依容量及館別規則。",
+    "sources": [
+      {
+        "label": "Radisson Rewards 條款",
+        "url": "https://www.radissonhotels.com/en-us/terms-and-conditions"
+      }
+    ]
+  }
+]
