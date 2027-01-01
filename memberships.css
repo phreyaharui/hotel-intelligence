@@ -361,3 +361,49 @@ footer{line-height:1.7}
 .family-terms .family-pending{font-size:14px;line-height:1.65;margin:8px 0;color:var(--muted);overflow-wrap:anywhere}
 .family-terms .sources{flex-wrap:wrap;overflow-wrap:anywhere}
 @media(max-width:600px){.family-terms{padding:12px 14px}}
+
+/* Compact family comparison, two independent, native expandable tables. */
+.family-terms{display:block;padding:14px 16px}
+.family-terms h3{margin:0 0 10px}
+.family-fold{min-width:0;border:1px solid #cbd8cb;border-radius:10px;margin:8px 0;background:#fff;overflow:hidden;font-family:var(--sans)}
+.family-summary{display:flex;align-items:center;gap:10px;min-height:48px;padding:10px 12px;cursor:pointer;list-style:none;background:#f6f8f3;color:var(--pine)}
+.family-summary::-webkit-details-marker{display:none}
+.family-summary:focus-visible{outline:2px solid var(--pine);outline-offset:-3px}
+.family-summary strong{font-size:15px;line-height:1.4;min-width:0}
+.family-summary-hint{margin-left:auto;color:var(--muted);font-size:12px;white-space:nowrap}
+.family-toggle{width:24px;height:24px;flex:none;border:1px solid #bacbbc;background:#fff;border-radius:6px;display:grid;place-items:center;font-size:19px;line-height:1}
+.family-toggle::after{content:"+"}
+.family-fold[open] .family-toggle::after{content:"−"}
+.family-fold[open] .family-summary{border-bottom:1px solid #cbd8cb}
+.family-table-wrap{min-width:0}
+.family-table{width:100%;border-collapse:collapse;table-layout:fixed;font-family:var(--sans);font-size:14px;line-height:1.6;color:var(--pine);overflow-wrap:anywhere}
+.family-table th,.family-table td{text-align:left;padding:10px 9px;vertical-align:top;border-bottom:1px solid #e0e5db}
+.family-table thead{background:#e8efe6}
+.family-table thead th{font-size:13px;font-weight:700}
+.family-table thead th:nth-child(1){width:19%}
+.family-table thead th:nth-child(2){width:16%}
+.family-table thead th:nth-child(3){width:20%}
+.family-table thead th:nth-child(4){width:19%}
+.family-table tbody th{background:#fafbf8;font-weight:700}
+.family-table .family-fee{font-weight:650;color:#315d48}
+.family-table tbody tr:last-child>*{border-bottom:0}
+.family-evidence{margin:11px 0 0;color:var(--muted);font-size:13px}
+.family-evidence summary{display:list-item;cursor:pointer;font-weight:650;color:var(--pine);padding:6px 0}
+.family-evidence .conditions{margin-top:8px}
+@media(max-width:680px){
+ .family-terms{padding:12px}
+ .family-summary{padding:10px;gap:8px}
+ .family-summary strong{font-size:15px}
+ .family-summary-hint{font-size:12px}
+ /* Keep each row a readable two-column comparison rather than squeezing 5 columns. */
+ .family-table,.family-table tbody{display:block}
+ .family-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ .family-table tr{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid #cbd8cb}
+ .family-table tr:last-child{border-bottom:0}
+ .family-table th,.family-table td{padding:9px 10px;font-size:14px;border-bottom:0;min-width:0}
+ .family-table tbody th{grid-column:1/-1;border-bottom:1px solid #e0e5db;background:#e8efe6}
+ .family-table td::before{content:attr(data-label);display:block;color:var(--muted);font-size:12px;font-weight:500;line-height:1.35;margin-bottom:3px}
+ .family-table td:nth-child(4),.family-table td:nth-child(5){grid-column:1/-1}
+ .family-table td:nth-child(4){border-top:1px solid #edf0eb}
+ .family-table td:nth-child(5){background:#fafbf8}
+}

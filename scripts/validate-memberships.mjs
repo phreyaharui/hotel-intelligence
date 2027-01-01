@@ -144,6 +144,10 @@ for(const row of family){
   familyIds.add(row.id);
   assert(validDay(row.checked)&&[row.breakfast,row.lounge,row.age].every(text),row.id+' family fields');
   assert(row.sources?.length, row.id+' family sources');
+  for(const key of ['breakfastRows','loungeRows']){
+    assert(Array.isArray(row[key])&&row[key].length,row.id+' '+key);
+    for(const cells of row[key])assert(Array.isArray(cells)&&cells.length===5&&cells.every(text),row.id+' '+key+' cells');
+  }
   for(const source of row.sources){
     const url=new URL(source.url);
     assert(text(source.label)&&url.protocol==='https:'&&!url.username&&!url.password&&!url.port,row.id+' family source');

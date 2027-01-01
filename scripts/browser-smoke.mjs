@@ -958,9 +958,23 @@ for(const [name,engine,opts] of [['desktop',chromium,{viewport:{width:1440,heigh
    for(const [id,pattern] of [['bonvoy',/12 歲.*2 名/],['hyatt',/2 成人＋2 兒童/],['lotte',/13 歲/],['centara-the1',/未滿 6 歲/],['one-harmony',/同床/],['emaar',/未滿 6 歲/],['melia-rewards',/第二房/],['shilla',/13 歲/],['fans',/Silk/],['jr-hotel',/大阪格蘭比亞/],['wyndham-rewards',/每次合格入住.*兩份/],['ascott-star',/中國.*日本/],['walkerhill-rewards',/13:00–17:00/],['new-otani',/未滿 12 歲/],['mulia-privilege',/Living Room/]]){
      await openPlan(page.locator('#list #'+id));
      const family=loyalty.locator('.family-terms');
+     const breakfast=family.locator('.family-breakfast'),lounge=family.locator('.family-lounge'),evidence=family.locator('.family-evidence');
+     assert(!await breakfast.evaluate(e=>e.open)&&!await lounge.evaluate(e=>e.open)&&!await evidence.evaluate(e=>e.open),id+' collapsed by default');
+     await breakfast.locator('summary').click();assert(await breakfast.evaluate(e=>e.open));
+     assert.equal(await breakfast.locator('thead th').count(),5);
+     assert((await breakfast.locator('tbody tr').count())>0);
+     assert(await breakfast.locator('tbody td.family-fee').first().isVisible());
+     assert(!await lounge.evaluate(e=>e.open),id+' independent collapse');
+     await lounge.locator('summary').click();
+     assert.equal(await lounge.locator('thead th').count(),5);
+     assert((await lounge.locator('tbody tr').count())>0);
+     await evidence.locator('summary').click();
      assert.match(await family.innerText(),pattern,id+' family rights');
      assert(await family.locator('.sources a').count()>0);
+     await breakfast.locator('summary').click();assert(!await breakfast.evaluate(e=>e.open));
      assert(await loyalty.locator('#loyaltyDialogContent').evaluate(e=>e.scrollWidth<=e.clientWidth+2),id+' family overflow');
+     assert(await family.evaluate(e=>e.getBoundingClientRect().width>=e.parentElement.clientWidth*.8),id+' family must span the detail');
+     if(!opts.isMobile)assert(await breakfast.evaluate(e=>e.getBoundingClientRect().width>=e.closest('.family-terms').clientWidth*.9),id+' desktop table must not squeeze into a grid column');
      await closePlan();
    }
    const familyIds=new Set(JSON.parse(readFileSync('data/family-benefits.json','utf8')).map(p=>p.id));

@@ -22,6 +22,45 @@
         "label": "東京麗思卡爾頓 Club 規則",
         "url": "https://www.ritzcarlton.com/en/hotels/tyorz-the-ritz-carlton-tokyo/club/"
       }
+    ],
+    "breakfastRows": [
+      [
+        "普卡至金卡｜亞太參與館",
+        "≤12 歲",
+        "每房最多 2 名兒童",
+        "免費；成人原價早餐或含早房價",
+        "父母或監護人同住同餐；限參與館指定自助餐"
+      ],
+      [
+        "白金／鈦金／大使｜亞太參與館",
+        "≤12 歲",
+        "每房最多 2 名兒童",
+        "免費；本人會籍早餐",
+        "無會籍早餐按普卡規則；兒童另房須合格房價或點數兌換"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "白金／鈦金／大使｜適用館",
+        "未統一",
+        "本人＋1 名同房旅伴",
+        "超額（含兒童）可能收費",
+        "本人房；部分奢華品牌無保證"
+      ],
+      [
+        "台北喜來登｜館別",
+        "≥12 歲",
+        "依館別／上述會籍條款",
+        "超額依館別",
+        "行政酒廊"
+      ],
+      [
+        "東京 Ritz-Carlton｜Club 房型",
+        "未滿12歲限 07:00–18:30",
+        "依房型",
+        "依房型及館別",
+        "非會籍自動禮遇"
+      ]
     ]
   },
   {
@@ -43,6 +82,38 @@
         "label": "新加坡濱海灣康萊德",
         "url": "https://www.hilton.com/en/hotels/sincici-conrad-singapore-marina-bay/amenities/"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Gold／Diamond／Diamond Reserve",
+        "未統一",
+        "本人＋1 名登記同房者",
+        "額外兒童依館別",
+        "非美國適用館早餐；美國多為餐飲額度"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "Gold",
+        "依館別",
+        "需升等至含酒廊房型",
+        "依房型",
+        "非固定資格"
+      ],
+      [
+        "Diamond／Diamond Reserve",
+        "未統一",
+        "本人＋1 名登記旅伴",
+        "額外兒童依館別",
+        "Reserve 適用 Premium Club；度假村例外"
+      ],
+      [
+        "新加坡濱海灣康萊德｜館別",
+        "未滿12歲 06:30–18:00、20:00–22:00",
+        "依會籍／房型",
+        "依館別",
+        "雞尾酒時段排除"
+      ]
     ]
   },
   {
@@ -64,6 +135,38 @@
         "label": "華盛頓國會山莊凱悅",
         "url": "https://www.hyatt.com/hyatt-regency/en-US/wasrw-hyatt-regency-washington-on-capitol-hill/regency-club"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Globalist（無酒廊或關閉）",
+        "由館別定義",
+        "2 成人＋2 兒童／日",
+        "合格名額免費；超額依館別",
+        "登記同房住客；特殊品牌及含早房價例外"
+      ],
+      [
+        "Globalist（酒廊營運）",
+        "依酒廊",
+        "依酒廊條款",
+        "依館別",
+        "不可套用無酒廊的兩大兩小條件"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "Globalist",
+        "依館別",
+        "依實際館別；不直接套2成人＋2兒童",
+        "超額依館別",
+        "適用有酒廊館；華盛頓國會山莊例本人＋1登記住客"
+      ],
+      [
+        "Club Lounge Access Award",
+        "依館別",
+        "依券規",
+        "無酒廊不給替代早餐",
+        "里程碑券非額外兒童通行"
+      ]
     ]
   },
   {
@@ -85,6 +188,45 @@
         "label": "下龍灣洲際",
         "url": "https://www.ihg.com/intercontinental/hotels/tw/zh/ha-long-bay/hphhl/hoteldetail/amenities"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Diamond（選迎賓早餐）",
+        "未統一",
+        "本人＋1 名同房登記住客",
+        "額外兒童依館別",
+        "限適用品牌"
+      ],
+      [
+        "Holiday Inn｜品牌兒童餐",
+        "美洲 ≤11；其他適用區 ≤12",
+        "每位家長 2 名；每家庭最多 4 名",
+        "免費兒童菜單；成人付費主餐",
+        "早餐適用依地區與房價"
+      ],
+      [
+        "Holiday Inn｜大中華早餐",
+        "年齡證明不足時 ≤140 公分",
+        "每位原價成人最多 2 名",
+        "合格兒童免費",
+        "指定含早房價與同住；自助餐規則"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "40／70晚里程碑 Annual Lounge Membership",
+        "依館別",
+        "本人＋1 名同行者",
+        "超額依館別",
+        "須選權益；Iberostar 同行須住客"
+      ],
+      [
+        "下龍灣洲際｜館別",
+        "≥12 歲",
+        "依館別",
+        "依館別",
+        "非全球通例"
+      ]
     ]
   },
   {
@@ -102,6 +244,38 @@
         "label": "ALL 會籍禮遇",
         "url": "https://all.accor.com/loyalty-program/cards-status-benefits-details/index.en.shtml"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Platinum 以上｜亞太適用館",
+        "各館定義",
+        "本人房內登記住客",
+        "合格名額免費；超額依館別",
+        "每日，部分國家排除"
+      ],
+      [
+        "Diamond 以上｜其他地區",
+        "各館定義",
+        "本人房內登記住客",
+        "合格名額免費；超額依館別",
+        "指定週末早餐"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "Platinum 以上",
+        "依館別",
+        "本人及同房登記住客",
+        "額外依館別",
+        "適用有酒廊館"
+      ],
+      [
+        "Diamond 以上｜Fairmont Gold",
+        "兒童年齡由館別定義",
+        "最多2成人＋2兒童",
+        "超額依館別",
+        "非外來賓客通行"
+      ]
     ]
   },
   {
@@ -131,6 +305,59 @@
         "label": "台南香格里拉館別規則",
         "url": "https://www.shangri-la.com/tc/tainan/fareasternplazashangrila/rooms-suites/horizon-club/horizon-deluxe-room/"
       }
+    ],
+    "breakfastRows": [
+      [
+        "所有會員｜全日餐廳",
+        "≤6 歲",
+        "最多 2 名兒童",
+        "免費；超額 6 歲以下半價",
+        "隨成人用餐；登記住客；阿布達比館免費門檻 ≤5 歲"
+      ],
+      [
+        "所有會員｜全日餐廳",
+        "7–11 歲",
+        "依館別",
+        "成人價 50%",
+        "集團自助餐政策"
+      ],
+      [
+        "Jade 以上",
+        "未統一",
+        "本人＋1 名同房旅伴",
+        "含早餐；額外兒童依上列",
+        "會籍早餐與兒童用餐政策分開"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "Diamond／Polaris",
+        "未統一",
+        "本人＋1 同房旅伴＋1 額外賓客（可非住客）",
+        "超額可能收費",
+        "集團條款"
+      ],
+      [
+        "新加坡 Horizon Club",
+        "平日 ≥12；週末各年齡",
+        "依館別",
+        "超額依館別",
+        "週一至五限制"
+      ],
+      [
+        "雅加達｜館別",
+        "18:00後 ≥18",
+        "依館別",
+        "依館別",
+        "館別時段"
+      ],
+      [
+        "阿布達比｜館別",
+        "未滿12歲需成人陪同",
+        "家庭酒廊",
+        "依館別",
+        "與兒童餐年齡分開"
+      ]
     ]
   },
   {
@@ -148,6 +375,31 @@
         "label": "下龍灣洲際",
         "url": "https://www.ihg.com/intercontinental/hotels/tw/zh/ha-long-bay/hphhl/hoteldetail/amenities"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Ambassador｜中國大陸",
+        "未統一",
+        "會員本人",
+        "額外早餐依館別",
+        "限適用洲際"
+      ],
+      [
+        "Royal Ambassador（無酒廊）",
+        "未統一",
+        "本人＋1 名同房登記者",
+        "額外兒童依館別",
+        "不疊加 IHG Diamond 早餐"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "Royal Ambassador",
+        "未統一",
+        "本人＋同房1人",
+        "超額依館別",
+        "專屬 Club InterContinental；下龍灣館 ≥12"
+      ]
     ]
   },
   {
@@ -169,6 +421,24 @@
         "label": "台北老爺館別禮遇",
         "url": "https://oneharmony.okura.com/asia-pacific/taiwan/hotel-royal-nikko-taipei/"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Exclusive Plus",
+        "同床兒童排除",
+        "本人＋最多 2 名同房旅伴",
+        "同床兒童另確認／可能收費",
+        "指定直訂房價；日文正式條款為準"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "公開會籍",
+        "未公布",
+        "未公布全計畫酒廊權益",
+        "依館別",
+        "Plus One／Premium Selection 或含個別 VIP Lounge"
+      ]
     ]
   },
   {
@@ -190,6 +460,24 @@
         "label": "Diamond 會籍",
         "url": "https://www.seibuprince.com/loyalty/tier-status/diamond"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Platinum／Diamond",
+        "免費同住兒童排除",
+        "本人及同房旅伴",
+        "付費登記兒童依館別",
+        "指定館；免費同住不等於免費早餐"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "Diamond",
+        "未統一",
+        "本人及同房同行者",
+        "超額依館別",
+        "指定館；滿席可能無法進入"
+      ]
     ]
   },
   {
@@ -207,6 +495,24 @@
         "label": "會員等級禮遇",
         "url": "https://www.lottehotel.com/global/en/membership/rewards"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Silver 里程碑／Gold 以上",
+        "未公布",
+        "單人早餐券；每次住宿 1 次",
+        "額外兒童依館別",
+        "韓國適用 LOTTE HOTELS"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "Gold／Platinum／Diamond",
+        "≥13 歲",
+        "1 名住客＋1 同行者",
+        "超額依館別",
+        "含 Club Lounge 房型；單人券無免費同行"
+      ]
     ]
   },
   {
@@ -220,6 +526,24 @@
         "label": "CentaraThe1 等級禮遇",
         "url": "https://centarathe1.centarahotelsresorts.com/about/benefit.html/?lang=en"
       }
+    ],
+    "breakfastRows": [
+      [
+        "所有公開卡別",
+        "未公布統一規則",
+        "未公布固定免費兒童早餐",
+        "依房價／館別",
+        "含早房價、餐飲優惠及館別專案另計"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "Platinum Elite",
+        "免費兒童名額未滿6歲",
+        "同房2成人＋1名未滿6歲兒童",
+        "超額依館別",
+        "有Club之館；6歲以上不必然禁止入場"
+      ]
     ]
   },
   {
@@ -233,6 +557,31 @@
         "label": "MyMillennium 會員條款 §7.1.2、7.1.4",
         "url": "https://www.millenniumhotels.com/en/my-millennium/terms-and-conditions/"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Silver／Prestige｜兒童餐",
+        "≤6 歲",
+        "最多 2 名兒童",
+        "免費；至少 2 名付費住店賓客",
+        "參與餐廳；早餐適用菜單須確認"
+      ],
+      [
+        "Prestige｜酒廊不可用",
+        "不適用",
+        "本人早餐最多 3 日",
+        "額外兒童無保證",
+        "酒廊替代禮遇"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "Prestige",
+        "同行須成人",
+        "本人＋1 成人",
+        "兒童及其他人依館別",
+        "參與且酒廊營運館"
+      ]
     ]
   },
   {
@@ -246,6 +595,31 @@
         "label": "Jumeirah One 條款",
         "url": "https://mediastream.jumeirah.com/en/loyalty/help-and-support/terms-and-conditions/programme-rules"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Silver／Gold／Platinum",
+        "未統一",
+        "本人＋1 名旅伴／日",
+        "額外兒童依館別",
+        "會員早餐"
+      ],
+      [
+        "Platinum｜兒童餐",
+        "≤12 歲",
+        "每位購買主餐成人最多 2 名",
+        "免費指定兒童菜單",
+        "參與餐廳；非保證自助早餐"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "所有公開卡別",
+        "依館別",
+        "未公布固定行政酒廊權益",
+        "依房型／館別",
+        "含酒廊房型與其他專案另計"
+      ]
     ]
   },
   {
@@ -259,6 +633,24 @@
         "label": "Radisson Rewards 條款",
         "url": "https://www.radissonhotels.com/en-us/terms-and-conditions"
       }
+    ],
+    "breakfastRows": [
+      [
+        "VIP",
+        "未統一",
+        "本人＋1 名登記住客",
+        "額外兒童依館別",
+        "會員房；亞太自助早餐；長住排除"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "VIP",
+        "未統一",
+        "VIP專屬區域僅本人",
+        "其他住客依館別",
+        "不是通用行政酒廊"
+      ]
     ]
   },
   {
@@ -276,6 +668,24 @@
         "label": "GHA 計畫條款及參與品牌",
         "url": "https://zh.ghadiscovery.com/terms-conditions"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Titanium",
+        "未統一",
+        "本人＋1 名同房住客",
+        "額外兒童依館別",
+        "指定品牌／館、合格直訂純住房價；含早不退"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "Titanium",
+        "依館別",
+        "無普遍酒廊禮遇",
+        "依房型",
+        "免費早餐非酒廊；本身房型含酒廊者例外"
+      ]
     ]
   },
   {
@@ -293,6 +703,24 @@
         "label": "Leaders Club FAQ",
         "url": "https://www.lhw.com/leaders-club/faqs"
       }
+    ],
+    "breakfastRows": [
+      [
+        "所有 Leaders Club 會員",
+        "未統一",
+        "本人＋1 名同房住客",
+        "額外兒童依館別",
+        "合格預訂每日歐陸早餐"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "所有公開卡別",
+        "依館別",
+        "未公布固定行政酒廊權益",
+        "依房型／館別",
+        "含酒廊房型與其他專案另計"
+      ]
     ]
   },
   {
@@ -310,6 +738,31 @@
         "label": "SLH 訂房條款",
         "url": "https://slh.com/about-slh/reservation-terms-and-conditions"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Club 01",
+        "依館別",
+        "無固定會籍早餐",
+        "依房價",
+        "不是額外兒童禮遇"
+      ],
+      [
+        "Club 02／Club 03",
+        "未統一",
+        "本人＋1 名賓客／日",
+        "額外兒童依館別",
+        "歐陸早餐"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "所有公開卡別",
+        "依館別",
+        "未公布固定行政酒廊權益",
+        "依房型／館別",
+        "含酒廊房型與其他專案另計"
+      ]
     ]
   },
   {
@@ -323,6 +776,24 @@
         "label": "I Prefer 計畫條款",
         "url": "https://iprefer.com/policy/ipreferterms"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Titanium",
+        "未統一",
+        "每日雙人早餐",
+        "額外兒童依館別",
+        "指定飯店，條件依館"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "所有公開卡別",
+        "依館別",
+        "未公布固定行政酒廊權益",
+        "依房型／館別",
+        "含酒廊房型與其他專案另計"
+      ]
     ]
   },
   {
@@ -340,6 +811,31 @@
         "label": "首爾新羅房價館別條件",
         "url": "https://www.shillahotels.com/en/theshilla/seoul/offers/packageDetail.do?no=56477"
       }
+    ],
+    "breakfastRows": [
+      [
+        "所有公開卡別",
+        "未公布統一規則",
+        "未公布固定免費兒童早餐",
+        "依房價／館別",
+        "含早房價、餐飲優惠及館別專案另計"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "Diamond｜指定館",
+        "依館別",
+        "最多2人含會員",
+        "超額依館別",
+        "首爾、峴港、西安；含酒廊房價不重複"
+      ],
+      [
+        "首爾新羅｜館別",
+        "一般≥13；部分週末/假日12–15時未滿13成人陪同",
+        "依房價",
+        "依館別",
+        "例外依具體方案確認"
+      ]
     ]
   },
   {
@@ -361,6 +857,31 @@
         "label": "Sol y Nieve 家庭專區",
         "url": "https://www.melia.com/zh/hotels/spain/sierra-nevada/melia-sol-y-nieve/the-level"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Silver 以上",
+        "未統一",
+        "一位同行者（可非住客）",
+        "同行者免費；會員購原價早餐",
+        "純住房價；全包等例外"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "Platinum／Platinum for Life",
+        "依館別",
+        "適用VIP區域；同一訂單第二房住客亦可享",
+        "容量及付費優先",
+        "2027新條款；未含早餐的房價不加早餐"
+      ],
+      [
+        "Jardines del Teide｜館別",
+        "≥16 歲",
+        "依館別",
+        "依館別",
+        "The Level；Sol y Nieve另分成人／家庭專區"
+      ]
     ]
   },
   {
@@ -378,6 +899,24 @@
         "label": "ONYX Rewards 條款",
         "url": "https://e.onyx-rewards.com/home/terms-conditions"
       }
+    ],
+    "breakfastRows": [
+      [
+        "所有公開卡別",
+        "未公布統一規則",
+        "未公布固定免費兒童早餐",
+        "依房價／館別",
+        "含早房價、餐飲優惠及館別專案另計"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "Platinum",
+        "未統一",
+        "原則會員本人；同房者或有例外",
+        "額外依館別",
+        "合格直訂指定館"
+      ]
     ]
   },
   {
@@ -399,6 +938,31 @@
         "label": "深圳朗廷房價規則",
         "url": "https://www.langhamhotels.com/en/the-langham/shenzhen/offers/celebrate-offers/brilliant-member-flexible-rate/"
       }
+    ],
+    "breakfastRows": [
+      [
+        "基本公開卡別｜至1/11",
+        "未公布",
+        "未公布固定兒童早餐",
+        "依房價",
+        "Ruby／尊尚邀請權益另依條款"
+      ],
+      [
+        "1/12 起新制",
+        "未公布",
+        "未公布固定兒童早餐",
+        "依房價",
+        "尚未生效；房型與升等券分開"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "基本會籍／1月12日新制",
+        "依館別",
+        "未公布固定權益；邀請級依條款",
+        "依館別",
+        "深圳行政房酒廊依早餐人數"
+      ]
     ]
   },
   {
@@ -412,6 +976,24 @@
         "label": "Choice 會員規則 Elite Free Radisson Breakfast",
         "url": "https://www.choicehotels.com/choice-privileges/rules-regulations"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Diamond／Titanium",
+        "未統一",
+        "本人＋1 名登記住客",
+        "額外兒童依館別",
+        "美洲及加勒比海指定 Radisson／Park Plaza；非送餐"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "所有公開卡別",
+        "依館別",
+        "未公布固定行政酒廊權益",
+        "依房型／館別",
+        "含酒廊房型與其他專案另計"
+      ]
     ]
   },
   {
@@ -429,6 +1011,24 @@
         "label": "會員權益表",
         "url": "https://travelpass.sonesta.com/wp-content/uploads/2025/07/STP-Member-Benefits.pdf#page=1"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Gold／Platinum",
+        "未統一",
+        "本人房每日早餐券或額度",
+        "額外兒童依館別",
+        "參與館；依品牌及館別"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "所有公開卡別",
+        "依館別",
+        "未公布固定行政酒廊權益",
+        "依房型／館別",
+        "含酒廊房型與其他專案另計"
+      ]
     ]
   },
   {
@@ -454,6 +1054,38 @@
         "label": "關島館",
         "url": "https://www.dusit.com/dusitbeach-resortguam/dusit-club-rooms/"
       }
+    ],
+    "breakfastRows": [
+      [
+        "所有公開卡別",
+        "未公布統一規則",
+        "未公布固定免費兒童早餐",
+        "依房價／館別",
+        "含早房價、餐飲優惠及館別專案另計"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "Platinum",
+        "依館別",
+        "未公布免費同行人數",
+        "額外依館別",
+        "合格訂房指定 Club Lounge"
+      ],
+      [
+        "杜拜 Dusit Thani｜館別",
+        "≥12 歲",
+        "依館別",
+        "額外同行者收費",
+        "館別限制"
+      ],
+      [
+        "關島 Dusit Beach Resort｜館別",
+        "兒童06:30–18:00；18–19時≥18",
+        "依館別",
+        "依館別",
+        "酒精限≥21歲"
+      ]
     ]
   },
   {
@@ -475,6 +1107,24 @@
         "label": "計畫條款",
         "url": "https://www.tajhotels.com/en-in/taj-innercircle/terms-and-conditions"
       }
+    ],
+    "breakfastRows": [
+      [
+        "所有公開卡別",
+        "未公布統一規則",
+        "未公布固定免費兒童早餐",
+        "依房價／館別",
+        "含早房價、餐飲優惠及館別專案另計"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "Platinum",
+        "未統一",
+        "本人及同住旅伴",
+        "超額依館別",
+        "參與館；事先預約、本人在場"
+      ]
     ]
   },
   {
@@ -488,6 +1138,31 @@
         "label": "MGH 官方 FAQ",
         "url": "https://www.mitsuifudosan-hotelmanagement.com/mgh-rewards-club/eng/faq.html"
       }
+    ],
+    "breakfastRows": [
+      [
+        "各級達里程碑",
+        "未公布",
+        "依早餐券張數；可同日多張",
+        "超過券數依館別",
+        "同行住客；合格訂房"
+      ],
+      [
+        "Diamond",
+        "未公布",
+        "本人每次入住早餐",
+        "同行者另具 Diamond 或券才適用",
+        "不含額外免費兒童名額"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "所有公開卡別",
+        "依館別",
+        "未公布固定行政酒廊權益",
+        "依房型／館別",
+        "含酒廊房型與其他專案另計"
+      ]
     ]
   },
   {
@@ -505,6 +1180,31 @@
         "label": "兒童用餐正式條款",
         "url": "https://www.ubyemaar.com/en-ae/terms-and-conditions/"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Platinum｜兒童餐",
+        "未滿 6 歲",
+        "1 名兒童／會員",
+        "免費",
+        "陪同、參與餐廳；不保證自助早餐"
+      ],
+      [
+        "Platinum｜兒童餐",
+        "6–12 歲",
+        "指定兒童菜單",
+        "50%",
+        "內用；Rove 排除；不可疊加"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "Platinum",
+        "未統一",
+        "本人；同行人數未公布",
+        "額外依館別",
+        "指定飯店 Club Lounge"
+      ]
     ]
   },
   {
@@ -526,6 +1226,38 @@
         "label": "Families by M.O. 家庭方案",
         "url": "https://cms.mandarinoriental.com/en/offers/families-by-mo"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Fan",
+        "未公布",
+        "可選本人早餐＋第二份",
+        "額外兒童依館別",
+        "合格直訂最多選 2 項禮遇"
+      ],
+      [
+        "Silk（邀請）",
+        "未公布",
+        "每日雙人早餐",
+        "額外兒童依館別",
+        "官網合格直訂；Pearl 細則另確認"
+      ],
+      [
+        "Families by M.O.｜家庭專案",
+        "未滿 13 歲",
+        "指定兒童菜單",
+        "依專案免費",
+        "非會籍常態；不保證自助早餐"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "所有公開卡別",
+        "依館別",
+        "未公布固定行政酒廊權益",
+        "依房型／館別",
+        "含酒廊房型與其他專案另計"
+      ]
     ]
   },
   {
@@ -543,6 +1275,24 @@
         "label": "JR Hotel Members 會員禮遇",
         "url": "https://www.jrhotel-m.jp/special/lang/en/member.html"
       }
+    ],
+    "breakfastRows": [
+      [
+        "所有公開卡別",
+        "未公布統一規則",
+        "未公布固定免費兒童早餐",
+        "依房價／館別",
+        "含早房價、餐飲優惠及館別專案另計"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "Gold｜大阪格蘭比亞",
+        "未公布",
+        "本人＋1 同房同行者；一次券",
+        "超額依館別",
+        "提前至少1天；京都已終止"
+      ]
     ]
   },
   {
@@ -560,6 +1310,24 @@
         "label": "Club ITC 正式條款",
         "url": "https://www.itchotels.com/in/en/clubitc/terms"
       }
+    ],
+    "breakfastRows": [
+      [
+        "公開卡別",
+        "未公布",
+        "未公布額外兒童早餐",
+        "依館別",
+        "Platinum Select 首次達標套房券含早依券面"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "Platinum／Platinum Select",
+        "未公布",
+        "指定酒廊；免費同行人數未公布",
+        "另具資格的非住客消費實付",
+        "依館別"
+      ]
     ]
   },
   {
@@ -581,6 +1349,24 @@
         "label": "2026 季節兒童餐活動公告",
         "url": "https://www.omnihotels.com/media-center/recent-news/2026/05/14/16/19/omni-hotels-resorts-announces-new-and-returning-summer-favorites-and-exclusive-offers"
       }
+    ],
+    "breakfastRows": [
+      [
+        "所有公開卡別",
+        "未公布統一規則",
+        "未公布固定免費兒童早餐",
+        "依房價／館別",
+        "含早房價、餐飲優惠及館別專案另計"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "所有公開卡別",
+        "依館別",
+        "未公布固定行政酒廊權益",
+        "依房型／館別",
+        "含酒廊房型與其他專案另計"
+      ]
     ]
   },
   {
@@ -602,6 +1388,45 @@
         "label": "東京 ZEN 兒童及酒廊規則",
         "url": "https://www.newotani.co.jp/en/tokyo/stay/exe/info/for-children/"
       }
+    ],
+    "breakfastRows": [
+      [
+        "New Otani Club｜新潟 Italia-Ken",
+        "免費同床兒童排除",
+        "同住家人早餐",
+        "額外兒童依館別",
+        "合格會員價；指定館早餐折扣另計"
+      ],
+      [
+        "東京 ZEN 房型（非會籍）",
+        "≤3 歲",
+        "最多 2 名兒童／房（房型規則）",
+        "免費",
+        "同床；含 ZEN Lounge 餐飲"
+      ],
+      [
+        "東京 ZEN 房型（非會籍）",
+        "4–12 歲",
+        "最多 2 名兒童／房（房型規則）",
+        "¥9,000；會員 ¥6,000",
+        "同床兒童加價含 ZEN Lounge 餐飲"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "New Otani Club",
+        "未滿12歲請勿進入",
+        "會員＋最多2名非會員同行",
+        "超額依館別",
+        "指定館及適用時段"
+      ],
+      [
+        "東京 ZEN 房型",
+        "未滿15歲17:30後請勿進入",
+        "依房型；兒童同床最多2名",
+        "依住房兒童收費",
+        "不同於 NOC Lounge"
+      ]
     ]
   },
   {
@@ -619,6 +1444,24 @@
         "label": "會員條款",
         "url": "https://www.withbanyan.com/terms-conditions"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Wanderer 至 Luminary",
+        "未公布",
+        "未公布固定兒童早餐",
+        "依房價",
+        "各度假村方案另計"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "所有公開卡別",
+        "依館別",
+        "未公布固定行政酒廊權益",
+        "依房型／館別",
+        "含酒廊房型與其他專案另計"
+      ]
     ]
   },
   {
@@ -636,6 +1479,24 @@
         "label": "計畫條款",
         "url": "https://www.roccofortehotels.com/the-finer-details/rocco-forte-friends-terms-conditions/"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Friends",
+        "未公布",
+        "未公布固定兒童早餐",
+        "常態餐飲85折不含早餐",
+        "Forte Family及含早房價另計"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "所有公開卡別",
+        "依館別",
+        "未公布固定行政酒廊權益",
+        "依房型／館別",
+        "含酒廊房型與其他專案另計"
+      ]
     ]
   },
   {
@@ -653,6 +1514,24 @@
         "label": "COMO Club C4 新加坡條款",
         "url": "https://www.comoclub.com/web-terms-and-conditions/sg/C4"
       }
+    ],
+    "breakfastRows": [
+      [
+        "C4 以上",
+        "未統一",
+        "雙人早餐",
+        "額外兒童依館別",
+        "指定 COMO；本人登記合格房價"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "所有公開卡別",
+        "依館別",
+        "未公布固定行政酒廊權益",
+        "依房型／館別",
+        "含酒廊房型與其他專案另計"
+      ]
     ]
   },
   {
@@ -670,6 +1549,24 @@
         "label": "AYANA 會員權益",
         "url": "https://www.ayana.com/rewards/member-benefits/"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Platinum",
+        "成人或兒童均可；未列年齡",
+        "本人＋1 名同行者；一次",
+        "免費；超額依館別",
+        "合格純住房價；AYANA Bali、Komodo 排除"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "所有公開卡別",
+        "依館別",
+        "未公布固定行政酒廊權益",
+        "依房型／館別",
+        "含酒廊房型與其他專案另計"
+      ]
     ]
   },
   {
@@ -683,6 +1580,24 @@
         "label": "帝國飯店 Imperial Club International",
         "url": "https://www.imperialhotel.co.jp/en/iclub"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Imperial Club International",
+        "未公布",
+        "未公布固定兒童早餐",
+        "餐飲9折；早餐依房價",
+        "指定館別／住宿方案"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "Imperial Club｜東京本館14–16層",
+        "未公布",
+        "合格房型會員；免費攜伴未公布",
+        "依館別",
+        "09:00–17:00；大阪無此權益"
+      ]
     ]
   },
   {
@@ -696,6 +1611,24 @@
         "label": "THE PALACE CLUB 官方規約",
         "url": "https://www.palacehotel.co.jp/thepalaceclub/"
       }
+    ],
+    "breakfastRows": [
+      [
+        "所有公開卡別",
+        "未公布統一規則",
+        "未公布固定免費兒童早餐",
+        "依房價／館別",
+        "含早房價、餐飲優惠及館別專案另計"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "所有公開卡別",
+        "依館別",
+        "未公布固定行政酒廊權益",
+        "依房型／館別",
+        "含酒廊房型與其他專案另計"
+      ]
     ]
   },
   {
@@ -713,6 +1646,24 @@
         "label": "會員優惠",
         "url": "https://www.luxresorts.com/en/membership-program"
       }
+    ],
+    "breakfastRows": [
+      [
+        "LUX* Private Club",
+        "未公布",
+        "未公布固定兒童早餐",
+        "指定館兒童房餐飲額外費用可有折扣",
+        "模里西斯指定館；依預訂與券面"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "所有公開卡別",
+        "依館別",
+        "未公布固定行政酒廊權益",
+        "依房型／館別",
+        "含酒廊房型與其他專案另計"
+      ]
     ]
   },
   {
@@ -734,6 +1685,24 @@
         "label": "兒童餐折扣 FAQ",
         "url": "https://help.accorplus.com/hc/en-au/articles/48417311524121-Would-the-ALL-Accor-Explorer-dining-discount-be-applicable-for-children"
       }
+    ],
+    "breakfastRows": [
+      [
+        "ALL Accor+ Explorer",
+        "未統一",
+        "無免費兒童早餐",
+        "成人標準菜單 7 折；兒童菜單不折",
+        "Stay Plus 純住房；ALL 菁英禮遇獨立"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "Explorer 自身（附 ALL Gold）",
+        "依館別",
+        "無固定通行",
+        "依館別",
+        "ALL Platinum以上另依ALL規則"
+      ]
     ]
   },
   {
@@ -751,6 +1720,24 @@
         "label": "H Rewards 條款 §4.2.3",
         "url": "https://hrewards.com/en/legal/terms-of-participation"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Platinum",
+        "未統一",
+        "每合格房晚最多 2 份",
+        "額外兒童依館別",
+        "參與品牌範圍版本不一；含早不另贈"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "所有公開卡別",
+        "依館別",
+        "未公布固定行政酒廊權益",
+        "依房型／館別",
+        "含酒廊房型與其他專案另計"
+      ]
     ]
   },
   {
@@ -768,6 +1755,24 @@
         "label": "THE A-LIST 會員介紹",
         "url": "https://brochner-hotels.com/the-a-list"
       }
+    ],
+    "breakfastRows": [
+      [
+        "A-LIST",
+        "未定義",
+        "本人＋1 名同行者／日",
+        "同行者免費；本人須含早或購買",
+        "年度贈住宿會員＋最多3名同行者含早"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "A-LIST｜Wine Hour",
+        "未公布",
+        "最多4名同行者",
+        "依實際酒吧禮遇",
+        "17:00–18:00；非行政酒廊"
+      ]
     ]
   },
   {
@@ -785,6 +1790,24 @@
         "label": "會員規則",
         "url": "https://amazzingclub.cathayhotel.com.tw/terms-of-member"
       }
+    ],
+    "breakfastRows": [
+      [
+        "所有公開卡別",
+        "未公布統一規則",
+        "未公布固定免費兒童早餐",
+        "依房價／館別",
+        "含早房價、餐飲優惠及館別專案另計"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "所有公開卡別",
+        "依館別",
+        "未公布固定行政酒廊權益",
+        "依房型／館別",
+        "含酒廊房型與其他專案另計"
+      ]
     ]
   },
   {
@@ -798,6 +1821,24 @@
         "label": "2027 福容家會員禮遇",
         "url": "https://www.fullon-hotels.com.tw/tw/news-detail/3517/"
       }
+    ],
+    "breakfastRows": [
+      [
+        "2027 福容家各級",
+        "未公布",
+        "未公布固定兒童早餐",
+        "加人、加床不適用住房折扣",
+        "嘉義voco另依IHG"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "所有公開卡別",
+        "依館別",
+        "未公布固定行政酒廊權益",
+        "依房型／館別",
+        "含酒廊房型與其他專案另計"
+      ]
     ]
   },
   {
@@ -815,6 +1856,24 @@
         "label": "會員服務條款",
         "url": "https://www.checkhotels.com/zh_tw/terms-of-service/"
       }
+    ],
+    "breakfastRows": [
+      [
+        "所有公開卡別",
+        "未公布統一規則",
+        "未公布固定免費兒童早餐",
+        "依房價／館別",
+        "含早房價、餐飲優惠及館別專案另計"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "所有公開卡別",
+        "依館別",
+        "未公布固定行政酒廊權益",
+        "依房型／館別",
+        "含酒廊房型與其他專案另計"
+      ]
     ]
   },
   {
@@ -836,6 +1895,24 @@
         "label": "全球會籍表",
         "url": "https://www.wyndhamhotels.com/wyndham-rewards/member-levels"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Diamond｜亞太 Elite Welcome",
+        "同行者未定義年齡",
+        "每次入住最多 2 份；非每日",
+        "免費或選 500 點；超額另計",
+        "本人及同房登記者；合格直訂；含早不另贈；OTA／點數房排除"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "所有公開卡別",
+        "依館別",
+        "未公布固定行政酒廊權益",
+        "依房型／館別",
+        "含酒廊房型與其他專案另計"
+      ]
     ]
   },
   {
@@ -857,6 +1934,24 @@
         "label": "義大利會員住房方案",
         "url": "https://www.worldhotels.com/content/luxury-hotels/en_US/offers/smart-rewards.html"
       }
+    ],
+    "breakfastRows": [
+      [
+        "舊制 Gold 至 Diamond Select",
+        "未統一",
+        "義大利指定房價早餐",
+        "額外兒童依館別",
+        "Smart Rewards 住宿方案；1/5 新制未列固定早餐"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "所有公開卡別",
+        "依館別",
+        "未公布固定行政酒廊權益",
+        "依房型／館別",
+        "含酒廊房型與其他專案另計"
+      ]
     ]
   },
   {
@@ -882,6 +1977,31 @@
         "label": "Brooklyn Bridge 早餐額度方案",
         "url": "https://www.1hotels.com/index.php/brooklyn-bridge/offers/breakfast-on-us-for-mission-members"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Mission｜東京含早方案",
+        "未公布",
+        "指定餐廳每日早餐",
+        "依預訂人數",
+        "指定會員房價，非全館通例"
+      ],
+      [
+        "Mission｜Brooklyn Bridge",
+        "未公布",
+        "每次最高 US$50 餐飲額度",
+        "超額自付",
+        "指定早餐方案，非每日免費"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "所有公開卡別",
+        "依館別",
+        "未公布固定行政酒廊權益",
+        "依房型／館別",
+        "含酒廊房型與其他專案另計"
+      ]
     ]
   },
   {
@@ -899,6 +2019,24 @@
         "label": "臻伴服務介紹",
         "url": "https://www.peninsula.com/en/global-pages/china-crm-programme"
       }
+    ],
+    "breakfastRows": [
+      [
+        "悅享臻友（北京／上海／香港）",
+        "未公布",
+        "官網未公布份數",
+        "額外兒童依館別",
+        "微信小程序直訂"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "所有公開卡別",
+        "依館別",
+        "未公布固定行政酒廊權益",
+        "依房型／館別",
+        "含酒廊房型與其他專案另計"
+      ]
     ]
   },
   {
@@ -920,6 +2058,24 @@
         "label": "2026年度會員禮遇（已到期）",
         "url": "https://www.muhotels.com/zh-tw/news/899"
       }
+    ],
+    "breakfastRows": [
+      [
+        "寒舍生活 App 會員",
+        "未公布",
+        "未公布固定兒童早餐",
+        "依房價及館別",
+        "喜來登、艾美另依萬豪；舊年度券不沿用"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "礁溪寒沐 MU TOP｜房型／住房專案",
+        "兒童年齡未公布",
+        "合格房客；額外訪客依館別",
+        "成人NT$1,200；兒童NT$600",
+        "非寒舍生活會籍通用；18+僅威士忌體驗"
+      ]
     ]
   },
   {
@@ -937,6 +2093,31 @@
         "label": "新制及轉換公告",
         "url": "https://www.tokyuhotels.co.jp/loyalty/index.html"
       }
+    ],
+    "breakfastRows": [
+      [
+        "現行 Comfort Members",
+        "未統一",
+        "無固定兒童早餐",
+        "依館別",
+        "Diamond／Black 餐廳優惠"
+      ],
+      [
+        "2027 新制 Titanium（尚未生效）",
+        "待公布",
+        "免費早餐；人數待公布",
+        "待公布",
+        "4 月部分館先行；9 月全面開始；3 月細則"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "所有公開卡別",
+        "依館別",
+        "未公布固定行政酒廊權益",
+        "依房型／館別",
+        "含酒廊房型與其他專案另計"
+      ]
     ]
   },
   {
@@ -958,6 +2139,31 @@
         "label": "新德里套房專案",
         "url": "https://www.oberoihotels.com/hotels-in-delhi/offers/suite-experiences/"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Oberoi One",
+        "未公布",
+        "未公布固定兒童早餐",
+        "餐飲9折；早餐依房價",
+        "會員通常權益"
+      ],
+      [
+        "Fans of M.O.｜O&MO聯盟方案",
+        "未公布",
+        "每日早餐；未列兒童名額",
+        "依方案",
+        "指定官網專案最多兩房，本人住一房"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "Oberoi One",
+        "未公布",
+        "未公布固定行政酒廊",
+        "依房價",
+        "新德里 Suite Experiences 方案另含 Residents’ Lounge"
+      ]
     ]
   },
   {
@@ -979,6 +2185,24 @@
         "label": "計畫條款",
         "url": "https://www.montecarlosbm.com/en/general-conditions-my-monte-carlo"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Platinum",
+        "未公布",
+        "餐廳早餐；同行人數未公布",
+        "額外兒童依館別",
+        "住宿期間；Gold 未列"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "所有公開卡別",
+        "依館別",
+        "未公布固定行政酒廊權益",
+        "依房型／館別",
+        "含酒廊房型與其他專案另計"
+      ]
     ]
   },
   {
@@ -996,6 +2220,24 @@
         "label": "會籍制度",
         "url": "https://the-fujita-members.fujita-kanko.co.jp/en/about/members-stage"
       }
+    ],
+    "breakfastRows": [
+      [
+        "所有公開卡別",
+        "未公布統一規則",
+        "未公布固定免費兒童早餐",
+        "依房價／館別",
+        "含早房價、餐飲優惠及館別專案另計"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "所有公開卡別",
+        "依館別",
+        "未公布固定行政酒廊權益",
+        "依房型／館別",
+        "含酒廊房型與其他專案另計"
+      ]
     ]
   },
   {
@@ -1013,6 +2255,24 @@
         "label": "OMO Points FAQ",
         "url": "https://hoshinoresorts.com/ja/sp/faq/omopoints/about/"
       }
+    ],
+    "breakfastRows": [
+      [
+        "所有公開卡別",
+        "未公布統一規則",
+        "未公布固定免費兒童早餐",
+        "依房價／館別",
+        "含早房價、餐飲優惠及館別專案另計"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "所有公開卡別",
+        "依館別",
+        "未公布固定行政酒廊權益",
+        "依房型／館別",
+        "含酒廊房型與其他專案另計"
+      ]
     ]
   },
   {
@@ -1026,6 +2286,24 @@
         "label": "四級會員禮遇與FAQ",
         "url": "https://www.constancehotels.com/en/loyalty-program/"
       }
+    ],
+    "breakfastRows": [
+      [
+        "所有公開卡別",
+        "未公布統一規則",
+        "未公布固定免費兒童早餐",
+        "依房價／館別",
+        "含早房價、餐飲優惠及館別專案另計"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "所有公開卡別",
+        "依館別",
+        "未公布固定行政酒廊權益",
+        "依房型／館別",
+        "含酒廊房型與其他專案另計"
+      ]
     ]
   },
   {
@@ -1043,6 +2321,24 @@
         "label": "餐飲及房價條款",
         "url": "https://www.crystalbrookcollection.com/crowd-tcs"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Crowd 會員",
+        "未公布",
+        "無固定免費兒童早餐",
+        "餐飲9折，每筆最多折 A$80",
+        "指定餐廳；假日／促銷排除"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "所有公開卡別",
+        "依館別",
+        "未公布固定行政酒廊權益",
+        "依房型／館別",
+        "含酒廊房型與其他專案另計"
+      ]
     ]
   },
   {
@@ -1056,6 +2352,24 @@
         "label": "Santhiya 會員及回饋條款",
         "url": "https://www.santhiya.com/privilege"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Santhiya 各級",
+        "未公布",
+        "未公布固定兒童早餐",
+        "合格餐飲可使用5–20%回饋",
+        "回饋非免費早餐"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "所有公開卡別",
+        "依館別",
+        "未公布固定行政酒廊權益",
+        "依房型／館別",
+        "含酒廊房型與其他專案另計"
+      ]
     ]
   },
   {
@@ -1081,6 +2395,31 @@
         "label": "館別兒童限制",
         "url": "https://www.walkerhill.com/grandwalkerhillseoul/en/Package/8625"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Walkerhill Rewards",
+        "未公布",
+        "未公布固定兒童早餐",
+        "依房價",
+        "住宿集章與餐飲積點"
+      ],
+      [
+        "Grand Club 房型",
+        "依館別",
+        "含早餐",
+        "依房型人數",
+        "平日The Buffet、週末／假日Club Lounge"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "Grand Walkerhill｜Grand Club 房型",
+        "兒童13–17時；未滿13歲17時後禁止",
+        "Club Suite 最多2人",
+        "額外依館別",
+        "非會員自動權益；100枚集章可兌Club Suite"
+      ]
     ]
   },
   {
@@ -1094,6 +2433,24 @@
         "label": "Kaya Club Rewards 會籍及權益",
         "url": "https://www.kayahotels.com/en/kaya-club"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Kaya Club Rewards 各級",
+        "未公布",
+        "未公布固定兒童早餐",
+        "指定單點餐廳最高8折",
+        "全包／含早房價另計"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "所有公開卡別",
+        "依館別",
+        "未公布固定行政酒廊權益",
+        "依房型／館別",
+        "含酒廊房型與其他專案另計"
+      ]
     ]
   },
   {
@@ -1115,6 +2472,24 @@
         "label": "2026使用條款",
         "url": "https://www.maxxroyal.com/media/jd2jgkwv/maxxroyaltycard_kullanim_kosullari_en_2026.pdf"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Silver／Gold／Platinum／Black",
+        "未公布",
+        "未公布固定兒童早餐",
+        "指定餐飲85–95折",
+        "全包／含早另計"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "各級公開會籍",
+        "依館別",
+        "未公布酒店固定酒廊",
+        "依房型",
+        "CIP Terminal 為機場服務折扣"
+      ]
     ]
   },
   {
@@ -1136,6 +2511,31 @@
         "label": "兒童住房政策（非會籍）",
         "url": "https://sani-resort.com/families/children-stay-free"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Sani Beach／Porto Sani｜非會籍住房政策",
+        "Sani Beach 未滿12歲",
+        "兒童免費住宿；餐食未確認",
+        "依房價",
+        "Porto Sani 年齡條件依館別"
+      ],
+      [
+        "Sani Dunes｜非會籍住房政策",
+        "未滿12歲",
+        "前2名兒童住宿費折減85%",
+        "餐食依房價",
+        "非免費早餐通例"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "所有公開卡別",
+        "依館別",
+        "未公布固定行政酒廊權益",
+        "依房型／館別",
+        "含酒廊房型與其他專案另計"
+      ]
     ]
   },
   {
@@ -1157,6 +2557,38 @@
         "label": "會員禮遇",
         "url": "https://www.discoverasr.com/en/member/benefits"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Platinum｜歐洲",
+        "未公布",
+        "1–29 晚每日2份；≥30晚每日1份",
+        "合格份數免費；超額依館別",
+        "官方長住條款有文義差異，須確認"
+      ],
+      [
+        "Platinum｜中國",
+        "未公布",
+        "1–29 晚每日最多2份額外早餐",
+        "免費；超額依館別",
+        "有餐廳參與館，非指定兒童名額"
+      ],
+      [
+        "Platinum｜日本",
+        "未公布",
+        "1–29 晚每日1份額外早餐",
+        "免費；超額依館別",
+        "有餐廳參與館，非指定兒童名額"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "里程碑權益",
+        "依館別",
+        "未公布酒店固定酒廊",
+        "依房型",
+        "Airport Lounge Access 是機場貴賓室"
+      ]
     ]
   },
   {
@@ -1182,6 +2614,24 @@
         "label": "台北晶華親子方案",
         "url": "https://member.silkshotelgroup.com/RT/Package/Search?arrivalDate=2027-3-19&roomNight=1&roomTypes=RT-RBP"
       }
+    ],
+    "breakfastRows": [
+      [
+        "礁溪晶泉丰旅／太魯閣晶英｜常客回饋",
+        "未公布",
+        "達6晚／4晚兌換含早住宿1晚",
+        "第3、4人依館別加價",
+        "非每次入住免費；太魯閣雙人早餐"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "台北晶華｜雲天親子假期",
+        "12歲以下",
+        "2成人＋2兒童",
+        "專案含；額外依館別",
+        "指定房型／房價；15–21時"
+      ]
     ]
   },
   {
@@ -1207,6 +2657,31 @@
         "label": "台北凱撒2027住房專案",
         "url": "https://taipei.caesarpark.com.tw/news-detail/2027-ECO-Special-Promotion/"
       }
+    ],
+    "breakfastRows": [
+      [
+        "板橋凱撒｜館別一般餐價",
+        "未公布",
+        "兒童早餐",
+        "NT$325＋10%；成人 NT$650＋10%",
+        "非會籍免費禮遇"
+      ],
+      [
+        "台北凱撒｜2027 環保住房",
+        "未公布",
+        "連住2晚含一次早餐",
+        "額外依房價",
+        "非固定會員禮遇"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "所有公開卡別",
+        "依館別",
+        "未公布固定行政酒廊權益",
+        "依房型／館別",
+        "含酒廊房型與其他專案另計"
+      ]
     ]
   },
   {
@@ -1228,6 +2703,24 @@
         "label": "SilverSmith 禮遇",
         "url": "https://www.mrandmrssmith.com/shop/membership/silversmith"
       }
+    ],
+    "breakfastRows": [
+      [
+        "BlackSmith／SilverSmith／GoldSmith",
+        "未公布",
+        "未公布固定兒童早餐",
+        "依館別及房價",
+        "Smith Extra 依實際飯店；促銷可能排除"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "SilverSmith／GoldSmith",
+        "依館別",
+        "未公布酒店酒廊權益",
+        "依房型",
+        "Priority Pass 是機場貴賓室優惠"
+      ]
     ]
   },
   {
@@ -1245,6 +2738,31 @@
         "label": "Lisbon 會所",
         "url": "https://www.aethos.com/clubs/lisbon-villa-helena"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Member",
+        "未公布",
+        "未公布固定兒童早餐",
+        "指定餐廳8折（最多4人桌）",
+        "Explorer主要房價及活動權益"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "Explorer｜社交會員區",
+        "未公布",
+        "入住期間／獲邀使用",
+        "依會所",
+        "非傳統酒店行政酒廊"
+      ],
+      [
+        "Member｜社交會員區",
+        "未公布",
+        "本人不限次數；攜伴待依會所",
+        "依會所",
+        "Team依方案；SPA同行優惠非酒廊攜伴"
+      ]
     ]
   },
   {
@@ -1262,6 +2780,24 @@
         "label": "EAST 會員介紹",
         "url": "https://www.easthotels.com/en/registration/"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Upper House／EAST｜Breakfast Club",
+        "未公布",
+        "早餐住房專案",
+        "依房價含餐人數",
+        "非每個會員房價含早"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "所有公開卡別",
+        "依館別",
+        "未公布固定行政酒廊權益",
+        "依房型／館別",
+        "含酒廊房型與其他專案另計"
+      ]
     ]
   },
   {
@@ -1291,6 +2827,24 @@
         "label": "2026/12/29住宿總則",
         "url": "https://www.themulia.com/general-policy"
       }
+    ],
+    "breakfastRows": [
+      [
+        "Mulia Privilege｜Bali 會員直訂價",
+        "未公布",
+        "每日早餐；未列份數",
+        "額外兒童依房價",
+        "一般直訂雙人早餐≠全房；The Lounge／Living Room 限住宿產品"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "The Mulia／Mulia Villas｜房型",
+        "未公布",
+        "住宿產品住客專用",
+        "額外依房型",
+        "The Lounge／Living Room；會員價不等於通行資格"
+      ]
     ]
   },
   {
@@ -1312,6 +2866,24 @@
         "label": "發布公告",
         "url": "https://by-onko-chishin.com/en/corporate/26907/page/55"
       }
+    ],
+    "breakfastRows": [
+      [
+        "所有公開卡別",
+        "未公布統一規則",
+        "未公布固定免費兒童早餐",
+        "依房價／館別",
+        "含早房價、餐飲優惠及館別專案另計"
+      ]
+    ],
+    "loungeRows": [
+      [
+        "所有公開卡別",
+        "依館別",
+        "未公布固定行政酒廊權益",
+        "依房型／館別",
+        "含酒廊房型與其他專案另計"
+      ]
     ]
   }
 ]

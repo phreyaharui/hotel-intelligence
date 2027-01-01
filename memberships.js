@@ -47,20 +47,52 @@
     }
     return section;
   }
+  function familyTable(title,rows,labels,kind) {
+    const details=box('details','family-fold family-'+kind);
+    const summary=box('summary','family-summary');
+    summary.append(box('strong',null,title),box('span','family-summary-hint','查看條件'),box('span','family-toggle'));
+    summary.lastChild.setAttribute('aria-hidden','true');
+    const table=box('table','family-table');
+    table.setAttribute('aria-label',title);
+    const head=box('thead'),keys=box('tr');
+    labels.forEach(label=>{const th=box('th',null,label);th.scope='col';keys.append(th);});
+    head.append(keys);table.append(head);
+    const body=box('tbody');
+    for(const row of rows){
+      const tr=box('tr');
+      row.forEach((value,index)=>{
+        const cell=box(index===0?'th':'td',index===3?'family-fee':null,value);
+        if(index===0)cell.scope='row';
+        cell.dataset.label=labels[index];
+        tr.append(cell);
+      });
+      body.append(tr);
+    }
+    table.append(body);
+    const wrapper=box('div','family-table-wrap');wrapper.append(table);
+    details.append(summary,wrapper);
+    return details;
+  }
   function familyTerms(p) {
     const data=familyBenefits.get(p.id);
     const section=box('section','family-terms');
-    section.append(box('h3',null,'兒童早餐與行政酒廊'));
+    section.append(box('h3',null,'親子與同行禮遇'));
     if(!data){
       section.append(box('p','family-pending','兒童及攜伴條件以個別飯店及會員條款為準；本計畫尚未完成專項核對。'));
       return section;
     }
+    section.append(
+      familyTable('兒童早餐與收費',data.breakfastRows||[['公開會籍','未公布','待確認','依館別','詳見完整規則']],['適用卡別／方案','兒童年齡','免費名額／權益','是否額外付費','適用條件'],'breakfast'),
+      familyTable('行政酒廊與攜伴',data.loungeRows||[['公開會籍','未公布','待確認','依館別','詳見完整規則']],['適用卡別／房型','兒童年齡／時段','免費同行名額','是否額外付費','適用條件'],'lounge')
+    );
+    const evidence=box('details','family-evidence');
+    evidence.append(box('summary',null,'完整規則與官方來源'));
     const facts=box('dl','conditions');
     for(const [key,label] of Object.entries({breakfast:'兒童早餐',lounge:'酒廊攜伴',age:'年齡與館別限制'})){
       facts.append(box('dt',null,label),box('dd',null,data[key]));
     }
-    section.append(facts,box('p','family-pending','兒童早餐與酒廊資格分別計算，並以實際登記人數及館別政策為準。'));
-    section.append(reference({checked:data.checked,sources:data.sources}));
+    evidence.append(facts,reference({checked:data.checked,sources:data.sources}));
+    section.append(evidence,box('p','family-pending','「未公布」不等於免費或禁止；兒童早餐與酒廊資格分開計算。'));
     return section;
   }
   function changes(p) {
